@@ -55,3 +55,10 @@ in the install template.
 
 **Not done / next:** full Colab training run → install → check accuracy on device; profiles for new breeds;
 photo-quality check; Petfinder (API terms unverified).
+
+## Session 3 (2026-12-17): repo + Colab setup
+- Removed the leftover 2-class smoke-test model from `assets/models` (app back to ImageNet-only until the real model is trained).
+- Code pushed to GitHub (private repo); history rewritten so commits use the personal identity (repo-local git config).
+- Colab notebook: `USE_DRIVE` switch (Drive is optional; `False` = Colab temp disk, no resume) and the GitHub token is read from the
+  `GH_TOKEN` Colab secret instead of being pasted into the notebook.
+- Next: full training run in Colab, then `install_model` and on-device test.

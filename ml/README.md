@@ -15,7 +15,7 @@ train_colab.ipynb         runs the whole pipeline on a free Colab GPU
 ```
 
 ## Quick start (Colab, recommended)
-Open `train_colab.ipynb` in Colab with a GPU runtime and run all cells. Data persists on Google Drive.
+Open `train_colab.ipynb` in Colab with a GPU runtime and run all cells. Set `USE_DRIVE` in the first cell: `True` keeps data on Google Drive (resumable), `False` uses Colab's temporary disk (no Drive access, restart from scratch on disconnect). For the private repo, add a `GH_TOKEN` secret (fine-grained, Contents: read-only).
 Then download `breed_model.tflite` + `breed_labels.json` and run locally:
 ```bash
 ml/.venv/bin/python -m kyd_ml.install_model --from ~/Downloads   # run from ml/
