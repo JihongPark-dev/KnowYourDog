@@ -1,0 +1,6 @@
+requests>=2.31
+pillow>=10
+imagehash>=4.3
+pandas>=2.0
+# training only (preinstalled on Colab):
+# tensorflow>=2.16

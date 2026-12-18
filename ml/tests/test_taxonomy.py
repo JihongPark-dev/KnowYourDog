@@ -1,0 +1,62 @@
+"""Run: ml/.venv/bin/python -m unittest discover -s ml/tests"""
+import sys
+import unittest
+from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+
+from kyd_ml.build_manifest import split_for  # noqa: E402
+from kyd_ml.taxonomy import Taxonomy, normalize  # noqa: E402
+
+
+class TaxonomyTest(unittest.TestCase):
+    def setUp(self):
+        self.t = Taxonomy()
+
+    def test_normalize(self):
+        self.assertEqual(normalize("Maltese_dog"), "maltese")
+        self.assertEqual(normalize("Coton de Tuléar"), "coton de tulear")
+        self.assertEqual(normalize("english toy terrier (black &tan) dog"), "english toy terrier black and tan")
+
+    def test_same_breed_across_sources(self):
+        cases = {
+            # Stanford / ImageNet, FCI folder, dog.ceo folder, Oxford file stem
+            "cavalier": ["Blenheim spaniel", "cavalier king charles spaniel dog", "spaniel-blenheim"],
+            "yorkshire_terrier": ["Yorkshire terrier", "yorkshire terrier dog", "terrier-yorkshire", "yorkshire terrier"],
+            "coton_de_tulear": ["coton de tulear dog", "cotondetulear"],
+            "bichon_frise": ["bichon frise dog", "frise-bichon"],
+            "pembroke_welsh_corgi": ["Pembroke", "welsh corgi (pembroke) dog", "pembroke"],
+            "vizsla": ["vizsla", "hungarian short-haired pointer (vizsla) dog"],
+            "german_shorthaired_pointer": ["German short-haired pointer", "german short- haired pointing dog", "pointer-german", "german shorthaired"],
+            "norwegian_buhund": ["norwegian buhund dog", "buhund-norwegian"],
+            "labradoodle": ["labradoodle"],
+            "american_pit_bull_terrier": ["american pit bull terrier", "pitbull"],
+        }
+        for bid, raws in cases.items():
+            for raw in raws:
+                self.assertEqual(self.t.resolve(raw, allow_auto=False), bid, raw)
+
+    def test_skips(self):
+        for raw in ["dingo", "dhole", "african-wild", "mix", "poodle dog", "poodle-medium", "belgian shepherd dog"]:
+            self.assertIsNone(self.t.resolve(raw), raw)
+
+    def test_designer_parents_exist(self):
+        m = self.t.breeds["maltipoo"]
+        self.assertEqual(m.kind, "designer")
+        self.assertEqual(m.parents, ("maltese", "toy_poodle"))
+
+    def test_auto_class(self):
+        bid = self.t.resolve("azawakh dog")
+        self.assertEqual(bid, "azawakh")
+        self.assertEqual(self.t.breeds[bid].origin, "auto")
+
+    def test_split_is_deterministic_and_roughly_80_10_10(self):
+        import hashlib
+
+        splits = [split_for(hashlib.md5(str(i).encode()).hexdigest()) for i in range(5000)]
+        self.assertEqual(splits, [split_for(hashlib.md5(str(i).encode()).hexdigest()) for i in range(5000)])
+        self.assertAlmostEqual(splits.count("test") / 5000, 0.1, delta=0.02)
+
+
+if __name__ == "__main__":
+    unittest.main()
