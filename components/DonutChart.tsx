@@ -18,14 +18,19 @@ export function DonutChart({
   thickness = 28,
   centerLabel,
   centerSub,
+  colors,
 }: {
   slices: DonutSlice[];
   size?: number;
   thickness?: number;
   centerLabel?: string;
   centerSub?: string;
+  /** Fixed colors (e.g. the share card always renders in light theme). Defaults to the app theme. */
+  colors?: { border: string; text: string; muted: string };
 }) {
-  const c = useColors();
+  const theme = useColors();
+  const c = colors ?? theme;
+  const small = size < 160;
   const r = (size - thickness) / 2;
   const circ = 2 * Math.PI * r;
   const gap = slices.length > 1 ? 3 : 0; // px gap between slices
@@ -57,10 +62,14 @@ export function DonutChart({
         </G>
       </Svg>
       {(centerLabel || centerSub) && (
-        <View style={[StyleSheet.absoluteFill, styles.center]} pointerEvents="none">
-          {centerLabel ? <Text style={[styles.label, { color: c.text }]}>{centerLabel}</Text> : null}
+        <View
+          style={[StyleSheet.absoluteFill, styles.center, { paddingHorizontal: thickness + 16 }]}
+          pointerEvents="none">
+          {centerLabel ? (
+            <Text style={[styles.label, small && styles.labelSmall, { color: c.text }]}>{centerLabel}</Text>
+          ) : null}
           {centerSub ? (
-            <Text style={[styles.sub, { color: c.muted }]} numberOfLines={2}>
+            <Text style={[styles.sub, small && styles.subSmall, { color: c.muted }]} numberOfLines={2}>
               {centerSub}
             </Text>
           ) : null}
@@ -71,7 +80,9 @@ export function DonutChart({
 }
 
 const styles = StyleSheet.create({
-  center: { alignItems: 'center', justifyContent: 'center', paddingHorizontal: 44 },
+  center: { alignItems: 'center', justifyContent: 'center' },
   label: { fontSize: 32, fontWeight: '700' },
+  labelSmall: { fontSize: 22 },
   sub: { fontSize: 13, textAlign: 'center', marginTop: 2 },
+  subSmall: { fontSize: 10 },
 });

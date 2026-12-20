@@ -40,12 +40,16 @@ _Last updated: 2026-12-19 (session 3)_
 Build in this order. Everything stays on-device (local storage + local notifications, no backend).
 | # | Item | Tier | Status | Notes |
 |---|---|---|---|---|
-| 1 | Shareable scan result card (image export + share sheet) | Free | ⬜ | Growth driver; keep the "resembles" wording |
+| 1 | Shareable scan result card (image export + share sheet) | Free | 🟡 | `components/ShareResult.tsx`; react-native-view-shot + expo-sharing (**needs a new dev build**). Hidden for demo results. On-device check pending |
 | 1 | Scan limits (about 3 scans or 1 dog) + scan history storage | Free / Premium | ⬜ | `KEYS.scans` reserved in `lib/storage.ts` |
 | 1 | Daily breed fun fact on the Today tab | Free | ⬜ | Needs a fun-fact set per breed |
 | 2 | Health log: weight trend chart, vet visit notes | Premium | ⬜ | Local storage; versioned keys |
 | 2 | Reminders: vaccines, flea/tick, heartworm, check-ups | Premium | ⬜ | expo-notifications (local), no server |
 | 2 | PDF export "share with your vet" | Premium | ⬜ | |
+| 2b | Meal guide: easy treat/topper recipes (3–5 ingredients, <20 min, photo, storage, tags) in the Food Guide tab | Free (5 + recipe of the week) / Premium (full library) | ⬜ | D-010. Not complete diets; "ask your vet" for homemade diets |
+| 2b | Recipe safety test: every ingredient checked against `lib/data/foods.ts` | n/a | ⬜ | Unit test blocks toxic/caution ingredients |
+| 2b | Personalized treat portions (≤ 10% of daily calories, from the calorie estimate) | Premium | ⬜ | Uses `lib/data/nutrition.ts` |
+| 2b | Vet review of recipe content before launch | n/a | ⬜ | Needs a reviewer; marketing: "vet-reviewed" |
 | 3 | Breed-based care plan (exercise, grooming, diet by breed mix, size, age) → feeds the checklist | Premium | ⬜ | Needs breed profile fields for all trained breeds |
 | 3 | Breed health watchlist with age-based check-up prompts | Premium | ⬜ | General info + "ask your vet"; never diagnostic |
 | 3 | Full breed profiles (history, temperament, training tips) | Premium | ⬜ | Content work; source/licence per text |

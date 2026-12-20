@@ -66,3 +66,14 @@ photo-quality check; Petfinder (API terms unverified).
   now stops at the first failing step and falls back to a tokenless clone for a public repo.
 - Product: monetization plan recorded as **D-009** (freemium; care-focused subscription; safety info never
   paywalled; RevenueCat; no backend). Roadmap added to PROGRESS.md as "Milestone v1.5: Premium".
+- Feature: **shareable scan result card** (`components/ShareResult.tsx`, `lib/breed/share.ts`). Preview sheet →
+  PNG capture (react-native-view-shot) → system share sheet (expo-sharing). Card is always light theme, uses
+  "looks like" wording and a "not DNA" footer; hidden for demo results. Percentages now use largest-remainder
+  rounding so they always sum to 100 (screen and card). `DonutChart` gained an optional fixed `colors` prop.
+  New native modules → **a new dev build is required**. 3 new unit tests (`tests/share.test.ts`).
+- Product: **meal guide** recorded as **D-010** (easy treat/topper recipes, not complete diets; ingredient safety
+  test against the food list; ≤ 10% of daily calories; vet review before launch). Added to the v1.5 roadmap
+  as step 2b, after the health log.
+- Share card hardened: `shareSupported` checks for the ExpoSharing and RNViewShot native modules; `expo-sharing`
+  is required lazily. Older app binaries (e.g. the Dec 17 Android build) hide the Share button instead of throwing
+  "Cannot find native module 'ExpoSharing'". Lesson: adding a native module = rebuild **every** device's dev build.

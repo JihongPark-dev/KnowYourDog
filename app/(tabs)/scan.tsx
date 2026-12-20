@@ -3,9 +3,12 @@ import { useState } from 'react';
 import { ActivityIndicator, Alert, Image, ScrollView, StyleSheet, Text, View } from 'react-native';
 
 import { DonutChart } from '@/components/DonutChart';
+import { shareSupported, ShareResultModal, sliceColor } from '@/components/ShareResult';
 import { Button, Card, SectionTitle, useColors } from '@/components/ui';
-import { ChartPalette } from '@/constants/Colors';
 import { getBreedClassifier, type BreedResult } from '@/lib/breed';
+import { roundPercents } from '@/lib/breed/share';
+import { DEFAULT_DOG, type DogProfile } from '@/lib/routine';
+import { KEYS, usePersistentState } from '@/lib/storage';
 
 const ENERGY_LABEL = { low: 'Low energy', moderate: 'Moderate energy', high: 'High energy' } as const;
 const SIZE_LABEL = { toy: 'Toy', small: 'Small', medium: 'Medium', large: 'Large', giant: 'Giant' } as const;
@@ -15,6 +18,8 @@ export default function ScanScreen() {
   const [photo, setPhoto] = useState<string | null>(null);
   const [busy, setBusy] = useState(false);
   const [result, setResult] = useState<BreedResult | null>(null);
+  const [shareOpen, setShareOpen] = useState(false);
+  const [dog] = usePersistentState<DogProfile>(KEYS.dog, DEFAULT_DOG);
 
   async function pick(source: 'camera' | 'library') {
     const opts: ImagePicker.ImagePickerOptions = {
@@ -51,6 +56,7 @@ export default function ScanScreen() {
 
   const ok = result?.kind === 'ok' ? result : null;
   const top = ok?.shares[0];
+  const pcts = ok ? roundPercents(ok.shares) : [];
 
   return (
     <ScrollView style={{ backgroundColor: c.background }} contentContainerStyle={styles.container}>
@@ -92,26 +98,17 @@ export default function ScanScreen() {
             <DonutChart
               slices={ok.shares.map((s, i) => ({
                 value: s.share,
-                color: s.breed ? ChartPalette[i % (ChartPalette.length - 1)] : ChartPalette[ChartPalette.length - 1],
+                color: sliceColor(s, i),
               }))}
-              centerLabel={`${Math.round(top.share * 100)}%`}
+              centerLabel={`${pcts[0]}%`}
               centerSub={top.breed?.name ?? 'Mixed'}
             />
             <View style={styles.legend}>
               {ok.shares.map((s, i) => (
                 <View key={s.breed?.id ?? 'other'} style={styles.legendRow}>
-                  <View
-                    style={[
-                      styles.swatch,
-                      {
-                        backgroundColor: s.breed
-                          ? ChartPalette[i % (ChartPalette.length - 1)]
-                          : ChartPalette[ChartPalette.length - 1],
-                      },
-                    ]}
-                  />
+                  <View style={[styles.swatch, { backgroundColor: sliceColor(s, i) }]} />
                   <Text style={[styles.legendName, { color: c.text }]}>{s.breed?.name ?? 'Other breeds'}</Text>
-                  <Text style={[styles.legendPct, { color: c.text }]}>{Math.round(s.share * 100)}%</Text>
+                  <Text style={[styles.legendPct, { color: c.text }]}>{pcts[i]}%</Text>
                 </View>
               ))}
             </View>
@@ -120,17 +117,25 @@ export default function ScanScreen() {
                 Demo result. On-device analysis needs a development build (see README).
               </Text>
             )}
+            {/* Demo results are random: don't let them be shared as if they were real.
+                shareSupported is false on app builds that predate the share feature. */}
+            {ok.engine !== 'demo' && shareSupported && photo && (
+              <View style={styles.shareRow}>
+                <Button title="Share result" variant="secondary" onPress={() => setShareOpen(true)} />
+              </View>
+            )}
           </Card>
 
           <SectionTitle>About these breeds</SectionTitle>
           {ok.shares
-            .filter((s) => s.breed)
-            .map((s, i) => (
+            .map((s, i) => ({ s, i }))
+            .filter(({ s }) => s.breed)
+            .map(({ s, i }) => (
               <Card key={s.breed!.id} style={styles.breedCard}>
                 <View style={styles.breedHeader}>
-                  <View style={[styles.swatch, { backgroundColor: ChartPalette[i % (ChartPalette.length - 1)] }]} />
+                  <View style={[styles.swatch, { backgroundColor: sliceColor(s, i) }]} />
                   <Text style={[styles.h2, { color: c.text, flex: 1 }]}>{s.breed!.name}</Text>
-                  <Text style={[styles.h2, { color: c.muted }]}>{Math.round(s.share * 100)}%</Text>
+                  <Text style={[styles.h2, { color: c.muted }]}>{pcts[i]}%</Text>
                 </View>
                 {s.breed!.kind === 'designer' && s.breed!.parentNames && (
                   <Text style={{ color: c.muted, marginTop: 2 }}>A cross of {s.breed!.parentNames.join(' × ')}</Text>
@@ -156,6 +161,17 @@ export default function ScanScreen() {
             Results show visual resemblance based on your photo, not genetic ancestry. Only a DNA test can tell you
             your dog's actual breed mix.
           </Text>
+
+          {photo && (
+            <ShareResultModal
+              key={photo}
+              visible={shareOpen}
+              onClose={() => setShareOpen(false)}
+              photo={photo}
+              shares={ok.shares}
+              dogName={dog.name}
+            />
+          )}
         </>
       )}
     </ScrollView>
@@ -177,6 +193,7 @@ const styles = StyleSheet.create({
   legendName: { flex: 1, fontSize: 15 },
   legendPct: { fontSize: 15, fontWeight: '600', fontVariant: ['tabular-nums'] },
   demo: { marginTop: 14, fontSize: 13, textAlign: 'center' },
+  shareRow: { flexDirection: 'row', alignSelf: 'stretch', marginTop: 16 },
   h2: { fontSize: 17, fontWeight: '600' },
   breedCard: { marginBottom: 12 },
   breedHeader: { flexDirection: 'row', alignItems: 'center' },

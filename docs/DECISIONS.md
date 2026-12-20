@@ -85,3 +85,24 @@ recurring value.
 **Consequences:** Premium features depend on breed profile content for all trained breeds and on local
 notifications. Build order: shareable card and scan limits → health log and reminders → care plan and health
 watchlist → growth estimate → paywall. Prices are a starting point to revisit after launch data.
+
+## D-010: Meal guide = easy treat/topper recipes, not complete homemade diets (2026-12-19)
+**Context:** The owner wants a meal guide with special but easy recipes. Veterinary studies of published
+homemade dog-food recipes found most are nutritionally incomplete (e.g. calcium, some vitamins); feeding them as
+the main diet long-term can harm dogs.
+**Decision:**
+- Recipes are **treats, food toppers and occasional special meals** (e.g. frozen pumpkin-yogurt bites, sweet
+  potato chews, birthday "pupcake", plain chicken and rice for an upset stomach). No "complete diet" claims;
+  full homemade diets only with "ask your vet" (vet-formulated services may be linked later).
+- Easy by design: **3–5 ingredients, under 20 minutes**, photo, prep time, storage/shelf life, tags
+  (puppy-safe, sensitive stomach, low-calorie, frozen).
+- **Treats ≤ 10% of daily calories.** Portions use the existing calorie estimate (`lib/data/nutrition.ts`),
+  e.g. "Mochi: up to 2 bites a day".
+- **Safety guarantee:** every ingredient is checked against the food-safety list (`lib/data/foods.ts`) in a
+  unit test, so a recipe with a toxic or caution ingredient cannot ship unnoticed.
+- **Tiers (D-009):** about 5 starter recipes + a "recipe of the week" are free; the full library, personalized
+  portions and breed-based suggestions are premium. Safety notes are always free.
+- **Content:** first 10–15 recipes written from well-known safe ingredients; **vet review before launch**
+  (also usable in marketing as "vet-reviewed").
+**Consequences:** Needs recipe data + photos, an ingredient → food-safety mapping, and a vet reviewer before
+release. Lives in the Food Guide tab. Scheduled after the health log in the v1.5 roadmap.

@@ -8,7 +8,8 @@
     "scheme": "knowyourdog",
     "userInterfaceStyle": "automatic",
     "ios": {
-      "supportsTablet": true
+      "supportsTablet": true,
+      "bundleIdentifier": "com.jpark0106.knowyourdog"
     },
     "android": {
       "adaptiveIcon": {
