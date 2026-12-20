@@ -62,3 +62,7 @@ photo-quality check; Petfinder (API terms unverified).
 - Colab notebook: `USE_DRIVE` switch (Drive is optional; `False` = Colab temp disk, no resume) and the GitHub token is read from the
   `GH_TOKEN` Colab secret instead of being pasted into the notebook.
 - Next: full training run in Colab, then `install_model` and on-device test.
+- Notebook default switched to `USE_DRIVE = True` (owner will use a separate Google account for Drive); notebook
+  now stops at the first failing step and falls back to a tokenless clone for a public repo.
+- Product: monetization plan recorded as **D-009** (freemium; care-focused subscription; safety info never
+  paywalled; RevenueCat; no backend). Roadmap added to PROGRESS.md as "Milestone v1.5: Premium".

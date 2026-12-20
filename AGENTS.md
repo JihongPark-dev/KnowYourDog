@@ -26,6 +26,8 @@ donut chart of which breeds the dog resembles, with percentages and breed descri
   Track each image's source and license in the dataset manifest. See docs/DECISIONS.md D-008 (supersedes D-004/D-007).
 - **User data for training** is opt-in only, never default-on. Strip EXIF/GPS before upload.
 - Food and nutrition content is general guidance. Keep the "ask your vet" and poison-control notes.
+- **Monetization (D-009):** freemium subscription. Never paywall safety info (food safety guide,
+  poison control) or the scan disclaimer. Premium features stay on-device (no backend).
 
 ## Tech stack
 - Expo SDK **58**, React Native 0.88, React 19, TypeScript, Expo Router (file-based routes in `app/`).

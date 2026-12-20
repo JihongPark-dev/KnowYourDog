@@ -2,7 +2,7 @@
 
 Status legend: ✅ done · 🟡 in progress / partially verified · ⬜ not started
 
-_Last updated: 2026-12-17 (session 2)_
+_Last updated: 2026-12-19 (session 3)_
 
 ## Milestone v1: MVP (on-device, local-only)
 | Item | Status | Notes |
@@ -35,6 +35,28 @@ _Last updated: 2026-12-17 (session 2)_
 | "Add your DNA test results" feature (Embark / Wisdom Panel) | ⬜ | Placeholder card already in `scan.tsx`. Main source of mixed-breed labels |
 | Opt-in photo sharing for model improvement | ⬜ | Off by default; strip EXIF; deletion support |
 | Remote model updates (download newer .tflite) | ⬜ | `loadTensorflowModel({ url })` supports this |
+
+## Milestone v1.5: Premium (freemium subscription, see D-009)
+Build in this order. Everything stays on-device (local storage + local notifications, no backend).
+| # | Item | Tier | Status | Notes |
+|---|---|---|---|---|
+| 1 | Shareable scan result card (image export + share sheet) | Free | ⬜ | Growth driver; keep the "resembles" wording |
+| 1 | Scan limits (about 3 scans or 1 dog) + scan history storage | Free / Premium | ⬜ | `KEYS.scans` reserved in `lib/storage.ts` |
+| 1 | Daily breed fun fact on the Today tab | Free | ⬜ | Needs a fun-fact set per breed |
+| 2 | Health log: weight trend chart, vet visit notes | Premium | ⬜ | Local storage; versioned keys |
+| 2 | Reminders: vaccines, flea/tick, heartworm, check-ups | Premium | ⬜ | expo-notifications (local), no server |
+| 2 | PDF export "share with your vet" | Premium | ⬜ | |
+| 3 | Breed-based care plan (exercise, grooming, diet by breed mix, size, age) → feeds the checklist | Premium | ⬜ | Needs breed profile fields for all trained breeds |
+| 3 | Breed health watchlist with age-based check-up prompts | Premium | ⬜ | General info + "ask your vet"; never diagnostic |
+| 3 | Full breed profiles (history, temperament, training tips) | Premium | ⬜ | Content work; source/licence per text |
+| 4 | Puppy adult-size estimate from the breed mix | Premium | ⬜ | Show as a range, not a promise |
+| 4 | Multiple dogs | Premium | ⬜ | Storage shape change → bump keys / migration |
+| 5 | Paywall + subscriptions (RevenueCat), 7-day trial, monthly + yearly | n/a | ⬜ | Needs bundle IDs, store accounts, dev build |
+| – | DNA-test affiliate link on scan result | Free | ⬜ | Non-subscription revenue (D-006) |
+| later | AI chat assistant | Premium | ⬜ | Deferred: per-message cloud cost |
+| later | Family sharing / cloud sync | Premium | ⬜ | Deferred: needs backend + accounts |
+
+Never paywall: food safety guide, poison-control info, the scan disclaimer.
 
 ## Milestone v2: real mixed-breed recognition
 | Item | Status | Notes |

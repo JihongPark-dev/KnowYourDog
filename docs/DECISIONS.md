@@ -62,3 +62,26 @@ Commons, Petfinder and PetFinder.my. **Supersedes D-004 and D-007.**
 **Consequences:** Licensing still has to be tracked per image (the `source`/`license` columns in the dataset
 manifest) because a monetized release needs a clean licensing position. Sources overlap (dog.ceo and Kaggle
 reuse Stanford/ImageNet photos), so de-duplication is required before splitting train and test sets.
+
+## D-009: Monetization: freemium with a care-focused subscription (2026-12-19)
+**Context:** The owner wants premium features behind a monthly subscription. Breed facts and profiles were the
+first idea, but static content is read once or twice and much of it is free online, so on its own it is weak
+recurring value.
+**Decision:**
+- **Free (growth and goodwill):** daily checklist; Breed Scan with the donut chart, limited (about 3 scans or
+  1 dog); shareable result card; daily breed fun fact; food safety guide and poison-control info.
+  **Safety information is never paywalled.**
+- **Premium (recurring value):** breed-based care plan (exercise, grooming, diet by breed mix, size and age,
+  feeding the checklist); breed health watchlist with age-based check-up reminders ("ask your vet" wording);
+  health log (weight trend, vaccine / flea-tick / heartworm reminders, vet notes, PDF export for the vet);
+  puppy adult-size estimate from the breed mix; unlimited scans, multiple dogs, scan history; full breed profiles.
+- **Non-subscription revenue:** DNA-test affiliate link on the scan result (fits D-006).
+- **Pricing (initial):** about $3.99–4.99/month or $24.99–29.99/year, 7-day free trial, yearly plan promoted.
+  Subscriptions through **RevenueCat** (works with Expo; iOS and Android). Apple and Google take 15% under their
+  small-business programs.
+- **Still on-device, no backend (D-002):** reminders are local notifications, logs use local storage.
+  **Deferred:** an AI chat assistant (per-message cloud cost) and family sharing / cloud sync (needs a backend and
+  accounts) until there is revenue.
+**Consequences:** Premium features depend on breed profile content for all trained breeds and on local
+notifications. Build order: shareable card and scan limits → health log and reminders → care plan and health
+watchlist → growth estimate → paywall. Prices are a starting point to revisit after launch data.
