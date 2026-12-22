@@ -1,0 +1,92 @@
+{
+  "id": "beef_root_veg_hotpot",
+  "status": "draft",
+  "title": "Beef & root vegetable hotpot",
+  "summary": "Plain beef with sweet potato, carrot and celery simmered soft, a winter hotpot served occasionally in place of part of a meal.",
+  "kind": "special_meal",
+  "ingredients": [
+    {
+      "ingredient": "lean_beef",
+      "grams": 200,
+      "note": "cooked, unseasoned, drained"
+    },
+    {
+      "ingredient": "sweet_potato",
+      "grams": 150,
+      "note": "peeled, cubed small"
+    },
+    {
+      "ingredient": "carrot",
+      "grams": 60,
+      "note": "peeled, sliced"
+    },
+    {
+      "ingredient": "celery",
+      "grams": 40,
+      "note": "chopped small"
+    },
+    {
+      "ingredient": "water",
+      "grams": 400
+    }
+  ],
+  "steps": [
+    "Brown the beef in a dry nonstick pan until no pink remains and drain the fat.",
+    "Simmer the sweet potato, carrot and celery in the water for 15 minutes until soft.",
+    "Stir in the beef and simmer 5 more minutes, then mash a few sweet potato pieces to thicken.",
+    "Cool to lukewarm before serving.",
+    "Serve it now and then in place of part of a regular meal; it is not a complete diet."
+  ],
+  "active_minutes": 15,
+  "passive_minutes": 25,
+  "yield": {
+    "count": 5,
+    "unit": "portion"
+  },
+  "life_stages": [
+    "adult",
+    "senior"
+  ],
+  "tags": [
+    "stovetop",
+    "high_protein",
+    "winter",
+    "make_ahead"
+  ],
+  "storage": "Refrigerate in a sealed container and use within 3 days, or freeze portions for up to a month.",
+  "sources": {
+    "akc_hamburger": {
+      "title": "AKC: Can Dogs Eat Hamburgers?",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-hamburger/"
+    },
+    "akc_sweet_potatoes": {
+      "title": "AKC: Can Dogs Eat Sweet Potatoes?",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-sweet-potatoes/"
+    },
+    "akc_celery": {
+      "title": "AKC: Can Dogs Eat Celery? Benefits, Risks, and Serving Tips",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-celery/"
+    }
+  },
+  "safety_notes": [
+    {
+      "text": "Use plain cooked beef only: no onion, garlic, salt, toppings or bones, and cut it small.",
+      "src": [
+        "akc_hamburger"
+      ]
+    },
+    {
+      "text": "Sweet potato must be cooked, peeled and plain, never raw.",
+      "src": [
+        "akc_sweet_potatoes"
+      ]
+    },
+    {
+      "text": "Wash the celery and cut it into bite-size pieces to prevent choking.",
+      "src": [
+        "akc_celery"
+      ]
+    }
+  ],
+  "image_prompt": "A deep pot of beef hotpot with orange sweet potato cubes, carrot slices and celery in a thick stew."
+}

@@ -1,0 +1,72 @@
+{
+  "id": "steamed_egg_pea_training_cubes",
+  "status": "draft",
+  "title": "Steamed egg & pea training cubes",
+  "summary": "Silky steamed egg set with a few peas and cut into small soft cubes; plain and gentle.",
+  "kind": "treat",
+  "ingredients": [
+    {
+      "ingredient": "egg_for_baking",
+      "grams": 150,
+      "note": "3 eggs"
+    },
+    {
+      "ingredient": "peas",
+      "grams": 50,
+      "note": "frozen, not canned"
+    },
+    {
+      "ingredient": "water",
+      "grams": 50
+    }
+  ],
+  "steps": [
+    "Whisk the eggs with the water and stir in the cooked peas.",
+    "Pour into a small heatproof dish about 2 cm deep and cover with foil.",
+    "Steam over simmering water for 15 to 20 minutes, until fully set in the middle.",
+    "Cool, then cut into 1.5 cm cubes."
+  ],
+  "active_minutes": 10,
+  "passive_minutes": 30,
+  "yield": {
+    "count": 50,
+    "unit": "cube"
+  },
+  "life_stages": [
+    "puppy",
+    "adult",
+    "senior"
+  ],
+  "tags": [
+    "stovetop",
+    "soft",
+    "high_protein",
+    "training_treat"
+  ],
+  "storage": "Refrigerate in a sealed container and use within 3 days, or freeze portions for up to a month.",
+  "sources": {
+    "akc_eggs": {
+      "title": "AKC: Can Dogs Eat Eggs? Benefits, Risks, and How to Feed Them",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-eggs/"
+    },
+    "akc_peas": {
+      "title": "AKC: Can Dogs Eat Peas?",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-peas/"
+    }
+  },
+  "safety_notes": [
+    {
+      "text": "Bake until the egg is fully set; serve eggs cooked and unseasoned, never raw.",
+      "src": [
+        "akc_eggs"
+      ]
+    },
+    {
+      "text": "Use fresh or frozen peas, not canned (too salty), in small amounts.",
+      "src": [
+        "akc_peas"
+      ]
+    }
+  ],
+  "image_prompt": "Soft pale-yellow cubes dotted with green peas on a small white plate."
+}

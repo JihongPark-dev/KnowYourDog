@@ -1,0 +1,84 @@
+{
+  "id": "beef_quinoa_power_bowl",
+  "status": "draft",
+  "title": "Beef, quinoa & pepper bowl",
+  "summary": "Lean beef crumbles over quinoa with soft carrot and red bell pepper, a colorful occasional special meal.",
+  "kind": "special_meal",
+  "ingredients": [
+    {
+      "ingredient": "lean_beef",
+      "grams": 150,
+      "note": "cooked plain, fat drained"
+    },
+    {
+      "ingredient": "quinoa",
+      "grams": 150,
+      "note": "rinsed, cooked in plain water"
+    },
+    {
+      "ingredient": "carrot",
+      "grams": 60,
+      "note": "peeled, finely diced"
+    },
+    {
+      "ingredient": "bell_pepper",
+      "grams": 40,
+      "note": "seeds and stem removed, finely diced"
+    }
+  ],
+  "steps": [
+    "Rinse the quinoa and cook it in plain water until fluffy.",
+    "Brown the beef in a dry pan until no pink remains, breaking it into small crumbles, and drain off the fat.",
+    "Simmer the carrot and bell pepper in a little water until soft, about 6 minutes.",
+    "Combine everything, cool and serve."
+  ],
+  "active_minutes": 20,
+  "passive_minutes": 15,
+  "yield": {
+    "count": 3,
+    "unit": "portion"
+  },
+  "life_stages": [
+    "adult"
+  ],
+  "tags": [
+    "stovetop",
+    "high_protein"
+  ],
+  "storage": "Refrigerate in a sealed container and use within 3 days, or freeze for up to a month.",
+  "sources": {
+    "akc_bell_pepper": {
+      "title": "AKC: Can Dogs Eat Bell Peppers? Benefits, Risks, and Serving Tips",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-bell-peppers/"
+    },
+    "akc_hamburger": {
+      "title": "AKC: Can Dogs Eat Hamburgers?",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-hamburger/"
+    },
+    "akc_quinoa": {
+      "title": "AKC: Can Dogs Eat Quinoa?",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-quinoa/"
+    }
+  },
+  "safety_notes": [
+    {
+      "text": "Beef must be plain and fully cooked: no onion, garlic, salt or seasoning.",
+      "src": [
+        "akc_hamburger"
+      ]
+    },
+    {
+      "text": "Remove bell pepper seeds and stem; too much can upset the stomach.",
+      "src": [
+        "akc_bell_pepper"
+      ]
+    },
+    {
+      "text": "Rinse quinoa and cook it in plain water; start with a small amount.",
+      "src": [
+        "akc_quinoa"
+      ]
+    }
+  ],
+  "image_prompt": "A bowl of fluffy quinoa topped with browned beef crumbles, red pepper and orange carrot pieces."
+}

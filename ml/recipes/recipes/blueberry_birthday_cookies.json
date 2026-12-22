@@ -1,0 +1,85 @@
+{
+  "id": "blueberry_birthday_cookies",
+  "status": "draft",
+  "title": "Blueberry birthday cookies",
+  "summary": "Soft-baked banana and oat cookies dotted with blueberries for a birthday treat.",
+  "kind": "treat",
+  "ingredients": [
+    {
+      "ingredient": "oats_dry",
+      "grams": 150,
+      "note": "blended into oat flour"
+    },
+    {
+      "ingredient": "banana",
+      "grams": 120,
+      "note": "1 ripe banana, mashed"
+    },
+    {
+      "ingredient": "blueberries",
+      "grams": 75,
+      "note": "fresh or frozen, unsweetened"
+    },
+    {
+      "ingredient": "egg_for_baking",
+      "grams": 50,
+      "note": "1 egg"
+    }
+  ],
+  "steps": [
+    "Heat the oven to 180 °C (350 °F) and line a baking tray.",
+    "Mash the banana, mix in the egg and oat flour, then fold in the blueberries.",
+    "Drop small teaspoons of dough onto the tray and flatten slightly.",
+    "Bake 15–18 minutes, until golden, and cool completely."
+  ],
+  "active_minutes": 15,
+  "passive_minutes": 18,
+  "yield": {
+    "count": 30,
+    "unit": "cookie"
+  },
+  "life_stages": [
+    "adult",
+    "senior"
+  ],
+  "tags": [
+    "baked",
+    "birthday"
+  ],
+  "storage": "Once fully cooled, keep in a sealed container in the fridge for up to a week, or freeze for up to a month.",
+  "sources": {
+    "akc_banana": {
+      "title": "AKC: Can Dogs Eat Bananas? Benefits, Risks, and Safe Serving Tips",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-bananas/"
+    },
+    "akc_blueberries": {
+      "title": "AKC: Can Dogs Eat Blueberries? Benefits, Risks, and Feeding Tips",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-blueberries/"
+    },
+    "akc_egg": {
+      "title": "AKC: Can Dogs Eat Eggs? Benefits, Risks, and How to Feed Them",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-eggs/"
+    }
+  },
+  "safety_notes": [
+    {
+      "text": "Bananas are high in sugar, so keep this an occasional treat.",
+      "src": [
+        "akc_banana"
+      ]
+    },
+    {
+      "text": "Blueberries are a bite-sized treat; use plain fresh or frozen berries.",
+      "src": [
+        "akc_blueberries"
+      ]
+    },
+    {
+      "text": "Serve eggs cooked and plain, with no seasoning.",
+      "src": [
+        "akc_egg"
+      ]
+    }
+  ],
+  "image_prompt": "Small round golden oat cookies studded with blueberries on a cooling rack, festive and bright."
+}

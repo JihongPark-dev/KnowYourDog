@@ -1,0 +1,218 @@
+{
+  "id": "toy_poodle",
+  "status": "verified",
+  "reviewed_by": "JihongPark-dev (provisional: owner sign-off, not checked line by line)",
+  "reviewed_on": "2026-12-20",
+  "sources": {
+    "fci": {
+      "title": "FCI breed standard No. 172: Caniche",
+      "url": "https://www.fci.be/Nomenclature/Standards/172g09-en.pdf"
+    },
+    "rkc": {
+      "title": "The Royal Kennel Club: Toy Poodle breed information",
+      "url": "https://www.royalkennelclub.com/search/breeds-a-to-z/breeds/utility/poodle-toy/"
+    },
+    "ckc": {
+      "title": "Canadian Kennel Club: Toy Poodle breed information",
+      "url": "https://www.ckc.ca/en/breed/toy-poodle/"
+    },
+    "akc": {
+      "title": "American Kennel Club: Toy Poodle breed information",
+      "url": "https://www.akc.org/dog-breeds/poodle-toy/"
+    }
+  },
+  "facts": {
+    "origin": {
+      "value": "France",
+      "src": [
+        "fci"
+      ]
+    },
+    "bred_for": {
+      "value": "Companion today; Poodles were originally water dogs used for duck hunting",
+      "src": [
+        "fci"
+      ]
+    },
+    "height_cm": {
+      "value": [24, 28],
+      "src": [
+        "fci"
+      ]
+    },
+    "coat": {
+      "value": "Profuse, fine, woolly and very frizzy curls (or cords); solid and multi-colour varieties",
+      "src": [
+        "fci"
+      ]
+    },
+    "temperament": {
+      "value": "Loyal, friendly and joyful; learns readily and is easy to train",
+      "src": [
+        "fci"
+      ]
+    },
+    "trainability": {
+      "value": "high",
+      "src": [
+        "fci"
+      ]
+    },
+    "energy": {
+      "value": "moderate",
+      "src": [
+        "rkc"
+      ]
+    },
+    "shedding": {
+      "value": "low",
+      "src": [
+        "rkc"
+      ]
+    },
+    "grooming": {
+      "value": "high",
+      "src": [
+        "rkc"
+      ]
+    },
+    "lifespan_years": {
+      "value": [10, 18],
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "barking": {
+      "value": "high",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    }
+  },
+  "health": [
+    {
+      "condition": "Progressive retinal atrophy (prcd-PRA)",
+      "note": "An inherited eye disease; a DNA test for breeding dogs is recommended. Ask the breeder for results.",
+      "src": [
+        "rkc"
+      ]
+    },
+    {
+      "condition": "Inherited eye conditions",
+      "note": "Eye screening of breeding dogs (BVA/KC/ISDS Eye Scheme) is recommended for this breed. Ask the breeder for results and your vet about eye checks.",
+      "src": [
+        "rkc"
+      ]
+    },
+    {
+      "condition": "Hip dysplasia",
+      "note": "Hip screening of breeding dogs (BVA/KC scheme) is recommended for this breed.",
+      "src": [
+        "rkc"
+      ]
+    }
+  ],
+  "fun_facts": [
+    {
+      "text": "The French name 'caniche' comes from 'cane', a female duck, a nod to the Poodle's past as a duck-hunting water dog.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "Poodles come in four official sizes; the Toy is the smallest, ideally about 25 cm tall at the shoulder.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "The classic show clip has a purpose: the hindquarters were shaved to help the dog swim, and the 'pom-poms' kept joints and tail tip warm.",
+      "src": [
+        "rkc"
+      ]
+    },
+    {
+      "text": "Tiny Poodles appear in old breed writings, but a true Toy wasn't developed until the Miniature had its own breed status.",
+      "src": [
+        "ckc"
+      ]
+    },
+    {
+      "text": "Using other toy breeds, breeders established the Toy so well that it gained separate status by the late 1940s and early 1950s.",
+      "src": [
+        "ckc"
+      ]
+    },
+    {
+      "text": "Apart from size, the Toy follows the same standard as the Standard and Miniature Poodles.",
+      "src": [
+        "ckc"
+      ]
+    },
+    {
+      "text": "Because it is so small, a Toy Poodle may not suit homes with small children or big, boisterous dogs.",
+      "src": [
+        "ckc"
+      ]
+    },
+    {
+      "text": "A short pet trim needs far less upkeep than a show-ring clip.",
+      "src": [
+        "ckc"
+      ]
+    }
+  ],
+  "_review_notes": "Drafted from the FCI standard and Royal Kennel Club page. Height from the FCI Toy variety only (24-28 cm; -1 cm tolerance ignored). FCI (standard No. 172) gives France as country of origin, but the RKC page says the Poodle originates in Germany; origin kept as France (FCI), reviewer to decide. FCI gives no weight for any variety. Lifespan omitted: RKC only states 'over 12 years' (not a range); add from a vet source (e.g. VetCompass) if available. 2026-12-21 CKC: CKC gives water-retrieving origins in France, Germany and Russia (adds to the FCI France vs RKC Germany conflict). CKC size: at or under 10 in (25.4 cm), vs FCI 24-28 cm.",
+  "_extracted": {
+    "fci": {
+      "brief historical summary": "Etymologically, the French word “ caniche ” (Poodle) comes from “ cane ”, the French word for a female duck. In other countries, the name of the breed is associated with splashing around in water. Originally, this dog was used for wildfowling. It descends from the Barbet of which it has conserved many characteristics. In 1743, it was called the “ caniche ”: the female of the barbet in French. Thereafter the Barbet and the Caniche (Poodle) were gradually separated. Breeders worked hard to obtain original subjects. The Poodle became very popular as a companion dog because of its friendly, joyful and loyal character and also because of its four sizes and different colours which everyone can choose according to preference.",
+      "temperament": "A dog renowned for its loyalty, capable of learning and being trained thus making it a particularly pleasant companion dog.",
+      "general appearance": "Dog of medium proportions, with a characteristic frizzy coat which is either curly or corded. The appearance is that of an intelligent dog, constantly alert and active, harmoniously built, giving an impression of elegance and pride.",
+      "coat": "Hair: Curly Coat: Profuse of fine, woolly texture, very frizzy, elastic and resistant to pressure of the hand. It should be thick, well furnished, of equal length and form even curls. Corded Coat: Profuse of fine, woolly texture and dense, forming characteristic cords which should measure at least 20 cm. Colour: Solid colour s: Black, white, brown. Brown should be deep, rather dark, uniform and warm. Any white marking in black and brown coats is highly undesirable. Grey, fawn Beige and its paler derivatives are not admitted. Grey must be uniform, deep, neither blackish nor whitish , but depending on age may present some shades of grey . Fawn must be uniform. Can go from pale fawn to red fawn or even be orange fawn (apricot). Eyelids, nose, lips, gums, palate, natural orifices, scrotum and pads are well pigmented. For light fawn subjects, all pigmentation should be as dark as possible. Any white marking in grey and fawn coats is highly undesirable. Other colours: Parti-coloured dogs, two colours Predominance of white colour, with the other being distributed irregularly: Black and white. Blue/grey and white. Fawn and white. Brown and white. (Some patches can appear on the white parts on the legs or the body, but they are not sought after) Predominance of a clear colour with white parts on the legs, forechest and sometimes a mask on the muzzle and/or tip of the tail (dogs with mantle, tuxedo) Brown coloured back Black coloured back Dogs with fawn coat colour: (predominance of on",
+      "size and weight": "The sexual dimorphism must be clearly visible in all varieties. Standard Poodles: Over 45 cm up to 60 cm with a tolerance of +2 cm. The Standard Poodle must be the enlarged and developed replica of the Medium Poodle of which it retains the same characteristics. Medium Poodles: Over 35 cm up to 45 cm. Miniature Poodles: Over 28 cm up to 35 cm. The Miniature Poodle must display the appearance of a reduced Medium Poodle, retaining as much as possible the same proportions and without presenting any sign of dwarfism. Toy Poodles: Over 24 cm (with a tolerance of -1cm) up to 28 cm (sought after ideal: 25 cm). The Toy Poodle maintains, in its ensemble, the aspect of a Miniature Poodle and the same general proportions complying with all the points of the standard. Any sign of dwarfism is excluded; only the external occipital protuberance may be less pronounced."
+    },
+    "rkc": {
+      "Size": "Small",
+      "Exercise": "Up to 1 hour per day",
+      "Grooming": "Every day",
+      "Coat length": "Medium",
+      "Sheds": "No",
+      "Lifespan": "Over 12 years",
+      "Town or country": "Either"
+    },
+    "rkc_text": [
+      "The Poodle originates in Germany, where it was bred as a water retriever, used by duck hunters. The ancestors of the breed were various water dogs of Europe. The trim, which is sometimes viewed as a fashionable fancy trim for show dogs, is in fact traditional and very practical: the hindquarters being clipped to aid the dog’s propulsion in swimming and the protective bands of hair (now fancifully called pom-poms) left on the joints and tip of the tail for protection from cold.",
+      "The Kennel Club recognises three varieties, differentiated by size. All share the same standard. The Miniature and the Toy varieties are a result of scaling down and capturing the same features in a smaller mould. Earlier Standards recommended that the traditional lion trim was used in the show ring. More recently it has been acceptable to show Poodles in other types of trim.",
+      "Category 3: Breeds with >10% to 30% registered NBS colours or between 500 and 1000 NBS registrations per annum",
+      "Non-breed-standard colour means that the colour is not accepted within the breed standard and whilst some dogs within the breed may be this colour, it is advised to only select a dog that fits within the breed standards for all points.",
+      "Colour is only one consideration when picking a breed or individual dog. Health and temperament should always be a priority over colour.",
+      "You can also view the inbreeding coefficient calculation for a puppy's parents, or for a dog you're thinking of breeding from.",
+      "You can read more about the breeding for health framework here, and watch this space as we update and progress this framework to apply to your breed",
+      "Currently no points of concern specific to this breed have been identified for special attention by judges, other than those covered routinely by The Kennel Club's breed standard.",
+      "There are not currently any additional breed specific restrictions in place for this breed.",
+      "Looking for a Poodle (Toy)? Explore our list of puppies and rescue dogs for sale near you.",
+      "Use our Find a Club service to locate a breed club who can offer support and advice for the breed you're interested in.",
+      "The Royal Kennel Club's Find a Puppy service connects you with breeders who have puppies available. Search our register, and let's help you find your new best friend.",
+      "At Royal Kennel Club Pet Insurance, we want you to focus on getting the best possible treatment for your dog without worrying about the cost."
+    ],
+    "ckc_text": {
+      "Summary": "The smallest member of the Poodle varieties, the Toy Poodle is a lively companion. They are equally capable of being calm companions as they are competing in performance sports.",
+      "Origin": "The Toy Poodle is the smallest variety of the Poodle breed, with water-retrieving origins in France, Germany, and Russia tracing back to the 16th century. Though there are references to tiny Poodles in the breed literature, no attempt was made to develop a true Toy until after the Miniature had been given separate breed status. With the use of other Toy breeds, by the late 1940s and early 1950s, the breed had become so well established that it was granted separate breed status. The Toy Poodle standard is identical to both the Standard and Miniature Poodles except for size which calls for Toys to be at or under 10” tall.",
+      "Temperament": "The Toy Poodle is intelligent, eager to please, quick to learn and an affectionate, loyal pet. Toy Poodles can be hardy and often enjoy performance events.",
+      "Activity Level": "The Toy Poodle is an active dog that fits equally well in busy suburbs or quiet apartments. Their exercise needs can be met with brisk walks and mental enrichment.",
+      "Coat": "The Poodle has a non-shedding coat that is dense, harsh, and curly. The coat may be brushed or corded.",
+      "Colour": "The breed standard calls for a solid-coloured coat, however, genetics in the breed exist that may produce non-solid colours; the poodle is never merle.",
+      "Grooming": "Regular grooming of the coat is necessary. However, the extent of grooming requirements can be adjusted depending on the trim of choice. A short pet trim will require less maintenance than the intensive style seen in the show ring.",
+      "Training, Socialization & Breed Specific Traits": "Due to their small size, the Toy Poodle may not be suitable in a home with small children or larger, active dogs.",
+      "Health": "Generally, a healthy variety, the patellae, eyes and teeth are health concerns to note."
+    },
+    "akc_text": {
+      "Summary": "Despite his diminutive size, the Toy Poodle stands proudly among dogdom’s true aristocrats. Beneath the curly, low-allergen coat is an elegant athlete and companion for all reasons and seasons.",
+      "General Appearance": "That of a very active, intelligent and elegant-appearing dog, squarely built, well proportioned, moving soundly and carrying himself proudly. Properly clipped in the traditional fashion and carefully groomed, the Poodle has about him an air of distinction and dignity peculiar to himself.",
+      "Coat": "Curly: of naturally harsh texture, dense throughout. (2) Corded: hanging in tight even cords of varying length; longer on mane or body coat, head, and ears; shorter on puffs, bracelets, and pompons. (b) Clip - A Poodle under 12 months may be shown in the \"Puppy\" clip."
+    }
+  },
+  "_provisional": true
+}

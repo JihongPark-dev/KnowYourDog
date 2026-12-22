@@ -1,0 +1,73 @@
+{
+  "id": "senior_cod_zucchini_flakes",
+  "status": "draft",
+  "title": "Steamed cod & zucchini flakes",
+  "summary": "Delicate steamed white fish with very soft zucchini, flaked into small, easy pieces.",
+  "kind": "topper",
+  "ingredients": [
+    {
+      "ingredient": "cod",
+      "grams": 150,
+      "note": "boneless, skinless fillet"
+    },
+    {
+      "ingredient": "zucchini",
+      "grams": 120,
+      "note": "washed, sliced thin"
+    },
+    {
+      "ingredient": "water",
+      "grams": 400,
+      "note": "for steaming"
+    }
+  ],
+  "steps": [
+    "Bring the water to a simmer under a steamer basket.",
+    "Steam the zucchini and cod together for 8–10 minutes, until the fish is opaque and flakes easily.",
+    "Flake the fish, checking carefully for bones, and mash the zucchini into it.",
+    "Cool before serving."
+  ],
+  "active_minutes": 10,
+  "passive_minutes": 15,
+  "yield": {
+    "count": 12,
+    "unit": "tablespoon"
+  },
+  "life_stages": [
+    "puppy",
+    "adult",
+    "senior"
+  ],
+  "tags": [
+    "stovetop",
+    "soft",
+    "high_protein",
+    "low_calorie"
+  ],
+  "storage": "Refrigerate in a sealed container and use within 3 days, or freeze for up to a month.",
+  "sources": {
+    "akc_fish": {
+      "title": "AKC: Can Dogs Eat Fish?",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-fish/"
+    },
+    "akc_zucchini": {
+      "title": "AKC: Can Dogs Eat Zucchini?",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-zucchini/"
+    }
+  },
+  "safety_notes": [
+    {
+      "text": "Cook the fish fully with no oil or seasoning and remove every bone.",
+      "src": [
+        "akc_fish"
+      ]
+    },
+    {
+      "text": "Use plain zucchini chopped small; skip zucchini bread and seasoned dishes.",
+      "src": [
+        "akc_zucchini"
+      ]
+    }
+  ],
+  "image_prompt": "Flakes of white steamed fish mixed with soft pale green zucchini on a small plate, light and airy setting."
+}

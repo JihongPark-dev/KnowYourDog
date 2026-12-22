@@ -1,0 +1,96 @@
+{
+  "id": "turkey_pear_stuffing_bake",
+  "status": "draft",
+  "title": "Turkey & pear holiday stuffing bake",
+  "summary": "An onion-free holiday 'stuffing' of oats, celery, pear and turkey baked with egg, to share occasionally in place of part of a meal.",
+  "kind": "special_meal",
+  "ingredients": [
+    {
+      "ingredient": "turkey_breast",
+      "grams": 150,
+      "note": "cooked, skinless, boneless, diced"
+    },
+    {
+      "ingredient": "oats_dry",
+      "grams": 80,
+      "note": "plain rolled oats"
+    },
+    {
+      "ingredient": "celery",
+      "grams": 50,
+      "note": "chopped small"
+    },
+    {
+      "ingredient": "pear",
+      "grams": 60,
+      "note": "no core or seeds, diced small"
+    },
+    {
+      "ingredient": "egg_for_baking",
+      "grams": 50,
+      "note": "1 egg, beaten"
+    },
+    {
+      "ingredient": "water",
+      "grams": 80
+    }
+  ],
+  "steps": [
+    "Mix the oats, chopped celery, diced pear and diced turkey in a bowl.",
+    "Stir in the beaten egg and water until everything is moist.",
+    "Press into a small lined baking dish and bake at 180 °C (350 °F) for 25–30 minutes until firm and the egg is cooked through.",
+    "Cool and cut into small squares.",
+    "Serve it now and then in place of part of a regular meal; it is not a complete diet."
+  ],
+  "active_minutes": 15,
+  "passive_minutes": 30,
+  "yield": {
+    "count": 6,
+    "unit": "portion"
+  },
+  "life_stages": [
+    "adult",
+    "senior"
+  ],
+  "tags": [
+    "baked",
+    "winter",
+    "make_ahead"
+  ],
+  "storage": "Refrigerate in a sealed container and use within 3 days, or freeze portions for up to a month.",
+  "sources": {
+    "akc_turkey": {
+      "title": "AKC: Can Dogs Eat Turkey? Benefits, Risks, and Safety Tips",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-turkey/"
+    },
+    "akc_eggs": {
+      "title": "AKC: Can Dogs Eat Eggs? Benefits, Risks, and How to Feed Them",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-eggs/"
+    },
+    "akc_pears": {
+      "title": "AKC: Can Dogs Eat Pears?",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-pears/"
+    }
+  },
+  "safety_notes": [
+    {
+      "text": "Take off the turkey skin and fat and check there are no bones.",
+      "src": [
+        "akc_turkey"
+      ]
+    },
+    {
+      "text": "The egg is baked all the way through; add no seasoning.",
+      "src": [
+        "akc_eggs"
+      ]
+    },
+    {
+      "text": "Remove the pear seeds and core and cut it into bite-size pieces.",
+      "src": [
+        "akc_pears"
+      ]
+    }
+  ],
+  "image_prompt": "Golden squares of oat stuffing bake studded with diced turkey, celery and pear, on a festive plate with a sprig of greenery."
+}

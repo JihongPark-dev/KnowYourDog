@@ -1,0 +1,66 @@
+{
+  "id": "pumpkin_zucchini_lick_mat_spread",
+  "status": "draft",
+  "title": "Pumpkin & zucchini lick-mat spread",
+  "summary": "Smooth pumpkin blended with soft cooked zucchini, spread thin on a lick mat or swirled over food.",
+  "kind": "topper",
+  "ingredients": [
+    {
+      "ingredient": "pumpkin_puree",
+      "grams": 150,
+      "note": "plain, not pie filling"
+    },
+    {
+      "ingredient": "zucchini",
+      "grams": 100,
+      "note": "washed, sliced"
+    }
+  ],
+  "steps": [
+    "Steam the zucchini slices for about 5 minutes until very soft, then cool.",
+    "Blend or mash the zucchini with the pumpkin until smooth.",
+    "Spread a thin layer on a lick mat, or swirl a spoonful over your dog's food.",
+    "For a longer-lasting lick mat, freeze the spread mat for 1–2 hours first."
+  ],
+  "active_minutes": 8,
+  "passive_minutes": 5,
+  "yield": {
+    "count": 16,
+    "unit": "tablespoon"
+  },
+  "life_stages": [
+    "adult",
+    "senior"
+  ],
+  "tags": [
+    "low_calorie",
+    "soft",
+    "make_ahead"
+  ],
+  "storage": "Refrigerate in a sealed container and use within 3 days; a spread lick mat can be frozen and used within 1 month.",
+  "sources": {
+    "akc_pumpkin": {
+      "title": "AKC: Can Pumpkin Help Dogs With Diarrhea? Benefits, Dosage, & Tips",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-pumpkin-help-with-dog-diarrhea/"
+    },
+    "akc_zucchini": {
+      "title": "AKC: Can Dogs Eat Zucchini?",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-zucchini/"
+    }
+  },
+  "safety_notes": [
+    {
+      "text": "Use plain pumpkin only, never pumpkin pie filling.",
+      "src": [
+        "akc_pumpkin"
+      ]
+    },
+    {
+      "text": "Serve zucchini plain and chopped small, never in seasoned dishes or zucchini bread.",
+      "src": [
+        "akc_zucchini"
+      ]
+    }
+  ],
+  "image_prompt": "A rubber lick mat thinly coated with a smooth orange pumpkin and pale green zucchini spread."
+}

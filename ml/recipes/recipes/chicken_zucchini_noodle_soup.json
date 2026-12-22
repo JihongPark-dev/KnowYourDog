@@ -1,0 +1,93 @@
+{
+  "id": "chicken_zucchini_noodle_soup",
+  "status": "draft",
+  "title": "Chicken & zucchini noodle soup",
+  "summary": "A noodle-free chicken soup with zucchini ribbons, carrot and celery, a cozy bowl to serve occasionally in place of part of a meal.",
+  "kind": "special_meal",
+  "ingredients": [
+    {
+      "ingredient": "chicken_breast",
+      "grams": 150,
+      "note": "cooked, boneless, skinless, shredded"
+    },
+    {
+      "ingredient": "zucchini",
+      "grams": 150,
+      "note": "cut into thin ribbons"
+    },
+    {
+      "ingredient": "carrot",
+      "grams": 60,
+      "note": "peeled, sliced thin"
+    },
+    {
+      "ingredient": "celery",
+      "grams": 40,
+      "note": "chopped small"
+    },
+    {
+      "ingredient": "water",
+      "grams": 600
+    }
+  ],
+  "steps": [
+    "Use chicken breast simmered in plain water until no pink remains, then shred it finely.",
+    "Simmer the carrot and celery in the water for 8 minutes until soft.",
+    "Add the zucchini ribbons and shredded chicken and simmer 2 more minutes.",
+    "Cut ribbons short for small dogs and cool before serving.",
+    "Serve it now and then in place of part of a regular meal; it is not a complete diet."
+  ],
+  "active_minutes": 15,
+  "passive_minutes": 15,
+  "yield": {
+    "count": 5,
+    "unit": "portion"
+  },
+  "life_stages": [
+    "puppy",
+    "adult",
+    "senior"
+  ],
+  "tags": [
+    "stovetop",
+    "soft",
+    "winter",
+    "low_calorie"
+  ],
+  "storage": "Refrigerate in a sealed container and use within 3 days, or freeze portions for up to a month.",
+  "sources": {
+    "akc_chicken": {
+      "title": "AKC: Can Dogs Eat Chicken?",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-chicken/"
+    },
+    "akc_celery": {
+      "title": "AKC: Can Dogs Eat Celery? Benefits, Risks, and Serving Tips",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-celery/"
+    },
+    "akc_zucchini": {
+      "title": "AKC: Can Dogs Eat Zucchini?",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-zucchini/"
+    }
+  },
+  "safety_notes": [
+    {
+      "text": "Use plain cooked chicken with no bones and no seasoning.",
+      "src": [
+        "akc_chicken"
+      ]
+    },
+    {
+      "text": "Wash the celery and cut it into bite-size pieces to prevent choking.",
+      "src": [
+        "akc_celery"
+      ]
+    },
+    {
+      "text": "Serve zucchini plain and chopped small, never from seasoned dishes.",
+      "src": [
+        "akc_zucchini"
+      ]
+    }
+  ],
+  "image_prompt": "A bowl of clear soup with shredded chicken, thin green zucchini ribbons, orange carrot coins and small celery pieces."
+}

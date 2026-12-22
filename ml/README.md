@@ -30,9 +30,29 @@ cd ml
 .venv/bin/python -m kyd_ml.build_manifest
 KYD_CONTACT=<url-or-email> .venv/bin/python -m kyd_ml.fetch_wikimedia --target 200
 .venv/bin/python -m kyd_ml.build_manifest
-.venv/bin/python -m kyd_ml.train --clean            # needs a GPU to be practical
+.venv/bin/python -m kyd_ml.train --clean --resume --mixed-precision   # needs a GPU; continues after a disconnect
+.venv/bin/python -m kyd_ml.train --export-only     # eval + TFLite from the best checkpoint so far (PARTIAL if unfinished)
 .venv/bin/python -m unittest discover -s tests      # taxonomy tests
 ```
+
+## Colab without GitHub
+1. On your computer: `cd ml && .venv/bin/python -m kyd_ml.pack_colab` → `ml/dist/KnowYourDog-colab.zip`
+   (training code + `lib/breed/breeds.ts` + ImageNet labels; includes uncommitted changes).
+2. Upload it to Google Drive `My Drive/know-your-dog/` (replace the old zip whenever the code changes).
+3. Open `train_colab.ipynb` in Colab. **Run Step 1 (Setup) every time you connect**, then the step you need.
+   Setup uses the newest zip (Drive or 📁 Files panel), falling back to GitHub only if there is none.
+
+## Interrupted training (Colab GPU limit)
+Progress is saved to `export/` after every epoch: `last.weights.h5`, `best.weights.h5` (best validation accuracy)
+and `train_state.json` (classes, settings, epochs done). In Colab, `export/` is on Google Drive (`USE_DRIVE = True`).
+- **Continue:** run the same train command with `--resume`; it picks up at the next epoch with the saved classes and
+  settings (pass larger `--epochs-ft` to train longer).
+- **Ship what you have:** `--export-only` evaluates and exports the best checkpoint. It's a usable model; the
+  eval report marks it PARTIAL. Check top-1/top-3 before installing.
+- Without `--resume`, a run starts fresh and deletes the old checkpoints.
+- An epoch interrupted halfway is lost (only whole epochs are saved).
+- A `best.keras` from the old script (before resume support) is picked up by `--resume` / `--export-only`:
+  the head phase counts as done and fine-tuning continues from it. Pass the same `--clean --img` as that run.
 
 ## Adding a breed
 1. Add it to `_EXTRA` (or `_DESIGNER` for crosses) in `kyd_ml/taxonomy.py` with aliases and a Commons category.

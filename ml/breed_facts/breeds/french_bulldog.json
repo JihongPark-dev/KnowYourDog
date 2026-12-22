@@ -1,0 +1,223 @@
+{
+  "id": "french_bulldog",
+  "status": "verified",
+  "reviewed_by": "JihongPark-dev (provisional: owner sign-off, not checked line by line)",
+  "reviewed_on": "2026-12-20",
+  "sources": {
+    "fci": {
+      "title": "FCI breed standard No. 101: Bouledogue Français",
+      "url": "https://www.fci.be/Nomenclature/Standards/101g09-en.pdf"
+    },
+    "rkc": {
+      "title": "The Royal Kennel Club: French Bulldog breed information",
+      "url": "https://www.royalkennelclub.com/search/breeds-a-to-z/breeds/utility/french-bulldog/"
+    },
+    "ckc": {
+      "title": "Canadian Kennel Club: French Bulldog breed information",
+      "url": "https://www.ckc.ca/en/breed/french-bulldog/"
+    },
+    "akc": {
+      "title": "American Kennel Club: French Bulldog breed information",
+      "url": "https://www.akc.org/dog-breeds/french-bulldog/"
+    }
+  },
+  "facts": {
+    "weight_kg": {
+      "value": [8.0, 14.0],
+      "src": [
+        "fci"
+      ],
+      "auto": true
+    },
+    "height_cm": {
+      "value": [24.0, 35.0],
+      "src": [
+        "fci"
+      ],
+      "auto": true
+    },
+    "origin": {
+      "value": "France",
+      "src": [
+        "fci"
+      ],
+      "auto": true
+    },
+    "bred_for": {
+      "value": "Companion dog",
+      "src": [
+        "fci"
+      ]
+    },
+    "energy": {
+      "value": "moderate",
+      "src": [
+        "rkc"
+      ],
+      "auto": true
+    },
+    "grooming": {
+      "value": "low",
+      "src": [
+        "rkc"
+      ],
+      "auto": true
+    },
+    "temperament": {
+      "value": "Sociable, lively and playful; can be possessive",
+      "src": [
+        "fci"
+      ]
+    },
+    "coat": {
+      "value": "Short, smooth, glossy and soft with no undercoat; fawn or brindle, with or without white",
+      "src": [
+        "fci"
+      ]
+    },
+    "lifespan_years": {
+      "value": [10, 12],
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "barking": {
+      "value": "low",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "shedding": {
+      "value": "moderate",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "trainability": {
+      "value": "high",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    }
+  },
+  "health": [
+    {
+      "condition": "Recommended health screening",
+      "note": "Breeding dogs of this breed are recommended to have: Breathing testing (for brachycephalic obstructive airway syndrome (BOAS)) using the KC Respiratory Function Grading scheme; DNA test for hereditary cataracts (HC-HSF4-2); Elbow testing (for elbow dysplasia) using the BVA/KC Elbow Dysplasia Scheme; Eye testing using the BVA/KC/ISDS Eye Scheme; Hip testing (for hip dysplasia) using the BVA/KC Hip Dysplasia Scheme. Ask the breeder for results.",
+      "src": [
+        "rkc"
+      ],
+      "auto": true
+    }
+  ],
+  "fun_facts": [
+    {
+      "text": "Nottingham lace makers who moved to northern France took their little Toy Bulldogs along; over a few decades these became the French Bulldog.",
+      "src": [
+        "rkc"
+      ]
+    },
+    {
+      "text": "In 1880s Paris it was the dog of market porters, butchers and coachmen before winning over high society and artists.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "Its big 'bat ears' became a nickname for the breed, and it appears in paintings of Parisian life by Degas and Toulouse-Lautrec.",
+      "src": [
+        "rkc"
+      ]
+    },
+    {
+      "text": "Early Frenchies could have either rose ears or upright bat ears; the bat ear eventually became the standard.",
+      "src": [
+        "ckc"
+      ]
+    },
+    {
+      "text": "Frenchies rarely bark without reason, but like other short-nosed dogs they often snort or snore.",
+      "src": [
+        "ckc"
+      ]
+    },
+    {
+      "text": "It suits less active owners, though it still needs some exercise every day.",
+      "src": [
+        "ckc"
+      ]
+    },
+    {
+      "text": "Frenchies are prone to back injuries, so it's best not to let them jump down from high furniture.",
+      "src": [
+        "ckc"
+      ]
+    }
+  ],
+  "_review_links": [
+    "https://en.wikipedia.org/wiki/French_Bulldog"
+  ],
+  "_review_notes": "Lifespan removed (was Wikidata); RKC only states 'over 10 years'. RKC flags brachycephalic issues (breathing, skin folds, teeth, eyes) and refuses merle registration (hearing/sight risk) - consider health notes from a vet source.",
+  "_extracted": {
+    "fci": {
+      "brief historical summary": "Probably de scending, like all mastiffs, from the Epirus and the Roman Empire molossers, relative of the Bulldog of Great Britain, the Alaunts (tribe of the Middle Ages), the mastiffs and small-type mastiffs of France. The bulldog we know is the product of different crossings done by enthusiastic breeders in the popular quarters of Paris in the 1880s. During that period, the Bulldog was a dog belonging to Parisian market porters, butchers and coachmen, it soon won over high society and the artistic world by its particular appearance and character. It rapidly became popular. The first breed club was founded in 1880 in Paris. The first registration dates from 1885 and the first standard was established in 1898, the year in which the French Kennel Club recognized the French Bulldog breed. The first dog of this breed was shown at an exhibition as early as 1887. The standard, modified in 1931-1932 and 1948, was reformulated in 1986 by H.F. Reant with the collaboration of R. Triquet (F.C.I. publication 1987), then in 1994 by Violette Guillon (F.C.I. publication 1995) and in 2012 by the French Bulldog Club committee.",
+      "temperament": "Sociable, lively, playful, possessive, and keen companion dog.",
+      "general appearance": "The type is of a small-sized molossian. A powerful dog for its small size, short, stocky, compact in all its proportions, smooth-coated, with a snub nose, erect ears and a naturally short tail. Must have the appearance of an active, intelligent, very muscular dog, of compact build with a solid bone structure. No point is exaggerated compared to the others, which could spoil the dog’s general harmony, in appearance and in movement.",
+      "size and weight": "Height at the withers: Males: 27–35 cm. Females: 24–32 cm. A deviation of 1 cm above and below the standard is tolerated. Weight: Males: 9–14 kg. Females: 8–13 kg. 500 g more than the standard weight is allowed when the subject is typical."
+    },
+    "rkc": {
+      "Size": "Small",
+      "Exercise": "Up to 1 hour per day",
+      "Grooming": "Once a week",
+      "Coat length": "Short",
+      "Sheds": "Yes",
+      "Lifespan": "Over 10 years",
+      "Town or country": "Either"
+    },
+    "rkc_text": [
+      "The French Bulldog can claim part of its ancestry in Great Britain, going back to the 1850s when a dwarf Bulldog breed known as the Toy Bulldog was popular in some parts of the country.",
+      "Nottingham lace makers, threatened by redundancy in the Industrial Revolution, emigrated to Northern France, taking their dogs with them. They became popular in some localised areas. It is thought that some crosses were made to other short-faced breeds and after three decades a new breed known as the French Bulldog had evolved.",
+      "Unlike other Bulldog breeds, the French Bulldog has large ‘Bat Ears’ (a term used as a nickname for the breed) giving him a clownish appearance. Soon this was the fashionable breed, popular in artistic society in Paris and portrayed by Degas and Toulouse Lautrec in portraits of Parisian life.",
+      "The return of the breed to Britain in the last years of the 19th Century brought some antagonism from the traditionalists, but in 1902 the French Bulldog Club of England was formed. In 1906, The Kennel Club gave official recognition to the breed.",
+      "In recent years the breed has seen a meteoric rise in popularity. From 2009 to 2015 the registrations for the breed increased 10 fold and in 2015 the French Bulldog was ranked third most popular breed in the UK.",
+      "Category 4: Breeds with >30% registered NBS colours or more than 1000 NBS registrations per annum",
+      "Colour is only one consideration when picking a breed or individual dog. Health and temperament should always be a priority over colour.",
+      "This breed also has a breed club health scheme, with further information available here",
+      "This breed can be affected by conformational concerns, more information can be found here",
+      "You can also view the inbreeding coefficient calculation for a puppy's parents, or for a dog you're thinking of breeding from.",
+      "You can read more about the breeding for health framework here, and watch this space as we update and progress this framework to apply to your breed",
+      "For more information on the health of this breed, please visit the French Bulldog Club of England health pages.",
+      "Dogs with a flat, wide-shaped head, are said to be brachycephalic (brachy, meaning short and cephalic, meaning head). This particular skull shape will often give these dogs a characteristic flattened face and a short muzzle. Although the shape of these dogs’ heads can make them look very cute, dogs with a very flat face and short muzzle have a higher risk of developing certain health issues associated with their features. Some of these issues are outlined below, but for more information on the health and welfare of flat-faced dogs, visit our brachycephalic hub.",
+      "The soft tissue in the nose and throat of some brachycephalic dogs may be excessive for the airways, making it difficult for them to breathe normally (causing heavy panting or noisy breathing). Some dogs may also have narrow nostrils making it even more difficult to breathe.",
+      "Some brachycephalic dogs may have an excess of skin, which creates folds, especially around the front of the face. These folds can make a warm, moist environment which is perfect for bacteria and yeast to grow, possibly leading to infection and severe itching.More information can be found in our article on skin problems in flat-faced dogs.",
+      "Dogs with a shortened skull will often have a shortened jaw, but the number and size of teeth will stay the same. This can mean that the teeth become overcrowded and can cause dental and gum problems.More information can be found on our advice page on how to take care of your dog's teeth.",
+      "Some brachycephalic dogs may have shallow eye sockets, causing their eyes to become more prominent and at a higher risk of trauma, ulcers and increasing the chance of them becoming dry and painful (due to not being able to blink properly).More information can be found in our article on eye problems in flat-faced dogs.",
+      "The Kennel Club will not register merle puppies. This is because the merle gene in this breed carries an increased risk of impaired hearing and sight problems.",
+      "Looking for a French Bulldog? Explore our list of puppies and rescue dogs for sale near you.",
+      "Use our Find a Club service to locate a breed club who can offer support and advice for the breed you're interested in.",
+      "The Royal Kennel Club's Find a Puppy service connects you with breeders who have puppies available. Search our register, and let's help you find your new best friend.",
+      "At Royal Kennel Club Pet Insurance, we want you to focus on getting the best possible treatment for your dog without worrying about the cost."
+    ],
+    "ckc_text": {
+      "Summary": "Hallmark of this close relative of the Bulldog is the ‘bat’ ear, which gives an inquiring look to the quaint, short-nosed face of the Frenchie. Body should be \"Pear Shape\", wider in front narrower in the rare with rise over the loin.",
+      "Origin": "Standard-sized Bulldogs in England were used to develop miniature version. During the mid-19th century the diminutive Bulldog was a popular family pet in the English midlands where lacemaking was a local industry. When English lacemakers emigrated to France in search of better pay, they took the miniature Bulldogs with them and eventually crossed them with local breeds. The result was a breed known as the Bouldogue Français or French Bulldog. At first, two ears types were acceptable – the typical Bulldog rose ear and the upright ‘bat’ ear, which prevailed as the correct ear for the Frenchie.",
+      "Temperament": "The Frenchie is a comical, quiet and well-mannered dog. He is not given to unnecessary barking. However, as with other short-nosed breeds, snort or snore is not uncommon.",
+      "Activity Level": "The Frenchie makes an excellent housepet for the less active owner. His exercise needs are moderate and like any canine, sufficient daily exercise is imperative to overall health.",
+      "Coat": "The coat is moderately fine, brilliant, short and smooth.",
+      "Colour": "Brindle, Brindle & white, Brindle, black mask, Cream, Cream & white, Cream, black mask, Fawn, Fawn & white, Fawn & white, black mask, Fawn brindle, Fawn brindle & white, Fawn brindle & white, black mask, Fawn, black mask, White, White & brindle, White & brindle with black mask, White & cream, White & cream with black mask, White & fawn, White & fawn brindle, White & fawn, black mask, White with black mask",
+      "Grooming": "Grooming is quick and easy. Special attention to maintenance of folds and wrinkles.",
+      "Training, Socialization & Breed Specific Traits": "Frenchie’s bred without health & wellbeing as the primary considerations can be prone to Brachycephalic Airway Syndrome and would be very sensitive to heat. They are also prone to back injuries – avoid letting them jump from high surfaces. Sensitive Skin, eye problems & ear infections are also problems that are can be common in the breed. Keep wrinkles clean, dry. Wipe each fold with a damp cloth or alcohol-free baby wipes.",
+      "Health": "Intervertebral Disc Disease (IVDD), Brachycephalic Obstructive Airway Syndrome (BOAS) and heat intolerance. Recommended health test for Hips, Patella, Heart, Thyroid, Eye CERF, Cystinuria Type 3, Juvenile Cataracts."
+    },
+    "akc_text": {
+      "Summary": "The one-of-a-kind French Bulldog, with his large bat ears and even disposition, is one of the world’s most popular small-dog breeds, especially among city dwellers. The Frenchie is playful, alert, adaptable, and completely irresistible.",
+      "General Appearance": "The French Bulldog has the appearance of an active, intelligent, muscular dog of heavy bone, smooth coat, compactly built, and of medium or small structure. Expression alert, curious, and interested. Any alteration other than removal of dewclaws is considered mutilation and is a disqualification. Proportion and Symmetry - All points are well distributed and bear good relation one to the other; no feature being in such prominence from either excess or lack of quality that the animal appears poorly proportioned.",
+      "Coat": "Coat is moderately fine, brilliant, short and smooth. Skin is soft and loose, especially at the head and shoulders, forming wrinkles."
+    }
+  },
+  "_provisional": true
+}

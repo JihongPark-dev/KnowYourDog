@@ -1,0 +1,70 @@
+{
+  "id": "chicken_oat_porridge_topper",
+  "status": "draft",
+  "title": "Chicken & oat porridge topper",
+  "summary": "Soft oats cooked in water with finely shredded chicken, a warm spoonful for the top of a meal.",
+  "kind": "topper",
+  "ingredients": [
+    {
+      "ingredient": "chicken_breast",
+      "grams": 100,
+      "note": "cooked, boneless, skinless"
+    },
+    {
+      "ingredient": "oats",
+      "grams": 200,
+      "note": "rolled oats cooked in water"
+    },
+    {
+      "ingredient": "water",
+      "grams": 300
+    }
+  ],
+  "steps": [
+    "Simmer the chicken in plain water until cooked through (74 °C / 165 °F inside), then shred finely.",
+    "Cook the rolled oats in water, with nothing added, until soft and creamy.",
+    "Stir the chicken into the oats and let it cool to lukewarm or cold before serving."
+  ],
+  "active_minutes": 12,
+  "passive_minutes": 20,
+  "yield": {
+    "count": 20,
+    "unit": "tablespoon"
+  },
+  "life_stages": [
+    "puppy",
+    "adult",
+    "senior"
+  ],
+  "tags": [
+    "stovetop",
+    "soft",
+    "winter"
+  ],
+  "storage": "Refrigerate in a sealed container and use within 3 days, or freeze in portions for up to 1 month.",
+  "sources": {
+    "akc_chicken": {
+      "title": "AKC: Can Dogs Eat Chicken?",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-chicken/"
+    },
+    "akc_oatmeal": {
+      "title": "AKC: Can Dogs Eat Oatmeal? Is Oatmeal Good for Dogs?",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-oatmeal/"
+    }
+  },
+  "safety_notes": [
+    {
+      "text": "Use boneless, unseasoned cooked chicken.",
+      "src": [
+        "akc_chicken"
+      ]
+    },
+    {
+      "text": "Cook the oats in plain water with no sugar.",
+      "src": [
+        "akc_oatmeal"
+      ]
+    }
+  ],
+  "image_prompt": "Creamy oat porridge with fine shreds of white chicken stirred through, in a small warm bowl."
+}

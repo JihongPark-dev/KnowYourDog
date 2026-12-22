@@ -1,0 +1,209 @@
+{
+  "id": "australian_cattle_dog",
+  "status": "verified",
+  "reviewed_by": "JihongPark-dev (provisional: owner sign-off, not checked line by line)",
+  "reviewed_on": "2026-12-20",
+  "sources": {
+    "fci": {
+      "title": "FCI breed standard No. 287: Australian Cattle Dog",
+      "url": "https://www.fci.be/Nomenclature/Standards/287g01-en.pdf"
+    },
+    "rkc": {
+      "title": "The Royal Kennel Club: Australian Cattle Dog breed information",
+      "url": "https://www.royalkennelclub.com/search/breeds-a-to-z/breeds/pastoral/australian-cattle-dog/"
+    },
+    "ckc": {
+      "title": "Canadian Kennel Club: Australian Cattle Dog breed information",
+      "url": "https://www.ckc.ca/en/breed/australian-cattle-dog/"
+    },
+    "akc": {
+      "title": "American Kennel Club: Australian Cattle Dog breed information",
+      "url": "https://www.akc.org/dog-breeds/australian-cattle-dog/"
+    }
+  },
+  "facts": {
+    "height_cm": {
+      "value": [43.0, 51.0],
+      "src": [
+        "fci"
+      ],
+      "auto": true
+    },
+    "origin": {
+      "value": "Australia",
+      "src": [
+        "fci"
+      ],
+      "auto": true
+    },
+    "bred_for": {
+      "value": "Cattle dog, bred to muster and move cattle",
+      "src": [
+        "fci"
+      ]
+    },
+    "energy": {
+      "value": "high",
+      "src": [
+        "rkc"
+      ],
+      "auto": true
+    },
+    "grooming": {
+      "value": "low",
+      "src": [
+        "rkc"
+      ],
+      "auto": true
+    },
+    "temperament": {
+      "value": "Loyal, protective, alert and very intelligent; wary of strangers",
+      "src": [
+        "fci"
+      ]
+    },
+    "coat": {
+      "value": "Smooth, rain-resistant double coat with a short dense undercoat; blue or red speckled",
+      "src": [
+        "fci"
+      ]
+    },
+    "lifespan_years": {
+      "value": [12, 16],
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "barking": {
+      "value": "low",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "shedding": {
+      "value": "moderate",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "trainability": {
+      "value": "high",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    }
+  },
+  "health": [
+    {
+      "condition": "Recommended health screening",
+      "note": "Breeding dogs of this breed are recommended to have: DNA test for progressive retinal atrophy (prcd-PRA); Elbow testing (for elbow dysplasia) using the BVA/KC Elbow Dysplasia Scheme; Eye testing using the BVA/KC/ISDS Eye Scheme; Hearing testing (for deafness) using the KC BAER Scheme (including litter screening).; Hip testing (for hip dysplasia) using the BVA/KC Hip Dysplasia Scheme. Ask the breeder for results.",
+      "src": [
+        "rkc"
+      ],
+      "auto": true
+    }
+  ],
+  "fun_facts": [
+    {
+      "text": "It's generally thought to come from crossing blue merle Collies with the Australian Dingo, later adding some Dalmatian and Kelpie.",
+      "src": [
+        "fci",
+        "ckc"
+      ]
+    },
+    {
+      "text": "It was once called the Blue, Red or Queensland Heeler because it crouches low and nips at cattle's heels to keep them moving.",
+      "src": [
+        "rkc"
+      ]
+    },
+    {
+      "text": "Breeders also tried a Bull Terrier cross, but those dogs didn't work out for handling cattle.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "Stockmen wanted a tough, quiet herder that could manage wild range cattle across huge open spaces.",
+      "src": [
+        "ckc"
+      ]
+    },
+    {
+      "text": "Dalmatian blood was added so the dogs would be comfortable working alongside horses.",
+      "src": [
+        "ckc"
+      ]
+    },
+    {
+      "text": "Breeders had settled the breed's type by 1903.",
+      "src": [
+        "ckc"
+      ]
+    },
+    {
+      "text": "A born worker, it likes to stay busy and should get outdoor exercise every day.",
+      "src": [
+        "ckc"
+      ]
+    }
+  ],
+  "_review_links": [
+    "https://en.wikipedia.org/wiki/Australian_Cattle_Dog"
+  ],
+  "_review_notes": "Drafted from the FCI standard and Royal Kennel Club page. Weight omitted: FCI gives no weight. Lifespan omitted: RKC only states 'Over 10 years' (not a range); add from a vet source (e.g. VetCompass).",
+  "_extracted": {
+    "fci": {
+      "brief historical summary": "The Australian Cattle Dog was developed to assist with establishing the cattle industry in early Australian conditions. The principal requirement was a strong, biting dog, possessing great stamina and capable of mustering and moving wild cattle. Early imported breeds of working dogs did not possess these requirements. The first settlers had a limited availability of labour, this created problems in the control of their herds of cattle and flocks of sheep. Most properties were unfenced and the scrub country had not been cleared. To facilitate the efficient handling of sheep and cattle, they set about creating breeds of dogs to do this work for them. A great deal of research has been undertaken to ascertain the origin of the Australian Cattle Dog, but as early breeders kept very little recorded information, there is a marked divergence of opinion as to the breeds used to develop the purebred dog we see today. It is generally recognised though, that it resulted from the crossing of blue merle, smooth haired Collies with the Dingo, with a later injection of Dalmatian and black and tan Kelpie blood. Other cross breeding was tried, such as a Bull Terrier cross, but all these other crosses proved to be unsuccessful for the working of cattle. St-FCI n°287- 05.12.2012",
+      "temperament": "The Cattle Dog's loyalty and protective instincts make it a self-appointed guardian to the Stockman, his herd and his property. Whilst naturally suspicious of strangers, must be amenable to handling, particularly in the Show ring. Any feature of temperament or structure foreign to a working dog must be regarded as a serious fault. As the name applies the dog’s prime function, and one in which he has no peer, is the control and movement of cattle in both wide open and confined areas. Always alert, extremely intelligent, watchful, courageous and trustworthy, with an implicit devotion to duty making it an ideal working dog.",
+      "general appearance": "The general appearance is that of a strong, compact, symmetrically built working dog, with the ability and willingness to carry out his allotted task however arduous. Its combination of substance, power, balance and hard muscular condition must convey the impression of great agility, strength and endurance. Any tendency to grossness or weediness is a serious fault.",
+      "size and weight": "Height at the withers: Males: 46 to 51 cms. Females: 43 to 48 cms."
+    },
+    "rkc": {
+      "Size": "Medium",
+      "Exercise": "More than 2 hours per day",
+      "Grooming": "Once a week",
+      "Coat length": "Short",
+      "Sheds": "Yes",
+      "Lifespan": "Over 10 years",
+      "Town or country": "Country"
+    },
+    "rkc_text": [
+      "Strength and speed are combined in this breed which has, like many of the Pastoral breeds, an instinct for work. Tireless, with great endurance they were sometimes known as the Blue or Red Heeler or the Queensland Heeler, as they crouch low in their work, nipping at the heels of cattle to drive them on. They are distrustful of strangers and very protective of their owner and territory and for this reason are often used as guard dogs on the station. Descended from Hall's Heelers the exact ancestry of the Australian Cattle Dog is unknown. Hall's Heelers were the result of crossing the Australian Dingo with early colonial dogs, probably drovers' dogs of various collie types. The coat colours of blue, blue speckle, blue mottle or red speckle are a distinctive feature of the breed.",
+      "The Pastoral Group consists of herding dogs that are associated with working cattle, sheep, reindeer and other cloven footed animals.",
+      "Usually this type of dog has a weatherproof double coat to protect it from the elements when working in severe conditions. Breeds such as the Collie family, Old English Sheepdogs and Samoyeds who have been herding reindeer for centuries are but a few included in this group.",
+      "Category 0: Breeds with no NBS colour registration options. Read more about Colour Watch.",
+      "Non-breed-standard colour means that the colour is not accepted within the breed standard and whilst some dogs within the breed may be this colour it is advised to only select a dog that fits within the breed standards for all points.",
+      "Colour is only one consideration when picking a breed or individual dog, health and temperament should always be a priority over colour.",
+      "You can also view the inbreeding coefficient calculation for a puppy's parents, or for a dog you're thinking of breeding from.",
+      "You can read more about the breeding for health framework here, and watch this space as we update and progress this framework to apply to your breed",
+      "Currently no points of concern specific to this breed have been identified for special attention by judges, other than those covered routinely by The Kennel Club's breed standard.",
+      "There are not currently any additional breed specific restrictions in place for this breed.",
+      "Looking for an Australian Cattle Dog? Explore our list of puppies and rescue dogs for sale near you.",
+      "Use our Find a Club service to locate a breed club who can offer support and advice for the breed you're interested in.",
+      "The Royal Kennel Club's Find a Puppy service connects you with breeders who have puppies available. Search our register, and let's help you find your new best friend.",
+      "At Royal Kennel Club Pet Insurance, we want you to focus on getting the best possible treatment for your dog without worrying about the cost."
+    ],
+    "ckc_text": {
+      "Summary": "This intelligent cattle dog was developed in Australia by stockmen who needed a steady, silent worker able to control livestock in wide-open spaces as well as in the stockyard.",
+      "Origin": "Australian stockmen needed a tough, silent herding dog to control wild range cattle. Breeders began with blue merle Smooth Collies and added a variety of breeds starting with the native Dingo, then the Australian-developed Kelpie and finally the Dalmatian, to instil the ability to work with horses. Type was stabilized by 1903. The breed underwent a series of names including Queensland Heeler, Blue Heeler, Australian Heeler and finally Australian Cattle Dog.",
+      "Temperament": "With unequalled loyalty and intelligence, Australian Cattle Dogs are outstanding companion and performance partners. Alert, watchful, brave and protective, the breed makes an excellent watchdog.",
+      "Activity Level": "A true working dog, the Australian Cattle Dog likes to keep busy and should have daily outdoor exercise.",
+      "Coat": "The outer coat is short, straight and medium coarse in texture. The undercoat is soft and close-fitting.",
+      "Colour": "Blue, Blue & black, Blue & tan, Blue black & tan, Blue speckled, Red, Red speckled",
+      "Grooming": "Regular brushing will keep the coat neat and healthy but there’s no special grooming needed.",
+      "Training, Socialization & Breed Specific Traits": "Early and continuous socialization is required. Physical and mental stimulation help ensure stable development and behaviour.",
+      "Health": "Dedicated ethical breeders can prevent producing puppies with serious inheritable eye conditions by ensuring breeding stock are fully health tested."
+    },
+    "akc_text": {
+      "Summary": "The compact but muscular Australian Cattle Dog, also called Blue Heeler or Queensland Heeler, is related to Australia’s famous wild dog, the Dingo. These resilient herders are intelligent enough to routinely outsmart their owners.",
+      "General Appearance": "The general appearance is that of a strong compact, symmetrically built working dog, with the ability and willingness to carry out his allotted task however arduous. Its combination of substance, power, balance and hard muscular condition must convey the impression of great agility, strength and endurance. Any tendency to grossness or weediness is a serious fault.",
+      "Coat": "The coat is smooth, a double coat with a short dense undercoat. The outer-coat is close, each hair straight, hard, and lying flat, so that it is rain-resisting. Under the body, to behind the legs, the coat is longer and forms near the thigh a mild form of breeching. On the head (including the inside of the ears), to the front of the legs and feet, the hair is short. Along the neck it is longer and thicker. A coat either too long or too short is a fault. As an average, the hairs on the body should be from 2_ to 4 centimeters (approximately 1 to 1_ inches) in length."
+    }
+  },
+  "_provisional": true
+}

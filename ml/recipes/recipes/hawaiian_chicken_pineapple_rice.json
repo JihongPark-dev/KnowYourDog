@@ -1,0 +1,86 @@
+{
+  "id": "hawaiian_chicken_pineapple_rice",
+  "status": "draft",
+  "title": "Island-style chicken & pineapple rice",
+  "summary": "Rice with chicken, red pepper and a few fresh pineapple bits, a sunny bowl to serve occasionally in place of part of a meal.",
+  "kind": "special_meal",
+  "ingredients": [
+    {
+      "ingredient": "chicken_breast",
+      "grams": 150,
+      "note": "cooked, boneless, diced small"
+    },
+    {
+      "ingredient": "white_rice",
+      "grams": 180,
+      "note": "cooked"
+    },
+    {
+      "ingredient": "pineapple",
+      "grams": 50,
+      "note": "fresh, peeled, cored, diced small"
+    },
+    {
+      "ingredient": "bell_pepper",
+      "grams": 30,
+      "note": "red, no seeds or stem, diced small"
+    }
+  ],
+  "steps": [
+    "Steam the diced pepper for 3 minutes until soft.",
+    "Warm the rice in a dry nonstick pan with a splash of water and stir in the chicken and pepper.",
+    "Take off the heat, fold in the pineapple and cool before serving.",
+    "Serve it now and then in place of part of a regular meal; it is not a complete diet."
+  ],
+  "active_minutes": 15,
+  "passive_minutes": 0,
+  "yield": {
+    "count": 4,
+    "unit": "portion"
+  },
+  "life_stages": [
+    "adult",
+    "senior"
+  ],
+  "tags": [
+    "stovetop",
+    "summer",
+    "high_protein"
+  ],
+  "storage": "Refrigerate in a sealed container and use within 3 days.",
+  "sources": {
+    "akc_chicken": {
+      "title": "AKC: Can Dogs Eat Chicken?",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-chicken/"
+    },
+    "akc_bell_peppers": {
+      "title": "AKC: Can Dogs Eat Bell Peppers? Benefits, Risks, and Serving Tips",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-bell-peppers/"
+    },
+    "akc_pineapple": {
+      "title": "AKC: Can Dogs Eat Pineapple?",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-pineapple/"
+    }
+  },
+  "safety_notes": [
+    {
+      "text": "Use plain cooked chicken with no bones and no seasoning.",
+      "src": [
+        "akc_chicken"
+      ]
+    },
+    {
+      "text": "Remove the pepper's seeds and stem, keep the share small, and never use spicy peppers.",
+      "src": [
+        "akc_bell_peppers"
+      ]
+    },
+    {
+      "text": "Use a few peeled, bite-sized pieces of fresh pineapple, never canned in syrup.",
+      "src": [
+        "akc_pineapple"
+      ]
+    }
+  ],
+  "image_prompt": "A bowl of white rice with diced chicken, small yellow pineapple pieces and red pepper bits, tropical summer feel."
+}

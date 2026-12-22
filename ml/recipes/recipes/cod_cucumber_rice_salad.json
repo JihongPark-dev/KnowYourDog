@@ -1,0 +1,68 @@
+{
+  "id": "cod_cucumber_rice_salad",
+  "status": "draft",
+  "title": "Cod, rice & cucumber salad",
+  "summary": "Flaked plain cod mixed with rice and finely diced cucumber, as a light topper.",
+  "kind": "topper",
+  "ingredients": [
+    {
+      "ingredient": "cod",
+      "grams": 80,
+      "note": "cooked plain, boneless"
+    },
+    {
+      "ingredient": "white_rice",
+      "grams": 80,
+      "note": "cooked plain"
+    },
+    {
+      "ingredient": "cucumber",
+      "grams": 60
+    }
+  ],
+  "steps": [
+    "Flake leftover plain cooked cod and check carefully for bones.",
+    "Dice the cucumber very small.",
+    "Mix everything together and spoon a little onto your dog's food."
+  ],
+  "active_minutes": 10,
+  "passive_minutes": 0,
+  "yield": {
+    "count": 7,
+    "unit": "portion"
+  },
+  "life_stages": [
+    "adult",
+    "senior"
+  ],
+  "tags": [
+    "no_cook",
+    "high_protein"
+  ],
+  "storage": "Keep covered in the fridge and use within 3 days.",
+  "sources": {
+    "akc_fish": {
+      "title": "AKC: Can Dogs Eat Fish?",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-fish/"
+    },
+    "akc_rice": {
+      "title": "AKC: Can Dogs Eat Rice?",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-rice/"
+    }
+  },
+  "safety_notes": [
+    {
+      "text": "Fish must be fully cooked without oil or seasoning, with all bones removed.",
+      "src": [
+        "akc_fish"
+      ]
+    },
+    {
+      "text": "Plain cooked white rice is easy on the stomach.",
+      "src": [
+        "akc_rice"
+      ]
+    }
+  ],
+  "image_prompt": "A small bowl of white flaked fish, white rice and tiny green cucumber cubes."
+}

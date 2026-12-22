@@ -1,0 +1,68 @@
+{
+  "id": "sweet_potato_carrot_chews",
+  "status": "draft",
+  "title": "Sweet potato & carrot chews",
+  "summary": "Strips of sweet potato and carrot, cooked tender and then dried low into a mixed bag of chewy sticks.",
+  "kind": "treat",
+  "ingredients": [
+    {
+      "ingredient": "sweet_potato",
+      "grams": 300,
+      "note": "peeled, cut into sticks"
+    },
+    {
+      "ingredient": "carrot",
+      "grams": 150,
+      "note": "peeled, cut into sticks"
+    },
+    {
+      "ingredient": "water",
+      "grams": 1000
+    }
+  ],
+  "steps": [
+    "Cut the peeled sweet potato and carrots into sticks about 1 cm thick.",
+    "Boil the sticks for 6–8 minutes until just tender, then drain and pat dry.",
+    "Lay on a lined tray and dry at 110 °C (230 °F) for 2–2½ hours, turning once, until chewy.",
+    "Cool completely and cut long sticks into short pieces."
+  ],
+  "active_minutes": 15,
+  "passive_minutes": 150,
+  "yield": {
+    "count": 30,
+    "unit": "chew"
+  },
+  "life_stages": [
+    "adult"
+  ],
+  "tags": [
+    "chewy",
+    "make_ahead"
+  ],
+  "storage": "Once fully cooled, keep in an airtight container in the fridge for up to a week, or freeze for up to a month.",
+  "sources": {
+    "akc_carrot": {
+      "title": "AKC: Can Dogs Eat Carrots? Are Carrots Good for Dogs? Can Dogs Have Carrots?",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-carrots/"
+    },
+    "akc_sweet_potato": {
+      "title": "AKC: Can Dogs Eat Sweet Potatoes?",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-sweet-potatoes/"
+    }
+  },
+  "safety_notes": [
+    {
+      "text": "Serve sweet potato cooked, peeled and plain, never raw, and keep it a small treat.",
+      "src": [
+        "akc_sweet_potato"
+      ]
+    },
+    {
+      "text": "Carrots are a low-calorie snack for dogs.",
+      "src": [
+        "akc_carrot"
+      ]
+    }
+  ],
+  "image_prompt": "A mix of orange sweet potato and carrot chew sticks, dried and slightly wrinkled, in a glass jar."
+}

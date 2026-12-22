@@ -1,0 +1,88 @@
+{
+  "id": "cod_pea_biscuits",
+  "status": "draft",
+  "title": "Cod & pea biscuits",
+  "summary": "Mild fish biscuits made with flaked cooked cod and mashed green peas.",
+  "kind": "treat",
+  "ingredients": [
+    {
+      "ingredient": "cod",
+      "grams": 150,
+      "note": "cooked plain, every bone removed, flaked"
+    },
+    {
+      "ingredient": "peas",
+      "grams": 80,
+      "note": "cooked, mashed"
+    },
+    {
+      "ingredient": "oats_dry",
+      "grams": 160,
+      "note": "blended into oat flour"
+    },
+    {
+      "ingredient": "egg_for_baking",
+      "grams": 50,
+      "note": "1 egg"
+    }
+  ],
+  "steps": [
+    "Heat the oven to 180 °C (350 °F) and line a baking tray with baking paper.",
+    "Flake the cod finely and check again for bones.",
+    "Mix the cod, mashed peas, oat flour and egg into a firm dough.",
+    "Roll about 6 mm thick, cut into small fish shapes and bake 25 minutes until firm.",
+    "Cool completely before serving."
+  ],
+  "active_minutes": 20,
+  "passive_minutes": 25,
+  "yield": {
+    "count": 45,
+    "unit": "cookie"
+  },
+  "life_stages": [
+    "adult",
+    "senior"
+  ],
+  "tags": [
+    "baked",
+    "crunchy",
+    "high_protein",
+    "make_ahead"
+  ],
+  "storage": "Refrigerate in a sealed container and use within 3 days, or freeze for up to a month.",
+  "sources": {
+    "akc_eggs": {
+      "title": "AKC: Can Dogs Eat Eggs? Benefits, Risks, and How to Feed Them",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-eggs/"
+    },
+    "akc_fish": {
+      "title": "AKC: Can Dogs Eat Fish?",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-fish/"
+    },
+    "akc_peas": {
+      "title": "AKC: Can Dogs Eat Peas?",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-peas/"
+    }
+  },
+  "safety_notes": [
+    {
+      "text": "Cook the fish with no oil or seasoning and pick out every bone.",
+      "src": [
+        "akc_fish"
+      ]
+    },
+    {
+      "text": "Use fresh or frozen peas; canned peas carry too much salt.",
+      "src": [
+        "akc_peas"
+      ]
+    },
+    {
+      "text": "Bake until the egg is cooked all the way through; add no seasoning.",
+      "src": [
+        "akc_eggs"
+      ]
+    }
+  ],
+  "image_prompt": "Small pale fish-shaped biscuits speckled with green pea, laid out on baking paper."
+}

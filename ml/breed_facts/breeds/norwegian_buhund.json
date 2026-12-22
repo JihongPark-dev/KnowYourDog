@@ -1,0 +1,223 @@
+{
+  "id": "norwegian_buhund",
+  "status": "verified",
+  "reviewed_by": "JihongPark-dev (provisional: owner sign-off, not checked line by line)",
+  "reviewed_on": "2026-12-21",
+  "sources": {
+    "fci": {
+      "title": "FCI breed standard No. 237: Norsk Buhund",
+      "url": "https://www.fci.be/Nomenclature/Standards/237g05-en.pdf"
+    },
+    "rkc": {
+      "title": "The Royal Kennel Club: Norwegian Buhund breed information",
+      "url": "https://www.royalkennelclub.com/search/breeds-a-to-z/breeds/pastoral/norwegian-buhund/"
+    },
+    "ckc": {
+      "title": "Canadian Kennel Club: Norwegian Buhund breed information",
+      "url": "https://www.ckc.ca/en/breed/norwegian-buhund/"
+    },
+    "akc": {
+      "title": "American Kennel Club: Norwegian Buhund breed information",
+      "url": "https://www.akc.org/dog-breeds/norwegian-buhund/"
+    }
+  },
+  "facts": {
+    "origin": {
+      "value": "Norway",
+      "src": [
+        "fci"
+      ],
+      "auto": true
+    },
+    "bred_for": {
+      "value": "Farm dog, herder and farmyard guard",
+      "src": [
+        "fci",
+        "rkc"
+      ]
+    },
+    "height_cm": {
+      "value": [41.0, 47.0],
+      "src": [
+        "fci"
+      ],
+      "auto": true
+    },
+    "weight_kg": {
+      "value": [12.0, 18.0],
+      "src": [
+        "fci"
+      ],
+      "auto": true
+    },
+    "energy": {
+      "value": "moderate",
+      "src": [
+        "rkc"
+      ],
+      "auto": true
+    },
+    "grooming": {
+      "value": "moderate",
+      "src": [
+        "rkc"
+      ],
+      "auto": true
+    },
+    "temperament": {
+      "value": "Courageous, energetic and friendly",
+      "src": [
+        "fci"
+      ]
+    },
+    "coat": {
+      "value": "Thick, hard, smooth-lying outer coat over a soft, dense undercoat; wheaten or black",
+      "src": [
+        "fci"
+      ]
+    },
+    "lifespan_years": {
+      "value": [12, 15],
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "barking": {
+      "value": "high",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "shedding": {
+      "value": "moderate",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "trainability": {
+      "value": "moderate",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    }
+  },
+  "health": [
+    {
+      "condition": "Recommended health screening",
+      "note": "Breeding dogs of this breed are recommended to have: DNA test for hereditary cerebellar ataxia (HCA); Eye testing using the BVA/KC/ISDS Eye Scheme; Hip testing (for hip dysplasia) using the BVA/KC Hip Dysplasia Scheme. Ask the breeder for results.",
+      "src": [
+        "rkc"
+      ],
+      "auto": true
+    }
+  ],
+  "fun_facts": [
+    {
+      "text": "'Buhund' means farmstead dog; in Norwegian 'bu' means homestead.",
+      "src": [
+        "fci",
+        "rkc",
+        "ckc"
+      ]
+    },
+    {
+      "text": "Remains of small spitz-type dogs found in Viking graves suggest the breed type is over a thousand years old.",
+      "src": [
+        "fci",
+        "rkc"
+      ]
+    },
+    {
+      "text": "In the Norse sagas, King Olav Tryggvason gave a gold ring and his friendship for a clever herding Buhund named Vige.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "The Norwegian Kennel Club approved the first Buhund standard in 1926.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "The Buhund has been regarded as a breed of its own since the 1600s.",
+      "src": [
+        "ckc"
+      ]
+    },
+    {
+      "text": "It is said to clean itself like a cat, and its coat does not mat.",
+      "src": [
+        "ckc"
+      ]
+    },
+    {
+      "text": "Buhunds are vocal, but puppies can easily be taught not to become nuisance barkers.",
+      "src": [
+        "ckc"
+      ]
+    },
+    {
+      "text": "It is a smart, independent problem-solver that needs mental challenges as well as exercise.",
+      "src": [
+        "ckc"
+      ]
+    }
+  ],
+  "_review_notes": "Weight [12, 18] uses FCI 'approximately' ranges (males 14–18, females 12–16 kg). Lifespan omitted: RKC only says 'Over 12 years'.",
+  "_extracted": {
+    "fci": {
+      "brief historical summary": "The Norwegian Buhund can be traced far back in Norwegian history. The breed type has probably existed since before the Viking Age, and is thus more than a thousand years old. Remnants have been found in Viking burial mounds giving evidence of a little spitz type dog living with humans. The word buhund means farmstead dog and is mentioned in The Norse King Sagas by Snorri Sturlason. One of the stories there is about when Olav Tryggvason was in Ireland and met a farmer and his very clever Buhund Vige. Olav was so impressed by the dog's herding abilities and wanted him. The farmer gave the dog to Olav, and in exchange he received a gold ring and Olav's friendship. The Buhund is a versatile all-round breed, but for the farmer it has been mostly used as a guard and herding dog. The first standard was approved by the Norwegian Kennel Club in 1926.",
+      "temperament": "Courageous, energetic and friendly.",
+      "general appearance": "A typical Spitz, a little under middle size, squarely built with an alert and frank expression. Erect, pointed ears. Tail carried firmly curled over the back.",
+      "size and weight": "Height at the withers: Males: 43-47 cm. Females: 41-45 cm. Weight: Males: approximately 14-18 kg. Females: approximately 12-16 kg."
+    },
+    "rkc": {
+      "Size": "Medium",
+      "Exercise": "Up to 1 hour per day",
+      "Grooming": "More than once a week",
+      "Coat length": "Short",
+      "Sheds": "Yes",
+      "Lifespan": "Over 12 years",
+      "Town or country": "Either"
+    },
+    "rkc_text": [
+      "In Norwegian the word “Bu” means homestead and thus the breed is now the dog of the homestead – versatile as a herder of sheep and a guard dog of the farmyard. Archaeologists discovered the skeletons of dogs with a strong resemblance to the Norwegian Buhund buried in a Viking grave, suggesting that they were highly esteemed to be buried alongside their master, and guiding him the afterlife.",
+      "Spitz-like in its wedge shaped head, shapely pointed ears and curled tail, they are popular in their homeland as companions.",
+      "The Pastoral Group consists of herding dogs that are associated with working cattle, sheep, reindeer and other cloven footed animals.",
+      "Usually this type of dog has a weatherproof double coat to protect it from the elements when working in severe conditions. Breeds such as the Collie family, Old English Sheepdogs and Samoyeds who have been herding reindeer for centuries are but a few included in this group.",
+      "Category 0: Breeds with no NBS colour registration options. Read more about Colour Watch.",
+      "Non-breed-standard colour means that the colour is not accepted within the breed standard and whilst some dogs within the breed may be this colour it is advised to only select a dog that fits within the breed standards for all points.",
+      "Colour is only one consideration when picking a breed or individual dog, health and temperament should always be a priority over colour.",
+      "You can also view the inbreeding coefficient calculation for a puppy's parents, or for a dog you're thinking of breeding from.",
+      "You can read more about the breeding for health framework here, and watch this space as we update and progress this framework to apply to your breed",
+      "Currently no points of concern specific to this breed have been identified for special attention by judges, other than those covered routinely by The Kennel Club's breed standard.",
+      "There are not currently any additional breed specific restrictions in place for this breed.",
+      "Looking for a Norwegian Buhund? Explore our list of puppies and rescue dogs for sale near you.",
+      "Use our Find a Club service to locate a breed club who can offer support and advice for the breed you're interested in.",
+      "The Royal Kennel Club's Find a Puppy service connects you with breeders who have puppies available. Search our register, and let's help you find your new best friend.",
+      "At Royal Kennel Club Pet Insurance, we want you to focus on getting the best possible treatment for your dog without worrying about the cost."
+    ],
+    "ckc_text": {
+      "Summary": "This ancient Nordic Spitz has been known in Scandinavia since pre-Viking times. The Buhund has been considered an ‘allrounder’ for many centuries; best known as a treasured family pet as well as an agile herding dog, with a high desire to please.",
+      "Origin": "Its exact origin has not been pinpointed but the Norwegian Buhund is a member of the Spitz family that has been known in Scandinavia even prior to the days of the Vikings. The Buhund has been considered a separate breed since the 1600s. “Hund” means “dog” and “bu” in Norwegian refers to both homestead and livestock. That sums up the purpose of the Buhund – a herding dog as well as a guardian of livestock and home. Like most Spitz breeds, the Buhund is a squarely built dog with erect ears and a tail that curls tightly over the back.",
+      "Temperament": "Friendly and fun-loving, the Buhund gets along well with people as well as other dogs. Like most herding breeds, he is easily trained, agile and alert with a courageous attitude",
+      "Activity Level": "The Buhund is an energetic dog welcomes the chance to work but will also relx at your feet . Praised as a watchdog, his size makes him readily adaptable to city or country living provided he gets regular outdoor exercise.",
+      "Coat": "The buhund is a double-coated breed which thrives in all kinds of weather . His outer coat is relatively short, but harsh. There is a soft undercoat. minimal grooming is required as the coat is non-matting",
+      "Colour": "Biscuit, Black, Black, White markings, Wheaten, Wheaten black mask",
+      "Grooming": "The Buhund is reported to clean himself like a cat and thus minimal grooming is required. The coat is non-matting. But you’ll still have to do a bit of regular brushing to keep him neat and minimize shedding",
+      "Training, Socialization & Breed Specific Traits": "The Buhund is a highly intelligent breed with vast independent problem-solving skills. Positive, consistent training methods from early on will always ensure success. Mental stimulation and regular exercise are essential for this breed to thrive. The Buhund is a vocal breed but can easily be taught from puppyhood to not become nuisance barkers.",
+      "Health": "Ethical breeders screen hips and eyes, at a minimum. Annual Eye-exams will look for Hereditary Cataracts (HC), Progressive Retinal Atrophy (PRA ), and Pulverulent Nuclear Cataracts (PNC), which gets a “breeders option” eye-clearance."
+    },
+    "akc_text": {
+      "Summary": "The densely coated Norwegian Buhund, a Nordic spitz-type closely associated with the Vikings, is a medium-sized cold-weather worker adept at herding and guarding. As family dogs, Buhunds are smart, affectionate, and steadfastly devoted.",
+      "General Appearance": "The Norwegian Buhund is a herding dog. It is a typical northern breed, a little under medium size and squarely built, with a tightly curled tail carried over the back. The head is wedge-shaped and not too heavy, with prick ears. As it is extremely intelligent by nature, consistent training is needed from early puppyhood. The Buhund has a lot of energy, strength and stamina. This self-appointed watchdog is also content lying at your feet at the end of the day. Broken teeth and honorable scars incurred in the line of herding duty are acceptable.",
+      "Coat": "Outer coat is thick and hard, but rather smooth lying. The under coat is soft and dense. The coat on the head and front of the legs is comparatively short. The coat on the neck, chest and back of thighs is longer."
+    }
+  },
+  "_provisional": true
+}

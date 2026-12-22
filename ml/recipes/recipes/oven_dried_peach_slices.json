@@ -1,0 +1,51 @@
+{
+  "id": "oven_dried_peach_slices",
+  "status": "draft",
+  "title": "Oven-dried peach slices",
+  "summary": "Fresh peach slices dried low until chewy, an occasional summery treat.",
+  "kind": "treat",
+  "ingredients": [
+    {
+      "ingredient": "peach",
+      "grams": 300,
+      "note": "fresh, pit and stem removed, thinly sliced"
+    }
+  ],
+  "steps": [
+    "Heat the oven to 90 °C (195 °F) and line a tray with parchment.",
+    "Make sure every piece of pit is gone, then lay the slices in one layer.",
+    "Dry 3–4 hours, turning once, until leathery with no wet spots.",
+    "Cool completely and cut into small pieces."
+  ],
+  "active_minutes": 10,
+  "passive_minutes": 220,
+  "yield": {
+    "count": 24,
+    "unit": "chew"
+  },
+  "life_stages": [
+    "adult"
+  ],
+  "tags": [
+    "baked",
+    "chewy",
+    "make_ahead",
+    "summer"
+  ],
+  "storage": "Store in an airtight container in the fridge and use within a week.",
+  "sources": {
+    "akc_peaches": {
+      "title": "AKC: Can Dogs Eat Peaches?",
+      "url": "https://www.akc.org/expert-advice/advice/can-dogs-eat-peaches/"
+    }
+  },
+  "safety_notes": [
+    {
+      "text": "Use fresh peach flesh only; the pit, stem and leaves are dangerous, and canned peaches are too sugary.",
+      "src": [
+        "akc_peaches"
+      ]
+    }
+  ],
+  "image_prompt": "Wrinkled golden-orange dried peach slices in a small glass jar and on a linen cloth, summer daylight."
+}

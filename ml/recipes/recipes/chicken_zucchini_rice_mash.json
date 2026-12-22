@@ -1,0 +1,85 @@
+{
+  "id": "chicken_zucchini_rice_mash",
+  "status": "draft",
+  "title": "Chicken, zucchini & rice mash",
+  "summary": "Chicken, soft zucchini and white rice mashed together into an easy, mild topper.",
+  "kind": "topper",
+  "ingredients": [
+    {
+      "ingredient": "chicken_breast",
+      "grams": 120,
+      "note": "cooked, boneless, skinless"
+    },
+    {
+      "ingredient": "zucchini",
+      "grams": 100,
+      "note": "washed, diced"
+    },
+    {
+      "ingredient": "white_rice",
+      "grams": 120,
+      "note": "cooked"
+    },
+    {
+      "ingredient": "water",
+      "grams": 500
+    }
+  ],
+  "steps": [
+    "Simmer the chicken in plain water for 15–20 minutes until cooked through (74 °C / 165 °F inside); add the diced zucchini for the last 5 minutes.",
+    "Lift out the chicken and zucchini, cool slightly and chop the chicken finely.",
+    "Mash everything together with the cooked rice, adding a splash of the cooking water if it is dry.",
+    "Cool before spooning over food."
+  ],
+  "active_minutes": 12,
+  "passive_minutes": 20,
+  "yield": {
+    "count": 22,
+    "unit": "tablespoon"
+  },
+  "life_stages": [
+    "adult",
+    "senior"
+  ],
+  "tags": [
+    "stovetop",
+    "soft",
+    "high_protein"
+  ],
+  "storage": "Refrigerate in a sealed container and use within 3 days, or freeze in portions for up to 1 month.",
+  "sources": {
+    "akc_chicken": {
+      "title": "AKC: Can Dogs Eat Chicken?",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-chicken/"
+    },
+    "akc_rice": {
+      "title": "AKC: Can Dogs Eat Rice?",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-rice/"
+    },
+    "akc_zucchini": {
+      "title": "AKC: Can Dogs Eat Zucchini?",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-zucchini/"
+    }
+  },
+  "safety_notes": [
+    {
+      "text": "Use boneless, unseasoned cooked chicken.",
+      "src": [
+        "akc_chicken"
+      ]
+    },
+    {
+      "text": "Serve zucchini plain and chopped small, never in seasoned dishes or zucchini bread.",
+      "src": [
+        "akc_zucchini"
+      ]
+    },
+    {
+      "text": "Plain cooked white rice is easy on the stomach.",
+      "src": [
+        "akc_rice"
+      ]
+    }
+  ],
+  "image_prompt": "A soft mash of white rice, finely chopped chicken and green zucchini in a ceramic bowl."
+}

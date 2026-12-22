@@ -1,0 +1,82 @@
+{
+  "id": "lettuce_cucumber_cilantro_toss",
+  "status": "draft",
+  "title": "Lettuce, cucumber & cilantro toss",
+  "summary": "Finely chopped lettuce and cucumber with a few cilantro leaves, a crisp green sprinkle for the top of a bowl.",
+  "kind": "topper",
+  "ingredients": [
+    {
+      "ingredient": "lettuce",
+      "grams": 60,
+      "note": "washed, finely chopped"
+    },
+    {
+      "ingredient": "cucumber",
+      "grams": 100,
+      "note": "washed, diced small"
+    },
+    {
+      "ingredient": "cilantro",
+      "grams": 2,
+      "note": "a few leaves, no stems"
+    }
+  ],
+  "steps": [
+    "Wash the lettuce and cucumber well and pat dry.",
+    "Chop the lettuce finely and dice the cucumber into pieces smaller than a fingertip.",
+    "Pick a few cilantro leaves off the stems, chop them and toss everything together.",
+    "Scatter a spoonful over your dog's usual food."
+  ],
+  "active_minutes": 8,
+  "passive_minutes": 0,
+  "yield": {
+    "count": 10,
+    "unit": "tablespoon"
+  },
+  "life_stages": [
+    "adult",
+    "senior"
+  ],
+  "tags": [
+    "no_cook",
+    "low_calorie",
+    "crunchy",
+    "summer"
+  ],
+  "storage": "Refrigerate in a sealed container and use within 2 days.",
+  "sources": {
+    "akc_cilantro": {
+      "title": "AKC: Can Dogs Eat Cilantro?",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-cilantro/"
+    },
+    "akc_cucumber": {
+      "title": "AKC: Can Dogs Eat Cucumbers?",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-cucumbers/"
+    },
+    "akc_lettuce": {
+      "title": "AKC: Can Dogs Eat Lettuce?",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-lettuce/"
+    }
+  },
+  "safety_notes": [
+    {
+      "text": "Wash lettuce and chop it small; plain leaves only, and too much may cause diarrhea.",
+      "src": [
+        "akc_lettuce"
+      ]
+    },
+    {
+      "text": "Cucumber is very low in calories and full of water.",
+      "src": [
+        "akc_cucumber"
+      ]
+    },
+    {
+      "text": "Use only a few cilantro leaves and no stems; too much can upset the stomach.",
+      "src": [
+        "akc_cilantro"
+      ]
+    }
+  ],
+  "image_prompt": "Finely chopped pale green lettuce and cucumber cubes with flecks of fresh cilantro, scattered over a bowl of dog food."
+}

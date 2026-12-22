@@ -1,0 +1,80 @@
+{
+  "id": "lettuce_wrapped_chicken_bites",
+  "status": "draft",
+  "title": "Lettuce-wrapped chicken bites",
+  "summary": "Shredded plain chicken and grated carrot rolled up in strips of lettuce, then cut into small bites.",
+  "kind": "treat",
+  "ingredients": [
+    {
+      "ingredient": "chicken_breast",
+      "grams": 100,
+      "note": "cooked, boneless, skinless, unseasoned"
+    },
+    {
+      "ingredient": "lettuce",
+      "grams": 40,
+      "note": "washed, inner leaves"
+    },
+    {
+      "ingredient": "carrot",
+      "grams": 30,
+      "note": "peeled, finely grated"
+    }
+  ],
+  "steps": [
+    "Start with leftover plain cooked chicken; shred it finely.",
+    "Wash the lettuce well and pat it dry; cut the leaves into strips about 4 cm (1.5 in) wide.",
+    "Lay a little chicken and grated carrot on each strip and roll it up tightly.",
+    "Cut each roll into small bites sized for your dog and serve a few at a time."
+  ],
+  "active_minutes": 15,
+  "passive_minutes": 0,
+  "yield": {
+    "count": 16,
+    "unit": "bite"
+  },
+  "life_stages": [
+    "adult",
+    "senior"
+  ],
+  "tags": [
+    "no_cook",
+    "high_protein"
+  ],
+  "storage": "Keep covered in the fridge and use within 3 days.",
+  "sources": {
+    "akc_chicken": {
+      "title": "AKC: Can Dogs Eat Chicken?",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-chicken/"
+    },
+    "akc_lettuce": {
+      "title": "AKC: Can Dogs Eat Lettuce?",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-lettuce/"
+    },
+    "akc_carrot": {
+      "title": "AKC: Can Dogs Eat Carrots? Are Carrots Good for Dogs? Can Dogs Have Carrots?",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-carrots/"
+    }
+  },
+  "safety_notes": [
+    {
+      "text": "Use plain cooked chicken: boneless, skinless and unseasoned.",
+      "src": [
+        "akc_chicken"
+      ]
+    },
+    {
+      "text": "Wash lettuce well and chop it; whole leaves are hard to digest, and too much may cause diarrhea.",
+      "src": [
+        "akc_lettuce"
+      ]
+    },
+    {
+      "text": "Carrots are a low-calorie, crunchy snack.",
+      "src": [
+        "akc_carrot"
+      ]
+    }
+  ],
+  "image_prompt": "Small green lettuce rolls filled with shredded white chicken and bright orange grated carrot, cut into bite-size pieces on a plate."
+}

@@ -1,0 +1,230 @@
+{
+  "id": "cavalier",
+  "status": "verified",
+  "reviewed_by": "JihongPark-dev (provisional: owner sign-off, not checked line by line)",
+  "reviewed_on": "2026-12-20",
+  "sources": {
+    "fci": {
+      "title": "FCI breed standard No. 136: Cavalier King Charles Spaniel",
+      "url": "https://www.fci.be/Nomenclature/Standards/136g09-en.pdf"
+    },
+    "rkc": {
+      "title": "The Royal Kennel Club: Cavalier King Charles Spaniel breed information",
+      "url": "https://www.royalkennelclub.com/search/breeds-a-to-z/breeds/toy/cavalier-king-charles-spaniel/"
+    },
+    "ckc": {
+      "title": "Canadian Kennel Club: Cavalier King Charles Spaniel breed information",
+      "url": "https://www.ckc.ca/en/breed/cavalier-king-charles-spaniel/"
+    },
+    "akc": {
+      "title": "American Kennel Club: Cavalier King Charles Spaniel breed information",
+      "url": "https://www.akc.org/dog-breeds/cavalier-king-charles-spaniel/"
+    }
+  },
+  "facts": {
+    "weight_kg": {
+      "value": [5.4, 8.0],
+      "src": [
+        "fci"
+      ],
+      "auto": true
+    },
+    "origin": {
+      "value": "Great Britain",
+      "src": [
+        "fci"
+      ],
+      "auto": true
+    },
+    "bred_for": {
+      "value": "Companion dog",
+      "src": [
+        "fci"
+      ]
+    },
+    "energy": {
+      "value": "moderate",
+      "src": [
+        "rkc"
+      ],
+      "auto": true
+    },
+    "grooming": {
+      "value": "moderate",
+      "src": [
+        "rkc"
+      ],
+      "auto": true
+    },
+    "temperament": {
+      "value": "Affectionate, friendly, sporty and fearless",
+      "src": [
+        "fci"
+      ]
+    },
+    "coat": {
+      "value": "Long, silky, untrimmed coat with plenty of feathering; Blenheim, ruby, black and tan or tricolour",
+      "src": [
+        "fci"
+      ]
+    },
+    "lifespan_years": {
+      "value": [12, 15],
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "barking": {
+      "value": "moderate",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "shedding": {
+      "value": "low",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "trainability": {
+      "value": "high",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    }
+  },
+  "health": [
+    {
+      "condition": "Recommended health screening",
+      "note": "Breeding dogs of this breed are recommended to have: DNA test for Curly coat/ dry eye (CC/DE); DNA test for Episodic falling (EF); Eye testing using the BVA/KC/ISDS Eye Scheme; Heart screening (for mitral valve disease (MVD)) using the KC heart scheme for Cavalier King Charles Spaniels (supported by the VCS. Ask the breeder for results.",
+      "src": [
+        "rkc"
+      ],
+      "auto": true
+    }
+  ],
+  "fun_facts": [
+    {
+      "text": "The chestnut-and-white 'Blenheim' colour is named after Blenheim Palace, home of the Duke of Marlborough, who developed that type.",
+      "src": [
+        "rkc"
+      ]
+    },
+    {
+      "text": "'Cavalier' was chosen in the late 1920s for the older, longer-muzzled type, to set it apart from the flatter-faced King Charles.",
+      "src": [
+        "rkc"
+      ]
+    },
+    {
+      "text": "Blenheim Cavaliers prize a 'lozenge' spot on top of the head between the ears, a unique breed trait.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "It is the largest of the toy breeds, yet small enough for apartment life.",
+      "src": [
+        "ckc"
+      ]
+    },
+    {
+      "text": "King Charles II of England loved these little spaniels, which were first called King Charles Spaniels.",
+      "src": [
+        "ckc"
+      ]
+    },
+    {
+      "text": "In 1926 a wealthy American offered prizes at Crufts for dogs resembling the spaniels in King Charles's portraits; by 1945 the old type was back.",
+      "src": [
+        "ckc"
+      ]
+    },
+    {
+      "text": "The name 'Cavalier' nods to Charles II, who was known as the Cavalier King.",
+      "src": [
+        "ckc"
+      ]
+    },
+    {
+      "text": "Early nicknames included 'Comforter Spaniel', 'Spaniel Gentle' and even 'Nanny Dog'.",
+      "src": [
+        "ckc"
+      ]
+    },
+    {
+      "text": "Furry feet that look like bedroom slippers are a breed hallmark, and the standard doesn't allow trimming except under the paws.",
+      "src": [
+        "ckc"
+      ]
+    },
+    {
+      "text": "It can shine in agility and lure coursing, yet is just as happy being a couch potato.",
+      "src": [
+        "ckc"
+      ]
+    }
+  ],
+  "_review_links": [
+    "https://en.wikipedia.org/wiki/Cavalier_King_Charles_Spaniel"
+  ],
+  "_review_notes": "Drafted from the FCI standard and Royal Kennel Club page. Wikidata height removed: FCI gives weight only. Lifespan omitted: RKC only states 'Over 12 years' (not a range); add from a vet source (e.g. VetCompass).",
+  "_extracted": {
+    "fci": {
+      "temperament": "Sporting, affectionate, absolutely fearless. Gay, friendly, non-aggressive; no tendency towards nervousness.",
+      "general appearance": "Active, graceful and well balanced, with gentle expression.",
+      "size and weight": "5,4 - 8 kg. A small, well-balanced dog well within this weight desirable."
+    },
+    "rkc": {
+      "Size": "Small",
+      "Exercise": "Up to 1 hour per day",
+      "Grooming": "More than once a week",
+      "Coat length": "Medium",
+      "Sheds": "Yes",
+      "Lifespan": "Over 12 years",
+      "Town or country": "Either"
+    },
+    "rkc_text": [
+      "Toy spaniels can be traced back to at least the 16th Century and, as with many other of the toy breeds, it is likely that they were bred down from sporting breeds. Queen Elizabeth I had a ‘spaniel gentle’ as a comforter, a dog popular with noble ladies as playthings and bed warmers. The spaniel of Mary, Queen of Scots was found hidden in her petticoats after she was beheaded. However, it was in the courts of Charles I and his son Charles II that the toy spaniels became well established and their popularity spread, particularly amongst the nobility. The first Duke of Marlborough developed the Blenheim spaniel, a rich red and white dog which retained its sporting instincts and was adept at flushing game. Its name comes from the Duke’s residence, Blenheim Palace, and the word is used today to describe the chestnut and white coat colour. The Duke of Norfolk also kept the Blenheim type but developed the black and tan variety. The tricolours were called the Prince Charles. The ruby colour was the last colour to be developed in the breed.",
+      "Until the late 19th Century the toy spaniels retained the fairly long muzzle and the flattish skull of the sporting spaniels. However, the fashion for shorter muzzles in the toy breeds, as seen in the Pug and the Pekingese, lead to the domed skull and shorter muzzle becoming more popular and more successful in the show ring. A group of breeders were saddened by the apparent decline of the slightly larger type dogs with slightly longer muzzles, flatter skulls, and which retained their sporting instincts. At Crufts in 1926-1930, there were special prizes given for ‘Blenheim spaniels of the old type’ and the word ‘Cavalier’ was chosen to distinguish this type from the flatter-faced type which was known as the King Charles. This effectively saw the emergence of the Cavalier King Charles (the old type) as a separate variety from the King Charles. The Cavalier King Charles Spaniel Club was formed in 1928 but The Kennel Club did not recognise the Cavalier as a separate breed until 1945.",
+      "The Toy breeds are small companion or lap dogs. Many of the Toy breeds were bred for this capacity although some have been placed into this category simply due to their size. They should have friendly personalities and love attention. They do not need a large amount of exercise and some can be finicky eaters.",
+      "Non-breed-standard colour means that the colour is not accepted within the breed standard and whilst some dogs within the breed may be this colour, it is advised to only select a dog that fits within the breed standards for all points.",
+      "Colour is only one consideration when picking a breed or individual dog. Health and temperament should always be a priority over colour.",
+      "This breed can be affected by conformational concerns, more information can be found here",
+      "You can also view the inbreeding coefficient calculation for a puppy's parents, or for a dog you're thinking of breeding from.",
+      "You can read more about the breeding for health framework here, and watch this space as we update and progress this framework to apply to your breed",
+      "Health screening is one way that responsible breeders are reducing the risk of passing on pre-existing conditions. There are three main health issues currently screened for in Cavaliers:",
+      "Mitral valve disease is a common health problem in older dogs of all breeds, although it has been found to have an earlier onset in the Cavalier. The disease causes a degeneration of the heart’s mitral valve, often picked up as a heart murmur in younger dogs. Many dogs diagnosed with mitral valve disease continue to live to a good age and enjoy a happy life.All Cavalier King Charles Spaniels that are being bred from should first be graded under The Kennel Club heart scheme.",
+      "Known by some as “neck scratchers disease” where the dog is seen scratching in the air near the neck, usually when excited or on a lead. The term syringomyelia is a condition where fluid filled cavities (syrinxes) develop within the spinal cord. While some dogs show no or only mild symptoms, unfortunately, in some cases the condition progresses and deteriorates, causing the dog pain and neurological problems. Medical interventions can help to alleviate health problems, but very sadly in some cases this is not possible.",
+      "Diagnosis for syringomyelia is by MRI scan. Veterinary clinics operating low-cost MRI scanning can be found on the Cavalier Club website together with advice and further information on syringomyelia.",
+      "The Kennel Club is currently undertaking a collaborative syringomyelia (SM) screening project with the Cavalier King Charles Spaniel breed and the British Veterinary Association, with the goal of better understanding the condition within the breed population. More information about the project can be found here.",
+      "The main inherited genetic eye conditions in Cavaliers are cataract (congenital and juvenile) and multifocal retinal dysplasia. Fortunately both diseases are now much less common, as reputable breeders test their stock prior to breeding. However, you should check for the condition if you intend to breed from your Cavalier.",
+      "Health screening is an important part of illuminating health problems in any animal, but should you have concerns about any area of your dog’s health always seek and follow professional advice from your vet.",
+      "It is genetically proven that two blenheim parents can only produce blenheim puppies. Therefore, with effect from 16 April 2007, puppies produced from two blenhiem parents will only be accepted for Kennel Club registration if they are blenhiem.",
+      "Looking for a Cavalier King Charles Spaniel? Explore our list of puppies and rescue dogs for sale near you.",
+      "Use our Find a Club service to locate a breed club who can offer support and advice for the breed you're interested in.",
+      "The Royal Kennel Club's Find a Puppy service connects you with breeders who have puppies available. Search our register, and let's help you find your new best friend.",
+      "At Royal Kennel Club Pet Insurance, we want you to focus on getting the best possible treatment for your dog without worrying about the cost."
+    ],
+    "ckc_text": {
+      "Summary": "The largest of the toy breeds, the Cavalier is small enough for apartment life, yet energetic enough for country living. They like to please their owners and most will do just about anything for a treat.",
+      "Origin": "The favourite breed of King Charles II of England, this small sporting spaniel was first dubbed the King Charles Spaniel. Then oriental breeds came into fashion and breeders began crossbreeding the spaniels to achieve a more snub-nosed, round-headed look. In 1926, a wealthy American visited England in search of the small spaniels so often seen in portraits of King Charles. But there were none. So he offered monetary prizes to be awarded at the famed Crufts Dog Show for the male and female most closely resembling the original King Charles Spaniel. British breeders rose to the occasion and by 1945, the recreated breed had arrived. To avoid confusion with the now-snub-nosed King Charles Spaniels, the breed was named the Cavalier King Charles Spaniel since Charles II was known as the Cavalier King.",
+      "Temperament": "Gentle and affectionate with a happy, sporting and fearless nature, the Cavalier is a wonderful companion. The breed was known as the “Comforter Spaniel” or “Spaniel Gentle” in the early days of its history and has also been called a “Nanny Dog.”",
+      "Activity Level": "Cavaliers adapt well to today’s lifestyles. They excel in performance events including agility and lure coursing, but they are also content to be couch potatoes.",
+      "Coat": "The coat is long, silky, and may have a slight wave. The Cavalier carries feathering on the ears, legs, and tail. Furry “bedroom slippers” are a characteristic of the breed.",
+      "Colour": "Black & tan, Blenheim, Blenheim (chestnut & white), Ruby, Tricolour",
+      "Grooming": "The coat needs brushing every few days. Trimming (except for the underside of paws for health and safety) is not permitted in the breed standard, however, spayed or neutered dogs may require it. Nails should be trimmed and teeth brushed regularly.",
+      "Health": "Mitral valve disease (MVD) and syringomyelia/chiari malformation (SM/CM) are the major concerns in Cavaliers. Buyers should see negative test results on parents of prospective puppies to lessen the chances of these conditions occurring. No other colour than the 4 listed is acceptable."
+    },
+    "akc_text": {
+      "Summary": "The Cavalier King Charles Spaniel wears his connection to British history in his breed’s name. Cavaliers are the best of two worlds, combining the gentle attentiveness of a toy breed with the verve and athleticism of a sporting spaniel.",
+      "General Appearance": "The Cavalier King Charles Spaniel is an active, graceful, well-balanced toy spaniel, very gay and free in action; fearless and sporting in character, yet at the same time gentle and affectionate. It is this typical gay temperament, combined with true elegance and royal appearance which are of paramount importance in the breed. Natural appearance with no trimming, sculpting or artificial alteration is essential to breed type.",
+      "Coat": "Of moderate length, silky, free from curl. Slight wave permissible. Feathering on ears, chest, legs and tail should be long, and the feathering on the feet is a feature of the breed. No trimming of the dog is permitted. Specimens where the coat has been altered by trimming, clipping, or by artificial means shall be so severely penalized as to be effectively eliminated from competition. Hair growing between the pads on the underside of the feet may be trimmed."
+    }
+  },
+  "_provisional": true
+}

@@ -1,0 +1,73 @@
+{
+  "id": "salmon_pumpkin_training_dots",
+  "status": "draft",
+  "title": "Salmon & pumpkin training dots",
+  "summary": "Fishy, high-value dots of salmon, pumpkin and oats, baked soft for distracting environments.",
+  "kind": "treat",
+  "ingredients": [
+    {
+      "ingredient": "salmon",
+      "grams": 120,
+      "note": "boneless, skin removed; cooked weight"
+    },
+    {
+      "ingredient": "pumpkin_puree",
+      "grams": 100,
+      "note": "plain, not pie filling"
+    },
+    {
+      "ingredient": "oats_dry",
+      "grams": 70,
+      "note": "plain rolled oats"
+    }
+  ],
+  "steps": [
+    "Bake the salmon at 200 °C (400 °F) for about 15 minutes, until cooked through; cool and remove skin and bones. Lower the oven to 175 °C (350 °F).",
+    "Blend the oats into flour, then blend in the salmon and pumpkin to a thick paste.",
+    "Pipe or spoon pea-sized dots onto a lined tray.",
+    "Bake about 15 minutes, until set; cool completely."
+  ],
+  "active_minutes": 15,
+  "passive_minutes": 50,
+  "yield": {
+    "count": 100,
+    "unit": "bite"
+  },
+  "life_stages": [
+    "adult",
+    "senior"
+  ],
+  "tags": [
+    "baked",
+    "soft",
+    "high_protein",
+    "training_treat",
+    "make_ahead"
+  ],
+  "storage": "Refrigerate in a sealed container and use within 3 days, or freeze for up to a month.",
+  "sources": {
+    "akc_salmon": {
+      "title": "AKC: Can Dogs Eat Salmon?",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-salmon/"
+    },
+    "akc_pumpkin": {
+      "title": "AKC: Can Pumpkin Help Dogs With Diarrhea? Benefits, Dosage, & Tips",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-pumpkin-help-with-dog-diarrhea/"
+    }
+  },
+  "safety_notes": [
+    {
+      "text": "Salmon must be fully cooked and boneless; never feed it raw.",
+      "src": [
+        "akc_salmon"
+      ]
+    },
+    {
+      "text": "Use plain pumpkin only, never pumpkin pie filling.",
+      "src": [
+        "akc_pumpkin"
+      ]
+    }
+  ],
+  "image_prompt": "Rows of small pinkish-orange dots on parchment, a piece of cooked salmon nearby."
+}

@@ -1,0 +1,223 @@
+{
+  "id": "maltese",
+  "status": "verified",
+  "reviewed_by": "JihongPark-dev (provisional: owner sign-off, not checked line by line)",
+  "reviewed_on": "2026-12-20",
+  "sources": {
+    "fci": {
+      "title": "FCI breed standard No. 65: Maltese",
+      "url": "https://www.fci.be/Nomenclature/Standards/065g09-en.pdf"
+    },
+    "rkc": {
+      "title": "The Royal Kennel Club: Maltese breed information",
+      "url": "https://www.royalkennelclub.com/search/breeds-a-to-z/breeds/toy/maltese/"
+    },
+    "ckc": {
+      "title": "Canadian Kennel Club: Maltese breed information",
+      "url": "https://www.ckc.ca/en/breed/maltese/"
+    },
+    "akc": {
+      "title": "American Kennel Club: Maltese breed information",
+      "url": "https://www.akc.org/dog-breeds/maltese/"
+    }
+  },
+  "facts": {
+    "origin": {
+      "value": "Central Mediterranean (breed patronage: Italy)",
+      "src": [
+        "fci"
+      ]
+    },
+    "bred_for": {
+      "value": "Companion; its ancestors caught mice and rats in Mediterranean ports and ships",
+      "src": [
+        "fci"
+      ]
+    },
+    "height_cm": {
+      "value": [20, 25],
+      "src": [
+        "fci"
+      ]
+    },
+    "weight_kg": {
+      "value": [3, 4],
+      "src": [
+        "fci"
+      ]
+    },
+    "coat": {
+      "value": "Very long, straight, silky pure-white coat with no undercoat",
+      "src": [
+        "fci"
+      ]
+    },
+    "temperament": {
+      "value": "Lively, affectionate, very calm and very intelligent",
+      "src": [
+        "fci"
+      ]
+    },
+    "energy": {
+      "value": "low",
+      "src": [
+        "rkc"
+      ]
+    },
+    "shedding": {
+      "value": "low",
+      "src": [
+        "rkc"
+      ]
+    },
+    "grooming": {
+      "value": "high",
+      "src": [
+        "rkc"
+      ]
+    },
+    "lifespan_years": {
+      "value": [12, 15],
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "barking": {
+      "value": "moderate",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "trainability": {
+      "value": "moderate",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    }
+  },
+  "health": [
+    {
+      "condition": "Inherited eye conditions",
+      "note": "Eye screening of breeding dogs (BVA/KC/ISDS Eye Scheme) is recommended for this breed. Ask the breeder for results and your vet about eye checks.",
+      "src": [
+        "rkc"
+      ]
+    }
+  ],
+  "fun_facts": [
+    {
+      "text": "Despite the name, the Maltese isn't necessarily from Malta: the name likely comes from a Semitic word meaning refuge or harbour, found in many Mediterranean port names.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "Little dogs called 'canes melitenses' were already listed in Aristotle's time, more than 2,300 years ago.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "It is believed to be the oldest toy breed in Europe.",
+      "src": [
+        "ckc"
+      ]
+    },
+    {
+      "text": "Art objects about 3,000 years old show likenesses of these tiny dogs.",
+      "src": [
+        "ckc"
+      ]
+    },
+    {
+      "text": "Writings from around 200 BC describe the breed under the Latin name Canis Melitaeus.",
+      "src": [
+        "ckc"
+      ]
+    },
+    {
+      "text": "Maltese often appeared in portraits lounging on the laps of aristocratic ladies.",
+      "src": [
+        "ckc"
+      ]
+    },
+    {
+      "text": "The breed was already well known in Britain in the reign of Elizabeth I (1558-1603).",
+      "src": [
+        "ckc"
+      ]
+    },
+    {
+      "text": "Some say Roman invaders brought it to Britain; others think returning Crusaders brought them home as gifts.",
+      "src": [
+        "ckc"
+      ]
+    },
+    {
+      "text": "Its single, silky coat falls straight to the ground from a parting that runs from nose to tail tip.",
+      "src": [
+        "ckc"
+      ]
+    },
+    {
+      "text": "It is said to be one of the gentlest-mannered of all small dogs, but needs training to cope with being left alone.",
+      "src": [
+        "ckc"
+      ]
+    }
+  ],
+  "_review_notes": "Drafted from the FCI standard and Royal Kennel Club page. Lifespan omitted: RKC only states 'over 12 years' (not a range); add from a vet source (e.g. VetCompass) if available. 2026-12-21 CKC: CKC gives a different name origin (Canis Melitaeus: island of Malta or Sicilian town of Melita) from FCI (Semitic word for refuge/harbour) - CKC theory not added as a fact.",
+  "_extracted": {
+    "fci": {
+      "brief historical summary": "The name Maltese does not signify that the breed originates from the island of Malta, because the adjective « Maltese » comes from the Semitic word « màlat » which means refuge or harbour; this Semitic root comes up again in a whole series of names of maritime places; i.e. in the name Adriatic island of Méléda, the Sicilian town of Melita and also in that of the island Malta. The ancestors of this little dog lived in the ports and maritime cities of central Mediterranean, where they hunted mice and rats that were found in profusion in the harbours’ warehouses and in the hold of ships. In a list of dogs existing at the time of Aristotle (384–322 B.C.) is mentioned a breed of little dogs to which is attributed the Latin name « canes melitenses ». That dog was known in Ancient Rome: favourite companion of the matrons, and praised by Strabon, Latin poet of the first century A.D. Representations of the Maltese by numerous Renaissance painters show this little dog in the salons of the period at the side of beautiful ladies of the time.",
+      "temperament": "Lively, affectionate, very calm and very intelligent.",
+      "general appearance": "Of small size, longish body. Covered by a very long white coat, very elegant with a proud and distinguished head carriage.",
+      "coat": "Hair: Dense, shiny, glossy - falling heavily and of a silky texture, very long on the whole of the body and straight throughout its length without traces of waves or curls. On the trunk it should be longer than the height at the withers and fall heavily back to the ground like a cape fitting close to the trunk without opening or forming tufts or flocks. Tufts or flocks are acceptable on the forequarters from the elbow to the foot, and on the hindquarters, from the stifle to the foot. There is no undercoat. On the head the coat is very long, -also on the foreface, where it mingles with the beard and also on the skull where it falls eventually mingling with the hair covering the ears. On the tail, the hairs fall back to one side of the body, i.e. on the flank and on the thigh, of such length as to reach the hock. Colour: Pure white, a pale ivory tinge is permitted. Traces of pale orange shades are tolerated but not desirable and constitute an imperfection.",
+      "size and weight": "Height at the withers: Males from 21–25 cm. Females from 20–23 cm. Weight: 3–4 kg."
+    },
+    "rkc": {
+      "Size": "Small",
+      "Exercise": "Up to 30 minutes per day",
+      "Grooming": "Every day",
+      "Coat length": "Long",
+      "Sheds": "No",
+      "Lifespan": "Over 12 years",
+      "Town or country": "Either"
+    },
+    "rkc_text": [
+      "It is thought that small white dogs with luxurious coats have been the pampered pets in Mediterranean countries for centuries and these dogs form the ancestry of the Maltese. It is suggested that such dogs were taken to Malta by Phoenician traders and in 1805 a Knight of Malta wrote of the breed of dogs with long silky hair. The Royal Library of Malta houses a portrait dating back to 1833 depicting an example of the breed – very similar to the modern day Maltese.",
+      "The Toy breeds are small companion or lap dogs. Many of the Toy breeds were bred for this capacity although some have been placed into this category simply due to their size. They should have friendly personalities and love attention. They do not need a large amount of exercise and some can be finicky eaters.",
+      "Category 0: Breeds with no NBS colour registration options. Read more about Colour Watch.",
+      "Non-breed-standard colour means that the colour is not accepted within the breed standard and whilst some dogs within the breed may be this colour it is advised to only select a dog that fits within the breed standards for all points.",
+      "Colour is only one consideration when picking a breed or individual dog, health and temperament should always be a priority over colour.",
+      "You can also view the inbreeding coefficient calculation for a puppy's parents, or for a dog you're thinking of breeding from.",
+      "You can read more about the breeding for health framework here, and watch this space as we update and progress this framework to apply to your breed",
+      "Currently no points of concern specific to this breed have been identified for special attention by judges, other than those covered routinely by The Kennel Club's breed standard.",
+      "There are not currently any additional breed specific restrictions in place for this breed.",
+      "Looking for a Maltese? Explore our list of puppies and rescue dogs for sale near you.",
+      "Use our Find a Club service to locate a breed club who can offer support and advice for the breed you're interested in.",
+      "The Royal Kennel Club's Find a Puppy service connects you with breeders who have puppies available. Search our register, and let's help you find your new best friend.",
+      "At Royal Kennel Club Pet Insurance, we want you to focus on getting the best possible treatment for your dog without worrying about the cost."
+    ],
+    "ckc_text": {
+      "Summary": "Art objects dating back 3,000 years depict the beautiful little Maltese, whose breed name may derive from the Island of Malta or the Sicilian town of Melita.",
+      "Origin": "The Maltese is believed to be the oldest European Toy breed. Art objects dating back 3,000 years bear likenesses of the dainty little dogs. The Maltese was described in writings of 200 BC under the Latin name of Canis Melitaeus, which may refer to the island of Malta or to the Sicilian town of Melita. From early times, the breed appears to have been known and admired throughout Europe and often had its portrait painted as it lounged on the laps of aristocratic ladies. It was also well known in Britain at the time of Elizabeth I (1558-1603). Some historians claim the breed was brought by Roman invaders while others theorize returning Crusaders brought the small charmers back as gifts for their ladies.",
+      "Temperament": "The Maltese is said to be among the gentlest mannered of all little dogs. The breed is intelligent, affectionate and seemingly fearless.",
+      "Activity Level": "A vigorous canine, the Maltese is always ready for a romp. Its small size makes the Maltese a fine pet for limited accommodations. His exercise needs are minimal.",
+      "Coat": "The single coat (no undercoat) is flat, silky and hangs straight to the ground from a centre part running from nose to tip of tail.",
+      "Colour": "White, White, lemon markings, White, light beige markings",
+      "Grooming": "That lovely coat needs daily brushing to stay tangle-free and frequent bathing to keep it sparkling white.",
+      "Training, Socialization & Breed Specific Traits": "Maltese require training for separation anxiety.",
+      "Health": "Serious health concerns are liver shunt, degenerative myelopathy (dm), cardiac. Less serious, patella luxation, eye conditions, dental, allergies."
+    },
+    "akc_text": {
+      "Summary": "The tiny Maltese, “Ye Ancient Dogge of Malta,” has been sitting in the lap of luxury since the Bible was a work in progress. Famous for their show-stopping, floor-length coat, Maltese are playful, charming, and adaptable toy companions.",
+      "General Appearance": "The Maltese is a toy dog covered from head to foot with a mantle of long, silky, white hair. He is gentle-mannered and affectionate, eager and sprightly in action, and, despite his size, possessed of the vigor needed for the satisfactory companion. Size: Weight under 7 pounds, with from 4 to 6 pounds preferred. Overall quality is to be favored over size.",
+      "Coat": "The coat is single, that is, without undercoat. It hangs long, flat, and silky over the sides of the body almost, if not quite, to the ground. The long head-hair may be tied up in a topknot or it may be left hanging. Any suggestion of kinkiness, curliness, or woolly texture is objectionable. Color, pure white. Light tan or lemon on the ears is permissible, but not desirable."
+    }
+  },
+  "_provisional": true
+}

@@ -1,0 +1,67 @@
+{
+  "id": "baked_cod_bites",
+  "status": "draft",
+  "title": "Baked cod bites",
+  "summary": "Flaked cooked cod bound with egg and a little oat flour, baked into small fishy bites.",
+  "kind": "treat",
+  "ingredients": [
+    {
+      "ingredient": "cod",
+      "grams": 200,
+      "note": "cooked plain, all bones removed, flaked"
+    },
+    {
+      "ingredient": "egg_for_baking",
+      "grams": 50,
+      "note": "1 egg"
+    },
+    {
+      "ingredient": "oats_dry",
+      "grams": 40,
+      "note": "blended into oat flour"
+    }
+  ],
+  "steps": [
+    "Heat the oven to 180 °C (350 °F) and line a baking tray.",
+    "Flake the cooked cod and check carefully for any bones.",
+    "Mix the cod, egg and oat flour, then shape into small flat bites.",
+    "Bake 15–18 minutes until firm and cooked through; cool before serving."
+  ],
+  "active_minutes": 15,
+  "passive_minutes": 18,
+  "yield": {
+    "count": 30,
+    "unit": "bite"
+  },
+  "life_stages": [
+    "adult",
+    "senior"
+  ],
+  "tags": [
+    "baked",
+    "high_protein",
+    "training_treat"
+  ],
+  "storage": "Keep in a sealed container in the fridge for up to 3 days, or freeze in portions for up to a month.",
+  "sources": {
+    "akc_fish": {
+      "title": "AKC: Can Dogs Eat Fish?",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-fish/"
+    }
+  },
+  "safety_notes": [
+    {
+      "text": "Cook the fish fully with no oil or seasoning and remove every bone.",
+      "src": [
+        "akc_fish"
+      ]
+    },
+    {
+      "text": "The first time your dog has fish, give only a small amount.",
+      "src": [
+        "akc_fish"
+      ]
+    }
+  ],
+  "image_prompt": "Small pale golden fish bites on parchment paper, a few flakes of white cod beside them."
+}

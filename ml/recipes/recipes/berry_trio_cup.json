@@ -1,0 +1,70 @@
+{
+  "id": "berry_trio_cup",
+  "status": "draft",
+  "title": "Berry trio cup",
+  "summary": "A little cup of fresh blueberries, strawberries and blackberries, cut small.",
+  "kind": "treat",
+  "ingredients": [
+    {
+      "ingredient": "blueberries",
+      "grams": 60,
+      "note": "washed"
+    },
+    {
+      "ingredient": "strawberries",
+      "grams": 60,
+      "note": "washed, tops removed, quartered"
+    },
+    {
+      "ingredient": "blackberries",
+      "grams": 60,
+      "note": "fresh, washed, halved"
+    }
+  ],
+  "steps": [
+    "Wash all the berries well.",
+    "Cut the strawberries into small pieces and halve the blackberries.",
+    "Mix and divide into small portions."
+  ],
+  "active_minutes": 5,
+  "passive_minutes": 0,
+  "yield": {
+    "count": 8,
+    "unit": "portion"
+  },
+  "life_stages": [
+    "adult",
+    "senior"
+  ],
+  "tags": [
+    "no_cook",
+    "summer",
+    "low_calorie"
+  ],
+  "storage": "Best served fresh; cover and keep in the fridge and use within a day.",
+  "sources": {
+    "akc_blackberries": {
+      "title": "AKC: Can Dogs Eat Blackberries?",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-blackberries/"
+    },
+    "akc_strawberries": {
+      "title": "AKC: Can Dogs Eat Strawberries?",
+      "url": "https://www.akc.org/expert-advice/nutrition/natural-foods/feed-dog-strawberries/"
+    }
+  },
+  "safety_notes": [
+    {
+      "text": "Use fresh blackberries, not sweetened frozen ones.",
+      "src": [
+        "akc_blackberries"
+      ]
+    },
+    {
+      "text": "Wash strawberries and cut them into small pieces.",
+      "src": [
+        "akc_strawberries"
+      ]
+    }
+  ],
+  "image_prompt": "A small bowl of mixed fresh blueberries, quartered strawberries and halved blackberries."
+}

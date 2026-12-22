@@ -1,0 +1,82 @@
+{
+  "id": "frozen_salmon_rice_nori_bites",
+  "status": "draft",
+  "title": "Frozen salmon, rice & nori bites",
+  "summary": "Sushi-style little balls of rice and salmon with a sprinkle of plain nori, frozen for summer.",
+  "kind": "treat",
+  "ingredients": [
+    {
+      "ingredient": "salmon",
+      "grams": 80,
+      "note": "cooked, skinless, boneless"
+    },
+    {
+      "ingredient": "white_rice",
+      "grams": 60,
+      "note": "cooked, plain"
+    },
+    {
+      "ingredient": "nori",
+      "grams": 2,
+      "note": "plain, unseasoned, crumbled"
+    }
+  ],
+  "steps": [
+    "Bake or poach the salmon until it flakes easily, cool it and remove every bone.",
+    "Mash the salmon into the rice and roll into 20 small balls.",
+    "Roll each ball in a pinch of crumbled nori, set on a lined tray and freeze for 2 hours."
+  ],
+  "active_minutes": 15,
+  "passive_minutes": 120,
+  "yield": {
+    "count": 20,
+    "unit": "bite"
+  },
+  "life_stages": [
+    "adult",
+    "senior"
+  ],
+  "tags": [
+    "frozen",
+    "stovetop",
+    "high_protein",
+    "summer",
+    "make_ahead"
+  ],
+  "storage": "Keep frozen in a sealed container and use within a month; never refreeze thawed pieces.",
+  "sources": {
+    "akc_rice": {
+      "title": "AKC: Can Dogs Eat Rice?",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-rice/"
+    },
+    "akc_salmon": {
+      "title": "AKC: Can Dogs Eat Salmon?",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-salmon/"
+    },
+    "akc_seaweed": {
+      "title": "AKC: Can Dogs Eat Seaweed?",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-seaweed/"
+    }
+  },
+  "safety_notes": [
+    {
+      "text": "Serve salmon only fully cooked and boneless; never raw.",
+      "src": [
+        "akc_salmon"
+      ]
+    },
+    {
+      "text": "Plain white rice cooked in water is gentle on the stomach.",
+      "src": [
+        "akc_rice"
+      ]
+    },
+    {
+      "text": "Use only a little plain, unseasoned nori, with no soy sauce or salt.",
+      "src": [
+        "akc_seaweed"
+      ]
+    }
+  ],
+  "image_prompt": "Small frozen balls of white rice and pink salmon flecked with dark green nori, on a parchment tray."
+}

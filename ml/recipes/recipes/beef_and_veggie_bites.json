@@ -1,0 +1,93 @@
+{
+  "id": "beef_and_veggie_bites",
+  "status": "draft",
+  "title": "Beef & veggie oat bites",
+  "summary": "Little baked bites of lean beef crumbles, peas and carrot held together with egg and oats.",
+  "kind": "treat",
+  "ingredients": [
+    {
+      "ingredient": "lean_beef",
+      "grams": 150,
+      "note": "cooked, drained, unseasoned"
+    },
+    {
+      "ingredient": "peas",
+      "grams": 60,
+      "note": "frozen, thawed (not canned)"
+    },
+    {
+      "ingredient": "carrot",
+      "grams": 60,
+      "note": "finely grated"
+    },
+    {
+      "ingredient": "egg_for_baking",
+      "grams": 50,
+      "note": "1 egg"
+    },
+    {
+      "ingredient": "oats_dry",
+      "grams": 80,
+      "note": "rolled oats"
+    }
+  ],
+  "steps": [
+    "Heat the oven to 180 °C (350 °F) and line a baking tray.",
+    "Brown the beef in a dry pan until no pink remains, drain off the fat and let it cool.",
+    "Mash the peas lightly, then mix with the beef, carrot, egg and oats into a firm dough.",
+    "Roll into marble-sized balls, flatten slightly and bake 20–25 minutes until firm and cooked through.",
+    "Cool completely before serving."
+  ],
+  "active_minutes": 20,
+  "passive_minutes": 25,
+  "yield": {
+    "count": 30,
+    "unit": "bite"
+  },
+  "life_stages": [
+    "adult",
+    "senior"
+  ],
+  "tags": [
+    "baked",
+    "high_protein",
+    "make_ahead",
+    "training_treat"
+  ],
+  "storage": "Once fully cooled, keep in an airtight container in the fridge for up to a week, or freeze for up to a month.",
+  "sources": {
+    "akc_beef": {
+      "title": "AKC: Can Dogs Eat Hamburgers?",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-hamburger/"
+    },
+    "akc_peas": {
+      "title": "AKC: Can Dogs Eat Peas?",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-peas/"
+    },
+    "akc_egg": {
+      "title": "AKC: Can Dogs Eat Eggs? Benefits, Risks, and How to Feed Them",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-eggs/"
+    }
+  },
+  "safety_notes": [
+    {
+      "text": "Use plain cooked beef only, with no onion, garlic, salt or seasoning, and drain the fat.",
+      "src": [
+        "akc_beef"
+      ]
+    },
+    {
+      "text": "Use fresh or frozen peas, never canned ones, which carry too much salt.",
+      "src": [
+        "akc_peas"
+      ]
+    },
+    {
+      "text": "The egg is fully baked into the bites; serve eggs cooked, never raw.",
+      "src": [
+        "akc_egg"
+      ]
+    }
+  ],
+  "image_prompt": "Small round golden-brown baked bites flecked with green peas and orange carrot, piled on a parchment-lined tray, soft daylight."
+}

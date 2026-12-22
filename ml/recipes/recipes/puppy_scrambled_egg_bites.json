@@ -1,0 +1,52 @@
+{
+  "id": "puppy_scrambled_egg_bites",
+  "status": "draft",
+  "title": "Puppy scrambled egg bites",
+  "summary": "Plain eggs scrambled without oil and broken into tiny soft pieces for little mouths.",
+  "kind": "treat",
+  "ingredients": [
+    {
+      "ingredient": "egg",
+      "grams": 100,
+      "note": "2 eggs, nothing added"
+    }
+  ],
+  "steps": [
+    "Whisk the eggs with nothing added.",
+    "Cook in a non-stick pan over low heat with no oil or butter, stirring, until fully set with no runny parts.",
+    "Cool, then break into tiny pieces."
+  ],
+  "active_minutes": 10,
+  "passive_minutes": 0,
+  "yield": {
+    "count": 20,
+    "unit": "bite"
+  },
+  "life_stages": [
+    "puppy",
+    "adult",
+    "senior"
+  ],
+  "tags": [
+    "stovetop",
+    "soft",
+    "high_protein",
+    "training_treat"
+  ],
+  "storage": "Refrigerate in a sealed container and use within 3 days.",
+  "sources": {
+    "akc_egg": {
+      "title": "AKC: Can Dogs Eat Eggs? Benefits, Risks, and How to Feed Them",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-eggs/"
+    }
+  },
+  "safety_notes": [
+    {
+      "text": "Serve eggs cooked and plain, with no seasoning.",
+      "src": [
+        "akc_egg"
+      ]
+    }
+  ],
+  "image_prompt": "Small soft pieces of plain yellow scrambled egg on a white saucer, soft morning light."
+}

@@ -1,0 +1,83 @@
+{
+  "id": "frozen_turkey_squash_toy_filling",
+  "status": "draft",
+  "title": "Frozen turkey & squash toy filling",
+  "summary": "Turkey, butternut squash and green beans mashed together and frozen inside a chew toy.",
+  "kind": "treat",
+  "ingredients": [
+    {
+      "ingredient": "turkey_breast",
+      "grams": 80,
+      "note": "cooked, skinless, boneless"
+    },
+    {
+      "ingredient": "butternut_squash",
+      "grams": 120,
+      "note": "cooked, no seeds or skin"
+    },
+    {
+      "ingredient": "green_beans",
+      "grams": 40,
+      "note": "cooked plain, chopped small"
+    }
+  ],
+  "steps": [
+    "Cook the turkey plain until no pink remains (74 °C / 165 °F) and steam the squash and green beans until soft; cool.",
+    "Chop the turkey finely and mash everything together.",
+    "Pack the mix into a hollow chew toy and freeze upright for at least 4 hours.",
+    "Choose a toy that is too large to swallow, supervise while your dog works on it and wash it after each use."
+  ],
+  "active_minutes": 20,
+  "passive_minutes": 240,
+  "yield": {
+    "count": 16,
+    "unit": "tablespoon"
+  },
+  "life_stages": [
+    "adult",
+    "senior"
+  ],
+  "tags": [
+    "frozen",
+    "stovetop",
+    "high_protein",
+    "summer",
+    "make_ahead"
+  ],
+  "storage": "Keep frozen in a sealed container and use within a month; never refreeze thawed pieces.",
+  "sources": {
+    "akc_green_beans": {
+      "title": "AKC: Can Dogs Eat Green Beans?",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-have-green-beans/"
+    },
+    "akc_squash": {
+      "title": "AKC: Can Dogs Eat Squash?",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-squash/"
+    },
+    "akc_turkey": {
+      "title": "AKC: Can Dogs Eat Turkey? Benefits, Risks, and Safety Tips",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-turkey/"
+    }
+  },
+  "safety_notes": [
+    {
+      "text": "Remove the skin, fat and any bones before using turkey.",
+      "src": [
+        "akc_turkey"
+      ]
+    },
+    {
+      "text": "Cook the squash plain and remove the seeds and skin first.",
+      "src": [
+        "akc_squash"
+      ]
+    },
+    {
+      "text": "Use plain, unsalted green beans; they add bulk with few calories.",
+      "src": [
+        "akc_green_beans"
+      ]
+    }
+  ],
+  "image_prompt": "A hollow chew toy stuffed with a frozen mash of pale turkey, orange squash and flecks of green bean."
+}

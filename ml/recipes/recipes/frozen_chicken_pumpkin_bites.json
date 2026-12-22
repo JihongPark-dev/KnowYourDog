@@ -1,0 +1,81 @@
+{
+  "id": "frozen_chicken_pumpkin_bites",
+  "status": "draft",
+  "title": "Frozen chicken & pumpkin bites",
+  "summary": "Blended chicken and pumpkin frozen in tiny molds for a cool, plain treat.",
+  "kind": "treat",
+  "ingredients": [
+    {
+      "ingredient": "chicken_breast",
+      "grams": 100,
+      "note": "cooked, boneless, skinless"
+    },
+    {
+      "ingredient": "pumpkin_puree",
+      "grams": 200,
+      "note": "plain, not pie filling"
+    },
+    {
+      "ingredient": "water",
+      "grams": 60
+    }
+  ],
+  "steps": [
+    "Simmer the chicken in water until cooked through with no pink inside; let it cool.",
+    "Blend the chicken with the pumpkin and 60 ml water until smooth.",
+    "Pipe or spoon into small silicone molds, about 24 bites, and freeze until solid."
+  ],
+  "active_minutes": 15,
+  "passive_minutes": 240,
+  "yield": {
+    "count": 24,
+    "unit": "bite"
+  },
+  "life_stages": [
+    "puppy",
+    "adult",
+    "senior"
+  ],
+  "tags": [
+    "frozen",
+    "sensitive_stomach",
+    "summer",
+    "make_ahead"
+  ],
+  "storage": "Keep frozen in a sealed container and use within a month.",
+  "sources": {
+    "akc_chicken": {
+      "title": "AKC: Can Dogs Eat Chicken?",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-chicken/"
+    },
+    "akc_pumpkin": {
+      "title": "AKC: Can Pumpkin Help Dogs With Diarrhea? Benefits, Dosage, & Tips",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-pumpkin-help-with-dog-diarrhea/"
+    },
+    "akc_upset": {
+      "title": "AKC: Best Foods to Soothe Your Dog's Upset Stomach",
+      "url": "https://www.akc.org/expert-advice/nutrition/food-for-dogs-stomach-upset/"
+    }
+  },
+  "safety_notes": [
+    {
+      "text": "Use boneless, skinless chicken with no seasoning, cooked all the way through.",
+      "src": [
+        "akc_chicken"
+      ]
+    },
+    {
+      "text": "Use plain pumpkin only, never pumpkin pie filling.",
+      "src": [
+        "akc_pumpkin"
+      ]
+    },
+    {
+      "text": "Plain chicken, white rice and pumpkin are bland foods often offered for an upset stomach.",
+      "src": [
+        "akc_upset"
+      ]
+    }
+  ],
+  "image_prompt": "Tiny frozen orange paw-shaped bites popped out of a silicone mold onto a cold plate, summer light."
+}

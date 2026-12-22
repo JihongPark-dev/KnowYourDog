@@ -1,0 +1,221 @@
+{
+  "id": "miniature_poodle",
+  "status": "verified",
+  "reviewed_by": "JihongPark-dev (provisional: owner sign-off, not checked line by line)",
+  "reviewed_on": "2026-12-20",
+  "sources": {
+    "fci": {
+      "title": "FCI breed standard No. 172: Caniche",
+      "url": "https://www.fci.be/Nomenclature/Standards/172g09-en.pdf"
+    },
+    "rkc": {
+      "title": "The Royal Kennel Club: Miniature Poodle breed information",
+      "url": "https://www.royalkennelclub.com/search/breeds-a-to-z/breeds/utility/poodle-miniature/"
+    },
+    "ckc": {
+      "title": "Canadian Kennel Club: Miniature Poodle breed information",
+      "url": "https://www.ckc.ca/en/breed/miniature-poodle/"
+    },
+    "akc": {
+      "title": "American Kennel Club: Miniature Poodle breed information",
+      "url": "https://www.akc.org/dog-breeds/poodle-miniature/"
+    }
+  },
+  "facts": {
+    "origin": {
+      "value": "France",
+      "src": [
+        "fci"
+      ],
+      "auto": true
+    },
+    "bred_for": {
+      "value": "Companion today; Poodles were originally water dogs used for duck hunting",
+      "src": [
+        "fci"
+      ]
+    },
+    "energy": {
+      "value": "moderate",
+      "src": [
+        "rkc"
+      ],
+      "auto": true
+    },
+    "grooming": {
+      "value": "high",
+      "src": [
+        "rkc"
+      ],
+      "auto": true
+    },
+    "shedding": {
+      "value": "low",
+      "src": [
+        "rkc"
+      ],
+      "auto": true
+    },
+    "height_cm": {
+      "value": [28, 35],
+      "src": [
+        "fci"
+      ]
+    },
+    "temperament": {
+      "value": "Loyal, friendly and joyful; learns readily and is easy to train",
+      "src": [
+        "fci"
+      ]
+    },
+    "coat": {
+      "value": "Profuse, fine, woolly coat in tight even curls (or cords); solid and parti-colours",
+      "src": [
+        "fci"
+      ]
+    },
+    "lifespan_years": {
+      "value": [10, 18],
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "barking": {
+      "value": "high",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "trainability": {
+      "value": "high",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    }
+  },
+  "health": [
+    {
+      "condition": "Recommended health screening",
+      "note": "Breeding dogs of this breed are recommended to have: DNA Test for Osteochondrodysplasia (OC); DNA Test for Progressive retinal atrophy (prcd-PRA); Eye testing using the BVA/KC/ISDS Eye Scheme; Hip testing (for hip dysplasia) using the BVA/KC Hip Dysplasia Scheme. Ask the breeder for results.",
+      "src": [
+        "rkc"
+      ],
+      "auto": true
+    }
+  ],
+  "fun_facts": [
+    {
+      "text": "The French name 'caniche' comes from 'cane', a female duck: Poodles were originally water dogs used for duck hunting.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "The classic show clip has a purpose: the hindquarters were shaved to help the dog swim, and the 'pom-poms' kept joints and tail tip warm.",
+      "src": [
+        "rkc"
+      ]
+    },
+    {
+      "text": "The Miniature is meant to look like a scaled-down Medium Poodle with the same proportions; FCI recognises four Poodle sizes in all.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "Breeders scaled the Miniature down from the Standard Poodle, and it was accepted as its own variety in the early 1900s.",
+      "src": [
+        "ckc"
+      ]
+    },
+    {
+      "text": "Miniature Poodles were stars of the circus ring.",
+      "src": [
+        "ckc"
+      ]
+    },
+    {
+      "text": "Of the Standard, Miniature and Toy, the Miniature is the liveliest and needs the most mental and physical activity.",
+      "src": [
+        "ckc"
+      ]
+    },
+    {
+      "text": "A bored Miniature Poodle will come up with its own ways to have fun.",
+      "src": [
+        "ckc"
+      ]
+    },
+    {
+      "text": "It shines in fast-paced sports like agility, flyball, barn hunt and disc.",
+      "src": [
+        "ckc"
+      ]
+    },
+    {
+      "text": "It is happy to cuddle, but only once its need for exercise and mental work has been met.",
+      "src": [
+        "ckc"
+      ]
+    },
+    {
+      "text": "Poodle coats do not shed and can be kept brushed out or grown into cords.",
+      "src": [
+        "ckc"
+      ]
+    }
+  ],
+  "_review_notes": "Drafted from the FCI standard and Royal Kennel Club page. Height from the FCI Miniature variety only ('over 28 cm up to 35 cm'). FCI (standard No. 172) gives France as country of origin, but the RKC page says the Poodle originates in Germany; origin kept as France (FCI), reviewer to decide. FCI gives no weight for any variety. Lifespan omitted: RKC only states 'over 12 years' (not a range); add from a vet source (e.g. VetCompass) if available. 2026-12-21 CKC: CKC speaks of three Poodle varieties; FCI recognises four sizes (no conflict for this variety).",
+  "_extracted": {
+    "fci": {
+      "brief historical summary": "Etymologically, the French word “ caniche ” (Poodle) comes from “ cane ”, the French word for a female duck. In other countries, the name of the breed is associated with splashing around in water. Originally, this dog was used for wildfowling. It descends from the Barbet of which it has conserved many characteristics. In 1743, it was called the “ caniche ”: the female of the barbet in French. Thereafter the Barbet and the Caniche (Poodle) were gradually separated. Breeders worked hard to obtain original subjects. The Poodle became very popular as a companion dog because of its friendly, joyful and loyal character and also because of its four sizes and different colours which everyone can choose according to preference.",
+      "temperament": "A dog renowned for its loyalty, capable of learning and being trained thus making it a particularly pleasant companion dog.",
+      "general appearance": "Dog of medium proportions, with a characteristic frizzy coat which is either curly or corded. The appearance is that of an intelligent dog, constantly alert and active, harmoniously built, giving an impression of elegance and pride.",
+      "coat": "Hair: Curly Coat: Profuse of fine, woolly texture, very frizzy, elastic and resistant to pressure of the hand. It should be thick, well furnished, of equal length and form even curls. Corded Coat: Profuse of fine, woolly texture and dense, forming characteristic cords which should measure at least 20 cm. Colour: Solid colour s: Black, white, brown. Brown should be deep, rather dark, uniform and warm. Any white marking in black and brown coats is highly undesirable. Grey, fawn Beige and its paler derivatives are not admitted. Grey must be uniform, deep, neither blackish nor whitish , but depending on age may present some shades of grey . Fawn must be uniform. Can go from pale fawn to red fawn or even be orange fawn (apricot). Eyelids, nose, lips, gums, palate, natural orifices, scrotum and pads are well pigmented. For light fawn subjects, all pigmentation should be as dark as possible. Any white marking in grey and fawn coats is highly undesirable. Other colours: Parti-coloured dogs, two colours Predominance of white colour, with the other being distributed irregularly: Black and white. Blue/grey and white. Fawn and white. Brown and white. (Some patches can appear on the white parts on the legs or the body, but they are not sought after) Predominance of a clear colour with white parts on the legs, forechest and sometimes a mask on the muzzle and/or tip of the tail (dogs with mantle, tuxedo) Brown coloured back Black coloured back Dogs with fawn coat colour: (predominance of on",
+      "size and weight": "The sexual dimorphism must be clearly visible in all varieties. Standard Poodles: Over 45 cm up to 60 cm with a tolerance of +2 cm. The Standard Poodle must be the enlarged and developed replica of the Medium Poodle of which it retains the same characteristics. Medium Poodles: Over 35 cm up to 45 cm. Miniature Poodles: Over 28 cm up to 35 cm. The Miniature Poodle must display the appearance of a reduced Medium Poodle, retaining as much as possible the same proportions and without presenting any sign of dwarfism. Toy Poodles: Over 24 cm (with a tolerance of -1cm) up to 28 cm (sought after ideal: 25 cm). The Toy Poodle maintains, in its ensemble, the aspect of a Miniature Poodle and the same general proportions complying with all the points of the standard. Any sign of dwarfism is excluded; only the external occipital protuberance may be less pronounced."
+    },
+    "rkc": {
+      "Size": "Small-Medium",
+      "Exercise": "Up to 1 hour per day",
+      "Grooming": "Every day",
+      "Coat length": "Medium",
+      "Sheds": "No",
+      "Lifespan": "Over 12 years",
+      "Town or country": "Either"
+    },
+    "rkc_text": [
+      "The Poodle originates in Germany, where it was bred as a water retriever, used by duck hunters. The ancestors of the breed were various water dogs of Europe. The trim, which is sometimes viewed as a fashionable fancy trim for show dogs, is in fact traditional and very practical: the hindquarters being clipped to aid the dog’s propulsion in swimming and the protective bands of hair (now fancifully called pom-poms) left on the joints and tip of the tail for protection from cold.",
+      "The Kennel Club recognises three varieties, differentiated by size. All share the same standard. The Miniature and the Toy varieties are a result of scaling down and capturing the same features in a smaller mould. Earlier Standards recommended that the traditional lion trim was used in the show ring. More recently it has been acceptable to show Poodles in other types of trim.",
+      "Non-breed-standard colour means that the colour is not accepted within the breed standard and whilst some dogs within the breed may be this colour, it is advised to only select a dog that fits within the breed standards for all points.",
+      "Colour is only one consideration when picking a breed or individual dog. Health and temperament should always be a priority over colour.",
+      "You can also view the inbreeding coefficient calculation for a puppy's parents, or for a dog you're thinking of breeding from.",
+      "You can read more about the breeding for health framework here, and watch this space as we update and progress this framework to apply to your breed",
+      "Currently no points of concern specific to this breed have been identified for special attention by judges, other than those covered routinely by The Kennel Club's breed standard.",
+      "There are not currently any additional breed specific restrictions in place for this breed.",
+      "Looking for a Poodle (Miniature)? Explore our list of puppies and rescue dogs for sale near you.",
+      "Use our Find a Club service to locate a breed club who can offer support and advice for the breed you're interested in.",
+      "The Royal Kennel Club's Find a Puppy service connects you with breeders who have puppies available. Search our register, and let's help you find your new best friend.",
+      "At Royal Kennel Club Pet Insurance, we want you to focus on getting the best possible treatment for your dog without worrying about the cost."
+    ],
+    "ckc_text": {
+      "Summary": "A high-energy and lively clown the Miniature Poodle deviates from the other varieties with its vivacious demeanour and boundless energy.",
+      "Origin": "The variety was bred down from the Standard Poodle and gained acceptance as a distinct variety in the early 1900s. The livelier of the three varieties of Poodle, the Miniature Poodle excelled in performance in the circus and as a smaller companion.",
+      "Temperament": "The Miniature Poodle is an intelligent, quick-to-learn dog that requires mental stimulation. Bored Miniature Poodles will find unique ways to entertain themselves.",
+      "Activity Level": "Miniature Poodles excel at high-energy performance sports such as agility, flyball, barn hunt and disc sports. They are happy to cuddle but only after mental and exercise needs are met",
+      "Coat": "The Poodle has a non-shedding coat that is dense, harsh, and curly. The coat may be brushed or corded.",
+      "Colour": "Apricot, Apricot & White, Black, Black & White, Black White & Tan, Black, Tan Points, Blue, Blue & White, Blue White & Tan, Blue, Tan Points, Brown, Brown & White, Brown White & Tan, Brown, Tan Points, Cafe Au Lait, Chocolate, Chocolate & White, Cream, Cream & White, Grey, Grey & White, Red, Red & White, Silver, Silver & White, Silver Beige, White, White & Apricot, White & Black, White & Blue, White & Brown, White & Chocolate, White & Cream, White & Grey, White & Red, White & Silver, White Black & Tan",
+      "Grooming": "Regular grooming of the coat is necessary. However, the extent of grooming requirements can be adjusted depending on the trim of choice. A short pet trim will require less maintenance than the intensive style seen in the show ring.",
+      "Training, Socialization & Breed Specific Traits": "This variety typically requires more mental and physical stimulations than its Standard and Toy counterparts",
+      "Health": "The patellae, hips, eyes and teeth are health concerns to note."
+    },
+    "akc_text": {
+      "Summary": "Whether Standard, Miniature, or Toy, and either black, white, or apricot, the Poodle stands proudly among dogdom’s true aristocrats. Beneath the curly, low-allergen coat is an elegant athlete and companion for all reasons and seasons.",
+      "General Appearance": "That of a very active, intelligent and elegant-appearing dog, squarely built, well proportioned, moving soundly and carrying himself proudly. Properly clipped in the traditional fashion and carefully groomed, the Poodle has about him an air of distinction and dignity peculiar to himself. Size: The Miniature Poodle is 15 inches or under at the highest point of the shoulders, with a minimum height in excess of 10 inches. Any Poodle which is over 15 inches or is 10 inches or less at the highest point of the shoulders shall be disqualified from competition as a Miniature Poodle. Proportion: To insure the desirable squarely built appearance, the length of body measured from the breastbone to the point of the rump approximates the height from the highest point of the shoulders to the ground. Substance: Bone and muscle of both forelegs and hindlegs are in proportion to size of dog.",
+      "Coat": "Coat: (a) Quality - (1) Curly: of naturally harsh texture, dense throughout. (2) Corded: hanging in tight even cords of varying length; longer on mane or body coat, head, and ears; shorter on puffs, bracelets, and pompons. (b) Clip - A Poodle under 12 months may be shown in the \"Puppy\" clip. In all regular classes, Poodles 12 months or over must be shown in the \"English Saddle\" or \"Continental\" clip. In the Stud Dog and Brood Bitch classes and in a non-competitive Parade of Champions, Poodles may be shown in the \"Sporting\" clip. A Poodle shown in any other type of clip shall be disqualified. (1) \"Puppy\" - A Poodle under a year old may be shown in the \"Puppy\" clip with the coat long. The face, throat, feet and base of the tail are shaved. The entire shaven foot is visible. There is a pompon on the end of the tail. In order to give a neat appearance and a smooth unbroken line, shaping of the coat is permissible. (2) \"English Saddle\" - In the \"English Saddle\" clip, the face, throat, feet, forelegs and base of the tail are shaved, leaving puffs on the forelegs and a pompon on the end of the tail. The hindquarters are covered with a short blanket of hair except for a curved shaved area on each flank and two shaved bands on each hindleg. The entire shaven foot and a portion of the shaven leg above the puff are visible. The rest of the body is left in full coat but may be shaped in order to insure overall balance. (3) \"Continental\" - In the \"Continental\" clip, the face, throat, feet, and base of the tail are shaved. The hindquarters are shaved with pompons (optional) on the hips. The legs are shaved, leaving bracelets on the hindlegs and puffs on the forelegs. There is a pompon on the end of the tail. The entire shaven foot and a portion of the shaven foreleg above the puff are visible. The rest of the body is left in full coat but may be shaped in order to insure overall balance. (4) \"Sporting\" - In the \"Sporting\" clip, a Poodle shall be shown with face, feet, throat, and base of tail shaved, leaving a scissored cap on the top of the head and a pompon on the end of the tail. The rest of the body, and legs are clipped or scissored to follow the outline of the dog leaving a short blanket of coat no longer than one inch in length. The hair on the legs may be slightly longer than that on the body. In all clips the hair of the topknot may be left free or held in place by elastic bands. The hair is only of sufficient length to present a smooth outline. \"Topknot\" refers only to hair on the skull, from stop to occiput. This is the only area where elastic bands may be used. Color: The coat is an even and solid color at the skin. In blues, grays, silvers, browns, cafe-au- laits, apricots and creams the coat may show varying shades of the same color. This is frequently present in the somewhat darker feathering of the ears and in the tipping of the ruff. While clear colors are definitely preferred, such natural variation in the shading of the coat is not to be considered a fault. Brown and cafe-au-lait Poodles have liver-colored noses, eye-rims and lips, dark toenails and dark amber eyes. Black, blue, gray, silver, cream and white Poodles have black noses, eye-rims and lips, black or self colored toenails and very dark eyes. In the apricots while the foregoing coloring is preferred, liver-colored noses, eye-rims and lips, and amber eyes are permitted but are not desirable. Major fault: color of nose, lips and eye-rims incomplete, or of wrong color for color of dog. Parti-colored dogs shall be disqualified. The coat of a parti-colored dog is not an even solid color at the skin but is of two or more colors."
+    }
+  },
+  "_provisional": true
+}

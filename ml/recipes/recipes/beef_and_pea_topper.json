@@ -1,0 +1,69 @@
+{
+  "id": "beef_and_pea_topper",
+  "status": "draft",
+  "title": "Beef, pea & rice topper",
+  "summary": "Plain lean beef crumbles with green peas and white rice, an easy mix to stir into a meal.",
+  "kind": "topper",
+  "ingredients": [
+    {
+      "ingredient": "lean_beef",
+      "grams": 150,
+      "note": "cooked, drained, unseasoned"
+    },
+    {
+      "ingredient": "peas",
+      "grams": 80,
+      "note": "frozen (not canned)"
+    },
+    {
+      "ingredient": "white_rice",
+      "grams": 150,
+      "note": "cooked"
+    }
+  ],
+  "steps": [
+    "Brown the beef in a dry pan, breaking it into small crumbles, until no pink remains; drain the fat.",
+    "Boil the frozen peas for 3–4 minutes and drain.",
+    "Stir the beef and peas into the cooked rice and let it cool before serving."
+  ],
+  "active_minutes": 15,
+  "passive_minutes": 5,
+  "yield": {
+    "count": 20,
+    "unit": "tablespoon"
+  },
+  "life_stages": [
+    "adult",
+    "senior"
+  ],
+  "tags": [
+    "stovetop",
+    "high_protein"
+  ],
+  "storage": "Refrigerate in a sealed container and use within 3 days.",
+  "sources": {
+    "akc_beef": {
+      "title": "AKC: Can Dogs Eat Hamburgers?",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-hamburger/"
+    },
+    "akc_peas": {
+      "title": "AKC: Can Dogs Eat Peas?",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-peas/"
+    }
+  },
+  "safety_notes": [
+    {
+      "text": "Use plain cooked beef with no onion, garlic, salt or toppings, broken into small pieces.",
+      "src": [
+        "akc_beef"
+      ]
+    },
+    {
+      "text": "Use fresh or frozen peas, never canned ones, which carry too much salt.",
+      "src": [
+        "akc_peas"
+      ]
+    }
+  ],
+  "image_prompt": "Browned beef crumbles, green peas and fluffy white rice mixed in a small ceramic bowl, simple background."
+}

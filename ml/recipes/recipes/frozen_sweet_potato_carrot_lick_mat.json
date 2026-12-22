@@ -1,0 +1,72 @@
+{
+  "id": "frozen_sweet_potato_carrot_lick_mat",
+  "status": "draft",
+  "title": "Frozen sweet potato & carrot lick-mat spread",
+  "summary": "Soft cooked sweet potato and carrot whipped into a bright orange spread for a frozen lick mat.",
+  "kind": "treat",
+  "ingredients": [
+    {
+      "ingredient": "sweet_potato",
+      "grams": 150,
+      "note": "cooked, peeled, plain"
+    },
+    {
+      "ingredient": "carrot",
+      "grams": 60,
+      "note": "peeled, steamed soft"
+    },
+    {
+      "ingredient": "water",
+      "grams": 30
+    }
+  ],
+  "steps": [
+    "Steam the peeled carrot until very soft, then cool.",
+    "Mash the sweet potato and carrot with the water until completely smooth.",
+    "Press a thin layer into a lick mat and freeze for at least 2 hours.",
+    "Give the frozen mat for a short supervised session, then wash it well."
+  ],
+  "active_minutes": 15,
+  "passive_minutes": 120,
+  "yield": {
+    "count": 12,
+    "unit": "tablespoon"
+  },
+  "life_stages": [
+    "adult",
+    "senior"
+  ],
+  "tags": [
+    "frozen",
+    "stovetop",
+    "soft",
+    "summer",
+    "make_ahead"
+  ],
+  "storage": "Keep frozen in a sealed container or bag and use within a month.",
+  "sources": {
+    "akc_carrot": {
+      "title": "AKC: Can Dogs Eat Carrots? Are Carrots Good for Dogs? Can Dogs Have Carrots?",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-carrots/"
+    },
+    "akc_sweet_potato": {
+      "title": "AKC: Can Dogs Eat Sweet Potatoes?",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-sweet-potatoes/"
+    }
+  },
+  "safety_notes": [
+    {
+      "text": "Cook and peel the sweet potato and keep it plain; never give it raw.",
+      "src": [
+        "akc_sweet_potato"
+      ]
+    },
+    {
+      "text": "Plain carrot is a low-calorie, crunchy vegetable for dogs.",
+      "src": [
+        "akc_carrot"
+      ]
+    }
+  ],
+  "image_prompt": "A lick mat swirled with a bright orange sweet potato and carrot spread, frozen with a light frost."
+}

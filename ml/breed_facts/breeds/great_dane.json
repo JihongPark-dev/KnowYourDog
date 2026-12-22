@@ -1,0 +1,216 @@
+{
+  "id": "great_dane",
+  "status": "verified",
+  "reviewed_by": "JihongPark-dev (provisional: owner sign-off, not checked line by line)",
+  "reviewed_on": "2026-12-20",
+  "sources": {
+    "fci": {
+      "title": "FCI breed standard No. 235: Deutsche Dogge",
+      "url": "https://www.fci.be/Nomenclature/Standards/235g02-en.pdf"
+    },
+    "rkc": {
+      "title": "The Royal Kennel Club: Great Dane breed information",
+      "url": "https://www.royalkennelclub.com/search/breeds-a-to-z/breeds/working/great-dane/"
+    },
+    "ckc": {
+      "title": "Canadian Kennel Club: Great Dane breed information",
+      "url": "https://www.ckc.ca/en/breed/great-dane/"
+    },
+    "akc": {
+      "title": "American Kennel Club: Great Dane breed information",
+      "url": "https://www.akc.org/dog-breeds/great-dane/"
+    }
+  },
+  "facts": {
+    "height_cm": {
+      "value": [72.0, 90.0],
+      "src": [
+        "fci"
+      ],
+      "auto": true
+    },
+    "origin": {
+      "value": "Germany",
+      "src": [
+        "fci"
+      ],
+      "auto": true
+    },
+    "bred_for": {
+      "value": "Companion, watch and guard dog; its ancestors hunted wild boar",
+      "src": [
+        "fci",
+        "rkc"
+      ]
+    },
+    "energy": {
+      "value": "high",
+      "src": [
+        "rkc"
+      ],
+      "auto": true
+    },
+    "grooming": {
+      "value": "low",
+      "src": [
+        "rkc"
+      ],
+      "auto": true
+    },
+    "temperament": {
+      "value": "Friendly, loving and devoted; may be reserved with strangers",
+      "src": [
+        "fci"
+      ]
+    },
+    "coat": {
+      "value": "Very short, dense, smooth and glossy; fawn, brindle, harlequin, merle, black or blue",
+      "src": [
+        "fci"
+      ]
+    },
+    "lifespan_years": {
+      "value": [7, 10],
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "barking": {
+      "value": "moderate",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "shedding": {
+      "value": "moderate",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "trainability": {
+      "value": "moderate",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    }
+  },
+  "health": [
+    {
+      "condition": "Recommended health screening",
+      "note": "Breeding dogs of this breed are recommended to have: DNA test for inherited myopathy of Great Danes (IMGD); Elbow testing (for elbow dysplasia) using the BVA/KC Elbow Dysplasia Scheme; Eye testing using the BVA/KC/ISDS Eye Scheme; Hip testing (for hip dysplasia) using the BVA/KC Hip Dysplasia Scheme. Ask the breeder for results.",
+      "src": [
+        "rkc"
+      ],
+      "auto": true
+    }
+  ],
+  "fun_facts": [
+    {
+      "text": "Despite the name, the Great Dane comes from Germany, where its heavier ancestors hunted wild boar in packs.",
+      "src": [
+        "rkc",
+        "ckc"
+      ]
+    },
+    {
+      "text": "In 1878 a Berlin committee grouped several big 'Dogge' types under one name, Deutsche Dogge, founding the breed.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "Its noble look has earned it the nickname 'the Apollo of dogs'.",
+      "src": [
+        "rkc",
+        "ckc"
+      ]
+    },
+    {
+      "text": "Known in Germany since the Middle Ages, it also guarded estates and served as a war dog.",
+      "src": [
+        "ckc"
+      ]
+    },
+    {
+      "text": "Germany proclaimed it the national dog in 1876.",
+      "src": [
+        "ckc"
+      ]
+    },
+    {
+      "text": "One of its earliest North American owners was 'Buffalo Bill' Cody.",
+      "src": [
+        "ckc"
+      ]
+    },
+    {
+      "text": "Early imports to North America were reportedly fierce attack dogs; American breeders get credit for the friendly Dane of today.",
+      "src": [
+        "ckc"
+      ]
+    },
+    {
+      "text": "As a giant breed, it costs more than most to feed and to keep in good health.",
+      "src": [
+        "ckc"
+      ]
+    }
+  ],
+  "_review_links": [
+    "https://en.wikipedia.org/wiki/Great_Dane"
+  ],
+  "_review_notes": "Weight and lifespan removed (were Wikidata); FCI gives no weight and RKC only states lifespan 'under 10 years'. Height uses FCI minimums/maximums (females at least 72 cm, males up to 90 cm).",
+  "_extracted": {
+    "fci": {
+      "brief historical summary": "As forerunners of the present day Great Dane, one must look at the old “Bullenbeisser” (Bulldog) as well as the « Hatz-and Saurüden » (Hunting and wild boar hounds), which were midway between the strong Mastiff of English type and the fast, handy Greyhound. The term Dogge was at first understood to mean a large, powerful dog, not of any particular breed. Later, particular names such as Ulmer Dogge, English Dogge, Great Dane, Hatzrüde (Hunting Dog), Saupacker (boarfinder) and Grosse Dogge (Great Dogge), classified these dogs according to colour and size. In the year 1878 a Committee of seven was formed in Berlin, consisting of active breeders and judges with Dr. Bodinus in the chair, which made the decision to classify all the forenamed varieties as “Deutsche Doggen” (Great Danes). Thus the foundation was laid for the breeding of a separate German breed. In the year 1880, on the occasion of a show in Berlin, the first standard for the Deutsche Dogge was laid down. This standard has been taken care of since the year 1888 by the “Deutsche Doggen Club 1888 e.V.” (German Doggen Club, registered Club 1888) and frequently been revised over the years. The present Standard meets the requirements of the F.C.I.",
+      "temperament": "Friendly, loving and devoted to his owners. Might be reserved towards strangers, but required is a confident, fearless, easily tractable, docile companion and family dog with high resistance to provocation and without aggression. Socially acceptable behaviour is of the utmost importance.",
+      "general appearance": "The Great Dane in his noble appearance combines a large, powerful well constructed body with pride, strength and elegance. By substance together with nobility, harmonious appearance, well proportioned outlines, as well as an especially expressive head, the Great Dane strikes the onlooker as a noble statue, never coarse or with refined elegance. Perfect in balance and always with clearly defined sexual dimorphism. He is the Apollo amongst all breeds.",
+      "coat": "Hair: Very short, dense, smooth and close lying, glossy. Must never be coarse, dull or a double coat. Colour: The Great Dane is bred in three separate colour varieties: Variety 1: Fawn and brindle; Variety 2: Harlequin: white and black spotted, Merle: grey and black spotted, and black; Variety 3: Blue. Fawn: Light gold fawn to deep gold fawn, evenly shaded throughout the body. Black mask desired. Small white markings on the chest are permitted. Brindle: Basic colour, light golden fawn to rich golden fawn with black stripes running with the direction of the ribs, as even and clearly defined as possible. Black mask desired. Small white markings on the chest are permitted. Harlequin (white with black splashed patches): Basic colour pure white, preferably with no ticking. Pure black patches well distributed all over the body, having the appearance of being torn. Grey or brownish patches or nuances of those colours in the black are undesirable as well as blue-grey ticking in the white. Merle (grey-black splashed patches): Basic colour grey, preferably with no ticking, with well-distributed, irregular, torn, jet-black spots over the entire body. White markings on the chest and paws are allowed. Included here are “Mantel Great Danes”, where the grey-black spotting covers the body like a mantle and the muzzle, neck, chest, belly, legs, and tail tip are white. Black: Jet black, white markings on chest and feet permitted. Included here are “Mantel Great Danes” in which the black covers",
+      "size and weight": "Height at the withers: Males: at least 80 cm, should not exceed 90 cm. Females: at least 72 cm, should not exceed 84 cm."
+    },
+    "rkc": {
+      "Size": "Extra large",
+      "Exercise": "More than 2 hours per day",
+      "Grooming": "Once a week",
+      "Coat length": "Short",
+      "Sheds": "Yes",
+      "Lifespan": "Under 10 years",
+      "Town or country": "Either"
+    },
+    "rkc_text": [
+      "Despite the name, the origins of the breed lie in Germany where its ancestors were heavier in type and used as hunting dogs, hunting in packs for wild boar. Some breed enthusiasts still believe they are a sighthound and could be classified in the Hound group. Certainly the hunting instinct is still there, although the breed is now taller and more elegant than its ancestors. He has a degree of nobility which has led him to be described as the Apollo of dogs. Despite the size, the Great Dane makes a wonderful family dog: he has dash and daring but is also kind and loyal to his family.",
+      "Over the centuries these dogs were selectively bred to become guards and search and rescue dogs. Arguably, the working group consists of some of the most heroic canines in the world, aiding humans in many walks of life, including the Boxer, Great Dane and St. Bernard. This group consists of the real specialists in their field who excel in their line of work.",
+      "Colour is only one consideration when picking a breed or individual dog, health and temperament should always be a priority over colour.",
+      "This breed also has a breed club health scheme, with further information available here",
+      "This breed can be affected by conformational concerns, more information can be found here",
+      "You can also view the inbreeding coefficient calculation for a puppy's parents, or for a dog you're thinking of breeding from.",
+      "You can read more about the breeding for health framework here, and watch this space as we update and progress this framework to apply to your breed",
+      "There are not currently any additional breed specific restrictions in place for this breed.",
+      "Looking for a Great Dane? Explore our list of puppies and rescue dogs for sale near you.",
+      "Use our Find a Club service to locate a breed club who can offer support and advice for the breed you're interested in.",
+      "The Royal Kennel Club's Find a Puppy service connects you with breeders who have puppies available. Search our register, and let's help you find your new best friend.",
+      "At Royal Kennel Club Pet Insurance, we want you to focus on getting the best possible treatment for your dog without worrying about the cost."
+    ],
+    "ckc_text": {
+      "Summary": "The Dane combines in its distinguished appearance - dignity, strength and elegance with great size and a powerful, well formed, smoothly-muscled body. The Dane must be well balanced, never appear clumsy and is always a unit - the Apollo of dogs.",
+      "Origin": "The “Apollo of Dogs” is not Danish as its name implies. The giant breed was developed in Germany, where it has been known since the Middle Ages. In the Fatherland, it is known as the Deutsche Dogge (German Mastiff) and was used originally to hunt wild boar, patrol estates and as a war dog. The aristocratic dog was proclaimed Germany’s national dog in 1876. The breed was first imported to North America in the mid-19th century and one of the earliest owners was the famous “Buffalo Bill” Cody.",
+      "Temperament": "Early imports to this continent were reported to be ferocious animals that had been used as attack dogs. American breeders are credited with transforming the breed into the even-tempered, friendly and dependable Dane of today. The Dane of today must be spirited and courageous – never timid. He is friendly and dependable.",
+      "Activity Level": "Danes enjoy outdoor activity and daily exercise. They adapt well to city or country living but need room indoors as well as out.",
+      "Coat": "The coat should be very short and thick, smooth, and glossy.",
+      "Colour": "Black, Black, white markings, Blue, Boston, Brindle, black mask, Fawn, Fawn, black mask, Harlequin, Mantled merle, Merle",
+      "Grooming": "The coat requires minimal grooming. Nails need trimming regularly.",
+      "Training, Socialization & Breed Specific Traits": "Giant breed dogs require greater financial investment for food, health care and veterinary care.",
+      "Health": "The most common health issues affecting the Great Dane are Bloat/ Gastric Dilation and Volvulus (GDV) (also referred to as Gastric Torsion), Heart [Dilated Cardiomyopathy (DCM)], Thyroid, orthopedic issues such as Hips and/or Elbow Dysplasia, Eyes (Cataracts), and Cancer. Health testing of parents can reduce the incidence."
+    },
+    "akc_text": {
+      "Summary": "The easygoing Great Dane, the mighty “Apollo of Dogs,” is a total joy to live with—but owning a dog of such imposing size, weight, and strength is a commitment not to be entered into lightly. This breed is indeed great, but not a Dane.",
+      "General Appearance": "The Great Dane combines, in its regal appearance, dignity, strength and elegance with great size and a powerful, well-formed, smoothly muscled body. It is one of the giant working breeds, but is unique in that its general conformation must be so well balanced that it never appears clumsy, and shall move with a long reach and powerful drive. It is always a unit -- the Apollo of dogs. A Great Dane must be spirited, courageous, never timid; always friendly and dependable. This physical and mental combination is the characteristic which gives the Great Dane the majesty possessed by no other breed.",
+      "Coat": "The coat shall be short, thick and clean with a smooth glossy appearance."
+    }
+  },
+  "_provisional": true
+}

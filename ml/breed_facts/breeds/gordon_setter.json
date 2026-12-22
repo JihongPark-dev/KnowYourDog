@@ -1,0 +1,222 @@
+{
+  "id": "gordon_setter",
+  "status": "verified",
+  "reviewed_by": "JihongPark-dev (provisional: owner sign-off, not checked line by line)",
+  "reviewed_on": "2026-12-21",
+  "sources": {
+    "fci": {
+      "title": "FCI breed standard No. 6: Gordon Setter",
+      "url": "https://www.fci.be/Nomenclature/Standards/006g07-en.pdf"
+    },
+    "rkc": {
+      "title": "The Royal Kennel Club: Gordon Setter breed information",
+      "url": "https://www.royalkennelclub.com/search/breeds-a-to-z/breeds/gundog/gordon-setter/"
+    },
+    "ckc": {
+      "title": "Canadian Kennel Club: Gordon Setter breed information",
+      "url": "https://www.ckc.ca/en/breed/gordon-setter/"
+    },
+    "akc": {
+      "title": "American Kennel Club: Gordon Setter breed information",
+      "url": "https://www.akc.org/dog-breeds/gordon-setter/"
+    }
+  },
+  "facts": {
+    "origin": {
+      "value": "Great Britain",
+      "src": [
+        "fci"
+      ],
+      "auto": true
+    },
+    "bred_for": {
+      "value": "Pointing gundog (setter) bred to find game birds",
+      "src": [
+        "fci"
+      ]
+    },
+    "height_cm": {
+      "value": [62.0, 66.0],
+      "src": [
+        "fci"
+      ],
+      "auto": true
+    },
+    "weight_kg": {
+      "value": [25.5, 29.5],
+      "src": [
+        "fci"
+      ],
+      "auto": true
+    },
+    "energy": {
+      "value": "high",
+      "src": [
+        "rkc"
+      ],
+      "auto": true
+    },
+    "grooming": {
+      "value": "moderate",
+      "src": [
+        "rkc"
+      ],
+      "auto": true
+    },
+    "temperament": {
+      "value": "Intelligent, dignified, bold and kind-natured",
+      "src": [
+        "fci"
+      ]
+    },
+    "coat": {
+      "value": "Flat, medium-length coat with silky feathering; glossy coal black with chestnut-red tan markings",
+      "src": [
+        "fci"
+      ]
+    },
+    "lifespan_years": {
+      "value": [12, 13],
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "barking": {
+      "value": "moderate",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "shedding": {
+      "value": "moderate",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "trainability": {
+      "value": "high",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    }
+  },
+  "health": [
+    {
+      "condition": "Recommended health screening",
+      "note": "Breeding dogs of this breed are recommended to have: DNA test for progressive retinal atrophy (PRA (rcd4); Elbow testing (for elbow dysplasia) using the BVA/KC Elbow Dysplasia Scheme; Eye testing using the BVA/KC/ISDS Eye Scheme; Hip testing (for hip dysplasia) using the BVA/KC Hip Dysplasia Scheme. Ask the breeder for results.",
+      "src": [
+        "rkc"
+      ],
+      "auto": true
+    }
+  ],
+  "fun_facts": [
+    {
+      "text": "It is named after the Duke of Gordon, who bred setters seriously at Gordon Castle in Scotland between 1800 and 1820.",
+      "src": [
+        "rkc"
+      ]
+    },
+    {
+      "text": "The Gordon is the heavyweight of the setter breeds.",
+      "src": [
+        "rkc",
+        "ckc"
+      ]
+    },
+    {
+      "text": "In the mid-1800s many of the Duke's dogs were black and white, colours thought easier to spot at work; breeding later fixed the black and tan.",
+      "src": [
+        "rkc"
+      ]
+    },
+    {
+      "text": "Its standard compares its build to a sturdy 'weight-carrying hunter'.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "It is the only setter breed from Scotland.",
+      "src": [
+        "ckc"
+      ]
+    },
+    {
+      "text": "Rumour has it that some Collie and Bloodhound ancestry went into the Gordon.",
+      "src": [
+        "ckc"
+      ]
+    },
+    {
+      "text": "A Gordon won at the world's first dog show, in Britain in 1859, though only Pointers and setters could enter.",
+      "src": [
+        "ckc"
+      ]
+    },
+    {
+      "text": "It was among the first 46 breeds officially recognised in Britain, and reached North America as early as 1840.",
+      "src": [
+        "ckc"
+      ]
+    },
+    {
+      "text": "Slower than the other setters, it is known instead for its stamina and sharp nose.",
+      "src": [
+        "ckc"
+      ]
+    }
+  ],
+  "_extracted": {
+    "fci": {
+      "temperament": "Intelligent, able and dignified. Bold, outgoing, of a kindly even disposition.",
+      "general appearance": "Stylish dog, with galloping lines. Consistent with its build which can be compared to a weight-carrying hunter. Symmetrical in conformation throughout.",
+      "size and weight": "Height at the withers: Males 66 cm. Females 62 cm. Weight: Males 29.5 kg. Females 25.5 kg."
+    },
+    "rkc": {
+      "Size": "Large",
+      "Exercise": "More than 2 hours per day",
+      "Grooming": "More than once a week",
+      "Coat length": "Medium",
+      "Sheds": "Yes",
+      "Lifespan": "Over 10 years",
+      "Town or country": "Country"
+    },
+    "rkc_text": [
+      "The heavy weight of the Setter breeds, the Gordon takes its name from the Duke of Gordon who began developing Setters seriously between 1800 and 1820 at Gordon Castle in Scotland. Although the present day Gordon Setters are black and tan, in the mid-19th century many of the dogs in the Duke of Gordon's large kennel were black and white or black/white and tan, as it was felt that these colours were easier to pick out when working. Selective breeding has now established the Gordon as the black and tan setter.",
+      "Dogs that were originally trained to find live game and/or to retrieve game that had been shot and wounded. This group is divided into four categories - Retrievers, Spaniels, Hunt/Point/Retrieve, Pointers and Setters - although many of the breeds are capable of doing the same work as the other sub-groups. They make good companions, their temperament making them ideal all-round family dogs.",
+      "Category 0: Breeds with no NBS colour registration options. Read more about Colour Watch.",
+      "Non-breed-standard colour means that the colour is not accepted within the breed standard and whilst some dogs within the breed may be this colour it is advised to only select a dog that fits within the breed standards for all points.",
+      "Colour is only one consideration when picking a breed or individual dog, health and temperament should always be a priority over colour.",
+      "This breed can be affected by conformational concerns, more information can be found here.",
+      "You can also view the inbreeding coefficient calculation for a puppy's parents, or for a dog you're thinking of breeding from.",
+      "You can read more about the breeding for health framework here, and watch this space as we update and progress this framework to apply to your breed",
+      "There are not currently any additional breed specific restrictions in place for this breed.",
+      "Looking for a Gordon Setter? Explore our list of puppies and rescue dogs for sale near you.",
+      "Use our Find a Club service to locate a breed club who can offer support and advice for the breed you're interested in.",
+      "The Royal Kennel Club's Find a Puppy service connects you with breeders who have puppies available. Search our register, and let's help you find your new best friend.",
+      "At Royal Kennel Club Pet Insurance, we want you to focus on getting the best possible treatment for your dog without worrying about the cost."
+    ],
+    "ckc_text": {
+      "Summary": "Heaviest of the setter breeds, the Gordon is the only Scottish setter and was developed by the Duke of Gordon as a working setter early in the 19th century.",
+      "Origin": "Developed in Scotland, the Gordon Setter was stabilized by Alexander, the fourth Duke of Gordon, between 1770 and 1820. His purpose was to create a larger, heavier setter to adapt to the rugged Scottish countryside. It’s rumoured that some Collie and Bloodhound genes went into the Gordon’s makeup. It was a Gordon that won at the world’s first dog show ,held in Britain in 1859. However, it should be noted that the competition was limited to Pointers and setters. In Britain, the Gordon Setter was among the first 46 breeds to be officially recognized and the breed was imported to this continent as early as 1840.",
+      "Temperament": "The Gordon Setter delights in the pleasure of being near his owners and is a devoted pet. Possessing a keen intellect and retentive memory, he’s mannerly and eager to please in the home. He may be wary of strangers.",
+      "Activity Level": "This sturdy setter is capable of turning in a full day’s work in the field. Not as fast as the other setter breeds, the Gordon is noted for its staying power and keen scenting ability. This is a breed that thrives on country living and needs lots of regular outdoor exercise.",
+      "Coat": "Think of silk and you’ll have a good idea of the Gordon’s coat. It should be soft and shining, straight or slightly waved, with long hair on the ears, stomach, chest and backs of the legs.",
+      "Colour": "Black & tan",
+      "Grooming": "The coat should be brushed regularly. Some scissoring may be necessary to neaten the overall appearance.",
+      "Health": "Many large breed, deep chested dogs have a slightly increased risk of bloat. Choose a puppy from bloodlines that health test for known breed issues such as hip dysplasia, elbow dysplasia and progressive retinal atrophy."
+    },
+    "akc_text": {
+      "Summary": "The Gordon Setter, the black avenger of the Highlands, is a substantial bird dog named for a Scottish aristocrat. Athletic and outdoorsy, Gordons are bold, confident, and resolute in the field, and sweetly affectionate by the fireside.",
+      "General Appearance": "The Gordon Setter is a good-sized, sturdily built, black and tan dog, well muscled, with plenty of bone and substance, but active, upstanding and stylish, appearing capable of doing a full day's work in the field. He has a strong, rather short back, with well sprung ribs and a short tail. The head is fairly heavy and finely chiseled. His bearing is intelligent, noble, and dignified, showing no signs of shyness or viciousness. Clear colors and straight or slightly waved coat are correct. He suggests strength and stamina rather than extreme speed. Symmetry and quality are most essential. A dog well balanced in all points is preferable to one with outstanding good qualities and defects. A smooth, free movement, with high head carriage, is typical.",
+      "Coat": "Soft and shining, straight or slightly waved, but not curly, with long hair on ears, under stomach and on chest, on back of the fore and hind legs, and on the tail. The feather which starts near the root of the tail is slightly waved or straight, having a triangular appearance, growing shorter uniformly toward the end."
+    }
+  },
+  "_review_notes": "Drafted from the FCI standard and Royal Kennel Club page. Height/weight ranges span FCI single values per sex (males 66 cm / 29.5 kg, females 62 cm / 25.5 kg). Lifespan omitted: RKC only states 'Over 10 years'. 2026-12-21 CKC: CKC dates the 4th Duke of Gordon's work to 1770-1820, RKC to 1800-1820 (existing fun fact uses RKC); not added.",
+  "_provisional": true
+}

@@ -1,0 +1,124 @@
+{
+  "id": "redbone_coonhound",
+  "status": "verified",
+  "reviewed_by": "JihongPark-dev (provisional: owner sign-off, not checked line by line)",
+  "reviewed_on": "2026-12-21",
+  "sources": {
+    "akc": {
+      "title": "American Kennel Club: Redbone Coonhound breed information",
+      "url": "https://www.akc.org/dog-breeds/redbone-coonhound/"
+    }
+  },
+  "facts": {
+    "lifespan_years": {
+      "value": [12, 15],
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "height_cm": {
+      "value": [53.3, 68.6],
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "weight_kg": {
+      "value": [20.4, 31.8],
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "barking": {
+      "value": "high",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "grooming": {
+      "value": "low",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "energy": {
+      "value": "moderate",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "shedding": {
+      "value": "moderate",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "trainability": {
+      "value": "moderate",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "origin": {
+      "value": "United States",
+      "src": [
+        "akc"
+      ]
+    },
+    "temperament": {
+      "value": "Mellow, even-tempered and kind at home; fierce on the trail",
+      "src": [
+        "akc"
+      ]
+    },
+    "coat": {
+      "value": "Short, smooth coat, coarse enough to protect it; known for its flashy red colour",
+      "src": [
+        "akc"
+      ]
+    }
+  },
+  "health": [],
+  "fun_facts": [
+    {
+      "text": "Redbones are an all-American breed.",
+      "src": [
+        "akc"
+      ]
+    },
+    {
+      "text": "Coonhound life is a rhythm of hard work, like hunting and swimming, followed by long rests.",
+      "src": [
+        "akc"
+      ]
+    },
+    {
+      "text": "It is known for an excellent 'cold nose', meaning it can follow old, faint scent trails.",
+      "src": [
+        "akc"
+      ]
+    },
+    {
+      "text": "It hunts everywhere from swamps to mountains and stays sure-footed on rough ground.",
+      "src": [
+        "akc"
+      ]
+    }
+  ],
+  "_extracted": {
+    "akc_text": {
+      "Summary": "The streamlined Redbone Coonhound, an American original, is even-tempered, mellow, and kindly at home but a tiger on the trail. Vigorous activities like hunting and swimming between long periods of rest is the rhythm of coonhound life.",
+      "General Appearance": "Hunted from swamplands to mountains, the Redbone is surefooted and swift, even on the most difficult terrain. Well-balanced, with a flashy red coat and excellent cold nose, the powerfully built Redbone mingles handsome looks with a confident air and fine hunting talents.",
+      "Coat": "Short, smooth, coarse enough to provide protection."
+    }
+  },
+  "_review_notes": "2026-12-21: written from the AKC breed page only (no FCI/RKC/CKC page). AKC gives a short summary + standard excerpts; history needs another source (UKC by hand).",
+  "_provisional": true
+}

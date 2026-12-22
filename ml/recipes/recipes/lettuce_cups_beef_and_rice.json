@@ -1,0 +1,76 @@
+{
+  "id": "lettuce_cups_beef_and_rice",
+  "status": "draft",
+  "title": "Mini lettuce cups with beef & rice",
+  "summary": "Small lettuce cups filled with crumbled plain beef and soft rice, chopped up just before serving.",
+  "kind": "treat",
+  "ingredients": [
+    {
+      "ingredient": "lean_beef",
+      "grams": 60,
+      "note": "cooked plain, fat drained, crumbled"
+    },
+    {
+      "ingredient": "white_rice",
+      "grams": 60,
+      "note": "cooked plain"
+    },
+    {
+      "ingredient": "lettuce",
+      "grams": 30,
+      "note": "washed, small inner leaves"
+    }
+  ],
+  "steps": [
+    "Use leftover plain cooked beef and rice with nothing added; crumble the beef finely.",
+    "Mix the beef and rice together.",
+    "Spoon a little into each small lettuce leaf.",
+    "Chop each filled cup into a few pieces right before serving so the leaf is easy to eat."
+  ],
+  "active_minutes": 10,
+  "passive_minutes": 0,
+  "yield": {
+    "count": 12,
+    "unit": "piece"
+  },
+  "life_stages": [
+    "adult",
+    "senior"
+  ],
+  "tags": [
+    "no_cook",
+    "high_protein"
+  ],
+  "storage": "Keep covered in the fridge and use within 3 days.",
+  "sources": {
+    "akc_hamburger": {
+      "title": "AKC: Can Dogs Eat Hamburgers?",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-hamburger/"
+    },
+    "akc_lettuce": {
+      "title": "AKC: Can Dogs Eat Lettuce?",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-lettuce/"
+    }
+  },
+  "safety_notes": [
+    {
+      "text": "Use plain cooked beef only, cut small: no onion, garlic, salt or bones.",
+      "src": [
+        "akc_hamburger"
+      ]
+    },
+    {
+      "text": "Plain lettuce leaves only, never leftover salad with onions or dressing.",
+      "src": [
+        "akc_lettuce"
+      ]
+    },
+    {
+      "text": "Wash lettuce well and chop it; whole leaves are hard to digest, and too much may cause diarrhea.",
+      "src": [
+        "akc_lettuce"
+      ]
+    }
+  ],
+  "image_prompt": "Tiny pale green lettuce cups filled with crumbled brown beef and white rice, on a simple plate."
+}

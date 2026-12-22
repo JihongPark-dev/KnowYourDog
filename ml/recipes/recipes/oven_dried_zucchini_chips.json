@@ -1,0 +1,52 @@
+{
+  "id": "oven_dried_zucchini_chips",
+  "status": "draft",
+  "title": "Oven-dried zucchini chips",
+  "summary": "Thin zucchini rounds dried slowly in the oven into light, crisp chips.",
+  "kind": "treat",
+  "ingredients": [
+    {
+      "ingredient": "zucchini",
+      "grams": 400,
+      "note": "washed, sliced 3 mm thin"
+    }
+  ],
+  "steps": [
+    "Heat the oven to 100 °C (210 °F) and line two trays with parchment.",
+    "Pat the zucchini slices dry and spread them in one layer without overlapping.",
+    "Dry for about 2½ hours, turning once, until crisp; some may need longer.",
+    "Cool completely; break larger chips for small dogs."
+  ],
+  "active_minutes": 10,
+  "passive_minutes": 150,
+  "yield": {
+    "count": 30,
+    "unit": "piece"
+  },
+  "life_stages": [
+    "adult"
+  ],
+  "tags": [
+    "baked",
+    "crunchy",
+    "low_calorie",
+    "make_ahead",
+    "summer"
+  ],
+  "storage": "Store in an airtight container in the fridge and use within a week.",
+  "sources": {
+    "akc_zucchini": {
+      "title": "AKC: Can Dogs Eat Zucchini?",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-zucchini/"
+    }
+  },
+  "safety_notes": [
+    {
+      "text": "Use plain zucchini chopped small; skip zucchini bread and seasoned dishes.",
+      "src": [
+        "akc_zucchini"
+      ]
+    }
+  ],
+  "image_prompt": "A pile of thin pale green dried zucchini chips with curled edges on parchment, bright summer light."
+}

@@ -1,0 +1,87 @@
+{
+  "id": "cod_sweet_potato_fish_pie",
+  "status": "draft",
+  "title": "Cod fish pie with sweet potato mash",
+  "summary": "Flaked cod, peas and chopped egg under sweet potato mash, a British-style fish pie for an occasional meal swap.",
+  "kind": "special_meal",
+  "ingredients": [
+    {
+      "ingredient": "cod",
+      "grams": 200,
+      "note": "cooked, boneless, flaked"
+    },
+    {
+      "ingredient": "peas",
+      "grams": 60,
+      "note": "frozen, cooked"
+    },
+    {
+      "ingredient": "egg",
+      "grams": 50,
+      "note": "1 egg, hard-boiled, chopped"
+    },
+    {
+      "ingredient": "sweet_potato",
+      "grams": 250,
+      "note": "peeled, cooked, mashed plain"
+    }
+  ],
+  "steps": [
+    "Poach the cod in plain water until it flakes, then cool and remove every bone.",
+    "Hard-boil the egg for 10 minutes, cool, peel and chop it.",
+    "Mix the cod, peas and egg in a small baking dish and spread the mashed sweet potato on top.",
+    "Bake at 180 °C (350 °F) for 15–20 minutes and cool to lukewarm before serving.",
+    "Serve it now and then in place of part of a regular meal; it is not a complete diet."
+  ],
+  "active_minutes": 20,
+  "passive_minutes": 30,
+  "yield": {
+    "count": 5,
+    "unit": "portion"
+  },
+  "life_stages": [
+    "adult",
+    "senior"
+  ],
+  "tags": [
+    "baked",
+    "high_protein",
+    "winter"
+  ],
+  "storage": "Refrigerate in a sealed container and use within 3 days.",
+  "sources": {
+    "akc_fish": {
+      "title": "AKC: Can Dogs Eat Fish?",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-fish/"
+    },
+    "akc_sweet_potatoes": {
+      "title": "AKC: Can Dogs Eat Sweet Potatoes?",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-sweet-potatoes/"
+    },
+    "akc_eggs": {
+      "title": "AKC: Can Dogs Eat Eggs? Benefits, Risks, and How to Feed Them",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-eggs/"
+    }
+  },
+  "safety_notes": [
+    {
+      "text": "Cook the fish fully with no oil or seasoning, remove all bones, and avoid high-mercury fish such as tuna.",
+      "src": [
+        "akc_fish"
+      ]
+    },
+    {
+      "text": "Sweet potato must be cooked, peeled and plain, never raw.",
+      "src": [
+        "akc_sweet_potatoes"
+      ]
+    },
+    {
+      "text": "Cook the egg fully and leave out all seasoning.",
+      "src": [
+        "akc_eggs"
+      ]
+    }
+  ],
+  "image_prompt": "A fish pie in a white dish with an orange sweet potato top, a portion lifted out showing flaky white cod, green peas and chopped egg."
+}

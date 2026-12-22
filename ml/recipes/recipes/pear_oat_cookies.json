@@ -1,0 +1,70 @@
+{
+  "id": "pear_oat_cookies",
+  "status": "draft",
+  "title": "Pear oat cookies",
+  "summary": "Soft-centred oat cookies sweetened only with grated fresh pear.",
+  "kind": "treat",
+  "ingredients": [
+    {
+      "ingredient": "pear",
+      "grams": 150,
+      "note": "core and seeds removed, grated"
+    },
+    {
+      "ingredient": "oats_dry",
+      "grams": 150,
+      "note": "blended into oat flour"
+    },
+    {
+      "ingredient": "egg_for_baking",
+      "grams": 50,
+      "note": "1 egg"
+    }
+  ],
+  "steps": [
+    "Heat the oven to 180 °C (350 °F) and line a baking tray.",
+    "Mix the grated pear with the egg, then stir in the oat flour to make a soft dough.",
+    "Drop small teaspoonfuls onto the tray and flatten them.",
+    "Bake 18–20 minutes until firm and golden at the edges; cool completely."
+  ],
+  "active_minutes": 15,
+  "passive_minutes": 20,
+  "yield": {
+    "count": 30,
+    "unit": "cookie"
+  },
+  "life_stages": [
+    "adult",
+    "senior"
+  ],
+  "tags": [
+    "baked",
+    "make_ahead"
+  ],
+  "storage": "Once fully cooled, keep in an airtight container in the fridge for up to a week, or freeze for up to a month.",
+  "sources": {
+    "akc_eggs": {
+      "title": "AKC: Can Dogs Eat Eggs? Benefits, Risks, and How to Feed Them",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-eggs/"
+    },
+    "akc_pear": {
+      "title": "AKC: Can Dogs Eat Pears?",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-pears/"
+    }
+  },
+  "safety_notes": [
+    {
+      "text": "Use fresh pear with the core and seeds removed, not canned pear.",
+      "src": [
+        "akc_pear"
+      ]
+    },
+    {
+      "text": "Bake the egg all the way through and add no seasoning.",
+      "src": [
+        "akc_eggs"
+      ]
+    }
+  ],
+  "image_prompt": "Small round golden oat cookies on a wire rack, with a fresh green pear cut in half next to them."
+}

@@ -1,0 +1,215 @@
+{
+  "id": "borzoi",
+  "status": "verified",
+  "reviewed_by": "JihongPark-dev (provisional: owner sign-off, not checked line by line)",
+  "reviewed_on": "2026-12-21",
+  "sources": {
+    "fci": {
+      "title": "FCI breed standard No. 193: Russkaya Psovaya Borzaya",
+      "url": "https://www.fci.be/Nomenclature/Standards/193g10-en.pdf"
+    },
+    "rkc": {
+      "title": "The Royal Kennel Club: Borzoi breed information",
+      "url": "https://www.royalkennelclub.com/search/breeds-a-to-z/breeds/hound/borzoi/"
+    },
+    "ckc": {
+      "title": "Canadian Kennel Club: Borzoi breed information",
+      "url": "https://www.ckc.ca/en/breed/borzoi/"
+    },
+    "akc": {
+      "title": "American Kennel Club: Borzoi breed information",
+      "url": "https://www.akc.org/dog-breeds/borzoi/"
+    }
+  },
+  "facts": {
+    "origin": {
+      "value": "Russia",
+      "src": [
+        "fci"
+      ],
+      "auto": true
+    },
+    "bred_for": {
+      "value": "Sighthound for hare, fox and wolf; also racing and coursing",
+      "src": [
+        "fci",
+        "rkc"
+      ]
+    },
+    "height_cm": {
+      "value": [68.0, 85.0],
+      "src": [
+        "fci"
+      ],
+      "auto": true
+    },
+    "energy": {
+      "value": "moderate",
+      "src": [
+        "rkc"
+      ],
+      "auto": true
+    },
+    "grooming": {
+      "value": "moderate",
+      "src": [
+        "rkc"
+      ],
+      "auto": true
+    },
+    "temperament": {
+      "value": "Calm and keen-sighted; neutral to friendly with people",
+      "src": [
+        "fci"
+      ]
+    },
+    "coat": {
+      "value": "Long, silky coat, wavy or curly, with long feathering and a neck 'muff'; many colours",
+      "src": [
+        "fci"
+      ]
+    },
+    "lifespan_years": {
+      "value": [9, 14],
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "barking": {
+      "value": "low",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "shedding": {
+      "value": "moderate",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "trainability": {
+      "value": "low",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    }
+  },
+  "health": [],
+  "fun_facts": [
+    {
+      "text": "The word Borzoi means 'swift'.",
+      "src": [
+        "rkc"
+      ]
+    },
+    {
+      "text": "Known as the wolfhound of the Russian aristocracy, Borzois hunted in pairs and held a wolf down until the hunters arrived.",
+      "src": [
+        "rkc"
+      ]
+    },
+    {
+      "text": "The breed's prototype came from crossing Tatar sighthounds of Arab origin with strong Russian Loshaya dogs that could take deer or elk.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "Borzoi-type dogs were pictured in the prayer book of Grand Prince Vasily III, father of Ivan the Terrible.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "In the 18th and 19th centuries Russian hunts could involve several hundred dogs; Grand Duke Nikolai Nikolaevich's Pershino hunt was the most famous.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "The first Borzoi standard, written by N.P. Yermolov, was adopted by the Moscow Hunting Society in 1888.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "In North America the Borzoi used to be called the Russian Wolfhound.",
+      "src": [
+        "ckc"
+      ]
+    },
+    {
+      "text": "The imperial kennels of the Czar go back as far as 1613.",
+      "src": [
+        "ckc"
+      ]
+    },
+    {
+      "text": "After the 1917 revolution many Borzois were killed as symbols of the aristocracy; dogs given abroad as gifts helped the breed survive.",
+      "src": [
+        "ckc"
+      ]
+    },
+    {
+      "text": "Normally quiet and reserved, it still loves a chance to run, and lure coursing suits it well.",
+      "src": [
+        "ckc"
+      ]
+    }
+  ],
+  "_extracted": {
+    "fci": {
+      "brief historical summary": "The history of the Borzoi dated from the XV century, to the Mongol invasion. The Tatars used sighthound of Arab origin – Koutsi , while the Russian hunters did not have sighthounds; when hunting they used extraordinary strong Loshaya dogs , who were able to catch and kill a deer or even an elk. Koutsi and Loshaya crossbreed dogs became the prototype of the Borzoi. These dogs were depicted on the prayer book belonging to Grand Prince Vasily III, Ivan the Terrible father. In XVI–XVII centuries new bloods of Polsky Chart (Polish Greyhound) added the nobility to their descendants. Having grown the fame of these dogs crossed the borders of the Russian Empire. Further development of the breed was influenced by crossbreed with the Klock – a huge, strong and fierce bearded Courland Sighthound. Their descendants became dogs without beards, with long, fine hair. They marked the beginning of “Gustopsovy” Borzoi type. The bloods of Greyhound added to the breed at the same time initiated the appearance of “Chistopsovy” Borzoi type. Bloods of Mountain (Gorsky) and Crimean Sighthounds known by their endurance were used later. The Borzoi became the result of this multi-breed crossing. The vigilance, agility and expedition of the Borzoi in pursuing the game, its ability to flash-like rush, to tackle the game deftly at once, its savageness and courage, all these important qualities proved out to be very useful when hunting the game in short in irregular terrain. The Borzois were also successfu",
+      "temperament": "Temperament is calm; visual response is well evident. Typical gaits: before the game to be found – slow trot and even walk; in chasing the game – full gallop. The attitude towards people is neutral to friendly.",
+      "general appearance": "Dog of aristocratic appearance, tall, lean and strong, harmoniously built, rather high-legged, fairly narrow in body. Slightly elongated format. Females are longer than males. Skin is thin, elastic, without folds. Muscles lean, elongated, very well developed. Bone structure is strong but not massive.",
+      "size and weight": "Desirable height at the withers: males: 75–85 cm females: 68–78 cm"
+    },
+    "rkc": {
+      "Size": "Large",
+      "Exercise": "Up to 1 hour per day",
+      "Grooming": "More than once a week",
+      "Coat length": "Medium",
+      "Sheds": "Yes",
+      "Lifespan": "Over 10 years",
+      "Town or country": "Country"
+    },
+    "rkc_text": [
+      "The Wolfhound of the Russian Aristocracy, the Borzoi's elegant curvaceous outline and luxuriant coat and long, lean head make him a memorable and imposing sight. The word Borzoi means 'swift'. Borzois hunted in pairs and held the wolf down until the hunters arrived. The breed was well established in Russia by 16th century and was probably developed from Greyhound type dogs crossed with long haired sheepdogs and imported Irish Greyhounds and wolf dogs.",
+      "Hunting with Borzoi in Russia was the pastime of the aristocracy, with the hounds followed on horseback and both dogs and horses often wearing brightly coloured hunting silks. The completion of a successful hunt was marked by a ceremonial feasting in tents. Many of the Russian aristocracy maintained large kennels of Borzoi.",
+      "Breeds originally used for hunting either by scent or by sight. The scent hounds include the Beagle and Bloodhound and the sight hounds such breeds as the Whippet and Greyhound. Many of them enjoy a significant amount of exercise and can be described as dignified, aloof but trustworthy companions.",
+      "Category 0: Breeds with no NBS colour registration options. Read more about Colour Watch.",
+      "Non-breed-standard colour means that the colour is not accepted within the breed standard and whilst some dogs within the breed may be this colour it is advised to only select a dog that fits within the breed standards for all points.",
+      "Colour is only one consideration when picking a breed or individual dog, health and temperament should always be a priority over colour.",
+      "This breed can be affected by conformational concerns, more information can be found here.",
+      "You can also view the inbreeding coefficient calculation for a puppy's parents, or for a dog you're thinking of breeding from.",
+      "You can read more about the breeding for health framework here, and watch this space as we update and progress this framework to apply to your breed",
+      "There are not currently any additional breed specific restrictions in place for this breed.",
+      "Looking for a Borzoi? Explore our list of puppies and rescue dogs for sale near you.",
+      "Use our Find a Club service to locate a breed club who can offer support and advice for the breed you're interested in.",
+      "The Royal Kennel Club's Find a Puppy service connects you with breeders who have puppies available. Search our register, and let's help you find your new best friend.",
+      "At Royal Kennel Club Pet Insurance, we want you to focus on getting the best possible treatment for your dog without worrying about the cost."
+    ],
+    "ckc_text": {
+      "Summary": "The Borzoi is a hunting sighthound bred to course hare, fox and wolves on more or less open terrain relying on sight rather than scent. To accomplish this purpose, the Borzoi must be courageous, powerful, and capable of great speed.",
+      "Origin": "Once known as the Russian Wolfhound on this continent, the Borzoi originated in Russia where it was bred by Russian aristocracy for hundreds of years. The breed is believed to have descended from the Persian Greyhound possibly mixed with coated sheepdog breeds. In a country overrun with wolves, hunting became a national pastime. The aristocracy developed the sport into a ritual with an entourage of hundreds taking part. The Borzoi was the favoured dog to course wolves and large hunt kennels were established. In fact, the imperial kennels of the Czar dated back to 1613. The first standard for the breed was drawn up in 1650. Fortunately, Borzoi were given as gifts and had become well established outside of their homeland at the time of the Russian Revolution in 1917 when many were slaughtered by the Bolsheviks who regarded them as a symbol of the aristocracy.",
+      "Temperament": "Sensitive, alert to the environment with a quiet dignity. Aggressiveness or shyness undesirable. Aloof with strangers, the Borzoi is devoted to its family. This elegant sighthound possesses a quiet, gentle nature.",
+      "Activity Level": "Though normally quiet and reserved, the breed was bred to course game and welcomes the opportunity to run. Lure coursing is an excellent activity for the breed.",
+      "Coat": "Silky in texture, never harsh, wiry or course. Coat may be flat, wavy or rather curly. Short and smooth on head and ears and hocks. Much longer on body with heavy feathering on backs of forelegs, hindquarters, tail and chest.",
+      "Colour": "Black, Black & tan, Black brindle, Brindle, Cream, Fawn, Gold & white, Grey, Red, Red sable, Sable, Silver, White, White & apricot, White & black, White & brindle, White & cream, White & fawn, White & grey, White & mahogany, White & red, White & sable, White & silver, White & tortoiseshell, White tan & black, White, black & brindle",
+      "Grooming": "Bathing and brushing on a regular basis keeps the coat clean and free of tangles.",
+      "Training, Socialization & Breed Specific Traits": "It is important for Borzoi to have carefully supervised socialization with a variety of people (adults & children), small dogs, cats or other family pets from a very young age. For their physical & emotional development regular exercise is essential. Because of their prey drive a secure high fence will ensure their safety and that of other animals.",
+      "Health": "OFA health testing requirements are; Degenerative Myleopathy, Thyroid, Heart (by echocardiogram) and CAER (eyes)."
+    },
+    "akc_text": {
+      "Summary": "Among the most impressively beautiful of all dogs, the aristocratic Borzoi is cherished for his calm, agreeable temperament. In full stride, he is a princely package of strength, grace, and glamour flying by at 35 to 40 miles per hour.",
+      "General Appearance": "The Borzoi was originally bred for the coursing of wild game on more or less open terrain, relying on sight rather than scent. To accomplish this purpose, the Borzoi needed particular structural qualities to chase, catch and hold his quarry. Special emphasis is placed on sound running gear, strong neck and jaws, courage and agility, combined with proper condition. The Borzoi should always possess unmistakable elegance, with flowing lines, graceful in motion or repose. Males, masculine without coarseness; bitches, feminine and refined.",
+      "Coat": "Long, silky (not woolly), either flat, wavy or rather curly. On the head, ears and front of legs it should be short and smooth; on the neck the frill should be profuse and rather curly. Feather on hindquarters and tail, long and profuse, less so on chest and back of forelegs."
+    }
+  },
+  "_review_notes": "No weight in FCI. Ancestry differs: FCI says Tatar 'Koutsi' sighthounds x Russian Loshaya dogs plus later Polish, Courland, Greyhound and other blood; RKC says Greyhound-type dogs x long-haired sheepdogs with Irish Greyhounds and wolf dogs. Lifespan omitted: RKC only states 'Over 10 years'. 2026-12-21 CKC: CKC says the first breed standard was drawn up in 1650, conflicting with FCI (first standard by Yermolov, 1888) - not added. CKC gives a third ancestry view (Persian Greyhound possibly x coated sheepdogs).",
+  "_provisional": true
+}

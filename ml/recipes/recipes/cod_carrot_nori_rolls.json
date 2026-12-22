@@ -1,0 +1,92 @@
+{
+  "id": "cod_carrot_nori_rolls",
+  "status": "draft",
+  "title": "Cod & carrot nori rolls",
+  "summary": "Mild cooked cod and soft carrot rolled in rice and plain nori, a sushi-night plate to share occasionally as part of a meal.",
+  "kind": "special_meal",
+  "ingredients": [
+    {
+      "ingredient": "cod",
+      "grams": 120,
+      "note": "cooked, boneless, flaked"
+    },
+    {
+      "ingredient": "white_rice",
+      "grams": 200,
+      "note": "cooked, cooled"
+    },
+    {
+      "ingredient": "nori",
+      "grams": 6,
+      "note": "1 plain unseasoned sheet, halved"
+    },
+    {
+      "ingredient": "carrot",
+      "grams": 60,
+      "note": "peeled, cut into thin sticks"
+    }
+  ],
+  "steps": [
+    "Steam or poach the cod with no oil or seasoning until opaque and flaky, then cool and check for bones.",
+    "Simmer the carrot sticks in plain water for about 5 minutes until soft, then drain and cool.",
+    "Spread rice thinly over each nori half, add a line of cod and carrot, roll tightly and seal the edge with a dab of water.",
+    "Cut into small rounds sized for your dog.",
+    "Serve it now and then in place of part of a regular meal; it is not a complete diet."
+  ],
+  "active_minutes": 20,
+  "passive_minutes": 15,
+  "yield": {
+    "count": 4,
+    "unit": "portion"
+  },
+  "life_stages": [
+    "adult",
+    "senior"
+  ],
+  "tags": [
+    "stovetop",
+    "high_protein"
+  ],
+  "storage": "Refrigerate in a sealed container and use within 3 days.",
+  "sources": {
+    "akc_seaweed": {
+      "title": "AKC: Can Dogs Eat Seaweed?",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-seaweed/"
+    },
+    "akc_fish": {
+      "title": "AKC: Can Dogs Eat Fish?",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-fish/"
+    },
+    "akc_rice": {
+      "title": "AKC: Can Dogs Eat Rice?",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-rice/"
+    }
+  },
+  "safety_notes": [
+    {
+      "text": "Never use raw fish: sushi made with raw fish can make dogs sick.",
+      "src": [
+        "akc_seaweed"
+      ]
+    },
+    {
+      "text": "Use only small amounts of plain, unseasoned nori with no soy sauce or salt.",
+      "src": [
+        "akc_seaweed"
+      ]
+    },
+    {
+      "text": "Cook the fish fully with no oil or seasoning, remove all bones, and avoid high-mercury fish such as tuna.",
+      "src": [
+        "akc_fish"
+      ]
+    },
+    {
+      "text": "Plain cooked white rice is a mild food that is easy on upset stomachs.",
+      "src": [
+        "akc_rice"
+      ]
+    }
+  ],
+  "image_prompt": "Small rice-and-nori rolls showing white flaked fish and orange carrot centres, arranged in a row on a wooden board."
+}

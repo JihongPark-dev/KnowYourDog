@@ -1,0 +1,72 @@
+{
+  "id": "frozen_salmon_zucchini_cubes",
+  "status": "draft",
+  "title": "Frozen salmon & zucchini cubes",
+  "summary": "Cooked salmon and grated zucchini frozen in water for a savoury summer cube.",
+  "kind": "treat",
+  "ingredients": [
+    {
+      "ingredient": "salmon",
+      "grams": 80,
+      "note": "cooked, skinless, boneless"
+    },
+    {
+      "ingredient": "zucchini",
+      "grams": 80,
+      "note": "washed, grated"
+    },
+    {
+      "ingredient": "water",
+      "grams": 250
+    }
+  ],
+  "steps": [
+    "Bake or poach the salmon until it flakes easily, then cool and remove every bone.",
+    "Flake the salmon and mix it with the grated zucchini.",
+    "Divide between 18 ice-cube spaces, top up with water and freeze for at least 4 hours.",
+    "Serve one at a time outdoors or on a mat, and stay nearby while your dog eats it."
+  ],
+  "active_minutes": 15,
+  "passive_minutes": 240,
+  "yield": {
+    "count": 18,
+    "unit": "cube"
+  },
+  "life_stages": [
+    "adult",
+    "senior"
+  ],
+  "tags": [
+    "frozen",
+    "stovetop",
+    "high_protein",
+    "summer",
+    "make_ahead"
+  ],
+  "storage": "Keep frozen in a sealed container and use within a month; never refreeze thawed pieces.",
+  "sources": {
+    "akc_salmon": {
+      "title": "AKC: Can Dogs Eat Salmon?",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-salmon/"
+    },
+    "akc_zucchini": {
+      "title": "AKC: Can Dogs Eat Zucchini?",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-zucchini/"
+    }
+  },
+  "safety_notes": [
+    {
+      "text": "Serve salmon only fully cooked and boneless; never raw.",
+      "src": [
+        "akc_salmon"
+      ]
+    },
+    {
+      "text": "Use plain zucchini, chopped small; skip seasoned zucchini dishes.",
+      "src": [
+        "akc_zucchini"
+      ]
+    }
+  ],
+  "image_prompt": "Frozen cubes with pink salmon flakes and green zucchini shreds, stacked in a glass dish."
+}

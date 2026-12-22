@@ -1,0 +1,231 @@
+{
+  "id": "standard_schnauzer",
+  "status": "verified",
+  "reviewed_by": "JihongPark-dev (provisional: owner sign-off, not checked line by line)",
+  "reviewed_on": "2026-12-21",
+  "sources": {
+    "fci": {
+      "title": "FCI breed standard No. 182: Schnauzer",
+      "url": "https://www.fci.be/Nomenclature/Standards/182g02-en.pdf"
+    },
+    "rkc": {
+      "title": "The Royal Kennel Club: Standard Schnauzer breed information",
+      "url": "https://www.royalkennelclub.com/search/breeds-a-to-z/breeds/utility/schnauzer/"
+    },
+    "ckc": {
+      "title": "Canadian Kennel Club: Standard Schnauzer breed information",
+      "url": "https://www.ckc.ca/en/breed/standard-schnauzer/"
+    },
+    "akc": {
+      "title": "American Kennel Club: Standard Schnauzer breed information",
+      "url": "https://www.akc.org/dog-breeds/standard-schnauzer/"
+    }
+  },
+  "facts": {
+    "bred_for": {
+      "value": "Stable dog and ratter, later also herding and cart pulling; today a watch and companion dog",
+      "src": [
+        "fci",
+        "rkc"
+      ]
+    },
+    "height_cm": {
+      "value": [45.0, 50.0],
+      "src": [
+        "fci"
+      ],
+      "auto": true
+    },
+    "weight_kg": {
+      "value": [14.0, 20.0],
+      "src": [
+        "fci"
+      ],
+      "auto": true
+    },
+    "energy": {
+      "value": "moderate",
+      "src": [
+        "rkc"
+      ],
+      "auto": true
+    },
+    "grooming": {
+      "value": "moderate",
+      "src": [
+        "rkc"
+      ],
+      "auto": true
+    },
+    "origin": {
+      "value": "Germany",
+      "src": [
+        "fci"
+      ]
+    },
+    "temperament": {
+      "value": "Lively yet composed, playful, devoted and alert",
+      "src": [
+        "fci"
+      ]
+    },
+    "coat": {
+      "value": "Wiry, harsh, dense coat with undercoat, a beard and bushy eyebrows; pure black or pepper and salt",
+      "src": [
+        "fci"
+      ]
+    },
+    "lifespan_years": {
+      "value": [13, 16],
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "barking": {
+      "value": "moderate",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "shedding": {
+      "value": "low",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "trainability": {
+      "value": "high",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    }
+  },
+  "health": [
+    {
+      "condition": "Recommended health screening",
+      "note": "Breeding dogs of this breed are recommended to have: DNA test for dilated cardiomyopathy (DCM); Hip testing (for hip dysplasia) using the BVA/KC Hip Dysplasia Scheme. Ask the breeder for results.",
+      "src": [
+        "rkc"
+      ],
+      "auto": true
+    }
+  ],
+  "fun_facts": [
+    {
+      "text": "'Schnauzer' translates as 'whiskered snout', a nod to the breed's bristly whiskers and beard.",
+      "src": [
+        "rkc",
+        "ckc"
+      ]
+    },
+    {
+      "text": "It was first known as the Wirehaired Pinscher; the Schnauzer name came from a dog that won the first breed class in 1879.",
+      "src": [
+        "rkc",
+        "ckc"
+      ]
+    },
+    {
+      "text": "A painting by Rembrandt shows a Schnauzer belonging to the German artist Albrecht Dürer.",
+      "src": [
+        "rkc"
+      ]
+    },
+    {
+      "text": "The breed has been known in Germany since at least the 14th century.",
+      "src": [
+        "rkc"
+      ]
+    },
+    {
+      "text": "In southern Germany it lived in stables, loved the company of horses and killed rodents so quickly it was nicknamed the 'Rattler'.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "Besides catching vermin, it herded livestock and pulled small carts.",
+      "src": [
+        "rkc"
+      ]
+    },
+    {
+      "text": "The Standard is the original variety of the Schnauzer breed.",
+      "src": [
+        "rkc",
+        "ckc"
+      ]
+    },
+    {
+      "text": "It has been nicknamed 'the dog with the human brain'.",
+      "src": [
+        "ckc"
+      ]
+    },
+    {
+      "text": "When it reached North America in the 1920s it was classed as a terrier, then moved to the Working Group in 1945.",
+      "src": [
+        "ckc"
+      ]
+    },
+    {
+      "text": "Paintings show the breed as far back as the 15th century.",
+      "src": [
+        "ckc"
+      ]
+    }
+  ],
+  "_extracted": {
+    "fci": {
+      "brief historical summary": "Originally the Schnauzer was used in the region of Southern Germany as a stable dog as he felt particularly at home in the company of horses. He eagerly watched out for all rodents in order to kill them in a flash. This very early got him the appellation of “Rattler” (ratter). When the Pinscher- Schnauzer-Club was founded in 1895, he was entered under the name “rough haired Pinscher”.",
+      "temperament": "Typical characteristics are his lively temperament, coupled with placid composure. Typical are his good nature, his playfulness, and his proverbial devotion to his master. He loves children, is incorruptible, alert, yet not noisy. Highly developed sense organs, intelligence, trainability, fearlessness, endurance and resistance to weather and diseases provide the Schnauzer with all the requirements to be an outstanding family, guard and companion dog, also endowed with the qualities of a working dog. HEAD CRANIAL REGION Skull: Strong, long without markedly protruding occiput. The head should be in keeping with the dog’s force. The forehead is flat, without wrinkling and parallel to the bridge of nose. Stop: Appears well defined due to the brows. FACIAL REGION Nose: Well developed nose leather with large nostrils, always black. Muzzle: Ending in a blunt wedge. Bridge of nose straight. Lips: Black, smooth, and tight-fitting to the jaws. Corners of lips closed. Jaws/Teeth: Strong upper and lower jaw. The complete scissor bite (42 pure white teeth according to the dentition formula), is strongly developed and firmly closing. The chewing muscles are strongly developed but the cheeks must not interfere with the rectangular shape of the head (with the beard). EYES: Medium sized, oval, facing forward, dark with lively expression. Eyelids close fitting. EARS: Drop ears, set high, V-shaped with inner edges lying close to the cheeks, evenly carried , turned forward towards temples. Folds",
+      "general appearance": "Medium sized, strong, stocky rather than slim, rough haired.",
+      "size and weight": "Height at withers: Dogs and bitches: 45 to 50 cm Weight: Dogs and bitches: 14 to 20 kg."
+    },
+    "rkc": {
+      "Size": "Medium",
+      "Exercise": "Up to 1 hour per day",
+      "Grooming": "More than once a week",
+      "Coat length": "Medium",
+      "Sheds": "Yes",
+      "Lifespan": "Over 10 years",
+      "Town or country": "Either"
+    },
+    "rkc_text": [
+      "This is the original variety of the breed. The Schnauzer has been known in Germany from at least the 14th Century and a painting by Rembrandt features a Schnauzer owned by German artist Albrecht Dürer.",
+      "The word Schnauzer translates as ‘whiskered snout’ which describes the harsh coat, bristly whiskers and beard of the breed. It was originally called the Wirehaired Pinscher but the title of Schnauzer was adopted after the name of the dog which won the first 'breed' class for Wirehaired Pinschers in 1879.",
+      "The breed was developed as a vermin killer but proved its versatility by herding livestock and was also used for pulling small carts.",
+      "Category 0: Breeds with no NBS colour registration options. Read more about Colour Watch.",
+      "Non-breed-standard colour means that the colour is not accepted within the breed standard and whilst some dogs within the breed may be this colour it is advised to only select a dog that fits within the breed standards for all points.",
+      "Colour is only one consideration when picking a breed or individual dog, health and temperament should always be a priority over colour.",
+      "You can also view the inbreeding coefficient calculation for a puppy's parents, or for a dog you're thinking of breeding from.",
+      "You can read more about the breeding for health framework here, and watch this space as we update and progress this framework to apply to your breed",
+      "Currently no points of concern specific to this breed have been identified for special attention by judges, other than those covered routinely by The Kennel Club's breed standard.",
+      "There are not currently any additional breed specific restrictions in place for this breed.",
+      "Looking for a Schnauzer? Explore our list of puppies and rescue dogs for sale near you.",
+      "Use our Find a Club service to locate a breed club who can offer support and advice for the breed you're interested in.",
+      "The Royal Kennel Club's Find a Puppy service connects you with breeders who have puppies available. Search our register, and let's help you find your new best friend.",
+      "At Royal Kennel Club Pet Insurance, we want you to focus on getting the best possible treatment for your dog without worrying about the cost."
+    ],
+    "ckc_text": {
+      "Summary": "This is the oldest member of the Schnauzer family from which the other two sizes, the Giant and the Miniature, were developed.",
+      "Origin": "This is the oldest and the original member of the trio of Schnauzers. A native of Germany, the breed was used as a herder and an efficient barnyard ratter. The breed has been depicted in paintings dating back to the 15th century. It was first exhibited in 1879 as a Wire-haired Pinscher and the name of the winning dog was ‘Schnauzer,’ which is German for ‘whiskered snout.’ When first introduced to this continent in the 1920s, the Schnauzer was classified as a terrier, but was transferred to the Working Group in 1945.",
+      "Temperament": "Known as “the dog with the human brain,” the Standard Schnauzer is noted for its devotion and bravery. They are willing to take direction and do well in obedience.",
+      "Activity Level": "Active, robust, strong and occasionally boisterous, the Standard Schnauzer is a good family dog for the suburbs or country and needs lots of regular outdoor exercise.",
+      "Coat": "The outer coat is harsh, hard and wiry, the undercoat soft. On the muzzle and over the eyes, the coat lengthens to form the beard and eyebrows characteristic of the breed. The leg furnishings are longer than the body coat.",
+      "Colour": "Black, Salt & pepper",
+      "Grooming": "The non-shedding, non-allergenic coat needs hand-stripping to maintain the desired outline and coat texture. Pets are often clipped, but will lose correct coat texture in the process. Beard, brows and leg furnishings require regular combing."
+    },
+    "akc_text": {
+      "Summary": "The bold, bewhiskered Standard Schnauzer is a high-spirited farm dog from Germany. They are the sometimes-willful but ever reliable medium-sized members of the Schnauzer family of breeds. The Standard’s sporty look is a canine classic.",
+      "General Appearance": "The Standard Schnauzer is a robust, heavy-set dog, sturdily built with good muscle and plenty of bone; square-built in proportion of body length to height. His rugged build and dense harsh coat are accentuated by the hallmark of the breed, the arched eyebrows and the bristly mustache and whiskers.",
+      "Coat": "Tight, hard, wiry and as thick as possible, composed of a soft, close undercoat and a harsh outer coat which, when seen against the grain, stands up off the back, lying neither smooth nor flat. The outer coat (body coat) is trimmed (by plucking) only to accent the body outline.As coat texture is of the greatest importance, a dog may be considered in show coat with back hair measuring from 3/4 to 2 inches in length. Coat on the ears, head, neck, chest, belly and under the tail may be closely trimmed to give the desired typical appearance of the breed. On the muzzle and over the eyes the coat lengthens to form the beard and eyebrows; the hair on the legs is longer than that on the body. These \"furnishings\" should be of harsh texture and should not be so profuse as to detract from the neat appearance or working capabilities of the dog."
+    }
+  },
+  "_review_notes": "Drafted from FCI No. 182 (Schnauzer, medium size) and the Royal Kennel Club page. Origin added from FCI. Lifespan omitted: RKC only says 'Over 10 years'. Minor naming difference: FCI says the 1895 Pinscher-Schnauzer-Club listed it as 'rough haired Pinscher', RKC says 'Wirehaired Pinscher'. 2026-12-21 CKC: Fun facts added from the CKC page.",
+  "_provisional": true
+}

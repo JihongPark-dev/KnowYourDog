@@ -1,0 +1,85 @@
+{
+  "id": "bell_pepper_confetti_cup",
+  "status": "draft",
+  "title": "Bell pepper confetti cup",
+  "summary": "Colourful tiny dice of bell pepper, carrot and cucumber with a few thawed peas.",
+  "kind": "treat",
+  "ingredients": [
+    {
+      "ingredient": "bell_pepper",
+      "grams": 60,
+      "note": "mixed colours, seeds and stem removed"
+    },
+    {
+      "ingredient": "carrot",
+      "grams": 40,
+      "note": "peeled"
+    },
+    {
+      "ingredient": "cucumber",
+      "grams": 60
+    },
+    {
+      "ingredient": "peas",
+      "grams": 30,
+      "note": "frozen, thawed"
+    }
+  ],
+  "steps": [
+    "Thaw the peas in a sieve under cool running water.",
+    "Dice the pepper, carrot and cucumber very small, like confetti.",
+    "Mix with the peas and divide into small portions."
+  ],
+  "active_minutes": 10,
+  "passive_minutes": 0,
+  "yield": {
+    "count": 6,
+    "unit": "portion"
+  },
+  "life_stages": [
+    "adult",
+    "senior"
+  ],
+  "tags": [
+    "no_cook",
+    "low_calorie",
+    "crunchy",
+    "summer"
+  ],
+  "storage": "Best served fresh; cover and refrigerate leftovers for up to 2 days.",
+  "sources": {
+    "akc_bell_pepper": {
+      "title": "AKC: Can Dogs Eat Bell Peppers? Benefits, Risks, and Serving Tips",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-bell-peppers/"
+    },
+    "akc_peas": {
+      "title": "AKC: Can Dogs Eat Peas?",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-peas/"
+    },
+    "akc_carrot": {
+      "title": "AKC: Can Dogs Eat Carrots? Are Carrots Good for Dogs? Can Dogs Have Carrots?",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-carrots/"
+    }
+  },
+  "safety_notes": [
+    {
+      "text": "Remove the bell pepper seeds and stem; too much can upset the stomach. Never use spicy peppers.",
+      "src": [
+        "akc_bell_pepper"
+      ]
+    },
+    {
+      "text": "Use fresh or frozen peas, not canned ones, which are too salty.",
+      "src": [
+        "akc_peas"
+      ]
+    },
+    {
+      "text": "Carrots are a low-calorie, crunchy snack.",
+      "src": [
+        "akc_carrot"
+      ]
+    }
+  ],
+  "image_prompt": "A cup of tiny red, yellow, orange and green vegetable dice mixed with bright green peas."
+}

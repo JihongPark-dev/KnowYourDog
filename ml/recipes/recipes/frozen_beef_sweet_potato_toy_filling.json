@@ -1,0 +1,83 @@
+{
+  "id": "frozen_beef_sweet_potato_toy_filling",
+  "status": "draft",
+  "title": "Frozen beef & sweet potato toy filling",
+  "summary": "Plain cooked beef with sweet potato and carrot, packed into a chew toy and frozen solid.",
+  "kind": "treat",
+  "ingredients": [
+    {
+      "ingredient": "lean_beef",
+      "grams": 80,
+      "note": "cooked, unseasoned, fat drained"
+    },
+    {
+      "ingredient": "sweet_potato",
+      "grams": 100,
+      "note": "cooked, peeled"
+    },
+    {
+      "ingredient": "carrot",
+      "grams": 40,
+      "note": "peeled, grated"
+    }
+  ],
+  "steps": [
+    "Brown the beef in a dry nonstick pan until no pink remains (71 °C / 160 °F), pour off the fat and cool.",
+    "Mash the sweet potato and stir in the beef and grated carrot.",
+    "Pack the mix into a hollow chew toy and freeze upright for at least 4 hours.",
+    "Choose a toy that is too large to swallow, supervise while your dog works on it and wash it after each use."
+  ],
+  "active_minutes": 15,
+  "passive_minutes": 240,
+  "yield": {
+    "count": 16,
+    "unit": "tablespoon"
+  },
+  "life_stages": [
+    "adult",
+    "senior"
+  ],
+  "tags": [
+    "frozen",
+    "stovetop",
+    "high_protein",
+    "summer",
+    "make_ahead"
+  ],
+  "storage": "Keep frozen in a sealed container and use within a month; never refreeze thawed pieces.",
+  "sources": {
+    "akc_beef": {
+      "title": "AKC: Can Dogs Eat Hamburgers?",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-hamburger/"
+    },
+    "akc_carrot": {
+      "title": "AKC: Can Dogs Eat Carrots? Are Carrots Good for Dogs? Can Dogs Have Carrots?",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-carrots/"
+    },
+    "akc_sweet_potato": {
+      "title": "AKC: Can Dogs Eat Sweet Potatoes?",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-sweet-potatoes/"
+    }
+  },
+  "safety_notes": [
+    {
+      "text": "Cook the beef plain, with no onion, garlic, salt or toppings, and break it up small.",
+      "src": [
+        "akc_beef"
+      ]
+    },
+    {
+      "text": "Cook and peel the sweet potato and keep it plain; never give it raw.",
+      "src": [
+        "akc_sweet_potato"
+      ]
+    },
+    {
+      "text": "Plain carrot is a low-calorie, crunchy vegetable for dogs.",
+      "src": [
+        "akc_carrot"
+      ]
+    }
+  ],
+  "image_prompt": "A chew toy filled with a frozen mix of crumbled beef, orange sweet potato and grated carrot."
+}

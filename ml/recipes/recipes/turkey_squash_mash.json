@@ -1,0 +1,70 @@
+{
+  "id": "turkey_squash_mash",
+  "status": "draft",
+  "title": "Turkey & butternut squash mash",
+  "summary": "Finely chopped turkey folded into soft mashed butternut squash for a mild, golden topper.",
+  "kind": "topper",
+  "ingredients": [
+    {
+      "ingredient": "turkey_breast",
+      "grams": 100,
+      "note": "cooked, skinless, boneless"
+    },
+    {
+      "ingredient": "butternut_squash",
+      "grams": 200,
+      "note": "peeled, seeds removed, cubed"
+    },
+    {
+      "ingredient": "water",
+      "grams": 500
+    }
+  ],
+  "steps": [
+    "Simmer the turkey and squash cubes in the water for 15–20 minutes, until the turkey is cooked through (74 °C / 165 °F inside) and the squash is soft.",
+    "Drain, chop the turkey very finely and mash it into the squash.",
+    "Cool before serving a spoonful over food."
+  ],
+  "active_minutes": 10,
+  "passive_minutes": 20,
+  "yield": {
+    "count": 18,
+    "unit": "tablespoon"
+  },
+  "life_stages": [
+    "puppy",
+    "adult",
+    "senior"
+  ],
+  "tags": [
+    "stovetop",
+    "soft",
+    "winter"
+  ],
+  "storage": "Refrigerate in a sealed container and use within 3 days, or freeze in portions for up to 1 month.",
+  "sources": {
+    "akc_squash": {
+      "title": "AKC: Can Dogs Eat Squash?",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-squash/"
+    },
+    "akc_turkey": {
+      "title": "AKC: Can Dogs Eat Turkey? Benefits, Risks, and Safety Tips",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-turkey/"
+    }
+  },
+  "safety_notes": [
+    {
+      "text": "Take off the turkey skin, fat and bones before serving.",
+      "src": [
+        "akc_turkey"
+      ]
+    },
+    {
+      "text": "Cook squash plain and take off the seeds and skin first.",
+      "src": [
+        "akc_squash"
+      ]
+    }
+  ],
+  "image_prompt": "A golden mash of butternut squash with fine bits of turkey, in a rustic bowl."
+}

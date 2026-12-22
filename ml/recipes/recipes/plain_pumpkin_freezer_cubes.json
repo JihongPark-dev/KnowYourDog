@@ -1,0 +1,67 @@
+{
+  "id": "plain_pumpkin_freezer_cubes",
+  "status": "draft",
+  "title": "Plain pumpkin freezer cubes",
+  "summary": "Plain pumpkin portioned into small frozen cubes so a spoonful is always ready.",
+  "kind": "topper",
+  "ingredients": [
+    {
+      "ingredient": "pumpkin_puree",
+      "grams": 300,
+      "note": "plain, not pie filling"
+    },
+    {
+      "ingredient": "water",
+      "grams": 60
+    }
+  ],
+  "steps": [
+    "Stir the water into the pumpkin until smooth.",
+    "Spoon into an ice cube tray, about 12 cubes, and freeze until solid.",
+    "Pop out a cube and let it soften before adding it to a meal or offering it as a cool treat."
+  ],
+  "active_minutes": 5,
+  "passive_minutes": 240,
+  "yield": {
+    "count": 12,
+    "unit": "cube"
+  },
+  "life_stages": [
+    "puppy",
+    "adult",
+    "senior"
+  ],
+  "tags": [
+    "frozen",
+    "no_cook",
+    "low_calorie",
+    "sensitive_stomach",
+    "make_ahead"
+  ],
+  "storage": "Keep frozen in a sealed container and use within a month.",
+  "sources": {
+    "akc_pumpkin": {
+      "title": "AKC: Can Pumpkin Help Dogs With Diarrhea? Benefits, Dosage, & Tips",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-pumpkin-help-with-dog-diarrhea/"
+    },
+    "akc_upset": {
+      "title": "AKC: Best Foods to Soothe Your Dog's Upset Stomach",
+      "url": "https://www.akc.org/expert-advice/nutrition/food-for-dogs-stomach-upset/"
+    }
+  },
+  "safety_notes": [
+    {
+      "text": "Use plain pumpkin only, never pumpkin pie filling.",
+      "src": [
+        "akc_pumpkin"
+      ]
+    },
+    {
+      "text": "If an upset stomach lasts or comes back, ask your vet instead of relying on home food.",
+      "src": [
+        "akc_upset"
+      ]
+    }
+  ],
+  "image_prompt": "Bright orange frozen pumpkin cubes in a white silicone ice tray, frosty surface, clean background."
+}

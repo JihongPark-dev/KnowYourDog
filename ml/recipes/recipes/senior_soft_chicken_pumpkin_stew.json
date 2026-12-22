@@ -1,0 +1,92 @@
+{
+  "id": "senior_soft_chicken_pumpkin_stew",
+  "status": "draft",
+  "title": "Soft chicken & pumpkin stew",
+  "summary": "A gentle, spoonable stew of shredded chicken, plain pumpkin and soft rice for a cold-weather special meal.",
+  "kind": "special_meal",
+  "ingredients": [
+    {
+      "ingredient": "chicken_breast",
+      "grams": 150,
+      "note": "cooked, boneless, skinless"
+    },
+    {
+      "ingredient": "pumpkin_puree",
+      "grams": 150,
+      "note": "plain, not pie filling"
+    },
+    {
+      "ingredient": "white_rice",
+      "grams": 100,
+      "note": "cooked"
+    },
+    {
+      "ingredient": "carrot",
+      "grams": 60,
+      "note": "peeled, finely diced"
+    },
+    {
+      "ingredient": "water",
+      "grams": 250
+    }
+  ],
+  "steps": [
+    "Simmer the chicken breast in plain water until cooked through with no pink inside, then shred it finely.",
+    "Simmer the diced carrot in the 250 ml of water until very soft, about 10 minutes.",
+    "Stir in the shredded chicken, cooked rice and pumpkin and warm for 2–3 minutes until thick and soft.",
+    "Cool to lukewarm and check there are no large pieces before serving."
+  ],
+  "active_minutes": 15,
+  "passive_minutes": 15,
+  "yield": {
+    "count": 4,
+    "unit": "portion"
+  },
+  "life_stages": [
+    "puppy",
+    "adult",
+    "senior"
+  ],
+  "tags": [
+    "stovetop",
+    "soft",
+    "sensitive_stomach",
+    "winter"
+  ],
+  "storage": "Refrigerate in a sealed container and use within 3 days, or freeze for up to a month.",
+  "sources": {
+    "akc_chicken": {
+      "title": "AKC: Can Dogs Eat Chicken?",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-chicken/"
+    },
+    "akc_pumpkin": {
+      "title": "AKC: Can Pumpkin Help Dogs With Diarrhea? Benefits, Dosage, & Tips",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-pumpkin-help-with-dog-diarrhea/"
+    },
+    "akc_upset": {
+      "title": "AKC: Best Foods to Soothe Your Dog's Upset Stomach",
+      "url": "https://www.akc.org/expert-advice/nutrition/food-for-dogs-stomach-upset/"
+    }
+  },
+  "safety_notes": [
+    {
+      "text": "Use plain pumpkin only, never pumpkin pie filling.",
+      "src": [
+        "akc_pumpkin"
+      ]
+    },
+    {
+      "text": "Chicken must be boneless, unseasoned and fully cooked.",
+      "src": [
+        "akc_chicken"
+      ]
+    },
+    {
+      "text": "Plain chicken, white rice and pumpkin are bland foods often offered for an upset stomach.",
+      "src": [
+        "akc_upset"
+      ]
+    }
+  ],
+  "image_prompt": "A shallow bowl of thick orange stew with shredded chicken, soft rice and tiny carrot pieces, steam rising, cozy winter table."
+}

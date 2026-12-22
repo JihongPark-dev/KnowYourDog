@@ -1,0 +1,87 @@
+{
+  "id": "turkey_quinoa_zucchini_boats",
+  "status": "draft",
+  "title": "Turkey & quinoa zucchini boats",
+  "summary": "Zucchini halves filled with turkey, quinoa and a little red pepper, a summer dinner served occasionally as part of a meal.",
+  "kind": "special_meal",
+  "ingredients": [
+    {
+      "ingredient": "zucchini",
+      "grams": 250,
+      "note": "2 small, halved lengthwise"
+    },
+    {
+      "ingredient": "turkey_breast",
+      "grams": 150,
+      "note": "cooked, skinless, boneless, diced small"
+    },
+    {
+      "ingredient": "quinoa",
+      "grams": 100,
+      "note": "rinsed, cooked in plain water"
+    },
+    {
+      "ingredient": "bell_pepper",
+      "grams": 30,
+      "note": "red, no seeds or stem, diced small"
+    }
+  ],
+  "steps": [
+    "Scoop the centres from the zucchini halves and chop the scooped flesh.",
+    "Mix the chopped zucchini, diced turkey, cooked quinoa and diced pepper, then pack it into the zucchini shells.",
+    "Bake at 180 °C (350 °F) for 20 minutes until the zucchini is tender.",
+    "Cool and slice the boats into small pieces before serving.",
+    "Serve it now and then in place of part of a regular meal; it is not a complete diet."
+  ],
+  "active_minutes": 20,
+  "passive_minutes": 20,
+  "yield": {
+    "count": 4,
+    "unit": "portion"
+  },
+  "life_stages": [
+    "adult",
+    "senior"
+  ],
+  "tags": [
+    "baked",
+    "high_protein",
+    "summer"
+  ],
+  "storage": "Refrigerate in a sealed container and use within 3 days.",
+  "sources": {
+    "akc_turkey": {
+      "title": "AKC: Can Dogs Eat Turkey? Benefits, Risks, and Safety Tips",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-turkey/"
+    },
+    "akc_bell_peppers": {
+      "title": "AKC: Can Dogs Eat Bell Peppers? Benefits, Risks, and Serving Tips",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-bell-peppers/"
+    },
+    "akc_zucchini": {
+      "title": "AKC: Can Dogs Eat Zucchini?",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-zucchini/"
+    }
+  },
+  "safety_notes": [
+    {
+      "text": "Take off the turkey skin and fat and check there are no bones.",
+      "src": [
+        "akc_turkey"
+      ]
+    },
+    {
+      "text": "Remove the pepper's seeds and stem, keep the share small, and never use spicy peppers.",
+      "src": [
+        "akc_bell_peppers"
+      ]
+    },
+    {
+      "text": "Serve zucchini plain and chopped small, never from seasoned dishes.",
+      "src": [
+        "akc_zucchini"
+      ]
+    }
+  ],
+  "image_prompt": "Baked zucchini boats filled with diced turkey, fluffy quinoa and flecks of red pepper, on a light summer plate."
+}

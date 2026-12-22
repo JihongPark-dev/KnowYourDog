@@ -1,0 +1,88 @@
+{
+  "id": "turkey_pumpkin_biscuits",
+  "status": "draft",
+  "title": "Turkey & pumpkin biscuits",
+  "summary": "Firm little biscuits of minced turkey and plain pumpkin, a savory option for the treat jar.",
+  "kind": "treat",
+  "ingredients": [
+    {
+      "ingredient": "turkey_breast",
+      "grams": 150,
+      "note": "cooked, boneless, skinless, very finely minced"
+    },
+    {
+      "ingredient": "pumpkin_puree",
+      "grams": 150,
+      "note": "plain, not pie filling"
+    },
+    {
+      "ingredient": "oats_dry",
+      "grams": 180,
+      "note": "blended into oat flour"
+    },
+    {
+      "ingredient": "egg_for_baking",
+      "grams": 50,
+      "note": "1 egg"
+    }
+  ],
+  "steps": [
+    "Heat the oven to 180 °C (350 °F) and line a baking tray with baking paper.",
+    "Stir the turkey, pumpkin, oat flour and egg together into a firm dough.",
+    "Roll about 6 mm thick and cut into small rounds or bone shapes.",
+    "Bake 25–30 minutes until firm, then cool completely on a rack."
+  ],
+  "active_minutes": 20,
+  "passive_minutes": 30,
+  "yield": {
+    "count": 48,
+    "unit": "cookie"
+  },
+  "life_stages": [
+    "adult",
+    "senior"
+  ],
+  "tags": [
+    "baked",
+    "crunchy",
+    "high_protein",
+    "make_ahead",
+    "winter"
+  ],
+  "storage": "Refrigerate in a sealed container and use within 3 days, or freeze for up to a month.",
+  "sources": {
+    "akc_eggs": {
+      "title": "AKC: Can Dogs Eat Eggs? Benefits, Risks, and How to Feed Them",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-eggs/"
+    },
+    "akc_pumpkin": {
+      "title": "AKC: Can Pumpkin Help Dogs With Diarrhea? Benefits, Dosage, & Tips",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-pumpkin-help-with-dog-diarrhea/"
+    },
+    "akc_turkey": {
+      "title": "AKC: Can Dogs Eat Turkey? Benefits, Risks, and Safety Tips",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-turkey/"
+    }
+  },
+  "safety_notes": [
+    {
+      "text": "Take off the turkey skin, fat and bones first.",
+      "src": [
+        "akc_turkey"
+      ]
+    },
+    {
+      "text": "Use plain pumpkin purée only, never pumpkin pie filling.",
+      "src": [
+        "akc_pumpkin"
+      ]
+    },
+    {
+      "text": "Bake until the egg is cooked all the way through; add no seasoning.",
+      "src": [
+        "akc_eggs"
+      ]
+    }
+  ],
+  "image_prompt": "Small orange bone-shaped biscuits flecked with turkey, cooling on a rack with autumn leaves nearby."
+}

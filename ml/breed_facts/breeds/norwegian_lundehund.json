@@ -1,0 +1,192 @@
+{
+  "id": "norwegian_lundehund",
+  "status": "verified",
+  "reviewed_by": "JihongPark-dev (provisional: owner sign-off, not checked line by line)",
+  "reviewed_on": "2026-12-21",
+  "sources": {
+    "fci": {
+      "title": "FCI breed standard No. 265: Norsk Lundehund",
+      "url": "https://www.fci.be/Nomenclature/Standards/265g05-en.pdf"
+    },
+    "ckc": {
+      "title": "Canadian Kennel Club: Norwegian Lundehund breed information",
+      "url": "https://www.ckc.ca/en/breed/norwegian-lundehund/"
+    },
+    "akc": {
+      "title": "American Kennel Club: Norwegian Lundehund breed information",
+      "url": "https://www.akc.org/dog-breeds/norwegian-lundehund/"
+    }
+  },
+  "facts": {
+    "origin": {
+      "value": "Norway",
+      "src": [
+        "fci"
+      ],
+      "auto": true
+    },
+    "bred_for": {
+      "value": "Puffin hunting on steep coastal cliffs and in narrow burrows",
+      "src": [
+        "fci"
+      ]
+    },
+    "height_cm": {
+      "value": [32.0, 38.0],
+      "src": [
+        "fci"
+      ],
+      "auto": true
+    },
+    "weight_kg": {
+      "value": [6.0, 7.0],
+      "src": [
+        "fci"
+      ],
+      "auto": true
+    },
+    "temperament": {
+      "value": "Alert, energetic and lively",
+      "src": [
+        "fci"
+      ]
+    },
+    "coat": {
+      "value": "Dense, rough coat over a soft undercoat; red to fawn with black-tipped hairs, always combined with white",
+      "src": [
+        "fci"
+      ]
+    },
+    "lifespan_years": {
+      "value": [12, 15],
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "barking": {
+      "value": "high",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "grooming": {
+      "value": "low",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "energy": {
+      "value": "moderate",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "shedding": {
+      "value": "moderate",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "trainability": {
+      "value": "moderate",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    }
+  },
+  "health": [],
+  "fun_facts": [
+    {
+      "text": "The name joins the Norwegian words 'lunde' (puffin) and 'hund' (dog), so it is literally the puffin dog.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "Lundehunds have at least six toes on each foot, including extra working toes that help them grip rock.",
+      "src": [
+        "fci",
+        "ckc"
+      ]
+    },
+    {
+      "text": "This dog can bend its neck back to touch its spine, and its ears can fold shut to close off the ear canal.",
+      "src": [
+        "fci",
+        "ckc"
+      ]
+    },
+    {
+      "text": "Its job was to scramble up near-vertical slopes, wriggle into winding puffin burrows and bring the birds out alive.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "Written descriptions of puffin-hunting dogs in Norway go back more than 400 years.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "Distemper almost wiped the breed out between the World Wars and again just after the Second World War; breeders on the island of Værøy and in southern Norway rescued it.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "Puffins are now protected, so Lundehunds no longer hunt them, but the breed is cherished as part of Norway's cultural heritage.",
+      "src": [
+        "fci",
+        "ckc"
+      ]
+    },
+    {
+      "text": "A Lundehund can stretch its forelegs out sideways to 90 degrees from its body.",
+      "src": [
+        "ckc"
+      ]
+    },
+    {
+      "text": "Some of its toes are double- or triple-jointed, giving it an amazing grip on rock.",
+      "src": [
+        "ckc"
+      ]
+    },
+    {
+      "text": "Puffins were hunted both as food and for their down and feathers.",
+      "src": [
+        "ckc"
+      ]
+    }
+  ],
+  "_extracted": {
+    "fci": {
+      "temperament": "Alert, energetic, lively.",
+      "general appearance": "Spitz type dog, small, rectangular, supple, rather lightly; morphological characteristics different according to sex.",
+      "size and weight": "Height at the withers: Males: 35 - 38 cms. Females: 32 - 35 cms. Weight: Males: about 7 kgs. Females: about 6 kgs."
+    },
+    "ckc_text": {
+      "Summary": "First impressions might lead one to think the Lundehund is a rather ordinary dog of the Spitz family.",
+      "Origin": "First impressions of the Norwegian Lundehund might lead one to believe it’s a rather ordinary dog of the Spitz family. No way! The Lundehund was bred to climb cliffs on the Arctic islands off the Norwegian coast to search the rocky crevices and caves for puffins, which were popular for eating as well as for their down and feathers. To accomplish this, the breed is virtually a canine contortionist. Incredibly flexible, it can stretch its head back until its skull touches its spine and flex its forelegs out 90 degrees from its body. Most astounding of all, the Lundehund has at least six toes on each foot, some double or triple-jointed, giving the dog unbelievable grasping ability. And when you’re climbing cliffs, that comes in pretty handy. Now, both the puffin and the Lundehund are protected by Norwegian law.",
+      "Temperament": "Alert, energetic and lively are adjectives used to describe the Norwegian Lundehund.",
+      "Activity Level": "The Lundehund likes activity but isn’t a hyper canine. A daily walk takes care of exercise requirements, but if you happen to have some cliffs handy, so much the better.",
+      "Coat": "The coat is dense and rough. Short on the head and front of legs, it is more abundant at the level of the neck, rear of the buttocks and on the tail.",
+      "Colour": "Black & white, Fallow & white, Grey & white, Reddish brown & white, Sable & white, White, dark markings",
+      "Grooming": "Nothing more than regular brushing is needed."
+    },
+    "akc_text": {
+      "Summary": "From Norway’s rocky island of Vaeroy, the uniquely constructed Norwegian Lundehund is the only dog breed created for the job of puffin hunting. With puffins now a protected species, today’s Lundehund is a friendly, athletic companion.",
+      "General Appearance": "The Norwegian Lundehund is a small rectangular and agile Spitz breed with unique characteristics not found in any other breed. Originating on remote islands of arctic Norway, the dog was used to wrestle and retrieve live puffin birds from the crevices of steep vertical cliffs. To enable the dog to climb, descend, and brake on these cliffs, unique structural characteristics have evolved and must be present as they define this breed: a minimum of six toes on each foot and elongated rear foot pads; an elastic neck that allows the head to bend backward to touch the spine, letting the dog turn around in narrow puffin bird caves; and shoulders flexible enough to allow the front legs to extend flat to the side in order to hug the cliffs. This shoulder structure produces a peculiar rotary movement. Finally, the ears close and fold forward or backward to protect from debris. The temperament is alert but not expected to be outgoing toward strangers.",
+      "Coat": "Double coat with a harsh outer coat and a dense, soft undercoat. The coat is short on the head and front of the legs, longer and thicker around the neck and back of thighs. It is dense on the tail with little feathering. The male typically has a thicker ruff around the neck. The Lundehund is presented naturally with no trimming."
+    }
+  },
+  "_review_notes": "Drafted from the FCI standard only (no RKC page). Weight [6, 7] uses FCI 'about 7 kg' (males) and 'about 6 kg' (females); confirm. No lifespan source.",
+  "_provisional": true
+}

@@ -1,0 +1,66 @@
+{
+  "id": "frozen_blackberry_banana_bites",
+  "status": "draft",
+  "title": "Frozen blackberry & banana bites",
+  "summary": "Mashed banana with chopped fresh blackberries, spooned into little mounds and frozen.",
+  "kind": "treat",
+  "ingredients": [
+    {
+      "ingredient": "blackberries",
+      "grams": 100,
+      "note": "fresh, washed, unsweetened"
+    },
+    {
+      "ingredient": "banana",
+      "grams": 120,
+      "note": "1 medium, peeled"
+    }
+  ],
+  "steps": [
+    "Wash the blackberries and cut each into quarters.",
+    "Mash the banana with a fork and fold in the blackberry pieces.",
+    "Drop teaspoon-sized mounds onto a parchment-lined tray and freeze for about 3 hours, then move to a container."
+  ],
+  "active_minutes": 10,
+  "passive_minutes": 180,
+  "yield": {
+    "count": 18,
+    "unit": "bite"
+  },
+  "life_stages": [
+    "adult",
+    "senior"
+  ],
+  "tags": [
+    "frozen",
+    "no_cook",
+    "summer",
+    "make_ahead"
+  ],
+  "storage": "Keep frozen in a sealed container; use within a month.",
+  "sources": {
+    "akc_banana": {
+      "title": "AKC: Can Dogs Eat Bananas? Benefits, Risks, and Safe Serving Tips",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-bananas/"
+    },
+    "akc_blackberries": {
+      "title": "AKC: Can Dogs Eat Blackberries?",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-blackberries/"
+    }
+  },
+  "safety_notes": [
+    {
+      "text": "Use fresh plain blackberries, not sweetened frozen ones, and give only a few at a time.",
+      "src": [
+        "akc_blackberries"
+      ]
+    },
+    {
+      "text": "Bananas are high in sugar, so keep them an occasional treat.",
+      "src": [
+        "akc_banana"
+      ]
+    }
+  ],
+  "image_prompt": "Small frozen mounds of creamy banana speckled with dark purple blackberry pieces on parchment paper."
+}

@@ -1,0 +1,96 @@
+{
+  "id": "shrimp_mango_poke_bowl",
+  "status": "draft",
+  "title": "Shrimp & mango poke-style bowl",
+  "summary": "A summery bowl of rice, cucumber, a little mango and one cooked shrimp per serving with nori flakes, for an occasional meal swap.",
+  "kind": "special_meal",
+  "ingredients": [
+    {
+      "ingredient": "white_rice",
+      "grams": 200,
+      "note": "cooked, cooled"
+    },
+    {
+      "ingredient": "shrimp",
+      "grams": 40,
+      "note": "about 4 medium, cooked and fully shelled"
+    },
+    {
+      "ingredient": "cucumber",
+      "grams": 80,
+      "note": "diced small"
+    },
+    {
+      "ingredient": "mango",
+      "grams": 60,
+      "note": "peeled, no pit, diced small"
+    },
+    {
+      "ingredient": "nori",
+      "grams": 2,
+      "note": "plain unseasoned, crumbled"
+    }
+  ],
+  "steps": [
+    "Steam or boil the shrimp until pink and cooked through, remove every bit of shell and tail, and chop small.",
+    "Divide the rice into 4 bowls and top with diced cucumber and mango.",
+    "Add the chopped shrimp (one shrimp per bowl) and sprinkle with a pinch of crumbled nori.",
+    "Serve it now and then in place of part of a regular meal; it is not a complete diet."
+  ],
+  "active_minutes": 15,
+  "passive_minutes": 5,
+  "yield": {
+    "count": 4,
+    "unit": "portion"
+  },
+  "life_stages": [
+    "adult",
+    "senior"
+  ],
+  "tags": [
+    "no_cook",
+    "summer"
+  ],
+  "storage": "Refrigerate in a sealed container and use within 3 days.",
+  "sources": {
+    "akc_seaweed": {
+      "title": "AKC: Can Dogs Eat Seaweed?",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-seaweed/"
+    },
+    "akc_shrimp": {
+      "title": "AKC: Can Dogs Eat Shrimp?",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-shrimp/"
+    },
+    "akc_mango": {
+      "title": "AKC: Can Dogs Eat Mango?",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-mango/"
+    }
+  },
+  "safety_notes": [
+    {
+      "text": "Never use raw fish: sushi made with raw fish can make dogs sick.",
+      "src": [
+        "akc_seaweed"
+      ]
+    },
+    {
+      "text": "Use only small amounts of plain, unseasoned nori with no soy sauce or salt.",
+      "src": [
+        "akc_seaweed"
+      ]
+    },
+    {
+      "text": "Shrimp must be cooked and fully shelled; one or two per serving is plenty.",
+      "src": [
+        "akc_shrimp"
+      ]
+    },
+    {
+      "text": "Peel the mango, remove the pit and cut it small; the pit can choke or block the gut.",
+      "src": [
+        "akc_mango"
+      ]
+    }
+  ],
+  "image_prompt": "A small bowl of white rice topped with diced cucumber, orange mango cubes, chopped pink shrimp and a sprinkle of dark nori flakes."
+}

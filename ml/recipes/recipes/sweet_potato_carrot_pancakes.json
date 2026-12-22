@@ -1,0 +1,77 @@
+{
+  "id": "sweet_potato_carrot_pancakes",
+  "status": "draft",
+  "title": "Sweet potato & carrot pancakes",
+  "summary": "Little orange pancakes of mashed sweet potato and grated carrot, cooked without oil.",
+  "kind": "treat",
+  "ingredients": [
+    {
+      "ingredient": "sweet_potato",
+      "grams": 150,
+      "note": "cooked, peeled, mashed"
+    },
+    {
+      "ingredient": "carrot",
+      "grams": 50,
+      "note": "peeled, finely grated"
+    },
+    {
+      "ingredient": "egg_for_baking",
+      "grams": 100,
+      "note": "2 eggs"
+    },
+    {
+      "ingredient": "oats_dry",
+      "grams": 40,
+      "note": "blended into oat flour"
+    }
+  ],
+  "steps": [
+    "Mix the sweet potato, carrot, eggs and oat flour into a thick batter.",
+    "Heat a dry nonstick pan over medium-low heat and drop in tablespoons of batter, flattening each.",
+    "Cook 2–3 minutes per side until set through with no wet batter.",
+    "Cool before serving."
+  ],
+  "active_minutes": 20,
+  "passive_minutes": 0,
+  "yield": {
+    "count": 20,
+    "unit": "piece"
+  },
+  "life_stages": [
+    "adult",
+    "senior"
+  ],
+  "tags": [
+    "stovetop",
+    "soft",
+    "make_ahead",
+    "winter"
+  ],
+  "storage": "Refrigerate in a sealed container and use within 3 days, or freeze for up to a month.",
+  "sources": {
+    "akc_eggs": {
+      "title": "AKC: Can Dogs Eat Eggs? Benefits, Risks, and How to Feed Them",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-eggs/"
+    },
+    "akc_sweet_potato": {
+      "title": "AKC: Can Dogs Eat Sweet Potatoes?",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-sweet-potatoes/"
+    }
+  },
+  "safety_notes": [
+    {
+      "text": "Sweet potato goes in cooked, peeled and plain, never raw.",
+      "src": [
+        "akc_sweet_potato"
+      ]
+    },
+    {
+      "text": "Cook until the egg is set all the way through; add no seasoning.",
+      "src": [
+        "akc_eggs"
+      ]
+    }
+  ],
+  "image_prompt": "Small bright orange pancakes with carrot shreds, stacked three high on a wooden board."
+}

@@ -1,0 +1,221 @@
+{
+  "id": "miniature_pinscher",
+  "status": "verified",
+  "reviewed_by": "JihongPark-dev (provisional: owner sign-off, not checked line by line)",
+  "reviewed_on": "2026-12-21",
+  "sources": {
+    "fci": {
+      "title": "FCI breed standard No. 185: Zwergpinscher",
+      "url": "https://www.fci.be/Nomenclature/Standards/185g02-en.pdf"
+    },
+    "rkc": {
+      "title": "The Royal Kennel Club: Miniature Pinscher breed information",
+      "url": "https://www.royalkennelclub.com/search/breeds-a-to-z/breeds/toy/miniature-pinscher/"
+    },
+    "ckc": {
+      "title": "Canadian Kennel Club: Miniature Pinscher breed information",
+      "url": "https://www.ckc.ca/en/breed/miniature-pinscher/"
+    },
+    "akc": {
+      "title": "American Kennel Club: Miniature Pinscher breed information",
+      "url": "https://www.akc.org/dog-breeds/miniature-pinscher/"
+    }
+  },
+  "facts": {
+    "bred_for": {
+      "value": "Ratter, now a house and companion dog",
+      "src": [
+        "fci",
+        "rkc"
+      ]
+    },
+    "energy": {
+      "value": "low",
+      "src": [
+        "rkc"
+      ],
+      "auto": true
+    },
+    "grooming": {
+      "value": "low",
+      "src": [
+        "rkc"
+      ],
+      "auto": true
+    },
+    "origin": {
+      "value": "Germany",
+      "src": [
+        "fci"
+      ]
+    },
+    "height_cm": {
+      "value": [25, 30],
+      "src": [
+        "fci"
+      ]
+    },
+    "weight_kg": {
+      "value": [4, 6],
+      "src": [
+        "fci"
+      ]
+    },
+    "temperament": {
+      "value": "Lively, spirited, self-assured and even-tempered",
+      "src": [
+        "fci"
+      ]
+    },
+    "coat": {
+      "value": "Short, dense, smooth and shiny; red to red-brown, or black and tan",
+      "src": [
+        "fci"
+      ]
+    },
+    "lifespan_years": {
+      "value": [12, 16],
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "barking": {
+      "value": "high",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "shedding": {
+      "value": "moderate",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "trainability": {
+      "value": "moderate",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    }
+  },
+  "health": [
+    {
+      "condition": "Recommended health screening",
+      "note": "Breeding dogs of this breed are recommended to have: Eye testing using the BVA/KC/ISDS Eye Scheme (including litter screening). Ask the breeder for results.",
+      "src": [
+        "rkc"
+      ],
+      "auto": true
+    }
+  ],
+  "fun_facts": [
+    {
+      "text": "It is a smaller version of the German Pinscher, bred to keep its look without seeming dwarfed.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "Like its larger Pinscher cousin, used for vermin control, the Miniature Pinscher started out as a ratter.",
+      "src": [
+        "rkc"
+      ]
+    },
+    {
+      "text": "The German stud book for 1925 records no fewer than 1,300 Miniature Pinschers.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "Germany had a breed club by 1895, yet the breed did not arrive in Britain until the 1950s.",
+      "src": [
+        "rkc"
+      ]
+    },
+    {
+      "text": "In the UK and USA it moves with a high-stepping 'hackney' action that differs from the German standard.",
+      "src": [
+        "rkc"
+      ]
+    },
+    {
+      "text": "It is not a mini Doberman: the Miniature Pinscher predates the Doberman by some 200 years.",
+      "src": [
+        "ckc"
+      ]
+    },
+    {
+      "text": "It has been known in Germany for at least 300 years.",
+      "src": [
+        "ckc"
+      ]
+    },
+    {
+      "text": "It probably came from German smooth-haired Pinschers crossed with smaller dogs, perhaps the Italian Greyhound and Smooth Dachshund.",
+      "src": [
+        "ckc"
+      ]
+    },
+    {
+      "text": "In Germany it is often called the Reh Pinscher, for its likeness to a small species of deer.",
+      "src": [
+        "ckc"
+      ]
+    }
+  ],
+  "_review_notes": "Lifespan omitted: RKC only says 'Over 12 years'. 2026-12-21 CKC: Fun facts added from the CKC page.",
+  "_extracted": {
+    "fci": {
+      "brief historical summary": "Miniature Pinschers were kept in large numbers around the turn of the century already and the Stud Book for 1925 records no less than 1300 entries. Like with the German Pinscher, from the numerous colour variations, only the colours black with lighter markings and solid red to red-brown were thorough-bred.",
+      "temperament": "Lively, spirited, self assured and evenly tempered. These qualities make him an agreeable family and companion dog. HEAD CRANIAL REGION Skull: Strong, elongated without markedly protruding occiput. The forehead is flat without wrinkles, running parallel to the bridge of nose. Stop: Slight, yet clearly defined. FACIAL REGION Nose: Noseleather well developed and black. Muzzle: Ending in a blunt wedge. Bridge of nose straight. Lips: Black, smooth and tight-fitting to the jaw. Corners of lips closed. Jaws/Teeth: Strong upper and lower jaw. The complete scissor bite (42 pure white teeth according to the dentition formula), is strong and firmly closing. The chewing muscles are strongly developed without pronounced cheeks interfering with the smooth outline. EYES: Dark, oval, with black pigmented close fitting eyelids. EARS: Prick ears; drop ears, set high, V-shaped with the inner edges lying close to the cheeks, turned forward towards temples. Folds parallel, should not be above the top of the skull.",
+      "general appearance": "The Miniature Pinscher is a reduced image of the German Pinscher without the draw-backs of a dwarfed appearance. His elegant square build is clearly visible due to his short smooth coat."
+    },
+    "rkc": {
+      "Size": "Small",
+      "Exercise": "Up to 30 minutes per day",
+      "Grooming": "Once a week",
+      "Coat length": "Short",
+      "Sheds": "Yes",
+      "Lifespan": "Over 12 years",
+      "Town or country": "Either"
+    },
+    "rkc_text": [
+      "This is a miniaturised version of the Pinscher, the German breed which was used for vermin control. Originally the miniature variety was also used as a ratter but nowadays enjoys life as a family companion. The first breed club was formed in Germany in 1895 but the breed did not reach the UK until the 1950s. In the USA and the UK the breed has been developed with a high stepping hackney action which differs from the country of origin standard.",
+      "The Toy breeds are small companion or lap dogs. Many of the Toy breeds were bred for this capacity although some have been placed into this category simply due to their size. They should have friendly personalities and love attention. They do not need a large amount of exercise and some can be finicky eaters.",
+      "Category 0: Breeds with no NBS colour registration options. Read more about Colour Watch.",
+      "Non-breed-standard colour means that the colour is not accepted within the breed standard and whilst some dogs within the breed may be this colour it is advised to only select a dog that fits within the breed standards for all points.",
+      "Colour is only one consideration when picking a breed or individual dog, health and temperament should always be a priority over colour.",
+      "This breed also has a breed club health scheme, with further information available here",
+      "You can also view the inbreeding coefficient calculation for a puppy's parents, or for a dog you're thinking of breeding from.",
+      "You can read more about the breeding for health framework here, and watch this space as we update and progress this framework to apply to your breed",
+      "Currently no points of concern specific to this breed have been identified for special attention by judges, other than those covered routinely by The Kennel Club's breed standard.",
+      "There are not currently any additional breed specific restrictions in place for this breed.",
+      "Looking for a Miniature Pinscher? Explore our list of puppies and rescue dogs for sale near you.",
+      "Use our Find a Club service to locate a breed club who can offer support and advice for the breed you're interested in.",
+      "The Royal Kennel Club's Find a Puppy service connects you with breeders who have puppies available. Search our register, and let's help you find your new best friend.",
+      "At Royal Kennel Club Pet Insurance, we want you to focus on getting the best possible treatment for your dog without worrying about the cost."
+    ],
+    "ckc_text": {
+      "Summary": "Contrary to popular belief, this is not the miniaturized version of the Doberman Pinscher but a much older native German breed that has been known in that country for at least 300 years.",
+      "Origin": "Despite its appearance, the Min Pin is not a miniature Doberman Pinscher. In fact, the Miniature Pinscher is a much older German breed that predates the Doberman by some 200 years. It is thought to have been developed by crossing the German smooth-haired Pinscher with smaller breeds, possibly the Italian Greyhound and the Smooth Dachshund. In its homeland it is often called the Reh Pinscher because of its resemblance to a small species of deer. The breed was originally used as a barnyard ratter but has now become a popular companion dog. One of its most engaging characteristics is the high-stepping gait like that of a hackney pony.",
+      "Temperament": "The Min Pin is a breed with fearless animation, complete self-possession and a spirited presence.",
+      "Activity Level": "This active little dog is vigorous and alert. Due to its small size, its exercise needs are minimal.",
+      "Coat": "The Min Pin’s coat is short, hard, straight, smooth and lustrous.",
+      "Colour": "Black & rust, Black & tan, Chocolate & tan, Red, Stag red",
+      "Grooming": "Grooming needs are practically nil.",
+      "Training, Socialization & Breed Specific Traits": "Miniature Pinschers are active little dogs that need plenty of training to be well-mannered companions, but with the right care, they can make great pets for a variety of families. Thanks to their short coats, they don’t require much aside from standard grooming, and a fenced yard to burn off excess energy or a 30-40 minute walk per day.",
+      "Health": "Health predispositions can be genetic (hereditary) or environmental/lifestyle; Patellar luxation, Legg-Calve Perthes(LCP), heart defects, either hereditary or with age, eye disorders *The aforementioned can vary in degrees of severity. Suggested, not compulsory testing could include; ACVO Eye Examination, Patellar Luxation Exam, Basic Cardiac Exam, Legg-Calve Perthes (LCP) Exam"
+    },
+    "akc_text": {
+      "Summary": "The leggy Miniature Pinscher is known to fans as the “King of Toys.” This proud, fearless, fun-loving toy breed of lustrous coat and a compact, wedge-shaped physique is a true personality dog, known for a high-stepping “hackney” gait.",
+      "General Appearance": "The Miniature Pinscher is structurally a well balanced, sturdy, compact, short-coupled, smooth-coated dog. He naturally is well groomed, proud, vigorous and alert. Characteristic traits are his hackney-like action, fearless animation, complete self-possession, and his spirited presence.",
+      "Coat": "Smooth, hard and short, straight and lustrous, closely adhering to and uniformly covering the body."
+    }
+  },
+  "_provisional": true
+}

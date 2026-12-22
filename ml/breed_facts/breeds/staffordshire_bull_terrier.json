@@ -1,0 +1,225 @@
+{
+  "id": "staffordshire_bull_terrier",
+  "status": "verified",
+  "reviewed_by": "JihongPark-dev (provisional: owner sign-off, not checked line by line)",
+  "reviewed_on": "2026-12-20",
+  "sources": {
+    "fci": {
+      "title": "FCI breed standard No. 76: Staffordshire Bull Terrier",
+      "url": "https://www.fci.be/Nomenclature/Standards/076g03-en.pdf"
+    },
+    "rkc": {
+      "title": "The Royal Kennel Club: Staffordshire Bull Terrier breed information",
+      "url": "https://www.royalkennelclub.com/search/breeds-a-to-z/breeds/terrier/staffordshire-bull-terrier/"
+    },
+    "ckc": {
+      "title": "Canadian Kennel Club: Staffordshire Bull Terrier breed information",
+      "url": "https://www.ckc.ca/en/breed/staffordshire-bull-terrier/"
+    },
+    "akc": {
+      "title": "American Kennel Club: Staffordshire Bull Terrier breed information",
+      "url": "https://www.akc.org/dog-breeds/staffordshire-bull-terrier/"
+    }
+  },
+  "facts": {
+    "weight_kg": {
+      "value": [11.0, 17.0],
+      "src": [
+        "fci"
+      ],
+      "auto": true
+    },
+    "height_cm": {
+      "value": [35.5, 40.5],
+      "src": [
+        "fci"
+      ],
+      "auto": true
+    },
+    "origin": {
+      "value": "Great Britain",
+      "src": [
+        "fci"
+      ],
+      "auto": true
+    },
+    "bred_for": {
+      "value": "Terrier; descends from Bulldog-terrier crosses once used for vermin control and blood sports",
+      "src": [
+        "fci",
+        "rkc"
+      ]
+    },
+    "energy": {
+      "value": "moderate",
+      "src": [
+        "rkc"
+      ],
+      "auto": true
+    },
+    "grooming": {
+      "value": "low",
+      "src": [
+        "rkc"
+      ],
+      "auto": true
+    },
+    "temperament": {
+      "value": "Brave, tenacious, intelligent and affectionate, especially with children",
+      "src": [
+        "fci"
+      ]
+    },
+    "coat": {
+      "value": "Smooth, short, close coat in red, fawn, black, blue or brindle, with or without white",
+      "src": [
+        "fci"
+      ]
+    },
+    "lifespan_years": {
+      "value": [12, 15],
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "barking": {
+      "value": "moderate",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "shedding": {
+      "value": "moderate",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "trainability": {
+      "value": "high",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    }
+  },
+  "health": [
+    {
+      "condition": "Recommended health screening",
+      "note": "Breeding dogs of this breed are recommended to have: DNA test for Hereditary cataracts (HC-HSF4-2); DNA test for L-2-hydroxyglutarate dehydrogenase (L-2-HGA); Elbow testing (for elbow dysplasia) using the BVA/KC Elbow Dysplasia Scheme; Eye testing using the BVA/KC/ISDS Eye Scheme (including litter screening). Ask the breeder for results.",
+      "src": [
+        "rkc"
+      ],
+      "auto": true
+    }
+  ],
+  "fun_facts": [
+    {
+      "text": "It takes its name from Staffordshire's Black Country, where the breed was developed; The Kennel Club only recognised it in the 1930s.",
+      "src": [
+        "rkc"
+      ]
+    },
+    {
+      "text": "Staffies are traditionally shown in a broad leather collar decorated with brass Staffordshire Knots, a tribute to their roots.",
+      "src": [
+        "rkc"
+      ]
+    },
+    {
+      "text": "Its breed standard specifically notes the Staffie's intelligence and affection for children.",
+      "src": [
+        "fci",
+        "rkc"
+      ]
+    },
+    {
+      "text": "It is thought to come from the Old English Bulldog crossed with terriers, a mix once called the 'Bull and Terrier'.",
+      "src": [
+        "ckc"
+      ]
+    },
+    {
+      "text": "When blood sports were outlawed, fanciers headed by Joseph Dunn saved the breed by persuading The Kennel Club to recognise it.",
+      "src": [
+        "ckc"
+      ]
+    },
+    {
+      "text": "Though it loves activity, the Staffie is fairly quiet when 'off duty'.",
+      "src": [
+        "ckc"
+      ]
+    },
+    {
+      "text": "Grooming is easy: a brisk rub with a hound glove is enough, though nails need a weekly trim.",
+      "src": [
+        "ckc"
+      ]
+    },
+    {
+      "text": "It enjoys training and needs clear boundaries; crate training is recommended throughout puppyhood.",
+      "src": [
+        "ckc"
+      ]
+    }
+  ],
+  "_review_links": [
+    "https://en.wikipedia.org/wiki/Staffordshire_Bull_Terrier"
+  ],
+  "_review_notes": "Drafted from the FCI standard and Royal Kennel Club page. FCI height is a single 'desirable' range for both sexes (35.5-40.5 cm). Lifespan omitted: RKC only states 'over 12 years' (not a range); add from a vet source (e.g. VetCompass) if available.",
+  "_extracted": {
+    "fci": {
+      "temperament": "Traditionally of indomitable courage and tenacity. Highly intelligent and affectionate especially with children. Bold, fearless and totally reliable.",
+      "general appearance": "Smooth-coated, well balanced, of great strength for his size. Muscular, active and agile.",
+      "size and weight": "Desirable height at withers:35,5 to 40,5 cm, these heights being related to the weights. Weight: Males: 12,7-17 kg. Females: 11-15,4 kg."
+    },
+    "rkc": {
+      "Size": "Small",
+      "Exercise": "Up to 1 hour per day",
+      "Grooming": "Once a week",
+      "Coat length": "Short",
+      "Sheds": "Yes",
+      "Lifespan": "Over 12 years",
+      "Town or country": "Either"
+    },
+    "rkc_text": [
+      "The Staffordshire Bull Terrier shares the same ancestry as the Bull Terrier, which was developed in the 1860s by James Hinks who crossed Bulldogs with terriers and other breeds to develop a new type of dog for vermin control and blood sports. When Hinks later added other terriers and breeds, some that changed the head shape, of the breed, devotees of the original type of Bull Terrier cross remained loyal to their preferred type, from which the modern Staffordshire Bull Terrier is derived. It was not until the 1930s that The Kennel Club recognised the breed. It carried the name Staffordshire as the breed was developed in the Black Country of Staffordshire and northern parts of Birmingham.",
+      "Unlike other breeds it is shown traditionally in a broad leather collar ornamented with brass emblems, containing the Staffordshire Knot – as a tribute to its origins.",
+      "Despite its rough and ready beginnings, the Staffordshire Bull Terrier is known as a wonderful family pet. Their intelligence and affinity with children are noted in the breed standard.",
+      "Dogs originally bred and used for hunting vermin. 'Terrier' comes from the Latin word Terra, meaning earth. This hardy collection of dogs were selectively bred to be extremely brave and tough, and to pursue fox, badger, rat and otter (to name but a few) above and below ground. Dogs of terrier type have been known here since ancient times, and as early as the Middle Ages, these game breeds were portrayed by writers and painters.",
+      "Category 0: Breeds with no NBS colour registration options. Read more about Colour Watch.",
+      "Non-breed-standard colour means that the colour is not accepted within the breed standard and whilst some dogs within the breed may be this colour it is advised to only select a dog that fits within the breed standards for all points.",
+      "Colour is only one consideration when picking a breed or individual dog, health and temperament should always be a priority over colour.",
+      "This breed also has a breed club health scheme, with further information available here",
+      "This breed can be affected by conformational concerns, more information can be found here.",
+      "You can also view the inbreeding coefficient calculation for a puppy's parents, or for a dog you're thinking of breeding from.",
+      "You can read more about the breeding for health framework here, and watch this space as we update and progress this framework to apply to your breed",
+      "With effect from 5th January 2010, merle puppies whelped from a mating on or after this date will not be registered. This is due to associated health risks of impaired vision and hearing associated with the merle gene in this breed.",
+      "With effect from 1st January 2013, The Kennel Club will not register puppies whelped from a merle to merle mating born on or after this date. This is due to associated health risks of impaired vision and hearing associated with the merle gene in this breed.",
+      "Looking for a Staffordshire Bull Terrier? Explore our list of puppies and rescue dogs for sale near you.",
+      "Use our Find a Club service to locate a breed club who can offer support and advice for the breed you're interested in.",
+      "The Royal Kennel Club's Find a Puppy service connects you with breeders who have puppies available. Search our register, and let's help you find your new best friend.",
+      "At Royal Kennel Club Pet Insurance, we want you to focus on getting the best possible treatment for your dog without worrying about the cost."
+    ],
+    "ckc_text": {
+      "Summary": "From its past, the Staffie draws his character of indomitable courage, intelligence and tenacity. This, coupled with his affection for friends and children in particular, makes him a wonderful family pet.",
+      "Origin": "A British breed dating back some 200 years, the Staffordshire Bull Terrier may have descended from the mastiff of ancient times of which there were two types. From the smaller of the two mastiffs came the Old English Bulldog, which was crossed with one or more terriers to produce the breed known as the Bull and Terrier. With the Bulldog’s tenacity and the fire of the terrier, the Bull and Terrier was bred as a pit fighter, a job at which it excelled for more than a century. Then, the laws of the land put an end to such blood sports. The Bull and Terrier might have disappeared if not for a group of fanciers led by Joseph Dunn, who appreciated the dogs for their own sakes and persuaded The Kennel Club (England) to recognize the breed as the Staffordshire Bull Terrier, the name of the English county where the breed was most popular.",
+      "Temperament": "From its past, the Staffie draws his character of indomitable courage, intelligence and tenacity. This, coupled with his affection for friends and children in particular, makes him a wonderful family pet. Some may retain an antipathy toward other dogs, but generally speaking, the Staffie is an all-purpose dog.",
+      "Activity Level": "Though the Staffie enjoys activity, it is relatively quiet in his ‘off-duty’ mode. The dog reuiqres both physical and mental activity on a daily basis.",
+      "Coat": "The coat is short, smooth and close to the skin.",
+      "Colour": "Black, Black & white, Blue, Blue brindle, Blue brindle & white, Brindle, Brindle & white, Fawn, Fawn brindle, Fawn brindle & white, Red, Red & white, Red brindle, Red brindle & white, White, White & black, White & blue, White & brindle, White & fawn, White & red",
+      "Grooming": "A strenuous rubdown with a hound mitt is all the grooming required. Trimming of nails is required on a weekly basis",
+      "Training, Socialization & Breed Specific Traits": "This breed needs boundaries and enjoys training. They require adequate socialization with other dogs in a controlled environment. Crate training is a must through puppyhood.",
+      "Health": "Its recommended that the following tests are the minimum that breeders should perform with potential breeding dogs: L-2-Hydroxyglutaricaciduria (L-L2hg and HC clear either by DNA or parentage. (3 generations); and eye certification by a board-certified ophthalmologist to be done."
+    },
+    "akc_text": {
+      "Summary": "From his brawling past, the muscular but agile Staffordshire Bull Terrier retains the traits of courage and tenacity. Happily, good breeding transformed this former gladiator into a mild, playful companion with a special feel for kids.",
+      "General Appearance": "The Staffordshire Bull Terrier is a smooth-coated dog. It should be of great strength for its size and, although muscular, should be active and agile.",
+      "Coat": "Smooth, short and close to the skin, not to be trimmed or de-whiskered."
+    }
+  },
+  "_provisional": true
+}

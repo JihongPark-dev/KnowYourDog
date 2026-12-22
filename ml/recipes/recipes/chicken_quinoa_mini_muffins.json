@@ -1,0 +1,87 @@
+{
+  "id": "chicken_quinoa_mini_muffins",
+  "status": "draft",
+  "title": "Chicken & quinoa mini muffins",
+  "summary": "Protein-packed mini muffins of shredded chicken, cooked quinoa and carrot.",
+  "kind": "treat",
+  "ingredients": [
+    {
+      "ingredient": "chicken_breast",
+      "grams": 120,
+      "note": "cooked, boneless, skinless, finely shredded"
+    },
+    {
+      "ingredient": "quinoa",
+      "grams": 100,
+      "note": "rinsed, cooked in plain water"
+    },
+    {
+      "ingredient": "egg_for_baking",
+      "grams": 100,
+      "note": "2 eggs"
+    },
+    {
+      "ingredient": "carrot",
+      "grams": 50,
+      "note": "peeled, finely grated"
+    }
+  ],
+  "steps": [
+    "Heat the oven to 180 °C (350 °F) and line mini muffin tins with paper cases.",
+    "Whisk the eggs, then stir in the chicken, quinoa and carrot.",
+    "Divide between the cases and bake 15–18 minutes until set in the centre.",
+    "Cool completely before serving."
+  ],
+  "active_minutes": 15,
+  "passive_minutes": 18,
+  "yield": {
+    "count": 24,
+    "unit": "piece"
+  },
+  "life_stages": [
+    "adult",
+    "senior"
+  ],
+  "tags": [
+    "baked",
+    "soft",
+    "high_protein",
+    "make_ahead"
+  ],
+  "storage": "Refrigerate in a sealed container and use within 3 days, or freeze for up to a month.",
+  "sources": {
+    "akc_chicken": {
+      "title": "AKC: Can Dogs Eat Chicken?",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-chicken/"
+    },
+    "akc_eggs": {
+      "title": "AKC: Can Dogs Eat Eggs? Benefits, Risks, and How to Feed Them",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-eggs/"
+    },
+    "akc_quinoa": {
+      "title": "AKC: Can Dogs Eat Quinoa?",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-quinoa/"
+    }
+  },
+  "safety_notes": [
+    {
+      "text": "Use boneless chicken cooked with no seasoning.",
+      "src": [
+        "akc_chicken"
+      ]
+    },
+    {
+      "text": "Rinse the quinoa and cook it in plain water with no salt, garlic or onion.",
+      "src": [
+        "akc_quinoa"
+      ]
+    },
+    {
+      "text": "Bake until the egg is cooked all the way through; add no seasoning.",
+      "src": [
+        "akc_eggs"
+      ]
+    }
+  ],
+  "image_prompt": "Mini muffins with visible quinoa grains, shredded chicken and orange carrot, on a white plate."
+}

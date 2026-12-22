@@ -1,0 +1,52 @@
+{
+  "id": "oven_dried_strawberry_chips",
+  "status": "draft",
+  "title": "Oven-dried strawberry chips",
+  "summary": "Thin strawberry slices dried into light, sweet-tart chips.",
+  "kind": "treat",
+  "ingredients": [
+    {
+      "ingredient": "strawberries",
+      "grams": 300,
+      "note": "washed, hulled, sliced 3 mm thin"
+    }
+  ],
+  "steps": [
+    "Heat the oven to 90 °C (195 °F) and line a tray with parchment.",
+    "Lay the slices in one layer without touching.",
+    "Dry 2½–3 hours, turning once, until dry and slightly crisp.",
+    "Cool completely; they firm up as they cool."
+  ],
+  "active_minutes": 10,
+  "passive_minutes": 180,
+  "yield": {
+    "count": 30,
+    "unit": "piece"
+  },
+  "life_stages": [
+    "adult"
+  ],
+  "tags": [
+    "baked",
+    "crunchy",
+    "low_calorie",
+    "make_ahead",
+    "summer"
+  ],
+  "storage": "Store in an airtight container in the fridge and use within a week.",
+  "sources": {
+    "akc_strawberries": {
+      "title": "AKC: Can Dogs Eat Strawberries?",
+      "url": "https://www.akc.org/expert-advice/nutrition/natural-foods/feed-dog-strawberries/"
+    }
+  },
+  "safety_notes": [
+    {
+      "text": "Wash strawberries and cut them into small pieces; feed in moderation.",
+      "src": [
+        "akc_strawberries"
+      ]
+    }
+  ],
+  "image_prompt": "Heart-shaped red dried strawberry slices scattered across parchment paper, bright natural light."
+}

@@ -1,0 +1,66 @@
+{
+  "id": "frozen_orange_watermelon_cubes",
+  "status": "draft",
+  "title": "Frozen orange & watermelon cubes",
+  "summary": "Blended watermelon cubes with a small piece of orange segment in each.",
+  "kind": "treat",
+  "ingredients": [
+    {
+      "ingredient": "watermelon",
+      "grams": 200,
+      "note": "seedless, no rind"
+    },
+    {
+      "ingredient": "orange",
+      "grams": 60,
+      "note": "about 4 segments, peeled, no seeds"
+    }
+  ],
+  "steps": [
+    "Blend the watermelon.",
+    "Cut the orange segments into small pieces and divide them between 12 ice-cube spaces.",
+    "Pour the watermelon over, freeze for 3 hours and give one cube per serving. Serve one at a time outdoors or on a mat, and stay nearby while your dog eats it."
+  ],
+  "active_minutes": 10,
+  "passive_minutes": 180,
+  "yield": {
+    "count": 12,
+    "unit": "cube"
+  },
+  "life_stages": [
+    "adult",
+    "senior"
+  ],
+  "tags": [
+    "frozen",
+    "no_cook",
+    "low_calorie",
+    "summer"
+  ],
+  "storage": "Keep frozen in a sealed container or bag and use within a month.",
+  "sources": {
+    "akc_orange": {
+      "title": "AKC: Can Dogs Eat Oranges?",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-oranges/"
+    },
+    "akc_watermelon": {
+      "title": "AKC: Can Dogs Eat Watermelon? Benefits, Risks, and Safe Serving Tips",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-watermelon/"
+    }
+  },
+  "safety_notes": [
+    {
+      "text": "Peel the orange and remove seeds; one or two segments per serving is enough.",
+      "src": [
+        "akc_orange"
+      ]
+    },
+    {
+      "text": "Remove all seeds and the rind before using watermelon.",
+      "src": [
+        "akc_watermelon"
+      ]
+    }
+  ],
+  "image_prompt": "Pink watermelon ice cubes with small orange segment pieces frozen inside."
+}

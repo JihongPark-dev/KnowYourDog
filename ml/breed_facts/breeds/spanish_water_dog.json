@@ -1,0 +1,233 @@
+{
+  "id": "spanish_water_dog",
+  "status": "verified",
+  "reviewed_by": "JihongPark-dev (provisional: owner sign-off, not checked line by line)",
+  "reviewed_on": "2026-12-21",
+  "sources": {
+    "fci": {
+      "title": "FCI breed standard No. 336: Perro De Agua Español",
+      "url": "https://www.fci.be/Nomenclature/Standards/336g08-en.pdf"
+    },
+    "rkc": {
+      "title": "The Royal Kennel Club: Spanish Water Dog breed information",
+      "url": "https://www.royalkennelclub.com/search/breeds-a-to-z/breeds/gundog/spanish-water-dog/"
+    },
+    "ckc": {
+      "title": "Canadian Kennel Club: Spanish Water Dog breed information",
+      "url": "https://www.ckc.ca/en/breed/spanish-water-dog/"
+    },
+    "akc": {
+      "title": "American Kennel Club: Spanish Water Dog breed information",
+      "url": "https://www.akc.org/dog-breeds/spanish-water-dog/"
+    }
+  },
+  "facts": {
+    "origin": {
+      "value": "Spain",
+      "src": [
+        "fci"
+      ],
+      "auto": true
+    },
+    "bred_for": {
+      "value": "Herding, retrieving waterfowl for hunters and helping fishermen",
+      "src": [
+        "fci",
+        "rkc"
+      ]
+    },
+    "height_cm": {
+      "value": [40.0, 50.0],
+      "src": [
+        "fci"
+      ],
+      "auto": true
+    },
+    "weight_kg": {
+      "value": [14.0, 22.0],
+      "src": [
+        "fci"
+      ],
+      "auto": true
+    },
+    "energy": {
+      "value": "moderate",
+      "src": [
+        "rkc"
+      ],
+      "auto": true
+    },
+    "grooming": {
+      "value": "moderate",
+      "src": [
+        "rkc"
+      ],
+      "auto": true
+    },
+    "shedding": {
+      "value": "low",
+      "src": [
+        "rkc"
+      ],
+      "auto": true
+    },
+    "temperament": {
+      "value": "Faithful, obedient, cheerful, hard-working and watchful; a very quick learner",
+      "src": [
+        "fci"
+      ]
+    },
+    "coat": {
+      "value": "Always curly and woolly, forming cords when long; may be evenly clipped; solid or white-bicolour",
+      "src": [
+        "fci"
+      ]
+    },
+    "lifespan_years": {
+      "value": [12, 14],
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "barking": {
+      "value": "moderate",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "trainability": {
+      "value": "high",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    }
+  },
+  "health": [
+    {
+      "condition": "Recommended health screening",
+      "note": "Breeding dogs of this breed are recommended to have: DNA test for Congenital hypothyroidism with goitre (CHG); DNA test for Neuroaxonal dystrophy (NAD-TECPR2); DNA test for progressive retinal atrophy (prcd-PRA); Eye testing (and gonioscopy for PLA) using the BVA/KC/ISDS Eye Scheme; Hip testing (for hip dysplasia) using the BVA/KC Hip Dysplasia Scheme. Ask the breeder for results.",
+      "src": [
+        "rkc"
+      ],
+      "auto": true
+    }
+  ],
+  "fun_facts": [
+    {
+      "text": "In Andalusia, home to most of the breed, it has been called the 'Turkish dog' for centuries.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "The breed is thought to share its origins with the old Barbet.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "Its coat is suited to marshlands that alternate between wet seasons and drought.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "Puppies are always born with curly hair, and a long coat can twist into cords.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "It helped drive flocks of livestock between grazing areas as the seasons changed.",
+      "src": [
+        "rkc"
+      ]
+    },
+    {
+      "text": "Webbed feet and strong swimming make it efficient in the water.",
+      "src": [
+        "rkc"
+      ]
+    },
+    {
+      "text": "Owners typically clip the coat once or twice a year.",
+      "src": [
+        "rkc",
+        "ckc"
+      ]
+    },
+    {
+      "text": "Some Spanish Water Dogs are born with a naturally short tail.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "For centuries in Andalusia it has been an all-purpose helper for herding, hunting and even fishing.",
+      "src": [
+        "ckc"
+      ]
+    },
+    {
+      "text": "Traditionally its coat is left to grow without brushing, but it still needs care to stop very tight mats forming.",
+      "src": [
+        "ckc"
+      ]
+    }
+  ],
+  "_extracted": {
+    "fci": {
+      "brief historical summary": "The presence of this dog in the Iberian Peninsula is most ancient. His origin is the same like that of the old « Barbet ». His most dense population is in Andalusia where he is used as a shepherd dog, and where he has been known for centuries as the « Turkish dog ». His characteristics, most particularly the quality of his coat, are adapted to the variation of humidity and drought of the marshy regions, which qualifies him as a shepherd dog and as a helper to the hunters of waterfowl and fishermen in those regions.",
+      "temperament": "Faithful, obedient, gay, hard working, watchful and well balanced. Learning ability is outstanding owing to his extraordinary mental grasp; he adapts to all situations and conditions.",
+      "general appearance": "Rustic dog, well proportioned (medium weight), dolichocephalic, of rather elongated harmonious shape and attractive appearance, of an athletic nature with well developed muscles owing to his regular exercise; the profile is rectilinear; his sight, hearing and scent are well developed.",
+      "size and weight": "Height at withers: males 44 to 50 cm, females 40 to 46 cm. 2 cm maximum deviation are admitted in both sexes whenever the subject maintains balance according to his height at withers. Weight: males 18 - 22 kg, females 14 - 18 kg."
+    },
+    "rkc": {
+      "Size": "Medium",
+      "Exercise": "Up to 1 hour per day",
+      "Grooming": "More than once a week",
+      "Coat length": "Medium",
+      "Sheds": "No",
+      "Lifespan": "Over 10 years",
+      "Town or country": "Country"
+    },
+    "rkc_text": [
+      "The Spanish Water Dog is an ancient and versatile working breed, originating in the Iberian Peninsula, where it has been used for centuries in a variety of roles. Known in its homeland as Perro de Agua Español, it was traditionally employed as both a waterfowl retriever and herding dog, particularly in southern Spain.",
+      "Historically, the breed played an important part in seasonal livestock movements, helping to drive flocks between grazing areas as conditions changed. It also worked alongside hunters and fishermen, retrieving game from water and assisting with everyday tasks in rural communities.",
+      "Well adapted to differing environments, the Spanish Water Dog can work in both wet, marshy areas and dry landscapes. Its distinctive, naturally corded coat provides protection against the elements, while its webbed feet and strong swimming ability enable efficient movement in water.",
+      "Despite its unusual appearance, the coat is functional and contributes to the breed’s effectiveness. As with many historic working breeds, its original duties have largely been replaced by modern practices. However, it retains the intelligence, energy and willingness to work that defined its past and thrives when given a clear purpose.",
+      "The coat requires regular maintenance, typically being clipped once or twice each year. Today, the Spanish Water Dog is recognised as a capable and adaptable breed, valued for its working heritage and suitability as an engaging modern companion in the home for active owners",
+      "Dogs that were originally trained to find live game and/or to retrieve game that had been shot and wounded. This group is divided into four categories - Retrievers, Spaniels, Hunt/Point/Retrieve, Pointers and Setters - although many of the breeds are capable of doing the same work as the other sub-groups. They make good companions, their temperament making them ideal all-round family dogs.",
+      "Category 0: Breeds with no NBS colour registration options. Read more about Colour Watch.",
+      "Non-breed-standard colour means that the colour is not accepted within the breed standard and whilst some dogs within the breed may be this colour it is advised to only select a dog that fits within the breed standards for all points.",
+      "Colour is only one consideration when picking a breed or individual dog, health and temperament should always be a priority over colour.",
+      "You can also view the inbreeding coefficient calculation for a puppy's parents, or for a dog you're thinking of breeding from.",
+      "You can read more about the breeding for health framework here, and watch this space as we update and progress this framework to apply to your breed",
+      "Currently no points of concern specific to this breed have been identified for special attention by judges, other than those covered routinely by The Kennel Club's breed standard.",
+      "In October 2008, our board agreed to record puppies that are born with naturally bobbed tails on registration certificates. The decision was made in order to help breeders identify which dogs or lines carry the tailless gene. The word bobtail is the only description of the tail which is accepted. The description of any other tail length or tails which are not naturally bobbed, such as full tail or legally docked will not be recorded. Confirmation of the tail status of puppies must be accompanied by veterinary certification (on practice headed paper) and sent with the litter registration form. As veterinary certification is required to record the status, this service is not available online.",
+      "Looking for a Spanish Water Dog? Explore our list of puppies and rescue dogs for sale near you.",
+      "Use our Find a Club service to locate a breed club who can offer support and advice for the breed you're interested in.",
+      "The Royal Kennel Club's Find a Puppy service connects you with breeders who have puppies available. Search our register, and let's help you find your new best friend.",
+      "At Royal Kennel Club Pet Insurance, we want you to focus on getting the best possible treatment for your dog without worrying about the cost."
+    ],
+    "ckc_text": {
+      "Summary": "Likely of the same origin as other European water dogs, this rustic multi-purpose breed has been used for centuries in the Andalusian region of southern Spain to assist in herding, hunting and fishing.",
+      "Origin": "Likely of the same origin as other European water dogs, this rustic multi-purpose breed has been used for centuries in the Andalusian region of southern Spain to assist in herding, hunting and fishing.",
+      "Temperament": "This adaptable breed is faithful, obedient, spirited, hard-working and watchful. He is not timid or shy, but is generally aloof with strangers.",
+      "Activity Level": "The Spanish Water Dog is happiest when working and can be found in many activities such as agility, herding trials and water sports.",
+      "Coat": "The distinctive dense, tightly curled coat was developed to provide protection from the humidity, heat and drought that characterize the breed’s homeland. The hair forms cords when allowed to grow long.",
+      "Colour": "Beige, Beige & white, Black, Black & white, Brown, Brown & white, White, White & beige, White & black, White & brown",
+      "Grooming": "Traditionally, the coat is allowed to grow naturally, without brushing, and is shaved off once or twice a year. However, the coat does need care as it can form extremely tight mats."
+    },
+    "akc_text": {
+      "Summary": "The inexhaustible Spanish Water Dog is a dual-purpose breed whose hallmark is a coat of wooly curls. Used as both a herder and waterfowl retriever in his homeland, this rustic charmer is a lively family companion and vigilant watchdog.",
+      "General Appearance": "A rustic breed of the Iberian Peninsula, the Spanish Water Dog is a sturdy, medium sized, well proportioned, athletic dog that is suited to perform a variety of tasks including herding, hunting, and assisting fishermen. He is a loyal, vigilant, and intelligent working dog with strong herding instincts. His working ability is attributed to an intense desire to please. In profile, the Spanish Water Dog is slightly longer than tall. He has a distinctive curly coat, which is adapted to the variation of humidity and drought of his homeland.",
+      "Coat": "The hair is a single coat, always curly and of a wooly texture. It is never brushed or combed and is shown either in natural curls or in rustic cords with tapered tips. The ends of the cords usually show a curl. The entire body, including the head, should be well covered with hair. In full coat, the hair will cover the eyes. Clipped subjects are allowed, the clipping always complete and even, never to become an \"aesthetic\" grooming. Minimal hygienic trimming is allowed but should not be noticeable on presentation. For shows, the recommended extended length of the coat is between 1 inch and 5 inches to demonstrate the quality of the curl or cord. Any brushing, aesthetic trimming, or sculpting of the coat that alters natural appearance is to be severely penalized. Traditionally, the Spanish Water Dog was sheared one time per year (with the sheep), the same length all over. Disqualification - Smooth or wavy coat."
+    }
+  },
+  "_review_notes": "Drafted from FCI No. 336 and the Royal Kennel Club page. Sizes from FCI (males 44-50 cm, 18-22 kg; females 40-46 cm, 14-18 kg). Lifespan omitted: RKC only says 'Over 10 years'.",
+  "_provisional": true
+}

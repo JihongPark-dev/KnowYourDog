@@ -1,0 +1,51 @@
+{
+  "id": "oven_dried_pineapple_chews",
+  "status": "draft",
+  "title": "Oven-dried pineapple chews",
+  "summary": "Small chunks of fresh pineapple dried slowly into sticky-chewy little bites.",
+  "kind": "treat",
+  "ingredients": [
+    {
+      "ingredient": "pineapple",
+      "grams": 300,
+      "note": "fresh, skin and core removed, cut into thin wedges"
+    }
+  ],
+  "steps": [
+    "Heat the oven to 90 °C (195 °F) and line a tray with parchment.",
+    "Pat the pineapple wedges dry and spread them out in one layer.",
+    "Dry 4–5 hours, turning once, until chewy and no longer juicy.",
+    "Cool completely and offer only a few pieces at a time."
+  ],
+  "active_minutes": 10,
+  "passive_minutes": 280,
+  "yield": {
+    "count": 24,
+    "unit": "chew"
+  },
+  "life_stages": [
+    "adult"
+  ],
+  "tags": [
+    "baked",
+    "chewy",
+    "make_ahead",
+    "summer"
+  ],
+  "storage": "Store in an airtight container in the fridge and use within a week.",
+  "sources": {
+    "akc_pineapple": {
+      "title": "AKC: Can Dogs Eat Pineapple?",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-pineapple/"
+    }
+  },
+  "safety_notes": [
+    {
+      "text": "Use fresh pineapple with the skin and core removed; too much can upset the stomach.",
+      "src": [
+        "akc_pineapple"
+      ]
+    }
+  ],
+  "image_prompt": "Small golden translucent dried pineapple pieces heaped in a ceramic dish, tropical bright light."
+}

@@ -1,0 +1,224 @@
+{
+  "id": "kerry_blue_terrier",
+  "status": "verified",
+  "reviewed_by": "JihongPark-dev (provisional: owner sign-off, not checked line by line)",
+  "reviewed_on": "2026-12-21",
+  "sources": {
+    "fci": {
+      "title": "FCI breed standard No. 3: Kerry Blue Terrier",
+      "url": "https://www.fci.be/Nomenclature/Standards/003g03-en.pdf"
+    },
+    "rkc": {
+      "title": "The Royal Kennel Club: Kerry Blue Terrier breed information",
+      "url": "https://www.royalkennelclub.com/search/breeds-a-to-z/breeds/terrier/kerry-blue-terrier/"
+    },
+    "ckc": {
+      "title": "Canadian Kennel Club: Kerry Blue Terrier breed information",
+      "url": "https://www.ckc.ca/en/breed/kerry-blue-terrier/"
+    },
+    "akc": {
+      "title": "American Kennel Club: Kerry Blue Terrier breed information",
+      "url": "https://www.akc.org/dog-breeds/kerry-blue-terrier/"
+    }
+  },
+  "facts": {
+    "origin": {
+      "value": "Ireland",
+      "src": [
+        "fci"
+      ],
+      "auto": true
+    },
+    "bred_for": {
+      "value": "All-round working terrier for otters in deep water, badgers and vermin; also a watchdog",
+      "src": [
+        "fci",
+        "rkc"
+      ]
+    },
+    "height_cm": {
+      "value": [44.5, 49.5],
+      "src": [
+        "fci"
+      ],
+      "auto": true
+    },
+    "weight_kg": {
+      "value": [15.0, 18.0],
+      "src": [
+        "fci"
+      ],
+      "auto": true
+    },
+    "energy": {
+      "value": "moderate",
+      "src": [
+        "rkc"
+      ],
+      "auto": true
+    },
+    "grooming": {
+      "value": "low",
+      "src": [
+        "rkc"
+      ],
+      "auto": true
+    },
+    "shedding": {
+      "value": "low",
+      "src": [
+        "rkc"
+      ],
+      "auto": true
+    },
+    "temperament": {
+      "value": "Keen, alert and full of terrier spirit",
+      "src": [
+        "fci",
+        "rkc"
+      ]
+    },
+    "coat": {
+      "value": "Soft, plentiful, wavy coat in any shade of blue, with or without black points",
+      "src": [
+        "fci"
+      ]
+    },
+    "lifespan_years": {
+      "value": [12, 15],
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "barking": {
+      "value": "high",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "trainability": {
+      "value": "moderate",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    }
+  },
+  "health": [],
+  "fun_facts": [
+    {
+      "text": "Kerry Blue puppies are born black and gradually change to shades of blue by about 18 months old.",
+      "src": [
+        "rkc"
+      ]
+    },
+    {
+      "text": "The breed is named after County Kerry and its coat colour.",
+      "src": [
+        "rkc"
+      ]
+    },
+    {
+      "text": "It was first shown in 1913 as the 'Irish Terrier (Blue)'; the name Kerry Blue Terrier was first used at a show in Killarney in 1916.",
+      "src": [
+        "rkc"
+      ]
+    },
+    {
+      "text": "As a humble rat catcher and farm dog, it left almost no written records before the 20th century.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "In the 1920s it became a kind of mascot for Irish patriots, and for a while four clubs promoted it.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "Between 1922 and 1924 those clubs organised six shows plus six field trials.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "By 1928 the breed was popular worldwide and had been judged 'well nigh perfect' as a worker and companion.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "One theory says Spanish 'puddle dogs' that swam ashore from Armada shipwrecks in 1588 mixed with local terriers to create it.",
+      "src": [
+        "ckc"
+      ]
+    },
+    {
+      "text": "Irish smallholders used it for nearly everything: herding, ratting, retrieving, guarding and even turning the butter churn.",
+      "src": [
+        "ckc"
+      ]
+    },
+    {
+      "text": "It looked rough and scruffy until British shows in 1922 got exhibitors to tidy it up; now it's among the most sculpted terriers.",
+      "src": [
+        "ckc"
+      ]
+    }
+  ],
+  "_review_notes": "Lifespan omitted: RKC only says 'Over 10 years'.",
+  "_extracted": {
+    "fci": {
+      "brief historical summary": "Like the other Irish Terrier breeds it is assumed that the Kerry Blue has been in the country for centuries, but, once again, because of its humble origins as a rat catcher and all-round farm dog, there are few, if any references to the breed before the 20th century. The first probable literary references to the Kerry Blue dates from 1847 the author describes a bluish slate coloured dog, marked with darker blotches and patches, and often with the tan about the legs and muzzle. This blackish-blue Irish terrier was supposed to be prevalent in Kerry but it has been developed in other counties as well. The blue didn’t make its first appearance on the show benches until 1913, and the Dublin Blue Terrier Club was formed in 1920. The Kerry Blue became quickly so popular as a sort of mascot for Irish patriots that there were actually four clubs promoting its interests for a short time, and between 1922 and 1924 these clubs sponsored no fewer than six shows and six field trials. By 1928 this impressive balanced terrier with its beautiful soft blue coat became popular worldwide and its reputation as an excellent working and companion dog agreed with the breed assessment as « well nigh perfect ». St-FCI n°3/11.05.2005",
+      "temperament": "Terrier character throughout. The all-important factor-expression must be keen and alert.",
+      "general appearance": "The typical Kerry Blue Terrier should be upstanding, well-knit and well proportionated, showing well developed muscular body with definite terrier style.",
+      "size and weight": "Height at the withers: Dogs: 18 - 19,5 inches (45,5 to 49,5 cm). Bitches: 17,5 -19 inches (44,5 to 48 cm). Weight: Dogs: 33 lbs to 40 lbs (15 to 18 kg). Bitches: proportionately less."
+    },
+    "rkc": {
+      "Size": "Medium",
+      "Exercise": "Up to 1 hour per day",
+      "Grooming": "Once a week",
+      "Coat length": "Medium",
+      "Sheds": "No",
+      "Lifespan": "Over 10 years",
+      "Town or country": "Either"
+    },
+    "rkc_text": [
+      "Place of origin and colour of coat give the breed its name. The Kerry Blue was used to cull rats, and was adept in hunting in rivers to kill otter. Like most breeds, the origins of the breed are disputed, but there are records of a black/blue type of dog native to Kerry – another example of a 'type' of dog with local popularity being developed and it is thought that this might be the basis for the development of the breed as we know it today",
+      "First shown in Ireland in 1913 as as Irish Terrier (Blue), the name Kerry Blue Terrier was used for the first time in 1916 at a dog show in Killarney, County Kerry. The breed was recognised by The Kennel Club in 1922.",
+      "Interestingly the puppies are born black changing to shades of blue by around 18 months of age. Its coat is silky in texture. Despite the glamour of its coat and colour, the Kerry retains his feisty terrier spirit.",
+      "Dogs originally bred and used for hunting vermin. 'Terrier' comes from the Latin word Terra, meaning earth. This hardy collection of dogs were selectively bred to be extremely brave and tough, and to pursue fox, badger, rat and otter (to name but a few) above and below ground. Dogs of terrier type have been known here since ancient times, and as early as the Middle Ages, these game breeds were portrayed by writers and painters.",
+      "Category 0: Breeds with no NBS colour registration options. Read more about Colour Watch.",
+      "Non-breed-standard colour means that the colour is not accepted within the breed standard and whilst some dogs within the breed may be this colour it is advised to only select a dog that fits within the breed standards for all points.",
+      "Colour is only one consideration when picking a breed or individual dog, health and temperament should always be a priority over colour.",
+      "You can also view the inbreeding coefficient calculation for a puppy's parents, or for a dog you're thinking of breeding from.",
+      "You can read more about the breeding for health framework here, and watch this space as we update and progress this framework to apply to your breed",
+      "Currently no points of concern specific to this breed have been identified for special attention by judges, other than those covered routinely by The Kennel Club's breed standard.",
+      "There are not currently any additional breed specific restrictions in place for this breed.",
+      "Looking for a Kerry Blue Terrier? Explore our list of puppies and rescue dogs for sale near you.",
+      "Use our Find a Club service to locate a breed club who can offer support and advice for the breed you're interested in.",
+      "The Royal Kennel Club's Find a Puppy service connects you with breeders who have puppies available. Search our register, and let's help you find your new best friend.",
+      "At Royal Kennel Club Pet Insurance, we want you to focus on getting the best possible treatment for your dog without worrying about the cost."
+    ],
+    "ckc_text": {
+      "Summary": "While the history of this native of the Emerald Isle is far from well established, this silver-blue all purpose terrier originated in County Kerry.",
+      "Origin": "The history of this native of the Emerald Isles is not well documented. There’s a long stretch of time between 1588 when some elegant “puddle dogs” swam ashore after the wreck of ships of the Spanish Armada off the Irish coast and 1808 when the Irish Blue Terrier is first mentioned in writings. Nevertheless, it was noted that a breed of silver-blue dogs had been breeding true in County Kerry for more than 150 years. It has been theorized that the Spanish dogs interbred with local terriers to create the Kerry Blue. They were the crofters’ all-purpose dogs and were used for herding, ratting, controlling farm pests, retrieving, guarding and even operating the butter churn. The breed was unkempt and rough-looking until it was introduced to the world of British dog shows in 1922 and exhibitors were persuaded to tidy them up. Since then, it has become the most well-tailored of terriers.",
+      "Temperament": "Intensely intelligent, the Kerry Blue is quick to learn and just as quick to try to outwit you. They enjoy human companionship, but some may be a bit feisty with other canines. They can also have a high prey drive.",
+      "Activity Level": "A true terrier through and through, the Kerry thrives on activity and likes to be kept busy. Lots of outdoor activity is truly appreciated. With the right training, many are successful in performance activities.",
+      "Coat": "The non-shedding coat is soft, dense and wavy.",
+      "Colour": "Black, Blue, Blue & black, Blue & silver, Blue grey, Blue grey & black, Silver, Silver blue, Slate blue",
+      "Grooming": "The breed is scissored to maintain its sculpted look and it takes considerable skill to master the art of Kerry styling. Kerries need a thorough brushing two to three times a week and full grooming about every four to six weeks.",
+      "Training, Socialization & Breed Specific Traits": "Early socialization and training are required.",
+      "Health": "There are a number of health tests recommended for the Kerry Blue Terrier. If dogs are not clear by parentage, DNA testing is recommended for Factor XI, von Willebrand (vWD) and Degenerative Myelopathy (DM). OFA hip and eye testing are also recommended."
+    },
+    "akc_text": {
+      "Summary": "Among the largest of AKC terriers, the Kerry Blue Terrier is famous for his show-stopping blue coat. Named for the Irish county of his birth, this onetime farm dog is today an alert, adaptable, and animated watchdog and family companion.",
+      "General Appearance": "The typical Kerry Blue Terrier should be upstanding well knit and in good balance, showing a well-developed and muscular body with definite terrier style and character throughout. Correct coat and color are important. A low-slung Kerry is not typical.",
+      "Coat": "Correct coat is important it is to be soft, dense and wavy. A harsh, wire or bristle coat should be severely penalized. In show trim the body should be well covered but tidy, with the head (except for the whiskers) and the ears and cheeks clear."
+    }
+  },
+  "_provisional": true
+}

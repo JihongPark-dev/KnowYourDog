@@ -1,0 +1,72 @@
+{
+  "id": "frozen_cod_pea_cubes",
+  "status": "draft",
+  "title": "Frozen cod & pea cubes",
+  "summary": "Flaked white fish and green peas set in their own cooking water and frozen into savoury cubes.",
+  "kind": "treat",
+  "ingredients": [
+    {
+      "ingredient": "cod",
+      "grams": 100,
+      "note": "cooked, boneless, skinless"
+    },
+    {
+      "ingredient": "peas",
+      "grams": 50,
+      "note": "frozen"
+    },
+    {
+      "ingredient": "water",
+      "grams": 250
+    }
+  ],
+  "steps": [
+    "Poach the cod and peas in the water for about 8 minutes, until the fish flakes easily.",
+    "Lift out the fish, cool it and flake it, checking for bones.",
+    "Divide fish and peas between 16 ice-cube spaces, pour the cooled cooking water over and freeze for 4 hours.",
+    "Serve one at a time outdoors or on a mat, and stay nearby while your dog eats it."
+  ],
+  "active_minutes": 15,
+  "passive_minutes": 240,
+  "yield": {
+    "count": 16,
+    "unit": "cube"
+  },
+  "life_stages": [
+    "adult",
+    "senior"
+  ],
+  "tags": [
+    "frozen",
+    "stovetop",
+    "high_protein",
+    "summer",
+    "make_ahead"
+  ],
+  "storage": "Keep frozen in a sealed container and use within a month; never refreeze thawed pieces.",
+  "sources": {
+    "akc_fish": {
+      "title": "AKC: Can Dogs Eat Fish?",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-fish/"
+    },
+    "akc_peas": {
+      "title": "AKC: Can Dogs Eat Peas?",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-peas/"
+    }
+  },
+  "safety_notes": [
+    {
+      "text": "Cook the fish without oil or seasoning and remove every bone.",
+      "src": [
+        "akc_fish"
+      ]
+    },
+    {
+      "text": "Use fresh or frozen peas in small amounts; canned peas are too salty.",
+      "src": [
+        "akc_peas"
+      ]
+    }
+  ],
+  "image_prompt": "Ice cubes with white flakes of fish and whole green peas frozen inside, on a pale tray."
+}

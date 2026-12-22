@@ -1,0 +1,68 @@
+{
+  "id": "snuffle_mat_veggie_scatter",
+  "status": "draft",
+  "title": "Snuffle-mat veggie & berry scatter",
+  "summary": "Tiny dice of carrot and cucumber with blueberries to hide in a snuffle mat.",
+  "kind": "treat",
+  "ingredients": [
+    {
+      "ingredient": "carrot",
+      "grams": 40,
+      "note": "peeled"
+    },
+    {
+      "ingredient": "cucumber",
+      "grams": 50
+    },
+    {
+      "ingredient": "blueberries",
+      "grams": 30
+    }
+  ],
+  "steps": [
+    "Dice the carrot and cucumber into very small pieces.",
+    "Mix with the blueberries.",
+    "Scatter one portion deep into a snuffle mat and let your dog sniff them out."
+  ],
+  "active_minutes": 8,
+  "passive_minutes": 0,
+  "yield": {
+    "count": 4,
+    "unit": "portion"
+  },
+  "life_stages": [
+    "adult",
+    "senior"
+  ],
+  "tags": [
+    "no_cook",
+    "low_calorie",
+    "crunchy"
+  ],
+  "storage": "Best served fresh; cover and refrigerate leftovers for up to 2 days.",
+  "sources": {
+    "akc_carrot": {
+      "title": "AKC: Can Dogs Eat Carrots? Are Carrots Good for Dogs? Can Dogs Have Carrots?",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-carrots/"
+    },
+    "akc_blueberries": {
+      "title": "AKC: Can Dogs Eat Blueberries? Benefits, Risks, and Feeding Tips",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-blueberries/"
+    }
+  },
+  "safety_notes": [
+    {
+      "text": "Carrots are a low-calorie, crunchy snack.",
+      "src": [
+        "akc_carrot"
+      ]
+    },
+    {
+      "text": "Blueberries are a bite-sized treat.",
+      "src": [
+        "akc_blueberries"
+      ]
+    }
+  ],
+  "image_prompt": "A grey fabric snuffle mat with small orange carrot cubes, green cucumber dice and blueberries tucked between the strips."
+}

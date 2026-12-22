@@ -1,0 +1,207 @@
+{
+  "id": "german_shorthaired_pointer",
+  "status": "verified",
+  "reviewed_by": "JihongPark-dev (provisional: owner sign-off, not checked line by line)",
+  "reviewed_on": "2026-12-20",
+  "sources": {
+    "fci": {
+      "title": "FCI breed standard No. 119: Deutsch Kurzhaar",
+      "url": "https://www.fci.be/Nomenclature/Standards/119g07-en.pdf"
+    },
+    "rkc": {
+      "title": "The Royal Kennel Club: German Shorthaired Pointer breed information",
+      "url": "https://www.royalkennelclub.com/search/breeds-a-to-z/breeds/gundog/german-shorthaired-pointer/"
+    },
+    "ckc": {
+      "title": "Canadian Kennel Club: German Shorthaired Pointer breed information",
+      "url": "https://www.ckc.ca/en/breed/german-short-haired-pointer/"
+    },
+    "akc": {
+      "title": "American Kennel Club: German Shorthaired Pointer breed information",
+      "url": "https://www.akc.org/dog-breeds/german-shorthaired-pointer/"
+    }
+  },
+  "facts": {
+    "height_cm": {
+      "value": [58.0, 66.0],
+      "src": [
+        "fci"
+      ],
+      "auto": true
+    },
+    "origin": {
+      "value": "Germany",
+      "src": [
+        "fci"
+      ],
+      "auto": true
+    },
+    "bred_for": {
+      "value": "Versatile hunting dog: points, retrieves and searches for game",
+      "src": [
+        "fci",
+        "rkc"
+      ]
+    },
+    "energy": {
+      "value": "high",
+      "src": [
+        "rkc"
+      ],
+      "auto": true
+    },
+    "grooming": {
+      "value": "low",
+      "src": [
+        "rkc"
+      ],
+      "auto": true
+    },
+    "temperament": {
+      "value": "Steady, balanced and reliable; neither nervous nor aggressive",
+      "src": [
+        "fci"
+      ]
+    },
+    "coat": {
+      "value": "Short, dense, rough-to-the-touch coat; brown, black, roan or white with patches",
+      "src": [
+        "fci"
+      ]
+    },
+    "lifespan_years": {
+      "value": [10, 12],
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "barking": {
+      "value": "moderate",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "shedding": {
+      "value": "moderate",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "trainability": {
+      "value": "high",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    }
+  },
+  "health": [
+    {
+      "condition": "Recommended health screening",
+      "note": "Breeding dogs of this breed are recommended to have: Elbow testing (for elbow dysplasia) using the BVA/KC Elbow Dysplasia Scheme; Eye testing using the BVA/KC/ISDS Eye Scheme; Hip testing (for hip dysplasia) using the BVA/KC Hip Dysplasia Scheme. Ask the breeder for results.",
+      "src": [
+        "rkc"
+      ],
+      "auto": true
+    }
+  ],
+  "fun_facts": [
+    {
+      "text": "Its ancestors helped hunters catch birds with nets and worked alongside falconers around the Mediterranean.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "The double-barrelled gun (around 1750) turned it from a pure pointer into an all-round gundog that also retrieves.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "English Pointer blood was added to its Spanish Pointer and German bird-dog roots to give it extra speed.",
+      "src": [
+        "rkc",
+        "ckc"
+      ]
+    },
+    {
+      "text": "Once hunting was no longer reserved for the nobility, ordinary German hunters wanted one all-purpose dog for fur and feather, on land or water.",
+      "src": [
+        "ckc"
+      ]
+    },
+    {
+      "text": "Work on the breed started between 1870 and 1880.",
+      "src": [
+        "ckc"
+      ]
+    },
+    {
+      "text": "In Germany it is known as the 'Kurzhaar' (short hair).",
+      "src": [
+        "ckc"
+      ]
+    },
+    {
+      "text": "The GSP first came to North America in the mid-1920s and soon became a popular gundog and family pet.",
+      "src": [
+        "ckc"
+      ]
+    }
+  ],
+  "_review_links": [
+    "https://en.wikipedia.org/wiki/German_Shorthaired_Pointer"
+  ],
+  "_review_notes": "FCI gives no weight. Lifespan omitted: RKC only states 'over 10 years'; add from a vet source.",
+  "_extracted": {
+    "fci": {
+      "brief historical summary": "The history of the German Shorthaired Pointing Dog starts with the dogs which were used for the hunt with nets on feathered game, especially in the Mediterranean countries, and in combination with falconry. Via France, Spain and Flanders the Pointers came to the German courts. The most important distinctive feature of these dogs was their pointing performance. After the first double-barreled gun was made (1750), a pointing dog was even more required. In full sight of the dog « game birds in flight » were shot. That was the beginning of the transition from a mere pointer to a versatile gundog. As a fundamental basis for the structure and development of the breed the « Zuchtbuch Deutsch-Kurzhaar » (Studbook) has been published since 1897. It was Prince Albrecht zu Solms-Braunfeld who compiled breed characteristics, judging rules for conformation and finally also simple trial regulations for hunting dogs. Today the German Shorthaired Pointing Dog still passes through the filter of elaborated breeding- and trial regulations. The standard stipulates the consitution of the German Shorthaired Pointing Dog, as a versatile hunting dog, which enables him to perform all requirements in connection with hunting activities, even when advanced in age.",
+      "temperament": "Firm, balanced, reliable, restrained temperament, neither nervous nor shy or aggressive.",
+      "general appearance": "A dog of noble and balanced appearance, the conformation of which ensures strength, endurance and speed. Proud attitude, smooth outlines, lean head, well carried tail, firm shiny coat and well reaching, harmonious strides emphasize its nobility.",
+      "size and weight": "Height at the withers: Dogs 62 to 66 cm. Bitches 58 to 63 cm."
+    },
+    "rkc": {
+      "Size": "Large",
+      "Exercise": "More than 2 hours per day",
+      "Grooming": "Once a week",
+      "Coat length": "Short",
+      "Sheds": "Yes",
+      "Lifespan": "Over 10 years",
+      "Town or country": "Country"
+    },
+    "rkc_text": [
+      "Perhaps the most popular of the HPR breeds, the German Short Haired Pointer is the consummate all-rounder: excellent on point, a soft mouthed Retriever and thorough in his search for game. The breed's ancestors include the Spanish Pointer, German bird dogs and an infusion of English Pointer for speed. Unexaggerated, his conformation and coat equip him to be the perfect hunting machine.",
+      "Dogs that were originally trained to find live game and/or to retrieve game that had been shot and wounded. This group is divided into four categories - Retrievers, Spaniels, Hunt/Point/Retrieve, Pointers and Setters - although many of the breeds are capable of doing the same work as the other sub-groups. They make good companions, their temperament making them ideal all-round family dogs.",
+      "Category 0: Breeds with no NBS colour registration options. Read more about Colour Watch.",
+      "Non-breed-standard colour means that the colour is not accepted within the breed standard and whilst some dogs within the breed may be this colour it is advised to only select a dog that fits within the breed standards for all points.",
+      "Colour is only one consideration when picking a breed or individual dog, health and temperament should always be a priority over colour.",
+      "You can also view the inbreeding coefficient calculation for a puppy's parents, or for a dog you're thinking of breeding from.",
+      "You can read more about the breeding for health framework here, and watch this space as we update and progress this framework to apply to your breed",
+      "Currently no points of concern specific to this breed have been identified for special attention by judges, other than those covered routinely by The Kennel Club's breed standard.",
+      "There are not currently any additional breed specific restrictions in place for this breed.",
+      "Looking for a German Shorthaired Pointer? Explore our list of puppies and rescue dogs for sale near you.",
+      "Use our Find a Club service to locate a breed club who can offer support and advice for the breed you're interested in.",
+      "The Royal Kennel Club's Find a Puppy service connects you with breeders who have puppies available. Search our register, and let's help you find your new best friend.",
+      "At Royal Kennel Club Pet Insurance, we want you to focus on getting the best possible treatment for your dog without worrying about the cost."
+    ],
+    "ckc_text": {
+      "Summary": "This handsome, all-purpose gun dog was developed in Germany for the sportsman who wanted a hunting companion.",
+      "Origin": "When the right to hunt game was no longer restricted to nobility, the average German sportsman wanted an all-purpose dog, a companion that could hunt fur or feather on land or over water. The development of the German Short-haired Pointer began between 1870 and 1880. The breed was based primarily on dogs of Spanish Pointer origin crossed with various breeds to get the desired working ability. The blood of the English Pointer was introduced to add dash and superior scenting ability. Known as the ‘Kurzhaar’ in his country of origin, the GSP was first introduced to North America in the mid-1920s. It didn’t take long for the handsome breed to become established here as a popular sporting dog and family pet.",
+      "Temperament": "Friendly, intelligent and eager to please, the GSP is a dog of stable temperament and keen enthusiasm.",
+      "Activity Level": "The GSP is a dog that combines power, endurance, agility and animation. He is sturdy, hardy and active. The breed adapts well to family life in a suburban or country setting but needs lot of exercise to use up some of his abundant energy.",
+      "Coat": "The coat is short, thick and feels tough and hard to the hand. It’s somewhat longer on the underside of the tail and back of the haunches.",
+      "Colour": "Black, Black & white, Black & white spotted, Black & white spotted & ticked, Black & white ticked, Brown, Brown & white, Brown roan, Liver, Liver & white, Liver & white spotted, Liver & white spotted & ticked, Liver & white ticked, Liver roan",
+      "Grooming": "A good rubdown with a hound mitt will take care of the coat for the most part. However, it’s a good idea to examine the ears regularly and clean as needed."
+    },
+    "akc_text": {
+      "Summary": "The versatile, medium-sized German Shorthaired Pointer is an enthusiastic gundog of all trades who thrives on vigorous exercise, positive training, and a lot of love. GSP people call their aristocratic companions the “perfect pointer.”",
+      "General Appearance": "The German Shorthaired Pointer is a versatile hunter, an all-purpose gun dog capable of high performance in field and water. The judgment of Shorthairs in the show ring reflects this basic characteristic. The overall picture which is created in the observer's eye is that of an aristocratic, well balanced, symmetrical animal with conformation indicating power, endurance and agility and a look of intelligence and animation. The dog is neither unduly small nor conspicuously large. It gives the impression of medium size, but is like the proper hunter, \"with a short back, but standing over plenty of ground.\" Symmetry and field quality are most essential.",
+      "Coat": "The hair is short and thick and feels tough to the hand; it is somewhat longer on the underside of the tail and the back edges of the haunches. The hair is softer, thinner and shorter on the ears and the head. Any dog with long hair in the body coat is to be severely penalized."
+    }
+  },
+  "_provisional": true
+}

@@ -1,0 +1,71 @@
+{
+  "id": "cod_rice_training_pearls",
+  "status": "draft",
+  "title": "Cod & rice training pearls",
+  "summary": "Tiny pearls of blended cod and white rice, lightly baked so they hold their shape; plain and mild.",
+  "kind": "treat",
+  "ingredients": [
+    {
+      "ingredient": "cod",
+      "grams": 120,
+      "note": "boneless, skin removed"
+    },
+    {
+      "ingredient": "white_rice",
+      "grams": 120,
+      "note": "cooked in plain water"
+    },
+    {
+      "ingredient": "water",
+      "grams": 400
+    }
+  ],
+  "steps": [
+    "Simmer the cod in the water for about 10 minutes, until it flakes; cool and remove every bone. Heat the oven to 160 °C (325 °F).",
+    "Blend the fish and rice into a sticky paste.",
+    "Roll into pearls about 1 cm across and set them on a lined tray.",
+    "Bake about 15 minutes, until the outside is dry; cool completely."
+  ],
+  "active_minutes": 18,
+  "passive_minutes": 35,
+  "yield": {
+    "count": 60,
+    "unit": "bite"
+  },
+  "life_stages": [
+    "puppy",
+    "adult",
+    "senior"
+  ],
+  "tags": [
+    "baked",
+    "soft",
+    "training_treat"
+  ],
+  "storage": "Refrigerate in a sealed container and use within 3 days, or freeze for up to a month.",
+  "sources": {
+    "akc_fish": {
+      "title": "AKC: Can Dogs Eat Fish?",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-fish/"
+    },
+    "akc_rice": {
+      "title": "AKC: Can Dogs Eat Rice?",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-rice/"
+    }
+  },
+  "safety_notes": [
+    {
+      "text": "Cook fish fully with no oil or seasoning and remove every bone.",
+      "src": [
+        "akc_fish"
+      ]
+    },
+    {
+      "text": "Plain cooked white rice is easy on the stomach.",
+      "src": [
+        "akc_rice"
+      ]
+    }
+  ],
+  "image_prompt": "Small white pearl-like balls lined up on parchment, smooth and matte."
+}

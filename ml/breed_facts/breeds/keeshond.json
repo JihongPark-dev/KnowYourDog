@@ -1,0 +1,214 @@
+{
+  "id": "keeshond",
+  "status": "verified",
+  "reviewed_by": "JihongPark-dev (provisional: owner sign-off, not checked line by line)",
+  "reviewed_on": "2026-12-21",
+  "sources": {
+    "rkc": {
+      "title": "The Royal Kennel Club: Keeshond breed information",
+      "url": "https://www.royalkennelclub.com/search/breeds-a-to-z/breeds/utility/keeshond/"
+    },
+    "fci": {
+      "title": "FCI breed standard No. 97: Deutscher Spitz",
+      "url": "https://www.fci.be/Nomenclature/Standards/097g05-en.pdf"
+    },
+    "ckc": {
+      "title": "Canadian Kennel Club: Keeshond breed information",
+      "url": "https://www.ckc.ca/en/breed/keeshond/"
+    },
+    "akc": {
+      "title": "American Kennel Club: Keeshond breed information",
+      "url": "https://www.akc.org/dog-breeds/keeshond/"
+    }
+  },
+  "facts": {
+    "energy": {
+      "value": "moderate",
+      "src": [
+        "rkc"
+      ],
+      "auto": true
+    },
+    "grooming": {
+      "value": "high",
+      "src": [
+        "rkc"
+      ],
+      "auto": true
+    },
+    "origin": {
+      "value": "Netherlands",
+      "src": [
+        "rkc"
+      ]
+    },
+    "bred_for": {
+      "value": "Watchdog on Dutch barges",
+      "src": [
+        "rkc"
+      ]
+    },
+    "coat": {
+      "value": "Medium-length grey spitz coat with distinctive harness markings; needs daily grooming",
+      "src": [
+        "rkc"
+      ]
+    },
+    "height_cm": {
+      "value": [43.0, 55.0],
+      "src": [
+        "fci"
+      ],
+      "auto": true
+    },
+    "temperament": {
+      "value": "Loyal, protective family dog, good with children",
+      "src": [
+        "ckc"
+      ]
+    },
+    "lifespan_years": {
+      "value": [12, 15],
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "barking": {
+      "value": "high",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "shedding": {
+      "value": "moderate",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "trainability": {
+      "value": "high",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    }
+  },
+  "health": [
+    {
+      "condition": "Recommended health screening",
+      "note": "Breeding dogs of this breed are recommended to have: Elbow testing (for elbow dysplasia) using the BVA/RKC Elbow Dysplasia Scheme; Eye testing using the BVA/KC/ISDS Eye Scheme; Hip testing (for hip dysplasia) using the BVA/RKC Hip Dysplasia Scheme. Ask the breeder for results.",
+      "src": [
+        "rkc"
+      ],
+      "auto": true
+    }
+  ],
+  "fun_facts": [
+    {
+      "text": "Keeshonds kept watch on barges in Holland, which earned them the nickname 'Dutch Barge Dog' when they arrived in the UK.",
+      "src": [
+        "rkc"
+      ]
+    },
+    {
+      "text": "The name means 'Kees' dog', after Cornelius 'Kees' de Gyselaer, a leader of the Dutch Patriots' Party, which had the breed as its mascot.",
+      "src": [
+        "rkc"
+      ]
+    },
+    {
+      "text": "When the Patriots' Party lost power in 1787, the dog fell out of favour and its population dropped steeply.",
+      "src": [
+        "rkc"
+      ]
+    },
+    {
+      "text": "Keeshonds first arrived in Britain in 1905, and a breed club followed in 1925.",
+      "src": [
+        "rkc"
+      ]
+    },
+    {
+      "text": "English breeders' enthusiasm revived interest back in the Netherlands, and the Dutch Kennel Club recognised the breed by 1933.",
+      "src": [
+        "rkc"
+      ]
+    },
+    {
+      "text": "Its name is pronounced 'kayz-hond'.",
+      "src": [
+        "ckc"
+      ]
+    },
+    {
+      "text": "It's known as the dog with spectacles, thanks to the markings around its eyes.",
+      "src": [
+        "ckc"
+      ]
+    },
+    {
+      "text": "It has been popular in the Netherlands since the mid-1700s, in villages and on farms as well as on canal barges.",
+      "src": [
+        "ckc"
+      ]
+    },
+    {
+      "text": "Besides watchdog work, it has been used for hunting, herding and pulling carts.",
+      "src": [
+        "ckc"
+      ]
+    }
+  ],
+  "_review_notes": "RKC only: no FCI source is attached (the FCI German Spitz standard covers the Wolfspitz/Keeshond, but it is not cached here). Add it to get sizes and an FCI temperament line. Temperament left out: RKC text gives no temperament description. Lifespan omitted: RKC only says 'Over 10 years'. 2026-12-21 CKC: Fun facts added from the CKC page.",
+  "_extracted": {
+    "rkc": {
+      "Size": "Medium",
+      "Exercise": "Up to 1 hour per day",
+      "Grooming": "Every day",
+      "Coat length": "Medium",
+      "Sheds": "Yes",
+      "Lifespan": "Over 10 years",
+      "Town or country": "Either"
+    },
+    "rkc_text": [
+      "This spitz breed with its distinctive grey coat and typical harness markings, was used as a watchdog on barges in Holland and which, when the breed was first introduced to the UK, earned it the epithet “Dutch Barge Dog”. The breed had been the mascot of the Dutch Patriots' Party in the 18th Century, as a dog of this breed was owned by one of the prominent party leaders Cornelius (‘Kees’) de Gyselaer – hence it was known as Kees' dog – or Keeshond. When the party was defeated in 1787, the breed went out of fashion and the population declined dramatically.",
+      "A few breeders made concerted efforts using the best of the remaining dogs to revive the breed and, fortunately, interest in the breed was restored. The first Keeshonds were imported to the UK in 1905 and the first breed club formed in 1925. The breed became very popular and successful in shows of this era. The enthusiasm of English breeders rekindled more interest in the Keeshond in its native land and by 1933 the breed was recognised by the Dutch Kennel Club.",
+      "Category 0: Breeds with no NBS colour registration options. Read more about Colour Watch.",
+      "Non-breed-standard colour means that the colour is not accepted within the breed standard and whilst some dogs within the breed may be this colour it is advised to only select a dog that fits within the breed standards for all points.",
+      "Colour is only one consideration when picking a breed or individual dog, health and temperament should always be a priority over colour.",
+      "This breed can be affected by conformational concerns, more information can be found here",
+      "You can read more about the breeding for health framework here, and watch this space as we update and progress this framework to apply to your breed",
+      "There are a number of The Royal Kennel Club rules and regulations that may prevent a litter from being registered, find out about our general and breed specific breeding restrictions below.",
+      "Currently, there are no additional breed-specific restrictions in place for this breed.",
+      "Looking for a Keeshond? Explore our list of puppies and rescue dogs for sale near you.",
+      "Use our Find a Club service to locate a breed club who can offer support and advice for the breed you're interested in.",
+      "The Royal Kennel Club's Find a Puppy service connects you with breeders who have puppies available. Search our register, and let's help you find your new best friend.",
+      "At Royal Kennel Club Pet Insurance, we want you to focus on getting the best possible treatment for your dog without worrying about the cost."
+    ],
+    "fci": {
+      "brief historical summary": "German Spitz dogs are descendants of the stoneage «Peat Dogs» (Torfhunde) « Canis familiaris palustris Rütimeyer» and the later Lake Dwelling Spitz (Pfahlbauspitz); it is the oldest breed of dog in Central Europe. Numerous other breeds have been developed from them. In non- German speaking countries Wolfsspitz dogs are known as Keeshonds.",
+      "general appearance": "Spitz breeds are captivating on account of their beautiful coats, made to stand off by plentiful undercoat. Particularly impressive are the strong, mane-like collar round the neck (ruff) and the bushy tail carried boldly over the back. The foxy head with alert eyes and the small pointed, closely set ears give the Spitz its unique characteristic, cheeky appearance.",
+      "coat": "Hair: German Wolfsspitz/Keeshond has a double coat: Long, straight and firm standing off top coat and short, thick, cotton-wool-like undercoat. Head, ears, front side of front and hind legs and the paws are covered by short, thick (velvety) hair. The rest of the body has a long, rich, hairy coat. Not wavy, curly or shaggy, not parted along the back. Neck and shoulders are covered by a thick mane. The backside of the front legs is well feathered, the hind legs have ample feathering from croup to hocks. The tail is bushy. Hair must not look like being modelled. Colour: Wolfsspitz/Keeshond: Grey-shaded. Grey-shaded is a silver-grey with black hair-tips. Muzzle and ears are dark in colour, round the eyes well defined <spectacles> shown as a delicately pencilled black line slanting from outer corner of eye to lower corner of ear, coupled with distinct markings and shading forming short but expressive eyebrows; mane and ring on shoulder lighter; fore- and hind legs silver-grey without any black markings under the elbows or stifles, except slight pencilling on the toes; black tip of tail; underside of tail and trousers pale silver-grey.",
+      "size and weight": "Height at the withers: Wolfsspitz/Keeshond: 49 ± 6 cm . The Wolfsspitz dog/Keeshond should have a weight corresponding to its size."
+    },
+    "ckc_text": {
+      "Summary": "Pronounced ‘kayz-hawnd,’ this breed is a member of the Spitz family of dogs.",
+      "Origin": "Another member of the Spitz family, the Keeshond was once known as the Dutch Barge Dog. Originating in the Netherlands, it has been popular there since the mid-18th century where it was often found in villages and farms as well as on the canal barges where it served as a watchdog and companion. The Keeshond has also been used for hunting, herding and draft work. The breed’s name is pronounced “Kays-hond” and it is named for a leader of the people’s party whose nickname was ‘Kees.’ Thus the party mascot became ‘the dog of Kees’ or Keeshond.It is often referred to as the dog with spectacles due to distinctive markings about the eyes that enhance its expression.",
+      "Temperament": "The breed is loyal, protective and good with children.",
+      "Activity Level": "The keeshond enjoys moderate activity, the Keeshond has a good-natured outlook on life and adapts well to city or country living. A daily walk satisfies his exercise needs.",
+      "Coat": "The Keeshond’s body is covered with long, straight, harsh hair that stands well out from its downy undercoat. The coat is very thick around the neck, shoulders and chest, forming a lion-like mane. The tail is richly plumed. The hair on the head is smooth, soft, short and velvety.",
+      "Colour": "Ash grey, Black & silver, Grey, Grey & black, Grey silver & black, Silver, Silver & black overlay, Wolf",
+      "Grooming": "The coat needs regular brushing and combing to keep it free of mats. Going through their coats once a week with a pin brush usually does the job",
+      "Training, Socialization & Breed Specific Traits": "Regular grooming is necessary to keep their coat free from mats and healthy."
+    },
+    "akc_text": {
+      "Summary": "The amiable Keeshond is a medium-sized spitz dog of ample coat, famous for the distinctive “spectacles” on his foxy face. Once a fixture on the canal barges of his native Holland, the Kees was, and remains, a symbol of Dutch patriotism.",
+      "General Appearance": "The Keeshond (pronounced kayz-hawnd) is a natural, handsome dog of well-balanced, short-coupled body, attracting attention not only by his coloration, alert carriage, and intelligent expression, but also by his stand-off coat, his richly plumed tail well curled over his back, his foxlike expression, and his small pointed ears. His coat is very thick around the neck, fore part of the shoulders and chest, forming a lion-like ruff-more profuse in the male. His rump and hind legs, down to the hocks, are also thickly coated, forming the characteristic \"trousers.\" His head, ears, and lower legs are covered with thick, short hair.",
+      "Coat": "The body should be abundantly covered with long, straight, harsh hair standing well out from a thick, downy undercoat. Head, including muzzle, skull and ears, should be covered with smooth, soft, short hair-velvety in texture on the ears. The neck is covered with a mane-more profuse in the male-sweeping from under the jaw and covering the whole of the front part of the shoulders and chest, as well as the top part of the shoulders. The hair on the legs should be smooth and short, except for feathering on the front legs and \"trousers\" on the hind legs. Hind legs should be profusely feathered down to the hocks-not below. The hair on the tail should form a rich plume. Coat must not part down the back. The Keeshond is to be shown in a natural state with trimming permissible only on feet, pasterns, hocks and - if desired - whiskers."
+    }
+  },
+  "_provisional": true
+}

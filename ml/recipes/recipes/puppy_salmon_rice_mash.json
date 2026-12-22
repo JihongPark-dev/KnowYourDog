@@ -1,0 +1,58 @@
+{
+  "id": "puppy_salmon_rice_mash",
+  "status": "draft",
+  "title": "Puppy salmon & rice mash",
+  "summary": "Flaked plain salmon mashed into soft white rice, a small fish topper for puppies.",
+  "kind": "topper",
+  "ingredients": [
+    {
+      "ingredient": "salmon",
+      "grams": 80,
+      "note": "boneless, skinless fillet"
+    },
+    {
+      "ingredient": "white_rice",
+      "grams": 150
+    },
+    {
+      "ingredient": "water",
+      "grams": 500
+    }
+  ],
+  "steps": [
+    "Gently simmer the salmon in the water for about 10 minutes, until cooked through and flaking easily.",
+    "Let it cool, flake it finely and check carefully for bones.",
+    "Mash the flakes into the cooked rice with a spoonful of cooking water."
+  ],
+  "active_minutes": 15,
+  "passive_minutes": 10,
+  "yield": {
+    "count": 12,
+    "unit": "tablespoon"
+  },
+  "life_stages": [
+    "puppy",
+    "adult",
+    "senior"
+  ],
+  "tags": [
+    "stovetop",
+    "soft"
+  ],
+  "storage": "Refrigerate in a sealed container and use within 3 days.",
+  "sources": {
+    "akc_salmon": {
+      "title": "AKC: Can Dogs Eat Salmon?",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-salmon/"
+    }
+  },
+  "safety_notes": [
+    {
+      "text": "Salmon must be fully cooked and boneless; never feed it raw.",
+      "src": [
+        "akc_salmon"
+      ]
+    }
+  ],
+  "image_prompt": "Soft white rice mashed with pale pink salmon flakes in a small bowl, simple background."
+}

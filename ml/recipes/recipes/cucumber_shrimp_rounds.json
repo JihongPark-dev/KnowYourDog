@@ -1,0 +1,64 @@
+{
+  "id": "cucumber_shrimp_rounds",
+  "status": "draft",
+  "title": "Cucumber rounds with shrimp",
+  "summary": "Cool cucumber slices, each topped with a tiny piece of cooked shrimp, for a light special snack.",
+  "kind": "treat",
+  "ingredients": [
+    {
+      "ingredient": "cucumber",
+      "grams": 100
+    },
+    {
+      "ingredient": "shrimp",
+      "grams": 30,
+      "note": "2 shrimp, cooked, fully shelled, tails removed"
+    }
+  ],
+  "steps": [
+    "Use plain cooked shrimp with the shell and tail removed; chop into tiny pieces.",
+    "Slice the cucumber into thin rounds.",
+    "Top each round with a piece of shrimp. The whole batch holds only two shrimp; share it over a few days."
+  ],
+  "active_minutes": 8,
+  "passive_minutes": 0,
+  "yield": {
+    "count": 8,
+    "unit": "piece"
+  },
+  "life_stages": [
+    "adult",
+    "senior"
+  ],
+  "tags": [
+    "no_cook",
+    "low_calorie",
+    "summer"
+  ],
+  "storage": "Keep covered in the fridge and use within 2 days.",
+  "sources": {
+    "akc_shrimp": {
+      "title": "AKC: Can Dogs Eat Shrimp?",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-shrimp/"
+    },
+    "akc_cucumber": {
+      "title": "AKC: Can Dogs Eat Cucumbers?",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-cucumbers/"
+    }
+  },
+  "safety_notes": [
+    {
+      "text": "Shrimp must be cooked and fully shelled; one or two is plenty. Never raw, fried or breaded.",
+      "src": [
+        "akc_shrimp"
+      ]
+    },
+    {
+      "text": "Cucumber is very low in calories and mostly water.",
+      "src": [
+        "akc_cucumber"
+      ]
+    }
+  ],
+  "image_prompt": "Thin pale green cucumber rounds each topped with a small pink piece of shrimp, on a white plate."
+}

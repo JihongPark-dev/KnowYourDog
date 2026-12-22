@@ -1,0 +1,227 @@
+{
+  "id": "golden_retriever",
+  "status": "verified",
+  "reviewed_by": "JihongPark-dev (provisional: owner sign-off, not checked line by line)",
+  "reviewed_on": "2026-12-20",
+  "sources": {
+    "fci": {
+      "title": "FCI breed standard No. 111: Golden Retriever",
+      "url": "https://www.fci.be/Nomenclature/Standards/111g08-en.pdf"
+    },
+    "rkc": {
+      "title": "The Royal Kennel Club: Golden Retriever breed information",
+      "url": "https://www.royalkennelclub.com/search/breeds-a-to-z/breeds/gundog/retriever-golden/"
+    },
+    "ckc": {
+      "title": "Canadian Kennel Club: Golden Retriever breed information",
+      "url": "https://www.ckc.ca/en/breed/golden-retriever/"
+    },
+    "akc": {
+      "title": "American Kennel Club: Golden Retriever breed information",
+      "url": "https://www.akc.org/dog-breeds/golden-retriever/"
+    }
+  },
+  "facts": {
+    "height_cm": {
+      "value": [51.0, 61.0],
+      "src": [
+        "fci"
+      ],
+      "auto": true
+    },
+    "origin": {
+      "value": "Great Britain",
+      "src": [
+        "fci"
+      ],
+      "auto": true
+    },
+    "bred_for": {
+      "value": "Gundog (retriever)",
+      "src": [
+        "fci"
+      ]
+    },
+    "temperament": {
+      "value": "Kindly, friendly, confident, intelligent and eager to please",
+      "src": [
+        "fci"
+      ]
+    },
+    "coat": {
+      "value": "Flat or wavy coat with good feathering and a dense, water-resistant undercoat; any shade of gold or cream",
+      "src": [
+        "fci"
+      ]
+    },
+    "energy": {
+      "value": "high",
+      "src": [
+        "rkc"
+      ],
+      "auto": true
+    },
+    "grooming": {
+      "value": "moderate",
+      "src": [
+        "rkc"
+      ],
+      "auto": true
+    },
+    "lifespan_years": {
+      "value": [10, 12],
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "barking": {
+      "value": "low",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "shedding": {
+      "value": "high",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "trainability": {
+      "value": "high",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    }
+  },
+  "health": [
+    {
+      "condition": "Recommended health screening",
+      "note": "Breeding dogs of this breed are recommended to have: DNA test for Ichthyosis (ICT-A); DNA test for Progressive retinal atrophy (GR_PRA1); DNA test for progressive retinal atrophy (GR_PRA2); Elbow testing (for elbow dysplasia) using the BVA/KC Elbow Dysplasia Scheme; Eye testing (and gonioscopy for PLA) using the BVA/KC/ISDS Eye Scheme; Hip testing (for hip dysplasia) using the BVA/KC Hip Dysplasia Scheme. Ask the breeder for results.",
+      "src": [
+        "rkc"
+      ],
+      "auto": true
+    }
+  ],
+  "fun_facts": [
+    {
+      "text": "Lord Tweedmouth, credited as the breed's founder, started in 1865 with Nous, the single yellow pup among a black litter of Wavy Coated Retrievers.",
+      "src": [
+        "rkc"
+      ]
+    },
+    {
+      "text": "Nous and Belle, a Tweed Water Spaniel, had four yellow puppies together at Guisachan, the Lord's estate in the Scottish Highlands.",
+      "src": [
+        "rkc"
+      ]
+    },
+    {
+      "text": "Later, carefully recorded crosses brought in Setters, more Tweed Water Spaniels and Wavy Coated Retrievers to build the foundation stock.",
+      "src": [
+        "rkc"
+      ]
+    },
+    {
+      "text": "The Kennel Club first recognised it in 1913 as a 'yellow' or 'golden' Retriever; the name Golden Retriever became official in 1920.",
+      "src": [
+        "rkc",
+        "ckc"
+      ]
+    },
+    {
+      "text": "Guisachan is still revered as the breed's home and occasionally hosts Golden Retriever shows.",
+      "src": [
+        "rkc"
+      ]
+    },
+    {
+      "text": "Goldens were developed in the mid-1800s to retrieve feathered game for the aristocracy.",
+      "src": [
+        "ckc"
+      ]
+    },
+    {
+      "text": "Lord Tweedmouth recorded his breeding programme in a stud book that is now kept in the Kennel Club archives in the UK.",
+      "src": [
+        "ckc"
+      ]
+    },
+    {
+      "text": "Nous, the foundation sire, was bought on a visit to Brighton.",
+      "src": [
+        "ckc"
+      ]
+    },
+    {
+      "text": "Thanks to its gentle mouth and versatility, the Golden excels as an assistance, guide and search-and-rescue dog.",
+      "src": [
+        "ckc"
+      ]
+    },
+    {
+      "text": "Goldens are so sociable that good fencing is advised for their own protection.",
+      "src": [
+        "ckc"
+      ]
+    }
+  ],
+  "_review_links": [
+    "https://en.wikipedia.org/wiki/Golden_Retriever"
+  ],
+  "_review_notes": "Drafted from the FCI standard only; it has no history section and no RKC page is cached, so no sourced fun facts yet. FCI gives no weight. Lifespan, energy, shedding, grooming and health need a trusted source. 2026-12-21 CKC: Date detail: RKC fun fact says Tweedmouth started in 1865 with Nous; CKC dates the first Golden litter to 1868 (Nous x liver Tweed Water Spaniel). Not necessarily a conflict. CKC spells 'Majoribanks'. Earlier note about FCI-only sources is outdated.",
+  "_extracted": {
+    "fci": {
+      "temperament": "Biddable, intelligent and possessing natural working ability; kindly, friendly and confident.",
+      "general appearance": "Symmetrical, balanced, active, powerful, level mover; sound with kindly expression.",
+      "size and weight": "Height at withers: Males 56 - 61 cm Females 51 - 56 cm"
+    },
+    "rkc": {
+      "Size": "Large",
+      "Exercise": "More than 2 hours per day",
+      "Grooming": "More than once a week",
+      "Coat length": "Medium",
+      "Sheds": "Yes",
+      "Lifespan": "Over 10 years",
+      "Town or country": "Either"
+    },
+    "rkc_text": [
+      "The first Lord Tweedmouth, Sir Dudley Coutts Marjoribanks, is credited as the founder of the breed. In 1865, he acquired a dog named Nous, the only yellow puppy in a litter of black Wavy Coated Retrievers. Nous was later mated with Belle, a Tweed Water Spaniel, at Lord Tweedmouth’s Highland estate, Guisachan. This mating produced four yellow puppies. Subsequent, carefully documented matings involving Setter, Tweed Water Spaniel and Wavy Coated Retriever lines established the foundation stock of the modern breed.",
+      "The breed was recognised by The Kennel Club as a “yellow” or “golden” Retriever in 1913. When the Golden Retriever Club was established in 1920, the official breed name was changed to Golden Retriever.",
+      "Lord Tweedmouth and his Guisachan Retrievers are still remembered today. The Guisachan estate is occasionally used as a venue for Golden Retriever shows and remains revered by breed enthusiasts as the home of the breed.",
+      "Dogs that were originally trained to find live game and/or to retrieve game that had been shot and wounded. This group is divided into four categories - Retrievers, Spaniels, Hunt/Point/Retrieve, Pointers and Setters - although many of the breeds are capable of doing the same work as the other sub-groups. They make good companions, their temperament making them ideal all-round family dogs.",
+      "Category 0: Breeds with no NBS colour registration options. Read more about Colour Watch.",
+      "Non-breed-standard colour means that the colour is not accepted within the breed standard and whilst some dogs within the breed may be this colour it is advised to only select a dog that fits within the breed standards for all points.",
+      "Colour is only one consideration when picking a breed or individual dog, health and temperament should always be a priority over colour.",
+      "This breed can be affected by conformational concerns, more information can be found here",
+      "You can also view the inbreeding coefficient calculation for a puppy's parents, or for a dog you're thinking of breeding from.",
+      "You can read more about the breeding for health framework here, and watch this space as we update and progress this framework to apply to your breed",
+      "There are not currently any additional breed specific restrictions in place for this breed.",
+      "Looking for a Retriever (Golden)? Explore our list of puppies and rescue dogs for sale near you.",
+      "Use our Find a Club service to locate a breed club who can offer support and advice for the breed you're interested in.",
+      "The Royal Kennel Club's Find a Puppy service connects you with breeders who have puppies available. Search our register, and let's help you find your new best friend.",
+      "At Royal Kennel Club Pet Insurance, we want you to focus on getting the best possible treatment for your dog without worrying about the cost."
+    ],
+    "ckc_text": {
+      "Summary": "The Golden Retriever was developed in the Scottish Highlands in the mid-19th century to retrieve feathered game for the aristocracy. The Golden is a moderate breed with a weather-resisitant double coat in varying shades of gold.",
+      "Origin": "One of the most popular breeds of the retriever family, the Golden Retriever was developed by Sir Dudley Majoribanks, later Lord Tweedmouth, at his Guisachan estate in Scotland. He kept careful records of his breeding program in a stud book, now housed at the Kennel Club archives in the UK . The foundation sire of the breed was Nous, the only yellow dog in a litter of black Wavy-Coated Retrievers, who was acquired by Majoribanks on a visit to Brighton. The initial Golden litter, in 1868, was created by breeding Nous with a liver Tweed Water Spaniel. The breed was first granted breed status in Britain in 1913. In addition to its abilities as a retriever, the breed is amicable with both people and other dogs, at home and working together in the field.",
+      "Temperament": "As a family pet, especially with children, the breed has few equals. The Golden is friendly, reliable and trustworthy. In addition to being a gentle-mouthed retriever, the breed is very versatile and excels an assistance dog, guide dog and SAR dog.",
+      "Activity Level": "A powerful and active dog, the Golden does well in suburban or country environments where he gets lots of outdoor exercise, but should well-fenced for his own protection due to its social nature. Goldens do require early socialization and training.",
+      "Coat": "The dense and water-repellent coat lies flat against the body and may be straight or wavy. It is firm and resilient. There’s moderate feathering on the back of the forelegs and heavier feathering on the front of the neck, back of thighs and underside of tail.",
+      "Colour": "Cream, Dark golden, Golden, Light golden",
+      "Grooming": "Frequent brushing is required along with regular bathing, especially when shedding. Longer hair on the ears and feet needs to be trimmed regularly. Ears and teeth should also receive regular cleaning.",
+      "Training, Socialization & Breed Specific Traits": "Since Golden Retrievers are a “sporting” breed they require an adequate amount of exercise to keep them healthy and happy. Swimming, hiking, long walks, retrieving balls are just a few activities you can enjoy with your dog. Socializing, and training are paramount.",
+      "Health": "The breed can experience orthopedic issues such as hip and elbow dysplasia, eye disorders such as pigmentary uveitis, cataracts, Progress PRA 1 & 2, PRA-prcd, NCL (a neurological disorder) and some cancers. Responsible breeders health testing parents to reduce the incidence."
+    },
+    "akc_text": {
+      "Summary": "The Golden Retriever, an exuberant Scottish gundog of great beauty, stands among America’s most popular dog breeds. They are serious workers at hunting and field work, as guides for the blind, and in search-and-rescue, enjoy obedience and other competitive events, and have an endearing love of life when not at work.",
+      "General Appearance": "A symmetrical, powerful, active dog, sound and well put together, not clumsy nor long in the leg, displaying a kindly expression and possessing a personality that is eager, alert and self-confident. Primarily a hunting dog, he should be shown in hard working condition. Overall appearance, balance, gait and purpose to be given more emphasis than any of his component parts. Faults-Any departure from the described ideal shall be considered faulty to the degree to which it interferes with the breed's purpose or is contrary to breed character.",
+      "Coat": "Dense and water-repellent with good undercoat. Outer coat firm and resilient, lying close to body,may be straight or wavy. Untrimmed natural ruff on neck, moderate feathering on back of forelegs and on underbody; heavier feathering on front of neck, back of thighs and underside of tail. Coat on head, paws, and front of legs is short and even. Color-- rich, lustrous golden of various shades. Feathering may be lighter than rest of coat."
+    }
+  },
+  "_provisional": true
+}

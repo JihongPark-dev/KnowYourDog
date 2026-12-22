@@ -1,0 +1,67 @@
+{
+  "id": "frozen_pineapple_pumpkin_lick_mat",
+  "status": "draft",
+  "title": "Frozen pineapple & pumpkin lick mat",
+  "summary": "Plain pumpkin blended with a little fresh pineapple and frozen on a lick mat.",
+  "kind": "topper",
+  "ingredients": [
+    {
+      "ingredient": "pumpkin_puree",
+      "grams": 200,
+      "note": "plain, not pie filling"
+    },
+    {
+      "ingredient": "pineapple",
+      "grams": 60,
+      "note": "fresh, skin and core removed"
+    }
+  ],
+  "steps": [
+    "Blend the pumpkin and pineapple until smooth.",
+    "Spread about 2 tablespoons into the grooves of a lick mat.",
+    "Freeze for 2 hours, then offer under supervision.",
+    "Freeze leftover purée in an ice-cube tray for later mats."
+  ],
+  "active_minutes": 8,
+  "passive_minutes": 120,
+  "yield": {
+    "count": 12,
+    "unit": "tablespoon"
+  },
+  "life_stages": [
+    "adult",
+    "senior"
+  ],
+  "tags": [
+    "frozen",
+    "no_cook",
+    "low_calorie",
+    "summer"
+  ],
+  "storage": "Keep frozen in a sealed container and use within a month.",
+  "sources": {
+    "akc_pumpkin": {
+      "title": "AKC: Can Pumpkin Help Dogs With Diarrhea? Benefits, Dosage, & Tips",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-pumpkin-help-with-dog-diarrhea/"
+    },
+    "akc_pineapple": {
+      "title": "AKC: Can Dogs Eat Pineapple?",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-pineapple/"
+    }
+  },
+  "safety_notes": [
+    {
+      "text": "Use plain pumpkin only, never pumpkin pie filling.",
+      "src": [
+        "akc_pumpkin"
+      ]
+    },
+    {
+      "text": "Use fresh pineapple with the skin and core removed; too much can upset the stomach.",
+      "src": [
+        "akc_pineapple"
+      ]
+    }
+  ],
+  "image_prompt": "A frosty orange-yellow purée pressed into a round lick mat, with a few pineapple chunks on a plate nearby."
+}

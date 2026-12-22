@@ -1,0 +1,65 @@
+{
+  "id": "watermelon_kiwi_slush_topper",
+  "status": "draft",
+  "title": "Watermelon & kiwi slush topper",
+  "summary": "A quick pink-and-green fruit slush spooned over dinner on a hot day.",
+  "kind": "topper",
+  "ingredients": [
+    {
+      "ingredient": "watermelon",
+      "grams": 300,
+      "note": "rind and every seed removed"
+    },
+    {
+      "ingredient": "kiwi",
+      "grams": 50,
+      "note": "peeled"
+    }
+  ],
+  "steps": [
+    "Chop the watermelon and kiwi and pulse them in a blender until slushy but not fully smooth.",
+    "Spoon 1–2 tablespoons over your dog's usual food.",
+    "Serve right away; stir before each spoonful as it separates."
+  ],
+  "active_minutes": 8,
+  "passive_minutes": 0,
+  "yield": {
+    "count": 20,
+    "unit": "tablespoon"
+  },
+  "life_stages": [
+    "adult",
+    "senior"
+  ],
+  "tags": [
+    "no_cook",
+    "low_calorie",
+    "summer"
+  ],
+  "storage": "Cover and refrigerate; use within 2 days.",
+  "sources": {
+    "akc_watermelon": {
+      "title": "AKC: Can Dogs Eat Watermelon? Benefits, Risks, and Safe Serving Tips",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-watermelon/"
+    },
+    "akc_kiwi": {
+      "title": "AKC: Can Dogs Eat Kiwi?",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-kiwi/"
+    }
+  },
+  "safety_notes": [
+    {
+      "text": "Remove every seed and all of the rind.",
+      "src": [
+        "akc_watermelon"
+      ]
+    },
+    {
+      "text": "Peel kiwi and cut it small; too much fiber can cause loose stools.",
+      "src": [
+        "akc_kiwi"
+      ]
+    }
+  ],
+  "image_prompt": "A glass jug of chunky pink watermelon slush speckled with green kiwi and tiny black kiwi seeds, next to a dog bowl."
+}

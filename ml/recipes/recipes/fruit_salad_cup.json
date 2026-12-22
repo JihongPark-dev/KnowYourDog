@@ -1,0 +1,84 @@
+{
+  "id": "fruit_salad_cup",
+  "status": "draft",
+  "title": "Summer fruit salad cup",
+  "summary": "A small mix of blueberries, strawberries, mango and pear, cut into tiny pieces for a summer treat.",
+  "kind": "treat",
+  "ingredients": [
+    {
+      "ingredient": "blueberries",
+      "grams": 40
+    },
+    {
+      "ingredient": "strawberries",
+      "grams": 40,
+      "note": "washed, tops removed"
+    },
+    {
+      "ingredient": "mango",
+      "grams": 40,
+      "note": "peeled, pit removed"
+    },
+    {
+      "ingredient": "pear",
+      "grams": 40,
+      "note": "core and seeds removed"
+    }
+  ],
+  "steps": [
+    "Wash the berries and pear; remove the strawberry tops.",
+    "Peel the mango and cut the flesh away from the pit; core the pear and remove every seed.",
+    "Dice everything into small pieces and mix in a cup.",
+    "Serve a few pieces at a time, chilled if you like."
+  ],
+  "active_minutes": 10,
+  "passive_minutes": 0,
+  "yield": {
+    "count": 20,
+    "unit": "piece"
+  },
+  "life_stages": [
+    "adult",
+    "senior"
+  ],
+  "tags": [
+    "no_cook",
+    "summer"
+  ],
+  "storage": "Best served fresh; cover and refrigerate leftovers for up to 2 days.",
+  "sources": {
+    "akc_mango": {
+      "title": "AKC: Can Dogs Eat Mango?",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-mango/"
+    },
+    "akc_pear": {
+      "title": "AKC: Can Dogs Eat Pears?",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-pears/"
+    },
+    "akc_strawberries": {
+      "title": "AKC: Can Dogs Eat Strawberries?",
+      "url": "https://www.akc.org/expert-advice/nutrition/natural-foods/feed-dog-strawberries/"
+    }
+  },
+  "safety_notes": [
+    {
+      "text": "Peel the mango and remove the pit, which can cause choking or a blockage.",
+      "src": [
+        "akc_mango"
+      ]
+    },
+    {
+      "text": "Remove the pear core and seeds and use fresh pear, not canned.",
+      "src": [
+        "akc_pear"
+      ]
+    },
+    {
+      "text": "Wash strawberries and cut them into small pieces.",
+      "src": [
+        "akc_strawberries"
+      ]
+    }
+  ],
+  "image_prompt": "Colourful diced blueberries, strawberries, mango and pear in a small glass cup, bright summer light."
+}

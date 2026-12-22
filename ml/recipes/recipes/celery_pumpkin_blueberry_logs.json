@@ -1,0 +1,79 @@
+{
+  "id": "celery_pumpkin_blueberry_logs",
+  "status": "draft",
+  "title": "Celery logs with pumpkin & blueberries",
+  "summary": "Short celery pieces filled with plain pumpkin and topped with a few blueberries.",
+  "kind": "treat",
+  "ingredients": [
+    {
+      "ingredient": "celery",
+      "grams": 80,
+      "note": "washed, strings removed"
+    },
+    {
+      "ingredient": "pumpkin_puree",
+      "grams": 60,
+      "note": "plain, not pie filling"
+    },
+    {
+      "ingredient": "blueberries",
+      "grams": 20
+    }
+  ],
+  "steps": [
+    "Wash the celery, pull off the stringy fibres and cut into short pieces about 3 cm (1 in) long.",
+    "Fill the groove of each piece with pumpkin.",
+    "Press a blueberry or two into the pumpkin and serve."
+  ],
+  "active_minutes": 10,
+  "passive_minutes": 0,
+  "yield": {
+    "count": 8,
+    "unit": "piece"
+  },
+  "life_stages": [
+    "adult",
+    "senior"
+  ],
+  "tags": [
+    "no_cook",
+    "low_calorie",
+    "crunchy"
+  ],
+  "storage": "Best served fresh; refrigerate leftovers and use within 1 day.",
+  "sources": {
+    "akc_celery": {
+      "title": "AKC: Can Dogs Eat Celery? Benefits, Risks, and Serving Tips",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-celery/"
+    },
+    "akc_pumpkin": {
+      "title": "AKC: Can Pumpkin Help Dogs With Diarrhea? Benefits, Dosage, & Tips",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-pumpkin-help-with-dog-diarrhea/"
+    },
+    "akc_blueberries": {
+      "title": "AKC: Can Dogs Eat Blueberries? Benefits, Risks, and Feeding Tips",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-blueberries/"
+    }
+  },
+  "safety_notes": [
+    {
+      "text": "Cut celery into bite-size pieces to prevent choking.",
+      "src": [
+        "akc_celery"
+      ]
+    },
+    {
+      "text": "Use plain pumpkin only, never pumpkin pie filling.",
+      "src": [
+        "akc_pumpkin"
+      ]
+    },
+    {
+      "text": "Blueberries are a bite-sized treat.",
+      "src": [
+        "akc_blueberries"
+      ]
+    }
+  ],
+  "image_prompt": "Short green celery pieces filled with orange pumpkin and dotted with blueberries, lined up on a plate."
+}

@@ -1,0 +1,226 @@
+{
+  "id": "bearded_collie",
+  "status": "verified",
+  "reviewed_by": "JihongPark-dev (provisional: owner sign-off, not checked line by line)",
+  "reviewed_on": "2026-12-21",
+  "sources": {
+    "fci": {
+      "title": "FCI breed standard No. 271: Bearded Collie",
+      "url": "https://www.fci.be/Nomenclature/Standards/271g01-en.pdf"
+    },
+    "rkc": {
+      "title": "The Royal Kennel Club: Bearded Collie breed information",
+      "url": "https://www.royalkennelclub.com/search/breeds-a-to-z/breeds/pastoral/bearded-collie/"
+    },
+    "ckc": {
+      "title": "Canadian Kennel Club: Bearded Collie breed information",
+      "url": "https://www.ckc.ca/en/breed/bearded-collie/"
+    },
+    "akc": {
+      "title": "American Kennel Club: Bearded Collie breed information",
+      "url": "https://www.akc.org/dog-breeds/bearded-collie/"
+    }
+  },
+  "facts": {
+    "origin": {
+      "value": "Great Britain (Scotland)",
+      "src": [
+        "fci",
+        "rkc"
+      ]
+    },
+    "bred_for": {
+      "value": "Herding sheep and cattle; also a companion",
+      "src": [
+        "fci",
+        "rkc"
+      ]
+    },
+    "height_cm": {
+      "value": [51, 56],
+      "src": [
+        "fci"
+      ]
+    },
+    "energy": {
+      "value": "moderate",
+      "src": [
+        "rkc"
+      ],
+      "auto": true
+    },
+    "grooming": {
+      "value": "high",
+      "src": [
+        "rkc"
+      ],
+      "auto": true
+    },
+    "temperament": {
+      "value": "Alert, lively, self-confident and steady",
+      "src": [
+        "fci"
+      ]
+    },
+    "coat": {
+      "value": "Untrimmed double coat: shaggy, harsh outer coat over a soft undercoat, with a typical beard",
+      "src": [
+        "fci"
+      ]
+    },
+    "lifespan_years": {
+      "value": [12, 14],
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "barking": {
+      "value": "high",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "shedding": {
+      "value": "moderate",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "trainability": {
+      "value": "moderate",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    }
+  },
+  "health": [
+    {
+      "condition": "Recommended health screening",
+      "note": "Breeding dogs of this breed are recommended to have: DNA test for collie eye anomaly/choroidal hypoplasia (CEA/CH); Elbow testing (for elbow dysplasia) using the BVA/KC Elbow Dysplasia Scheme; Hip testing (for hip dysplasia) using the BVA/KC Hip Dysplasia Scheme. Ask the breeder for results.",
+      "src": [
+        "rkc"
+      ],
+      "auto": true
+    }
+  ],
+  "fun_facts": [
+    {
+      "text": "Scottish records from around the 16th century mention a breed resembling the Bearded Collie.",
+      "src": [
+        "fci",
+        "rkc"
+      ]
+    },
+    {
+      "text": "About 500 years ago, dogs said to be forerunners of the Polish Lowland Sheepdog were left on Scotland's shores and bred with local herding dogs.",
+      "src": [
+        "fci",
+        "ckc"
+      ]
+    },
+    {
+      "text": "The modern Beardie largely traces back to G. Olive Willison, whose puppy Jeannie was paired with a dog called Bailey in the 1940s.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "Mrs Willison's Bothkennar kennels set the mould for the modern Bearded Collie.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "True to its name, hair growing longer from its cheeks, lower lips and chin forms a typical beard.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "Show Beardies must not be trimmed in any way.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "Beardies herded cattle and sheep in the Scottish Borders and Highlands.",
+      "src": [
+        "rkc"
+      ]
+    },
+    {
+      "text": "By the end of the Victorian era Beardies were popular herders and drovers, but then they nearly vanished from view.",
+      "src": [
+        "ckc"
+      ]
+    },
+    {
+      "text": "By 1959 the Kennel Club in England let Beardies compete for championships.",
+      "src": [
+        "ckc"
+      ]
+    },
+    {
+      "text": "Groomers suggest brushing the coat up against its growth, then back down section by section, to reach the roots and stop mats.",
+      "src": [
+        "ckc"
+      ]
+    }
+  ],
+  "_extracted": {
+    "fci": {
+      "brief historical summary": "There is mention of a breed resembling the Bearded Collie in Scottish records dating back to around the sixteenth century. He has long been known in Scotland and Northern England where he was bred for herding sheep. Some five hundred years ago dogs, which were also said to be the forerunners of the Polish Lowland Sheepdog were abandoned on the shores of Scotland and these bred with native herding dogs. A look at the Polish Lowland will show similarities. But the Bearded Collie as we know it today owes most of what we have to G Olive Willison who, in the 1940s, came into possession of a Beardie puppy called Jeannie. After searching she found a mate for Jeannie, a dog called Bailey, and her Bothkennar kennels set the mould for today’s Bearded Collies.",
+      "temperament": "Alert, lively, self-confident and active. Steady, intelligent working dog, with no signs of nervousness or aggression.",
+      "general appearance": "Lean, active dog. Though strongly made, should show plenty of daylight under body and should not look too heavy. Bright, enquiring expression is a distinctive feature.",
+      "size and weight": "Ideal height at withers: Males 53– 56cm Females 51–53 cm Overall quality and proportions should be considered before size but excessive variations from the ideal height should be discouraged."
+    },
+    "rkc": {
+      "Size": "Medium",
+      "Exercise": "Up to 1 hour per day",
+      "Grooming": "Every day",
+      "Coat length": "Long",
+      "Sheds": "Yes",
+      "Lifespan": "Over 12 years",
+      "Town or country": "Either"
+    },
+    "rkc_text": [
+      "For the last 500 years there have been dogs resembling the Bearded Collie as we know it today, a shaggy coated dog used for herding cattle and sheep in the Borders and Highlands of Scotland.",
+      "The first breed standard was drawn up in 1912 but the Beardie population was dwindling fast and by 1940s was very scarce. The revival of the breed came from a lucky accident. Mrs G Olive Willison asked a Scottish farmer for a working Shetland Sheepdog. The puppy she received turned out to be a Bearded Collie, which she names Jeannie. Mrs Willison, so taken with her bitch, searched for a mate for her, located a dog named Bailey in the South of England and thus were established the Bothkennar Bearded Collies, providing the foundation for the modern breed. In 1955 a new Bearded Collie Club was formed and The Kennel Club recognised the breed in 1959.",
+      "The Pastoral Group consists of herding dogs that are associated with working cattle, sheep, reindeer and other cloven footed animals.",
+      "Usually this type of dog has a weatherproof double coat to protect it from the elements when working in severe conditions. Breeds such as the Collie family, Old English Sheepdogs and Samoyeds who have been herding reindeer for centuries are but a few included in this group.",
+      "Category 0: Breeds with no NBS colour registration options. Read more about Colour Watch.",
+      "Non-breed-standard colour means that the colour is not accepted within the breed standard and whilst some dogs within the breed may be this colour it is advised to only select a dog that fits within the breed standards for all points.",
+      "Colour is only one consideration when picking a breed or individual dog, health and temperament should always be a priority over colour.",
+      "You can also view the inbreeding coefficient calculation for a puppy's parents, or for a dog you're thinking of breeding from.",
+      "You can read more about the breeding for health framework here, and watch this space as we update and progress this framework to apply to your breed",
+      "Currently no points of concern specific to this breed have been identified for special attention by judges, other than those covered routinely by The Kennel Club's breed standard.",
+      "There are not currently any additional breed specific restrictions in place for this breed.",
+      "Looking for a Bearded Collie? Explore our list of puppies and rescue dogs for sale near you.",
+      "Use our Find a Club service to locate a breed club who can offer support and advice for the breed you're interested in.",
+      "The Royal Kennel Club's Find a Puppy service connects you with breeders who have puppies available. Search our register, and let's help you find your new best friend.",
+      "At Royal Kennel Club Pet Insurance, we want you to focus on getting the best possible treatment for your dog without worrying about the cost."
+    ],
+    "ckc_text": {
+      "Summary": "Records dating back to the 16th century show that Polish Lowland Sheepdogs were brought into Scotland, and it’s believed that they were crossed with local farm collies to create the breed now known as the Bearded Collie.",
+      "Origin": "The Beardie most likely descended from the shaggy-haired herding dogs of Europe and the theory has been advanced that they may have resulted from mixing Polish Lowland Sheepdogs imported into Scotland with local farm dogs. They were quite popular as herders and drovers by the end of the Victorian era but seemed to disappear into the Highland mists after that. It remained for Mrs. G.O. Willison of England to spearhead a drive to revive the breed after World War II. By 1959, The Kennel Club (England) allowed the breed to become eligible to compete for championships.",
+      "Temperament": "Bright, bouncy, intelligent and outgoing, the Beardie is a fun-loving dog that is an excellent family companion. He gets along well with other dogs and family pets.",
+      "Activity Level": "Though they may have their quiet moments, Beardies delight in enjoyable activities. Whether it’s agility, obedience, herding or just a good romping run, Beardies need to expend some of their exuberance on a regular basis.",
+      "Coat": "A harsh, fairly long, weather-resistant coat protects the Beardie from the elements. Beneath this outer coat, a short, soft undercoat provides insulation.",
+      "Colour": "Black, Black, white & tan markings, Black, white markings, Blue, Blue, white & tan markings, Blue, white markings, Brown, Brown, white & tan markings, Brown, white markings, Fawn, Fawn, white & tan markings, Fawn, white markings, Grey, Grey, white & tan markings, Grey, white markings",
+      "Grooming": "A weekly session with a good pin brush is necessary. Beardie groomers recommend brushing the coat upward against the direction of growth and then brushing downward, section by section, to get to the roots and prevent matted undercoats.",
+      "Training, Socialization & Breed Specific Traits": "The Bearded Collie is a sturdy breed, and responsible breeders screen their breeding stock for health conditions such as hip dysplasia, hypothyroidism, autoimmune diseases, and eye problems. As with all breeds, a Beardie’s ears should be checked regularly to remove foreign matter and avoid a buildup of wax, and the teeth brushed daily.",
+      "Health": "Recommended Health Tests From the Bearded Collie Club of Canada: Hip Evaluation for dysplasia Elbow Evaluation for dysplasia Thyroid Evaluation yearly until 7 years old Ophthalmologist Evaluation yearly until 7 years old Collie eye anomaly/Choroidal hypoplasia (CEA/CH), unless cleared by parentage"
+    },
+    "akc_text": {
+      "Summary": "A boisterous and charismatic droving dog from Scotland, the shaggy-coated Bearded Collie (“Beardie” to his friends) enjoys outdoor exercise in all weather. Bred to be independent decision-makers, they can be willful but are always friendly.",
+      "General Appearance": "The Bearded Collie is a medium sized dog with a medium length coat that follows the natural lines of the body and allows plenty of daylight under the body. The body is long and lean, and, though strongly made, does not appear heavy. A bright inquiring expression is a distinctive feature of the breed. The Bearded Collie should be shown in a natural stance.",
+      "Coat": "The coat is double with the undercoat soft, furry and close. The outercoat is flat, harsh, strong and shaggy, free from wooliness and curl, although a slight wave is permissible. The coat falls naturally to either side but must never be artificially parted. The length and density of the hair are sufficient to provide a protective coat and to enhance the shape of the dog, but not so profuse as to obscure the natural lines of the body. The dog should be shown as naturally as is consistent with good grooming but the coat must not be trimmed in any way. On the head, the bridge of the nose is sparsely covered with hair which is slightly longer on the sides to cover the lips. From the cheeks, the lower lips and under the chin, the coat increases in length towards the chest, forming the typical beard. An excessively long, silky coat or one which has been trimmed in any way must be severely penalized."
+    }
+  },
+  "_review_notes": "No weight in FCI. Lifespan omitted: RKC only states 'Over 12 years'.",
+  "_provisional": true
+}

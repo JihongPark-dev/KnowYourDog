@@ -2,7 +2,7 @@
 
 Status legend: ✅ done · 🟡 in progress / partially verified · ⬜ not started
 
-_Last updated: 2026-12-19 (session 3)_
+_Last updated: 2026-12-21 (session 7)_
 
 ## Milestone v1: MVP (on-device, local-only)
 | Item | Status | Notes |
@@ -19,6 +19,7 @@ _Last updated: 2026-12-19 (session 3)_
 | App icon, splash, branding | ⬜ | Still Expo template assets |
 | Bundle IDs, EAS config (`eas.json`) | ⬜ | Needs owner's choice of bundle id / Apple team |
 | Lint setup (`expo lint`) | ⬜ | Not configured yet |
+| Dog profile: photo, name, breed (save from scan or pick manually), age, weight, sex, neutered | 🟡 | `app/dog.tsx`, `lib/dog.ts`; Today card links to it; Food tab life stage defaults from it. Device check pending |
 | Save scan history | ⬜ | `KEYS.scans` reserved in `lib/storage.ts` |
 | Reminders (local notifications) | ⬜ | expo-notifications, no server |
 
@@ -27,7 +28,7 @@ _Last updated: 2026-12-19 (session 3)_
 |---|---|---|
 | Dataset pipeline (5 sources, unified taxonomy, dedupe, license manifest) | ✅ | `ml/`; verified on a sample |
 | Wikimedia fetcher for missing breeds (Coton, Havanese, doodles…) | ✅ | Category lookup with dog-category check; rate-limited |
-| Training script + Colab notebook (EfficientNetV2-B0, class-balanced) | 🟡 | Smoke-tested locally; **full run on Colab pending** |
+| Training script + Colab notebook (EfficientNetV2-B0, class-balanced) | 🟡 | Smoke-tested locally; **full run on Colab pending**. Survives disconnects (session 7): saved every epoch, `--resume`, `--export-only` (PARTIAL label), `--mixed-precision`, imports old `best.keras`. No GitHub needed: `kyd_ml.pack_colab` zip on Drive + notebook Setup cell (run every time) |
 | App support for a fine-tuned model (ImageNet gate + custom model, designer crosses) | 🟡 | Bundles with a model installed; on-device check pending |
 | Breed profiles (group/size/energy/blurb) for non-ImageNet breeds | ⬜ | New breeds show only their name for now |
 | Photo-quality check (blur, darkness, dog too small) | ⬜ | Suggested after owner testing |
@@ -42,14 +43,22 @@ Build in this order. Everything stays on-device (local storage + local notificat
 |---|---|---|---|---|
 | 1 | Shareable scan result card (image export + share sheet) | Free | 🟡 | `components/ShareResult.tsx`; react-native-view-shot + expo-sharing (**needs a new dev build**). Hidden for demo results. On-device check pending |
 | 1 | Scan limits (about 3 scans or 1 dog) + scan history storage | Free / Premium | ⬜ | `KEYS.scans` reserved in `lib/storage.ts` |
-| 1 | Daily breed fun fact on the Today tab | Free | ⬜ | Needs a fun-fact set per breed |
+| 0 | Breed facts dataset, batches 1 + 2 (153 breeds, 1,357 fun facts; FCI + RKC + CKC + AKC) | n/a | 🟡 | D-011, **D-012** (+ addendum). **153 / 166 known breeds shipped as provisionally verified** (`"_provisional": true`) in `assets/data/breed_facts.json` (422 KB; AKC added lifespans (148 breeds), trainability + barking levels, 5 US breeds; CKC pass added 555 fun facts; 2026-12-21 batch 3 added RKC pages for 23 breeds + 98 fun facts): batch 1 = 57 breeds / 152 fun facts (2026-12-20), batch 2 = 91 breeds / 537 fun facts (2026-12-21). Own-words temperament + coat, FCI sizes, RKC levels + health screening. Shown via `components/BreedFacts.tsx`. **Next:** (1) real review of provisional files before public launch (`_review_notes` list conflicts); (2) 7 breeds without FCI/RKC page still drafts (APBT, American Bulldog, Patterdale, Bluetick/Plott/Redbone/Treeing Walker coonhounds): cite AKC/UKC by hand; (3) ~~thin files~~ fixed (all ≥ 4 fun facts where sources allow); (4) CKC + AKC done. Remaining: APBT + Patterdale (no FCI/RKC/CKC/AKC page; UKC by hand); US coonhounds + American Bulldog have only 2–4 AKC fun facts (AKC history is JS-loaded); check robots.txt → AKC as 3rd source per breed + the 7 US breeds + Border Collie / Bolognese / Coton (2 fun facts each, no CKC page); (5) lifespan + health from vet sources; (6) look at the screens on a device.
+| 0b | Breed facts at scale (all ~392 model classes; mixes covered via `mixTraits` + designer parents) | n/a | ⬜ | **Required with every model release (D-013):** facts for ≥ 90% of model classes, each with ≥ 4 facts + 1 fun fact; `breed_facts check` and `install_model` print the coverage gap. **Content plan (retention):** per breed ~8–10 sourced fun facts, traits, care tips, health watchlist; plus ~365 general dog facts for daily rotation. **How:** after installing the new model, run `fact_sources autofill --all` (cached, 2 s/request; FCI ~350 breeds, RKC ~220), then the same writing + review loop as batch 1. Health issues need vet sources (VetCompass/RVC, OFA; UC Davis VGL blocks automated requests, 403). UKC is cited by hand only (robots.txt reserves AI use). Expect ~20–40 rare breeds without a trusted source ("more info coming soon").
+| 1 | Daily breed fun fact on the Today tab | Free | ⬜ | Needs a fun-fact set per breed (D-011). Rotation: weighted by the dog's breed shares, then the general pool; no repeats (seen ids in local storage) |
 | 2 | Health log: weight trend chart, vet visit notes | Premium | ⬜ | Local storage; versioned keys |
 | 2 | Reminders: vaccines, flea/tick, heartworm, check-ups | Premium | ⬜ | expo-notifications (local), no server |
+| later | Remote push (new recipes, family sharing, announcements) via Expo Push + Supabase Edge Function; Firebase project only for Android FCM credentials | n/a | ⬜ | D-018 (planned). Needs accounts first |
 | 2 | PDF export "share with your vet" | Premium | ⬜ | |
 | 2b | Meal guide: easy treat/topper recipes (3–5 ingredients, <20 min, photo, storage, tags) in the Food Guide tab | Free (5 + recipe of the week) / Premium (full library) | ⬜ | D-010. Not complete diets; "ask your vet" for homemade diets |
-| 2b | Recipe safety test: every ingredient checked against `lib/data/foods.ts` | n/a | ⬜ | Unit test blocks toxic/caution ingredients |
+| 2b | Recipe safety test: every ingredient checked against `lib/data/foods.ts` | n/a | ✅ | D-019. Python validator reads `foods.ts` (safe only) + app test `tests/recipes.test.ts` re-checks the built JSON |
+| 2b | Sources on every food-safety item (`lib/data/foods.ts`, 42 items) + trusted food/recipe site list + test | Free (safety) | ✅ | D-015. Done session 7: each item cites 1–2 opened-and-checked pages (AKC, ASPCA, Pet Poison Helpline, Merck, FDA); list in `lib/data/foodSources.ts`; `tests/foods.test.ts`; Food Guide shows source links; audit trail `docs/research/food_sources_2026-12-21.json`. **2026-12-21: 42 → 104 items** (62 from AKC "Can dogs eat X?" pages, evidence-checked; audit `docs/research/food_sources_akc_2026-12-21.json`); 40 safe / 41 caution / 23 toxic |
 | 2b | Personalized treat portions (≤ 10% of daily calories, from the calorie estimate) | Premium | ⬜ | Uses `lib/data/nutrition.ts` |
 | 2b | Vet review of recipe content before launch | n/a | ⬜ | Needs a reviewer; marketing: "vet-reviewed" |
+| 2b | **"Try this meal today"**: daily personalized topper/treat suggestion + recipe + image on the Today tab and Food Guide (picked on-device from profile: size, life stage, tags, season; no repeats for a year) | Premium | ⬜ | D-014, D-016. Launch at ~100 recipes; needs the recipe data model first |
+| 2b | **Daily dog facts**: one general dog fact per day, each citing a trusted page (data only; UI provisional) | Free | 🟡 | D-020. **481 facts, all evidence-checked** (2026-12-21): `ml/dog_facts/` (reading list `pages.txt` = 143 AKC expert-advice articles, `facts/*.json`), `python -m kyd_ml.dog_facts fetch/check/build/stats`, `assets/data/dog_facts.json`, `lib/facts/dailyFacts.ts` (`factForDay`), `tests/dogFacts.test.ts`. Topics: health 76, body 70, behavior 66, senses 64, mind 61, communication 52, puppies 40, history 36, care 16. Next: Today-tab card; more sources (vet schools, Merck, papers) to widen beyond AKC |
+| 2b | Recipe dataset: **400+ recipes** in batches (~100 to launch daily suggestions), structured pipeline like `ml/breed_facts` (ingredients → `foods.ts`, kcal/serving, life stage, tags, season, sources, **image + source/license**) | n/a | 🟡 | D-014, D-015, D-016. Images: own / commercially licensed / labeled AI illustrations; thumbnails bundled, full images from a static CDN. Vet review per base recipe. **Format + validator done (D-019):** `ml/recipes/` (README, `ingredients.json` = 16 safe foods + water), `python -m kyd_ml.recipes check/build/stats`, `lib/recipes/` (types, `treatPortion` 10% budget, `imageCredit`), **405 drafts — 400+ target reached** (batches 1–4, 2026-12-21; each with `image_prompt`; 245 treats / 103 toppers / 57 special meals; puppy 64, senior 373, sensitive_stomach 20, training 35, birthday 15, summer 118, winter 53). Ingredients: 42 + water; calories: 11 / 42 from USDA FDC (`recipes fdc` command fills the rest; needs `FDC_API_KEY` or DEMO_KEY quota). **Blocked:** image workflow; FDC quota for the other 31 ingredients |
+| 2b | Remote content (plan): recipe JSON + images on **Supabase Storage** (public bucket), cached on the phone; starter set bundled for offline | n/a | ⬜ | D-017, D-018 (planned). No database yet; Cloudflare R2 as cost fallback |
 | 3 | Breed-based care plan (exercise, grooming, diet by breed mix, size, age) → feeds the checklist | Premium | ⬜ | Needs breed profile fields for all trained breeds |
 | 3 | Breed health watchlist with age-based check-up prompts | Premium | ⬜ | General info + "ask your vet"; never diagnostic |
 | 3 | Full breed profiles (history, temperament, training tips) | Premium | ⬜ | Content work; source/licence per text |

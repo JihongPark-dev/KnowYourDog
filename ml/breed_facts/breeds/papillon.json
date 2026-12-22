@@ -1,0 +1,208 @@
+{
+  "id": "papillon",
+  "status": "verified",
+  "reviewed_by": "JihongPark-dev (provisional: owner sign-off, not checked line by line)",
+  "reviewed_on": "2026-12-20",
+  "sources": {
+    "rkc": {
+      "title": "The Royal Kennel Club: Papillon breed information",
+      "url": "https://www.royalkennelclub.com/search/breeds-a-to-z/breeds/toy/papillon/"
+    },
+    "ckc": {
+      "title": "Canadian Kennel Club: Papillon breed information",
+      "url": "https://www.ckc.ca/en/breed/papillon/"
+    },
+    "akc": {
+      "title": "American Kennel Club: Papillon breed information",
+      "url": "https://www.akc.org/dog-breeds/papillon/"
+    }
+  },
+  "facts": {
+    "origin": {
+      "value": "France and Belgium",
+      "src": [
+        "rkc"
+      ]
+    },
+    "energy": {
+      "value": "low",
+      "src": [
+        "rkc"
+      ],
+      "auto": true
+    },
+    "grooming": {
+      "value": "moderate",
+      "src": [
+        "rkc"
+      ],
+      "auto": true
+    },
+    "bred_for": {
+      "value": "Companion dog, popular in European royal courts",
+      "src": [
+        "rkc"
+      ]
+    },
+    "temperament": {
+      "value": "Highly intelligent; does well in obedience and agility",
+      "src": [
+        "rkc"
+      ]
+    },
+    "coat": {
+      "value": "Long, fine, silky single coat with no undercoat, a full chest frill and short hair on the face",
+      "src": [
+        "ckc"
+      ]
+    },
+    "lifespan_years": {
+      "value": [14, 16],
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "barking": {
+      "value": "high",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "shedding": {
+      "value": "moderate",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "trainability": {
+      "value": "high",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    }
+  },
+  "health": [
+    {
+      "condition": "Recommended health screening",
+      "note": "Breeding dogs of this breed are recommended to have: DNA test for Neuronal axonal deficiency (NAD-PLA2G6); DNA test for progressive retinal atrophy (pap-PRA); DNA test for von Willebrand’s disease (vWD1); Eye testing using the BVA/KC/ISDS Eye Scheme. Ask the breeder for results.",
+      "src": [
+        "rkc"
+      ],
+      "auto": true
+    }
+  ],
+  "fun_facts": [
+    {
+      "text": "'Papillon' is French for butterfly: the breed's feathered, upright ears look like a butterfly's open wings.",
+      "src": [
+        "rkc"
+      ]
+    },
+    {
+      "text": "There's a drop-eared version too, the Phalene, named after a moth with its wings folded.",
+      "src": [
+        "rkc",
+        "ckc"
+      ]
+    },
+    {
+      "text": "Papillons were favourites at European royal courts, owned by Madame de Pompadour and Marie Antoinette.",
+      "src": [
+        "rkc"
+      ]
+    },
+    {
+      "text": "One of the oldest toy breeds, it began as a small drop-eared spaniel, breeding true for centuries in works of art.",
+      "src": [
+        "ckc"
+      ]
+    },
+    {
+      "text": "Though now seen as Franco-Belgian, its ancestors travelled from Italy to Europe's royal courts.",
+      "src": [
+        "ckc"
+      ]
+    },
+    {
+      "text": "Erect-eared dogs appeared now and then in the 1700s and became an instant hit in the late 1800s.",
+      "src": [
+        "ckc"
+      ]
+    },
+    {
+      "text": "Legend says Marie Antoinette named it 'little butterfly', but the name was officially given in 1933 by the French and Belgian kennel clubs.",
+      "src": [
+        "ckc"
+      ]
+    },
+    {
+      "text": "Both ear types compete together at shows and are equally correct.",
+      "src": [
+        "ckc"
+      ]
+    },
+    {
+      "text": "It is one of the most trainable small dogs, shining in obedience, rally and agility and as a therapy or trick dog.",
+      "src": [
+        "ckc"
+      ]
+    },
+    {
+      "text": "With a single coat and no undercoat, it's easy to keep: a bath every few months is enough.",
+      "src": [
+        "ckc"
+      ]
+    }
+  ],
+  "_review_links": [
+    "https://en.wikipedia.org/wiki/Continental_Toy_Spaniel"
+  ],
+  "_review_notes": "Drafted from the FCI standard and/or Royal Kennel Club page. No FCI excerpt (FCI covers it as Continental Toy Spaniel, std not cached): Wikidata sizes and origin removed. Need size/weight and coat from the FCI Continental Toy Spaniel standard. Lifespan: RKC says 'over 12 years'. 2026-12-21 CKC: Fun facts added from the CKC page.",
+  "_extracted": {
+    "rkc": {
+      "Size": "Small",
+      "Exercise": "Up to 30 minutes per day",
+      "Grooming": "More than once a week",
+      "Coat length": "Medium",
+      "Sheds": "Yes",
+      "Lifespan": "Over 12 years",
+      "Town or country": "Either"
+    },
+    "rkc_text": [
+      "The dainty butterfly dog of France and Belgium is another described as a dwarf spaniel in Europe. The breed comes in two varieties – the Papillon and the Phalene. The well- feathered alert ears of the Papillon resemble the spread wings of a butterfly, hence the name. The drop eared Phalene is named after the folded wings of a moth. The continental spaniel title Épagneul Nain Continental (dwarf spaniel) might suggest drop ears in the original specimens. The Papillon and Phalene were hugely popular in the royal courts of Europe and were owned by many society ladies including Madame de Pompadour and Queen Marie Antoinette.",
+      "This elegant and fine boned breed is highly intelligent and competes in obedience and agility with great success.",
+      "The Toy breeds are small companion or lap dogs. Many of the Toy breeds were bred for this capacity although some have been placed into this category simply due to their size. They should have friendly personalities and love attention. They do not need a large amount of exercise and some can be finicky eaters.",
+      "Category 0: Breeds with no NBS colour registration options. Read more about Colour Watch.",
+      "Non-breed-standard colour means that the colour is not accepted within the breed standard and whilst some dogs within the breed may be this colour it is advised to only select a dog that fits within the breed standards for all points.",
+      "Colour is only one consideration when picking a breed or individual dog, health and temperament should always be a priority over colour.",
+      "You can read more about the breeding for health framework here, and watch this space as we update and progress this framework to apply to your breed",
+      "Currently no points of concern specific to this breed have been identified for special attention by judges, other than those covered routinely by The Kennel Club's breed standard.",
+      "The option to select Phalene is available when registering a litter online. For any paper applications, a note should be made next to the relevant puppy or in the form of an accompanying letter. If registered as such, the wording Phalene will appear after the breed name on the registration certificate and noted in the Breed Records Supplement.",
+      "Looking for a Papillon? Explore our list of puppies and rescue dogs for sale near you.",
+      "Use our Find a Club service to locate a breed club who can offer support and advice for the breed you're interested in.",
+      "The Royal Kennel Club's Find a Puppy service connects you with breeders who have puppies available. Search our register, and let's help you find your new best friend.",
+      "At Royal Kennel Club Pet Insurance, we want you to focus on getting the best possible treatment for your dog without worrying about the cost."
+    ],
+    "ckc_text": {
+      "Summary": "Generally regarded as being of Franco-Belgian development, this one-time favourite of the courts of Spain and France is thought to have originated in Italy.",
+      "Origin": "The Papillon is one of the oldest of the toy breeds. Originally all were small drop- eared spaniels and numerous works of art attest to the fact that this little dog was breeding true to type for hundreds of years. These small drop-eared spaniels were immensely popular in the courts of Europe and while considered a Franco-Belgium breed now, they originally made their way from Italy to the courts of Europe. Erect-eared dogs appeared sporadically in the 1700’s but sometime in the late 1800’s the erect eared variety started to appear in increasing numbers, and was an instant favourite. While not as exciting as the story of Marie Antoinette naming the breed when she dubbed it, “le petite papillon” or ‘little butterfly’ due to its erect, fringed ears, the name Papillon was given to the erect eared variety in 1933 by the French and Belgium Kennel clubs. A new name, Phalene (a night moth with folded wings), was given to the original drop eared spaniels. Nowadays, both varieties compete together at dog shows and both varieties are considered correct.",
+      "Temperament": "The Papillon is a happy, alert and intelligent Toy Dog. One of the most trainable small dogs, they excel in Performance sports, especially Obedience, Rally and Agility. They also make great Therapy and Trick Dogs.",
+      "Activity Level": "Papillons are hardy and lively dogs. They make an excellent pet for those with limited space or stay-at-home owners. They do require exercise, but can be satisfied with regular walks and retrieving games. They are highly intelligent and respond well to positive training methods.",
+      "Coat": "The Papillon has an abundant, long, fine, silky, flowing coat. There is a profuse frill on the chest. The hair is short and close on the skull, muzzle, front of forelegs and from hind feet to the hocks.",
+      "Colour": "Tricolour, White & black, White & lemon, White & red, White & sable, White black & tan",
+      "Grooming": "Regular brushing, especially of the hair on and behind the ears and the hair between and on the back of the rear legs helps prevent matting. Because the Papillon is a single coated breed with no undercoat they are easy to maintain and bathing every few months is all that is required.",
+      "Training, Socialization & Breed Specific Traits": "Care should be taken to provide proper footing in the house to prevent slipping and possible knee and back injury. Teeth require regular brushing and cleaning to avoid tooth loss.",
+      "Health": "Sires and Dams should be clear of patella luxation and eyes should be checked by a Certified Veterinary Ophthalmologist to eliminate Progressive Retinal Atrophy (PRA) and any other eye issues that cause sight loss. DNA testing is available for one type of PRA. Von Willebrand disease and Factor 7 deficiency (bleeding disorders) can also be a concern and breeding dogs should be tested."
+    },
+    "akc_text": {
+      "Summary": "The quick, curious Papillon is a toy dog of singular beauty and upbeat athleticism. Despite his refined appearance, the Pap is truly a “doggy dog” blessed with a hardy constitution. Papillon fanciers describe their breed as happy, alert, and friendly.",
+      "General Appearance": "The Papillon is a small, friendly, elegant toy dog of fine-boned structure, light, dainty and of lively action; distinguished from other breeds by its beautiful butterfly-like ears.",
+      "Coat": "Abundant, long, fine, silky, flowing, straight with resilient quality, flat on back and sides of body. A profuse frill on chest. There is no undercoat. Hair short and close on skull, muzzle, front of forelegs, and from hind feet to hocks. Ears well fringed, with the inside covered with silken hair of medium length. Backs of the forelegs are covered with feathers diminishing to the pasterns. Hind legs are covered to the hocks with abundant breeches (culottes). Tail is covered with a long, flowing plume. Hair on feet is short, but fine tufts may appear over toes and grow beyond them, forming a point."
+    }
+  },
+  "_provisional": true
+}

@@ -1,0 +1,67 @@
+{
+  "id": "pumpkin_apple_leather",
+  "status": "draft",
+  "title": "Pumpkin & apple fruit leather",
+  "summary": "Plain pumpkin and cooked apple spread thin and dried into a chewy sheet, cut into strips.",
+  "kind": "treat",
+  "ingredients": [
+    {
+      "ingredient": "pumpkin_puree",
+      "grams": 250,
+      "note": "plain, not pie filling"
+    },
+    {
+      "ingredient": "apple",
+      "grams": 150,
+      "note": "peeled, cored, no seeds, cooked soft"
+    }
+  ],
+  "steps": [
+    "Heat the oven to 90 °C (195 °F) and line a tray with parchment.",
+    "Blend the pumpkin and soft apple until completely smooth.",
+    "Spread 3 mm thin and even over the parchment.",
+    "Dry 4–5 hours until no longer tacky in the center; cool, peel off and cut into 30 small strips."
+  ],
+  "active_minutes": 15,
+  "passive_minutes": 300,
+  "yield": {
+    "count": 30,
+    "unit": "chew"
+  },
+  "life_stages": [
+    "adult"
+  ],
+  "tags": [
+    "baked",
+    "chewy",
+    "low_calorie",
+    "make_ahead",
+    "winter"
+  ],
+  "storage": "Store in an airtight container in the fridge and use within a week.",
+  "sources": {
+    "akc_pumpkin": {
+      "title": "AKC: Can Pumpkin Help Dogs With Diarrhea? Benefits, Dosage, & Tips",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-pumpkin-help-with-dog-diarrhea/"
+    },
+    "akc_apples": {
+      "title": "AKC: Can Dogs Eat Apples? How to Safely Feed Apples to Dogs",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-apples/"
+    }
+  },
+  "safety_notes": [
+    {
+      "text": "Use plain pumpkin only, never pumpkin pie filling.",
+      "src": [
+        "akc_pumpkin"
+      ]
+    },
+    {
+      "text": "Remove the apple core and seeds before cooking.",
+      "src": [
+        "akc_apples"
+      ]
+    }
+  ],
+  "image_prompt": "Rolled-up strips of glossy orange fruit leather tied in a small bundle on a parchment sheet, warm tones."
+}

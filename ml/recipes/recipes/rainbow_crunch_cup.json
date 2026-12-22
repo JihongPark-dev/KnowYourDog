@@ -1,0 +1,79 @@
+{
+  "id": "rainbow_crunch_cup",
+  "status": "draft",
+  "title": "Rainbow crunch cup",
+  "summary": "A colourful cup of cooked beet, crunchy carrot and apple, all cut small.",
+  "kind": "treat",
+  "ingredients": [
+    {
+      "ingredient": "beets",
+      "grams": 60,
+      "note": "boiled until tender, peeled, cooled"
+    },
+    {
+      "ingredient": "carrot",
+      "grams": 60,
+      "note": "peeled"
+    },
+    {
+      "ingredient": "apple",
+      "grams": 80,
+      "note": "core and seeds removed"
+    }
+  ],
+  "steps": [
+    "Use beet that has been boiled plain until tender, peeled and cooled, then dice it small.",
+    "Dice the carrot small, and core the apple, removing every seed, before dicing it.",
+    "Mix and divide into small portions."
+  ],
+  "active_minutes": 10,
+  "passive_minutes": 0,
+  "yield": {
+    "count": 6,
+    "unit": "portion"
+  },
+  "life_stages": [
+    "adult",
+    "senior"
+  ],
+  "tags": [
+    "no_cook",
+    "crunchy"
+  ],
+  "storage": "Best served fresh; cover and keep in the fridge and use within a day.",
+  "sources": {
+    "akc_apple": {
+      "title": "AKC: Can Dogs Eat Apples? How to Safely Feed Apples to Dogs",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-apples/"
+    },
+    "akc_beets": {
+      "title": "AKC: Can Dogs Eat Beets?",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-beets/"
+    },
+    "akc_carrot": {
+      "title": "AKC: Can Dogs Eat Carrots? Are Carrots Good for Dogs? Can Dogs Have Carrots?",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-carrots/"
+    }
+  },
+  "safety_notes": [
+    {
+      "text": "Peel beets and keep them plain; red urine for a day afterwards is harmless.",
+      "src": [
+        "akc_beets"
+      ]
+    },
+    {
+      "text": "Remove the apple core and seeds.",
+      "src": [
+        "akc_apple"
+      ]
+    },
+    {
+      "text": "Carrots are a low-calorie crunchy snack.",
+      "src": [
+        "akc_carrot"
+      ]
+    }
+  ],
+  "image_prompt": "A small cup of diced deep-red beet, orange carrot and pale apple pieces."
+}

@@ -1,0 +1,52 @@
+{
+  "id": "beef_dried_soft_training_cubes",
+  "status": "draft",
+  "title": "Dried-soft beef training cubes",
+  "summary": "Plain lean beef cooked as a thin patty, cut tiny and gently dried so the cubes stay chewy and pocket-friendly.",
+  "kind": "treat",
+  "ingredients": [
+    {
+      "ingredient": "lean_beef",
+      "grams": 250,
+      "note": "95% lean, unseasoned; cooked weight (about 330 g raw)"
+    }
+  ],
+  "steps": [
+    "Press the raw beef into a thin flat patty about 1 cm thick.",
+    "Cook in a dry nonstick pan about 5 minutes per side, until cooked through with no pink inside; blot off fat.",
+    "Cool, then cut into 1 cm cubes.",
+    "Dry on a rack in the oven at 90 °C (200 °F) for about 90 minutes, until firm outside; cool completely."
+  ],
+  "active_minutes": 15,
+  "passive_minutes": 100,
+  "yield": {
+    "count": 100,
+    "unit": "cube"
+  },
+  "life_stages": [
+    "adult"
+  ],
+  "tags": [
+    "baked",
+    "chewy",
+    "high_protein",
+    "training_treat",
+    "make_ahead"
+  ],
+  "storage": "Refrigerate in a sealed container and use within 1 week, or freeze for up to a month.",
+  "sources": {
+    "akc_hamburger": {
+      "title": "AKC: Can Dogs Eat Hamburgers?",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-hamburger/"
+    }
+  },
+  "safety_notes": [
+    {
+      "text": "Use plain cooked ground beef only: no onion, garlic, salt or toppings, and cut it small.",
+      "src": [
+        "akc_hamburger"
+      ]
+    }
+  ],
+  "image_prompt": "Small dark-brown beef cubes scattered on a wire rack, slightly glossy and firm."
+}

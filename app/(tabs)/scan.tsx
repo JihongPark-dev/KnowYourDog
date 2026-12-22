@@ -1,13 +1,16 @@
 import * as ImagePicker from 'expo-image-picker';
+import { router } from 'expo-router';
 import { useState } from 'react';
 import { ActivityIndicator, Alert, Image, ScrollView, StyleSheet, Text, View } from 'react-native';
 
+import { BreedFactsSection } from '@/components/BreedFacts';
 import { DonutChart } from '@/components/DonutChart';
 import { shareSupported, ShareResultModal, sliceColor } from '@/components/ShareResult';
 import { Button, Card, SectionTitle, useColors } from '@/components/ui';
 import { getBreedClassifier, type BreedResult } from '@/lib/breed';
 import { roundPercents } from '@/lib/breed/share';
-import { DEFAULT_DOG, type DogProfile } from '@/lib/routine';
+import { breedFromScan, breedSummary, DEFAULT_DOG, type DogProfile } from '@/lib/dog';
+import { saveDogPhoto } from '@/lib/dogPhoto';
 import { KEYS, usePersistentState } from '@/lib/storage';
 
 const ENERGY_LABEL = { low: 'Low energy', moderate: 'Moderate energy', high: 'High energy' } as const;
@@ -19,7 +22,9 @@ export default function ScanScreen() {
   const [busy, setBusy] = useState(false);
   const [result, setResult] = useState<BreedResult | null>(null);
   const [shareOpen, setShareOpen] = useState(false);
-  const [dog] = usePersistentState<DogProfile>(KEYS.dog, DEFAULT_DOG);
+  const [dog, setDog] = usePersistentState<DogProfile>(KEYS.dog, DEFAULT_DOG);
+  /** Photo URI of the scan that was saved to the profile (so the button flips to "Saved"). */
+  const [savedPhoto, setSavedPhoto] = useState<string | null>(null);
 
   async function pick(source: 'camera' | 'library') {
     const opts: ImagePicker.ImagePickerOptions = {
@@ -55,6 +60,34 @@ export default function ScanScreen() {
   }
 
   const ok = result?.kind === 'ok' ? result : null;
+  const owner = dog.name.trim() ? `${dog.name.trim()}'s` : "your dog's";
+
+  async function saveToProfile() {
+    if (!ok || !photo) return;
+    const scanPhoto = photo;
+    const save = () => {
+      const isNewDog = !dog.name.trim() && !dog.breed;
+      // Update right away; copying the photo can take a moment, so it follows in the background.
+      setDog((d) => ({ ...d, breed: breedFromScan(ok) }));
+      setSavedPhoto(scanPhoto);
+      if (!dog.photoUri) {
+        // First save: the scan photo becomes the profile photo (unless one was set meanwhile).
+        saveDogPhoto(scanPhoto)
+          .then((uri) => setDog((d) => (d.photoUri ? d : { ...d, photoUri: uri })))
+          .catch((e) => console.warn('[scan] photo save failed', e));
+      }
+      // Brand-new profile: open it so the owner sees the result and can add a name.
+      if (isNewDog) router.push('/dog');
+    };
+    if (dog.breed?.breeds.length) {
+      Alert.alert('Update the saved breed?', `${owner[0].toUpperCase() + owner.slice(1)} profile says "${breedSummary(dog.breed)}". Replace it with this scan?`, [
+        { text: 'Keep current', style: 'cancel' },
+        { text: 'Replace', onPress: save },
+      ]);
+    } else {
+      save();
+    }
+  }
   const top = ok?.shares[0];
   const pcts = ok ? roundPercents(ok.shares) : [];
 
@@ -117,8 +150,17 @@ export default function ScanScreen() {
                 Demo result. On-device analysis needs a development build (see README).
               </Text>
             )}
-            {/* Demo results are random: don't let them be shared as if they were real.
+            {/* Demo results are random: don't let them be saved or shared as if they were real.
                 shareSupported is false on app builds that predate the share feature. */}
+            {ok.engine !== 'demo' && photo && (
+              <View style={styles.shareRow}>
+                {savedPhoto === photo && dog.breed?.source === 'scan' ? (
+                  <Button title="Saved ✓ View profile" variant="secondary" onPress={() => router.push('/dog')} />
+                ) : (
+                  <Button title={`Save to ${owner} profile`} onPress={saveToProfile} />
+                )}
+              </View>
+            )}
             {ok.engine !== 'demo' && shareSupported && photo && (
               <View style={styles.shareRow}>
                 <Button title="Share result" variant="secondary" onPress={() => setShareOpen(true)} />
@@ -146,6 +188,7 @@ export default function ScanScreen() {
                   </Text>
                 )}
                 {s.breed!.blurb && <Text style={{ color: c.text, marginTop: 8, lineHeight: 21 }}>{s.breed!.blurb}</Text>}
+                <BreedFactsSection breedId={s.breed!.id} compact />
               </Card>
             ))}
 
@@ -193,7 +236,7 @@ const styles = StyleSheet.create({
   legendName: { flex: 1, fontSize: 15 },
   legendPct: { fontSize: 15, fontWeight: '600', fontVariant: ['tabular-nums'] },
   demo: { marginTop: 14, fontSize: 13, textAlign: 'center' },
-  shareRow: { flexDirection: 'row', alignSelf: 'stretch', marginTop: 16 },
+  shareRow: { flexDirection: 'row', alignSelf: 'stretch', marginTop: 12 },
   h2: { fontSize: 17, fontWeight: '600' },
   breedCard: { marginBottom: 12 },
   breedHeader: { flexDirection: 'row', alignItems: 'center' },

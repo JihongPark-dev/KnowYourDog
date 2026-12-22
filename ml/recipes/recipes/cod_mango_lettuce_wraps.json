@@ -1,0 +1,91 @@
+{
+  "id": "cod_mango_lettuce_wraps",
+  "status": "draft",
+  "title": "Cod & mango lettuce wraps",
+  "summary": "Taco-style lettuce wraps of flaked cod, a little mango and a cilantro leaf, a summer plate for an occasional meal swap.",
+  "kind": "special_meal",
+  "ingredients": [
+    {
+      "ingredient": "cod",
+      "grams": 180,
+      "note": "cooked, boneless, flaked"
+    },
+    {
+      "ingredient": "lettuce",
+      "grams": 60,
+      "note": "whole leaves, washed"
+    },
+    {
+      "ingredient": "mango",
+      "grams": 50,
+      "note": "peeled, no pit, diced small"
+    },
+    {
+      "ingredient": "white_rice",
+      "grams": 100,
+      "note": "cooked"
+    },
+    {
+      "ingredient": "cilantro",
+      "grams": 2,
+      "note": "a few leaves, no stems"
+    }
+  ],
+  "steps": [
+    "Steam the cod until it flakes, cool it and check carefully for bones.",
+    "Mix the cod with the rice and diced mango and spoon into the lettuce leaves.",
+    "Top each wrap with one cilantro leaf and chop into small pieces for small dogs.",
+    "Serve it now and then in place of part of a regular meal; it is not a complete diet."
+  ],
+  "active_minutes": 15,
+  "passive_minutes": 10,
+  "yield": {
+    "count": 4,
+    "unit": "portion"
+  },
+  "life_stages": [
+    "adult",
+    "senior"
+  ],
+  "tags": [
+    "stovetop",
+    "high_protein",
+    "summer"
+  ],
+  "storage": "Refrigerate in a sealed container and use within 3 days.",
+  "sources": {
+    "akc_fish": {
+      "title": "AKC: Can Dogs Eat Fish?",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-fish/"
+    },
+    "akc_cilantro": {
+      "title": "AKC: Can Dogs Eat Cilantro?",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-cilantro/"
+    },
+    "akc_mango": {
+      "title": "AKC: Can Dogs Eat Mango?",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-mango/"
+    }
+  },
+  "safety_notes": [
+    {
+      "text": "Cook the fish fully with no oil or seasoning, remove all bones, and avoid high-mercury fish such as tuna.",
+      "src": [
+        "akc_fish"
+      ]
+    },
+    {
+      "text": "Add just a few leaves and no stems; too much can upset the stomach.",
+      "src": [
+        "akc_cilantro"
+      ]
+    },
+    {
+      "text": "Peel the mango, remove the pit and cut it small; the pit can choke or block the gut.",
+      "src": [
+        "akc_mango"
+      ]
+    }
+  ],
+  "image_prompt": "Open lettuce-leaf wraps filled with white flaked fish, rice and orange mango cubes, each topped with a single cilantro leaf."
+}

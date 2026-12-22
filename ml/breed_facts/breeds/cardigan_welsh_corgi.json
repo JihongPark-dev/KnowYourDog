@@ -1,0 +1,221 @@
+{
+  "id": "cardigan_welsh_corgi",
+  "status": "verified",
+  "reviewed_by": "JihongPark-dev (provisional: owner sign-off, not checked line by line)",
+  "reviewed_on": "2026-12-21",
+  "sources": {
+    "fci": {
+      "title": "FCI breed standard No. 38: Welsh Corgi (Cardigan)",
+      "url": "https://www.fci.be/Nomenclature/Standards/038g01-en.pdf"
+    },
+    "rkc": {
+      "title": "The Royal Kennel Club: Cardigan Welsh Corgi breed information",
+      "url": "https://www.royalkennelclub.com/search/breeds-a-to-z/breeds/pastoral/welsh-corgi-cardigan/"
+    },
+    "ckc": {
+      "title": "Canadian Kennel Club: Cardigan Welsh Corgi breed information",
+      "url": "https://www.ckc.ca/en/breed/cardigan-welsh-corgi/"
+    },
+    "akc": {
+      "title": "American Kennel Club: Cardigan Welsh Corgi breed information",
+      "url": "https://www.akc.org/dog-breeds/cardigan-welsh-corgi/"
+    }
+  },
+  "facts": {
+    "origin": {
+      "value": "Great Britain",
+      "src": [
+        "fci"
+      ],
+      "auto": true
+    },
+    "bred_for": {
+      "value": "Cattle-driving heeler and companion",
+      "src": [
+        "fci",
+        "rkc"
+      ]
+    },
+    "energy": {
+      "value": "moderate",
+      "src": [
+        "rkc"
+      ],
+      "auto": true
+    },
+    "grooming": {
+      "value": "moderate",
+      "src": [
+        "rkc"
+      ],
+      "auto": true
+    },
+    "temperament": {
+      "value": "Alert, active, intelligent and steady",
+      "src": [
+        "fci"
+      ]
+    },
+    "coat": {
+      "value": "Short or medium, hard, weatherproof coat with good undercoat; colours include blue merle, brindle, red and sable",
+      "src": [
+        "fci"
+      ]
+    },
+    "lifespan_years": {
+      "value": [12, 15],
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "barking": {
+      "value": "high",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "shedding": {
+      "value": "moderate",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "trainability": {
+      "value": "high",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    }
+  },
+  "health": [
+    {
+      "condition": "Recommended health screening",
+      "note": "Breeding dogs of this breed are recommended to have: DNA test for progressive retinal atrophy (PRA-rcd3); Eye testing using the BVA/KC/ISDS Eye Scheme; Hip testing (for hip dysplasia) using the BVA/KC Hip Dysplasia Scheme. Ask the breeder for results.",
+      "src": [
+        "rkc"
+      ],
+      "auto": true
+    }
+  ],
+  "fun_facts": [
+    {
+      "text": "The Cardigan is believed to be older than its cousin, the Pembroke Corgi.",
+      "src": [
+        "rkc",
+        "ckc"
+      ]
+    },
+    {
+      "text": "'Corgi' is thought to come from Celtic words: 'cor' (dwarf) and 'gi' (dog).",
+      "src": [
+        "rkc"
+      ]
+    },
+    {
+      "text": "It was nicknamed the Yard Dog (Ci Llatharid) because it measured a Welsh yard, about 102 cm, from nose to tail tip.",
+      "src": [
+        "rkc"
+      ]
+    },
+    {
+      "text": "The Cardigan has never been docked and ends in a fox-like brush of a tail.",
+      "src": [
+        "rkc",
+        "fci"
+      ]
+    },
+    {
+      "text": "Corgis worked as heelers, driving cattle during the day and guarding them at night.",
+      "src": [
+        "rkc"
+      ]
+    },
+    {
+      "text": "Cardigans and Pembrokes were once bred together freely; the Kennel Club recognised them as separate breeds in 1934.",
+      "src": [
+        "rkc"
+      ]
+    },
+    {
+      "text": "It has a longer body than the Pembroke, and its front legs are slightly bowed.",
+      "src": [
+        "rkc"
+      ]
+    },
+    {
+      "text": "Its homeland is the hilly Cardiganshire area of western Wales, where it may have lived for as long as a thousand years.",
+      "src": [
+        "ckc"
+      ]
+    },
+    {
+      "text": "Besides driving cattle, early Cardigans caught vermin and kept watch with a surprisingly big bark.",
+      "src": [
+        "ckc"
+      ]
+    },
+    {
+      "text": "The Canadian Kennel Club describes it as more closely related to Basset Hounds and Dachshunds.",
+      "src": [
+        "ckc"
+      ]
+    }
+  ],
+  "_extracted": {
+    "fci": {
+      "temperament": "Alert, active and intelligent. Steady, not shy nor aggressive.",
+      "general appearance": "Sturdy, tough, mobile, capable of endurance. Long in proportion to height, terminating in fox-like brush, set in line with body. IMPORTANT PROPORTION : Length of foreface in proportion to head 3 to 5.",
+      "size and weight": "Ideal height at withers: 30 cm. Weight: In proportion to size with overall balance the prime consideration."
+    },
+    "rkc": {
+      "Size": "Small",
+      "Exercise": "Up to 1 hour per day",
+      "Grooming": "More than once a week",
+      "Coat length": "Short",
+      "Sheds": "Yes",
+      "Lifespan": "Over 12 years",
+      "Town or country": "Either"
+    },
+    "rkc_text": [
+      "Of the two types of Corgi, the Cardigan is thought to be the older. The word Corgi is thought to be rooted in the Celtic 'cor' meaning dwarf and 'gi' – dog. They are both short legged which equips them well for the job of driving livestock forward.",
+      "The Cardigan has always been undocked, and was once known affectionately as the Yard Dog (Ci Llatharid), because the measurement from his nose to the end of his tail was a Welsh yard (102 cm/40 in). He is the longer bodied of the two breeds and his front legs are slightly bowed.",
+      "The two breeds have traditionally been used as heelers, driving cattle by day and guarding them at night. At one time the Cardigan and the Pembroke were allowed to interbreed freely but in 1934 The Kennel Club recognised them as two separate breeds.",
+      "The Pastoral Group consists of herding dogs that are associated with working cattle, sheep, reindeer and other cloven footed animals.",
+      "Usually this type of dog has a weatherproof double coat to protect it from the elements when working in severe conditions. Breeds such as the Collie family, Old English Sheepdogs and Samoyeds who have been herding reindeer for centuries are but a few included in this group.",
+      "Category 0: Breeds with no NBS colour registration options. Read more about Colour Watch.",
+      "Non-breed-standard colour means that the colour is not accepted within the breed standard and whilst some dogs within the breed may be this colour it is advised to only select a dog that fits within the breed standards for all points.",
+      "Colour is only one consideration when picking a breed or individual dog, health and temperament should always be a priority over colour.",
+      "You can also view the inbreeding coefficient calculation for a puppy's parents, or for a dog you're thinking of breeding from.",
+      "You can read more about the breeding for health framework here, and watch this space as we update and progress this framework to apply to your breed",
+      "Currently no points of concern specific to this breed have been identified for special attention by judges, other than those covered routinely by The Kennel Club's breed standard.",
+      "With effect from 6 January 2025, imported Welsh Corgis (Cardigan) and litters from overseas sires will only be eligible for Kennel Club registration if they are proven to be clear or carriers of progressive retinal atrophy (PRA rcd3), or if they have hereditary clear status.",
+      "Identified carriers may be used for breeding, provided they are only mated to a Welsh Corgi (Cardigan) that is either hereditarily clear or DNA-tested clear of PRA (rcd3).",
+      "For litters with overseas sires, the sire must be proven to be either clear or a carrier of the condition.",
+      "This scheme has been introduced at the request of the Breed Club(s) to safeguard the UK Welsh Corgi (Cardigan) population from the introduction of this condition.",
+      "Looking for a Welsh Corgi (Cardigan)? Explore our list of puppies and rescue dogs for sale near you.",
+      "Use our Find a Club service to locate a breed club who can offer support and advice for the breed you're interested in.",
+      "The Royal Kennel Club's Find a Puppy service connects you with breeders who have puppies available. Search our register, and let's help you find your new best friend.",
+      "At Royal Kennel Club Pet Insurance, we want you to focus on getting the best possible treatment for your dog without worrying about the cost."
+    ],
+    "ckc_text": {
+      "Summary": "The Cardigan Welsh Corgi is a masterpiece of the breeder's art: Every aspect of its makeup is perfectly suited to moving cattle, and yet it is so congenial and sweet-faced that it would be a cherished companion even if it never did a day's work.",
+      "Origin": "The Cardigan Welsh Corgi originated in the hill country of Cardiganshire in western Wales. It is not known exactly when, but it is thought that it could be as much as a thousand years ago. The breed was originally a general-purpose farm dog, frequently used for driving cattle as well as vermin control and watchdog with a big dog bark. They are the older of the 2 distinct Corgi breeds and are more closely related to the Basset Hounds and Dachshunds. Cardis can weigh anywhere from 25 to 40 pounds, with females at the lower end of the scale. They are a double coated breed that comes in several different colours, from red to brindle to blue merle. Cardis are smart, people-oriented athletes that happily take part in herding, agility, ratting, obedience and other activities. They are a breed that do require moderate exercise – no matter the weather, and then are happy and content to snuggle in and be part of the family.",
+      "Temperament": "The breed is alert, intelligent, and adaptable.",
+      "Activity Level": "This sturdy, active breed is noted for its endurance. It makes a fine family pet for town or country provided it’s given lots of outdoor exercise. They excel at most dog sports",
+      "Coat": "Short or medium of hard texture. Weatherproof with good undercoat. Preferably straight.",
+      "Colour": "Black, Black & white, Black brindle, Black tan & white, Black white & brindle, Blue merle & white, Blue merle white & tan, Brindle & white, Brown & white, Brown brindle, Red, Red & white, Red brindle, Red brindle & white, Sable, Sable & white",
+      "Grooming": "The Cardigan is a double coated breed and should be brushed frequently."
+    },
+    "akc_text": {
+      "Summary": "The Cardigan Welsh Corgi is a masterpiece of the breeder’s art: Every aspect of its makeup is perfectly suited to moving cattle, and yet it is so congenial and sweet-faced that it would be a cherished companion even if it never did a day’s work.",
+      "General Appearance": "Low set with moderately heavy bone and deep chest. Overall silhouette long in proportion to height, culminating in a low tail set and fox-like brush. General Impression--A handsome, powerful, small dog, capable of both speed and endurance, intelligent, sturdily built but not coarse.",
+      "Coat": "Medium length but dense as it is double. Outer hairs slightly harsh in texture; never wiry, curly or silky. Lies relatively smooth and is weather resistant. The insulating undercoat is short, soft and thick. A correct coat has short hair on ears, head, the legs; medium hair on body; and slightly longer, thicker hair in ruff, on the backs of the thighs to form \"pants,\" and on the underside of the tail. The coat should not be so exaggerated as to appear fluffy. This breed has a shedding coat, and seasonal lack of undercoat should not be too severely penalized, providing the hair is healthy. Trimming is not allowed except to tidy feet and, if desired, remove whiskers. Soft guard hairs, uniform length, wiry, curly, silky, overly short and/or flat coats are not desired. A distinctly long or fluffy coat is an extremely serious fault."
+    }
+  },
+  "_review_notes": "Drafted from the FCI standard and Royal Kennel Club page. Height removed: FCI gives only an ideal of 30 cm (single value); FCI gives no weight. Lifespan omitted: RKC 'Over 12 years' is not a range. 2026-12-21: removed single-value height_cm 30 (D-011 addendum 2: one value is not a range).",
+  "_provisional": true
+}

@@ -1,0 +1,97 @@
+{
+  "id": "salmon_sushi_rice_bake",
+  "status": "draft",
+  "title": "Salmon sushi-style rice bake",
+  "summary": "A 'sushi bake' of plain rice and cooked salmon set with egg and topped with crumbled nori, a fun occasional swap for part of a meal.",
+  "kind": "special_meal",
+  "ingredients": [
+    {
+      "ingredient": "white_rice",
+      "grams": 250,
+      "note": "cooked"
+    },
+    {
+      "ingredient": "salmon",
+      "grams": 150,
+      "note": "cooked, boneless, flaked"
+    },
+    {
+      "ingredient": "egg_for_baking",
+      "grams": 50,
+      "note": "1 egg, beaten"
+    },
+    {
+      "ingredient": "cucumber",
+      "grams": 60,
+      "note": "diced small, added after baking"
+    },
+    {
+      "ingredient": "nori",
+      "grams": 3,
+      "note": "plain unseasoned, crumbled"
+    }
+  ],
+  "steps": [
+    "Bake or poach the salmon until it flakes easily and is cooked through, then cool and remove every bone.",
+    "Press the rice into a small lined baking dish, mix the salmon with the beaten egg and spread it over the rice.",
+    "Bake at 180 °C (350 °F) for 20 minutes until the egg is fully set, then cool.",
+    "Cut into small squares and top with diced cucumber and a pinch of crumbled nori.",
+    "Serve it now and then in place of part of a regular meal; it is not a complete diet."
+  ],
+  "active_minutes": 15,
+  "passive_minutes": 20,
+  "yield": {
+    "count": 5,
+    "unit": "portion"
+  },
+  "life_stages": [
+    "adult",
+    "senior"
+  ],
+  "tags": [
+    "baked",
+    "high_protein"
+  ],
+  "storage": "Refrigerate in a sealed container and use within 3 days.",
+  "sources": {
+    "akc_seaweed": {
+      "title": "AKC: Can Dogs Eat Seaweed?",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-seaweed/"
+    },
+    "akc_salmon": {
+      "title": "AKC: Can Dogs Eat Salmon?",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-salmon/"
+    },
+    "akc_eggs": {
+      "title": "AKC: Can Dogs Eat Eggs? Benefits, Risks, and How to Feed Them",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-eggs/"
+    }
+  },
+  "safety_notes": [
+    {
+      "text": "Never use raw fish: sushi made with raw fish can make dogs sick.",
+      "src": [
+        "akc_seaweed"
+      ]
+    },
+    {
+      "text": "Use only small amounts of plain, unseasoned nori with no soy sauce or salt.",
+      "src": [
+        "akc_seaweed"
+      ]
+    },
+    {
+      "text": "Cook the salmon all the way through and pick out every bone; never serve it raw.",
+      "src": [
+        "akc_salmon"
+      ]
+    },
+    {
+      "text": "The egg is baked all the way through; add no seasoning.",
+      "src": [
+        "akc_eggs"
+      ]
+    }
+  ],
+  "image_prompt": "Squares of baked rice topped with a golden layer of flaked salmon, scattered with diced cucumber and crumbled dark nori."
+}

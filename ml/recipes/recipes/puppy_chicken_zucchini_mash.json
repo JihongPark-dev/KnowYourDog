@@ -1,0 +1,71 @@
+{
+  "id": "puppy_chicken_zucchini_mash",
+  "status": "draft",
+  "title": "Puppy chicken & zucchini mash",
+  "summary": "Tender chicken and soft steamed zucchini mashed together into a light, mild topper.",
+  "kind": "topper",
+  "ingredients": [
+    {
+      "ingredient": "chicken_breast",
+      "grams": 150,
+      "note": "boneless, skinless, no seasoning"
+    },
+    {
+      "ingredient": "zucchini",
+      "grams": 150,
+      "note": "washed, ends trimmed"
+    },
+    {
+      "ingredient": "water",
+      "grams": 600
+    }
+  ],
+  "steps": [
+    "Simmer the chicken in the water for about 20 minutes, until cooked through with no pink inside.",
+    "Add the zucchini, chopped small, for the last 5 minutes so it turns soft.",
+    "Drain, cool, then shred the chicken very finely and mash it with the zucchini.",
+    "Serve a spoonful at room temperature."
+  ],
+  "active_minutes": 15,
+  "passive_minutes": 25,
+  "yield": {
+    "count": 18,
+    "unit": "tablespoon"
+  },
+  "life_stages": [
+    "puppy",
+    "adult",
+    "senior"
+  ],
+  "tags": [
+    "stovetop",
+    "soft",
+    "high_protein"
+  ],
+  "storage": "Refrigerate in a sealed container and use within 3 days, or freeze portions for up to a month.",
+  "sources": {
+    "akc_chicken": {
+      "title": "AKC: Can Dogs Eat Chicken?",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-chicken/"
+    },
+    "akc_zucchini": {
+      "title": "AKC: Can Dogs Eat Zucchini?",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-zucchini/"
+    }
+  },
+  "safety_notes": [
+    {
+      "text": "Use boneless chicken with no seasoning; plain chicken is a classic bland-diet food.",
+      "src": [
+        "akc_chicken"
+      ]
+    },
+    {
+      "text": "Serve zucchini plain and chopped small, never seasoned.",
+      "src": [
+        "akc_zucchini"
+      ]
+    }
+  ],
+  "image_prompt": "Soft pale-green and white mash of shredded chicken and zucchini in a small ceramic dish."
+}

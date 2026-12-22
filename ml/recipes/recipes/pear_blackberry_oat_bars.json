@@ -1,0 +1,87 @@
+{
+  "id": "pear_blackberry_oat_bars",
+  "status": "draft",
+  "title": "Pear & blackberry oat bars",
+  "summary": "Fruity oat bars with grated pear and a scattering of fresh blackberries, cut into bite-size squares.",
+  "kind": "treat",
+  "ingredients": [
+    {
+      "ingredient": "pear",
+      "grams": 120,
+      "note": "cored, seeds removed, grated"
+    },
+    {
+      "ingredient": "blackberries",
+      "grams": 80,
+      "note": "fresh, halved"
+    },
+    {
+      "ingredient": "oats_dry",
+      "grams": 180,
+      "note": "plain rolled oats"
+    },
+    {
+      "ingredient": "egg_for_baking",
+      "grams": 50,
+      "note": "1 egg"
+    }
+  ],
+  "steps": [
+    "Heat the oven to 180 °C (350 °F) and line a 20 cm (8 in) square pan with baking paper.",
+    "Mix the pear, oats and egg, press into the pan and dot the blackberries over the top.",
+    "Bake 30 minutes until set and lightly golden.",
+    "Cool in the pan and cut into 36 small squares."
+  ],
+  "active_minutes": 15,
+  "passive_minutes": 30,
+  "yield": {
+    "count": 36,
+    "unit": "piece"
+  },
+  "life_stages": [
+    "adult",
+    "senior"
+  ],
+  "tags": [
+    "baked",
+    "soft",
+    "make_ahead",
+    "summer"
+  ],
+  "storage": "Keep in an airtight container in the fridge for up to a week, or freeze for up to a month.",
+  "sources": {
+    "akc_blackberries": {
+      "title": "AKC: Can Dogs Eat Blackberries?",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-blackberries/"
+    },
+    "akc_eggs": {
+      "title": "AKC: Can Dogs Eat Eggs? Benefits, Risks, and How to Feed Them",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-eggs/"
+    },
+    "akc_pear": {
+      "title": "AKC: Can Dogs Eat Pears?",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-pears/"
+    }
+  },
+  "safety_notes": [
+    {
+      "text": "Use fresh pear with the seeds and core removed; canned pears are too sugary.",
+      "src": [
+        "akc_pear"
+      ]
+    },
+    {
+      "text": "Use fresh blackberries, not sweetened frozen ones.",
+      "src": [
+        "akc_blackberries"
+      ]
+    },
+    {
+      "text": "Bake until the egg is cooked all the way through; add no seasoning.",
+      "src": [
+        "akc_eggs"
+      ]
+    }
+  ],
+  "image_prompt": "Golden oat bar squares studded with purple-black blackberries, on a light wooden board."
+}

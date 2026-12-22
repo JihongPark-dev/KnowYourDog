@@ -1,0 +1,69 @@
+{
+  "id": "melon_medley",
+  "status": "draft",
+  "title": "Melon medley",
+  "summary": "Juicy cubes of watermelon and cantaloupe with cucumber, a hydrating summer snack.",
+  "kind": "treat",
+  "ingredients": [
+    {
+      "ingredient": "watermelon",
+      "grams": 120,
+      "note": "seedless, rind removed"
+    },
+    {
+      "ingredient": "cantaloupe",
+      "grams": 100,
+      "note": "rind and seeds removed"
+    },
+    {
+      "ingredient": "cucumber",
+      "grams": 80
+    }
+  ],
+  "steps": [
+    "Cut away all melon rind and remove every seed.",
+    "Cube the melons and cucumber into small bite-size pieces.",
+    "Chill and serve a few pieces at a time."
+  ],
+  "active_minutes": 10,
+  "passive_minutes": 0,
+  "yield": {
+    "count": 25,
+    "unit": "piece"
+  },
+  "life_stages": [
+    "adult",
+    "senior"
+  ],
+  "tags": [
+    "no_cook",
+    "summer",
+    "low_calorie"
+  ],
+  "storage": "Best served fresh; cover and refrigerate leftovers for up to 2 days.",
+  "sources": {
+    "akc_watermelon": {
+      "title": "AKC: Can Dogs Eat Watermelon? Benefits, Risks, and Safe Serving Tips",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-watermelon/"
+    },
+    "akc_cantaloupe": {
+      "title": "AKC: Can Dogs Eat Cantaloupe?",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-cantaloupe/"
+    }
+  },
+  "safety_notes": [
+    {
+      "text": "Remove the watermelon seeds and rind.",
+      "src": [
+        "akc_watermelon"
+      ]
+    },
+    {
+      "text": "Remove cantaloupe rind and seeds; it is sugary, so keep portions small and ask your vet if your dog is diabetic.",
+      "src": [
+        "akc_cantaloupe"
+      ]
+    }
+  ],
+  "image_prompt": "Small cubes of pink watermelon, orange cantaloupe and green cucumber in a chilled bowl, sunny summer light."
+}

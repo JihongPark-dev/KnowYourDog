@@ -1,0 +1,71 @@
+{
+  "id": "puppy_frozen_cod_sweet_potato_drops",
+  "status": "draft",
+  "title": "Puppy cod & sweet potato drops",
+  "summary": "Mild white fish blended with sweet potato and frozen into small soft-orange drops.",
+  "kind": "treat",
+  "ingredients": [
+    {
+      "ingredient": "cod",
+      "grams": 100,
+      "note": "boneless, skin removed"
+    },
+    {
+      "ingredient": "sweet_potato",
+      "grams": 120,
+      "note": "peeled"
+    },
+    {
+      "ingredient": "water",
+      "grams": 400
+    }
+  ],
+  "steps": [
+    "Simmer the cod in the water for about 10 minutes, until it flakes; cool and remove every bone.",
+    "Mash the fish with the cooked, peeled sweet potato and a little cooking water until smooth.",
+    "Spoon small dots into a mini silicone mold.",
+    "Freeze for about 3 hours, until firm."
+  ],
+  "active_minutes": 15,
+  "passive_minutes": 195,
+  "yield": {
+    "count": 30,
+    "unit": "bite"
+  },
+  "life_stages": [
+    "puppy",
+    "adult",
+    "senior"
+  ],
+  "tags": [
+    "frozen",
+    "make_ahead",
+    "summer"
+  ],
+  "storage": "Keep frozen in a sealed container and use within a month.",
+  "sources": {
+    "akc_fish": {
+      "title": "AKC: Can Dogs Eat Fish?",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-fish/"
+    },
+    "akc_sweet_potato": {
+      "title": "AKC: Can Dogs Eat Sweet Potatoes?",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-sweet-potatoes/"
+    }
+  },
+  "safety_notes": [
+    {
+      "text": "Cook fish fully with no oil or seasoning and remove every bone.",
+      "src": [
+        "akc_fish"
+      ]
+    },
+    {
+      "text": "Sweet potato should be cooked, peeled and plain, never raw, and kept to a small share.",
+      "src": [
+        "akc_sweet_potato"
+      ]
+    }
+  ],
+  "image_prompt": "Tiny frozen orange drops in a silicone mold, flecked with white fish."
+}

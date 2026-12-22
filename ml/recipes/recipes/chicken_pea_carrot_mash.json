@@ -1,0 +1,76 @@
+{
+  "id": "chicken_pea_carrot_mash",
+  "status": "draft",
+  "title": "Chicken, pea & carrot mash",
+  "summary": "Soft mashed chicken with peas and carrot, easy to eat for little and older mouths.",
+  "kind": "topper",
+  "ingredients": [
+    {
+      "ingredient": "chicken_breast",
+      "grams": 150,
+      "note": "cooked, boneless, skinless"
+    },
+    {
+      "ingredient": "peas",
+      "grams": 60,
+      "note": "frozen (not canned)"
+    },
+    {
+      "ingredient": "carrot",
+      "grams": 80,
+      "note": "peeled, sliced"
+    },
+    {
+      "ingredient": "water",
+      "grams": 500
+    }
+  ],
+  "steps": [
+    "Simmer the chicken and carrot in the water until the chicken is cooked through and the carrot is soft, about 15 minutes.",
+    "Add the peas for the last 3 minutes, then drain.",
+    "Shred the chicken finely and mash it together with the vegetables.",
+    "Cool before serving."
+  ],
+  "active_minutes": 15,
+  "passive_minutes": 15,
+  "yield": {
+    "count": 18,
+    "unit": "tablespoon"
+  },
+  "life_stages": [
+    "puppy",
+    "adult",
+    "senior"
+  ],
+  "tags": [
+    "stovetop",
+    "soft",
+    "high_protein"
+  ],
+  "storage": "Refrigerate in a sealed container and use within 3 days.",
+  "sources": {
+    "akc_chicken": {
+      "title": "AKC: Can Dogs Eat Chicken?",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-chicken/"
+    },
+    "akc_peas": {
+      "title": "AKC: Can Dogs Eat Peas?",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-peas/"
+    }
+  },
+  "safety_notes": [
+    {
+      "text": "Chicken must be boneless and unseasoned.",
+      "src": [
+        "akc_chicken"
+      ]
+    },
+    {
+      "text": "Use fresh or frozen peas, never canned ones, which carry too much salt.",
+      "src": [
+        "akc_peas"
+      ]
+    }
+  ],
+  "image_prompt": "Soft mashed shredded chicken with green peas and orange carrot pieces in a small bowl, simple background."
+}

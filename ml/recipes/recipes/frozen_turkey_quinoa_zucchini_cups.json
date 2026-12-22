@@ -1,0 +1,86 @@
+{
+  "id": "frozen_turkey_quinoa_zucchini_cups",
+  "status": "draft",
+  "title": "Frozen turkey, quinoa & zucchini cups",
+  "summary": "Mini frozen cups of turkey, fluffy quinoa and grated zucchini.",
+  "kind": "treat",
+  "ingredients": [
+    {
+      "ingredient": "turkey_breast",
+      "grams": 80,
+      "note": "cooked, skinless, boneless"
+    },
+    {
+      "ingredient": "quinoa",
+      "grams": 80,
+      "note": "rinsed, cooked plain"
+    },
+    {
+      "ingredient": "zucchini",
+      "grams": 60,
+      "note": "washed, grated"
+    },
+    {
+      "ingredient": "water",
+      "grams": 100
+    }
+  ],
+  "steps": [
+    "Cook the turkey plain until no pink remains (74 °C / 165 °F) and cook the rinsed quinoa in plain water; cool.",
+    "Chop the turkey finely and mix with the quinoa and zucchini.",
+    "Press into 16 mini-muffin cups, add a spoonful of water to each and freeze for 4 hours."
+  ],
+  "active_minutes": 20,
+  "passive_minutes": 240,
+  "yield": {
+    "count": 16,
+    "unit": "piece"
+  },
+  "life_stages": [
+    "adult",
+    "senior"
+  ],
+  "tags": [
+    "frozen",
+    "stovetop",
+    "high_protein",
+    "summer",
+    "make_ahead"
+  ],
+  "storage": "Keep frozen in a sealed container and use within a month; never refreeze thawed pieces.",
+  "sources": {
+    "akc_quinoa": {
+      "title": "AKC: Can Dogs Eat Quinoa?",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-quinoa/"
+    },
+    "akc_turkey": {
+      "title": "AKC: Can Dogs Eat Turkey? Benefits, Risks, and Safety Tips",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-turkey/"
+    },
+    "akc_zucchini": {
+      "title": "AKC: Can Dogs Eat Zucchini?",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-zucchini/"
+    }
+  },
+  "safety_notes": [
+    {
+      "text": "Remove the skin, fat and any bones before using turkey.",
+      "src": [
+        "akc_turkey"
+      ]
+    },
+    {
+      "text": "Rinse quinoa and cook it in plain water with no salt, garlic or onion.",
+      "src": [
+        "akc_quinoa"
+      ]
+    },
+    {
+      "text": "Use plain zucchini, chopped small; skip seasoned zucchini dishes.",
+      "src": [
+        "akc_zucchini"
+      ]
+    }
+  ],
+  "image_prompt": "Mini frozen cups of turkey, quinoa grains and green zucchini shreds on a cooling rack."
+}

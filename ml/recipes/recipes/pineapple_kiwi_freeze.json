@@ -1,0 +1,71 @@
+{
+  "id": "pineapple_kiwi_freeze",
+  "status": "draft",
+  "title": "Pineapple & kiwi freeze",
+  "summary": "A tropical frozen treat of fresh pineapple and peeled kiwi, blended and frozen into little cubes.",
+  "kind": "treat",
+  "ingredients": [
+    {
+      "ingredient": "pineapple",
+      "grams": 150,
+      "note": "fresh, skin and core removed"
+    },
+    {
+      "ingredient": "kiwi",
+      "grams": 100,
+      "note": "peeled"
+    },
+    {
+      "ingredient": "water",
+      "grams": 100
+    }
+  ],
+  "steps": [
+    "Cut the skin and tough core off the fresh pineapple and chop the flesh.",
+    "Peel the kiwi and chop it.",
+    "Blend the pineapple, kiwi and water until smooth.",
+    "Pour into an ice-cube tray and freeze until solid, at least 4 hours."
+  ],
+  "active_minutes": 15,
+  "passive_minutes": 240,
+  "yield": {
+    "count": 18,
+    "unit": "cube"
+  },
+  "life_stages": [
+    "adult",
+    "senior"
+  ],
+  "tags": [
+    "frozen",
+    "no_cook",
+    "summer",
+    "make_ahead"
+  ],
+  "storage": "Keep frozen in a sealed container; use within a month.",
+  "sources": {
+    "akc_kiwi": {
+      "title": "AKC: Can Dogs Eat Kiwi?",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-kiwi/"
+    },
+    "akc_pineapple": {
+      "title": "AKC: Can Dogs Eat Pineapple?",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-pineapple/"
+    }
+  },
+  "safety_notes": [
+    {
+      "text": "Use fresh pineapple, peeled and cored, not canned fruit in syrup.",
+      "src": [
+        "akc_pineapple"
+      ]
+    },
+    {
+      "text": "Peel kiwi before using it; too much of its fiber can cause diarrhea, so keep portions small.",
+      "src": [
+        "akc_kiwi"
+      ]
+    }
+  ],
+  "image_prompt": "Bright yellow-green frozen cubes with tiny dark kiwi seeds, served in a small bowl next to pineapple chunks and a halved kiwi, sunny background."
+}

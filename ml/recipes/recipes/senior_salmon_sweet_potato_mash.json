@@ -1,0 +1,69 @@
+{
+  "id": "senior_salmon_sweet_potato_mash",
+  "status": "draft",
+  "title": "Salmon & sweet potato mash",
+  "summary": "Flaked salmon folded into smooth sweet potato for a soft, easy-to-eat spoonful on top of a regular meal.",
+  "kind": "topper",
+  "ingredients": [
+    {
+      "ingredient": "salmon",
+      "grams": 100,
+      "note": "cooked, boneless, skin removed"
+    },
+    {
+      "ingredient": "sweet_potato",
+      "grams": 150,
+      "note": "cooked, peeled"
+    },
+    {
+      "ingredient": "water",
+      "grams": 30
+    }
+  ],
+  "steps": [
+    "Bake or steam the salmon until fully cooked and it flakes easily; remove the skin and check carefully for bones.",
+    "Mash the cooked, peeled sweet potato with the water until smooth.",
+    "Flake the salmon into very small pieces and fold it through the mash.",
+    "Cool before serving a spoonful or two on your dog's usual food."
+  ],
+  "active_minutes": 15,
+  "passive_minutes": 20,
+  "yield": {
+    "count": 12,
+    "unit": "tablespoon"
+  },
+  "life_stages": [
+    "adult",
+    "senior"
+  ],
+  "tags": [
+    "soft",
+    "make_ahead"
+  ],
+  "storage": "Refrigerate in a sealed container and use within 3 days, or freeze for up to a month.",
+  "sources": {
+    "akc_salmon": {
+      "title": "AKC: Can Dogs Eat Salmon?",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-salmon/"
+    },
+    "akc_sweet_potato": {
+      "title": "AKC: Can Dogs Eat Sweet Potatoes?",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-sweet-potatoes/"
+    }
+  },
+  "safety_notes": [
+    {
+      "text": "Salmon must be fully cooked and boneless; never feed it raw.",
+      "src": [
+        "akc_salmon"
+      ]
+    },
+    {
+      "text": "Sweet potato should be cooked, peeled and plain, never raw.",
+      "src": [
+        "akc_sweet_potato"
+      ]
+    }
+  ],
+  "image_prompt": "A small mound of smooth orange sweet potato mash with pale pink salmon flakes folded in, in a ceramic dish."
+}

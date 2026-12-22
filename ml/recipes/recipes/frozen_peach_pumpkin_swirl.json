@@ -1,0 +1,72 @@
+{
+  "id": "frozen_peach_pumpkin_swirl",
+  "status": "draft",
+  "title": "Frozen peach & pumpkin swirl",
+  "summary": "Fresh peach purée swirled through plain pumpkin and frozen into small marbled summer bites.",
+  "kind": "treat",
+  "ingredients": [
+    {
+      "ingredient": "peach",
+      "grams": 150,
+      "note": "fresh, pit and stem removed"
+    },
+    {
+      "ingredient": "pumpkin_puree",
+      "grams": 150,
+      "note": "plain, not pie filling"
+    }
+  ],
+  "steps": [
+    "Halve the peach, throw away the pit and stem, and blend the flesh until smooth.",
+    "Spoon pumpkin into a small silicone mould or ice-cube tray, add a little peach purée on top and swirl with a toothpick.",
+    "Freeze until solid, at least 3 hours."
+  ],
+  "active_minutes": 10,
+  "passive_minutes": 180,
+  "yield": {
+    "count": 20,
+    "unit": "bite"
+  },
+  "life_stages": [
+    "adult",
+    "senior"
+  ],
+  "tags": [
+    "frozen",
+    "no_cook",
+    "summer",
+    "make_ahead"
+  ],
+  "storage": "Keep frozen in a sealed container; use within a month.",
+  "sources": {
+    "akc_peach": {
+      "title": "AKC: Can Dogs Eat Peaches?",
+      "url": "https://www.akc.org/expert-advice/advice/can-dogs-eat-peaches/"
+    },
+    "akc_pumpkin": {
+      "title": "AKC: Can Pumpkin Help Dogs With Diarrhea? Benefits, Dosage, & Tips",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-pumpkin-help-with-dog-diarrhea/"
+    }
+  },
+  "safety_notes": [
+    {
+      "text": "Use fresh peach only, never canned, and discard the pit and stem.",
+      "src": [
+        "akc_peach"
+      ]
+    },
+    {
+      "text": "Use plain pumpkin, never pumpkin pie filling.",
+      "src": [
+        "akc_pumpkin"
+      ]
+    },
+    {
+      "text": "Peaches are sugary, so keep these an occasional treat.",
+      "src": [
+        "akc_peach"
+      ]
+    }
+  ],
+  "image_prompt": "Small frozen bites marbled orange and pale peach in a silicone mould, with a sliced fresh peach beside them."
+}

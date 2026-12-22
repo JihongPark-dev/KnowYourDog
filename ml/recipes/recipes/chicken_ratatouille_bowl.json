@@ -1,0 +1,91 @@
+{
+  "id": "chicken_ratatouille_bowl",
+  "status": "draft",
+  "title": "Chicken ratatouille-style bowl",
+  "summary": "Soft simmered zucchini, eggplant and red pepper with chicken over rice, a tomato-free ratatouille to serve occasionally as part of a meal.",
+  "kind": "special_meal",
+  "ingredients": [
+    {
+      "ingredient": "chicken_breast",
+      "grams": 150,
+      "note": "cooked, boneless, diced small"
+    },
+    {
+      "ingredient": "zucchini",
+      "grams": 100,
+      "note": "diced"
+    },
+    {
+      "ingredient": "eggplant",
+      "grams": 60,
+      "note": "peeled, diced"
+    },
+    {
+      "ingredient": "bell_pepper",
+      "grams": 30,
+      "note": "red, no seeds or stem, diced"
+    },
+    {
+      "ingredient": "white_rice",
+      "grams": 150,
+      "note": "cooked"
+    }
+  ],
+  "steps": [
+    "Simmer the zucchini, peeled eggplant and pepper in a little plain water for 10 minutes until very soft.",
+    "Stir in the diced chicken and warm through.",
+    "Spoon over the rice and cool before serving.",
+    "Serve it now and then in place of part of a regular meal; it is not a complete diet."
+  ],
+  "active_minutes": 15,
+  "passive_minutes": 10,
+  "yield": {
+    "count": 4,
+    "unit": "portion"
+  },
+  "life_stages": [
+    "adult",
+    "senior"
+  ],
+  "tags": [
+    "stovetop",
+    "soft",
+    "summer"
+  ],
+  "storage": "Refrigerate in a sealed container and use within 3 days.",
+  "sources": {
+    "akc_chicken": {
+      "title": "AKC: Can Dogs Eat Chicken?",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-chicken/"
+    },
+    "akc_bell_peppers": {
+      "title": "AKC: Can Dogs Eat Bell Peppers? Benefits, Risks, and Serving Tips",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-bell-peppers/"
+    },
+    "akc_eggplants": {
+      "title": "AKC: Can Dogs Eat Eggplants?",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-eggplants/"
+    }
+  },
+  "safety_notes": [
+    {
+      "text": "Use plain cooked chicken with no bones and no seasoning.",
+      "src": [
+        "akc_chicken"
+      ]
+    },
+    {
+      "text": "Remove the pepper's seeds and stem, keep the share small, and never use spicy peppers.",
+      "src": [
+        "akc_bell_peppers"
+      ]
+    },
+    {
+      "text": "Serve eggplant cooked and peeled, in a small amount; too much can upset the stomach.",
+      "src": [
+        "akc_eggplants"
+      ]
+    }
+  ],
+  "image_prompt": "A bowl of rice topped with soft diced zucchini, pale eggplant, red pepper and white chicken pieces."
+}

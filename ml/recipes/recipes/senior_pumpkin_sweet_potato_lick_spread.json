@@ -1,0 +1,69 @@
+{
+  "id": "senior_pumpkin_sweet_potato_lick_spread",
+  "status": "draft",
+  "title": "Pumpkin & sweet potato lick-mat spread",
+  "summary": "A smooth orange spread of pumpkin and sweet potato, thin enough to spread across a lick mat.",
+  "kind": "treat",
+  "ingredients": [
+    {
+      "ingredient": "pumpkin_puree",
+      "grams": 150,
+      "note": "plain, not pie filling"
+    },
+    {
+      "ingredient": "sweet_potato",
+      "grams": 100,
+      "note": "peeled, cooked"
+    },
+    {
+      "ingredient": "water",
+      "grams": 30
+    }
+  ],
+  "steps": [
+    "Mash the cooked sweet potato until completely smooth.",
+    "Stir in the pumpkin and water until it is a soft, spreadable paste.",
+    "Spread a tablespoon or two thinly over a lick mat; freeze the mat first for a longer-lasting version."
+  ],
+  "active_minutes": 5,
+  "passive_minutes": 0,
+  "yield": {
+    "count": 15,
+    "unit": "tablespoon"
+  },
+  "life_stages": [
+    "adult",
+    "senior"
+  ],
+  "tags": [
+    "soft",
+    "low_calorie",
+    "make_ahead"
+  ],
+  "storage": "Refrigerate in a sealed container and use within 3 days, or freeze for up to a month.",
+  "sources": {
+    "akc_pumpkin": {
+      "title": "AKC: Can Pumpkin Help Dogs With Diarrhea? Benefits, Dosage, & Tips",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-pumpkin-help-with-dog-diarrhea/"
+    },
+    "akc_sweet_potato": {
+      "title": "AKC: Can Dogs Eat Sweet Potatoes?",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-sweet-potatoes/"
+    }
+  },
+  "safety_notes": [
+    {
+      "text": "Use plain pumpkin only, never pumpkin pie filling.",
+      "src": [
+        "akc_pumpkin"
+      ]
+    },
+    {
+      "text": "Sweet potato must be cooked, peeled and plain, never raw; keep it a small part of the diet.",
+      "src": [
+        "akc_sweet_potato"
+      ]
+    }
+  ],
+  "image_prompt": "A smooth orange purée spread thinly across a textured rubber lick mat, close-up, bright kitchen counter."
+}

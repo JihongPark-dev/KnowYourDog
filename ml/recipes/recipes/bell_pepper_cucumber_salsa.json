@@ -1,0 +1,66 @@
+{
+  "id": "bell_pepper_cucumber_salsa",
+  "status": "draft",
+  "title": "Bell pepper & cucumber salsa",
+  "summary": "A no-cook chop of crunchy cucumber and a little red bell pepper, like a plain dog-friendly salsa.",
+  "kind": "topper",
+  "ingredients": [
+    {
+      "ingredient": "cucumber",
+      "grams": 150,
+      "note": "washed, diced small"
+    },
+    {
+      "ingredient": "bell_pepper",
+      "grams": 40,
+      "note": "seeds and stem removed"
+    }
+  ],
+  "steps": [
+    "Remove the stem, seeds and white ribs from the bell pepper.",
+    "Dice the pepper and cucumber into very small pieces.",
+    "Toss together and spoon a little over your dog's food."
+  ],
+  "active_minutes": 8,
+  "passive_minutes": 0,
+  "yield": {
+    "count": 12,
+    "unit": "tablespoon"
+  },
+  "life_stages": [
+    "adult",
+    "senior"
+  ],
+  "tags": [
+    "no_cook",
+    "low_calorie",
+    "crunchy",
+    "summer"
+  ],
+  "storage": "Refrigerate in a sealed container and use within 2 days.",
+  "sources": {
+    "akc_bell_peppers": {
+      "title": "AKC: Can Dogs Eat Bell Peppers? Benefits, Risks, and Serving Tips",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-bell-peppers/"
+    },
+    "akc_cucumber": {
+      "title": "AKC: Can Dogs Eat Cucumbers?",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-cucumbers/"
+    }
+  },
+  "safety_notes": [
+    {
+      "text": "Cucumber is very low in calories and full of water.",
+      "src": [
+        "akc_cucumber"
+      ]
+    },
+    {
+      "text": "Remove the seeds and stem from bell pepper and keep the share small, since too much can upset the stomach; never use spicy peppers.",
+      "src": [
+        "akc_bell_peppers"
+      ]
+    }
+  ],
+  "image_prompt": "A small bowl of finely diced pale green cucumber and red bell pepper, bright and fresh."
+}

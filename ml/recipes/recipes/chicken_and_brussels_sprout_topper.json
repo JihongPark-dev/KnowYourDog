@@ -1,0 +1,70 @@
+{
+  "id": "chicken_and_brussels_sprout_topper",
+  "status": "draft",
+  "title": "Chicken & Brussels sprout topper",
+  "summary": "Shredded chicken with a little finely chopped Brussels sprout and carrot, a green twist on a plain topper.",
+  "kind": "topper",
+  "ingredients": [
+    {
+      "ingredient": "chicken_breast",
+      "grams": 150,
+      "note": "cooked, boneless, skinless"
+    },
+    {
+      "ingredient": "brussels_sprouts",
+      "grams": 50,
+      "note": "stems trimmed, cooked"
+    },
+    {
+      "ingredient": "carrot",
+      "grams": 60,
+      "note": "peeled, diced"
+    }
+  ],
+  "steps": [
+    "Cook the chicken plainly until no pink remains, then shred it finely.",
+    "Trim the Brussels sprout stems and steam the sprouts and carrot until tender, about 8 minutes.",
+    "Chop the sprouts and carrot finely and mix with the chicken.",
+    "Cool before serving; keep the sprout share small."
+  ],
+  "active_minutes": 15,
+  "passive_minutes": 10,
+  "yield": {
+    "count": 14,
+    "unit": "tablespoon"
+  },
+  "life_stages": [
+    "adult",
+    "senior"
+  ],
+  "tags": [
+    "stovetop",
+    "high_protein"
+  ],
+  "storage": "Refrigerate in a sealed container and use within 3 days, or freeze for up to a month.",
+  "sources": {
+    "akc_brussels": {
+      "title": "AKC: Can Dogs Eat Brussels Sprouts?",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-brussels-sprouts/"
+    },
+    "akc_chicken": {
+      "title": "AKC: Can Dogs Eat Chicken?",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-chicken/"
+    }
+  },
+  "safety_notes": [
+    {
+      "text": "Steam or boil Brussels sprouts plain and trim the stem; too many can cause gas and diarrhea.",
+      "src": [
+        "akc_brussels"
+      ]
+    },
+    {
+      "text": "Chicken must be boneless, unseasoned and fully cooked.",
+      "src": [
+        "akc_chicken"
+      ]
+    }
+  ],
+  "image_prompt": "Fine shreds of white chicken mixed with chopped green Brussels sprouts and orange carrot bits in a bowl."
+}

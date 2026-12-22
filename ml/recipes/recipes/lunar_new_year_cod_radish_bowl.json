@@ -1,0 +1,90 @@
+{
+  "id": "lunar_new_year_cod_radish_bowl",
+  "status": "draft",
+  "title": "Lunar New Year cod & radish rice bowl",
+  "summary": "Soft simmered radish and peas with flaked cod over rice, a festive winter bowl served now and then in place of part of a meal.",
+  "kind": "special_meal",
+  "ingredients": [
+    {
+      "ingredient": "cod",
+      "grams": 150,
+      "note": "cooked, boneless, flaked"
+    },
+    {
+      "ingredient": "white_rice",
+      "grams": 200,
+      "note": "cooked"
+    },
+    {
+      "ingredient": "radish",
+      "grams": 40,
+      "note": "peeled, chopped small"
+    },
+    {
+      "ingredient": "peas",
+      "grams": 50,
+      "note": "frozen"
+    },
+    {
+      "ingredient": "water",
+      "grams": 200
+    }
+  ],
+  "steps": [
+    "Simmer the chopped radish and peas in the water for 8–10 minutes until soft.",
+    "Add the flaked cod, warm through and check again for bones.",
+    "Spoon over the rice with a little of the cooking water and cool before serving.",
+    "Serve it now and then in place of part of a regular meal; it is not a complete diet."
+  ],
+  "active_minutes": 15,
+  "passive_minutes": 10,
+  "yield": {
+    "count": 4,
+    "unit": "portion"
+  },
+  "life_stages": [
+    "adult",
+    "senior"
+  ],
+  "tags": [
+    "stovetop",
+    "high_protein",
+    "winter"
+  ],
+  "storage": "Refrigerate in a sealed container and use within 3 days.",
+  "sources": {
+    "akc_fish": {
+      "title": "AKC: Can Dogs Eat Fish?",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-fish/"
+    },
+    "akc_radishes": {
+      "title": "AKC: Can Dogs Eat Radishes?",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-radishes/"
+    },
+    "akc_peas": {
+      "title": "AKC: Can Dogs Eat Peas?",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-peas/"
+    }
+  },
+  "safety_notes": [
+    {
+      "text": "Cook the fish fully with no oil or seasoning, remove all bones, and avoid high-mercury fish such as tuna.",
+      "src": [
+        "akc_fish"
+      ]
+    },
+    {
+      "text": "Peel the radish and chop it small to avoid choking; leave out the greens.",
+      "src": [
+        "akc_radishes"
+      ]
+    },
+    {
+      "text": "Use fresh or frozen peas, not canned ones, which are too salty.",
+      "src": [
+        "akc_peas"
+      ]
+    }
+  ],
+  "image_prompt": "A bowl of white rice topped with flaked white cod, soft pale radish pieces and green peas in a little clear liquid."
+}

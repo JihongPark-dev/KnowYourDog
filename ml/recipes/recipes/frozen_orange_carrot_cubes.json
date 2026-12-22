@@ -1,0 +1,78 @@
+{
+  "id": "frozen_orange_carrot_cubes",
+  "status": "draft",
+  "title": "Frozen orange & carrot cubes",
+  "summary": "Soft cooked carrot blended with a little fresh orange and water, frozen into cool summer cubes.",
+  "kind": "treat",
+  "ingredients": [
+    {
+      "ingredient": "carrot",
+      "grams": 150,
+      "note": "peeled, sliced"
+    },
+    {
+      "ingredient": "orange",
+      "grams": 50,
+      "note": "about 4 segments, peeled, seeds removed"
+    },
+    {
+      "ingredient": "water",
+      "grams": 200
+    }
+  ],
+  "steps": [
+    "Simmer the carrot slices in the water for about 10 minutes until soft; let cool in the water.",
+    "Peel the orange, pick out every seed and use the flesh only, no peel or pith strips.",
+    "Blend the carrot, its cooking water and the orange segments until smooth.",
+    "Pour into an ice-cube tray and freeze until solid, at least 4 hours."
+  ],
+  "active_minutes": 15,
+  "passive_minutes": 250,
+  "yield": {
+    "count": 20,
+    "unit": "cube"
+  },
+  "life_stages": [
+    "adult",
+    "senior"
+  ],
+  "tags": [
+    "frozen",
+    "stovetop",
+    "summer",
+    "low_calorie",
+    "make_ahead"
+  ],
+  "storage": "Keep frozen in a sealed container; use within a month.",
+  "sources": {
+    "akc_carrot": {
+      "title": "AKC: Can Dogs Eat Carrots? Are Carrots Good for Dogs? Can Dogs Have Carrots?",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-carrots/"
+    },
+    "akc_orange": {
+      "title": "AKC: Can Dogs Eat Oranges?",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-oranges/"
+    }
+  },
+  "safety_notes": [
+    {
+      "text": "Peel the orange and remove all seeds; skip orange juice.",
+      "src": [
+        "akc_orange"
+      ]
+    },
+    {
+      "text": "Orange is kept to a small share here; too much can upset the stomach.",
+      "src": [
+        "akc_orange"
+      ]
+    },
+    {
+      "text": "Carrots are a low-calorie vegetable for dogs.",
+      "src": [
+        "akc_carrot"
+      ]
+    }
+  ],
+  "image_prompt": "Pale orange frozen cubes in a white ice-cube tray, with a peeled orange segment and a carrot on the side."
+}

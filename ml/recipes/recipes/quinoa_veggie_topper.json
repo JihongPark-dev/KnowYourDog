@@ -1,0 +1,74 @@
+{
+  "id": "quinoa_veggie_topper",
+  "status": "draft",
+  "title": "Quinoa veggie topper",
+  "summary": "Plain cooked quinoa mixed with soft carrot, zucchini and peas to spoon over a regular meal.",
+  "kind": "topper",
+  "ingredients": [
+    {
+      "ingredient": "quinoa",
+      "grams": 150,
+      "note": "rinsed, cooked in plain water"
+    },
+    {
+      "ingredient": "carrot",
+      "grams": 60,
+      "note": "peeled, diced small"
+    },
+    {
+      "ingredient": "zucchini",
+      "grams": 60,
+      "note": "diced small"
+    },
+    {
+      "ingredient": "peas",
+      "grams": 60,
+      "note": "frozen, not canned"
+    }
+  ],
+  "steps": [
+    "Rinse the quinoa well and cook it in plain water with no salt; drain.",
+    "Steam or simmer the carrot, zucchini and peas until soft, about 8 minutes.",
+    "Mix the vegetables into the quinoa and let cool before serving."
+  ],
+  "active_minutes": 15,
+  "passive_minutes": 15,
+  "yield": {
+    "count": 20,
+    "unit": "tablespoon"
+  },
+  "life_stages": [
+    "adult",
+    "senior"
+  ],
+  "tags": [
+    "stovetop",
+    "make_ahead"
+  ],
+  "storage": "Keep covered in the fridge for up to 3 days, or freeze in portions for up to a month.",
+  "sources": {
+    "akc_peas": {
+      "title": "AKC: Can Dogs Eat Peas?",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-peas/"
+    },
+    "akc_quinoa": {
+      "title": "AKC: Can Dogs Eat Quinoa?",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-quinoa/"
+    }
+  },
+  "safety_notes": [
+    {
+      "text": "Rinse quinoa and cook it plainly; start with a small amount and stop if it upsets the stomach.",
+      "src": [
+        "akc_quinoa"
+      ]
+    },
+    {
+      "text": "Use fresh or frozen peas, not canned.",
+      "src": [
+        "akc_peas"
+      ]
+    }
+  ],
+  "image_prompt": "A small bowl of fluffy quinoa with diced orange carrot, green zucchini and peas, spooned over kibble."
+}

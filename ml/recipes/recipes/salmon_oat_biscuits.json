@@ -1,0 +1,84 @@
+{
+  "id": "salmon_oat_biscuits",
+  "status": "draft",
+  "title": "Crunchy salmon & oat biscuits",
+  "summary": "Thin oat biscuits with flaked salmon, baked low and slow until crisp enough to snap.",
+  "kind": "treat",
+  "ingredients": [
+    {
+      "ingredient": "salmon",
+      "grams": 120,
+      "note": "cooked, boneless, skin removed"
+    },
+    {
+      "ingredient": "oats_dry",
+      "grams": 150,
+      "note": "blended into oat flour"
+    },
+    {
+      "ingredient": "egg_for_baking",
+      "grams": 50,
+      "note": "1 egg"
+    },
+    {
+      "ingredient": "water",
+      "grams": 40
+    }
+  ],
+  "steps": [
+    "Heat the oven to 160 °C (325 °F) and line a baking tray.",
+    "Flake the cooked salmon very finely, checking again for bones.",
+    "Mix the salmon, oat flour, egg and enough water to form a firm dough; roll it 5 mm thick and cut small squares.",
+    "Bake about 35 minutes, then turn the oven off and leave them inside for 30 minutes to crisp; cool completely."
+  ],
+  "active_minutes": 20,
+  "passive_minutes": 65,
+  "yield": {
+    "count": 50,
+    "unit": "cookie"
+  },
+  "life_stages": [
+    "adult"
+  ],
+  "tags": [
+    "baked",
+    "crunchy",
+    "make_ahead"
+  ],
+  "storage": "Keep in an airtight container in the fridge for up to a week, or freeze for up to a month.",
+  "sources": {
+    "akc_eggs": {
+      "title": "AKC: Can Dogs Eat Eggs? Benefits, Risks, and How to Feed Them",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-eggs/"
+    },
+    "akc_oatmeal": {
+      "title": "AKC: Can Dogs Eat Oatmeal? Is Oatmeal Good for Dogs?",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-oatmeal/"
+    },
+    "akc_salmon": {
+      "title": "AKC: Can Dogs Eat Salmon?",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-salmon/"
+    }
+  },
+  "safety_notes": [
+    {
+      "text": "Salmon must be fully cooked and boneless; never feed it raw.",
+      "src": [
+        "akc_salmon"
+      ]
+    },
+    {
+      "text": "Use plain oats with no sugar or flavorings.",
+      "src": [
+        "akc_oatmeal"
+      ]
+    },
+    {
+      "text": "Bake until the egg is fully cooked; no seasoning.",
+      "src": [
+        "akc_eggs"
+      ]
+    }
+  ],
+  "image_prompt": "Small square golden oat biscuits with pink salmon specks, stacked on a wooden board."
+}

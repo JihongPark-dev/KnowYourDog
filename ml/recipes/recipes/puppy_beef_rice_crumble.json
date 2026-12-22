@@ -1,0 +1,71 @@
+{
+  "id": "puppy_beef_rice_crumble",
+  "status": "draft",
+  "title": "Puppy beef & rice crumble",
+  "summary": "Very lean ground beef browned without fat and mixed with soft white rice for a plain, meaty topper.",
+  "kind": "topper",
+  "ingredients": [
+    {
+      "ingredient": "lean_beef",
+      "grams": 120,
+      "note": "95% lean, unseasoned; cooked weight"
+    },
+    {
+      "ingredient": "white_rice",
+      "grams": 160,
+      "note": "cooked in plain water"
+    },
+    {
+      "ingredient": "water",
+      "grams": 50
+    }
+  ],
+  "steps": [
+    "Brown the beef in a dry nonstick pan, breaking it into very fine crumbs, until no pink remains.",
+    "Tip the beef onto paper towel to soak up any fat.",
+    "Mix with the cooked rice and the water so it is soft and moist.",
+    "Cool to room temperature before serving a spoonful."
+  ],
+  "active_minutes": 15,
+  "passive_minutes": 10,
+  "yield": {
+    "count": 16,
+    "unit": "tablespoon"
+  },
+  "life_stages": [
+    "puppy",
+    "adult",
+    "senior"
+  ],
+  "tags": [
+    "stovetop",
+    "soft",
+    "high_protein"
+  ],
+  "storage": "Refrigerate in a sealed container and use within 3 days, or freeze portions for up to a month.",
+  "sources": {
+    "akc_hamburger": {
+      "title": "AKC: Can Dogs Eat Hamburgers?",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-hamburger/"
+    },
+    "akc_rice": {
+      "title": "AKC: Can Dogs Eat Rice?",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-rice/"
+    }
+  },
+  "safety_notes": [
+    {
+      "text": "Use plain cooked ground beef only: no onion, garlic, salt or toppings, and cut it small.",
+      "src": [
+        "akc_hamburger"
+      ]
+    },
+    {
+      "text": "Plain cooked white rice is easy on the stomach.",
+      "src": [
+        "akc_rice"
+      ]
+    }
+  ],
+  "image_prompt": "Fine brown beef crumbles mixed through fluffy white rice in a small bowl."
+}

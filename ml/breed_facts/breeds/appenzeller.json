@@ -1,0 +1,183 @@
+{
+  "id": "appenzeller",
+  "status": "verified",
+  "reviewed_by": "JihongPark-dev (provisional: owner sign-off, not checked line by line)",
+  "reviewed_on": "2026-12-21",
+  "sources": {
+    "fci": {
+      "title": "FCI breed standard No. 46: Appenzeller Sennenhund",
+      "url": "https://www.fci.be/Nomenclature/Standards/046g02-en.pdf"
+    },
+    "ckc": {
+      "title": "Canadian Kennel Club: Appenzeller Sennenhund breed information",
+      "url": "https://www.ckc.ca/en/breed/appenzeller-sennenhund/"
+    },
+    "akc": {
+      "title": "American Kennel Club: Appenzeller Sennenhund breed information",
+      "url": "https://www.akc.org/dog-breeds/appenzeller-sennenhund/"
+    }
+  },
+  "facts": {
+    "origin": {
+      "value": "Switzerland",
+      "src": [
+        "fci"
+      ],
+      "auto": true
+    },
+    "bred_for": {
+      "value": "Cattle-driving, watch and farm dog; today a versatile working and family dog",
+      "src": [
+        "fci"
+      ]
+    },
+    "height_cm": {
+      "value": [50.0, 56.0],
+      "src": [
+        "fci"
+      ],
+      "auto": true
+    },
+    "temperament": {
+      "value": "Bold, confident and full of energy; dependable with family and reserved with people it doesn't know",
+      "src": [
+        "fci"
+      ]
+    },
+    "coat": {
+      "value": "Firm, shiny double coat; black or havana brown with symmetrical reddish-brown and white markings",
+      "src": [
+        "fci"
+      ]
+    },
+    "lifespan_years": {
+      "value": [13, 15],
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "barking": {
+      "value": "high",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "grooming": {
+      "value": "moderate",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "energy": {
+      "value": "high",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "shedding": {
+      "value": "moderate",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "trainability": {
+      "value": "high",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    }
+  },
+  "health": [],
+  "fun_facts": [
+    {
+      "text": "The earliest description dates from 1853: the book 'Animal Life in the Alps' mentions a multicoloured herding dog with a high-pitched bark.",
+      "src": [
+        "fci",
+        "ckc"
+      ]
+    },
+    {
+      "text": "Head-forester Max Siber championed the breed, asking the Swiss Cynological Society in 1895 to do something for it.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "In 1898 the Canton of St. Gallen set aside 400 Swiss francs to support breeding Appenzell cattle dogs.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "Prof. Albert Heim inspired the founding of the breed club in 1906 and wrote the first valid standard in 1914.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "The breed comes from the Appenzell region of Switzerland, and its breeding stock is still very small.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "Its standard describes it as a watchdog that cannot be bribed.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "It is one of four Swiss mountain dog (Sennenhund) breeds, all known for a tricolour coat.",
+      "src": [
+        "ckc"
+      ]
+    },
+    {
+      "text": "It was the farm dog of the Sennen, the Alpine cattle herders and dairy farmers of Appenzell.",
+      "src": [
+        "ckc"
+      ]
+    },
+    {
+      "text": "Besides herding cattle and guarding the farm, it was also used to pull carts.",
+      "src": [
+        "ckc"
+      ]
+    },
+    {
+      "text": "The breed was famed for protecting its herd so devotedly that it would give its life for it.",
+      "src": [
+        "ckc"
+      ]
+    }
+  ],
+  "_extracted": {
+    "fci": {
+      "brief historical summary": "In 1853 an Appenzell Cattle Dog was first described in the book “Tierleben der Alpenwelt” (Animal Life in the Alps) as a “high-pitch barking, short-haired, medium size, multicolour cattle dog of a quite even Spitz type, which can be found in certain regions and is used partly to guard the homestead, partly to herd cattle.” In 1895, the great promotor of the breed, head-forester Max Siber, asked the SKG (Schweizerische Kynologische Gesellschaft, Swiss Cynological Society) to do something for the breed. 1898 the executive authorities of the Canton St. Gallen put the sum of SFr. 400.- at disposal to support the breeding of the Appenzell Cattle Dog. The SKG then formed a special commission, the characteristic traits of the breed were fixed, and at the fair at Altstätten 9 dogs and 7 bitches appeared; they received prizes between SFr.5. to 10-. As a result, 8 Appenzell Cattle Dogs were shown at the first international dog show in Winterthur and entered in the newly introduced, separate class “Cattle Dogs”. At the instigation of Prof. Dr. Albert Heim, who commited himself very much to the Swiss Cattle Dogs and with them also to the Appenzell Cattle Dog, the “Appenzeller Sennenhund Club” was founded in 1906. Its purpose was to preserve and promote the breed in its natural state. With the compulsory registration of puppies in the “Appenzeller Dog Stud Book” the aim of selective pure-breeding was begun. In 1914 Prof.Heim set up the first valid breed standard. The original breeding ter",
+      "temperament": "Lively, high-spirited, self- assured, reliable and fearless. Slightly suspicious of strangers. A watchdog which cannot be bribed, and capable of learning.",
+      "general appearance": "Tricolour, medium-sized, almost squarely built dog, balanced in all parts. Muscular, very agile and deft, with a cheeky expression.",
+      "size and weight": "Desired height at withers: Dogs: 52 – 56 cm, Bitches 50 – 54 cm. Tolerance of plus or minus 2 cm."
+    },
+    "ckc_text": {
+      "Origin": "The Appenzeller Sennenhunde originates in the Appenzell region of north-eastern Switzerland and is one of four regional breeds of Sennenhund or Swiss mountain dog, all of which are characterised by a distinctive tricolour coat. The Appenzeller Sennenhunde is the traditional working dog of the Sennen – Alpine cattle-herders and dairy farmers of the Appenzell region of north-eastern Switzerland. The earliest written description of it is that of Friedrich von Tschudi in Das Thierleben der Alpenwelt, published in 1853. In the late nineteenth century, Max Sieber, a forester who had seen the dogs at cattle shows in eastern Switzerland, asked the Schweizerische Kynologische Gesellschaft to recognise the breed; a commission was established with financing from the canton of St. Gallen and the Appenzeller Sennenhund was recognized in either 1896 or 1898. The Appenzeller Sennenhunde was traditionally used to herd cattle and guard property. It was also used as a draft dog and general farm dog. The breed was known for its affinity to both herd and guard with such devotion that they would give their lives to protect their charges.",
+      "Temperament": "While they can be aloof and rather reserved with strangers, particularly on first meeting, they are gentle and affectionate with their family and are excellent with children. Appenzellers should be well socialized early in life with other dogs and people and provided with regular activity as well as ongoing training.",
+      "Activity Level": "Appenzellers are very active working dogs. Appenzellers are lively, high-spirited, and athletic. This is an active breed that needs plenty of daily exercise. The breed is not recommended as an apartment dog, mainly due to their size and high energy levels.",
+      "Coat": "Double coat, firm and fitting. Topcoat thick and shiny. Undercoat thick, black, brown or grey. Slightly wavy coat only on withers and back is tolerated, but not desirable.",
+      "Colour": "Black, White & Tan Markings, Brown, White & Tan Markings",
+      "Grooming": "The breed sports an easy-care coat that needs only regular brushing to stay in good shape."
+    },
+    "akc_text": {
+      "Summary": "The Appenzeller Sennenhund is tri-color, medium-sized, and almost squarely built and balanced. He is muscular and agile and makes a good driving, watch, guard, house or farm dog. Due to their versatility and willingness, they excel in agility, obedience, herding and search and rescue.",
+      "General Appearance": "Tricolour, medium-sized, almost squarely built dog, balanced in all parts. Muscular, very agile and deft, with a cheeky expression. They are a medium sized herding breed.",
+      "Coat": "Hair: Double coat (Stockhaar): Firm and fitting. Topcoat thick and shiny. Undercoat thick, black, brown or grey. It is undesirable for the undercoat to be visible through the topcoat. Slightly wavy coat only on withers and back just tolerated, but not desirable. Color and Markings: Basic colour black or havana brown with reddish-brown and white markings as symmetrical as possible. Small reddish-brown spots over eyes. Reddish-brown markings on cheeks, chest (left and right in the region of the shoulder-joint) and on legs. The reddish-brown on the latter must invariably be located between the black, resp.havana brown and the white. White markings : ¿ Distinct white blaze which runs from the skull without break over the bridge of the nose and can reach totally or partially round the muzzle. ¿ White from chin, covering throat without break at chest. ¿ White on all four feet. ¿ White on tip of tail. ¿ White spot on nape of neck or half collar tolerated. ¿ Thin white ring all around neck tolerated but not desirable."
+    }
+  },
+  "_review_notes": "No RKC source. FCI gives no weight. No lifespan source. 2026-12-21 CKC: Forester's name spelled 'Siber' (FCI) vs 'Sieber' (CKC); CKC dates recognition to '1896 or 1898' (FCI fun fact uses the 1898 funding).",
+  "_provisional": true
+}

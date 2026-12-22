@@ -1,0 +1,235 @@
+{
+  "id": "bullmastiff",
+  "status": "verified",
+  "reviewed_by": "JihongPark-dev (provisional: owner sign-off, not checked line by line)",
+  "reviewed_on": "2026-12-21",
+  "sources": {
+    "fci": {
+      "title": "FCI breed standard No. 157: Bullmastiff",
+      "url": "https://www.fci.be/Nomenclature/Standards/157g02-en.pdf"
+    },
+    "rkc": {
+      "title": "The Royal Kennel Club: Bullmastiff breed information",
+      "url": "https://www.royalkennelclub.com/search/breeds-a-to-z/breeds/working/bullmastiff/"
+    },
+    "ckc": {
+      "title": "Canadian Kennel Club: Bullmastiff breed information",
+      "url": "https://www.ckc.ca/en/breed/bullmastiff/"
+    },
+    "akc": {
+      "title": "American Kennel Club: Bullmastiff breed information",
+      "url": "https://www.akc.org/dog-breeds/bullmastiff/"
+    }
+  },
+  "facts": {
+    "origin": {
+      "value": "Great Britain",
+      "src": [
+        "fci"
+      ],
+      "auto": true
+    },
+    "bred_for": {
+      "value": "Guard dog, developed to help gamekeepers catch poachers",
+      "src": [
+        "fci",
+        "rkc"
+      ]
+    },
+    "height_cm": {
+      "value": [61.0, 69.0],
+      "src": [
+        "fci"
+      ],
+      "auto": true
+    },
+    "weight_kg": {
+      "value": [41.0, 59.0],
+      "src": [
+        "fci"
+      ],
+      "auto": true
+    },
+    "energy": {
+      "value": "high",
+      "src": [
+        "rkc"
+      ],
+      "auto": true
+    },
+    "grooming": {
+      "value": "low",
+      "src": [
+        "rkc"
+      ],
+      "auto": true
+    },
+    "temperament": {
+      "value": "High-spirited, alert, faithful and reliable",
+      "src": [
+        "fci"
+      ]
+    },
+    "coat": {
+      "value": "Short, hard, weather-resistant coat in brindle, fawn or red, with a black muzzle",
+      "src": [
+        "fci"
+      ]
+    },
+    "lifespan_years": {
+      "value": [7, 9],
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "barking": {
+      "value": "low",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "shedding": {
+      "value": "moderate",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "trainability": {
+      "value": "high",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    }
+  },
+  "health": [
+    {
+      "condition": "Recommended health screening",
+      "note": "Breeding dogs of this breed are recommended to have: Elbow testing (for elbow dysplasia) using the BVA/KC Elbow Dysplasia Scheme; Eye testing using the BVA/KC/ISDS Eye Scheme; Hip testing (for hip dysplasia) using the BVA/KC Hip Dysplasia Scheme. Ask the breeder for results.",
+      "src": [
+        "rkc"
+      ],
+      "auto": true
+    }
+  ],
+  "fun_facts": [
+    {
+      "text": "The Bullmastiff was created by combining the Old English Mastiff and the Bulldog.",
+      "src": [
+        "fci",
+        "rkc",
+        "ckc"
+      ]
+    },
+    {
+      "text": "In the 19th century it helped gamekeepers stop poachers, with enough speed to chase intruders away.",
+      "src": [
+        "fci",
+        "rkc"
+      ]
+    },
+    {
+      "text": "Gamekeepers favoured brindle dogs because they were harder to spot at night; fawn with a black mask is more common today.",
+      "src": [
+        "rkc"
+      ]
+    },
+    {
+      "text": "Its breed standard calls its bravery in defending against intruders 'legendary'.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "The standard describes it as observant and able to size up a situation quickly.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "The recipe was set at 60% Mastiff and 40% Bulldog.",
+      "src": [
+        "ckc"
+      ]
+    },
+    {
+      "text": "Poachers on big British estates often went armed, so gamekeepers needed a dog to warn them and back them up: the 'gamekeeper's night dog'.",
+      "src": [
+        "ckc"
+      ]
+    },
+    {
+      "text": "It was bred to work silently and to knock an intruder down and hold him without mauling him.",
+      "src": [
+        "ckc"
+      ]
+    },
+    {
+      "text": "England gave the breed official recognition in 1924.",
+      "src": [
+        "ckc"
+      ]
+    },
+    {
+      "text": "For all its guarding past, it is docile with people it knows and is not a high-energy dog.",
+      "src": [
+        "ckc"
+      ]
+    }
+  ],
+  "_extracted": {
+    "fci": {
+      "brief historical summary": "The Bullmastiff evolved from the Old English Mastiff and the Bulldog. Primarily used as a guard dog and, in olden times, to help the gamekeeper in the apprehension of poachers. The Bullmastiff is intelligent and observant; he is totally reliable both physically and mentally and can quickly assess a situation. His bravery and courage and defending against intruders is legendary.",
+      "temperament": "Powerful; enduring, active and reliable. High-spirited, alert and faithful.",
+      "general appearance": "Powerful build, symmetrical, showing great strength, but not cumbersome; sound and active.",
+      "size and weight": "Height at the withers: Males: 64 - 69 cm. Females: 61 - 66 cm. Weight: Males: 50 - 59 kg. Females: 41 - 50 kg."
+    },
+    "rkc": {
+      "Size": "Large",
+      "Exercise": "More than 2 hours per day",
+      "Grooming": "Once a week",
+      "Coat length": "Short",
+      "Sheds": "Yes",
+      "Lifespan": "Under 10 years",
+      "Town or country": "Either"
+    },
+    "rkc_text": [
+      "This old English breed was developed as a guard dog in the 19th century to assist gamekeepers in their attempts to thwart poachers. The Bulldog and the Old English Mastiff are the ancestors of this breed, a combination designed to give the breed forbidding size and a courageous temperament. The Bullmastiff certainly possesses these qualities, combined with sufficient athleticism to chase away any intruder. In the early days the gamekeeper preferred brindle dogs for camouflage when working at night but the fawn, often with a black mask, is now more numerous.",
+      "Over the centuries these dogs were selectively bred to become guards and search and rescue dogs. Arguably, the working group consists of some of the most heroic canines in the world, aiding humans in many walks of life, including the Boxer, Great Dane and St. Bernard. This group consists of the real specialists in their field who excel in their line of work.",
+      "Category 0: Breeds with no NBS colour registration options. Read more about Colour Watch.",
+      "Non-breed-standard colour means that the colour is not accepted within the breed standard and whilst some dogs within the breed may be this colour it is advised to only select a dog that fits within the breed standards for all points.",
+      "Colour is only one consideration when picking a breed or individual dog, health and temperament should always be a priority over colour.",
+      "This breed can be affected by conformational concerns, more information can be found here.",
+      "You can also view the inbreeding coefficient calculation for a puppy's parents, or for a dog you're thinking of breeding from.",
+      "You can read more about the breeding for health framework here, and watch this space as we update and progress this framework to apply to your breed",
+      "Dogs with a flat, wide shaped head, are said to be brachycephalic (brachy, meaning short and cephalic, meaning head). This particular skull shape will often give these dogs a characteristic flattened face and a short muzzle. Although the shape of these dogs’ heads can make them look very cute, dogs with a very flat face and short muzzle have a higher risk of developing certain health issues associated with their features. Some of these issues are outlined below, but for more information on the health and welfare of flat-faced dogs, visit our brachycephalic hub.",
+      "The soft tissue in the nose and throat of some brachycephalic dogs may be excessive for the airways, making it difficult for them to breathe normally (causing heavy panting or noisy breathing). Some dogs may also have narrow nostrils making it even more difficult to breathe.",
+      "Some brachycephalic dogs may have an excess of skin, which creates folds, especially around the front of the face. These folds can make a warm, moist environment which is perfect for bacteria and yeast to grow, possibly leading to infection and severe itching.More information can be found in our article on skin problems in flat-faced dogs.",
+      "There are not currently any additional breed specific restrictions in place for this breed.",
+      "Looking for a Bullmastiff? Explore our list of puppies and rescue dogs for sale near you.",
+      "Use our Find a Club service to locate a breed club who can offer support and advice for the breed you're interested in.",
+      "The Royal Kennel Club's Find a Puppy service connects you with breeders who have puppies available. Search our register, and let's help you find your new best friend.",
+      "At Royal Kennel Club Pet Insurance, we want you to focus on getting the best possible treatment for your dog without worrying about the cost."
+    ],
+    "ckc_text": {
+      "Summary": "Developed in England as the gamekeeper’s night dog, the Bullmastiff represents a cross between the Mastiff and the Bulldog – the percentage of each breed specified as 60 and 40, respectively.",
+      "Origin": "Poaching game on large British estates had gone on for years, but by the end of the 19th century, it carried a death sentence if the poacher was apprehended. Knowing the penalty, poachers went armed to kill the gamekeeper rather than be caught. Gamekeepers needed help in the form of a dog to warn them of the presence of poachers and to aid them in a fight. By melding the Bulldog and the Mastiff, they created a silent, agile dog that could attack on command, knock down a man and hold him without mauling or biting. The “gamekeeper’s nightdog” was created and christened the Bullmastiff. The breed gained official recognition in England in 1924.",
+      "Temperament": "The Bullmastiff is bold, fearless and courageous, making it a very dependable guard dog. Yet the breed is docile and easygoing with those it knows. It makes an excellent family companion.",
+      "Activity Level": "Although a Bullmastiff is capable of turning on the speed or exhibiting a playful nature if the occasion demands, it is not a high-energy dog.",
+      "Coat": "The coat is short and dense, lying smooth and tight to the powerfully built body.",
+      "Colour": "Fawn, Fawn brindle, Fawn brindle with black mask, Fawn, black mask, Red, Red brindle, Red brindle, black mask, Red fawn, Red, black mask",
+      "Grooming": "An occasional bath and brushing helps to remove dead hair and keep the coat gleaming",
+      "Health": "Health issues include skin (mainly skin fold dermatitis, pododermatitis, Allergic Atopic Dermatitis), Orthopedic (elbow & hip dysplasia, cranial cruciate ligament injury), hypothyroid & cancers (especially lymphoma, Hemangiosarcoma, Osteosarcoma)."
+    },
+    "akc_text": {
+      "Summary": "Fearless at work, docile at home, the Bullmastiff is a large, muscular guarder who pursued and held poachers in Merry Old England—merry, we suppose, for everyone but poachers. Bullmastiffs are the result of Bulldog and Mastiff crosses.",
+      "General Appearance": "That of a symmetrical animal, showing great strength, endurance, and alertness; powerfully built but active. The foundation breeding was 60 percent Mastiff and 40 percent Bulldog. The breed was developed in England by gamekeepers for protection against poachers.",
+      "Coat": "Short and dense, giving good weather protection."
+    }
+  },
+  "_review_notes": "Drafted from the FCI standard and Royal Kennel Club page. Lifespan omitted: RKC only states 'Under 10 years' (not a range). 2026-12-21 CKC: Fun facts added from the CKC page.",
+  "_provisional": true
+}

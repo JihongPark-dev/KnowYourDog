@@ -1,0 +1,64 @@
+{
+  "id": "cantaloupe_blackberry_cup",
+  "status": "draft",
+  "title": "Cantaloupe & blackberry cup",
+  "summary": "Small cubes of cantaloupe with halved blackberries, a sweet summer cup in small portions.",
+  "kind": "treat",
+  "ingredients": [
+    {
+      "ingredient": "cantaloupe",
+      "grams": 100,
+      "note": "rind and seeds removed"
+    },
+    {
+      "ingredient": "blackberries",
+      "grams": 50,
+      "note": "fresh, unsweetened"
+    }
+  ],
+  "steps": [
+    "Remove the cantaloupe rind and seeds and cut the flesh into small cubes.",
+    "Rinse the blackberries and halve any large ones.",
+    "Mix and serve a small portion."
+  ],
+  "active_minutes": 8,
+  "passive_minutes": 0,
+  "yield": {
+    "count": 5,
+    "unit": "portion"
+  },
+  "life_stages": [
+    "adult",
+    "senior"
+  ],
+  "tags": [
+    "no_cook",
+    "summer"
+  ],
+  "storage": "Best served fresh; refrigerate leftovers and use within 1 day.",
+  "sources": {
+    "akc_cantaloupe": {
+      "title": "AKC: Can Dogs Eat Cantaloupe?",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-cantaloupe/"
+    },
+    "akc_blackberries": {
+      "title": "AKC: Can Dogs Eat Blackberries?",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-blackberries/"
+    }
+  },
+  "safety_notes": [
+    {
+      "text": "Remove the cantaloupe rind and seeds; it is sugary, so keep portions small.",
+      "src": [
+        "akc_cantaloupe"
+      ]
+    },
+    {
+      "text": "Use fresh or unsweetened berries; skip sweetened frozen ones.",
+      "src": [
+        "akc_blackberries"
+      ]
+    }
+  ],
+  "image_prompt": "A small cup of pale orange cantaloupe cubes and dark purple blackberries."
+}

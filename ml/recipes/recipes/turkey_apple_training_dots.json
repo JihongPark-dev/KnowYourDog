@@ -1,0 +1,91 @@
+{
+  "id": "turkey_apple_training_dots",
+  "status": "draft",
+  "title": "Turkey & apple training dots",
+  "summary": "Little piped dots of turkey with a hint of apple, baked soft and easy to break smaller.",
+  "kind": "treat",
+  "ingredients": [
+    {
+      "ingredient": "turkey_breast",
+      "grams": 150,
+      "note": "boneless, skinless, no seasoning"
+    },
+    {
+      "ingredient": "apple",
+      "grams": 60,
+      "note": "peeled, no core or seeds, finely grated"
+    },
+    {
+      "ingredient": "egg_for_baking",
+      "grams": 50,
+      "note": "1 large egg ≈ 50 g"
+    },
+    {
+      "ingredient": "oats_dry",
+      "grams": 50,
+      "note": "plain rolled oats"
+    },
+    {
+      "ingredient": "water",
+      "grams": 600
+    }
+  ],
+  "steps": [
+    "Simmer the turkey in the water for about 20 minutes, until cooked through; cool. Heat the oven to 175 °C (350 °F).",
+    "Blend the oats into flour, then blend in the turkey, grated apple and egg until smooth.",
+    "Pipe or spoon pea-sized dots onto a lined tray.",
+    "Bake about 12 minutes, until set and dry on top; cool completely."
+  ],
+  "active_minutes": 18,
+  "passive_minutes": 45,
+  "yield": {
+    "count": 90,
+    "unit": "bite"
+  },
+  "life_stages": [
+    "adult",
+    "senior"
+  ],
+  "tags": [
+    "baked",
+    "soft",
+    "training_treat",
+    "make_ahead"
+  ],
+  "storage": "Refrigerate in a sealed container and use within 3 days, or freeze for up to a month.",
+  "sources": {
+    "akc_turkey": {
+      "title": "AKC: Can Dogs Eat Turkey? Benefits, Risks, and Safety Tips",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-turkey/"
+    },
+    "akc_apples": {
+      "title": "AKC: Can Dogs Eat Apples? How to Safely Feed Apples to Dogs",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-apples/"
+    },
+    "akc_eggs": {
+      "title": "AKC: Can Dogs Eat Eggs? Benefits, Risks, and How to Feed Them",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-eggs/"
+    }
+  },
+  "safety_notes": [
+    {
+      "text": "Take off all skin, fat and bones before using the turkey.",
+      "src": [
+        "akc_turkey"
+      ]
+    },
+    {
+      "text": "Remove the apple core and seeds first.",
+      "src": [
+        "akc_apples"
+      ]
+    },
+    {
+      "text": "Bake until the egg is fully set; serve eggs cooked and unseasoned, never raw.",
+      "src": [
+        "akc_eggs"
+      ]
+    }
+  ],
+  "image_prompt": "Rows of small pale-golden piped dots on parchment, a few apple slices nearby."
+}

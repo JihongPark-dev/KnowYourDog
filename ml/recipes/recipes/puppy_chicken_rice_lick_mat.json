@@ -1,0 +1,71 @@
+{
+  "id": "puppy_chicken_rice_lick_mat",
+  "status": "draft",
+  "title": "Chicken & rice lick-mat paste",
+  "summary": "Plain chicken and white rice blended into a smooth paste to spread thin on a lick mat.",
+  "kind": "treat",
+  "ingredients": [
+    {
+      "ingredient": "chicken_breast",
+      "grams": 100,
+      "note": "boneless, skinless, no seasoning"
+    },
+    {
+      "ingredient": "white_rice",
+      "grams": 100,
+      "note": "cooked in plain water"
+    },
+    {
+      "ingredient": "water",
+      "grams": 600
+    }
+  ],
+  "steps": [
+    "Simmer the chicken in the water for about 20 minutes, until cooked through; keep 100 ml of the water.",
+    "Cool the chicken, then blend it with the rice and the saved water until smooth.",
+    "Spread about 2 tablespoons thinly over a lick mat; freeze for 2 hours if you want it to last longer."
+  ],
+  "active_minutes": 12,
+  "passive_minutes": 25,
+  "yield": {
+    "count": 14,
+    "unit": "tablespoon"
+  },
+  "life_stages": [
+    "puppy",
+    "adult",
+    "senior"
+  ],
+  "tags": [
+    "stovetop",
+    "soft",
+    "sensitive_stomach",
+    "high_protein"
+  ],
+  "storage": "Refrigerate in a sealed container and use within 3 days, or freeze portions for up to a month.",
+  "sources": {
+    "akc_chicken": {
+      "title": "AKC: Can Dogs Eat Chicken?",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-chicken/"
+    },
+    "akc_upset": {
+      "title": "AKC: Best Foods to Soothe Your Dog's Upset Stomach",
+      "url": "https://www.akc.org/expert-advice/nutrition/food-for-dogs-stomach-upset/"
+    }
+  },
+  "safety_notes": [
+    {
+      "text": "Use boneless chicken with no seasoning; plain chicken is a classic bland-diet food.",
+      "src": [
+        "akc_chicken"
+      ]
+    },
+    {
+      "text": "Plain boneless chicken and plain white rice are classic foods for an upset stomach.",
+      "src": [
+        "akc_upset"
+      ]
+    }
+  ],
+  "image_prompt": "A pale cream-colored smooth paste spread into the ridges of a round lick mat."
+}

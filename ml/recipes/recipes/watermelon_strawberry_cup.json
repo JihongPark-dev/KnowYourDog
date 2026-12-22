@@ -1,0 +1,65 @@
+{
+  "id": "watermelon_strawberry_cup",
+  "status": "draft",
+  "title": "Watermelon & strawberry cup",
+  "summary": "Juicy seedless watermelon cubes tossed with chopped strawberries for a quick summer snack.",
+  "kind": "treat",
+  "ingredients": [
+    {
+      "ingredient": "watermelon",
+      "grams": 150,
+      "note": "seeds and rind removed"
+    },
+    {
+      "ingredient": "strawberries",
+      "grams": 80,
+      "note": "washed, hulled"
+    }
+  ],
+  "steps": [
+    "Cut the watermelon away from the rind, pick out any seeds and cut into small cubes.",
+    "Wash and hull the strawberries and cut them into small pieces.",
+    "Mix together and serve a few pieces at a time."
+  ],
+  "active_minutes": 8,
+  "passive_minutes": 0,
+  "yield": {
+    "count": 12,
+    "unit": "bite"
+  },
+  "life_stages": [
+    "adult",
+    "senior"
+  ],
+  "tags": [
+    "no_cook",
+    "summer",
+    "low_calorie"
+  ],
+  "storage": "Best served fresh; cover and keep in the fridge and use within a day.",
+  "sources": {
+    "akc_strawberries": {
+      "title": "AKC: Can Dogs Eat Strawberries?",
+      "url": "https://www.akc.org/expert-advice/nutrition/natural-foods/feed-dog-strawberries/"
+    },
+    "akc_watermelon": {
+      "title": "AKC: Can Dogs Eat Watermelon? Benefits, Risks, and Safe Serving Tips",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-watermelon/"
+    }
+  },
+  "safety_notes": [
+    {
+      "text": "Remove all seeds and the rind.",
+      "src": [
+        "akc_watermelon"
+      ]
+    },
+    {
+      "text": "Wash strawberries and cut them small; feed in moderation.",
+      "src": [
+        "akc_strawberries"
+      ]
+    }
+  ],
+  "image_prompt": "A small bowl of pink watermelon cubes and red strawberry pieces, fresh and glistening, on a sunny table."
+}

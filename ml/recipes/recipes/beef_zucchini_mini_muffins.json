@@ -1,0 +1,87 @@
+{
+  "id": "beef_zucchini_mini_muffins",
+  "status": "draft",
+  "title": "Beef & zucchini mini muffins",
+  "summary": "Little meaty muffins of lean beef and grated zucchini baked in a mini muffin tin.",
+  "kind": "treat",
+  "ingredients": [
+    {
+      "ingredient": "lean_beef",
+      "grams": 150,
+      "note": "cooked, unseasoned, fat drained, finely crumbled"
+    },
+    {
+      "ingredient": "zucchini",
+      "grams": 120,
+      "note": "grated, squeezed dry"
+    },
+    {
+      "ingredient": "egg_for_baking",
+      "grams": 100,
+      "note": "2 eggs"
+    },
+    {
+      "ingredient": "oats_dry",
+      "grams": 60,
+      "note": "blended into oat flour"
+    }
+  ],
+  "steps": [
+    "Heat the oven to 180 °C (350 °F) and line mini muffin tins with paper cases.",
+    "Mix the beef, zucchini, eggs and oat flour.",
+    "Spoon into the cases and bake 18 minutes until firm and fully set.",
+    "Cool completely before serving."
+  ],
+  "active_minutes": 15,
+  "passive_minutes": 18,
+  "yield": {
+    "count": 24,
+    "unit": "piece"
+  },
+  "life_stages": [
+    "adult",
+    "senior"
+  ],
+  "tags": [
+    "baked",
+    "soft",
+    "high_protein",
+    "make_ahead"
+  ],
+  "storage": "Refrigerate in a sealed container and use within 3 days, or freeze for up to a month.",
+  "sources": {
+    "akc_eggs": {
+      "title": "AKC: Can Dogs Eat Eggs? Benefits, Risks, and How to Feed Them",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-eggs/"
+    },
+    "akc_hamburger": {
+      "title": "AKC: Can Dogs Eat Hamburgers?",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-hamburger/"
+    },
+    "akc_zucchini": {
+      "title": "AKC: Can Dogs Eat Zucchini?",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-zucchini/"
+    }
+  },
+  "safety_notes": [
+    {
+      "text": "Use plain cooked ground beef: no onion, garlic, salt or other seasoning.",
+      "src": [
+        "akc_hamburger"
+      ]
+    },
+    {
+      "text": "Use plain zucchini only; zucchini bread and seasoned dishes are not suitable.",
+      "src": [
+        "akc_zucchini"
+      ]
+    },
+    {
+      "text": "Bake until the egg is cooked all the way through; add no seasoning.",
+      "src": [
+        "akc_eggs"
+      ]
+    }
+  ],
+  "image_prompt": "Small brown meaty muffins with green zucchini flecks, lined up on a cooling rack."
+}

@@ -1,0 +1,84 @@
+{
+  "id": "mango_cucumber_salsa_topper",
+  "status": "draft",
+  "title": "Mango & cucumber salsa topper",
+  "summary": "A sweet, fresh 'salsa' of diced mango, cucumber and red pepper with a few cilantro leaves.",
+  "kind": "topper",
+  "ingredients": [
+    {
+      "ingredient": "mango",
+      "grams": 60,
+      "note": "peeled, pit removed"
+    },
+    {
+      "ingredient": "cucumber",
+      "grams": 80
+    },
+    {
+      "ingredient": "bell_pepper",
+      "grams": 40,
+      "note": "seeds and stem removed"
+    },
+    {
+      "ingredient": "cilantro",
+      "grams": 1,
+      "note": "a few leaves, no stems"
+    }
+  ],
+  "steps": [
+    "Peel the mango, cut the flesh away from the pit and dice it small.",
+    "Dice the cucumber and pepper small.",
+    "Tear in a few cilantro leaves, mix and spoon a little over your dog's food."
+  ],
+  "active_minutes": 10,
+  "passive_minutes": 0,
+  "yield": {
+    "count": 6,
+    "unit": "portion"
+  },
+  "life_stages": [
+    "adult",
+    "senior"
+  ],
+  "tags": [
+    "no_cook",
+    "low_calorie",
+    "summer"
+  ],
+  "storage": "Best served fresh; cover and refrigerate leftovers for up to 2 days.",
+  "sources": {
+    "akc_mango": {
+      "title": "AKC: Can Dogs Eat Mango?",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-mango/"
+    },
+    "akc_bell_pepper": {
+      "title": "AKC: Can Dogs Eat Bell Peppers? Benefits, Risks, and Serving Tips",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-bell-peppers/"
+    },
+    "akc_cilantro": {
+      "title": "AKC: Can Dogs Eat Cilantro?",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-cilantro/"
+    }
+  },
+  "safety_notes": [
+    {
+      "text": "Peel the mango and remove the pit, which can cause choking or a blockage.",
+      "src": [
+        "akc_mango"
+      ]
+    },
+    {
+      "text": "Remove the bell pepper seeds and stem; too much can upset the stomach. Never use spicy peppers.",
+      "src": [
+        "akc_bell_pepper"
+      ]
+    },
+    {
+      "text": "A few cilantro leaves are fine; skip the stems, as too much can upset the stomach.",
+      "src": [
+        "akc_cilantro"
+      ]
+    }
+  ],
+  "image_prompt": "A small bowl of diced yellow mango, green cucumber and red pepper with a few torn cilantro leaves."
+}

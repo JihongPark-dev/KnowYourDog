@@ -1,0 +1,234 @@
+{
+  "id": "nova_scotia_duck_tolling_retriever",
+  "status": "verified",
+  "reviewed_by": "JihongPark-dev (provisional: owner sign-off, not checked line by line)",
+  "reviewed_on": "2026-12-21",
+  "sources": {
+    "fci": {
+      "title": "FCI breed standard No. 312: Nova Scotia Duck Tolling Retriever",
+      "url": "https://www.fci.be/Nomenclature/Standards/312g08-en.pdf"
+    },
+    "rkc": {
+      "title": "The Royal Kennel Club: Nova Scotia Duck Tolling Retriever breed information",
+      "url": "https://www.royalkennelclub.com/search/breeds-a-to-z/breeds/gundog/retriever-nova-scotia-duck-tolling/"
+    },
+    "ckc": {
+      "title": "Canadian Kennel Club: Nova Scotia Duck Tolling Retriever breed information",
+      "url": "https://www.ckc.ca/en/breed/nova-scotia-duck-tolling-retriever/"
+    },
+    "akc": {
+      "title": "American Kennel Club: Nova Scotia Duck Tolling Retriever breed information",
+      "url": "https://www.akc.org/dog-breeds/nova-scotia-duck-tolling-retriever/"
+    }
+  },
+  "facts": {
+    "origin": {
+      "value": "Canada",
+      "src": [
+        "fci"
+      ],
+      "auto": true
+    },
+    "bred_for": {
+      "value": "Luring ('tolling') ducks within range and retrieving them",
+      "src": [
+        "fci"
+      ]
+    },
+    "height_cm": {
+      "value": [45.0, 51.0],
+      "src": [
+        "fci"
+      ],
+      "auto": true
+    },
+    "weight_kg": {
+      "value": [17.0, 23.0],
+      "src": [
+        "fci"
+      ],
+      "auto": true
+    },
+    "temperament": {
+      "value": "Intelligent, playful, easy to train, with great endurance",
+      "src": [
+        "fci"
+      ]
+    },
+    "coat": {
+      "value": "Water-repellent, medium-length double coat in shades of red or orange, often with white markings",
+      "src": [
+        "fci"
+      ]
+    },
+    "energy": {
+      "value": "moderate",
+      "src": [
+        "rkc"
+      ],
+      "auto": true
+    },
+    "grooming": {
+      "value": "moderate",
+      "src": [
+        "rkc"
+      ],
+      "auto": true
+    },
+    "lifespan_years": {
+      "value": [12, 14],
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "barking": {
+      "value": "low",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "shedding": {
+      "value": "moderate",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "trainability": {
+      "value": "high",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    }
+  },
+  "health": [
+    {
+      "condition": "Recommended health screening",
+      "note": "Breeding dogs of this breed are recommended to have: DNA test for Collie eye anomaly/ choroidal hypoplasia (CEA/CH); DNA test for Degenerative encephalopathy (DE); DNA test for Degenerative myelopathy (DM); DNA test for Juvenile Addison’s disease (JADD); DNA test for Progressive retinal atrophy (prcd-PRA); Elbow testing (for elbow dysplasia) using the BVA/KC Elbow Dysplasia Scheme; Eye testing using the BVA/KC/ISDS Eye Scheme; Hip testing (for hip dysplasia) using the BVA/KC Hip Dysplasia Scheme. Ask the breeder for results.",
+      "src": [
+        "rkc"
+      ],
+      "auto": true
+    }
+  ],
+  "fun_facts": [
+    {
+      "text": "To 'toll' means to lure: the dog romps along the shore in view of the ducks, and their curiosity draws them within range of the hidden hunter.",
+      "src": [
+        "fci",
+        "ckc"
+      ]
+    },
+    {
+      "text": "The hidden hunter keeps the show going by tossing sticks or a ball for the dog to chase.",
+      "src": [
+        "fci",
+        "ckc"
+      ]
+    },
+    {
+      "text": "Once the ducks are in range, the same dog is sent out to retrieve the birds, so it does two jobs in one hunt.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "The breed was developed in Nova Scotia, Canada, in the early 1800s.",
+      "src": [
+        "fci",
+        "ckc"
+      ]
+    },
+    {
+      "text": "Many Tollers look a little sad until work begins, then switch to intense focus and excitement.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "It was bred to fetch from icy water, which is why it has a water-repellent double coat.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "Tollers only arrived in Britain in 1988.",
+      "src": [
+        "rkc"
+      ]
+    },
+    {
+      "text": "Webbed feet are a breed feature, making the Toller a powerful swimmer.",
+      "src": [
+        "rkc"
+      ]
+    },
+    {
+      "text": "Tolling is a trick borrowed from the fox: hunters watched foxes lure ducks this way and bred a dog to copy it.",
+      "src": [
+        "ckc"
+      ]
+    },
+    {
+      "text": "The Canadian Kennel Club recognised the breed, under its current name, in 1945.",
+      "src": [
+        "ckc"
+      ]
+    }
+  ],
+  "_extracted": {
+    "fci": {
+      "brief historical summary": "The Nova Scotia Duck Tolling Retriever was developed in Nova Scotia in the early 19th century to toll (or lure) and retrieve waterfowl.",
+      "general appearance": "The Toller is a medium-sized, powerful, compact, balanced, well-muscled dog; medium to heavy in bone, with a high degree of agility, alertness and determination. Many Tollers have a slightly sad expression until they go to work, when their aspect changes to intense concentration and excitement. At work, the dog has a speedy, rushing action, with the head carried out almost level with the back and heavily-feathered tail in constant motion. BEHAVIOUR /TEMPERAMENT: The Toller is highly intelligent, easy to train and has great endurance. A strong and able swimmer, he is a natural and tenacious retriever on land and from water setting himself for springy action the moment the slightest indication is given that retrieving is required. His strong retrieving desire and playfulness are qualities essential to his tolling ability.",
+      "size and weight": "Ideal height for males over 18 months is 19-20 ins. (48-51 cm); females over 18 months 18-19 ins. (45-48 cm). One inch (2,5 cm) over or under ideal height is allowed. Weight: Should be in proportion to the height and bone of the dog - Guidelines: 45-51 lbs. (20-23 kg) for adult males; bitches 37-43 lbs. (17-20 kg)."
+    },
+    "rkc": {
+      "Size": "Medium",
+      "Exercise": "Up to 1 hour per day",
+      "Grooming": "More than once a week",
+      "Coat length": "Medium",
+      "Sheds": "Yes",
+      "Lifespan": "Over 12 years",
+      "Town or country": "Either"
+    },
+    "rkc_text": [
+      "Canada is the country of origin of the Nova Scotia Duck Tolling Retriever (the Toller to his fans). He arrived in Britain as recently as 1988, and has made steady progress ever since.",
+      "His method of work may appear strange to many; his task is to lure wildfowl to within range of the guns. It is reputed that he uses his vigorous tail action to achieve this. He lives up to his name as a good retriever, especially from water, where his webbed feet, a breed feature, enable him to swim powerfully. He has been selected over the generations for his intelligence and trainability. As a result he makes an ideal and enthusiastic family companion for the active household, performing well in a variety of activities such as agility, flyball, tracking and obedience.",
+      "With his richly coloured coat he is a handsome dog, not difficult to groom and keep smart, and he has also grown in popularity in the show ring. The Toller has attracted a wide circle of admirers, dedicated to maintaining his athletic ability.",
+      "Dogs that were originally trained to find live game and/or to retrieve game that had been shot and wounded. This group is divided into four categories - Retrievers, Spaniels, Hunt/Point/Retrieve, Pointers and Setters - although many of the breeds are capable of doing the same work as the other sub-groups. They make good companions, their temperament making them ideal all-round family dogs.",
+      "Category 0: Breeds with no NBS colour registration options. Read more about Colour Watch.",
+      "Non-breed-standard colour means that the colour is not accepted within the breed standard and whilst some dogs within the breed may be this colour it is advised to only select a dog that fits within the breed standards for all points.",
+      "Colour is only one consideration when picking a breed or individual dog, health and temperament should always be a priority over colour.",
+      "You can also view the inbreeding coefficient calculation for a puppy's parents, or for a dog you're thinking of breeding from.",
+      "You can read more about the breeding for health framework here, and watch this space as we update and progress this framework to apply to your breed",
+      "Currently no points of concern specific to this breed have been identified for special attention by judges, other than those covered routinely by The Kennel Club's breed standard.",
+      "There are a number of Kennel Club rules and regulations that may prevent a litter from being registered, find out about our general and breed specific breeding restrictions below.",
+      "There are not currently any additional breed specific restrictions in place for this breed.",
+      "Looking for a Retriever (Nova Scotia Duck Tolling)? Explore our list of puppies and rescue dogs for sale near you.",
+      "Use our Find a Club service to locate a breed club who can offer support and advice for the breed you're interested in.",
+      "The Royal Kennel Club's Find a Puppy service connects you with breeders who have puppies available. Search our register, and let's help you find your new best friend.",
+      "At Royal Kennel Club Pet Insurance, we want you to focus on getting the best possible treatment for your dog without worrying about the cost."
+    ],
+    "ckc_text": {
+      "Summary": "The Toller is a medium-sized, powerful, compact, balanced, well-muscled dog of medium bone with a high degree of agility, alertness, and determination. Highly intelligent, easy to train and a natural and tenacious retriever.",
+      "Origin": "The Nova Scotia Duck Tolling Retriever was developed in Yarmouth County, Nova Scotia in the early 19th century. Its’purpose is to toll (lure) and retrieve waterfowl. The tolling dog runs, jumps and plays along the shoreline in full view of a flock of ducks, occasionally disappearing from sight and then quickly reappearing, aided by the hidden hunter who throws a stick or a ball for the dog. This technique is used to entice the ducks that are rafted offshore to approach within firing range by arousing their curiosity. It’s a trick used by the fox. Hunters saw this technique of the fox and began developing a dog to do the same thing. The Tollers were a mixture of retrievers, spaniels and setters with a possible farm collie cross thrown in. The breed was perfected in the latter half of the 19 century. The breed was recognized by The Canadian Kennel Club in 1945 and named the Nova Scotia Duck Tolling Retriever.",
+      "Temperament": "Highly intelligent and easy to train, the Toller has already made a name for itself as a versatile dog in performance sports. His playfulness, which is also a part of tolling, also makes him an entertaining, loyal companion.",
+      "Activity Level": "A dog of great endurance, the Toller is also a strong swimmer and a natural retriever, both on land and water. The breed loves to work and requires lots of outdoor exercise.",
+      "Coat": "The Toller has a medium-length, water-repellent double coat with a softer, dense undercoat. The coat may have a slight wave on the back but otherwise straight with feathering at the throat, back of thighs, forelegs and tail.",
+      "Colour": "Golden red & white, Orange, Orange & white, Red, Red & white",
+      "Grooming": "Grooming consists of frequent brushing to remove dead hair and keep the undercoat free of mats. Regular trimming of nails, feet and ears are recommended.",
+      "Training, Socialization & Breed Specific Traits": "Energy levels must be met to keep the Toller happy and healthy. A highly intelligent dog that will become bored with repetitive type training techniques. Their sensitive nature requires positive training techniques for the best outcome.",
+      "Health": "The following health tests are required or recommended for screening Tollers in a current breeding program: CAER Eyes, Hip and Elbow Dysplasia, Thyroid, Cardiac, Patellar Luxation, Dentition. DNA tests as follows Juvenile Addison’s Disease (JADD), Cleft Palate (Cp1), Cleft Lip/Palate/Syndactyly (CLPS), Cardiac Laminopathy (CLAM), Cerebellar Degeneration and Myositis Complex (CDMC), Degenerative Myelopathy (DM), Degenerative Encephalopathy (DE) and Dilute (D Locus) for the Buff gene. Progressive Retinal Atrophy (PRA-prcd), Collie eye anomaly and choroidal hypoplasia (CEA) and Brucellosis. Additional testing could include the Liver shunt research and the MDR1 gene."
+    },
+    "akc_text": {
+      "Summary": "The smallest of the AKC’s retrievers, the Nova Scotia Duck Tolling Retriever is intelligent, affectionate, and eager to please. Play fetch with a tireless Toller until your right arm falls off, and he will ask you to throw left-handed.",
+      "General Appearance": "This medium sized, powerful, compact, balanced dog is the smallest of the retrievers. The Toller's attitude and bearing suggest strength with a high degree of agility. He is alert, determined, and quick, with a keen desire to work and please. Many Tollers have a slightly sad or worried expression when they are not working. The moment the slightest indication is given that retrieving is required, they set themselves for springy action with an expression of intense concentration and excitement. The heavily feathered tail is held high in constant motion while working.",
+      "Coat": "The Toller was bred to retrieve from icy waters and must have a water-repellent double coat of medium length and softness, and a soft dense undercoat. The coat may have a slight wave on the back, but is otherwise straight. Some winter coats may form a long loose curl at the throat. Featherings are soft and moderate in length. The hair on the muzzle is short and fine. Seasonal shedding is to be expected. Overcoated specimens are not appropriate for a working dog and should be faulted. While neatening of the feet, ears, and hocks for the show ring is permitted, the Toller should always appear natural, never barbered. Whiskers must be present.Faults - coat longer than medium length. Open coat."
+    }
+  },
+  "_review_notes": "Drafted from the FCI standard only (no RKC page). Sizes ignore the FCI 2.5 cm tolerance. No lifespan source.",
+  "_provisional": true
+}

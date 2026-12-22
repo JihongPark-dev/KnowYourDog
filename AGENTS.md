@@ -43,13 +43,22 @@ donut chart of which breeds the dog resembles, with percentages and breed descri
 ## Repo map
 ```
 app/                    Expo Router screens
-  (tabs)/index.tsx      Today: dog name + daily checklist + routine settings
+  (tabs)/index.tsx      Today: dog card (→ profile) + daily checklist + routine settings
+  dog.tsx               My dog profile: photo, name, breed (from scan or picked), age, weight, sex, neutered
   (tabs)/scan.tsx       Breed Scan: picker → classifier → donut + breed cards
   (tabs)/food.tsx       Food Guide: calorie estimate + food safety search
 components/             UI (ui.tsx primitives, DonutChart.tsx, Themed.tsx)
 constants/Colors.ts     Theme tokens (light/dark) + ChartPalette
 lib/breed/              Breed engine: ImageNet gate + optional fine-tuned model (customModel.ts, generated), demo, postprocess, profiles
 lib/data/               Static content (foods.ts, nutrition.ts)
+lib/breed/facts.ts      Breed facts lookup + mix traits (D-011); data = assets/data/breed_facts.json, generated
+                        from ml/breed_facts/breeds/*.json by `python -m kyd_ml.breed_facts build` (never hand-edit);
+                        drafts are auto-filled by `python -m kyd_ml.fact_sources autofill` (see ml/breed_facts/README.md)
+lib/recipes/             Recipe model + portion rule (D-019); data = assets/data/recipes.json, generated from
+                        ml/recipes/ by `python -m kyd_ml.recipes build` (never hand-edit; see ml/recipes/README.md)
+lib/facts/               Daily dog fact picker (D-020); data = assets/data/dog_facts.json, generated from
+                        ml/dog_facts/ by `python -m kyd_ml.dog_facts build` (never hand-edit; see ml/dog_facts/README.md)
+lib/dog.ts              Dog profile model (pure: breed from scan/manual, age, life stage) + lib/dogPhoto.ts
 lib/routine.ts          Checklist model
 lib/storage.ts          Local persistence + keys (versioned `kyd.v1.*`)
 assets/models/          .tflite model + ImageNet labels
@@ -82,7 +91,8 @@ Run `npm run typecheck` and `npm test` before declaring work done.
 
 ## Conventions
 - Keep pure logic (e.g. `lib/breed/postprocess.ts`) free of React Native imports so it's unit-testable in Node.
-- Storage keys are versioned. If you change a stored shape, bump the key or add a migration.
+- Storage keys are versioned. If you change a stored shape, bump the key or add a migration (adding optional
+  fields is fine). `usePersistentState` shares one value per key across all mounted screens.
 - `lib/breed/breeds.ts` row order is tied to the ImageNet gate model; don't reorder it.
 - A fine-tuned model is installed with `python -m kyd_ml.install_model` (rewrites `lib/breed/customModel.ts`).
   Never hand-edit that file. Breed names must come from `ml/kyd_ml/taxonomy.py` ids.

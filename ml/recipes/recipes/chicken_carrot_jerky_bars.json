@@ -1,0 +1,70 @@
+{
+  "id": "chicken_carrot_jerky_bars",
+  "status": "draft",
+  "title": "Chicken & carrot jerky bars",
+  "summary": "Cooked chicken blended with carrot, dried low into chewy little bars.",
+  "kind": "treat",
+  "ingredients": [
+    {
+      "ingredient": "chicken_breast",
+      "grams": 200,
+      "note": "cooked, boneless, skinless"
+    },
+    {
+      "ingredient": "carrot",
+      "grams": 100,
+      "note": "peeled, cooked soft"
+    },
+    {
+      "ingredient": "water",
+      "grams": 1000
+    }
+  ],
+  "steps": [
+    "Simmer the chicken in the water until cooked through with no pink inside; cool it.",
+    "Blend the chicken and carrot with 2–3 spoonfuls of the cooking water into a thick paste.",
+    "Spread 5 mm thick on a lined tray and dry at 110 °C (230 °F) for 1 hour; cut into 30 bars.",
+    "Dry 1–1½ hours more, turning once, until firm and chewy; cool completely."
+  ],
+  "active_minutes": 20,
+  "passive_minutes": 150,
+  "yield": {
+    "count": 30,
+    "unit": "chew"
+  },
+  "life_stages": [
+    "adult"
+  ],
+  "tags": [
+    "baked",
+    "chewy",
+    "high_protein",
+    "make_ahead"
+  ],
+  "storage": "Store in an airtight container in the fridge and use within a week.",
+  "sources": {
+    "akc_chicken": {
+      "title": "AKC: Can Dogs Eat Chicken?",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-chicken/"
+    },
+    "akc_carrots": {
+      "title": "AKC: Can Dogs Eat Carrots? Are Carrots Good for Dogs? Can Dogs Have Carrots?",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-carrots/"
+    }
+  },
+  "safety_notes": [
+    {
+      "text": "Use boneless, skinless chicken with no seasoning, cooked all the way through.",
+      "src": [
+        "akc_chicken"
+      ]
+    },
+    {
+      "text": "Carrots are a low-calorie snack; cut them small for small dogs.",
+      "src": [
+        "akc_carrots"
+      ]
+    }
+  ],
+  "image_prompt": "Small rectangular golden-orange jerky bars stacked on a wooden board with a carrot nearby."
+}

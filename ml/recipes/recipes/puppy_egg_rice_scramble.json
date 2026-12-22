@@ -1,0 +1,66 @@
+{
+  "id": "puppy_egg_rice_scramble",
+  "status": "draft",
+  "title": "Puppy egg & rice scramble",
+  "summary": "Soft scrambled egg stirred through plain white rice for a quick, mild spoonful.",
+  "kind": "topper",
+  "ingredients": [
+    {
+      "ingredient": "egg",
+      "grams": 100,
+      "note": "2 eggs, scrambled"
+    },
+    {
+      "ingredient": "white_rice",
+      "grams": 120,
+      "note": "cooked in plain water"
+    }
+  ],
+  "steps": [
+    "Whisk the eggs and cook them in a dry nonstick pan over low heat, stirring, until fully set with no runny parts.",
+    "Chop the egg into small pieces.",
+    "Fold the egg into the warm rice and let it cool before serving."
+  ],
+  "active_minutes": 10,
+  "passive_minutes": 5,
+  "yield": {
+    "count": 12,
+    "unit": "tablespoon"
+  },
+  "life_stages": [
+    "puppy",
+    "adult",
+    "senior"
+  ],
+  "tags": [
+    "stovetop",
+    "soft",
+    "high_protein"
+  ],
+  "storage": "Refrigerate in a sealed container and use within 3 days, or freeze portions for up to a month.",
+  "sources": {
+    "akc_eggs": {
+      "title": "AKC: Can Dogs Eat Eggs? Benefits, Risks, and How to Feed Them",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-eggs/"
+    },
+    "akc_rice": {
+      "title": "AKC: Can Dogs Eat Rice?",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-rice/"
+    }
+  },
+  "safety_notes": [
+    {
+      "text": "Eggs are a good protein source when fully cooked and unseasoned.",
+      "src": [
+        "akc_eggs"
+      ]
+    },
+    {
+      "text": "Plain cooked white rice is easy on the stomach.",
+      "src": [
+        "akc_rice"
+      ]
+    }
+  ],
+  "image_prompt": "Fluffy yellow scrambled egg folded through white rice in a small bowl."
+}

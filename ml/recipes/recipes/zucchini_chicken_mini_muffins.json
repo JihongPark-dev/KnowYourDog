@@ -1,0 +1,91 @@
+{
+  "id": "zucchini_chicken_mini_muffins",
+  "status": "draft",
+  "title": "Zucchini & chicken mini muffins",
+  "summary": "Savoury soft mini muffins of shredded chicken, grated zucchini, egg and oats.",
+  "kind": "treat",
+  "ingredients": [
+    {
+      "ingredient": "zucchini",
+      "grams": 150,
+      "note": "grated, excess water squeezed out"
+    },
+    {
+      "ingredient": "chicken_breast",
+      "grams": 100,
+      "note": "cooked, boneless, skinless, no seasoning"
+    },
+    {
+      "ingredient": "egg_for_baking",
+      "grams": 100,
+      "note": "2 eggs"
+    },
+    {
+      "ingredient": "oats_dry",
+      "grams": 60
+    },
+    {
+      "ingredient": "water",
+      "grams": 500
+    }
+  ],
+  "steps": [
+    "Simmer the chicken in the water until cooked through, about 15 minutes, then cool and shred finely.",
+    "Heat the oven to 175 °C (350 °F) and line or lightly wipe a mini muffin tin (no oil or butter).",
+    "Grate the zucchini, squeeze out the water and mix with the chicken, eggs and oats.",
+    "Spoon into the tin and bake for about 18 minutes until set all the way through.",
+    "Cool completely before serving."
+  ],
+  "active_minutes": 20,
+  "passive_minutes": 35,
+  "yield": {
+    "count": 24,
+    "unit": "piece"
+  },
+  "life_stages": [
+    "adult",
+    "senior"
+  ],
+  "tags": [
+    "baked",
+    "soft",
+    "high_protein",
+    "make_ahead"
+  ],
+  "storage": "Refrigerate in a sealed container and use within 3 days, or freeze for up to a month.",
+  "sources": {
+    "akc_chicken": {
+      "title": "AKC: Can Dogs Eat Chicken?",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-chicken/"
+    },
+    "akc_eggs": {
+      "title": "AKC: Can Dogs Eat Eggs? Benefits, Risks, and How to Feed Them",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-eggs/"
+    },
+    "akc_zucchini": {
+      "title": "AKC: Can Dogs Eat Zucchini?",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-zucchini/"
+    }
+  },
+  "safety_notes": [
+    {
+      "text": "Use plain zucchini only; skip zucchini bread and seasoned dishes.",
+      "src": [
+        "akc_zucchini"
+      ]
+    },
+    {
+      "text": "Use boneless chicken with no seasoning.",
+      "src": [
+        "akc_chicken"
+      ]
+    },
+    {
+      "text": "Bake until the egg is fully cooked; no seasoning.",
+      "src": [
+        "akc_eggs"
+      ]
+    }
+  ],
+  "image_prompt": "Small golden mini muffins flecked with green zucchini, sitting in a mini muffin tin, simple kitchen background."
+}

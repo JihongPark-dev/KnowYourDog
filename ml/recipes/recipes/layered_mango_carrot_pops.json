@@ -1,0 +1,66 @@
+{
+  "id": "layered_mango_carrot_pops",
+  "status": "draft",
+  "title": "Layered mango & carrot pops",
+  "summary": "Golden mango and soft carrot purée frozen in two layers in small paper cups.",
+  "kind": "treat",
+  "ingredients": [
+    {
+      "ingredient": "mango",
+      "grams": 150,
+      "note": "peeled, no pit"
+    },
+    {
+      "ingredient": "carrot",
+      "grams": 100,
+      "note": "peeled, steamed soft"
+    }
+  ],
+  "steps": [
+    "Steam the carrot until very soft, cool and blend smooth with a splash of water.",
+    "Blend the mango separately.",
+    "Fill 8 small paper cups (no sticks) halfway with carrot and freeze for 1 hour, then top with mango and freeze 3 hours.",
+    "Peel off the paper before serving. Serve one at a time outdoors or on a mat, and stay nearby while your dog eats it."
+  ],
+  "active_minutes": 15,
+  "passive_minutes": 240,
+  "yield": {
+    "count": 8,
+    "unit": "piece"
+  },
+  "life_stages": [
+    "adult",
+    "senior"
+  ],
+  "tags": [
+    "frozen",
+    "stovetop",
+    "summer"
+  ],
+  "storage": "Keep frozen in a sealed container or bag and use within a month.",
+  "sources": {
+    "akc_carrot": {
+      "title": "AKC: Can Dogs Eat Carrots? Are Carrots Good for Dogs? Can Dogs Have Carrots?",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-carrots/"
+    },
+    "akc_mango": {
+      "title": "AKC: Can Dogs Eat Mango?",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-mango/"
+    }
+  },
+  "safety_notes": [
+    {
+      "text": "Peel the mango and discard the pit, which can choke a dog or block the gut.",
+      "src": [
+        "akc_mango"
+      ]
+    },
+    {
+      "text": "Plain carrot is a low-calorie, crunchy vegetable for dogs.",
+      "src": [
+        "akc_carrot"
+      ]
+    }
+  ],
+  "image_prompt": "Frozen pops with a deep orange carrot base and a bright yellow mango top layer, paper cups peeled back."
+}

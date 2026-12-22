@@ -1,0 +1,72 @@
+{
+  "id": "puppy_frozen_chicken_green_bean_drops",
+  "status": "draft",
+  "title": "Puppy chicken & green bean drops",
+  "summary": "Tiny frozen drops of blended chicken and green beans, a cool little summer treat.",
+  "kind": "treat",
+  "ingredients": [
+    {
+      "ingredient": "chicken_breast",
+      "grams": 100,
+      "note": "boneless, skinless, no seasoning"
+    },
+    {
+      "ingredient": "green_beans",
+      "grams": 100,
+      "note": "plain, unsalted"
+    },
+    {
+      "ingredient": "water",
+      "grams": 600
+    }
+  ],
+  "steps": [
+    "Simmer the chicken in the water for about 20 minutes, until cooked through; add the green beans for the last 8 minutes.",
+    "Cool, then blend with about 80 ml of the cooking water until smooth.",
+    "Pipe or spoon small dots into a mini silicone mold or onto a lined tray.",
+    "Freeze for about 3 hours, until firm."
+  ],
+  "active_minutes": 15,
+  "passive_minutes": 210,
+  "yield": {
+    "count": 30,
+    "unit": "bite"
+  },
+  "life_stages": [
+    "puppy",
+    "adult",
+    "senior"
+  ],
+  "tags": [
+    "frozen",
+    "make_ahead",
+    "summer",
+    "low_calorie"
+  ],
+  "storage": "Keep frozen in a sealed container and use within a month.",
+  "sources": {
+    "akc_chicken": {
+      "title": "AKC: Can Dogs Eat Chicken?",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-chicken/"
+    },
+    "akc_green_beans": {
+      "title": "AKC: Can Dogs Eat Green Beans?",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-have-green-beans/"
+    }
+  },
+  "safety_notes": [
+    {
+      "text": "Use boneless chicken with no seasoning; plain chicken is a classic bland-diet food.",
+      "src": [
+        "akc_chicken"
+      ]
+    },
+    {
+      "text": "Use plain, unsalted green beans.",
+      "src": [
+        "akc_green_beans"
+      ]
+    }
+  ],
+  "image_prompt": "Small pale-green frozen dots on a parchment-lined tray, a few green beans beside them."
+}

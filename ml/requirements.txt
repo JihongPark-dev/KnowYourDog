@@ -2,5 +2,6 @@ requests>=2.31
 pillow>=10
 imagehash>=4.3
 pandas>=2.0
+pypdf>=4  # breed facts: FCI standard PDFs (kyd_ml.fact_sources)
 # training only (preinstalled on Colab):
 # tensorflow>=2.16

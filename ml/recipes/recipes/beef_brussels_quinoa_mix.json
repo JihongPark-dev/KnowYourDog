@@ -1,0 +1,80 @@
+{
+  "id": "beef_brussels_quinoa_mix",
+  "status": "draft",
+  "title": "Beef, Brussels sprout & quinoa mix",
+  "summary": "Lean beef crumbles with quinoa and finely shredded Brussels sprouts for a hearty winter topper.",
+  "kind": "topper",
+  "ingredients": [
+    {
+      "ingredient": "lean_beef",
+      "grams": 120,
+      "note": "cooked, drained, unseasoned"
+    },
+    {
+      "ingredient": "quinoa",
+      "grams": 120,
+      "note": "rinsed, cooked in plain water"
+    },
+    {
+      "ingredient": "brussels_sprouts",
+      "grams": 60,
+      "note": "stems trimmed"
+    }
+  ],
+  "steps": [
+    "Brown the beef in a dry nonstick pan until no pink remains (71 °C / 160 °F); drain the fat.",
+    "Slice the trimmed sprouts very thinly, add them with a splash of water and cook 4–5 minutes until soft.",
+    "Stir in the cooked quinoa and let it cool before topping a meal."
+  ],
+  "active_minutes": 15,
+  "passive_minutes": 5,
+  "yield": {
+    "count": 20,
+    "unit": "tablespoon"
+  },
+  "life_stages": [
+    "adult",
+    "senior"
+  ],
+  "tags": [
+    "stovetop",
+    "high_protein",
+    "winter"
+  ],
+  "storage": "Refrigerate in a sealed container and use within 3 days, or freeze in portions for up to 1 month.",
+  "sources": {
+    "akc_beef": {
+      "title": "AKC: Can Dogs Eat Hamburgers?",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-hamburger/"
+    },
+    "akc_brussels_sprouts": {
+      "title": "AKC: Can Dogs Eat Brussels Sprouts?",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-brussels-sprouts/"
+    },
+    "akc_quinoa": {
+      "title": "AKC: Can Dogs Eat Quinoa?",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-quinoa/"
+    }
+  },
+  "safety_notes": [
+    {
+      "text": "Use plain cooked beef with no onion, garlic, salt or toppings, broken into small pieces.",
+      "src": [
+        "akc_beef"
+      ]
+    },
+    {
+      "text": "Rinse quinoa and cook it in plain water with nothing added; start with a little.",
+      "src": [
+        "akc_quinoa"
+      ]
+    },
+    {
+      "text": "Cook Brussels sprouts plain and trim the stems; too many can cause gas and diarrhea.",
+      "src": [
+        "akc_brussels_sprouts"
+      ]
+    }
+  ],
+  "image_prompt": "Fluffy quinoa with brown beef crumbles and soft green Brussels sprout shreds in a bowl."
+}

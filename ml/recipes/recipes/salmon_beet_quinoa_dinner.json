@@ -1,0 +1,84 @@
+{
+  "id": "salmon_beet_quinoa_dinner",
+  "status": "draft",
+  "title": "Salmon, beet & quinoa dinner",
+  "summary": "Flaked salmon over fluffy quinoa with a small handful of diced beet for colour.",
+  "kind": "special_meal",
+  "ingredients": [
+    {
+      "ingredient": "salmon",
+      "grams": 200,
+      "note": "boneless, skinless fillet, cooked"
+    },
+    {
+      "ingredient": "quinoa",
+      "grams": 180,
+      "note": "rinsed, cooked in water"
+    },
+    {
+      "ingredient": "beets",
+      "grams": 40,
+      "note": "cooked, peeled, finely diced"
+    },
+    {
+      "ingredient": "water",
+      "grams": 300
+    }
+  ],
+  "steps": [
+    "Poach the salmon in the water for 10–12 minutes until opaque and flaking all the way through.",
+    "Lift it out, flake it and check carefully for bones.",
+    "Toss the flakes with the cooked quinoa and the diced beet.",
+    "Cool to lukewarm and serve in place of part of a regular meal."
+  ],
+  "active_minutes": 15,
+  "passive_minutes": 15,
+  "yield": {
+    "count": 4,
+    "unit": "portion"
+  },
+  "life_stages": [
+    "adult",
+    "senior"
+  ],
+  "tags": [
+    "stovetop",
+    "high_protein"
+  ],
+  "storage": "Refrigerate in a sealed container and use within 3 days, or freeze for up to a month.",
+  "sources": {
+    "akc_salmon": {
+      "title": "AKC: Can Dogs Eat Salmon?",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-salmon/"
+    },
+    "akc_quinoa": {
+      "title": "AKC: Can Dogs Eat Quinoa?",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-quinoa/"
+    },
+    "akc_beets": {
+      "title": "AKC: Can Dogs Eat Beets?",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-beets/"
+    }
+  },
+  "safety_notes": [
+    {
+      "text": "Salmon must be fully cooked and boneless; never feed it raw.",
+      "src": [
+        "akc_salmon"
+      ]
+    },
+    {
+      "text": "Rinse quinoa and cook it in plain water with no salt; start with a small amount.",
+      "src": [
+        "akc_quinoa"
+      ]
+    },
+    {
+      "text": "Peel beets and serve them plain in small pieces; red-tinted urine for a day afterwards is harmless.",
+      "src": [
+        "akc_beets"
+      ]
+    }
+  ],
+  "image_prompt": "Pink flaked salmon over pale quinoa with small ruby beet cubes scattered on top, in a shallow white bowl."
+}

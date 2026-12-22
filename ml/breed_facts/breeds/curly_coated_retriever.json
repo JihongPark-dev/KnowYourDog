@@ -1,0 +1,219 @@
+{
+  "id": "curly_coated_retriever",
+  "status": "verified",
+  "reviewed_by": "JihongPark-dev (provisional: owner sign-off, not checked line by line)",
+  "reviewed_on": "2026-12-21",
+  "sources": {
+    "fci": {
+      "title": "FCI breed standard No. 110: Curly Coated Retriever",
+      "url": "https://www.fci.be/Nomenclature/Standards/110g08-en.pdf"
+    },
+    "rkc": {
+      "title": "The Royal Kennel Club: Curly-Coated Retriever breed information",
+      "url": "https://www.royalkennelclub.com/search/breeds-a-to-z/breeds/gundog/retriever-curly-coated/"
+    },
+    "ckc": {
+      "title": "Canadian Kennel Club: Curly-Coated Retriever breed information",
+      "url": "https://www.ckc.ca/en/breed/curly-coated-retriever/"
+    },
+    "akc": {
+      "title": "American Kennel Club: Curly-Coated Retriever breed information",
+      "url": "https://www.akc.org/dog-breeds/curly-coated-retriever/"
+    }
+  },
+  "facts": {
+    "origin": {
+      "value": "Great Britain",
+      "src": [
+        "fci"
+      ],
+      "auto": true
+    },
+    "bred_for": {
+      "value": "Gundog retriever",
+      "src": [
+        "fci"
+      ]
+    },
+    "height_cm": {
+      "value": [64.0, 69.0],
+      "src": [
+        "fci"
+      ],
+      "auto": true
+    },
+    "temperament": {
+      "value": "Bold, friendly, steady and independent; may seem aloof",
+      "src": [
+        "fci"
+      ]
+    },
+    "coat": {
+      "value": "Body covered in small, tight, crisp curls with no undercoat; black or liver",
+      "src": [
+        "fci"
+      ]
+    },
+    "energy": {
+      "value": "high",
+      "src": [
+        "rkc"
+      ],
+      "auto": true
+    },
+    "grooming": {
+      "value": "moderate",
+      "src": [
+        "rkc"
+      ],
+      "auto": true
+    },
+    "lifespan_years": {
+      "value": [10, 12],
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "barking": {
+      "value": "moderate",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "shedding": {
+      "value": "low",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "trainability": {
+      "value": "high",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    }
+  },
+  "health": [
+    {
+      "condition": "Recommended health screening",
+      "note": "Breeding dogs of this breed are recommended to have: DNA test for exercise induced collapse (EIC); Elbow testing (for elbow dysplasia) using the BVA/KC Elbow Dysplasia Scheme; Hip testing (for hip dysplasia) using the BVA/KC Hip Dysplasia Scheme. Ask the breeder for results.",
+      "src": [
+        "rkc"
+      ],
+      "auto": true
+    }
+  ],
+  "fun_facts": [
+    {
+      "text": "Tight, crisp curls cover its body from the back of the head to the tip of the tail, but it has no undercoat and the face is smooth.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "It is claimed to be the oldest of the retriever breeds, and it is also the tallest.",
+      "src": [
+        "rkc"
+      ]
+    },
+    {
+      "text": "Its curls are a nod to an extinct ancestor, the English Water Spaniel; Poodle blood was later added to make them tighter.",
+      "src": [
+        "rkc"
+      ]
+    },
+    {
+      "text": "The curly coat keeps it waterproof when fetching ducks from water, the job it was originally bred for.",
+      "src": [
+        "rkc"
+      ]
+    },
+    {
+      "text": "The breed's first club was founded in 1933.",
+      "src": [
+        "rkc"
+      ]
+    },
+    {
+      "text": "The Royal Kennel Club lists it as a vulnerable native breed.",
+      "src": [
+        "rkc"
+      ]
+    },
+    {
+      "text": "Curlies appear in British sporting prints from around 300 years ago.",
+      "src": [
+        "ckc"
+      ]
+    },
+    {
+      "text": "It was the first breed trained to fetch shot game and bring it back to the hunter.",
+      "src": [
+        "ckc"
+      ]
+    },
+    {
+      "text": "At one time the Curly was the gamekeeper's dog of choice.",
+      "src": [
+        "ckc"
+      ]
+    },
+    {
+      "text": "In New Zealand and Australia it is still rated the most efficient retriever, working upland game as well as waterfowl.",
+      "src": [
+        "ckc"
+      ]
+    }
+  ],
+  "_extracted": {
+    "fci": {
+      "temperament": "Intelligent, steady, reliable. Bold, friendly, self confident and independent. May seem aloof.",
+      "general appearance": "Strong, upstanding dog with a degree of elegance. Distinctive coat.",
+      "size and weight": "Ideal height at withers: Males: 69 cm Females: 64 cm"
+    },
+    "rkc": {
+      "Size": "Large",
+      "Exercise": "More than 2 hours per day",
+      "Grooming": "More than once a week",
+      "Coat length": "Medium",
+      "Sheds": "Yes",
+      "Lifespan": "Over 10 years",
+      "Town or country": "Either"
+    },
+    "rkc_text": [
+      "It has been claimed that the Curly Coated Retriever is the oldest of the Retriever breeds. He is also the tallest. The hallmark of the breed, a coat of small tight curls, nods acknowledgement to his ancestor, the English Water Spaniel, now extinct, which was added to a base of Retriever blood probably the Labrador. Poodle blood was also added to the mix to give the tightness of curl. The coat gives the dog a waterproof quality when retrieving ducks from water, the function for which he was originally bred. The first breed club was established in 1933.",
+      "Dogs that were originally trained to find live game and/or to retrieve game that had been shot and wounded. This group is divided into four categories - Retrievers, Spaniels, Hunt/Point/Retrieve, Pointers and Setters - although many of the breeds are capable of doing the same work as the other sub-groups. They make good companions, their temperament making them ideal all-round family dogs.",
+      "Category 0: Breeds with no NBS colour registration options. Read more about Colour Watch.",
+      "Non-breed-standard colour means that the colour is not accepted within the breed standard and whilst some dogs within the breed may be this colour it is advised to only select a dog that fits within the breed standards for all points.",
+      "Colour is only one consideration when picking a breed or individual dog, health and temperament should always be a priority over colour.",
+      "You can also view the inbreeding coefficient calculation for a puppy's parents, or for a dog you're thinking of breeding from.",
+      "You can read more about the breeding for health framework here, and watch this space as we update and progress this framework to apply to your breed",
+      "Currently no points of concern specific to this breed have been identified for special attention by judges, other than those covered routinely by The Kennel Club's breed standard.",
+      "There are not currently any additional breed specific restrictions in place for this breed.",
+      "Looking for a Retriever (Curly Coated)? Explore our list of puppies and rescue dogs for sale near you.",
+      "Use our Find a Club service to locate a breed club who can offer support and advice for the breed you're interested in.",
+      "The Royal Kennel Club's Find a Puppy service connects you with breeders who have puppies available. Search our register, and let's help you find your new best friend.",
+      "At Royal Kennel Club Pet Insurance, we want you to focus on getting the best possible treatment for your dog without worrying about the cost."
+    ],
+    "ckc_text": {
+      "Summary": "The first of the waterfowl-retrieving breeds, the Curly is of British origin.",
+      "Origin": "One of the oldest of the retriever breeds, the Curly has appeared in British sporting prints dating back 300 years. He was the first breed trained to retrieve game and deliver it back to the hunter. Because he was a ‘finished’ breed long before breeding records were kept, his actual ancestry is a matter of conjecture. Educated guesses place the St. John’s Newfoundland, the Poodle, the Old English Water Spaniel and the Irish Water Spaniel in his background. At one time the Curly was the gamekeeper’s favourite dog and it is still regarded as the most efficient retriever in New Zealand and Australia where it is worked on upland game as well as waterfowl. The Curly’s popularity was eclipsed by the Labrador and Golden Retrievers but it still maintains a faithful following around the world.",
+      "Temperament": "A charming and gentle family companion, the Curly is self-confident, steadfast and intelligent. Independent and poised, the dog is alert but calm and affectionate.",
+      "Activity Level": "A determined and durable hunter, the courageous Curly is both eager and persistent. The breed is best suited to suburban or country living and needs plenty of outdoor exercise. And if that includes swimming, your Curly will love you for it.",
+      "Coat": "The body coat is a thick mass of close-lying small, tight and crisp curls.",
+      "Colour": "Black, Liver",
+      "Grooming": "An occasional bath and towelling down is all the grooming required."
+    },
+    "akc_text": {
+      "Summary": "The Curly-Coated Retriever, among the oldest of the retriever breeds, is a famously versatile gundog and peerless swimmer. Poised, proud, and wickedly smart, the Curly is a thinking person’s retriever who will never quit before you do.",
+      "General Appearance": "This smartly upstanding, multi-purpose hunting retriever is recognized by most canine historians as one of the oldest of the retrieving breeds. Developed in England, the Curly was long a favorite of English gamekeepers. Prized for innate field ability, courage and indomitable perseverance, a correctly built and tempered Curly will work as long as there is work to be done, retrieving both fur and feather in the heaviest of cover and the iciest of waters. To work all day a Curly must be balanced and sound, strong and robust, and quick and agile.",
+      "Coat": "The coat is a distinguishing characteristic and quite different from that of any other breed. The body coat is a thick mass of small, tight, crisp curls, lying close to the skin, resilient, water resistant, and of sufficient density to provide protection against weather, water and punishing cover. Curls also extend up the entire neck to the occiput, down the thigh and back leg to at least the hock, and over the entire tail. Elsewhere, the coat is short, smooth and straight, including on the forehead, face, front of forelegs, and feet. A patch of uncurled hair behind the withers or bald patches anywhere on the body, including bald strips down the back of the legs or a triangular bald patch on the throat, should be severely penalized. A looser, more open curl is acceptable on the ears."
+    }
+  },
+  "_review_notes": "Drafted from the FCI standard. Height [64, 69] built from FCI single 'ideal' heights per sex (males 69, females 64); reviewer may prefer to drop it. FCI has no history section and no weight; no RKC source; only 1 fun fact supported.",
+  "_provisional": true
+}

@@ -1,0 +1,79 @@
+{
+  "id": "apple_pear_crunch_cup",
+  "status": "draft",
+  "title": "Apple, pear & carrot crunch cup",
+  "summary": "Crisp diced apple, pear and carrot mixed into a crunchy fresh snack cup.",
+  "kind": "treat",
+  "ingredients": [
+    {
+      "ingredient": "apple",
+      "grams": 100,
+      "note": "core and seeds removed"
+    },
+    {
+      "ingredient": "pear",
+      "grams": 100,
+      "note": "core and seeds removed"
+    },
+    {
+      "ingredient": "carrot",
+      "grams": 50,
+      "note": "peeled"
+    }
+  ],
+  "steps": [
+    "Core the apple and pear and remove every seed.",
+    "Cut the apple, pear and carrot into small bite-size pieces.",
+    "Mix and serve a few pieces at a time."
+  ],
+  "active_minutes": 10,
+  "passive_minutes": 0,
+  "yield": {
+    "count": 15,
+    "unit": "bite"
+  },
+  "life_stages": [
+    "adult",
+    "senior"
+  ],
+  "tags": [
+    "no_cook",
+    "crunchy"
+  ],
+  "storage": "Best served fresh; cover and keep in the fridge and use within a day.",
+  "sources": {
+    "akc_apple": {
+      "title": "AKC: Can Dogs Eat Apples? How to Safely Feed Apples to Dogs",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-apples/"
+    },
+    "akc_carrot": {
+      "title": "AKC: Can Dogs Eat Carrots? Are Carrots Good for Dogs? Can Dogs Have Carrots?",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-carrots/"
+    },
+    "akc_pear": {
+      "title": "AKC: Can Dogs Eat Pears?",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-pears/"
+    }
+  },
+  "safety_notes": [
+    {
+      "text": "Remove the apple core and seeds first.",
+      "src": [
+        "akc_apple"
+      ]
+    },
+    {
+      "text": "Cut pear into bite-size pieces and remove the seeds; use fresh pear only.",
+      "src": [
+        "akc_pear"
+      ]
+    },
+    {
+      "text": "Carrots are a low-calorie, crunchy snack.",
+      "src": [
+        "akc_carrot"
+      ]
+    }
+  ],
+  "image_prompt": "A small cup of crisp diced apple, pale pear and orange carrot pieces on a wooden board."
+}

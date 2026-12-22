@@ -1,0 +1,70 @@
+{
+  "id": "eggplant_turkey_topper",
+  "status": "draft",
+  "title": "Eggplant & turkey topper",
+  "summary": "Shredded turkey with soft peeled eggplant and white rice, as a gentle spoonful for the food bowl.",
+  "kind": "topper",
+  "ingredients": [
+    {
+      "ingredient": "turkey_breast",
+      "grams": 200,
+      "note": "cooked, skinless, boneless, shredded"
+    },
+    {
+      "ingredient": "eggplant",
+      "grams": 100,
+      "note": "peeled, diced, cooked plain"
+    },
+    {
+      "ingredient": "white_rice",
+      "grams": 100,
+      "note": "cooked plain"
+    }
+  ],
+  "steps": [
+    "Peel the eggplant, dice it small and simmer in plain water until very soft, about 10 minutes; drain.",
+    "Shred the cooked turkey finely.",
+    "Mix the turkey, eggplant and rice and cool before serving."
+  ],
+  "active_minutes": 15,
+  "passive_minutes": 10,
+  "yield": {
+    "count": 25,
+    "unit": "tablespoon"
+  },
+  "life_stages": [
+    "adult",
+    "senior"
+  ],
+  "tags": [
+    "stovetop",
+    "high_protein",
+    "make_ahead"
+  ],
+  "storage": "Keep in a sealed container in the fridge for up to 3 days, or freeze in portions for up to a month.",
+  "sources": {
+    "akc_eggplant": {
+      "title": "AKC: Can Dogs Eat Eggplants?",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-eggplants/"
+    },
+    "akc_turkey": {
+      "title": "AKC: Can Dogs Eat Turkey? Benefits, Risks, and Safety Tips",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-turkey/"
+    }
+  },
+  "safety_notes": [
+    {
+      "text": "Serve eggplant cooked and peeled, and start with a small amount; too much can upset the stomach.",
+      "src": [
+        "akc_eggplant"
+      ]
+    },
+    {
+      "text": "Use turkey meat only, with the skin, fat and bones removed.",
+      "src": [
+        "akc_turkey"
+      ]
+    }
+  ],
+  "image_prompt": "A small bowl of shredded turkey, soft pale eggplant cubes and white rice."
+}

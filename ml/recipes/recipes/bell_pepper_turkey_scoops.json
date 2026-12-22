@@ -1,0 +1,64 @@
+{
+  "id": "bell_pepper_turkey_scoops",
+  "status": "draft",
+  "title": "Bell pepper scoops with turkey",
+  "summary": "Small curved pieces of sweet pepper used as scoops for shredded plain turkey.",
+  "kind": "treat",
+  "ingredients": [
+    {
+      "ingredient": "bell_pepper",
+      "grams": 100,
+      "note": "red or yellow, seeds and stem removed"
+    },
+    {
+      "ingredient": "turkey_breast",
+      "grams": 60,
+      "note": "cooked, skin and fat removed"
+    }
+  ],
+  "steps": [
+    "Cut the pepper into small squares that keep a little curve.",
+    "Shred leftover plain turkey finely.",
+    "Pile a pinch of turkey into each pepper scoop and serve a few."
+  ],
+  "active_minutes": 10,
+  "passive_minutes": 0,
+  "yield": {
+    "count": 12,
+    "unit": "piece"
+  },
+  "life_stages": [
+    "adult",
+    "senior"
+  ],
+  "tags": [
+    "no_cook",
+    "high_protein"
+  ],
+  "storage": "Keep covered in the fridge and use within 3 days.",
+  "sources": {
+    "akc_bell_pepper": {
+      "title": "AKC: Can Dogs Eat Bell Peppers? Benefits, Risks, and Serving Tips",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-bell-peppers/"
+    },
+    "akc_turkey": {
+      "title": "AKC: Can Dogs Eat Turkey? Benefits, Risks, and Safety Tips",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-turkey/"
+    }
+  },
+  "safety_notes": [
+    {
+      "text": "Remove the bell pepper seeds and stem; too much can upset the stomach. Never use spicy peppers.",
+      "src": [
+        "akc_bell_pepper"
+      ]
+    },
+    {
+      "text": "Use plain cooked turkey with the skin, fat and bones removed.",
+      "src": [
+        "akc_turkey"
+      ]
+    }
+  ],
+  "image_prompt": "Small red and yellow pepper squares each holding a little pile of shredded turkey."
+}

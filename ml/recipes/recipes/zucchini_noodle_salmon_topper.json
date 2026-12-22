@@ -1,0 +1,79 @@
+{
+  "id": "zucchini_noodle_salmon_topper",
+  "status": "draft",
+  "title": "Zucchini noodles with salmon & peas",
+  "summary": "Raw zucchini cut into short noodles, tossed with flaked salmon and thawed peas.",
+  "kind": "topper",
+  "ingredients": [
+    {
+      "ingredient": "zucchini",
+      "grams": 120,
+      "note": "washed"
+    },
+    {
+      "ingredient": "salmon",
+      "grams": 50,
+      "note": "cooked, boneless"
+    },
+    {
+      "ingredient": "peas",
+      "grams": 30,
+      "note": "frozen, thawed"
+    }
+  ],
+  "steps": [
+    "Spiralize or peel the zucchini into thin strands and cut them short.",
+    "Flake leftover cooked salmon, checking for bones; thaw the peas under cool water.",
+    "Toss together and add a small portion to your dog's food."
+  ],
+  "active_minutes": 12,
+  "passive_minutes": 0,
+  "yield": {
+    "count": 6,
+    "unit": "portion"
+  },
+  "life_stages": [
+    "adult",
+    "senior"
+  ],
+  "tags": [
+    "no_cook",
+    "summer"
+  ],
+  "storage": "Keep covered in the fridge and use within 3 days.",
+  "sources": {
+    "akc_zucchini": {
+      "title": "AKC: Can Dogs Eat Zucchini?",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-zucchini/"
+    },
+    "akc_salmon": {
+      "title": "AKC: Can Dogs Eat Salmon?",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-salmon/"
+    },
+    "akc_peas": {
+      "title": "AKC: Can Dogs Eat Peas?",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-peas/"
+    }
+  },
+  "safety_notes": [
+    {
+      "text": "Zucchini can be served raw, plain and chopped small.",
+      "src": [
+        "akc_zucchini"
+      ]
+    },
+    {
+      "text": "Salmon must be fully cooked and boneless; never feed it raw.",
+      "src": [
+        "akc_salmon"
+      ]
+    },
+    {
+      "text": "Use fresh or frozen peas, not canned ones, which are too salty.",
+      "src": [
+        "akc_peas"
+      ]
+    }
+  ],
+  "image_prompt": "Short pale green zucchini noodles tossed with pink salmon flakes and bright green peas."
+}

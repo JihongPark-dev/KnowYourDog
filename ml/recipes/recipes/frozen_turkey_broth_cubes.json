@@ -1,0 +1,72 @@
+{
+  "id": "frozen_turkey_broth_cubes",
+  "status": "draft",
+  "title": "Frozen turkey broth cubes",
+  "summary": "A plain homemade turkey and zucchini broth with no salt or onion, frozen into savoury cubes.",
+  "kind": "treat",
+  "ingredients": [
+    {
+      "ingredient": "turkey_breast",
+      "grams": 100,
+      "note": "boneless, skinless, no seasoning"
+    },
+    {
+      "ingredient": "zucchini",
+      "grams": 60,
+      "note": "washed"
+    },
+    {
+      "ingredient": "water",
+      "grams": 750
+    }
+  ],
+  "steps": [
+    "Simmer the turkey in the water for about 25 minutes, until cooked through with no pink inside.",
+    "Add the zucchini for the last 5 minutes, then lift everything out and let it cool.",
+    "Shred the turkey very finely and chop the zucchini into tiny pieces.",
+    "Divide between ice-cube trays, pour the cooled broth over and freeze for at least 4 hours."
+  ],
+  "active_minutes": 15,
+  "passive_minutes": 265,
+  "yield": {
+    "count": 20,
+    "unit": "cube"
+  },
+  "life_stages": [
+    "puppy",
+    "adult",
+    "senior"
+  ],
+  "tags": [
+    "frozen",
+    "stovetop",
+    "low_calorie",
+    "make_ahead"
+  ],
+  "storage": "Keep frozen in a sealed container; use within a month.",
+  "sources": {
+    "akc_turkey": {
+      "title": "AKC: Can Dogs Eat Turkey? Benefits, Risks, and Safety Tips",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-turkey/"
+    },
+    "akc_zucchini": {
+      "title": "AKC: Can Dogs Eat Zucchini?",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-zucchini/"
+    }
+  },
+  "safety_notes": [
+    {
+      "text": "Use turkey meat only, with the skin, fat and bones removed.",
+      "src": [
+        "akc_turkey"
+      ]
+    },
+    {
+      "text": "Keep the zucchini plain and chopped small.",
+      "src": [
+        "akc_zucchini"
+      ]
+    }
+  ],
+  "image_prompt": "Light golden frozen broth cubes with fine shreds of turkey and flecks of green zucchini, piled in a small bowl."
+}

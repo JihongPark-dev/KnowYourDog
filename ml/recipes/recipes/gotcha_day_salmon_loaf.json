@@ -1,0 +1,85 @@
+{
+  "id": "gotcha_day_salmon_loaf",
+  "status": "draft",
+  "title": "Gotcha day salmon loaf",
+  "summary": "A small baked loaf of salmon, sweet potato and oats to slice and share on a special day.",
+  "kind": "special_meal",
+  "ingredients": [
+    {
+      "ingredient": "salmon",
+      "grams": 200,
+      "note": "boneless, skinless fillet"
+    },
+    {
+      "ingredient": "sweet_potato",
+      "grams": 150,
+      "note": "peeled, mashed"
+    },
+    {
+      "ingredient": "egg_for_baking",
+      "grams": 50,
+      "note": "1 egg"
+    },
+    {
+      "ingredient": "oats_dry",
+      "grams": 40
+    }
+  ],
+  "steps": [
+    "Heat the oven to 180 °C (350 °F) and line a small loaf pan.",
+    "Flake the cooked salmon, checking carefully for bones.",
+    "Mix the salmon with the mashed sweet potato, egg and oats, and press into the pan.",
+    "Bake about 25 minutes, until firm in the middle; cool, then slice."
+  ],
+  "active_minutes": 15,
+  "passive_minutes": 25,
+  "yield": {
+    "count": 8,
+    "unit": "portion"
+  },
+  "life_stages": [
+    "adult",
+    "senior"
+  ],
+  "tags": [
+    "baked",
+    "birthday",
+    "high_protein"
+  ],
+  "storage": "Refrigerate in a sealed container and use within 3 days, or freeze slices for up to a month.",
+  "sources": {
+    "akc_salmon": {
+      "title": "AKC: Can Dogs Eat Salmon?",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-salmon/"
+    },
+    "akc_sweet_potato": {
+      "title": "AKC: Can Dogs Eat Sweet Potatoes?",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-sweet-potatoes/"
+    },
+    "akc_egg": {
+      "title": "AKC: Can Dogs Eat Eggs? Benefits, Risks, and How to Feed Them",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-eggs/"
+    }
+  },
+  "safety_notes": [
+    {
+      "text": "Salmon must be fully cooked and boneless; never feed it raw.",
+      "src": [
+        "akc_salmon"
+      ]
+    },
+    {
+      "text": "Sweet potato should be cooked, peeled and plain, never raw, and kept to small amounts.",
+      "src": [
+        "akc_sweet_potato"
+      ]
+    },
+    {
+      "text": "Serve eggs cooked and plain, with no seasoning.",
+      "src": [
+        "akc_egg"
+      ]
+    }
+  ],
+  "image_prompt": "A small golden-pink salmon and sweet potato loaf with two slices cut, on a wooden board, celebratory light."
+}

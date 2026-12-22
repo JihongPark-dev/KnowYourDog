@@ -1,0 +1,86 @@
+{
+  "id": "valentine_salmon_beet_rice_hearts",
+  "status": "draft",
+  "title": "Valentine salmon & pink rice hearts",
+  "summary": "Heart-shaped mounds of beet-tinted pink rice with salmon, a Valentine's plate served now and then in place of part of a meal.",
+  "kind": "special_meal",
+  "ingredients": [
+    {
+      "ingredient": "white_rice",
+      "grams": 200,
+      "note": "cooked"
+    },
+    {
+      "ingredient": "beets",
+      "grams": 20,
+      "note": "peeled, cooked, grated fine"
+    },
+    {
+      "ingredient": "salmon",
+      "grams": 120,
+      "note": "cooked, boneless, flaked"
+    },
+    {
+      "ingredient": "cucumber",
+      "grams": 40,
+      "note": "sliced thin"
+    }
+  ],
+  "steps": [
+    "Cook the salmon through, flake it and remove every bone.",
+    "Mix the warm rice with the grated cooked beet until it turns pink, then fold in the salmon.",
+    "Press into a heart-shaped cookie cutter on each plate and add cucumber slices on the side; cool before serving.",
+    "Serve it now and then in place of part of a regular meal; it is not a complete diet."
+  ],
+  "active_minutes": 15,
+  "passive_minutes": 20,
+  "yield": {
+    "count": 4,
+    "unit": "portion"
+  },
+  "life_stages": [
+    "adult",
+    "senior"
+  ],
+  "tags": [
+    "stovetop",
+    "high_protein",
+    "birthday"
+  ],
+  "storage": "Refrigerate in a sealed container and use within 3 days.",
+  "sources": {
+    "akc_salmon": {
+      "title": "AKC: Can Dogs Eat Salmon?",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-salmon/"
+    },
+    "akc_beets": {
+      "title": "AKC: Can Dogs Eat Beets?",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-beets/"
+    },
+    "akc_rice": {
+      "title": "AKC: Can Dogs Eat Rice?",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-rice/"
+    }
+  },
+  "safety_notes": [
+    {
+      "text": "Cook the salmon all the way through and pick out every bone; never serve it raw.",
+      "src": [
+        "akc_salmon"
+      ]
+    },
+    {
+      "text": "Peel the beet and serve it plain in small pieces; a reddish tint to urine for a day is harmless.",
+      "src": [
+        "akc_beets"
+      ]
+    },
+    {
+      "text": "Plain cooked white rice is a mild food that is easy on upset stomachs.",
+      "src": [
+        "akc_rice"
+      ]
+    }
+  ],
+  "image_prompt": "Pink heart-shaped mounds of rice with flakes of salmon, beside thin cucumber slices on a white plate."
+}

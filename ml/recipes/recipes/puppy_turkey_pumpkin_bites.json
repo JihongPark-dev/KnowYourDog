@@ -1,0 +1,71 @@
+{
+  "id": "puppy_turkey_pumpkin_bites",
+  "status": "draft",
+  "title": "Puppy turkey & pumpkin bites",
+  "summary": "Finely chopped plain turkey mixed with pumpkin and frozen in tiny drops.",
+  "kind": "treat",
+  "ingredients": [
+    {
+      "ingredient": "turkey_breast",
+      "grams": 100,
+      "note": "boneless, skinless, no seasoning"
+    },
+    {
+      "ingredient": "pumpkin_puree",
+      "grams": 150,
+      "note": "plain, not pie filling"
+    },
+    {
+      "ingredient": "water",
+      "grams": 500
+    }
+  ],
+  "steps": [
+    "Simmer the turkey in the water for about 20 minutes, until cooked through; cool and discard any skin or fat.",
+    "Chop the turkey very finely and mix it into the pumpkin.",
+    "Spoon into a mini silicone mold or drop small dots onto a lined tray.",
+    "Freeze for about 3 hours, until firm."
+  ],
+  "active_minutes": 15,
+  "passive_minutes": 200,
+  "yield": {
+    "count": 30,
+    "unit": "bite"
+  },
+  "life_stages": [
+    "puppy",
+    "adult",
+    "senior"
+  ],
+  "tags": [
+    "frozen",
+    "make_ahead",
+    "summer"
+  ],
+  "storage": "Keep frozen in a sealed container and use within a month; serve straight from the freezer or slightly thawed.",
+  "sources": {
+    "akc_turkey": {
+      "title": "AKC: Can Dogs Eat Turkey? Benefits, Risks, and Safety Tips",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-turkey/"
+    },
+    "akc_pumpkin": {
+      "title": "AKC: Can Pumpkin Help Dogs With Diarrhea? Benefits, Dosage, & Tips",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-pumpkin-help-with-dog-diarrhea/"
+    }
+  },
+  "safety_notes": [
+    {
+      "text": "Take off all skin, fat and bones before using the turkey.",
+      "src": [
+        "akc_turkey"
+      ]
+    },
+    {
+      "text": "Use plain pumpkin only, never pumpkin pie filling.",
+      "src": [
+        "akc_pumpkin"
+      ]
+    }
+  ],
+  "image_prompt": "Tiny orange frozen drops flecked with turkey on a parchment-lined tray, cool light."
+}

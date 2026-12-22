@@ -1,0 +1,88 @@
+{
+  "id": "holiday_beet_sweet_potato_swirl_cookies",
+  "status": "draft",
+  "title": "Holiday beet & sweet potato swirl cookies",
+  "summary": "Festive swirled cookies made with two doughs, one tinted red with beet and one orange with sweet potato.",
+  "kind": "treat",
+  "ingredients": [
+    {
+      "ingredient": "sweet_potato",
+      "grams": 150,
+      "note": "cooked, peeled, mashed"
+    },
+    {
+      "ingredient": "beets",
+      "grams": 60,
+      "note": "cooked, peeled, puréed"
+    },
+    {
+      "ingredient": "oats_dry",
+      "grams": 200,
+      "note": "blended into oat flour"
+    },
+    {
+      "ingredient": "egg_for_baking",
+      "grams": 50,
+      "note": "1 egg"
+    }
+  ],
+  "steps": [
+    "Heat the oven to 180 °C (350 °F) and line a baking tray with baking paper.",
+    "Mix the oat flour and egg, then split the dough in two.",
+    "Knead the sweet potato into one half and the beet purée into the other.",
+    "Roll each into a rope, twist the two together and slice into thin rounds.",
+    "Bake 20–25 minutes until firm, then cool completely."
+  ],
+  "active_minutes": 20,
+  "passive_minutes": 25,
+  "yield": {
+    "count": 45,
+    "unit": "cookie"
+  },
+  "life_stages": [
+    "adult",
+    "senior"
+  ],
+  "tags": [
+    "baked",
+    "crunchy",
+    "winter",
+    "make_ahead"
+  ],
+  "storage": "Keep in an airtight container in the fridge for up to a week, or freeze for up to a month.",
+  "sources": {
+    "akc_beets": {
+      "title": "AKC: Can Dogs Eat Beets?",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-beets/"
+    },
+    "akc_eggs": {
+      "title": "AKC: Can Dogs Eat Eggs? Benefits, Risks, and How to Feed Them",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-eggs/"
+    },
+    "akc_sweet_potato": {
+      "title": "AKC: Can Dogs Eat Sweet Potatoes?",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-sweet-potatoes/"
+    }
+  },
+  "safety_notes": [
+    {
+      "text": "Scrub and peel the beets; slightly red urine for a day afterwards is harmless.",
+      "src": [
+        "akc_beets"
+      ]
+    },
+    {
+      "text": "Sweet potato goes in cooked, peeled and plain, never raw.",
+      "src": [
+        "akc_sweet_potato"
+      ]
+    },
+    {
+      "text": "Bake until the egg is cooked all the way through; add no seasoning.",
+      "src": [
+        "akc_eggs"
+      ]
+    }
+  ],
+  "image_prompt": "Round cookies with a red and orange spiral swirl, arranged on a plate with a few pine sprigs."
+}

@@ -1,0 +1,55 @@
+{
+  "id": "dried_pear_chips",
+  "status": "draft",
+  "title": "Oven-dried pear chips",
+  "summary": "Thin pear slices dried slowly in a low oven into small crisp chips, with nothing added.",
+  "kind": "treat",
+  "ingredients": [
+    {
+      "ingredient": "pear",
+      "grams": 400,
+      "note": "fresh, core and seeds removed, thinly sliced"
+    }
+  ],
+  "steps": [
+    "Heat the oven to 100 °C (210 °F) and line a tray with parchment.",
+    "Core the pears, remove every seed and slice about 3 mm thick.",
+    "Lay the slices flat and dry 2–3 hours, turning once, until crisp at the edges.",
+    "Cool completely and break larger chips into small pieces."
+  ],
+  "active_minutes": 15,
+  "passive_minutes": 180,
+  "yield": {
+    "count": 30,
+    "unit": "piece"
+  },
+  "life_stages": [
+    "adult"
+  ],
+  "tags": [
+    "crunchy",
+    "make_ahead"
+  ],
+  "storage": "Once fully cooled, keep in an airtight container in the fridge for up to a week, or freeze for up to a month.",
+  "sources": {
+    "akc_pear": {
+      "title": "AKC: Can Dogs Eat Pears?",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-pears/"
+    }
+  },
+  "safety_notes": [
+    {
+      "text": "Remove the core and seeds and use fresh pears; canned pears are too sugary.",
+      "src": [
+        "akc_pear"
+      ]
+    },
+    {
+      "text": "Break the chips into bite-size pieces.",
+      "src": [
+        "akc_pear"
+      ]
+    }
+  ],
+  "image_prompt": "Thin pale-gold dried pear chips with a star-shaped core outline, scattered on parchment paper."
+}

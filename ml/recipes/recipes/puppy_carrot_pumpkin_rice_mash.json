@@ -1,0 +1,85 @@
+{
+  "id": "puppy_carrot_pumpkin_rice_mash",
+  "status": "draft",
+  "title": "Puppy carrot, pumpkin & rice mash",
+  "summary": "A meat-free mash of soft carrot, pumpkin and white rice for a gentle, colorful topper.",
+  "kind": "topper",
+  "ingredients": [
+    {
+      "ingredient": "carrot",
+      "grams": 100,
+      "note": "peeled, sliced thin"
+    },
+    {
+      "ingredient": "pumpkin_puree",
+      "grams": 100,
+      "note": "plain, not pie filling"
+    },
+    {
+      "ingredient": "white_rice",
+      "grams": 120,
+      "note": "cooked in plain water"
+    },
+    {
+      "ingredient": "water",
+      "grams": 400
+    }
+  ],
+  "steps": [
+    "Boil the carrot slices in the water for about 15 minutes, until very soft; drain.",
+    "Mash the carrot with the pumpkin.",
+    "Stir in the rice and let it cool before serving a spoonful."
+  ],
+  "active_minutes": 10,
+  "passive_minutes": 20,
+  "yield": {
+    "count": 16,
+    "unit": "tablespoon"
+  },
+  "life_stages": [
+    "puppy",
+    "adult",
+    "senior"
+  ],
+  "tags": [
+    "stovetop",
+    "soft",
+    "low_calorie"
+  ],
+  "storage": "Refrigerate in a sealed container and use within 3 days, or freeze portions for up to a month.",
+  "sources": {
+    "akc_carrots": {
+      "title": "AKC: Can Dogs Eat Carrots? Are Carrots Good for Dogs? Can Dogs Have Carrots?",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-carrots/"
+    },
+    "akc_pumpkin": {
+      "title": "AKC: Can Pumpkin Help Dogs With Diarrhea? Benefits, Dosage, & Tips",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-pumpkin-help-with-dog-diarrhea/"
+    },
+    "akc_rice": {
+      "title": "AKC: Can Dogs Eat Rice?",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-rice/"
+    }
+  },
+  "safety_notes": [
+    {
+      "text": "Carrots are a low-calorie vegetable; cut or grate them small.",
+      "src": [
+        "akc_carrots"
+      ]
+    },
+    {
+      "text": "Use plain pumpkin only, never pumpkin pie filling.",
+      "src": [
+        "akc_pumpkin"
+      ]
+    },
+    {
+      "text": "Plain cooked white rice is easy on the stomach.",
+      "src": [
+        "akc_rice"
+      ]
+    }
+  ],
+  "image_prompt": "A bowl of soft orange mash with white rice grains, a carrot slice on the side."
+}

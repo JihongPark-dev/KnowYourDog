@@ -1,0 +1,67 @@
+{
+  "id": "frozen_pumpkin_banana_bites",
+  "status": "draft",
+  "title": "Frozen pumpkin & banana bites",
+  "summary": "Cool, two-ingredient bites for warm days: plain pumpkin and ripe banana blended and frozen in small moulds.",
+  "kind": "treat",
+  "ingredients": [
+    {
+      "ingredient": "pumpkin_puree",
+      "grams": 200,
+      "note": "plain, not pie filling"
+    },
+    {
+      "ingredient": "banana",
+      "grams": 100
+    }
+  ],
+  "steps": [
+    "Mash the banana until smooth.",
+    "Stir in the pumpkin until evenly mixed.",
+    "Spoon into a small silicone mould or ice-cube tray.",
+    "Freeze until solid, at least 3 hours."
+  ],
+  "active_minutes": 10,
+  "passive_minutes": 180,
+  "yield": {
+    "count": 20,
+    "unit": "bite"
+  },
+  "life_stages": [
+    "adult",
+    "senior"
+  ],
+  "tags": [
+    "frozen",
+    "no_cook",
+    "summer",
+    "make_ahead",
+    "low_calorie"
+  ],
+  "storage": "Keep frozen in a sealed container; use within a month.",
+  "sources": {
+    "akc_pumpkin": {
+      "title": "AKC: Can Pumpkin Help Dogs With Diarrhea? Benefits, Dosage, & Tips",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-pumpkin-help-with-dog-diarrhea/"
+    },
+    "akc_banana": {
+      "title": "AKC: Can Dogs Eat Bananas? Benefits, Risks, and Safe Serving Tips",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-bananas/"
+    }
+  },
+  "safety_notes": [
+    {
+      "text": "Use plain pumpkin only, never pumpkin pie filling.",
+      "src": [
+        "akc_pumpkin"
+      ]
+    },
+    {
+      "text": "Bananas are high in sugar, so keep these an occasional treat.",
+      "src": [
+        "akc_banana"
+      ]
+    }
+  ],
+  "image_prompt": "Small round orange frozen treats on a light ceramic plate, a few banana slices beside them, soft natural light, simple clean background."
+}

@@ -1,0 +1,172 @@
+{
+  "id": "bolognese",
+  "status": "verified",
+  "reviewed_by": "JihongPark-dev (provisional: owner sign-off, not checked line by line)",
+  "reviewed_on": "2026-12-20",
+  "sources": {
+    "fci": {
+      "title": "FCI breed standard No. 196: Bolognese",
+      "url": "https://www.fci.be/Nomenclature/Standards/196g09-en.pdf"
+    },
+    "rkc": {
+      "title": "The Royal Kennel Club: Bolognese breed information",
+      "url": "https://www.royalkennelclub.com/search/breeds-a-to-z/breeds/toy/bolognese/"
+    },
+    "akc": {
+      "title": "American Kennel Club: Bolognese breed information",
+      "url": "https://www.akc.org/dog-breeds/bolognese/"
+    }
+  },
+  "facts": {
+    "origin": {
+      "value": "Italy",
+      "src": [
+        "fci"
+      ]
+    },
+    "bred_for": {
+      "value": "Companion dog",
+      "src": [
+        "fci"
+      ]
+    },
+    "height_cm": {
+      "value": [25, 30],
+      "src": [
+        "fci"
+      ]
+    },
+    "weight_kg": {
+      "value": [2.5, 4],
+      "src": [
+        "fci"
+      ]
+    },
+    "coat": {
+      "value": "Long, fluffy pure-white coat that stands off the body in loose flocks",
+      "src": [
+        "fci"
+      ]
+    },
+    "temperament": {
+      "value": "Very serene and calm, generally not very active; very faithful to its family",
+      "src": [
+        "fci"
+      ]
+    },
+    "energy": {
+      "value": "low",
+      "src": [
+        "fci",
+        "rkc"
+      ]
+    },
+    "shedding": {
+      "value": "low",
+      "src": [
+        "rkc"
+      ]
+    },
+    "grooming": {
+      "value": "high",
+      "src": [
+        "rkc"
+      ]
+    },
+    "lifespan_years": {
+      "value": [12, 14],
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "barking": {
+      "value": "low",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "trainability": {
+      "value": "high",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    }
+  },
+  "health": [
+    {
+      "condition": "Inherited eye conditions",
+      "note": "Eye screening of breeding dogs (BVA/KC/ISDS Eye Scheme) is recommended for this breed. Ask the breeder for results and your vet about eye checks.",
+      "src": [
+        "rkc"
+      ]
+    }
+  ],
+  "fun_facts": [
+    {
+      "text": "Bolognese were prized royal gifts: Cosimo de' Medici gave eight to Belgian noblemen, and Philip II of Spain called them the most royal gift for an emperor.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "The breed is named after Bologna, the northern Italian city where it first became popular.",
+      "src": [
+        "rkc"
+      ]
+    },
+    {
+      "text": "Its pure white coat forms long, fluffy flocks that stand away from the body rather than lying flat; a faint ivory tint is allowed.",
+      "src": [
+        "akc"
+      ]
+    },
+    {
+      "text": "It is built square: its body is as long as it is tall at the withers.",
+      "src": [
+        "akc"
+      ]
+    }
+  ],
+  "_review_notes": "Drafted from the FCI standard and Royal Kennel Club page. Lifespan omitted: RKC only states 'over 12 years' (not a range); add from a vet source (e.g. VetCompass) if available.",
+  "_extracted": {
+    "fci": {
+      "brief historical summary": "The origin of the Bolognese is confused with that of the Maltese, because their distant ancestors are the same little dogs mentioned in Latin by Aristotle (384–322 B.C.) under the denomination of canes melitenses. Bolognese, already known in the Roman era appears most especially among the very appreciated gifts, which were made during a whole era by the people of power of that world. Cosimo de Medici (1389–1464) brought no less than eight to Brussels as gifts to as many Belgian noblemen. Philipe II, king of Spain 1556–1598, after having received two as a gift from the Duke d’Este, thanked him in writing saying, ” These little dogs are the most royal gifts one can give to an emperor”. Bolognese are represented in paintings by Titian, Pierre Breughel called le Vieux and Goya.",
+      "temperament": "Very serene, generally not very active. Eventful but calm very faithful to his master and his entourage.",
+      "general appearance": "Small size, stocky and compact, covered with a pure white coat, long and fluffy.",
+      "size and weight": "Height at the withers: Males: 27 – 30 cm. Females: 25 – 28 cm. Weight: 2.5 – 4 kg."
+    },
+    "rkc": {
+      "Size": "Small",
+      "Exercise": "Up to 30 minutes per day",
+      "Grooming": "Every day",
+      "Coat length": "Long",
+      "Sheds": "No",
+      "Lifespan": "Over 12 years",
+      "Town or country": "Either"
+    },
+    "rkc_text": [
+      "Another of the Bichon family, the small white breeds which were made popular in fashionable society in Mediterranean countries. The Bolognese takes his name from the north Italian city, Bologna, where he first gained popularity. His coat of white flocks is set off by dark pigmentation and he should be shown in a natural untrimmed state. The Bolognese is sturdy and square and with great beauty and character in head and expression.",
+      "The Toy breeds are small companion or lap dogs. Many of the Toy breeds were bred for this capacity although some have been placed into this category simply due to their size. They should have friendly personalities and love attention. They do not need a large amount of exercise and some can be finicky eaters.",
+      "Category 0: Breeds with no NBS colour registration options. Read more about Colour Watch.",
+      "Non-breed-standard colour means that the colour is not accepted within the breed standard and whilst some dogs within the breed may be this colour it is advised to only select a dog that fits within the breed standards for all points.",
+      "Colour is only one consideration when picking a breed or individual dog, health and temperament should always be a priority over colour.",
+      "You can also view the inbreeding coefficient calculation for a puppy's parents, or for a dog you're thinking of breeding from.",
+      "You can read more about the breeding for health framework here, and watch this space as we update and progress this framework to apply to your breed",
+      "Currently no points of concern specific to this breed have been identified for special attention by judges, other than those covered routinely by The Kennel Club breed standard.",
+      "There are not currently any additional breed specific restrictions in place for this breed.",
+      "Looking for a Bolognese? Explore our list of puppies and rescue dogs for sale near you.",
+      "Use our Find a Club service to locate a breed club who can offer support and advice for the breed you're interested in.",
+      "The Royal Kennel Club's Find a Puppy service connects you with breeders who have puppies available. Search our register, and let's help you find your new best friend.",
+      "At Royal Kennel Club Pet Insurance, we want you to focus on getting the best possible treatment for your dog without worrying about the cost."
+    ],
+    "akc_text": {
+      "Summary": "A small companion breed originating in Italy, the Bolognese is a calm, faithful dog with a long, fluffy pure-white coat. They are very playful, easy-going and love people.",
+      "General Appearance": "Small size, stocky and compact, covered with a pure white coat, long and fluffy. Important proportions: Square built, the length of the body being equal to the height at the withers. Length of head reaching 1/3 of the height at the withers. Depth of chest almost half of the height at the withers.",
+      "Coat": "Hair: Long all over the body, from head to tail, from the top line to the feet. It is shorter on the muzzle. Forms long flocks that have the same texture all over the body, rather off-standing coat thus not falling flat and tight, never shows fringes. Colour: Pure white, very slight shades of ivory are not disqualifying."
+    }
+  },
+  "_provisional": true
+}

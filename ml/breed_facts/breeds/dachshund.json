@@ -1,0 +1,220 @@
+{
+  "id": "dachshund",
+  "status": "verified",
+  "reviewed_by": "JihongPark-dev (provisional: owner sign-off, not checked line by line)",
+  "reviewed_on": "2026-12-20",
+  "sources": {
+    "fci": {
+      "title": "FCI breed standard No. 148: Dachshund",
+      "url": "https://www.fci.be/Nomenclature/Standards/148g04-en.pdf"
+    },
+    "rkc": {
+      "title": "The Royal Kennel Club: Dachshund breed information",
+      "url": "https://www.royalkennelclub.com/search/breeds-a-to-z/breeds/hound/dachshund-smooth-haired/"
+    },
+    "ckc": {
+      "title": "Canadian Kennel Club: Dachshund breed information",
+      "url": "https://www.ckc.ca/en/breed/standard-smooth-dachshund/"
+    },
+    "akc": {
+      "title": "American Kennel Club: Dachshund breed information",
+      "url": "https://www.akc.org/dog-breeds/dachshund/"
+    }
+  },
+  "facts": {
+    "origin": {
+      "value": "Germany",
+      "src": [
+        "fci"
+      ]
+    },
+    "bred_for": {
+      "value": "Hunting dog, working both above and below ground",
+      "src": [
+        "fci"
+      ]
+    },
+    "temperament": {
+      "value": "Friendly, even-tempered, persistent hunter with an excellent nose",
+      "src": [
+        "fci"
+      ]
+    },
+    "coat": {
+      "value": "Three varieties: smooth (short, shiny, harsh), wire-haired (wiry with beard and bushy brows) or long-haired (silky, feathered)",
+      "src": [
+        "fci"
+      ]
+    },
+    "energy": {
+      "value": "moderate",
+      "src": [
+        "rkc"
+      ],
+      "auto": true
+    },
+    "grooming": {
+      "value": "low",
+      "src": [
+        "rkc"
+      ],
+      "auto": true
+    },
+    "lifespan_years": {
+      "value": [12, 16],
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "barking": {
+      "value": "high",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "shedding": {
+      "value": "low",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "trainability": {
+      "value": "high",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    }
+  },
+  "health": [
+    {
+      "condition": "Recommended health screening",
+      "note": "Breeding dogs of this breed are recommended to have: Eye testing using the BVA/KC/ISDS Eye Scheme; Spine screening using the KC intervertebral disc disease (IVDD) screening scheme (supported by Dachshund Health UK). Ask the breeder for results.",
+      "src": [
+        "rkc"
+      ],
+      "auto": true
+    }
+  ],
+  "fun_facts": [
+    {
+      "text": "Dachshunds come in three sizes and three coat types, making nine varieties in all.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "Instead of height, the standard sorts Dachshunds into Standard, Miniature and Rabbit sizes by measuring chest circumference.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "Known since the Middle Ages, the Dachshund was bred from short-legged hounds suited to hunting below ground.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "The oldest Dachshund club, the Deutsche Teckelklub, was founded in Germany in 1888.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "In Germany it's also called the Teckel, and it is still used to track wounded deer and to go underground after badgers or rabbits.",
+      "src": [
+        "fci",
+        "rkc"
+      ]
+    },
+    {
+      "text": "When hunting above ground it 'gives tongue', barking on the trail so hunters can follow.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "Its ideal body is about 1.7 to 1.8 times as long as its height, with roughly a third of its height as ground clearance.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "Since 2010 the UK Kennel Club has refused to register puppies from two dapple parents, because of risks to sight and hearing.",
+      "src": [
+        "rkc"
+      ]
+    },
+    {
+      "text": "Dachshund is German for 'badger dog': 'Dachs' means badger and 'Hund' means dog.",
+      "src": [
+        "ckc"
+      ]
+    },
+    {
+      "text": "When Prince Albert brought it to Britain, 'Hund' was translated as 'hound', which is why it has been classed as a hound ever since.",
+      "src": [
+        "ckc"
+      ]
+    }
+  ],
+  "_review_links": [
+    "https://en.wikipedia.org/wiki/Dachshund"
+  ],
+  "_review_notes": "Height removed (was Wikidata): FCI sizes varieties by chest circumference (Standard 35-47 cm, Miniature 30-37 cm, Rabbit 25-32 cm), not height or weight. Weight, lifespan, energy, shedding, grooming and health need a trusted source (no RKC page cached; the id covers all varieties). 2026-12-21: RKC page is the smooth-haired variety; only breed-wide facts used. RKC says UK miniatures preferably weigh under 5 kg (lone bound, not used as weight). 2026-12-21 CKC: CKC page is the Standard Smooth variety; it gives life expectancy 12-16 years (not added: variety page, health section). CKC says Dachshund-type dogs hunted since the 16th century; FCI says known since the Middle Ages (not a direct conflict).",
+  "_extracted": {
+    "fci": {
+      "brief historical summary": "The Dachshund, also called Dackel or Teckel, has been known since the Middle Ages. From the Bracken, dogs especially suitable for hunting below ground were consistently bred. From these short-legged dogs, the Dachshund evolved and is recognised as one of the most versatile hunting breeds. He also shows excellent performance above ground, hunting while giving tongue, flushing and tracking wounded game. The oldest Club devoted to the breeding of Dachshunds is the “Deutsche Teckelklub” e.V., founded in 1888. For decades the Dachshund has been bred in three different sizes (Teckel, Miniature Teckel and Rabbit Teckel) and in three different coat varieties (Smooth-haired, Wire-haired and Long-haired), resulting in nine varieties.",
+      "temperament": "Friendly by nature, neither fearful nor aggressive, with even temperament. Passionate, persistent and fast hunting dog with an excellent nose.",
+      "general appearance": "Low, short legged, elongated but compact build, very muscular with cheeky, challenging head carriage and alert facial expression. His build allows agile, quick work above and below ground. Sexual dimorphism is noticeable."
+    },
+    "rkc": {
+      "Size": "Medium",
+      "Exercise": "Up to 1 hour per day",
+      "Grooming": "Once a week",
+      "Coat length": "Short",
+      "Sheds": "Yes",
+      "Lifespan": "Over 12 years",
+      "Town or country": "Either"
+    },
+    "rkc_text": [
+      "Originating in Germany where he is known as the Teckel (badger dog) the Dachshund, is still used for both tracking wounded game such as deer, and for going to ground after badger or rabbits. In his native country there are three sizes: standard, miniature and Kaninchen (rabbit dog) all defined by measuring the circumference of the chest.",
+      "In the UK there are two sizes with miniatures preferably weighing under 5 kilograms.",
+      "There are three coat types in each variety: the Smooth haired, the Long haired and the Wirehaired and the six varieties all share the same breed standard, divided by size and coat.",
+      "Breeds originally used for hunting either by scent or by sight. The scent hounds include the Beagle and Bloodhound and the sight hounds such breeds as the Whippet and Greyhound. Many of them enjoy a significant amount of exercise and can be described as dignified, aloof but trustworthy companions.",
+      "Non-breed-standard colour means that the colour is not accepted within the breed standard and whilst some dogs within the breed may be this colour it is advised to only select a dog that fits within the breed standards for all points.",
+      "Colour is only one consideration when picking a breed or individual dog, health and temperament should always be a priority over colour.",
+      "This breed can be affected by conformational concerns, more information can be found here.",
+      "You can also view the inbreeding coefficient calculation for a puppy's parents, or for a dog you're thinking of breeding from.",
+      "You can read more about the breeding for health framework here, and watch this space as we update and progress this framework to apply to your breed",
+      "Find out more about health issues in this breed by visiting the Dachshund Breed Council's health website.",
+      "With effect from 1 January 2010, The Kennel Club will not accept the registration of any Dachshund puppies from matings which take place on or after this date, where both parents are dapple. This is due to associated health risks of impaired vision and hearing associated with the dapple gene in this breed.",
+      "Dachshund parents of the same breed may produce one or more puppies of a different coat and may be registered as the breed to which its coat most closely conforms. This proviso does not allow for the interchange of Dachshunds between the two sizes. The option to register online is not available and must be submitted by post on a litter application form. A note should be made next to the relevant puppy or in the form of an accompanying letter.",
+      "Looking for a Dachshund (Smooth Haired)? Explore our list of puppies and rescue dogs for sale near you.",
+      "Use our Find a Club service to locate a breed club who can offer support and advice for the breed you're interested in.",
+      "The Royal Kennel Club's Find a Puppy service connects you with breeders who have puppies available. Search our register, and let's help you find your new best friend.",
+      "At Royal Kennel Club Pet Insurance, we want you to focus on getting the best possible treatment for your dog without worrying about the cost."
+    ],
+    "ckc_text": {
+      "Summary": "Dachshunds are recognized by their long bodies and short legs, the design being the epitome of form following function. They are low to the ground which allows them to maneuver through tunnels.",
+      "Origin": "Since the 16th century, short-legged dogs of Dachshund type have been used to hunt badger and fox as well as larger game such as deer. Developed in Germany, the name Dachshund (dachs, badgers; hund, dog) reveals the name origin, “badger dog”. When Queen Victoria’s consort Prince Albert introduced the breed to Britain, “hund” was translated to mean “hound” and the breed has been classified as a hound ever since. Tenacious and keen-nosed, Dachshunds work in packs and are strong and fearless when sent underground to rout out the ferocious badger.",
+      "Temperament": "Clever, lively and courageous to the point of rashness, the Dachshund is persistent in his work both above and below ground. He is independent and can be stubborn.",
+      "Activity Level": "As a hunting breed, the Dachshund likes to be active although adapts well to a calmer lifestyle. Many owners find activities such as barn hunt, earthdog and field trials allow their Dachshunds to naturally exercise their latent talents.",
+      "Coat": "The Standard Smooth Dachshund coat is short, dense and shining.",
+      "Colour": "Black & cream, Black & silver dapple, Black & tan, Black & tan brindle, Black & tan dapple, Blue & cream, Blue & tan, Blue & tan brindle, Blue & tan dapple, Blue dapple, Chocolate & cream, Chocolate & tan, Chocolate & tan dapple, Chocolate dapple, Cream, Cream brindle, Cream dapple, Cream sable, Isabella & tan, Isabella dapple, Red, Red brindle, Red dapple, Red sable, Silver dapple, Wild boar",
+      "Grooming": "The odourless, sleek, short coat requires no plucking or trimming and bathing only as required. Regular brushing (with a “hound glove” or rough towel) keeps the coat glossy and free of dead hair. Good grooming habits include cleaning of ears and trimming of nails.",
+      "Training, Socialization & Breed Specific Traits": "Rarely is the Dachshund a picky eater. Care should be taken that the dog does not carry excessive weight. Regular walking exercise maintains fitness, alertness and muscle tone.",
+      "Health": "Generally a healthy breed. Usual life expectancy is 12-16 years. Because this is a achondroplastic breed with longer back to leg ratio, to prevent back injury the Standard Smooth Dachshund should be kept well exercised, fit and lean. Ears should be kept clean to prevent infection and teeth brushed regularly to prevent tartar build up and tooth decay."
+    },
+    "akc_text": {
+      "Summary": "The famously long, low silhouette, ever-alert expression, and bold, vivacious personality of the Dachshund have made him a superstar of the canine kingdom. Dachshunds come in two sizes and in three coat types of various colors and patterns.",
+      "General Appearance": "Low to ground, long in body and short of leg, with robust muscular development; the skin is elastic and pliable without excessive wrinkling. Appearing neither crippled, awkward, nor cramped in his capacity for movement, the Dachshund is well-balanced with bold and confident head carriage and intelligent, alert facial expression. His hunting spirit, good nose, loud tongue and distinctive build make him well-suited for below-ground work and for beating the bush. His keen nose gives him an advantage over most other breeds for trailing.",
+      "Coat": "Can be Smooth, Wirehaired or Longhair."
+    }
+  },
+  "_provisional": true
+}

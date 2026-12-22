@@ -1,0 +1,69 @@
+{
+  "id": "shrimp_squash_mash",
+  "status": "draft",
+  "title": "Shrimp & butternut squash mash",
+  "summary": "Soft mashed butternut squash with one finely chopped steamed shrimp per serving.",
+  "kind": "topper",
+  "ingredients": [
+    {
+      "ingredient": "shrimp",
+      "grams": 30,
+      "note": "2 medium shrimp, peeled, deveined, tails off"
+    },
+    {
+      "ingredient": "butternut_squash",
+      "grams": 120,
+      "note": "peeled, seeds removed, cubed"
+    },
+    {
+      "ingredient": "water",
+      "grams": 300
+    }
+  ],
+  "steps": [
+    "Simmer the squash cubes in the water for 12–15 minutes until soft; drain and mash.",
+    "Steam the shrimp for 3–4 minutes until pink and opaque throughout; remove any shell and tail and chop finely.",
+    "Fold the shrimp into the mash, cool and divide into two servings."
+  ],
+  "active_minutes": 10,
+  "passive_minutes": 15,
+  "yield": {
+    "count": 2,
+    "unit": "portion"
+  },
+  "life_stages": [
+    "adult",
+    "senior"
+  ],
+  "tags": [
+    "stovetop",
+    "soft",
+    "winter"
+  ],
+  "storage": "Refrigerate in a sealed container and use within 2 days.",
+  "sources": {
+    "akc_shrimp": {
+      "title": "AKC: Can Dogs Eat Shrimp?",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-shrimp/"
+    },
+    "akc_squash": {
+      "title": "AKC: Can Dogs Eat Squash?",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-squash/"
+    }
+  },
+  "safety_notes": [
+    {
+      "text": "Shrimp must be cooked and fully shelled; one or two per serving is plenty.",
+      "src": [
+        "akc_shrimp"
+      ]
+    },
+    {
+      "text": "Cook squash plain and take off the seeds and skin first.",
+      "src": [
+        "akc_squash"
+      ]
+    }
+  ],
+  "image_prompt": "Orange butternut squash mash with small pink pieces of shrimp folded in, in a small bowl."
+}

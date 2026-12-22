@@ -1,0 +1,92 @@
+{
+  "id": "winter_pumpkin_carrot_loaf",
+  "status": "draft",
+  "title": "Winter pumpkin & carrot loaf",
+  "summary": "A dense oat loaf with pumpkin, carrot and banana, sliced thin and cut into small pieces.",
+  "kind": "treat",
+  "ingredients": [
+    {
+      "ingredient": "pumpkin_puree",
+      "grams": 150,
+      "note": "plain, not pie filling"
+    },
+    {
+      "ingredient": "carrot",
+      "grams": 100,
+      "note": "peeled, finely grated"
+    },
+    {
+      "ingredient": "oats_dry",
+      "grams": 200,
+      "note": "blended into oat flour"
+    },
+    {
+      "ingredient": "egg_for_baking",
+      "grams": 100,
+      "note": "2 eggs"
+    },
+    {
+      "ingredient": "banana",
+      "grams": 120,
+      "note": "1 ripe medium banana, mashed"
+    }
+  ],
+  "steps": [
+    "Heat the oven to 175 °C (350 °F) and line a small loaf pan with baking paper.",
+    "Mix everything into a thick batter and spread it in the pan.",
+    "Bake 45–50 minutes until a skewer comes out clean.",
+    "Cool completely, slice thinly and cut each slice in half."
+  ],
+  "active_minutes": 15,
+  "passive_minutes": 50,
+  "yield": {
+    "count": 40,
+    "unit": "piece"
+  },
+  "life_stages": [
+    "adult",
+    "senior"
+  ],
+  "tags": [
+    "baked",
+    "soft",
+    "winter",
+    "make_ahead"
+  ],
+  "storage": "Refrigerate in a sealed container and use within 3 days, or freeze for up to a month.",
+  "sources": {
+    "akc_banana": {
+      "title": "AKC: Can Dogs Eat Bananas? Benefits, Risks, and Safe Serving Tips",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-bananas/"
+    },
+    "akc_eggs": {
+      "title": "AKC: Can Dogs Eat Eggs? Benefits, Risks, and How to Feed Them",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-eggs/"
+    },
+    "akc_pumpkin": {
+      "title": "AKC: Can Pumpkin Help Dogs With Diarrhea? Benefits, Dosage, & Tips",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-pumpkin-help-with-dog-diarrhea/"
+    }
+  },
+  "safety_notes": [
+    {
+      "text": "Use plain pumpkin purée only, never pumpkin pie filling.",
+      "src": [
+        "akc_pumpkin"
+      ]
+    },
+    {
+      "text": "Bananas are sugary, so keep these an occasional treat.",
+      "src": [
+        "akc_banana"
+      ]
+    },
+    {
+      "text": "Bake until the egg is cooked all the way through; add no seasoning.",
+      "src": [
+        "akc_eggs"
+      ]
+    }
+  ],
+  "image_prompt": "A small orange oat loaf with a few slices cut, showing carrot flecks, on a wooden board in winter light."
+}

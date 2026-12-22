@@ -1,0 +1,84 @@
+{
+  "id": "birthday_breakfast_omelette",
+  "status": "draft",
+  "title": "Birthday breakfast omelette plate",
+  "summary": "A folded omelette with red pepper, a side of sweet potato cubes and a few blueberries, a birthday breakfast for an occasional meal swap.",
+  "kind": "special_meal",
+  "ingredients": [
+    {
+      "ingredient": "egg",
+      "grams": 100,
+      "note": "2 eggs, beaten"
+    },
+    {
+      "ingredient": "bell_pepper",
+      "grams": 20,
+      "note": "red, no seeds or stem, diced small"
+    },
+    {
+      "ingredient": "sweet_potato",
+      "grams": 100,
+      "note": "peeled, cooked, cubed"
+    },
+    {
+      "ingredient": "blueberries",
+      "grams": 20
+    }
+  ],
+  "steps": [
+    "Pour the beaten eggs into a dry nonstick pan, scatter the pepper on top and cook until fully set, then fold.",
+    "Cut the omelette into small strips and plate with the sweet potato cubes.",
+    "Add a few blueberries on the side and cool before serving.",
+    "Serve it now and then in place of part of a regular meal; it is not a complete diet."
+  ],
+  "active_minutes": 15,
+  "passive_minutes": 0,
+  "yield": {
+    "count": 2,
+    "unit": "portion"
+  },
+  "life_stages": [
+    "adult",
+    "senior"
+  ],
+  "tags": [
+    "stovetop",
+    "birthday"
+  ],
+  "storage": "Refrigerate in a sealed container and use within 3 days.",
+  "sources": {
+    "akc_bell_peppers": {
+      "title": "AKC: Can Dogs Eat Bell Peppers? Benefits, Risks, and Serving Tips",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-bell-peppers/"
+    },
+    "akc_sweet_potatoes": {
+      "title": "AKC: Can Dogs Eat Sweet Potatoes?",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-sweet-potatoes/"
+    },
+    "akc_eggs": {
+      "title": "AKC: Can Dogs Eat Eggs? Benefits, Risks, and How to Feed Them",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-eggs/"
+    }
+  },
+  "safety_notes": [
+    {
+      "text": "Remove the pepper's seeds and stem, keep the share small, and never use spicy peppers.",
+      "src": [
+        "akc_bell_peppers"
+      ]
+    },
+    {
+      "text": "Sweet potato must be cooked, peeled and plain, never raw.",
+      "src": [
+        "akc_sweet_potatoes"
+      ]
+    },
+    {
+      "text": "Cook the egg fully and leave out all seasoning.",
+      "src": [
+        "akc_eggs"
+      ]
+    }
+  ],
+  "image_prompt": "A folded yellow omelette flecked with red pepper, cut into strips, beside orange sweet potato cubes and a few blueberries."
+}

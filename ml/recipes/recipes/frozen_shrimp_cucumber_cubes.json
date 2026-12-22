@@ -1,0 +1,71 @@
+{
+  "id": "frozen_shrimp_cucumber_cubes",
+  "status": "draft",
+  "title": "Frozen shrimp & cucumber ice cubes",
+  "summary": "Cucumber ice cubes with a small piece of cooked shrimp hidden in each one.",
+  "kind": "treat",
+  "ingredients": [
+    {
+      "ingredient": "shrimp",
+      "grams": 30,
+      "note": "cooked, fully peeled, tails off"
+    },
+    {
+      "ingredient": "cucumber",
+      "grams": 150,
+      "note": "washed"
+    },
+    {
+      "ingredient": "water",
+      "grams": 150
+    }
+  ],
+  "steps": [
+    "Steam or boil the shrimp until opaque and cooked through, remove every bit of shell and cool.",
+    "Cut the shrimp into small pieces and dice the cucumber finely.",
+    "Divide both between 10 ice-cube spaces, top up with water and freeze for at least 3 hours.",
+    "Give one cube per serving. Serve one at a time outdoors or on a mat, and stay nearby while your dog eats it."
+  ],
+  "active_minutes": 15,
+  "passive_minutes": 180,
+  "yield": {
+    "count": 10,
+    "unit": "cube"
+  },
+  "life_stages": [
+    "adult",
+    "senior"
+  ],
+  "tags": [
+    "frozen",
+    "stovetop",
+    "low_calorie",
+    "summer"
+  ],
+  "storage": "Keep frozen in a sealed container and use within a month; never refreeze thawed pieces.",
+  "sources": {
+    "akc_cucumber": {
+      "title": "AKC: Can Dogs Eat Cucumbers?",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-cucumbers/"
+    },
+    "akc_shrimp": {
+      "title": "AKC: Can Dogs Eat Shrimp?",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-shrimp/"
+    }
+  },
+  "safety_notes": [
+    {
+      "text": "Use only fully cooked, completely shelled shrimp, never raw, fried or breaded; one or two per serving is plenty.",
+      "src": [
+        "akc_shrimp"
+      ]
+    },
+    {
+      "text": "Cucumber is very low in calories and mostly water.",
+      "src": [
+        "akc_cucumber"
+      ]
+    }
+  ],
+  "image_prompt": "Clear ice cubes holding small pink shrimp pieces and pale green cucumber dice, piled in a small bowl."
+}

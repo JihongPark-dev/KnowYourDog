@@ -1,0 +1,87 @@
+{
+  "id": "egg_drop_squash_soup",
+  "status": "draft",
+  "title": "Egg drop squash soup",
+  "summary": "A soft soup of butternut squash and zucchini with ribbons of cooked egg, a warm bowl served now and then as part of a meal.",
+  "kind": "special_meal",
+  "ingredients": [
+    {
+      "ingredient": "butternut_squash",
+      "grams": 150,
+      "note": "peeled, seeded, diced"
+    },
+    {
+      "ingredient": "zucchini",
+      "grams": 100,
+      "note": "diced small"
+    },
+    {
+      "ingredient": "egg",
+      "grams": 100,
+      "note": "2 eggs, beaten"
+    },
+    {
+      "ingredient": "water",
+      "grams": 400
+    }
+  ],
+  "steps": [
+    "Simmer the squash and zucchini in the water for 12–15 minutes until very soft, then mash lightly.",
+    "Slowly pour in the beaten eggs while stirring and keep simmering for 2 minutes until the egg ribbons are fully cooked.",
+    "Cool to lukewarm before serving.",
+    "Serve it now and then in place of part of a regular meal; it is not a complete diet."
+  ],
+  "active_minutes": 10,
+  "passive_minutes": 20,
+  "yield": {
+    "count": 4,
+    "unit": "portion"
+  },
+  "life_stages": [
+    "puppy",
+    "adult",
+    "senior"
+  ],
+  "tags": [
+    "stovetop",
+    "soft",
+    "winter",
+    "low_calorie"
+  ],
+  "storage": "Refrigerate in a sealed container and use within 3 days.",
+  "sources": {
+    "akc_eggs": {
+      "title": "AKC: Can Dogs Eat Eggs? Benefits, Risks, and How to Feed Them",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-eggs/"
+    },
+    "akc_squash": {
+      "title": "AKC: Can Dogs Eat Squash?",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-squash/"
+    },
+    "akc_zucchini": {
+      "title": "AKC: Can Dogs Eat Zucchini?",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-zucchini/"
+    }
+  },
+  "safety_notes": [
+    {
+      "text": "Cook the egg fully and leave out all seasoning.",
+      "src": [
+        "akc_eggs"
+      ]
+    },
+    {
+      "text": "Remove the squash seeds and skin and cook it plain.",
+      "src": [
+        "akc_squash"
+      ]
+    },
+    {
+      "text": "Serve zucchini plain and chopped small, never from seasoned dishes.",
+      "src": [
+        "akc_zucchini"
+      ]
+    }
+  ],
+  "image_prompt": "A bowl of golden squash soup with soft yellow egg ribbons and green zucchini pieces, steam rising."
+}

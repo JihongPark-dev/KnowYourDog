@@ -1,0 +1,81 @@
+{
+  "id": "scrambled_egg_veggie_topper",
+  "status": "draft",
+  "title": "Scrambled egg & veggie topper",
+  "summary": "A soft, plain scramble with finely chopped zucchini and red bell pepper.",
+  "kind": "topper",
+  "ingredients": [
+    {
+      "ingredient": "egg",
+      "grams": 100,
+      "note": "2 eggs, cooked through"
+    },
+    {
+      "ingredient": "zucchini",
+      "grams": 60,
+      "note": "finely diced"
+    },
+    {
+      "ingredient": "bell_pepper",
+      "grams": 40,
+      "note": "seeds and stem removed, finely diced"
+    }
+  ],
+  "steps": [
+    "Remove the stem and seeds from the pepper and dice it finely with the zucchini.",
+    "Steam or soften the vegetables in a non-stick pan with a splash of water for 3–4 minutes.",
+    "Add the beaten eggs and stir over low heat until fully set, with no runny parts.",
+    "Let it cool before serving."
+  ],
+  "active_minutes": 10,
+  "passive_minutes": 0,
+  "yield": {
+    "count": 10,
+    "unit": "tablespoon"
+  },
+  "life_stages": [
+    "adult",
+    "senior"
+  ],
+  "tags": [
+    "stovetop",
+    "soft",
+    "high_protein"
+  ],
+  "storage": "Refrigerate in a sealed container and use within 3 days.",
+  "sources": {
+    "akc_egg": {
+      "title": "AKC: Can Dogs Eat Eggs? Benefits, Risks, and How to Feed Them",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-eggs/"
+    },
+    "akc_pepper": {
+      "title": "AKC: Can Dogs Eat Bell Peppers? Benefits, Risks, and Serving Tips",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-bell-peppers/"
+    },
+    "akc_zucchini": {
+      "title": "AKC: Can Dogs Eat Zucchini?",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-zucchini/"
+    }
+  },
+  "safety_notes": [
+    {
+      "text": "Cook the eggs fully and add no seasoning.",
+      "src": [
+        "akc_egg"
+      ]
+    },
+    {
+      "text": "Remove the pepper's seeds and stem and keep amounts small, since too much can upset the stomach.",
+      "src": [
+        "akc_pepper"
+      ]
+    },
+    {
+      "text": "Serve zucchini plain and chopped small.",
+      "src": [
+        "akc_zucchini"
+      ]
+    }
+  ],
+  "image_prompt": "Fluffy plain scrambled egg dotted with small green zucchini and red pepper pieces in a small bowl, simple background."
+}

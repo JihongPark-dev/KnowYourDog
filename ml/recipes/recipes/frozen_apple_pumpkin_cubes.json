@@ -1,0 +1,65 @@
+{
+  "id": "frozen_apple_pumpkin_cubes",
+  "status": "draft",
+  "title": "Frozen apple & pumpkin cubes",
+  "summary": "Plain pumpkin mixed with finely chopped apple and frozen into soft-scooping cubes.",
+  "kind": "treat",
+  "ingredients": [
+    {
+      "ingredient": "pumpkin_puree",
+      "grams": 200,
+      "note": "plain, not pie filling"
+    },
+    {
+      "ingredient": "apple",
+      "grams": 150,
+      "note": "core and seeds removed, finely chopped"
+    }
+  ],
+  "steps": [
+    "Core the apple, remove every seed and chop the flesh into very small pieces.",
+    "Stir the apple into the pumpkin.",
+    "Press the mixture into an ice-cube tray and freeze until firm, about 4 hours."
+  ],
+  "active_minutes": 10,
+  "passive_minutes": 240,
+  "yield": {
+    "count": 20,
+    "unit": "cube"
+  },
+  "life_stages": [
+    "adult",
+    "senior"
+  ],
+  "tags": [
+    "frozen",
+    "no_cook",
+    "make_ahead"
+  ],
+  "storage": "Keep frozen in a sealed container; use within a month.",
+  "sources": {
+    "akc_apple": {
+      "title": "AKC: Can Dogs Eat Apples? How to Safely Feed Apples to Dogs",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-apples/"
+    },
+    "akc_pumpkin": {
+      "title": "AKC: Can Pumpkin Help Dogs With Diarrhea? Benefits, Dosage, & Tips",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-pumpkin-help-with-dog-diarrhea/"
+    }
+  },
+  "safety_notes": [
+    {
+      "text": "Remove the apple core and seeds before chopping.",
+      "src": [
+        "akc_apple"
+      ]
+    },
+    {
+      "text": "Use plain pumpkin only, never pumpkin pie filling.",
+      "src": [
+        "akc_pumpkin"
+      ]
+    }
+  ],
+  "image_prompt": "Orange pumpkin cubes flecked with pale apple pieces, stacked in a small bowl next to a red apple."
+}

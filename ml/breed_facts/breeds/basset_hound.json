@@ -1,0 +1,223 @@
+{
+  "id": "basset_hound",
+  "status": "verified",
+  "reviewed_by": "JihongPark-dev (provisional: owner sign-off, not checked line by line)",
+  "reviewed_on": "2026-12-20",
+  "sources": {
+    "fci": {
+      "title": "FCI breed standard No. 163: Basset Hound",
+      "url": "https://www.fci.be/Nomenclature/Standards/163g06-en.pdf"
+    },
+    "rkc": {
+      "title": "The Royal Kennel Club: Basset Hound breed information",
+      "url": "https://www.royalkennelclub.com/search/breeds-a-to-z/breeds/hound/basset-hound/"
+    },
+    "ckc": {
+      "title": "Canadian Kennel Club: Basset Hound breed information",
+      "url": "https://www.ckc.ca/en/breed/basset-hound/"
+    },
+    "akc": {
+      "title": "American Kennel Club: Basset Hound breed information",
+      "url": "https://www.akc.org/dog-breeds/basset-hound/"
+    }
+  },
+  "facts": {
+    "origin": {
+      "value": "Great Britain",
+      "src": [
+        "fci"
+      ],
+      "auto": true
+    },
+    "bred_for": {
+      "value": "Scent hound, bred to hunt hare on foot",
+      "src": [
+        "fci",
+        "rkc"
+      ]
+    },
+    "height_cm": {
+      "value": [33.0, 38.0],
+      "src": [
+        "fci"
+      ],
+      "auto": true
+    },
+    "energy": {
+      "value": "moderate",
+      "src": [
+        "rkc"
+      ],
+      "auto": true
+    },
+    "grooming": {
+      "value": "low",
+      "src": [
+        "rkc"
+      ],
+      "auto": true
+    },
+    "temperament": {
+      "value": "Placid, affectionate and tenacious; never aggressive or timid",
+      "src": [
+        "fci"
+      ]
+    },
+    "coat": {
+      "value": "Short, smooth, close coat without feathering; usually tricolour or lemon and white",
+      "src": [
+        "fci"
+      ]
+    },
+    "lifespan_years": {
+      "value": [12, 13],
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "barking": {
+      "value": "high",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "shedding": {
+      "value": "low",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "trainability": {
+      "value": "moderate",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    }
+  },
+  "health": [
+    {
+      "condition": "Recommended health screening",
+      "note": "Breeding dogs of this breed are recommended to have: DNA test for Lafora’s; DNA test for Primary open angle glaucoma (POAG-3); Elbow testing (for elbow dysplasia) using the BVA/KC Elbow Dysplasia Scheme; Eye testing (and gonioscopy for PLA) using the BVA/KC/ISDS Eye Scheme. Ask the breeder for results.",
+      "src": [
+        "rkc"
+      ],
+      "auto": true
+    }
+  ],
+  "fun_facts": [
+    {
+      "text": "Bassets are said to have first been bred by French monks in the Middle Ages, then perfected as a breed in Britain.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "Those long ears help keep the scent close to the nose, and the loose skin protected the dog in thick undergrowth.",
+      "src": [
+        "rkc"
+      ]
+    },
+    {
+      "text": "Queen Alexandra kept Basset Hounds at Sandringham and supported the breed club founded in 1884.",
+      "src": [
+        "rkc"
+      ]
+    },
+    {
+      "text": "'Basset' is French for low-set, a fitting name for this short-legged hound.",
+      "src": [
+        "ckc"
+      ]
+    },
+    {
+      "text": "It is believed to descend from the St Hubert Hound, a French breed that no longer exists.",
+      "src": [
+        "ckc"
+      ]
+    },
+    {
+      "text": "It was bred to follow the trail of small game over rough ground and through thick cover.",
+      "src": [
+        "ckc"
+      ]
+    },
+    {
+      "text": "Don't let the sad face fool you: one whiff of an interesting scent and it's off, with plenty of endurance.",
+      "src": [
+        "ckc"
+      ]
+    },
+    {
+      "text": "Its body is roughly twice as long as it is tall, so owners should be careful with stairs, jumping on furniture and weight.",
+      "src": [
+        "ckc"
+      ]
+    },
+    {
+      "text": "As a scent hound it is not an ideal dog to let off the lead.",
+      "src": [
+        "ckc"
+      ]
+    }
+  ],
+  "_review_links": [
+    "https://en.wikipedia.org/wiki/Basset"
+  ],
+  "_review_notes": "Drafted from the FCI standard and Royal Kennel Club page. Weight omitted: FCI gives no weight. Lifespan omitted: RKC only states 'Over 10 years' (not a range); add from a vet source (e.g. VetCompass). 2026-12-21 CKC: Fun facts added from the CKC page.",
+  "_extracted": {
+    "fci": {
+      "brief historical summary": "The Basset was reputedly bred by monks in France in the Middle Ages to hunt in heavy cover and is able to hold its nose close to the ground. Though closely related to the entire family of French Bassets the breed was developed to perfection in Britain. He is a dog capable of hunting his natural prey, the hare, persistently at a relatively slow pace over prodigious distances.",
+      "temperament": "Tenacious hound of ancient lineage which hunts by scent, possesses a pack instinct and a deep melodious voice. Placid, never aggressive or timid. Affectionate. HEAD There may be a small amount of wrinkle at brow and beside eyes. In any event skin of head supple enough as to wrinkle slightly when drawn forward or when head is lowered. CRANIAL REGION: Top of muzzle nearly parallel with line from stop to occiput and not much longer than head from stop to occiput. Skull: Domed, with prominent occipital bone, of medium width at brow and tapering slightly to muzzle. Stop: Moderate. FACIAL REGION: Nose: Entirely black except in light-coloured hounds, when it may be brown or liver. Large and well-opened nostrils , nose may protrude a little beyond lips. Muzzle: General appearance of foreface lean, not snipy. Lips: Flews of upper lip overlap lower substantially. Jaws / Teeth: Jaws strong, with a perfect, regular and complete scissor bite, i.e. the upper teeth closely overlapping the lower teeth and set square to the jaws. EYES : Lozenge-shaped, neither prominent nor deep-set, dark but may shade to mid-brown in light-coloured hounds. Expression calm and serious. Light or yellow eye undesirable . EARS : Set-on low, just below line of eye. Long; reaching only slightly beyond end of muzzle of correct length, but not excessively so. Narrow throughout their length and curling well inwards; very supple, fine and velvety in texture.",
+      "general appearance": "Short-legged hound of considerable substance, well balanced, full of quality. It is important to bear in mind that this is a working hound and must be fit for purpose therefore should be strong, active and capable of great endurance in the field.",
+      "size and weight": "Height at the withers: 33 - 38 cm."
+    },
+    "rkc": {
+      "Size": "Medium-Large",
+      "Exercise": "Up to 1 hour per day",
+      "Grooming": "Once a week",
+      "Coat length": "Short",
+      "Sheds": "Yes",
+      "Lifespan": "Over 10 years",
+      "Town or country": "Either"
+    },
+    "rkc_text": [
+      "While of French origin, the Basset Hound was developed in England. French hounds from Artois and Normandy were being imported into England by the 1860s, and in the 1870s Everett Millais played a key role in the development of the modern breed. His imported hound, Model, formed an important foundation for the distinctive English type Basset Hound, which Millais further refined with the influence of Beagle and Bloodhound lines.",
+      "The Basset Hound Club was founded in 1884 to promote and develop the breed, and among its supporters was Queen Alexandra, who kept Basset Hounds at Sandringham.",
+      "Although now popular as both a companion and show dog, the Basset Hound was originally bred for hunting small game on foot. Low to the ground and possessing an excellent nose, the breed’s long ears help to retain scent, while its loose, elastic skin offered protection when working through dense undergrowth. These functional characteristics should always remain moderate, with the breed retaining the athleticism, soundness and ground clearance necessary for its original purpose.",
+      "Breeds originally used for hunting either by scent or by sight. The scent hounds include the Beagle and Bloodhound and the sight hounds such breeds as the Whippet and Greyhound. Many of them enjoy a significant amount of exercise and can be described as dignified, aloof but trustworthy companions.",
+      "Category 0: Breeds with no NBS colour registration options. Read more about Colour Watch.",
+      "Non-breed-standard colour means that the colour is not accepted within the breed standard and whilst some dogs within the breed may be this colour it is advised to only select a dog that fits within the breed standards for all points.",
+      "Colour is only one consideration when picking a breed or individual dog, health and temperament should always be a priority over colour.",
+      "This breed also has a breed club health scheme, with further information available here",
+      "This breed can be affected by conformational concerns, more information can be found here.",
+      "You can also view the inbreeding coefficient calculation for a puppy's parents, or for a dog you're thinking of breeding from.",
+      "You can read more about the breeding for health framework here, and watch this space as we update and progress this framework to apply to your breed",
+      "There are not currently any additional breed specific restrictions in place for this breed.",
+      "Looking for a Basset Hound? Explore our list of puppies and rescue dogs for sale near you.",
+      "Use our Find a Club service to locate a breed club who can offer support and advice for the breed you're interested in.",
+      "The Royal Kennel Club's Find a Puppy service connects you with breeders who have puppies available. Search our register, and let's help you find your new best friend.",
+      "At Royal Kennel Club Pet Insurance, we want you to focus on getting the best possible treatment for your dog without worrying about the cost."
+    ],
+    "ckc_text": {
+      "Summary": "The short-legged hound with the long, sweeping ears – whose expression is most perfect when it resembles that of the mournful Bloodhound – comes from France, where his name Basset means low-set. The basset should be heavier in bone than anything else its",
+      "Origin": "The Basset Hound is believed to have descended from the now extinct St Hubert Hound in France. They were bred to trail small game over rough terrain and through dense cover. Head should be large with a characteristic occiput, eyes should be deeply sunken with a haw, heavy flews, wrinkled forehead, ears are very long and low set, and the neck should be powerful with pendant dewlaps. The chest should be deep and full with a prominent sternum, and the dog should be heavy in bone and be approximately twice as long as it is high from the withers. Coat should be smooth and skin loose and elastic.",
+      "Temperament": "Mild in temperament, the Basset is a dependable friend and companion.",
+      "Activity Level": "Don’t let the mournful expression and the languorous appearance fool you. Like any good hound, it only takes a whiff of an interesting scent to get him off and running. He’s capable of great endurance and can cover a great deal of distance in a short time. Though he adapts well to either city or country living, he requires a daily walk or the equivalent exercise.",
+      "Coat": "The coat is hard, smooth and short.",
+      "Colour": "Black, Black & tan, Black & white, Black brown & white, Black tan & white, Black white & brown, Black white & tan, Brown & white, Brown black & white, Lemon & white, Red & white",
+      "Grooming": "A weekly rubdown with a bristle brush or hound mitt takes care of the coat. But those soulful eyes and sweeping ears should be checked regularly and kept clean of foreign bodies that might cause irritation. Nails should be trimmed at least bi-weekly or more often.",
+      "Training, Socialization & Breed Specific Traits": "As a long-backed dog, owners must be mindful of stairs, jumping up on furniture and weight. As a scent hound, Basset Hounds are not an ideal off-leash breed.",
+      "Health": "Pano is a concern for this breed and bassets should not be over exercised as young dogs."
+    },
+    "akc_text": {
+      "Summary": "Among the most appealing of the AKC breeds, the endearing and instantly recognizable Basset Hound is a perennial favorite of dog lovers all over the world. This low-slung and low-key hound can be sometimes stubborn, but is always charming.",
+      "General Appearance": "The Basset Hound possesses in marked degree those characteristics which equip it admirably to follow a trail over and through difficult terrain. It is a short-legged dog, heavier in bone, size considered, than any other breed of dog, and while its movement is deliberate, it is in no sense clumsy. In temperament it is mild, never sharp or timid. It is capable of great endurance in the field and is extreme in its devotion.",
+      "Coat": "The coat is hard, smooth, and short, with sufficient density to be of use in all weather. The skin is loose and elastic. A distinctly long coat is a disqualification."
+    }
+  },
+  "_provisional": true
+}

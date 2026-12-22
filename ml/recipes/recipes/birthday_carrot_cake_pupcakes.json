@@ -1,0 +1,91 @@
+{
+  "id": "birthday_carrot_cake_pupcakes",
+  "status": "draft",
+  "title": "Carrot cake birthday pupcakes",
+  "summary": "Mini oat cakes with grated carrot and apple, made for a dog's birthday or a gotcha day.",
+  "kind": "treat",
+  "ingredients": [
+    {
+      "ingredient": "oats_dry",
+      "grams": 100,
+      "note": "blended into oat flour"
+    },
+    {
+      "ingredient": "egg_for_baking",
+      "grams": 50,
+      "note": "1 egg"
+    },
+    {
+      "ingredient": "carrot",
+      "grams": 60,
+      "note": "finely grated"
+    },
+    {
+      "ingredient": "apple",
+      "grams": 100,
+      "note": "peeled, cored, no seeds, grated"
+    },
+    {
+      "ingredient": "banana",
+      "grams": 120,
+      "note": "1 ripe banana, mashed"
+    }
+  ],
+  "steps": [
+    "Heat the oven to 180 °C (350 °F) and line a 24-cup mini muffin tin.",
+    "Mash the banana, then mix in the egg, grated carrot and grated apple.",
+    "Stir in the oat flour and fill the cups about two-thirds full.",
+    "Bake 15–18 minutes, until a toothpick comes out clean, then cool completely."
+  ],
+  "active_minutes": 20,
+  "passive_minutes": 18,
+  "yield": {
+    "count": 24,
+    "unit": "piece"
+  },
+  "life_stages": [
+    "adult",
+    "senior"
+  ],
+  "tags": [
+    "baked",
+    "birthday",
+    "soft"
+  ],
+  "storage": "Refrigerate in a sealed container for up to 3 days, or freeze for up to a month.",
+  "sources": {
+    "akc_apple": {
+      "title": "AKC: Can Dogs Eat Apples? How to Safely Feed Apples to Dogs",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-apples/"
+    },
+    "akc_banana": {
+      "title": "AKC: Can Dogs Eat Bananas? Benefits, Risks, and Safe Serving Tips",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-bananas/"
+    },
+    "akc_egg": {
+      "title": "AKC: Can Dogs Eat Eggs? Benefits, Risks, and How to Feed Them",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-eggs/"
+    }
+  },
+  "safety_notes": [
+    {
+      "text": "Remove the apple core and seeds before using it.",
+      "src": [
+        "akc_apple"
+      ]
+    },
+    {
+      "text": "Bananas are high in sugar, so keep this an occasional treat.",
+      "src": [
+        "akc_banana"
+      ]
+    },
+    {
+      "text": "Serve eggs cooked and plain, with no seasoning.",
+      "src": [
+        "akc_egg"
+      ]
+    }
+  ],
+  "image_prompt": "Mini oat cupcakes flecked with orange carrot on a small plate with a single unlit candle, festive soft light."
+}

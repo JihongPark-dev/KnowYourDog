@@ -1,0 +1,215 @@
+{
+  "id": "scottish_terrier",
+  "status": "verified",
+  "reviewed_by": "JihongPark-dev (provisional: owner sign-off, not checked line by line)",
+  "reviewed_on": "2026-12-21",
+  "sources": {
+    "fci": {
+      "title": "FCI breed standard No. 73: Scottish Terrier",
+      "url": "https://www.fci.be/Nomenclature/Standards/073g03-en.pdf"
+    },
+    "rkc": {
+      "title": "The Royal Kennel Club: Scottish Terrier breed information",
+      "url": "https://www.royalkennelclub.com/search/breeds-a-to-z/breeds/terrier/scottish-terrier/"
+    },
+    "ckc": {
+      "title": "Canadian Kennel Club: Scottish Terrier breed information",
+      "url": "https://www.ckc.ca/en/breed/scottish-terrier/"
+    },
+    "akc": {
+      "title": "American Kennel Club: Scottish Terrier breed information",
+      "url": "https://www.akc.org/dog-breeds/scottish-terrier/"
+    }
+  },
+  "facts": {
+    "origin": {
+      "value": "Great Britain",
+      "src": [
+        "fci"
+      ],
+      "auto": true
+    },
+    "bred_for": {
+      "value": "Terrier bred to go to ground after fox, badger and other vermin",
+      "src": [
+        "rkc"
+      ]
+    },
+    "height_cm": {
+      "value": [25.0, 28.0],
+      "src": [
+        "fci"
+      ],
+      "auto": true
+    },
+    "weight_kg": {
+      "value": [8.5, 10.5],
+      "src": [
+        "fci"
+      ],
+      "auto": true
+    },
+    "energy": {
+      "value": "moderate",
+      "src": [
+        "rkc"
+      ],
+      "auto": true
+    },
+    "grooming": {
+      "value": "high",
+      "src": [
+        "rkc"
+      ],
+      "auto": true
+    },
+    "temperament": {
+      "value": "Loyal, dignified, independent and bold",
+      "src": [
+        "fci"
+      ]
+    },
+    "coat": {
+      "value": "Harsh, wiry outer coat over a short, soft undercoat; black, wheaten or brindle",
+      "src": [
+        "fci"
+      ]
+    },
+    "barking": {
+      "value": "high",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "shedding": {
+      "value": "low",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "trainability": {
+      "value": "moderate",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    }
+  },
+  "health": [],
+  "fun_facts": [
+    {
+      "text": "It was first called the Aberdeen terrier, because so many lived around Aberdeen.",
+      "src": [
+        "rkc"
+      ]
+    },
+    {
+      "text": "Captain Gordon Murray shaped the modern breed from 1879 and gave it the name Scottish Terrier.",
+      "src": [
+        "fci",
+        "rkc"
+      ]
+    },
+    {
+      "text": "Its breed club, formed in 1882, was backed by the founder of the Kennel Club, Sewallis Evelyn Shirley.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "It is called a 'multum in parvo' breed, Latin for 'much in little'.",
+      "src": [
+        "rkc"
+      ]
+    },
+    {
+      "text": "It has a reputation as a dour Scot, but with its family it is affectionate and cheerful.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "Despite short legs it is very agile, and its head looks long for its size.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "Scotties are nicknamed 'the Diehard'.",
+      "src": [
+        "ckc"
+      ]
+    },
+    {
+      "text": "Early writers described two kinds of Scotch Terrier: leggy and smooth-coated, or short-legged and rough-coated; many terriers came from the second.",
+      "src": [
+        "ckc"
+      ]
+    },
+    {
+      "text": "When British dog shows began in 1859, all kinds of terriers winning as 'Scottish Terriers' caused uproar among fanciers.",
+      "src": [
+        "ckc"
+      ]
+    },
+    {
+      "text": "Scotties can be quarrelsome with other dogs, cats and passing squirrels.",
+      "src": [
+        "ckc"
+      ]
+    }
+  ],
+  "_extracted": {
+    "fci": {
+      "brief historical summary": "The Scottish Terrier Club was formed in 1882, a year after the first standard for the breed was drawn up, and just three years after the start of the breed as we know it today by Capt Gordon Murray. He was strongly supported by the founder and first chairman of the Kennel Club, Mr Sewallis Evelyn Shirley. The public image of this short-legged terrier from the Highlands is often that of a dour Scot, but to his family and friends he is affectionate and cheerful although he will soon rouse himself at the slightest sound, with protectiveness as he prepares to guard his house and home.",
+      "temperament": "Loyal and faithful. Dignified, independent and reserved, but courageous and highly intelligent. Bold, but never aggressive.",
+      "general appearance": "Thick-set, of suitable size to go to ground, which would preclude dogs of excessive body weight, short- legged, alert in carriage and suggestive of great power and activity in small compass. Head gives impression of being long for size of dog. Very agile and active in spite of short legs.",
+      "coat": "Hair: Close-lying, double coat; undercoat short, dense and soft; outer coat harsh, dense and wiry, together making a weather-resisting covering. Colour: Black, wheaten or brindle of any shade. Any other colour or combination of colours unacceptable.",
+      "size and weight": "Height at the withers: 25 – 28 cm. Weight: 8,5 - 10,5 kg."
+    },
+    "rkc": {
+      "Size": "Small",
+      "Exercise": "Up to 1 hour per day",
+      "Grooming": "Every day",
+      "Coat length": "Long",
+      "Sheds": "Yes",
+      "Lifespan": "Over 10 years",
+      "Town or country": "Either"
+    },
+    "rkc_text": [
+      "Like the other native Scottish breeds with which it shares its origins, the Scottish Terrier was bred to go to ground after fox and badger and other vermin. In its early days it was known as the Aberdeen terrier because of its proliferation in the area – and as its popularity spread, it acquired the title of Scottish Terrier in 1879, bestowed by Captain Gordon Murray who developed a careful breeding programme to establish type. In 1882 the first breed club was formed and the standard drawn up. The Scottie, as it is affectionately known is remarkably substantial and well boned for its size, its short back, strong neck and long head with small pricked ears give it an unmistakable outline – a “multum in parvo” breed and with great character – independent to the point of stubbornness.",
+      "Dogs originally bred and used for hunting vermin. 'Terrier' comes from the Latin word Terra, meaning earth. This hardy collection of dogs were selectively bred to be extremely brave and tough, and to pursue fox, badger, rat and otter (to name but a few) above and below ground. Dogs of terrier type have been known here since ancient times, and as early as the Middle Ages, these game breeds were portrayed by writers and painters.",
+      "Category 0: Breeds with no NBS colour registration options. Read more about Colour Watch.",
+      "Non-breed-standard colour means that the colour is not accepted within the breed standard and whilst some dogs within the breed may be this colour it is advised to only select a dog that fits within the breed standards for all points.",
+      "Colour is only one consideration when picking a breed or individual dog, health and temperament should always be a priority over colour.",
+      "At this time this breed does not have any recommended pre-breeding health screening in place, however breeders and puppy buyers should check frequently as this may change once new evidence and research becomes available.",
+      "You can read more about the breeding for health framework here, and watch this space as we update and progress this framework to apply to your breed",
+      "Currently no points of concern specific to this breed have been identified for special attention by judges, other than those covered routinely by The Kennel Club's breed standard.",
+      "There are not currently any additional breed specific restrictions in place for this breed.",
+      "Looking for a Scottish Terrier? Explore our list of puppies and rescue dogs for sale near you.",
+      "Use our Find a Club service to locate a breed club who can offer support and advice for the breed you're interested in.",
+      "The Royal Kennel Club's Find a Puppy service connects you with breeders who have puppies available. Search our register, and let's help you find your new best friend.",
+      "At Royal Kennel Club Pet Insurance, we want you to focus on getting the best possible treatment for your dog without worrying about the cost."
+    ],
+    "ckc_text": {
+      "Summary": "A working terrier of the highlands of Scotland, it was once a member of a variety of terrier types collectively called ‘the Scotch Terriers’.",
+      "Origin": "When Scotch Terriers were first discussed in print, it was noted there were two distinct types – one smooth-coated and high on leg, the other short-legged and rough-coated. It was from the latter that many of the better-known terriers evolved. The introduction of dog shows in Britain in 1859 brought out much indignation when fanciers saw all manner of terriers winning as Scottish Terriers. Eventually, a standard was drawn up and in 1881, the name of Hard-haired Scotch Terrier was accepted. Later, the breed name was changed to the present Scottish Terrier.",
+      "Temperament": "Loyal, loving and playful with his family, the Scottie may be scrappy with other dogs, cats, and passing squirrels. Alert and spirited, he is also stable and courageous.",
+      "Activity Level": "Nicknamed the ‘Diehard,’ the Scottie exemplifies power in a small package. He’s an excellent watchdog suited to almost any accommodation. However, he enjoys the outdoors and should have at least one brisk walk a day.",
+      "Coat": "The short outer coat is very hard and wiry with a dense, soft undercoat. Hair is longer on the muzzle and over the eyes, forming a beard and eyebrows. The coat is also allowed to grow longer on the sides, underbelly and legs.",
+      "Colour": "Black, Black brindle, Brindle, Grey, Grey & brindle, Red & brindle, Sandy, Steel grey, Wheaten",
+      "Grooming": "Regular grooming is needed to keep the Scottie looking trim. A companion Scottie’s coat may be clipped but will lose the hard texture.",
+      "Training, Socialization & Breed Specific Traits": "Young Scotties should not be allowed to jump off furniture or other items as it may cause injury to developing joints.",
+      "Health": "Male or females should not be neutered or spayed before 2 yrs of age. The pups are not fully developed, and the hormones associated with the growth and development are needed to assure the development of strong healthy Scotties. The hormones affect the growth of bones and joint strength. Vaccines should be given at regular intervals, not all at one time. Testing for ailments associated with Scotties need to be within the first 2 years; von Willebrand’s Disease (vWD), Craniomandibular Osteopathy (CMO) and Thyroid."
+    },
+    "akc_text": {
+      "Summary": "A solidly compact dog of vivid personality, the Scottish Terrier is an independent, confident companion of high spirits. Scotties have a dignified, almost-human character. Their terrier persistence has earned the breed the nickname “the Diehard.”",
+      "General Appearance": "The Scottish Terrier is a small, compact, short-legged, sturdily-built dog of good bone and substance. His head is long in proportion to his size. He has a hard, wiry, weather-resistant coat and a thick-set, cobby body which is hung between short, heavy legs. These characteristics, joined with his very special keen, piercing, \"varminty\" expression, and his erect ears and tail are salient features of the breed. The Scottish Terrier's bold, confident, dignified aspect exemplifies power in a small package.",
+      "Coat": "The Scottish Terrier should have a broken coat. It is a hard, wiry outer coat with a soft, dense undercoat. The coat should be trimmed and blended into the furnishings to give a distinct Scottish Terrier outline. The dog should be presented with sufficient coat so that the texture and density may be determined. The longer coat on the beard, legs and lower body may be slightly softer than the body coat but should not be or appear fluffy."
+    }
+  },
+  "_review_notes": "Minor conflict: FCI says first standard 1881 and club 1882; RKC says club formed and standard drawn up in 1882 (years of standard left out). RKC lifespan 'Over 10 years' is not a range. 2026-12-21 CKC: Name conflict: CKC says the name 'Hard-haired Scotch Terrier' was accepted in 1881 and changed later; FCI fun fact says Captain Murray gave it the name Scottish Terrier from 1879. CKC naming not added.",
+  "_provisional": true
+}

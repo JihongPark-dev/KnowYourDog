@@ -1,0 +1,221 @@
+{
+  "id": "sussex_spaniel",
+  "status": "verified",
+  "reviewed_by": "JihongPark-dev (provisional: owner sign-off, not checked line by line)",
+  "reviewed_on": "2026-12-21",
+  "sources": {
+    "fci": {
+      "title": "FCI breed standard No. 127: Sussex Spaniel",
+      "url": "https://www.fci.be/Nomenclature/Standards/127g08-en.pdf"
+    },
+    "rkc": {
+      "title": "The Royal Kennel Club: Sussex Spaniel breed information",
+      "url": "https://www.royalkennelclub.com/search/breeds-a-to-z/breeds/gundog/spaniel-sussex/"
+    },
+    "ckc": {
+      "title": "Canadian Kennel Club: Sussex Spaniel breed information",
+      "url": "https://www.ckc.ca/en/breed/sussex-spaniel/"
+    },
+    "akc": {
+      "title": "American Kennel Club: Sussex Spaniel breed information",
+      "url": "https://www.akc.org/dog-breeds/sussex-spaniel/"
+    }
+  },
+  "facts": {
+    "origin": {
+      "value": "Great Britain",
+      "src": [
+        "fci"
+      ],
+      "auto": true
+    },
+    "bred_for": {
+      "value": "Flushing dog: a spaniel that finds and flushes game",
+      "src": [
+        "fci"
+      ]
+    },
+    "height_cm": {
+      "value": [38.0, 41.0],
+      "src": [
+        "fci"
+      ],
+      "auto": true
+    },
+    "temperament": {
+      "value": "Kindly, active and energetic",
+      "src": [
+        "fci"
+      ]
+    },
+    "coat": {
+      "value": "Abundant, flat coat with a weather-resistant undercoat; rich golden liver shading to gold at the tips",
+      "src": [
+        "fci"
+      ]
+    },
+    "energy": {
+      "value": "high",
+      "src": [
+        "rkc"
+      ],
+      "auto": true
+    },
+    "grooming": {
+      "value": "moderate",
+      "src": [
+        "rkc"
+      ],
+      "auto": true
+    },
+    "lifespan_years": {
+      "value": [13, 15],
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "barking": {
+      "value": "high",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "shedding": {
+      "value": "moderate",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "trainability": {
+      "value": "moderate",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    }
+  },
+  "health": [
+    {
+      "condition": "Recommended health screening",
+      "note": "Breeding dogs of this breed are recommended to have: Eye testing using the BVA/KC/ISDS Eye Scheme; Hip testing (for hip dysplasia) using the BVA/KC Hip Dysplasia Scheme. Ask the breeder for results.",
+      "src": [
+        "rkc"
+      ],
+      "auto": true
+    }
+  ],
+  "fun_facts": [
+    {
+      "text": "It moves with a distinct rolling gait that the standard says is unlike any other spaniel's.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "Only one colour is accepted: a rich golden liver, with each hair turning golden at the tip.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "A lively, busy tail action is considered typical of the breed.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "It is the rarest of the land spaniels, and The Royal Kennel Club lists it as a vulnerable native breed.",
+      "src": [
+        "rkc"
+      ]
+    },
+    {
+      "text": "A key founder was Mr A E Fuller, whose estate near Hastings in Sussex gave him reason to breed a spaniel for dense local cover.",
+      "src": [
+        "rkc"
+      ]
+    },
+    {
+      "text": "It is built low and powerful with thick, protective skin so it can push through the thickest undergrowth.",
+      "src": [
+        "rkc"
+      ]
+    },
+    {
+      "text": "It's the only spaniel that 'gives tongue' (barks) while working, which helps its handler track it out of sight; some suspect hound blood.",
+      "src": [
+        "rkc",
+        "ckc"
+      ]
+    },
+    {
+      "text": "After Fuller's death in 1847 his kennel was sold off and the breed grew scarce; it has survived several brushes with extinction.",
+      "src": [
+        "rkc"
+      ]
+    },
+    {
+      "text": "The Sussex is a real talker, with sounds from a sharp bark to a tuneful howl.",
+      "src": [
+        "ckc"
+      ]
+    },
+    {
+      "text": "Despite its very serious expression, it is a cheerful, friendly dog.",
+      "src": [
+        "ckc"
+      ]
+    }
+  ],
+  "_extracted": {
+    "fci": {
+      "temperament": "Kindly disposition, aggression unacceptable.",
+      "general appearance": "Strongly built. Active, energetic dog, whose characteristic movement is a decided roll, and unlike that of any other Spaniel.",
+      "size and weight": "Ideal height at the withers: 38 - 41 cm. Weight: Approximately 23 kgs."
+    },
+    "rkc": {
+      "Size": "Medium",
+      "Exercise": "More than 2 hours per day",
+      "Grooming": "More than once a week",
+      "Coat length": "Medium",
+      "Sheds": "Yes",
+      "Lifespan": "Over 10 years",
+      "Town or country": "Country"
+    },
+    "rkc_text": [
+      "The golden-liver coated Sussex is the rarest of the land spaniels with a rich history. A founding pillar of the breed was Mr A E Fuller of Rosehill Park, near Hastings in Sussex and he developed a spaniel for working in the dense cover of his local terrain and so the Sussex is low to ground and powerfully built with a thick protective skin to get through the densest of undergrowth. He is the only spaniel to give tongue whilst working (some say that there might have been an input of hound blood) and this helps his handler keep track of his whereabouts when not visible.",
+      "When Mr Fuller died in 1847, his dogs were sold and the breed became scarce. Fortunately, despite several periods of threatened extinction, the breed has made progress both in type and numbers in recent years.",
+      "Dogs that were originally trained to find live game and/or to retrieve game that had been shot and wounded. This group is divided into four categories - Retrievers, Spaniels, Hunt/Point/Retrieve, Pointers and Setters - although many of the breeds are capable of doing the same work as the other sub-groups. They make good companions, their temperament making them ideal all-round family dogs.",
+      "Category 0: Breeds with no NBS colour registration options. Read more about Colour Watch.",
+      "Non-breed-standard colour means that the colour is not accepted within the breed standard and whilst some dogs within the breed may be this colour it is advised to only select a dog that fits within the breed standards for all points.",
+      "Colour is only one consideration when picking a breed or individual dog, health and temperament should always be a priority over colour.",
+      "You can also view the inbreeding coefficient calculation for a puppy's parents, or for a dog you're thinking of breeding from.",
+      "You can read more about the breeding for health framework here, and watch this space as we update and progress this framework to apply to your breed",
+      "Currently no points of concern specific to this breed have been identified for special attention by judges, other than those covered routinely by The Kennel Club's breed standard.",
+      "There are not currently any additional breed specific restrictions in place for this breed.",
+      "Looking for a Spaniel (Sussex)? Explore our list of puppies and rescue dogs for sale near you.",
+      "Use our Find a Club service to locate a breed club who can offer support and advice for the breed you're interested in.",
+      "The Royal Kennel Club's Find a Puppy service connects you with breeders who have puppies available. Search our register, and let's help you find your new best friend.",
+      "At Royal Kennel Club Pet Insurance, we want you to focus on getting the best possible treatment for your dog without worrying about the cost."
+    ],
+    "ckc_text": {
+      "Summary": "Among the rarest of purebreds, the dignified Sussex takes its name from the county of Sussex in England, where it was created to be a rugged sporting dog that the hunter could follow comfortably on foot.",
+      "Origin": "The Sussex Spaniel is noted for two distinct characteristics. The first is his unique golden-liver colour and the other is the unspaniel-like habit of ‘giving tongue’ when he scents game. Hound genes in his background may account for the breed’s tendency to sound off. To this day, the Sussex is a talker, possessing a full repertoire of sounds from a sharp bark to a melodious howl. Among the rarest of purebreds, the Sussex takes his name from the English county of Sussex, where he was developed to be a rugged sporting dog the hunter could follow comfortably on foot.",
+      "Temperament": "Although he sports an intensely serious expression, the Sussex is a cheerful, friendly dog. He has a mind of his own, but can be quite tractable.",
+      "Activity Level": "Bred to be somewhat slow moving, the Sussex can still be quite nimble. He was bred to flush pheasants from thick brush and can demonstrate a fair amount of power. Like most sporting dogs, he thrives on outdoor activity.",
+      "Coat": "The body coat is abundant and may be flat or slightly waved. The legs are moderately feathered and the ears are covered with soft, wavy hair.",
+      "Colour": "Golden liver",
+      "Grooming": "The coat needs regular brushing to remove dead hairs."
+    },
+    "akc_text": {
+      "Summary": "“Placid, affectionate, even-tempered, true-blue, loyal” — all are words used to describe the Sussex Spaniel, a slow-but-steady hunter and congenial housedog. His frowning expression is delightfully at odds with a typically cheerful nature.",
+      "General Appearance": "Its short legs, massive build, long body, and habit of giving tongue when on scent made the breed ideally suited to penetrating the dense undergrowth and flushing game within range of the gun. Strength, maneuverability, and desire were essential for this purpose. Although it has never gained great popularity in numbers, the Sussex Spaniel continues today essentially unchanged in character and general appearance from those 19th century sporting dogs. The Sussex Spaniel presents a long and low, rectangular and rather massive appearance coupled with free movements and nice tail action. The breed has a somber and serious expression. The rich golden liver color is unique to the breed.",
+      "Coat": "The body coat is abundant, flat or slightly waved, with no tendency to curl. The legs are moderately well-feathered, but clean below the hocks. The ears are furnished with soft, wavy hair. The neck has a well-marked frill in the coat. The tail is thickly covered with moderately long feather. No trimming is acceptable except to shape foot feather, or to remove feather between the pads or between the hock and the feet. The feather between the toes must be left in sufficient length to cover the nails."
+    }
+  },
+  "_review_notes": "Thin sources: FCI No. 127 only (no RKC page cached). Weight removed: FCI gives only 'approximately 23 kg'. Height 38-41 cm is FCI's ideal range. No lifespan or health source yet. 2026-12-21: auto weight [23, 23] removed again (FCI 'approximately 23 kg' only).",
+  "_provisional": true
+}

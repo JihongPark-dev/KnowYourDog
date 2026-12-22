@@ -1,0 +1,84 @@
+{
+  "id": "chicken_lettuce_cilantro_shreds",
+  "status": "draft",
+  "title": "Chicken shreds with lettuce & cilantro",
+  "summary": "Plain shredded chicken tossed with chopped lettuce and a few cilantro leaves for a fresh protein topper.",
+  "kind": "topper",
+  "ingredients": [
+    {
+      "ingredient": "chicken_breast",
+      "grams": 120,
+      "note": "cooked, boneless, skinless"
+    },
+    {
+      "ingredient": "lettuce",
+      "grams": 50,
+      "note": "washed, finely chopped"
+    },
+    {
+      "ingredient": "cilantro",
+      "grams": 2,
+      "note": "a few leaves, no stems"
+    },
+    {
+      "ingredient": "water",
+      "grams": 500
+    }
+  ],
+  "steps": [
+    "Simmer a skinless, boneless chicken breast in plain water for 15–20 minutes until cooked through (74 °C / 165 °F inside).",
+    "Cool, then shred into thin strands with two forks.",
+    "Toss with finely chopped lettuce and a few chopped cilantro leaves.",
+    "Spoon a little over your dog's usual food."
+  ],
+  "active_minutes": 10,
+  "passive_minutes": 20,
+  "yield": {
+    "count": 12,
+    "unit": "tablespoon"
+  },
+  "life_stages": [
+    "adult",
+    "senior"
+  ],
+  "tags": [
+    "stovetop",
+    "high_protein"
+  ],
+  "storage": "Refrigerate in a sealed container and use within 3 days, or freeze in portions for up to 1 month.",
+  "sources": {
+    "akc_chicken": {
+      "title": "AKC: Can Dogs Eat Chicken?",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-chicken/"
+    },
+    "akc_cilantro": {
+      "title": "AKC: Can Dogs Eat Cilantro?",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-cilantro/"
+    },
+    "akc_lettuce": {
+      "title": "AKC: Can Dogs Eat Lettuce?",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-lettuce/"
+    }
+  },
+  "safety_notes": [
+    {
+      "text": "Use boneless, unseasoned cooked chicken.",
+      "src": [
+        "akc_chicken"
+      ]
+    },
+    {
+      "text": "Wash lettuce and chop it small; plain leaves only, and too much may cause diarrhea.",
+      "src": [
+        "akc_lettuce"
+      ]
+    },
+    {
+      "text": "Use only a few cilantro leaves and no stems; too much can upset the stomach.",
+      "src": [
+        "akc_cilantro"
+      ]
+    }
+  ],
+  "image_prompt": "Fine strands of white shredded chicken mixed with chopped green lettuce and cilantro leaves in a small bowl."
+}

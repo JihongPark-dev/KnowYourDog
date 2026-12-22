@@ -1,0 +1,65 @@
+{
+  "id": "frozen_peach_blackberry_drops",
+  "status": "draft",
+  "title": "Frozen peach & blackberry drops",
+  "summary": "Fresh peach and blackberries blended into small purple drops and frozen.",
+  "kind": "treat",
+  "ingredients": [
+    {
+      "ingredient": "peach",
+      "grams": 150,
+      "note": "fresh, no pit or stem"
+    },
+    {
+      "ingredient": "blackberries",
+      "grams": 60,
+      "note": "fresh, washed"
+    }
+  ],
+  "steps": [
+    "Blend the peach and blackberries until smooth.",
+    "Spoon 15 small drops onto a lined tray and freeze for 2 hours, then move them to a container."
+  ],
+  "active_minutes": 10,
+  "passive_minutes": 120,
+  "yield": {
+    "count": 15,
+    "unit": "bite"
+  },
+  "life_stages": [
+    "adult",
+    "senior"
+  ],
+  "tags": [
+    "frozen",
+    "no_cook",
+    "low_calorie",
+    "summer"
+  ],
+  "storage": "Keep frozen in a sealed container or bag and use within a month.",
+  "sources": {
+    "akc_blackberries": {
+      "title": "AKC: Can Dogs Eat Blackberries?",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-blackberries/"
+    },
+    "akc_peach": {
+      "title": "AKC: Can Dogs Eat Peaches?",
+      "url": "https://www.akc.org/expert-advice/advice/can-dogs-eat-peaches/"
+    }
+  },
+  "safety_notes": [
+    {
+      "text": "Use fresh peach flesh only; the pit, stem and leaves are dangerous, and canned peaches are out.",
+      "src": [
+        "akc_peach"
+      ]
+    },
+    {
+      "text": "Freeze fresh blackberries yourself; ready-frozen berries often contain added sugar or xylitol.",
+      "src": [
+        "akc_blackberries"
+      ]
+    }
+  ],
+  "image_prompt": "Small frozen purple-pink fruit drops on a parchment-lined tray with a fresh peach slice beside them."
+}

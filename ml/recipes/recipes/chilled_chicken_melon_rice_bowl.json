@@ -1,0 +1,86 @@
+{
+  "id": "chilled_chicken_melon_rice_bowl",
+  "status": "draft",
+  "title": "Chilled chicken & melon rice bowl",
+  "summary": "A cool summer bowl of chicken and rice with cucumber and a few cantaloupe cubes, for an occasional swap for part of a meal.",
+  "kind": "special_meal",
+  "ingredients": [
+    {
+      "ingredient": "chicken_breast",
+      "grams": 150,
+      "note": "cooked, boneless, diced small"
+    },
+    {
+      "ingredient": "white_rice",
+      "grams": 160,
+      "note": "cooked, chilled"
+    },
+    {
+      "ingredient": "cucumber",
+      "grams": 80,
+      "note": "diced small"
+    },
+    {
+      "ingredient": "cantaloupe",
+      "grams": 50,
+      "note": "no rind or seeds, diced small"
+    }
+  ],
+  "steps": [
+    "Mix the chilled rice and diced chicken.",
+    "Top with cucumber and a small scatter of cantaloupe cubes.",
+    "Serve cool from the fridge, not icy.",
+    "Serve it now and then in place of part of a regular meal; it is not a complete diet."
+  ],
+  "active_minutes": 10,
+  "passive_minutes": 0,
+  "yield": {
+    "count": 4,
+    "unit": "portion"
+  },
+  "life_stages": [
+    "adult",
+    "senior"
+  ],
+  "tags": [
+    "no_cook",
+    "summer",
+    "high_protein"
+  ],
+  "storage": "Refrigerate in a sealed container and use within 3 days.",
+  "sources": {
+    "akc_chicken": {
+      "title": "AKC: Can Dogs Eat Chicken?",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-chicken/"
+    },
+    "akc_cantaloupe": {
+      "title": "AKC: Can Dogs Eat Cantaloupe?",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-cantaloupe/"
+    },
+    "akc_rice": {
+      "title": "AKC: Can Dogs Eat Rice?",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-rice/"
+    }
+  },
+  "safety_notes": [
+    {
+      "text": "Use plain cooked chicken with no bones and no seasoning.",
+      "src": [
+        "akc_chicken"
+      ]
+    },
+    {
+      "text": "Remove the rind and seeds and keep the melon share small, as it is sugary.",
+      "src": [
+        "akc_cantaloupe"
+      ]
+    },
+    {
+      "text": "Plain cooked white rice is a mild food that is easy on upset stomachs.",
+      "src": [
+        "akc_rice"
+      ]
+    }
+  ],
+  "image_prompt": "A chilled bowl of rice and diced chicken topped with pale green cucumber cubes and orange cantaloupe pieces."
+}

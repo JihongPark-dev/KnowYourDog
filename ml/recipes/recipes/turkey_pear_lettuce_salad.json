@@ -1,0 +1,80 @@
+{
+  "id": "turkey_pear_lettuce_salad",
+  "status": "draft",
+  "title": "Turkey, pear & lettuce crunch salad",
+  "summary": "A chopped salad of plain turkey, fresh pear and lettuce, served as a small topper.",
+  "kind": "topper",
+  "ingredients": [
+    {
+      "ingredient": "turkey_breast",
+      "grams": 80,
+      "note": "cooked, skin and fat removed"
+    },
+    {
+      "ingredient": "pear",
+      "grams": 80,
+      "note": "core and seeds removed"
+    },
+    {
+      "ingredient": "lettuce",
+      "grams": 40,
+      "note": "washed"
+    }
+  ],
+  "steps": [
+    "Use leftover plain cooked turkey and dice it small.",
+    "Core the pear, remove every seed and dice it.",
+    "Wash and finely chop the lettuce, then mix everything together.",
+    "Spoon a little over your dog's usual food."
+  ],
+  "active_minutes": 10,
+  "passive_minutes": 0,
+  "yield": {
+    "count": 6,
+    "unit": "portion"
+  },
+  "life_stages": [
+    "adult",
+    "senior"
+  ],
+  "tags": [
+    "no_cook",
+    "high_protein"
+  ],
+  "storage": "Keep covered in the fridge and use within 3 days.",
+  "sources": {
+    "akc_turkey": {
+      "title": "AKC: Can Dogs Eat Turkey? Benefits, Risks, and Safety Tips",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-turkey/"
+    },
+    "akc_pear": {
+      "title": "AKC: Can Dogs Eat Pears?",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-pears/"
+    },
+    "akc_lettuce": {
+      "title": "AKC: Can Dogs Eat Lettuce?",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-lettuce/"
+    }
+  },
+  "safety_notes": [
+    {
+      "text": "Use plain cooked turkey with the skin, fat and bones removed.",
+      "src": [
+        "akc_turkey"
+      ]
+    },
+    {
+      "text": "Remove the pear seeds and core; fresh pears only, as canned ones are too sugary.",
+      "src": [
+        "akc_pear"
+      ]
+    },
+    {
+      "text": "Wash lettuce well and chop it; whole leaves are hard to digest, and too much may cause diarrhea.",
+      "src": [
+        "akc_lettuce"
+      ]
+    }
+  ],
+  "image_prompt": "A small bowl of chopped pale turkey, diced pear and bright green chopped lettuce."
+}

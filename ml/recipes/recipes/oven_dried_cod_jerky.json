@@ -1,0 +1,57 @@
+{
+  "id": "oven_dried_cod_jerky",
+  "status": "draft",
+  "title": "Oven-dried cod jerky",
+  "summary": "Plain white fish poached, then dried low and slow into light, chewy strips.",
+  "kind": "treat",
+  "ingredients": [
+    {
+      "ingredient": "cod",
+      "grams": 250,
+      "note": "boneless, skinless fillet"
+    },
+    {
+      "ingredient": "water",
+      "grams": 800,
+      "note": "for poaching"
+    }
+  ],
+  "steps": [
+    "Poach the cod in simmering water for about 8 minutes, until opaque and cooked through.",
+    "Cool, check carefully for bones, and pull or cut into thin strips about 1 cm wide.",
+    "Lay on a lined tray and dry at 100 °C (210 °F) for about 2 hours, turning once, until dry and firm.",
+    "Cool completely before storing."
+  ],
+  "active_minutes": 15,
+  "passive_minutes": 130,
+  "yield": {
+    "count": 25,
+    "unit": "chew"
+  },
+  "life_stages": [
+    "adult"
+  ],
+  "tags": [
+    "baked",
+    "chewy",
+    "high_protein",
+    "low_calorie",
+    "make_ahead"
+  ],
+  "storage": "Store in an airtight container in the fridge and use within a week.",
+  "sources": {
+    "akc_fish": {
+      "title": "AKC: Can Dogs Eat Fish?",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-fish/"
+    }
+  },
+  "safety_notes": [
+    {
+      "text": "Cook the fish fully with no oil or seasoning and remove every bone.",
+      "src": [
+        "akc_fish"
+      ]
+    }
+  ],
+  "image_prompt": "Thin pale golden strips of dried white fish laid out on parchment, rustic wooden tray, soft daylight."
+}

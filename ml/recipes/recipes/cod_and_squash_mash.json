@@ -1,0 +1,67 @@
+{
+  "id": "cod_and_squash_mash",
+  "status": "draft",
+  "title": "Cod & butternut squash mash",
+  "summary": "A soft, gentle mash of flaked white cod and roasted butternut squash for cold days.",
+  "kind": "topper",
+  "ingredients": [
+    {
+      "ingredient": "cod",
+      "grams": 120,
+      "note": "cooked, skinless, all bones removed"
+    },
+    {
+      "ingredient": "butternut_squash",
+      "grams": 200,
+      "note": "peeled, seeds removed, cooked"
+    }
+  ],
+  "steps": [
+    "Peel the squash, scoop out the seeds and cut into cubes.",
+    "Steam or boil the squash until very soft, about 15 minutes, then mash.",
+    "Poach the cod in plain water until it flakes easily; check carefully for bones.",
+    "Fold the flaked cod into the squash and cool before serving."
+  ],
+  "active_minutes": 15,
+  "passive_minutes": 15,
+  "yield": {
+    "count": 16,
+    "unit": "tablespoon"
+  },
+  "life_stages": [
+    "puppy",
+    "adult",
+    "senior"
+  ],
+  "tags": [
+    "stovetop",
+    "soft",
+    "winter"
+  ],
+  "storage": "Refrigerate in a sealed container and use within 3 days.",
+  "sources": {
+    "akc_fish": {
+      "title": "AKC: Can Dogs Eat Fish?",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-fish/"
+    },
+    "akc_squash": {
+      "title": "AKC: Can Dogs Eat Squash?",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-squash/"
+    }
+  },
+  "safety_notes": [
+    {
+      "text": "Cook fish fully with no oil or seasoning and remove every bone.",
+      "src": [
+        "akc_fish"
+      ]
+    },
+    {
+      "text": "Take the seeds and skin off the squash and serve it cooked and plain.",
+      "src": [
+        "akc_squash"
+      ]
+    }
+  ],
+  "image_prompt": "Smooth orange butternut squash mash with flakes of white cod folded through, in a small bowl, cozy winter light."
+}

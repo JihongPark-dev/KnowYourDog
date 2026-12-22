@@ -1,0 +1,226 @@
+{
+  "id": "great_pyrenees",
+  "status": "verified",
+  "reviewed_by": "JihongPark-dev (provisional: owner sign-off, not checked line by line)",
+  "reviewed_on": "2026-12-21",
+  "sources": {
+    "fci": {
+      "title": "FCI breed standard No. 137: Chien De Montagne Des Pyrenees",
+      "url": "https://www.fci.be/Nomenclature/Standards/137g02-en.pdf"
+    },
+    "rkc": {
+      "title": "The Royal Kennel Club: Great Pyrenees breed information",
+      "url": "https://www.royalkennelclub.com/search/breeds-a-to-z/breeds/pastoral/pyrenean-mountain-dog/"
+    },
+    "ckc": {
+      "title": "Canadian Kennel Club: Great Pyrenees breed information",
+      "url": "https://www.ckc.ca/en/breed/great-pyrenees/"
+    },
+    "akc": {
+      "title": "American Kennel Club: Great Pyrenees breed information",
+      "url": "https://www.akc.org/dog-breeds/great-pyrenees/"
+    }
+  },
+  "facts": {
+    "origin": {
+      "value": "France",
+      "src": [
+        "fci"
+      ],
+      "auto": true
+    },
+    "bred_for": {
+      "value": "Flock guardian in the mountains, protecting sheep from predators",
+      "src": [
+        "fci",
+        "rkc"
+      ]
+    },
+    "energy": {
+      "value": "moderate",
+      "src": [
+        "rkc"
+      ],
+      "auto": true
+    },
+    "grooming": {
+      "value": "moderate",
+      "src": [
+        "rkc"
+      ],
+      "auto": true
+    },
+    "height_cm": {
+      "value": [65, 80],
+      "src": [
+        "fci"
+      ]
+    },
+    "temperament": {
+      "value": "Gentle, strong and devoted, with an independent streak",
+      "src": [
+        "fci",
+        "rkc"
+      ]
+    },
+    "coat": {
+      "value": "Thick, flat, fairly long coat with dense undercoat; white, or white with grey, pale yellow or orange patches",
+      "src": [
+        "fci"
+      ]
+    },
+    "lifespan_years": {
+      "value": [10, 12],
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "barking": {
+      "value": "moderate",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "shedding": {
+      "value": "moderate",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "trainability": {
+      "value": "moderate",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    }
+  },
+  "health": [
+    {
+      "condition": "Recommended health screening",
+      "note": "Breeding dogs of this breed are recommended to have: Elbow testing (for elbow dysplasia) using the BVA/KC Elbow Dysplasia Scheme; Eye testing using the BVA/KC/ISDS Eye Scheme; Hip testing (for hip dysplasia) using the BVA/KC Hip Dysplasia Scheme. Ask the breeder for results.",
+      "src": [
+        "rkc"
+      ],
+      "auto": true
+    }
+  ],
+  "fun_facts": [
+    {
+      "text": "Louis XIV named it the Royal Dog of France.",
+      "src": [
+        "fci",
+        "rkc"
+      ]
+    },
+    {
+      "text": "During World War II the French Army used it as a messenger and pack dog.",
+      "src": [
+        "rkc"
+      ]
+    },
+    {
+      "text": "It is said to have smuggled goods across the Pyrenees on paths too hard for people, avoiding customs posts.",
+      "src": [
+        "rkc"
+      ]
+    },
+    {
+      "text": "Each hind leg has double dewclaws.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "It guarded castles in the Middle Ages, and the 14th-century writer Gaston Phoebus mentions it.",
+      "src": [
+        "fci",
+        "ckc"
+      ]
+    },
+    {
+      "text": "Today's standard is still very close to the one registered in 1923.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "Among pastoral breeds, it is one of the tallest.",
+      "src": [
+        "rkc"
+      ]
+    },
+    {
+      "text": "This big white guardian has been nicknamed an animated snowdrift.",
+      "src": [
+        "ckc"
+      ]
+    },
+    {
+      "text": "It is thought to descend from Molossian hounds that the Romans brought to Spain.",
+      "src": [
+        "ckc"
+      ]
+    },
+    {
+      "text": "It was rarely seen outside its home mountains until the 1930s, when good breeding stock was imported to the US.",
+      "src": [
+        "ckc"
+      ]
+    }
+  ],
+  "_extracted": {
+    "fci": {
+      "brief historical summary": "Present in the Pyrenees from time immemorial, known in the Middle Ages and used as a guardian of castles, it is mentioned by Gaston Phoebus in the 14th century. Already appreciated as a companion dog in the 17th century, it reached glorious heights at the court of Louis XIV. The first detailed description of this breed dates from 1897 in the book by Count de Bylandt. Ten years later the first breed clubs were set up and in 1923 the Réunion of Pyrenean Dog Fanciers ( Réunion des Amateurs de Chiens Pyrénées – R.A.C.P.), at the instigation of Mr Bernard Sénac- Lagrange, registered the official standard with the SCC (Société Centrale Canine, French K.C.) the current standard is still very close to the standard worked out in 1923, only a few clarifying amendments having been made.",
+      "temperament": "Used on its own to guarantee the protection of flocks from attacks by predators, its selection depended on its aptitude for guarding and dissuading as much as on its attachment to the flock. The resulting main qualities are strength and agility, allied to gentleness and attachment to those it is protecting. This protecting dog has a propensity for independence and a sense of initiative which demand a certain degree of authority from its owner.",
+      "general appearance": "Dog of great size, imposing and strongly built, but not without a certain elegance.",
+      "size and weight": "Height at withers: Males: from 70 cm to 80 cm. Females: from 65 cm to 75 cm. A tolerance of + 2 cm is allowed for perfectly typed specimens."
+    },
+    "rkc": {
+      "Size": "Large",
+      "Exercise": "Up to 1 hour per day",
+      "Grooming": "More than once a week",
+      "Coat length": "Medium",
+      "Sheds": "Yes",
+      "Lifespan": "Under 10 years",
+      "Town or country": "Either"
+    },
+    "rkc_text": [
+      "One of the tallest of the pastoral breeds, the Pyrenean was guarding flocks in the Pyrenees from the Middle Ages. Gentle and elegant, he found favour in the Royal Courts and palaces of the nobility. Louis XIV named him the Royal Dog of France. A calm and gentle worker, the Pyrenean was used as a messenger dog and as a pack dog by the French Army in World War II. It has also been suggested that the Pyrenean was used as a smuggler to carry large packs of forbidden goods from one side of the Pyrenees to the other, taking paths which were inaccessible to humans and so avoiding the customs’ checkpoints.",
+      "The Pastoral Group consists of herding dogs that are associated with working cattle, sheep, reindeer and other cloven footed animals.",
+      "Usually this type of dog has a weatherproof double coat to protect it from the elements when working in severe conditions. Breeds such as the Collie family, Old English Sheepdogs and Samoyeds who have been herding reindeer for centuries are but a few included in this group.",
+      "Category 0: Breeds with no NBS colour registration options. Read more about Colour Watch.",
+      "Non-breed-standard colour means that the colour is not accepted within the breed standard and whilst some dogs within the breed may be this colour it is advised to only select a dog that fits within the breed standards for all points.",
+      "Colour is only one consideration when picking a breed or individual dog, health and temperament should always be a priority over colour.",
+      "This breed can be affected by conformational concerns, more information can be found here.",
+      "You can also view the inbreeding coefficient calculation for a puppy's parents, or for a dog you're thinking of breeding from.",
+      "You can read more about the breeding for health framework here, and watch this space as we update and progress this framework to apply to your breed",
+      "Currently no points of concern specific to this breed have been identified for special attention by judges, other than those covered routinely by The Kennel Club breed standard.",
+      "There are not currently any additional breed specific restrictions in place for this breed.",
+      "Looking for a Pyrenean Mountain Dog? Explore our list of puppies and rescue dogs for sale near you.",
+      "Use our Find a Club service to locate a breed club who can offer support and advice for the breed you're interested in.",
+      "The Royal Kennel Club's Find a Puppy service connects you with breeders who have puppies available. Search our register, and let's help you find your new best friend.",
+      "At Royal Kennel Club Pet Insurance, we want you to focus on getting the best possible treatment for your dog without worrying about the cost."
+    ],
+    "ckc_text": {
+      "Summary": "The Pyr is a beautiful descendant of the Molossian hounds that were brought to Spain by the Romans and became established in the Pyrenean Mountains on the Franco-Spanish border.",
+      "Origin": "The handsome animated snowdrift known as the Great Pyrenees descended from the Molossian hounds brought to Spain by the Romans. They became established in the Pyrenean Mountains on the Franco-Spanish border and bred pure there for centuries. The Pyr was used to protect sheep from predators and guard fortresses during the Middle Ages. While on a visit to a spa in the Pyrenees in the 18th century, the Dauphin of France was so entranced by the breed that he took some puppies home and the breed became the official dog of the court of Louis XIV. Little was seen of the breed outside its homeland until the 1930s when some excellent breeding stock was imported to the U.S.",
+      "Temperament": "Gentle and docile with those it knows, the Pyr is recognized as a breed that moulds itself to the moods and desires of its human companions. As a guard dog, it shows courage and a natural protectiveness.",
+      "Activity Level": "Easily trained, the Pyr is a serious dog in both work and play. It displays a calm nature with those it knows. Regular outdoor exercise is a good idea for this majestic dog.",
+      "Coat": "Created to withstand severe weather, the outer coat is long, flat, thick and coarse. It may be straight or undulate slightly. Underneath the weather-resistant outer coat is a heavy, fine, white undercoat for insulation.",
+      "Colour": "White, White with badger markings, White, biscuit markings, White, grey markings, White, tan markings",
+      "Grooming": "Lots of brushing is needed to remove dead hair and keep shedding to a minimum. Because the Pyr is essentially an outdoor breed, almost constant shedding can be a problem with the Pyr that spends part of the time indoors.",
+      "Health": "OCD, Hip Dysplasia, NDG"
+    },
+    "akc_text": {
+      "Summary": "The Great Pyrenees is a large, thickly coated, and immensely powerful working dog bred to deter sheep-stealing wolves and other predators on snowy mountaintops. Pyrs today are mellow companions and vigilant guardians of home and family.",
+      "General Appearance": "The Great Pyrenees dog conveys the distinct impression of elegance and unsurpassed beauty combined with great overall size and majesty. He has a white or principally white coat that may contain markings of badger, gray, or varying shades of tan. He possesses a keen intelligence and a kindly, while regal, expression. Exhibiting a unique elegance of bearing and movement, his soundness and coordination show unmistakably the purpose for which he has been bred, the strenuous work of guarding the flocks in all kinds of weather on the steep mountain slopes of the Pyrenees.",
+      "Coat": "The weather resistant double coat consists of a long, flat, thick, outer coat of coarse hair, straight or slightly undulating, and lying over a dense, fine, woolly undercoat. The coat is more profuse about the neck and shoulders where it forms a ruff or mane which is more pronounced in males. Longer hair on the tail forms a plume. There is feathering along the back of the front legs and along the back of the thighs, giving a \"pantaloon\" effect. The hair on the face and ears is shorter and of finer texture. Correctness of coat is more important than abundance of coat. Faults - Curly coat. Stand-off coat (Samoyed type)."
+    }
+  },
+  "_review_notes": "Drafted from the FCI standard and Royal Kennel Club page. Weight omitted: FCI gives no weight. Height = FCI 65-80 cm (+2 cm tolerance ignored). Lifespan omitted: RKC only states 'Under 10 years'. 2026-12-21 CKC: CKC says the Dauphin brought puppies to court after an 18th-century spa visit, while FCI places its rise at the court of Louis XIV (17th century) - Dauphin story not added.",
+  "_provisional": true
+}

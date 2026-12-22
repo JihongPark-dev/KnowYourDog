@@ -1,0 +1,222 @@
+{
+  "id": "norwegian_elkhound",
+  "status": "verified",
+  "reviewed_by": "JihongPark-dev (provisional: owner sign-off, not checked line by line)",
+  "reviewed_on": "2026-12-21",
+  "sources": {
+    "fci": {
+      "title": "FCI breed standard No. 242: Norsk Elghund Grå",
+      "url": "https://www.fci.be/Nomenclature/Standards/242g05-en.pdf"
+    },
+    "rkc": {
+      "title": "The Royal Kennel Club: Norwegian Elkhound breed information",
+      "url": "https://www.royalkennelclub.com/search/breeds-a-to-z/breeds/hound/norwegian-elkhound/"
+    },
+    "ckc": {
+      "title": "Canadian Kennel Club: Norwegian Elkhound breed information",
+      "url": "https://www.ckc.ca/en/breed/norwegian-elkhound/"
+    },
+    "akc": {
+      "title": "American Kennel Club: Norwegian Elkhound breed information",
+      "url": "https://www.akc.org/dog-breeds/norwegian-elkhound/"
+    }
+  },
+  "facts": {
+    "origin": {
+      "value": "Norway",
+      "src": [
+        "fci"
+      ],
+      "auto": true
+    },
+    "bred_for": {
+      "value": "Hunting dog for tracking elk",
+      "src": [
+        "fci",
+        "rkc"
+      ]
+    },
+    "height_cm": {
+      "value": [49.0, 52.0],
+      "src": [
+        "fci"
+      ],
+      "auto": true
+    },
+    "energy": {
+      "value": "moderate",
+      "src": [
+        "rkc"
+      ],
+      "auto": true
+    },
+    "grooming": {
+      "value": "moderate",
+      "src": [
+        "rkc"
+      ],
+      "auto": true
+    },
+    "temperament": {
+      "value": "Fearless, energetic and brave",
+      "src": [
+        "fci"
+      ]
+    },
+    "coat": {
+      "value": "Thick, coarse grey coat with black hair tips, a soft undercoat and lighter 'harness' marking",
+      "src": [
+        "fci"
+      ]
+    },
+    "lifespan_years": {
+      "value": [12, 15],
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "barking": {
+      "value": "high",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "shedding": {
+      "value": "moderate",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "trainability": {
+      "value": "high",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    }
+  },
+  "health": [
+    {
+      "condition": "Recommended health screening",
+      "note": "Breeding dogs of this breed are recommended to have: DNA test for Primary open angle glaucoma (POAG-2); DNA test for Progressive retinal atrophy (prcd-PRA); DNA test for chondrodysplasia (CDSL); Eye testing using the BVA/KC/ISDS Eye Scheme; Hip testing (for hip dysplasia) using the BVA/KC Hip Dysplasia Scheme. Ask the breeder for results.",
+      "src": [
+        "rkc"
+      ],
+      "auto": true
+    }
+  ],
+  "fun_facts": [
+    {
+      "text": "Stone Age dog skeletons very like today's Elkhound have been found in Norway.",
+      "src": [
+        "rkc",
+        "ckc"
+      ]
+    },
+    {
+      "text": "Long Norway's favourite hunting dog, it tracks elk and puts its resonant bark to good use.",
+      "src": [
+        "rkc"
+      ]
+    },
+    {
+      "text": "Its grey colour comes from black tips on the hairs of the outer coat.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "The 'harness marking' is a lighter stripe about 5 cm wide from withers to elbow, where the hairs lack black tips.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "In the Nordic countries it can still take part in working trials for hunting dogs.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "It is honoured as Norway's national dog.",
+      "src": [
+        "ckc"
+      ]
+    },
+    {
+      "text": "Its Spitz-type forebears go back in Scandinavia at least to the Viking age (AD 800-1000).",
+      "src": [
+        "ckc"
+      ]
+    },
+    {
+      "text": "Its Norwegian name, Elghund, means 'moose dog'.",
+      "src": [
+        "ckc"
+      ]
+    },
+    {
+      "text": "Besides hunting moose and bear, it has pulled sleds, guarded homes and helped in mountain rescue.",
+      "src": [
+        "ckc"
+      ]
+    },
+    {
+      "text": "A tireless outdoor type, it likes having a job to do.",
+      "src": [
+        "ckc"
+      ]
+    }
+  ],
+  "_review_notes": "Height [49, 52] uses the FCI ideal heights (females 49, males 52 cm); FCI gives no range. No weight in FCI. Lifespan omitted: RKC only says 'Over 10 years'. 2026-12-21 CKC: Fun facts added from the CKC page.",
+  "_extracted": {
+    "fci": {
+      "temperament": "Fearless, energetic, brave.",
+      "general appearance": "A typical Spitz. Compact and short body, squarely built. Elastic, good rise of neck. Erect ears. Coat thick and abundant, but not bristling or long. Tail is tightly curled over the back.",
+      "size and weight": "Height at the withers: Males: Ideal height 52 cm. Females: Ideal height 49 cm."
+    },
+    "rkc": {
+      "Size": "Medium",
+      "Exercise": "Up to 1 hour per day",
+      "Grooming": "More than once a week",
+      "Coat length": "Medium",
+      "Sheds": "Yes",
+      "Lifespan": "Over 10 years",
+      "Town or country": "Either"
+    },
+    "rkc_text": [
+      "In Norway, Stone Age skeletons of dogs very similar to the modern Elkhound have been found which suggest that the breed is ancient and unchanged. Spitz like with a distinctive grey coat, the Elkhound is athletic and strong.",
+      "The breed has long been the favoured hunting dog in Norway, used by hunters to track Elk, when his resonant bark comes into good use.",
+      "Breeds originally used for hunting either by scent or by sight. The scent hounds include the Beagle and Bloodhound and the sight hounds such breeds as the Whippet and Greyhound. Many of them enjoy a significant amount of exercise and can be described as dignified, aloof but trustworthy companions.",
+      "Category 0: Breeds with no NBS colour registration options. Read more about Colour Watch.",
+      "Non-breed-standard colour means that the colour is not accepted within the breed standard and whilst some dogs within the breed may be this colour it is advised to only select a dog that fits within the breed standards for all points.",
+      "Colour is only one consideration when picking a breed or individual dog, health and temperament should always be a priority over colour.",
+      "You can also view the inbreeding coefficient calculation for a puppy's parents, or for a dog you're thinking of breeding from.",
+      "You can read more about the breeding for health framework here, and watch this space as we update and progress this framework to apply to your breed",
+      "Currently no points of concern specific to this breed have been identified for special attention by judges, other than those covered routinely by The Kennel Club's breed standard.",
+      "There are not currently any additional breed specific restrictions in place for this breed.",
+      "Looking for a Norwegian Elkhound? Explore our list of puppies and rescue dogs for sale near you.",
+      "Use our Find a Club service to locate a breed club who can offer support and advice for the breed you're interested in.",
+      "The Royal Kennel Club's Find a Puppy service connects you with breeders who have puppies available. Search our register, and let's help you find your new best friend.",
+      "At Royal Kennel Club Pet Insurance, we want you to focus on getting the best possible treatment for your dog without worrying about the cost."
+    ],
+    "ckc_text": {
+      "Summary": "Honoured as the national dog of Norway, the Norwegian Elkhound descends from Spitz-type dogs that have been known in Scandinavia since Viking times (AD 800-1000).",
+      "Origin": "The Norwegian Elkhound has been honoured as the national dog of Norway. He descends from Spitz-type dogs known in Scandinavia since Viking times (AD 800-1000) and perhaps even earlier since archaeological findings in west Norway included two dog skeletons dating to 4000 to 5000 BC that are similar in structure to today’s Elkhounds. In their homeland, Elkhounds have been used to pull sleds, guard home and family, do mountain rescue and hunt big game such as moose and bear as well as smaller quarry. The breed was known as the Elghund, meaning “moose dog” but it became Elkhound in English.",
+      "Temperament": "Bold and energetic, the Elkhound is an excellent family pet and guardian noted for being good with children.",
+      "Activity Level": "A dog of great endurance and stamina, the Elkhound is relatively tireless and likes having a job to do. He’s a rugged outdoor type that needs plenty of exercise.",
+      "Coat": "The coat is thick, rich and hard but smooth-lying. On the head and front of legs, it is short and even.",
+      "Colour": "Black & grey, Black & silver, Black white & silver, Grey, Grey & black, Grey black & silver, Silver, Silver & black overlay, Silver grey & black",
+      "Grooming": "Regular, thorough brushing is the only grooming attention required."
+    },
+    "akc_text": {
+      "Summary": "The Norwegian Elkhound is a robust spitz type known for his lush silver-gray coat and dignified but friendly demeanor. The durable Elkhound is among Europe’s oldest dogs. They sailed with the Vikings and figure in Norse art and legend.",
+      "General Appearance": "The Norwegian Elkhound is a hardy gray hunting dog. In appearance, a typical northern dog of medium size and substance, square in profile, close coupled and balanced in proportions. The head is broad with prick ears, and the tail is tightly curled and carried over the back. The distinctive gray coat is dense and smooth lying. As a hunter, the Norwegian Elkhound has the courage, agility and stamina to hold moose and other big game at bay by barking and dodging attack, and the endurance to track for long hours in all weather over rough and varied terrain.",
+      "Coat": "Thick, hard, weather resisting and smooth lying; made up of soft, dense, woolly undercoat and coarse, straight covering hairs. Short and even on head, ears, and front of legs; longest on back of neck, buttocks and underside of tail. The coat is not altered by trimming, clipping or artificial treatment. Trimming of whiskers is optional. In the show ring, presentation in a natural, unaltered condition is essential."
+    }
+  },
+  "_provisional": true
+}

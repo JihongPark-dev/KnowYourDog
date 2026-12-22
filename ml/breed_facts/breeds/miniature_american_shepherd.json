@@ -1,0 +1,190 @@
+{
+  "id": "miniature_american_shepherd",
+  "status": "verified",
+  "reviewed_by": "JihongPark-dev (provisional: owner sign-off, not checked line by line)",
+  "reviewed_on": "2026-12-20",
+  "sources": {
+    "fci": {
+      "title": "FCI breed standard No. 367: Miniature American Shepherd",
+      "url": "https://www.fci.be/Nomenclature/Standards/367g01-en.pdf"
+    },
+    "rkc": {
+      "title": "The Royal Kennel Club: Miniature American Shepherd breed information",
+      "url": "https://www.royalkennelclub.com/search/breeds-a-to-z/breeds/pastoral/miniature-american-shepherd-imp/"
+    },
+    "ckc": {
+      "title": "Canadian Kennel Club: Miniature American Shepherd breed information",
+      "url": "https://www.ckc.ca/en/breed/miniature-american-shepherd/"
+    },
+    "akc": {
+      "title": "American Kennel Club: Miniature American Shepherd breed information",
+      "url": "https://www.akc.org/dog-breeds/miniature-american-shepherd/"
+    }
+  },
+  "facts": {
+    "origin": {
+      "value": "United States (California)",
+      "src": [
+        "fci"
+      ]
+    },
+    "bred_for": {
+      "value": "Herding sheep, goats and other small livestock on farms and ranches",
+      "src": [
+        "fci",
+        "rkc"
+      ]
+    },
+    "height_cm": {
+      "value": [33, 46],
+      "src": [
+        "fci"
+      ]
+    },
+    "grooming": {
+      "value": "moderate",
+      "src": [
+        "rkc"
+      ],
+      "auto": true
+    },
+    "temperament": {
+      "value": "Intelligent, devoted and easily trained; reserved with strangers",
+      "src": [
+        "fci"
+      ]
+    },
+    "coat": {
+      "value": "Medium-length, straight to wavy, weather-resistant double coat; solid or merle, with or without white/tan",
+      "src": [
+        "fci"
+      ]
+    },
+    "lifespan_years": {
+      "value": [12, 13],
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "barking": {
+      "value": "moderate",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "energy": {
+      "value": "high",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "shedding": {
+      "value": "moderate",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "trainability": {
+      "value": "high",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    }
+  },
+  "health": [],
+  "fun_facts": [
+    {
+      "text": "The breed was bred from small Australian Shepherds in 1960s California and was first called the Miniature Australian Shepherd.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "It became a favourite of horse-show travellers, whose small size, loyalty and smarts made it an easy travel companion.",
+      "src": [
+        "fci",
+        "rkc"
+      ]
+    },
+    {
+      "text": "It was given its current name so that it could gain recognition from the American Kennel Club.",
+      "src": [
+        "ckc"
+      ]
+    },
+    {
+      "text": "It shines in dog sports and jobs such as agility, flyball, obedience, herding, scent detection and therapy work.",
+      "src": [
+        "ckc"
+      ]
+    },
+    {
+      "text": "As a former working ranch dog, it can be reserved with some people.",
+      "src": [
+        "ckc"
+      ]
+    }
+  ],
+  "_review_links": [
+    "https://en.wikipedia.org/wiki/Miniature_American_Shepherd"
+  ],
+  "_review_notes": "Drafted from the FCI standard and/or Royal Kennel Club page. Height corrected to cover females (33-43.5 cm) and males (35.5-46 cm). FCI gives no weight range. Lifespan omitted: RKC says 'over 12 years'.",
+  "_extracted": {
+    "fci": {
+      "brief historical summary": "The Miniature American Shepherd was developed in California during the late 1960's with the breeding of small Australian Shepherds. These dogs were bred with a goal of maintaining their small size, active character and intelligence. The breed was first registered with the National Stock Dog Registry in 1980 and was originally called the Miniature Australian Shepherd. By the early 1990's, they had attained nationwide popularity and were shown in various rare-breed organizations. The first parent breed club and registry, MASCUSA, was formed in 1990 and incorporated in 1993. The breed entered the AKC Foundation Stock Service as the Miniature American Shepherd in May 2011. The Miniature American Shepherd Club of the USA (MASCUSA) is the designated national parent club of the American Kennel Club. The breed has been used for herding smaller stock such as sheep and goats, although they have the heart to tackle larger stock as well. Their small size was looked upon with favor, as they could more easily double as a household pet. They became especially popular with equestrians traveling to horse shows, as their intelligence, loyalty, and size made them an excellent travel companion. In this way their popularity spread across the country. Today, the Miniature American Shepherd is established across the U.S. and internationally. It is a breed with a unique identity - an eye catching, versatile little herding dog, equally at home on a ranch or in the city.",
+      "temperament": "The Miniature American Shepherd is intelligent, primarily a working dog of strong herding and guardian instincts. An exceptional companion, he is versatile and easily trained, performing his assigned tasks with great style and enthusiasm. Although reserved with strangers, he does not exhibit shyness. He is a resilient and persistent worker, who adjusts his demeanor and arousal appropriately to the task at hand. With his family he is protective, good natured, devoted and loyal.",
+      "general appearance": "The Miniature American Shepherd is a small size herding dog that originated in the United States. He is slightly longer than tall with bone that is moderate and in proportion to body size and height without extremes. Movement is smooth, easy, and balanced. Exceptional agility combined with strength and stamina allows for working over a variety of terrain. This highly versatile, energetic dog makes an excellent athlete with superior intelligence and a willingness to please those to whom he is devoted. He is both a loyal companion and a biddable worker, which is evident in his watchful expression. The double coat of medium length and coarseness may be solid in color or merled, with or without white and/or tan (copper) markings. He traditionally has a docked or natural bobtail.",
+      "coat": "Moderation is the overall impression of the coat. Hair is of medium texture, straight to wavy, weather resistant, and of medium length. The undercoat varies in quantity with variations in climate. Hair: Hair is short and smooth on the head and front of the legs. The backs of forelegs and breeches are moderately feathered. There is a moderate mane and frill, more pronounced in dogs than in bitches. Hair may be trimmed on the ears, feet, back of hocks, pasterns, and tail, otherwise he is to be shown in a natural coat. Untrimmed whiskers are preferred. Severe Fault - Non-typical coats. Color: Body color: The coloring offers variety and individuality. With no order of preference, the recognized colors are black, blue merle, red, liver and red or liver merle. The merle will exhibit in any amount, marbling, flecks or blotches. Undercoats may be somewhat lighter in color than the topcoat. Asymmetrical markings are not to be faulted. Tan Markings: Tan markings are not required but when present are acceptable in any or all of the following areas: around the eyes, on the feet, legs, chest, muzzle, underside of neck, face, underside of ear, underline of body, under the base of the tail and the breeches. Tan markings vary in shades from creamy beige to dark rust, with no preference. Blending with the base color or merle pattern may be present on the face, legs, feet, and breeches. White Markings: White markings are not required but when present do not dominate. Ticking may be present in ",
+      "size and weight": "Height at the withers: Males: 35.5 cm up to 46 cm at the top of the withers Females: 33 cm up to and including 43.5 cm at the top of the withers. Weight: Healthy weight will vary based on individual size, sex and substance."
+    },
+    "rkc": {
+      "Size": "Medium",
+      "Exercise": "Between 1-2 hours per day",
+      "Grooming": "More than once a week",
+      "Coat length": "Medium",
+      "Sheds": "Yes",
+      "Lifespan": "Over 12 years",
+      "Town or country": "Either"
+    },
+    "rkc_text": [
+      "The Miniature American Shepherd is a compact and highly versatile herding breed, developed in the United States from the selective breeding of smaller Australian Shepherds to preserve their intelligence, agility and strong working instinct in a more manageable size.",
+      "Originally known as the Miniature Australian Shepherd, it became popular within equestrian communities, where its size and reliability made it a practical travelling companion as well as an effective working dog. It has since developed a distinct identity as a recognised breed in its own right.",
+      "Traditionally used for herding smaller livestock such as sheep and goats, it possesses the hallmarks of a pastoral breed, being intelligent, responsive and ready to work. Despite its size, it is bold and energetic, with the ability to handle demanding tasks when required.",
+      "Adaptable and friendly, the breed thrives on activity and engagement and is suited to homes that can provide plenty of exercise and mental stimulation. While confident and responsive, it may be reserved with strangers without showing nervousness.",
+      "It is equally at home on a working farm or in an active household, provided its needs are met. Today, the Miniature American Shepherd is recognised as an eye-catching and capable small herding dog, combining adaptability with a lively and devoted character. It is well suited to active owners seeking a smaller, agile dog capable of participating in a range of activities while remaining an affectionate companion in the home.",
+      "The Pastoral Group consists of herding dogs that are associated with working cattle, sheep, reindeer and other cloven footed animals.",
+      "Usually this type of dog has a weatherproof double coat to protect it from the elements when working in severe conditions. Breeds such as the Collie family, Old English Sheepdogs and Samoyeds who have been herding reindeer for centuries are but a few included in this group.",
+      "Non-breed-standard colour means that the colour is not accepted within the breed standard and whilst some dogs within the breed may be this colour it is advised to only select a dog that fits within the breed standards for all points.",
+      "Colour is only one consideration when picking a breed or individual dog, health and temperament should always be a priority over colour.",
+      "You can also view the inbreeding coefficient calculation for a puppy's parents, or for a dog you're thinking of breeding from.",
+      "You can read more about the breeding for health framework here, and watch this space as we update and progress this framework to apply to your breed",
+      "Currently no points of concern specific to this breed have been identified for special attention by judges, other than those covered routinely by The Kennel Club's breed standard.",
+      "There are not currently any additional breed specific restrictions in place for this breed.",
+      "Looking for an Miniature American Shepherd? Explore our list of puppies and rescue dogs for sale near you.",
+      "Use our Find a Club service to locate a breed club who can offer support and advice for the breed you're interested in.",
+      "The Royal Kennel Club's Find a Puppy service connects you with breeders who have puppies available. Search our register, and let's help you find your new best friend.",
+      "At Royal Kennel Club Pet Insurance, we want you to focus on getting the best possible treatment for your dog without worrying about the cost."
+    ],
+    "ckc_text": {
+      "Summary": "The Miniature American Shepherd is the result of a breeding program of small sized Australian Shepherds and was renamed to aquire AKC recognition.",
+      "Origin": "The Miniature American Shepherd is the result of a breeding program that began in the 1960s to produce a scaled-down version of the Australian Shepherd. While its unique size makes it a suitable companion dog, it still possesses the traits it was bred for – herding small stock.",
+      "Temperament": "Versatile, enthusiastic and quick to learn, the Miniature American Shepherd is a protective, good-natured, devoted and loyal companion.",
+      "Activity Level": "An intelligent dog that takes well to action, the Miniature American Shepherd has proven to excel at agility, flyball, obedience, therapy work, scent detection, and herding.",
+      "Coat": "The coat is moderate in length, straight or slightly wavy, weather-resistant with a soft undercoat.",
+      "Colour": "Black, blue merle, red or red merle, all with or without tan and/or white trim.",
+      "Grooming": "Weekly brushing will remove dirt and loose hairs and keep the dog looking neat. More frequent grooming will be required during shedding season.",
+      "Training, Socialization & Breed Specific Traits": "Socialization at a young age is important. They can be reserved with some people as they are historically a working ranch dog. It is important to work with someone knowledgeable to help guide the puppy in the right direction."
+    },
+    "akc_text": {
+      "Summary": "The Miniature American Shepherd resembles a small Australian Shepherd. True herders in spite of their compact size, Minis are bright, self-motivated workers and endearingly loyal and lively companion dogs who have an affinity for horses.",
+      "General Appearance": "The Miniature American Shepherd is a small size herding dog that originated in the United States. He is slightly longer than tall with bone that is moderate and in proportion to body size and height without extremes. Movement is smooth, easy, and balanced. Exceptional agility combined with strength and stamina allows for working over a variety of terrain. This highly versatile, energetic dog makes an excellent athlete with superior intelligence and a willingness to please those to whom he is devoted. He is both a loyal companion and a biddable worker, which is evident in his watchful expression. The double coat of medium length and coarseness may be solid in color or merled, with or without white and/or tan (copper) markings. He traditionally has a docked or natural bobtail.",
+      "Coat": "Moderation is the overall impression of the coat. Hair is of medium texture, straight to wavy, weather resistant, and of medium length. The undercoat varies in quantity with variations in climate. Hair is short and smooth on the head and front of the legs. The backs of forelegs and breeches are moderately feathered. There is a moderate mane and frill, more pronounced in dogs than in bitches. Hair may be trimmed on the ears, feet, back of hocks, pasterns, and tail, otherwise he is to be shown in a natural coat."
+    }
+  },
+  "_provisional": true
+}

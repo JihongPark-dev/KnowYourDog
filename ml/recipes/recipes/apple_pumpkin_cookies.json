@@ -1,0 +1,87 @@
+{
+  "id": "apple_pumpkin_cookies",
+  "status": "draft",
+  "title": "Apple & pumpkin oat cookies",
+  "summary": "Small round cookies of pumpkin, grated apple and oats, baked until set for cozy winter days.",
+  "kind": "treat",
+  "ingredients": [
+    {
+      "ingredient": "pumpkin_puree",
+      "grams": 150,
+      "note": "plain, not pie filling"
+    },
+    {
+      "ingredient": "apple",
+      "grams": 100,
+      "note": "core and seeds removed, grated"
+    },
+    {
+      "ingredient": "oats_dry",
+      "grams": 180,
+      "note": "half blended into oat flour"
+    },
+    {
+      "ingredient": "egg_for_baking",
+      "grams": 50,
+      "note": "1 egg"
+    }
+  ],
+  "steps": [
+    "Heat the oven to 180 °C (350 °F) and line a baking tray with parchment.",
+    "Core the apple, removing every seed, and grate it.",
+    "Mix the pumpkin, apple, egg and oats into a thick dough.",
+    "Drop teaspoons onto the tray, flatten slightly and bake about 22 minutes until firm.",
+    "Cool completely before serving."
+  ],
+  "active_minutes": 15,
+  "passive_minutes": 22,
+  "yield": {
+    "count": 45,
+    "unit": "cookie"
+  },
+  "life_stages": [
+    "adult",
+    "senior"
+  ],
+  "tags": [
+    "baked",
+    "winter",
+    "make_ahead"
+  ],
+  "storage": "Keep in an airtight container in the fridge for up to a week, or freeze for up to a month.",
+  "sources": {
+    "akc_apple": {
+      "title": "AKC: Can Dogs Eat Apples? How to Safely Feed Apples to Dogs",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-apples/"
+    },
+    "akc_eggs": {
+      "title": "AKC: Can Dogs Eat Eggs? Benefits, Risks, and How to Feed Them",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-eggs/"
+    },
+    "akc_pumpkin": {
+      "title": "AKC: Can Pumpkin Help Dogs With Diarrhea? Benefits, Dosage, & Tips",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-pumpkin-help-with-dog-diarrhea/"
+    }
+  },
+  "safety_notes": [
+    {
+      "text": "Use plain pumpkin only, never pumpkin pie filling.",
+      "src": [
+        "akc_pumpkin"
+      ]
+    },
+    {
+      "text": "Remove the apple core and seeds first.",
+      "src": [
+        "akc_apple"
+      ]
+    },
+    {
+      "text": "Bake until the egg is fully cooked; no seasoning.",
+      "src": [
+        "akc_eggs"
+      ]
+    }
+  ],
+  "image_prompt": "Round orange oat cookies with pale apple shreds, on a rustic plate with a small pumpkin nearby."
+}

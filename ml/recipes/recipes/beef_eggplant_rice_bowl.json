@@ -1,0 +1,74 @@
+{
+  "id": "beef_eggplant_rice_bowl",
+  "status": "draft",
+  "title": "Beef, eggplant & rice bowl",
+  "summary": "An occasional special dinner of lean beef, soft peeled eggplant and white rice.",
+  "kind": "special_meal",
+  "ingredients": [
+    {
+      "ingredient": "lean_beef",
+      "grams": 200,
+      "note": "plain ground beef, cooked"
+    },
+    {
+      "ingredient": "eggplant",
+      "grams": 80,
+      "note": "peeled, small cubes"
+    },
+    {
+      "ingredient": "white_rice",
+      "grams": 200,
+      "note": "cooked"
+    },
+    {
+      "ingredient": "water",
+      "grams": 150
+    }
+  ],
+  "steps": [
+    "Brown the ground beef in a dry nonstick pan, breaking it up, until no pink remains; pour off the fat.",
+    "Add the eggplant and water, cover and simmer 10 minutes until the eggplant is very soft.",
+    "Stir in the cooked rice and heat through.",
+    "Cool to lukewarm and serve in place of part of a regular meal."
+  ],
+  "active_minutes": 15,
+  "passive_minutes": 15,
+  "yield": {
+    "count": 4,
+    "unit": "portion"
+  },
+  "life_stages": [
+    "adult",
+    "senior"
+  ],
+  "tags": [
+    "stovetop",
+    "high_protein"
+  ],
+  "storage": "Refrigerate in a sealed container and use within 3 days, or freeze for up to a month.",
+  "sources": {
+    "akc_hamburger": {
+      "title": "AKC: Can Dogs Eat Hamburgers?",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-hamburger/"
+    },
+    "akc_eggplant": {
+      "title": "AKC: Can Dogs Eat Eggplants?",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-eggplants/"
+    }
+  },
+  "safety_notes": [
+    {
+      "text": "Use plain cooked ground beef only: no onion, garlic, salt or toppings.",
+      "src": [
+        "akc_hamburger"
+      ]
+    },
+    {
+      "text": "Serve eggplant cooked and peeled, in small amounts; too much can upset the stomach.",
+      "src": [
+        "akc_eggplant"
+      ]
+    }
+  ],
+  "image_prompt": "A wide bowl of crumbled browned beef mixed with white rice and soft pale eggplant cubes on a wooden table."
+}

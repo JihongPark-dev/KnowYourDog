@@ -1,0 +1,219 @@
+{
+  "id": "beagle",
+  "status": "verified",
+  "reviewed_by": "JihongPark-dev (provisional: owner sign-off, not checked line by line)",
+  "reviewed_on": "2026-12-20",
+  "sources": {
+    "fci": {
+      "title": "FCI breed standard No. 161: Beagle",
+      "url": "https://www.fci.be/Nomenclature/Standards/161g06-en.pdf"
+    },
+    "rkc": {
+      "title": "The Royal Kennel Club: Beagle breed information",
+      "url": "https://www.royalkennelclub.com/search/breeds-a-to-z/breeds/hound/beagle/"
+    },
+    "ckc": {
+      "title": "Canadian Kennel Club: Beagle breed information",
+      "url": "https://www.ckc.ca/en/breed/beagle/"
+    },
+    "akc": {
+      "title": "American Kennel Club: Beagle breed information",
+      "url": "https://www.akc.org/dog-breeds/beagle/"
+    }
+  },
+  "facts": {
+    "height_cm": {
+      "value": [33.0, 40.0],
+      "src": [
+        "fci"
+      ],
+      "auto": true
+    },
+    "origin": {
+      "value": "Great Britain",
+      "src": [
+        "fci"
+      ],
+      "auto": true
+    },
+    "bred_for": {
+      "value": "Scent hound, bred to hunt hare in packs followed on foot",
+      "src": [
+        "fci",
+        "rkc"
+      ]
+    },
+    "energy": {
+      "value": "moderate",
+      "src": [
+        "rkc"
+      ],
+      "auto": true
+    },
+    "grooming": {
+      "value": "low",
+      "src": [
+        "rkc"
+      ],
+      "auto": true
+    },
+    "temperament": {
+      "value": "Merry, bold, amiable and even-tempered",
+      "src": [
+        "fci"
+      ]
+    },
+    "coat": {
+      "value": "Short, dense, weatherproof coat in many hound colours, often tricolour; tail tip is white",
+      "src": [
+        "fci"
+      ]
+    },
+    "lifespan_years": {
+      "value": [10, 15],
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "barking": {
+      "value": "high",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "shedding": {
+      "value": "moderate",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "trainability": {
+      "value": "moderate",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    }
+  },
+  "health": [
+    {
+      "condition": "Recommended health screening",
+      "note": "Breeding dogs of this breed are recommended to have: DNA test for Factor 7 deficiency (FVIID); DNA test for Imerslund-Gräsbeck syndrome (IGS-2); DNA test for Lafora’s; DNA test for Musladin-Lueke syndrome (MLS); DNA test for Neonatal cerebellar cortical degeneration (NCCD). Ask the breeder for results.",
+      "src": [
+        "rkc"
+      ],
+      "auto": true
+    }
+  ],
+  "fun_facts": [
+    {
+      "text": "In Tudor times some Beagles were small enough to carry in a hunting-jacket pocket, and small 'pocket Beagles' are still born now and then.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "Beagles were bred so hunters could follow them on foot rather than on horseback.",
+      "src": [
+        "rkc"
+      ]
+    },
+    {
+      "text": "Beagle packs still hunt today, often run by colleges and schools.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "Some believe Beagle-like hounds go back to ancient Greek hunters around 400 BC, though written mentions start only in the 1400s.",
+      "src": [
+        "ckc"
+      ]
+    },
+    {
+      "text": "Its ancestors are thought to have come over from France with the Norman Conquest of 1066.",
+      "src": [
+        "ckc"
+      ]
+    },
+    {
+      "text": "The name most likely comes from the Celtic word 'beag', meaning small.",
+      "src": [
+        "ckc"
+      ]
+    },
+    {
+      "text": "A Beagle follows its nose, so it is not an off-lead dog; for running together, a long leash is the safer choice.",
+      "src": [
+        "ckc"
+      ]
+    },
+    {
+      "text": "Raised to live in packs, Beagles usually get along with other dogs, and often with cats too.",
+      "src": [
+        "ckc"
+      ]
+    },
+    {
+      "text": "Being so food- and scent-driven, Beagles do best when owners stick to feeding guidelines and avoid overfeeding.",
+      "src": [
+        "ckc"
+      ]
+    }
+  ],
+  "_review_links": [
+    "https://en.wikipedia.org/wiki/Beagle"
+  ],
+  "_review_notes": "Drafted from the FCI standard and Royal Kennel Club page. Wikidata weight removed: FCI gives no weight. Lifespan omitted: RKC only states 'Over 12 years' (not a range); add from a vet source (e.g. VetCompass).",
+  "_extracted": {
+    "fci": {
+      "brief historical summary": "The Beagle, said to have been bred down from the larger Foxhound to hunt with men on foot, preferably after the hare. He is still used in packs, very often organised by institutions, including colleges and schools. A bustling, eager little dog, full of enthusiasm and vigour, ever ready for any activity which involves him. Everything about the breed gives the impression of athleticism and there is no better sight than a Beagle pack in full pursuit, their heads down to the scent, their sterns up in rigid order as they concentrate on the chase. During the reigns of King Henry VIII and Queen Elizabeth I there were wirehaired Beagles, some of which were small enough to be carried in the pocket of a hunting jacket. Size has increased over the years but smaller versions of the breed, called ‘pocket Beagles’, are sometimes born.",
+      "temperament": "A merry hound whose essential function is to hunt, primarily hare, by following a scent. Bold, with great activity, stamina and determination. Alert, intelligent and of even temperament. Amiable and alert, showing no aggression or timidity. HEAD Fair length, powerful without being coarse, finer in the bitch, free from frown and wrinkle. CRANIAL REGION: Skull: Slightly domed, moderately wide, with slight peak. Stop: Well defined, dividing length, between occiput and tip of nose, as equally as possible. FACIAL REGION: Nose: Broad, preferably black, but less pigmentation permissible in lighter coloured hounds. Nostrils wide. Muzzle: Not snipy. Lips: Reasonably well flewed. Jaws / Teeth: Jaws should be strong, with a perfect, regular and complete scissor bite, i.e. the upper teeth closely overlapping the lower teeth and set square to the jaws. EYES : Dark brown or hazel, fairly large, not deep set or prominent set well apart with mild appealing expression. EARS : Long, with rounded tip, reaching nearly to end of nose when drawn out. Set on low, fine in texture and hanging gracefully close to cheeks.",
+      "general appearance": "A sturdy, compactly-built hound, conveying the impression of quality without coarseness.",
+      "size and weight": "Desirable minimum height at the withers: 33 cm Desirable maximum height at the withers: 40 cm"
+    },
+    "rkc": {
+      "Size": "Small",
+      "Exercise": "Up to 1 hour per day",
+      "Grooming": "Once a week",
+      "Coat length": "Short",
+      "Sheds": "Yes",
+      "Lifespan": "Over 12 years",
+      "Town or country": "Either"
+    },
+    "rkc_text": [
+      "The Beagle is the smallest of the British pack hounds, originally bred to hunt small game and to be followed on foot, making the breed particularly appealing to those unable to follow the larger scenthounds on horseback. The breed was established in England by the 15th century and has long been valued for its stamina, musical voice and exceptional scenting ability.Queen Elizabeth I kept a pack of miniature Beagles, reputedly small enough to be carried in a saddle pannier or even a pocket. While this miniature variety has fallen out of favour in the UK, in the USA the breed is shown in two size varieties, with the smaller commonly referred to as the Pocket Beagle.Historically developed to work in packs, the Beagle is sociable and generally good-tempered, thriving on companionship. Its friendly, affectionate nature and manageable size have made it a popular family companion in modern times. Active and inquisitive, the breed enjoys regular exercise and benefits from secure surroundings, as its keen sense of smell may lead it to follow an interesting scent.Combining centuries of working heritage with an adaptable and engaging temperament, the Beagle remains one of the best-known and best-loved hound breeds",
+      "Breeds originally used for hunting either by scent or by sight. The scent hounds include the Beagle and Bloodhound and the sight hounds such breeds as the Whippet and Greyhound. Many of them enjoy a significant amount of exercise and can be described as dignified, aloof but trustworthy companions.",
+      "Category 0: Breeds with no NBS colour registration options. Read more about Colour Watch.",
+      "Non-breed-standard colour means that the colour is not accepted within the breed standard and whilst some dogs within the breed may be this colour it is advised to only select a dog that fits within the breed standards for all points.",
+      "Colour is only one consideration when picking a breed or individual dog, health and temperament should always be a priority over colour.",
+      "You can also view the inbreeding coefficient calculation for a puppy's parents, or for a dog you're thinking of breeding from.",
+      "You can read more about the breeding for health framework here, and watch this space as we update and progress this framework to apply to your breed",
+      "Currently no points of concern specific to this breed have been identified for special attention by judges, other than those covered routinely by The Kennel Club's breed standard.",
+      "Looking for a Beagle? Explore our list of puppies and rescue dogs for sale near you.",
+      "Use our Find a Club service to locate a breed club who can offer support and advice for the breed you're interested in.",
+      "The Royal Kennel Club's Find a Puppy service connects you with breeders who have puppies available. Search our register, and let's help you find your new best friend.",
+      "At Royal Kennel Club Pet Insurance, we want you to focus on getting the best possible treatment for your dog without worrying about the cost."
+    ],
+    "ckc_text": {
+      "Summary": "This small popular scent hound, used chiefly to hunt rabbit and hare, was developed in England.",
+      "Origin": "Though the earliest references to Beagles were in 15th-century writings, there are those who believe this breed harks back to 400 BC when similar small hounds were used for hunting by the ancient Greeks. Beagles are thought to have descended from dogs brought from France at the time of the Norman Conquest in 1066. The most accepted explanation of the name relates it to the Celtic word ‘beag,’ meaning small. Rabbit is the chief quarry for Beagles used for hunting. The modern Beagle was refined into its present form in Britain.",
+      "Temperament": "An endearing family pet with a warm personality, the gentle Beagle is especially good with children. Having been developed to live in packs, they tend to get along well with other dogs.",
+      "Activity Level": "True scent hounds, Beagles will inevitably follow their noses if an inviting odour leads them away so they should be kept in securely enclosed areas or exercised on lead for safety’s sake. A breed of incredible stamina, daily outdoor exercise is a must for the Beagle.",
+      "Coat": "The Beagle wears a close, hard hound coat of medium length.",
+      "Colour": "Black & tan, Black fawn & white, Black tan & bluetick, Black tan & white, Black white & tan, Blue tan & white, Brown & white, Brown white & tan, Lemon & white, Red & white, Tan & white",
+      "Grooming": "A weekly rubdown with a hound mitt will suffice.",
+      "Training, Socialization & Breed Specific Traits": "Since the beagle is scent oriented it is important for their safety and health: Do not overfeed to keep to the feeding guidelines to keep them at weight. They are not an off leash breed as they track with their nose. If you want to run with them a long leash is recommended. They are a pack breed and do well with other dogs and cats.",
+      "Health": "Beagles are generally a healthy breed, with few health issues which affect their ability to be good pets for life. Most responsible breeders test for any genetic health concerns."
+    },
+    "akc_text": {
+      "Summary": "Not only is the Beagle an excellent hunting dog and loyal companion, it is also happy-go-lucky, funny, and—thanks to its pleading expression—cute. They were bred to hunt in packs, so they enjoy company and are generally easygoing.",
+      "General Appearance": "A miniature Foxhound, solid and big for his inches, with the wear-and-tear look of the hound that can last in the chase and follow his quarry to the death.",
+      "Coat": "A close, hard, hound coat of medium length. Defects-A short, thin coat, or of a soft quality."
+    }
+  },
+  "_provisional": true
+}

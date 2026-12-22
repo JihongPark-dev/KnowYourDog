@@ -1,0 +1,231 @@
+{
+  "id": "chow_chow",
+  "status": "verified",
+  "reviewed_by": "JihongPark-dev (provisional: owner sign-off, not checked line by line)",
+  "reviewed_on": "2026-12-21",
+  "sources": {
+    "fci": {
+      "title": "FCI breed standard No. 205: Chow Chow",
+      "url": "https://www.fci.be/Nomenclature/Standards/205g05-en.pdf"
+    },
+    "rkc": {
+      "title": "The Royal Kennel Club: Chow Chow breed information",
+      "url": "https://www.royalkennelclub.com/search/breeds-a-to-z/breeds/utility/chow-chow/"
+    },
+    "ckc": {
+      "title": "Canadian Kennel Club: Chow Chow breed information",
+      "url": "https://www.ckc.ca/en/breed/chow-chow/"
+    },
+    "akc": {
+      "title": "American Kennel Club: Chow Chow breed information",
+      "url": "https://www.akc.org/dog-breeds/chow-chow/"
+    }
+  },
+  "facts": {
+    "origin": {
+      "value": "China (breed patronage: Great Britain)",
+      "src": [
+        "fci"
+      ],
+      "auto": true
+    },
+    "bred_for": {
+      "value": "Guard and hunting dog; today mainly a companion",
+      "src": [
+        "fci",
+        "rkc"
+      ]
+    },
+    "height_cm": {
+      "value": [46.0, 56.0],
+      "src": [
+        "fci"
+      ],
+      "auto": true
+    },
+    "energy": {
+      "value": "moderate",
+      "src": [
+        "rkc"
+      ],
+      "auto": true
+    },
+    "grooming": {
+      "value": "high",
+      "src": [
+        "rkc"
+      ],
+      "auto": true
+    },
+    "temperament": {
+      "value": "Quiet, independent and loyal, yet aloof",
+      "src": [
+        "fci"
+      ]
+    },
+    "coat": {
+      "value": "Rough (dense stand-off coat with a mane) or smooth and plush; solid black, red, blue, fawn, cream or white",
+      "src": [
+        "fci"
+      ]
+    },
+    "lifespan_years": {
+      "value": [8, 12],
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "barking": {
+      "value": "low",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "shedding": {
+      "value": "moderate",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "trainability": {
+      "value": "moderate",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    }
+  },
+  "health": [
+    {
+      "condition": "Recommended health screening",
+      "note": "Breeding dogs of this breed are recommended to have: Elbow testing (for elbow dysplasia) using the BVA/KC Elbow Dysplasia Scheme; Eye testing using the BVA/KC/ISDS Eye Scheme; Hip testing (for hip dysplasia) using the BVA/KC Hip Dysplasia Scheme. Ask the breeder for results.",
+      "src": [
+        "rkc"
+      ],
+      "auto": true
+    }
+  ],
+  "fun_facts": [
+    {
+      "text": "A bluish-black tongue, along with black gums, is one of the breed's hallmarks.",
+      "src": [
+        "fci",
+        "rkc",
+        "ckc"
+      ]
+    },
+    {
+      "text": "Chows have been known in China for over 2,000 years, tracing back to the 'Han Dog' guard dogs of the Han Dynasty.",
+      "src": [
+        "fci",
+        "rkc",
+        "ckc"
+      ]
+    },
+    {
+      "text": "It is related to Nordic spitz dogs, with a touch of mastiff in its ancestry.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "China's closed-door policy meant Chows were rarely seen abroad until around 1800.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "Two Chows reached Britain in 1780, brought by East India Company traders.",
+      "src": [
+        "rkc"
+      ]
+    },
+    {
+      "text": "Queen Victoria owned a Chow, which sparked public interest; the Kennel Club recognised the breed in 1894.",
+      "src": [
+        "rkc"
+      ]
+    },
+    {
+      "text": "Its lion-like mane and slightly stilted walk are among its signature traits.",
+      "src": [
+        "rkc",
+        "fci"
+      ]
+    },
+    {
+      "text": "One Chinese emperor of around the 7th century AD was said to keep a kennel of 2,500 pairs of Chow-type hunting dogs.",
+      "src": [
+        "ckc"
+      ]
+    },
+    {
+      "text": "Its name likely comes from pidgin English: ship captains wrote 'chow chow' for mixed cargo, and the dogs often travelled in that lot.",
+      "src": [
+        "ckc"
+      ]
+    },
+    {
+      "text": "Over the centuries Chows have worked at hunting, herding, pulling carts and guarding.",
+      "src": [
+        "ckc"
+      ]
+    }
+  ],
+  "_extracted": {
+    "fci": {
+      "brief historical summary": "The ancestry of the Chow is attributed to China where he was kept as a guard dog, and also used for hunting. The Chow has been known in China for upwards of 2,000 years and is related to Spitz dogs of the Nordic type, also containing something of the mastiff. Because of China’s ‘closed door’ policy to the rest of the world Chows did not begin to appear in other countries until around 1800. He made his way to England sometime during the late eighteenth century and was not really noticed in Britain until the 1920s, with a number being shown at Crufts in 1925.",
+      "temperament": "Quiet dog, good guard. Independent, loyal, yet aloof.",
+      "general appearance": "Active, compact, short-coupled and essentially well balanced, leonine in appearance, proud, dignified bearing; well knit frame; tail carried well over back. Should always be able to move freely and must not have so much coat as to impede activity or cause distress in hot weather. A bluish-black tongue is characteristic.",
+      "coat": "Hair: Either rough or smooth. Rough: Profuse, abundant, dense, straight and stand-off but not excessive in length. Outer coat coarse, with soft woolly undercoat. Especially thick round neck forming mane or ruff and with good culottes or breechings on back of thighs. Smooth: Coat short, dense, straight, upstanding, not flat, plush-like in texture. Any artificial shortening of the coat which alters the natural outline or expression should be penalised, with the exception of feet which may be tidied. Colour: Whole coloured black, red, blue, fawn, cream or white, frequently shaded but not in patches or parti-coloured (underpart of tail and back of thighs frequently of a lighter colour). Any other colour or combination of colours unacceptable.",
+      "size and weight": "Height at the withers: Males: 48 - 56 cm Females: 46 - 51 cm"
+    },
+    "rkc": {
+      "Size": "Medium",
+      "Exercise": "Up to 1 hour per day",
+      "Grooming": "Every day",
+      "Coat length": "Medium",
+      "Sheds": "Yes",
+      "Lifespan": "Under 10 years",
+      "Town or country": "Country"
+    },
+    "rkc_text": [
+      "The breed can be traced back to the Han Dynasty of 2000 years ago as the Han Dog, a guard dog. In early China the Chow was an important food source. He was specially reared on grain and then slaughtered while young for tender meat. His skin was used, as was his coat for trimmings on clothes. The breed was also used for hunting and as guard dogs.",
+      "Two Chows were brought to Britain in 1780 by traders from the East India Company. In 1828 London Zoo imported some dogs from China called the Black Mouthed Chinese. During her reign Queen Victoria acquired a Chow and public interest in the breed was aroused. The breed was recognised by the Kennel Club in 1894 and became fashionable in the show ring.",
+      "The Chow has several special traits: the black tongue and gums, the leonine appearance given by its mane of harsh, off-standing coat and its rather stilted gait.",
+      "Category 3: Breeds with >10% to 30% registered NBS colours or between 500 and 1000 NBS registrations per annum Read more about Colour Watch.",
+      "Non-breed-standard colour means that the colour is not accepted within the breed standard and whilst some dogs within the breed may be this colour it is advised to only select a dog that fits within the breed standards for all points.",
+      "Colour is only one consideration when picking a breed or individual dog, health and temperament should always be a priority over colour.",
+      "This breed also has a breed club health scheme, with further information available here",
+      "This breed can be affected by conformational concerns, more information can be found here.",
+      "You can also view the inbreeding coefficient calculation for a puppy's parents, or for a dog you're thinking of breeding from.",
+      "You can read more about the breeding for health framework here, and watch this space as we update and progress this framework to apply to your breed",
+      "There are two coat types known for this breed - rough and smooth. The option to select smooth-coat is provided when registering a litter online. For any paper applications, a note should be made next to the relevant puppy or in the form of an accompanying letter. If registered as such, the wording smooth-coat will appear after the breed name on the registration certificate and noted in the Breed Records Supplement, otherwise the dog is considered to be of the rough-coated variety.",
+      "Looking for a Chow Chow? Explore our list of puppies and rescue dogs for sale near you.",
+      "Use our Find a Club service to locate a breed club who can offer support and advice for the breed you're interested in.",
+      "The Royal Kennel Club's Find a Puppy service connects you with breeders who have puppies available. Search our register, and let's help you find your new best friend.",
+      "At Royal Kennel Club Pet Insurance, we want you to focus on getting the best possible treatment for your dog without worrying about the cost."
+    ],
+    "ckc_text": {
+      "Summary": "The Chow Chow is an ancient breed of Northern Chinese origin. As a working Spitz breed in its area of origin, possessing some of the characteristics associated with the molossoid classification of dogs, the Chow Chow was used to guard and hunt.",
+      "Origin": "The ancient Chinese Chow Chow dates back to the Han Dynasty about 150 BC, though some historians theorize that the breed may be even older. It was originally used as a hunting dog and one Chinese emperor about the 7th century AD was said to have had a kennel of 2,500 pairs of hunting dogs of the Chow variety. Later jobs included herding, carting and guarding. The breed’s name did not come from the Chinese but rather from pidgin English when ship captains used the term “chow chow” to describe various bits of bric-a-brac instead of listing each cargo item separating. Since the dogs were often included in the miscellaneous assortment, the name came to be attached to this regal breed with its blue-black tongue.",
+      "Temperament": "The Chow Chow is proud, independent, very loyal to its family and rather suspicious of strangers. It maintains a dignified, scowling expression. The Chow Chow is a natural watchdog.",
+      "Activity Level": "Though not an overly active dog, regular outdoor activity is a daily requirement.",
+      "Coat": "There are two coat types in the breed. The most familiar is the luxurious, offstanding coat with the profuse lion-like ruff about the head and neck. The smooth-coated Chow Chow has a hard, dense, short outer coat and lacks the heavy ruff and leg feathering of the rough coat. Both coats carry a soft undercoat.",
+      "Colour": "Black, Blue, Cinnamon, Cream, Red",
+      "Grooming": "A natural breed, the Chow Chow requires only regular brushing or blowing to remove dead hair and keep the undercoat free of mats.",
+      "Training, Socialization & Breed Specific Traits": "Socialization…chows should meet a variety of people and animals in different settings when they are young to help them become confident and social adults.",
+      "Health": "The biggest concerns at the moment include Elbow Dysplasia and Hip Dysplasia tested via X-Ray, Thyroid disease tested via blood work, Eye disease and disorders (E.g. Entropion, Glaucoma, etc..) tested via specialty Ophthalmic eye exam."
+    },
+    "akc_text": {
+      "Summary": "The Chow Chow, an all-purpose dog of ancient China, presents the picture of a muscular, deep-chested aristocrat with an air of inscrutable timelessness. Dignified, serious-minded, and aloof, the Chow Chow is a breed of unique delights.",
+      "General Appearance": "A powerful, sturdy, squarely built, upstanding dog of Arctic type, medium in size with strong muscular development and heavy bone. The body is compact, short coupled, broad and deep, the tail set high and carried closely to the back, the whole supported by four straight, strong, sound legs. Viewed from the side, the hind legs have little apparent angulation and the hock joint and metatarsals are directly beneath the hip joint. It is this structure which produces the characteristic shorter, stilted gait unique to the breed. The large head with broad, flat skull and short, broad and deep muzzle is proudly carried and accentuated by a ruff. Elegance and substance must be combined into a well balanced whole, never so massive as to outweigh his ability to be active, alert and agile. Clothed in a smooth or an offstanding rough double coat, the Chow is a masterpiece of beauty, dignity and naturalness. Essential to true Chow type are his unique blue-black tongue, scowling expression and stilted gait.",
+      "Coat": "There are two types of coat; rough and smooth. Both are double coated. Rough - In the rough coat, the outer coat is abundant, dense, straight and offstanding, rather coarse in texture; the undercoat soft, thick and wooly. Puppy coat soft, thick and wooly overall. The coat forms a profuse ruff around the head and neck, framing the head. The coat and ruff generally longer in dogs than in bitches. Tail well feathered. The coat length varies markedly on different Chows and thickness, texture and condition should be given greater emphasis than length. Obvious trimming or shaping is undesirable. Trimming of the whiskers, feet and metatarsals optional. Smooth - The smooth coated Chow is judged by the same standard as the rough coated Chow except that references to the quantity and distribution of the outer coat are not applicable to the smooth coated Chow, which has a hard, dense, smooth outer coat with a definite undercoat. There should be no obvious ruff or feathering on the legs or tail."
+    }
+  },
+  "_review_notes": "Drafted from the FCI standard and Royal Kennel Club page. Lifespan omitted: RKC only states 'Under 10 years' (not a range). FCI gives no weight. Minor framing difference: RKC dates British recognition to 1894; FCI says the breed was not really noticed in Britain until the 1920s.",
+  "_provisional": true
+}

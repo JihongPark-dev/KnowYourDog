@@ -1,0 +1,84 @@
+{
+  "id": "green_crunch_cup",
+  "status": "draft",
+  "title": "All-green crunch cup",
+  "summary": "A very light cup of chopped lettuce, celery, cucumber and zucchini.",
+  "kind": "treat",
+  "ingredients": [
+    {
+      "ingredient": "lettuce",
+      "grams": 30,
+      "note": "washed"
+    },
+    {
+      "ingredient": "celery",
+      "grams": 40,
+      "note": "strings removed"
+    },
+    {
+      "ingredient": "cucumber",
+      "grams": 80
+    },
+    {
+      "ingredient": "zucchini",
+      "grams": 60
+    }
+  ],
+  "steps": [
+    "Wash everything well and pull the strings off the celery.",
+    "Chop the lettuce finely and dice the rest into small pieces.",
+    "Mix and serve a small portion."
+  ],
+  "active_minutes": 10,
+  "passive_minutes": 0,
+  "yield": {
+    "count": 5,
+    "unit": "portion"
+  },
+  "life_stages": [
+    "adult",
+    "senior"
+  ],
+  "tags": [
+    "no_cook",
+    "low_calorie",
+    "crunchy",
+    "summer"
+  ],
+  "storage": "Best served fresh; cover and refrigerate leftovers for up to 2 days.",
+  "sources": {
+    "akc_lettuce": {
+      "title": "AKC: Can Dogs Eat Lettuce?",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-lettuce/"
+    },
+    "akc_celery": {
+      "title": "AKC: Can Dogs Eat Celery? Benefits, Risks, and Serving Tips",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-celery/"
+    },
+    "akc_cucumber": {
+      "title": "AKC: Can Dogs Eat Cucumbers?",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-cucumbers/"
+    }
+  },
+  "safety_notes": [
+    {
+      "text": "Wash lettuce well and chop it; whole leaves are hard to digest, and too much may cause diarrhea.",
+      "src": [
+        "akc_lettuce"
+      ]
+    },
+    {
+      "text": "Cut celery into bite-size pieces to prevent choking.",
+      "src": [
+        "akc_celery"
+      ]
+    },
+    {
+      "text": "Cucumber is very low in calories and mostly water.",
+      "src": [
+        "akc_cucumber"
+      ]
+    }
+  ],
+  "image_prompt": "A small cup of all-green chopped vegetables: lettuce, celery, cucumber and zucchini pieces."
+}

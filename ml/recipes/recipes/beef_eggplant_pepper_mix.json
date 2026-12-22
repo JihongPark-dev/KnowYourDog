@@ -1,0 +1,79 @@
+{
+  "id": "beef_eggplant_pepper_mix",
+  "status": "draft",
+  "title": "Beef, eggplant & pepper mix",
+  "summary": "Lean beef crumbles with soft peeled eggplant and a little red bell pepper.",
+  "kind": "topper",
+  "ingredients": [
+    {
+      "ingredient": "lean_beef",
+      "grams": 150,
+      "note": "cooked, drained, unseasoned"
+    },
+    {
+      "ingredient": "eggplant",
+      "grams": 80,
+      "note": "peeled, diced small"
+    },
+    {
+      "ingredient": "bell_pepper",
+      "grams": 30,
+      "note": "seeds and stem removed, diced"
+    }
+  ],
+  "steps": [
+    "Brown the beef in a dry nonstick pan until no pink remains (71 °C / 160 °F); drain the fat.",
+    "Add the peeled eggplant, the pepper and a few tablespoons of water; cover and cook 8 minutes until very soft.",
+    "Cool, and start with a small spoonful over food."
+  ],
+  "active_minutes": 15,
+  "passive_minutes": 10,
+  "yield": {
+    "count": 16,
+    "unit": "tablespoon"
+  },
+  "life_stages": [
+    "adult",
+    "senior"
+  ],
+  "tags": [
+    "stovetop",
+    "high_protein"
+  ],
+  "storage": "Refrigerate in a sealed container and use within 3 days, or freeze in portions for up to 1 month.",
+  "sources": {
+    "akc_beef": {
+      "title": "AKC: Can Dogs Eat Hamburgers?",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-hamburger/"
+    },
+    "akc_bell_peppers": {
+      "title": "AKC: Can Dogs Eat Bell Peppers? Benefits, Risks, and Serving Tips",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-bell-peppers/"
+    },
+    "akc_eggplant": {
+      "title": "AKC: Can Dogs Eat Eggplants?",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-eggplants/"
+    }
+  },
+  "safety_notes": [
+    {
+      "text": "Use plain cooked beef with no onion, garlic, salt or toppings, broken into small pieces.",
+      "src": [
+        "akc_beef"
+      ]
+    },
+    {
+      "text": "Serve eggplant cooked and peeled, and start small, as too much can upset the stomach.",
+      "src": [
+        "akc_eggplant"
+      ]
+    },
+    {
+      "text": "Remove the seeds and stem from bell pepper and keep the share small, since too much can upset the stomach; never use spicy peppers.",
+      "src": [
+        "akc_bell_peppers"
+      ]
+    }
+  ],
+  "image_prompt": "Brown beef crumbles with soft cream eggplant cubes and small red pepper pieces in a skillet."
+}

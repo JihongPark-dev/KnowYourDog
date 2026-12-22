@@ -1,0 +1,219 @@
+{
+  "id": "german_longhaired_pointer",
+  "status": "verified",
+  "reviewed_by": "JihongPark-dev (provisional: owner sign-off, not checked line by line)",
+  "reviewed_on": "2026-12-21",
+  "sources": {
+    "fci": {
+      "title": "FCI breed standard No. 117: Deutsch Langhaar",
+      "url": "https://www.fci.be/Nomenclature/Standards/117g07-en.pdf"
+    },
+    "rkc": {
+      "title": "The Royal Kennel Club: German Longhaired Pointer breed information",
+      "url": "https://www.royalkennelclub.com/search/breeds-a-to-z/breeds/gundog/german-longhaired-pointer/"
+    },
+    "ckc": {
+      "title": "Canadian Kennel Club: German Longhaired Pointer breed information",
+      "url": "https://www.ckc.ca/en/breed/german-long-haired-pointer/"
+    },
+    "akc": {
+      "title": "American Kennel Club: German Longhaired Pointer breed information",
+      "url": "https://www.akc.org/dog-breeds/german-longhaired-pointer/"
+    }
+  },
+  "facts": {
+    "origin": {
+      "value": "Germany",
+      "src": [
+        "fci"
+      ],
+      "auto": true
+    },
+    "bred_for": {
+      "value": "Versatile gundog for work in field, water and forest",
+      "src": [
+        "fci"
+      ]
+    },
+    "energy": {
+      "value": "high",
+      "src": [
+        "rkc"
+      ],
+      "auto": true
+    },
+    "grooming": {
+      "value": "moderate",
+      "src": [
+        "rkc"
+      ],
+      "auto": true
+    },
+    "height_cm": {
+      "value": [58, 70],
+      "src": [
+        "fci"
+      ]
+    },
+    "temperament": {
+      "value": "Calm, balanced, good-natured and easy to train",
+      "src": [
+        "fci"
+      ]
+    },
+    "coat": {
+      "value": "Close-fitting, sleek to slightly wavy 3-5 cm coat with feathering; brown, or brown with white or roan",
+      "src": [
+        "fci"
+      ]
+    },
+    "lifespan_years": {
+      "value": [12, 14],
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "barking": {
+      "value": "moderate",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "shedding": {
+      "value": "moderate",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "trainability": {
+      "value": "high",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    }
+  },
+  "health": [
+    {
+      "condition": "Recommended health screening",
+      "note": "Breeding dogs of this breed are recommended to have: Eye testing using the BVA/KC/ISDS Eye Scheme; Hip testing (for hip dysplasia) using the BVA/KC Hip Dysplasia Scheme. Ask the breeder for results.",
+      "src": [
+        "rkc"
+      ],
+      "auto": true
+    }
+  ],
+  "fun_facts": [
+    {
+      "text": "It combines bloodlines of bird dogs, hawking dogs, water dogs and scenthounds, which makes it very versatile.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "Pure breeding began in 1879, and Baron von Schorlemer wrote the first standard in 1897.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "No German pointing breed is rarer; Setter and Spaniel blood is thought to have given it its long coat.",
+      "src": [
+        "rkc"
+      ]
+    },
+    {
+      "text": "Occasional fawn markings are a very old throwback to its hound ancestors.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "Few are seen in the show ring, but it is valued as an excellent working dog.",
+      "src": [
+        "rkc"
+      ]
+    },
+    {
+      "text": "Its close relatives are the Large and Small Münsterländer and the Wachtelhund, all long-coated German sporting dogs.",
+      "src": [
+        "ckc"
+      ]
+    },
+    {
+      "text": "Some say the breed appeared around 1860, while others trace it back to medieval times.",
+      "src": [
+        "ckc"
+      ]
+    },
+    {
+      "text": "Many have a welcome 'off switch', settling down almost automatically once they enter the house or car.",
+      "src": [
+        "ckc"
+      ]
+    },
+    {
+      "text": "Its coat collects burrs and seeds in the field, and after marsh hunts its feathered legs and tail often need washing.",
+      "src": [
+        "ckc"
+      ]
+    },
+    {
+      "text": "It has webbed feet, and trimming the hair between the toes is advised, especially for hunting in snow.",
+      "src": [
+        "ckc"
+      ]
+    }
+  ],
+  "_extracted": {
+    "fci": {
+      "brief historical summary": "The German long-haired Pointing Dog combines the bloodlines of a bird-, hawk- and water dog as well as of Bracken (Scenthounds). He therefore has scope for great versatility. Since 1879 pure breeding has been carried out and the main characteristics of the breed. In 1897, Baron von Schorlemer wrote the first standard for the German Long-haired and thus laid the foundation stone for today’s pure breeding.",
+      "temperament": "Balanced, calm, temperament, good natured, easily trained.",
+      "general appearance": "Strong; muscular; low set; flowing lines. Smaller dogs must have plenty of substance, but too massive and thereby clumsy dogs are not desired.",
+      "size and weight": "Height at the withers: Males: 60 – 70 cms, ideal height 63 – 66 cms. Females: 58 – 66 cms, ideal height 60 – 63 cms. Weight: Average: 30 kgs."
+    },
+    "rkc": {
+      "Size": "Large",
+      "Exercise": "More than 2 hours per day",
+      "Grooming": "More than once a week",
+      "Coat length": "Medium",
+      "Sheds": "Yes",
+      "Lifespan": "Over 10 years",
+      "Town or country": "Country"
+    },
+    "rkc_text": [
+      "This is the least numerous of the German pointing breeds and it is thought that an addition of Setter and Spaniel blood to the root stock of the other German Pointers brought the coat type. Seen in the show ring in smaller numbers, he is, however, an excellent worker.",
+      "Dogs that were originally trained to find live game and/or to retrieve game that had been shot and wounded. This group is divided into four categories - Retrievers, Spaniels, Hunt/Point/Retrieve, Pointers and Setters - although many of the breeds are capable of doing the same work as the other sub-groups. They make good companions, their temperament making them ideal all-round family dogs.",
+      "Category 0: Breeds with no NBS colour registration options. Read more about Colour Watch.",
+      "Non-breed-standard colour means that the colour is not accepted within the breed standard and whilst some dogs within the breed may be this colour it is advised to only select a dog that fits within the breed standards for all points.",
+      "Colour is only one consideration when picking a breed or individual dog, health and temperament should always be a priority over colour.",
+      "You can also view the inbreeding coefficient calculation for a puppy's parents, or for a dog you're thinking of breeding from.",
+      "You can read more about the breeding for health framework here, and watch this space as we update and progress this framework to apply to your breed",
+      "Currently no points of concern specific to this breed have been identified for special attention by judges, other than those covered routinely by The Kennel Club's breed standard.",
+      "There are not currently any additional breed specific restrictions in place for this breed.",
+      "Looking for a German Longhaired Pointer? Explore our list of puppies and rescue dogs for sale near you.",
+      "Use our Find a Club service to locate a breed club who can offer support and advice for the breed you're interested in.",
+      "The Royal Kennel Club's Find a Puppy service connects you with breeders who have puppies available. Search our register, and let's help you find your new best friend.",
+      "At Royal Kennel Club Pet Insurance, we want you to focus on getting the best possible treatment for your dog without worrying about the cost."
+    ],
+    "ckc_text": {
+      "Summary": "Rarest of the German pointers, the German Longhaired Pointer is closely related to three other long-coated sporting breeds of German extraction: the Large Münsterländer, the Small Münsterländer and the Wachtelhund.",
+      "Origin": "The rarest of the German Pointers, the German Longhaired is closely related to three other long-coated German sporting breeds: the Large Münsterländer, the Small Münsterländer and the Wachtelhund, the last being similar to the English Spaniel. Only the German Long- haired Pointer is recognized by The Canadian Kennel Club. In outline, the breed resembles a rather heavily constructed setter. Some believe the breed first appeared on the scene around 1860 but other authorities contend the breed traces back to medieval times. In Europe, the breed is still highly regarded as a versatile gun dog and family companion; however, the breed remains uncommon on this continent.",
+      "Temperament": "Intelligent, versatile and good-natured, the German Longhaired Pointer is at home on the farm or in the field. Many of the breed have the welcome “off switch” of nearly automatic calm when entering home or vehicle.",
+      "Activity Level": "Bred as a sporting dog, the German Longhaired Pointer is active and possesses a fair amount of stamina and drive. He’s well-suited to country living, needs a fair amount of outdoor exercise but adjusts quickly to being calm in the house and vehicle.",
+      "Coat": "The slightly wavy coat is about 2 inches (5 cm) in length. The withers, neck and chest is slightly longer as well as the feathering on tail and back of legs if not clipped. Overall, the weather-resistant coat is shiny and firm to the touch.",
+      "Colour": "Brown, Brown & white, Liver, Liver & white, Liver roan",
+      "Grooming": "Regular brushing should be all the grooming necessary. Trimming between toes and pads of the webbed-feet is recommended, especially when hunting in snow. Professional grooming is not mandatory.",
+      "Training, Socialization & Breed Specific Traits": "The breed deserves to be full-time member of the family, living in the dwelling with other members of the household. Their coat is a magnet for burs and stick-tights afield and may require clipping and considerable time to remove the offending seeds. Plus, when hunting marshes, feathered legs and tail often harbour mud requiring bathing.",
+      "Health": "No health concerns identified over the years in North America."
+    },
+    "akc_text": {
+      "Summary": "A good way to describe the German Longhaired Pointer is that, in appearance, it’s Continental Europe’s version of a Setter: a pointing dog with full tail and a long coat with dense guard hairs and a moderate undercoat. One noteworthy difference is the GLP’s affection for swimming and, therefore, waterfowl hunting. Coat color reflects the […]"
+    }
+  },
+  "_review_notes": "Drafted from the FCI standard and Royal Kennel Club page. Weight removed: FCI only gives an average of 30 kg (auto value was [30, 30]). Height added from FCI limits (60-70 males, 58-66 females). Lifespan omitted: RKC only states 'Over 10 years'. 2026-12-21: removed single-value weight_kg 30 (D-011 addendum 2: one value is not a range).",
+  "_provisional": true
+}

@@ -1,0 +1,210 @@
+{
+  "id": "affenpinscher",
+  "status": "verified",
+  "reviewed_by": "JihongPark-dev (provisional: owner sign-off, not checked line by line)",
+  "reviewed_on": "2026-12-21",
+  "sources": {
+    "rkc": {
+      "title": "The Royal Kennel Club: Affenpinscher breed information",
+      "url": "https://www.royalkennelclub.com/search/breeds-a-to-z/breeds/toy/affenpinscher/"
+    },
+    "fci": {
+      "title": "FCI breed standard No. 186: Affenpinscher",
+      "url": "https://www.fci.be/Nomenclature/Standards/186g02-en.pdf"
+    },
+    "ckc": {
+      "title": "Canadian Kennel Club: Affenpinscher breed information",
+      "url": "https://www.ckc.ca/en/breed/affenpinscher/"
+    },
+    "akc": {
+      "title": "American Kennel Club: Affenpinscher breed information",
+      "url": "https://www.akc.org/dog-breeds/affenpinscher/"
+    }
+  },
+  "facts": {
+    "energy": {
+      "value": "moderate",
+      "src": [
+        "rkc"
+      ],
+      "auto": true
+    },
+    "grooming": {
+      "value": "moderate",
+      "src": [
+        "rkc"
+      ],
+      "auto": true
+    },
+    "bred_for": {
+      "value": "House and companion dog; originally a vermin killer",
+      "src": [
+        "fci",
+        "rkc"
+      ]
+    },
+    "height_cm": {
+      "value": [25.0, 30.0],
+      "src": [
+        "fci"
+      ],
+      "auto": true
+    },
+    "weight_kg": {
+      "value": [4.0, 6.0],
+      "src": [
+        "fci"
+      ],
+      "auto": true
+    },
+    "origin": {
+      "value": "Germany",
+      "src": [
+        "fci"
+      ]
+    },
+    "temperament": {
+      "value": "Fearless, alert, persistent and devoted family dog",
+      "src": [
+        "fci"
+      ]
+    },
+    "coat": {
+      "value": "Harsh, dense, pure black coat; bristly brows, beard and topknot create a monkey-like face",
+      "src": [
+        "fci"
+      ]
+    },
+    "lifespan_years": {
+      "value": [12, 15],
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "barking": {
+      "value": "moderate",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "shedding": {
+      "value": "moderate",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "trainability": {
+      "value": "moderate",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    }
+  },
+  "health": [],
+  "fun_facts": [
+    {
+      "text": "Ancestors of the Affenpinscher appear in woodcuts by the German artist Albrecht Dürer (1471–1528).",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "Its famous monkey-like expression comes from the harsh, bristly ring of hair that frames its face.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "The first Affenpinscher records date from 1879, and these toy dogs were very popular around 1900.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "Early Affenpinschers came in yellowish, reddish and grey-white shades as well as black; today's FCI standard asks for pure black.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "Its ragged black look and fearless streak earned it the nickname 'black devil'; it was developed in Germany to kill vermin.",
+      "src": [
+        "rkc"
+      ]
+    },
+    {
+      "text": "After World War II numbers were so low that Griffon Bruxellois blood was brought in to help the breed.",
+      "src": [
+        "rkc"
+      ]
+    },
+    {
+      "text": "Its name means 'monkey terrier', a nod to its short, whiskery face.",
+      "src": [
+        "ckc"
+      ]
+    },
+    {
+      "text": "For all its feisty spirit it is usually a quiet little dog, and its exercise needs are small.",
+      "src": [
+        "ckc"
+      ]
+    }
+  ],
+  "_extracted": {
+    "rkc": {
+      "Size": "Small",
+      "Exercise": "Up to 1 hour per day",
+      "Grooming": "More than once a week",
+      "Coat length": "Medium",
+      "Sheds": "Yes",
+      "Lifespan": "Over 12 years",
+      "Town or country": "Either"
+    },
+    "rkc_text": [
+      "This little 'black devil' dog of German origin was developed as a vermin killer. It is thought that the German Pincher lies in the background of the breed with an input of flat faced breeds. After World War II, when the population was very low, there was an input of Griffon Bruxellois. The black, ragged street urchin look is matched by a mischievous curiosity and fearlessness and a great character which is winning him popularity.",
+      "The Toy breeds are small companion or lap dogs. Many of the Toy breeds were bred for this capacity although some have been placed into this category simply due to their size. They should have friendly personalities and love attention. They do not need a large amount of exercise and some can be finicky eaters.",
+      "Category 2:Breeds with >2 to 10% registered NBS coloursRead more about Colour Watch.",
+      "Non-breed-standard colour means that the colour is not accepted within the breed standard and whilst some dogs within the breed may be this colour it is advised to only select a dog that fits within the breed standards for all points.",
+      "Colour is only one consideration when picking a breed or individual dog, health and temperament should always be a priority over colour.",
+      "This breed also has a breed club health scheme, with further information available here",
+      "You can also view the inbreeding coefficient calculation for a puppy's parents, or for a dog you're thinking of breeding from.",
+      "You can read more about the breeding for health framework here, and watch this space as we update and progress this framework to apply to your breed",
+      "Dogs with a flat, wide shaped head, are said to be brachycephalic (brachy, meaning short and cephalic, meaning head). This particular skull shape will often give these dogs a characteristic flattened face and a short muzzle. Although the shape of these dogs’ heads can make them look very cute, dogs with a very flat face and short muzzle have a higher risk of developing certain health issues associated with their features. Some of these issues are outlined below, but for more information on the health and welfare of flat-faced dogs, visit our brachycephalic hub.",
+      "The soft tissue in the nose and throat of some brachycephalic dogs may be excessive for the airways, making it difficult for them to breathe normally (causing heavy panting or noisy breathing). Some dogs may also have narrow nostrils making it even more difficult to breathe.",
+      "Dogs with a shortened skull will often have a shortened jaw, but the number and size of teeth will stay the same. This can mean that the teeth become overcrowded and can cause dental and gum problems.More information can be found on our advice page on how to take care of your dogs teeth.",
+      "Currently no points of concern specific to this breed have been identified for special attention by judges, other than those covered routinely by The Kennel Club's breed standard.",
+      "There are not currently any additional breed specific restrictions in place for this breed.",
+      "Looking for an Affenpinscher? Explore our list of puppies and rescue dogs for sale near you.",
+      "Use our Find a Club service to locate a breed club who can offer support and advice for the breed you're interested in.",
+      "The Royal Kennel Club's Find a Puppy service connects you with breeders who have puppies available. Search our register, and let's help you find your new best friend.",
+      "At Royal Kennel Club Pet Insurance, we want you to focus on getting the best possible treatment for your dog without worrying about the cost."
+    ],
+    "fci": {
+      "brief historical summary": "Originally used as a housedog in the region of Southern Germany. His ancestors were depicted by Albrecht Dürer (1471 – 1528) in his woodcuts. First entries of Affenpinscher go back to the year 1879. These Toy dogs were very popular around the turn of the century, they evolved from the rough coated Pinschers. The harsh ring of hair around the head emphasised the monkey-like expression. The colours ranged from self coloured yellowish, reddish, or grey-white to dark grey, black- grey, and pure black.",
+      "temperament": "Fearless, alert, persistent and devoted, sometimes full of quick-tempered passion. He is an agreeable family dog in all aspects. HEAD CRANIAL REGION Skull: Round rather than elongated, altogether not too heavy, high domed with pronounced forehead. Stop: Clearly defined. FACIAL REGION Nose: Noseleather round, full, and black. Well opened nostrils. Muzzle: Short and straight, not curved upwards. Bridge of nose straight Lips Tight-fitting to the jaws. Lips are black. Jaws/Teeth: Complete (42 teeth) set of pure white teeth. The lower jaw protrudes beyond the upper jaw and is slightly turned upwards. The incisors in a healthy mouth are set as regularly as possible in a slightly rounded row. The canines and the incisors must not be visible when the mouth is closed, neither must the Affenpinscher show his tongue when the mouth is closed. The lack of two of the PM1, PM2 or PM3, or a combination of two of these teeth is tolerated. EYES: Dark, rather round and full. Black pigmented, close fitting eyelids, framed by a circle of harsh hair. EARS: Set on high, carried evenly, turned forward. V-shaped, the inner edges lying close to the head. Prick ears should be small, evenly erect and carried as upright as possible.",
+      "general appearance": "The Affenpinscher is rough haired, small, and compact with a monkey-like expression.",
+      "size and weight": "Height at withers: Dogs and bitches: 25 to 30 cm Weight: Dogs and bitches: appr. 4 to 6 kg."
+    },
+    "ckc_text": {
+      "Summary": "For dog fanciers who prefer the terrier breeds, the Affenpinscher seems made-to-order. A little breed of German origin whose likeness appears in works of art dating back to the 15th century, his name means “monkey terrier.”",
+      "Origin": "A Toy breed that originated in Germany, the Affenpinscher has been documented in works of art dating back to the 15th century. The name means “monkey terrier” and well describes the appearance presented by the foreshortened, bewhiskered face.",
+      "Temperament": "A true terrier in spirit, the breed was once utilized to dispatch vermin from stables. Affenpinschers are generally quiet but may be spunky and fearless in the face of aggression.",
+      "Activity Level": "Though the breed enjoys activity, its exercise needs are minimal",
+      "Coat": "The hard and wiry coat is short and dense on the body but shaggy and longer on the legs, as well as around the eyes, nose and chin, giving it a monkey-like expression.",
+      "Colour": "Black, Black & tan, Brown, Grey, Red, Silver",
+      "Grooming": "The breed requires only minimal brushing to keep the coat neat."
+    },
+    "akc_text": {
+      "Summary": "The Affenpinscher: loyal, curious, and famously amusing; this almost-human toy dog is fearless out of all proportion to his size. As with all great comedians, it’s the Affenpinscher’s apparent seriousness of purpose that makes his antics all the more amusing.",
+      "General Appearance": "The Affenpinscher is a balanced, wiry-haired terrier-like toy dog whose intelligence and demeanor make it a good house pet. Originating in Germany, the name Affenpinscher means \"monkey-like terrier.\" The breed was developed to rid the kitchens, granaries, and stables of rodents. In France the breed is described as the \"Diablotin Moustachu\" or moustached little devil. Both describe the appearance and attitude of this delightful breed. The total overall appearance of the Affenpinscher is more important than any individual characteristic. He is described as having a neat but shaggy appearance. Size, Proportion, Substance: A sturdy, compact dog with medium bone, not delicate in any way. Preferred height at the withers is 91¿2 to 111¿2 inches. Withers height is approximately the same as the length of the body from the point of the shoulder to point of the buttocks, giving a square appearance. The female may be slightly longer.",
+      "Coat": "Dense hair, rough, harsh, and about 1 inch in length on the shoulders and body. May be shorter on the rear and tail. Head, neck, chest, stomach and legs have longer, less harsh coat. The mature Affenpinscher has a mane or cape of strong hair which blends into the back coat at the withers area. The longer hair on the head, eyebrows and beard stands off and frames the face to emphasize the monkey-like expression. Hair on the ears is cut very short. A correct coat needs little grooming to blend the various lengths of hair to maintain a neat but shaggy appearance. Color: Black, gray, silver, red, black and tan, or belge are all acceptable. Blacks may have a rusty cast or a few white or silver hairs mixed with the black. Reds may vary from a brownish red to an orangey tan. Belge has black, brown, and/or white hairs mixed with the red. With various colors, the furnishings may be a bit lighter. Some dogs may have black masks. A small white spot on the chest is not penalized, but large white patches are undesirable. Color is not a major consideration."
+    }
+  },
+  "_review_notes": "Lifespan omitted: RKC only states 'Over 12 years'. FCI weight is 'approximately 4 to 6 kg' (kept as a range). 2026-12-21 CKC: Fun facts added from the CKC page.",
+  "_provisional": true
+}

@@ -1,0 +1,80 @@
+{
+  "id": "cod_quinoa_pepper_flakes",
+  "status": "draft",
+  "title": "Cod, quinoa & pepper flakes",
+  "summary": "Fluffy quinoa with flaked cod and a small amount of finely diced bell pepper.",
+  "kind": "topper",
+  "ingredients": [
+    {
+      "ingredient": "cod",
+      "grams": 120,
+      "note": "cooked, boneless, skinless"
+    },
+    {
+      "ingredient": "quinoa",
+      "grams": 120,
+      "note": "rinsed, cooked in plain water"
+    },
+    {
+      "ingredient": "bell_pepper",
+      "grams": 30,
+      "note": "seeds and stem removed"
+    }
+  ],
+  "steps": [
+    "Poach the cod in simmering water for 6–8 minutes until it flakes easily (63 °C / 145 °F); cool and remove all bones.",
+    "Rinse the quinoa and cook it in plain water until fluffy.",
+    "Dice the bell pepper very small and fold everything together.",
+    "Serve a spoonful once cool."
+  ],
+  "active_minutes": 15,
+  "passive_minutes": 15,
+  "yield": {
+    "count": 18,
+    "unit": "tablespoon"
+  },
+  "life_stages": [
+    "adult",
+    "senior"
+  ],
+  "tags": [
+    "stovetop",
+    "high_protein"
+  ],
+  "storage": "Refrigerate in a sealed container and use within 3 days, or freeze in portions for up to 1 month.",
+  "sources": {
+    "akc_bell_peppers": {
+      "title": "AKC: Can Dogs Eat Bell Peppers? Benefits, Risks, and Serving Tips",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-bell-peppers/"
+    },
+    "akc_fish": {
+      "title": "AKC: Can Dogs Eat Fish?",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-fish/"
+    },
+    "akc_quinoa": {
+      "title": "AKC: Can Dogs Eat Quinoa?",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-quinoa/"
+    }
+  },
+  "safety_notes": [
+    {
+      "text": "Cook fish through with no oil or seasoning and remove every bone.",
+      "src": [
+        "akc_fish"
+      ]
+    },
+    {
+      "text": "Rinse quinoa and cook it in plain water with nothing added; start with a little.",
+      "src": [
+        "akc_quinoa"
+      ]
+    },
+    {
+      "text": "Remove the seeds and stem from bell pepper and keep the share small, since too much can upset the stomach; never use spicy peppers.",
+      "src": [
+        "akc_bell_peppers"
+      ]
+    }
+  ],
+  "image_prompt": "Fluffy quinoa with white cod flakes and tiny red pepper pieces in a small bowl."
+}

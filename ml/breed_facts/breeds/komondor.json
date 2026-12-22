@@ -1,0 +1,215 @@
+{
+  "id": "komondor",
+  "status": "verified",
+  "reviewed_by": "JihongPark-dev (provisional: owner sign-off, not checked line by line)",
+  "reviewed_on": "2026-12-21",
+  "sources": {
+    "fci": {
+      "title": "FCI breed standard No. 53: Komondor",
+      "url": "https://www.fci.be/Nomenclature/Standards/053g01-en.pdf"
+    },
+    "rkc": {
+      "title": "The Royal Kennel Club: Komondor breed information",
+      "url": "https://www.royalkennelclub.com/search/breeds-a-to-z/breeds/pastoral/komondor/"
+    },
+    "ckc": {
+      "title": "Canadian Kennel Club: Komondor breed information",
+      "url": "https://www.ckc.ca/en/breed/komondor/"
+    },
+    "akc": {
+      "title": "American Kennel Club: Komondor breed information",
+      "url": "https://www.akc.org/dog-breeds/komondor/"
+    }
+  },
+  "facts": {
+    "origin": {
+      "value": "Hungary",
+      "src": [
+        "fci"
+      ],
+      "auto": true
+    },
+    "bred_for": {
+      "value": "Flock guardian, defending herds and property",
+      "src": [
+        "fci"
+      ]
+    },
+    "weight_kg": {
+      "value": [40.0, 60.0],
+      "src": [
+        "fci"
+      ],
+      "auto": true
+    },
+    "energy": {
+      "value": "moderate",
+      "src": [
+        "rkc"
+      ],
+      "auto": true
+    },
+    "grooming": {
+      "value": "moderate",
+      "src": [
+        "rkc"
+      ],
+      "auto": true
+    },
+    "shedding": {
+      "value": "low",
+      "src": [
+        "rkc"
+      ],
+      "auto": true
+    },
+    "temperament": {
+      "value": "Courageous, territorial guardian; suspicious of strangers",
+      "src": [
+        "fci",
+        "rkc"
+      ]
+    },
+    "coat": {
+      "value": "Long, dense ivory coat of coarse topcoat and fine undercoat that mats into cords",
+      "src": [
+        "fci"
+      ]
+    },
+    "lifespan_years": {
+      "value": [10, 12],
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "barking": {
+      "value": "moderate",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "trainability": {
+      "value": "high",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    }
+  },
+  "health": [],
+  "fun_facts": [
+    {
+      "text": "The biggest Hungarian herding breed, the Komondor is related through shared ancestry to the Puli and the Kuvasz.",
+      "src": [
+        "rkc"
+      ]
+    },
+    {
+      "text": "Its ancestors almost certainly came to the Carpathian basin with the nomadic, stock-breeding Old Magyars.",
+      "src": [
+        "fci",
+        "ckc"
+      ]
+    },
+    {
+      "text": "Its corded coat reaches at least 20–27 cm on the hindquarters, and the standard wants it neither combed nor completely neglected.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "The standard says it likes to lie where it can watch its area by day, but is always on the move at night.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "It sees its territory as its own and won't put up with other animals on it.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "The breed is very uniform in type because it has always been bred for the same purpose.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "In Hungary it is nicknamed the 'King of the Working Dogs' for its work guarding flocks.",
+      "src": [
+        "ckc"
+      ]
+    },
+    {
+      "text": "Sheep ranchers in the U.S. have used Komondors successfully to protect their stock from coyotes.",
+      "src": [
+        "ckc"
+      ]
+    },
+    {
+      "text": "It has also worked as a police dog and a herder.",
+      "src": [
+        "ckc"
+      ]
+    },
+    {
+      "text": "Bathing one is a big job: the cords are towelled and then left to air-dry, which can take up to three days.",
+      "src": [
+        "ckc"
+      ]
+    }
+  ],
+  "_review_notes": "Height left out: FCI only gives minimums (males 70 cm, females 65 cm). Lifespan omitted: RKC only says 'Under 10 years'.",
+  "_extracted": {
+    "fci": {
+      "brief historical summary": "The Komondor is an old- established Hungarian herding breed of Asiatic origin. His original ancestors almost certainly came with the migrating Old Magyars, living as stock-breeding Nomads, to the Carpathian basin.",
+      "temperament": "He has an imperturbable courage in the guarding and defense of the herds entrusted to him and the property and home of his master. He attacks silently and duringly. He regards his territory as his own property and will not tolerate any other living creature in it. His nature is suspicious. During the day, he likes to keep a lying position enabling him to control his area. At night, he is always on the move.",
+      "general appearance": "The Komondor is large in size and powerfully built. His appealing outward appearance and dignified deportment arouse respect and even fear in the observer. By nature he is not ingratiating. His robust body is covered by matted, corded, throughout dense, long hair. The body, seen sideways, forms a prone rectangle, little deviating from a square. The thickly coated head rises above the body. The tail is carried hanging down with its tip bent upwards, almost horizontal. The coat colour is ivory.",
+      "size and weight": "Dogs: 50 – 60 kg. Bitches: 40 – 50 kg. The breed shows few faults in type and is largely uniform as it has always been bred with the same target. St-FCI n°53/13.09.2000"
+    },
+    "rkc": {
+      "Size": "Large",
+      "Exercise": "Up to 1 hour per day",
+      "Grooming": "More than once a week",
+      "Coat length": "Long",
+      "Sheds": "No",
+      "Lifespan": "Under 10 years",
+      "Town or country": "Country"
+    },
+    "rkc_text": [
+      "The largest of the Hungarian pastoral breeds the Komondor shares some common ancestry with the Puli and the Kuvasz. He is formidable in appearance: large, powerfully built and, when mature, coated with a dense corded coat. He also has a forbidding temperament, distrustful of strangers and strongly territorial.",
+      "The Pastoral Group consists of herding dogs that are associated with working cattle, sheep, reindeer and other cloven footed animals.",
+      "Usually this type of dog has a weatherproof double coat to protect it from the elements when working in severe conditions. Breeds such as the Collie family, Old English Sheepdogs and Samoyeds who have been herding reindeer for centuries are but a few included in this group.",
+      "Category 0: Breeds with no NBS colour registration options. Read more about Colour Watch.",
+      "Non-breed-standard colour means that the colour is not accepted within the breed standard and whilst some dogs within the breed may be this colour it is advised to only select a dog that fits within the breed standards for all points.",
+      "Colour is only one consideration when picking a breed or individual dog, health and temperament should always be a priority over colour.",
+      "You can also view the inbreeding coefficient calculation for a puppy's parents, or for a dog you're thinking of breeding from.",
+      "You can read more about the breeding for health framework here, and watch this space as we update and progress this framework to apply to your breed",
+      "Currently no points of concern specific to this breed have been identified for special attention by judges, other than those covered routinely by The Kennel Club's breed standard.",
+      "There are not currently any additional breed specific restrictions in place for this breed.",
+      "Looking for a Komondor? Explore our list of puppies and rescue dogs for sale near you.",
+      "Use our Find a Club service to locate a breed club who can offer support and advice for the breed you're interested in.",
+      "The Royal Kennel Club's Find a Puppy service connects you with breeders who have puppies available. Search our register, and let's help you find your new best friend.",
+      "At Royal Kennel Club Pet Insurance, we want you to focus on getting the best possible treatment for your dog without worrying about the cost."
+    ],
+    "ckc_text": {
+      "Summary": "A native of Hungary, where the breed is known as the ‘King of the Working Dogs,’ the Komondor is the largest of the Hungarian breeds.",
+      "Origin": "Largest of the Hungarian breeds, the Komondor’s reputation as a guardian of the flocks has earned him the accolade of “King of the Working Dogs” in his native land. The breed is believed to have descended from dogs brought to Hungary in the 10th century by the Magyars. The Komondor has been used as a police dog and herder but it shines as a protector of the flock. Recently, sheep ranchers across the U.S. have used the Komondor with great success to protect their stock from coyotes. The Komondor will fight any predator to the death.",
+      "Temperament": "Quiet and rather laid-back, the Komondor can turn fiercely protective when the occasion demands. He is earnest, courageous and faithful.",
+      "Activity Level": "This is a breed that was bred to work as a guardian. It is best suited to outdoor, country living.",
+      "Coat": "The long, white corded coat that covers the entire dog is a hallmark of the breed. Each ribbon-like cord consists of a mix of soft and harsh hair.",
+      "Colour": "White",
+      "Grooming": "Though the coat cords naturally, it does need some help to achieve the uniformly corded effect. Bathing the Komondor can be a chore since the cords must be toweled dry as much as possible, then allowed to air-dry – a process that can take up to three days!",
+      "Training, Socialization & Breed Specific Traits": "Females are much more protective of their family owners and homestead. Need lots socialization with other dogs and people as a puppy."
+    },
+    "akc_text": {
+      "Summary": "A powerfully large Hungarian flock guardian covered in profuse white cords from head to tail, the Komondor is among the world’s most recognizable breeds. The independent and protective Kom requires a firm, experienced hand at training.",
+      "General Appearance": "The Komondor is characterized by imposing strength, dignity, courageous demeanor, and pleasing conformation. He is a large, muscular dog with plenty of bone and substance, covered with an unusual, heavy coat of white cords. The working Komondor lives during the greater part of the year in the open, and his coat serves to help him blend in with his flock and to protect him from extremes of weather and beasts of prey.",
+      "Coat": "Characteristic of the breed is the dense, protective coat. The puppy coat is relatively soft, but it shows a tendency to fall into cord-like curls. The young adult coat, or intermediate coat, consists of very short cords next to the skin which may be obscured by the sometimes lumpy looking fluff on the outer ends of the cords. The mature coat consists of a dense, soft, woolly undercoat much like the puppy coat, and a coarser outer coat that is wavy or curly. The coarser hairs of the outer coat trap the softer undercoat, forming permanent, strong cords that are felt-like to the touch. A grown dog is entirely covered with a heavy coat of these tassel-like cords, which form naturally. It must be remembered that the length of the Komondor's coat is a function of age, and a younger dog must never be penalized for having a shorter coat."
+    }
+  },
+  "_provisional": true
+}

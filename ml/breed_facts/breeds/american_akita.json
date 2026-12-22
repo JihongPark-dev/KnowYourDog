@@ -1,0 +1,219 @@
+{
+  "id": "american_akita",
+  "status": "verified",
+  "reviewed_by": "JihongPark-dev (provisional: owner sign-off, not checked line by line)",
+  "reviewed_on": "2026-12-21",
+  "sources": {
+    "fci": {
+      "title": "FCI breed standard No. 344: American Akita",
+      "url": "https://www.fci.be/Nomenclature/Standards/344g05-en.pdf"
+    },
+    "rkc": {
+      "title": "The Royal Kennel Club: American Akita breed information",
+      "url": "https://www.royalkennelclub.com/search/breeds-a-to-z/breeds/utility/akita/"
+    },
+    "ckc": {
+      "title": "Canadian Kennel Club: American Akita breed information",
+      "url": "https://www.ckc.ca/en/breed/akita/"
+    },
+    "akc": {
+      "title": "American Kennel Club: American Akita breed information",
+      "url": "https://www.akc.org/dog-breeds/akita/"
+    }
+  },
+  "facts": {
+    "origin": {
+      "value": "Japan; developed in the USA",
+      "src": [
+        "fci"
+      ]
+    },
+    "bred_for": {
+      "value": "Companion dog",
+      "src": [
+        "fci"
+      ]
+    },
+    "height_cm": {
+      "value": [61.0, 71.0],
+      "src": [
+        "fci"
+      ],
+      "auto": true
+    },
+    "temperament": {
+      "value": "Alert, responsive, dignified and courageous",
+      "src": [
+        "fci"
+      ]
+    },
+    "coat": {
+      "value": "Double coat: harsh, stand-off outer coat over a thick, soft undercoat; any colour, including pinto and brindle",
+      "src": [
+        "fci"
+      ]
+    },
+    "energy": {
+      "value": "high",
+      "src": [
+        "rkc"
+      ],
+      "auto": true
+    },
+    "grooming": {
+      "value": "low",
+      "src": [
+        "rkc"
+      ],
+      "auto": true
+    },
+    "lifespan_years": {
+      "value": [10, 14],
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "barking": {
+      "value": "low",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "shedding": {
+      "value": "moderate",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "trainability": {
+      "value": "moderate",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    }
+  },
+  "health": [
+    {
+      "condition": "Recommended health screening",
+      "note": "Breeding dogs of this breed are recommended to have: Eye testing using the BVA/KC/ISDS Eye Scheme; Hip testing (for hip dysplasia) using the BVA/KC Hip Dysplasia Scheme. Ask the breeder for results.",
+      "src": [
+        "rkc"
+      ],
+      "auto": true
+    }
+  ],
+  "fun_facts": [
+    {
+      "text": "Its ancestors include the Akita Matagi, medium-sized bear-hunting dogs from Japan's Akita region.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "From 1868 Akitas were crossed with Tosas and Mastiffs, which made them bigger but cost them some spitz traits.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "In 1931 Japan named nine outstanding Akitas 'Natural Monuments'.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "During World War II some owners crossed their Akitas with German Shepherd Dogs to save them from being confiscated.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "After the war, US servicemen brought home Akitas of the Dewa line, which became the foundation of the American type.",
+      "src": [
+        "fci",
+        "ckc"
+      ]
+    },
+    {
+      "text": "The Akita Club of America was founded in 1956, and the American Kennel Club accepted the breed in October 1972.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "With no pedigree exchange between the US and Japanese kennel clubs, American Akitas developed into a distinct type, unchanged since 1955.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "It is the largest breed in the Royal Kennel Club's Utility group, and was originally used in Japan to hunt bear, deer and wild boar.",
+      "src": [
+        "rkc"
+      ]
+    },
+    {
+      "text": "The first Akita in North America arrived in the 1930s with Helen Keller, who received it as a gift during a trip to Japan.",
+      "src": [
+        "ckc"
+      ]
+    },
+    {
+      "text": "The breed goes back roughly 300 years and is named after Akita Prefecture in northern Japan.",
+      "src": [
+        "ckc"
+      ]
+    }
+  ],
+  "_extracted": {
+    "fci": {
+      "brief historical summary": "In the beginning, the history of the American Akitas is similar to the history of Japanese Akitas. Since 1603, in the Akita region, Akita Matagis (medium-sized bear- hunting dogs) were used as fighting dogs. From 1868, Akita Matagis were crossbred with Tosas and Mastiffs. Consequently, the size of Akitas increased, but characteristics associated with Spitz type were lost. In 1908 dog fighting was prohibited, but Akitas were nevertheless preserved and improved as a large Japanese breed. As a result, nine superior examples of Akitas were designated as « Natural Monuments » in 1931. During World War II (1939-1945), it was common to use dogs as a source of fur for military garments. The police ordered the capture and confiscation of all dogs other than German Shepherd Dogs used for military purposes. Some fanciers tried to circumvent the order by crossbreeding their dogs with German Shepherd Dogs. When World War II ended, Akitas had been drastically reduced in number and existed as three distinct types: 1) Matagi Akitas 2) Fighting Akitas 3) Shepherd Akitas. This created a very confusing situation in the breed. During the restoration process of the pure breed after the war, Kongo-go of the Dewa line enjoyed a temporary, but tremendous popularity. Many Akitas of the Dewa line, which exhibited characteristics of the Mastiff and German Shepherd influence, were brought back to the United States by members of the Military Forces. The Akitas from the Dewa line, intelligent and capable ",
+      "temperament": "Alert and responsive, dignified and courageous. American Akitas may be highly responsive of other dogs, particularly of the same sex.",
+      "general appearance": "Large-sized dog, sturdily built, well balanced, with much substance and heavy bone. The broad head, forming a blunt triangle, with deep muzzle, relatively small eyes and erect ears carried forward almost in line with back of neck, is characteristic of the breed.",
+      "size and weight": "Height at withers: For males: 66 to 71 cm for females: 61 to 66 cm"
+    },
+    "rkc": {
+      "Size": "Large",
+      "Exercise": "More than 2 hours per day",
+      "Grooming": "Once a week",
+      "Coat length": "Short",
+      "Sheds": "Yes",
+      "Lifespan": "Over 10 years",
+      "Town or country": "Either"
+    },
+    "rkc_text": [
+      "The largest breed in the Utility group originates in Japan where he was developed for hunting bear, deer and wild boar and, unfortunately, was also used in fighting competitions. The Akita as we see it today was developed in America, becoming stronger in bone and substance and makes an impressive sight. Like many of the Japanese breeds, brilliant and clear coat colours are much valued.",
+      "Category 0: Breeds with no NBS colour registration options. Read more about Colour Watch.",
+      "Non-breed-standard colour means that the colour is not accepted within the breed standard and whilst some dogs within the breed may be this colour it is advised to only select a dog that fits within the breed standards for all points.",
+      "Colour is only one consideration when picking a breed or individual dog, health and temperament should always be a priority over colour.",
+      "You can also view the inbreeding coefficient calculation for a puppy's parents, or for a dog you're thinking of breeding from",
+      "You can read more about the breeding for health framework here, and watch this space as we update and progress this framework to apply to your breed",
+      "There are not currently any additional breed specific restrictions in place for this breed.",
+      "Currently no points of concern specific to this breed have been identified for special attention by judges, other than those covered routinely by The Kennel Club's breed standard.",
+      "Looking for an Akita? Explore our list of puppies and rescue dogs for sale near you.",
+      "Use our Find a Club service to locate a breed club who can offer support and advice for the breed you're interested in.",
+      "The Royal Kennel Club's Find a Puppy service connects you with breeders who have puppies available. Search our register, and let's help you find your new best friend.",
+      "At Royal Kennel Club Pet Insurance, we want you to focus on getting the best possible treatment for your dog without worrying about the cost."
+    ],
+    "ckc_text": {
+      "Summary": "Honoured in its native land as a national treasure, the Akita is the largest of the Japanese breeds belonging to the Spitz family of dogs.",
+      "Origin": "Largest of the Japanese Spitz breeds, the Akita was originally bred to hunt large game such as bear, deer and wild boar. The breed dates back approximately 300 years and takes its name from the Prefecture of Akita in northern Japan. In 1931, the Japanese Ministry of Education proclaimed the Akita to be a natural monument and all necessary steps were taken to preserve the breed. Helen Keller brought the first Akita to North America in the 1930s after she was given the dog on a visit to Japan. However, it was returning servicemen who had been stationed in Japan who brought the breed back in numbers at the close of World War II.",
+      "Temperament": "The Akita is dignified and reserved, but courageous. Though friendly to people, the Akita may be aggressive toward other dogs. The breed barks infrequently.",
+      "Activity Level": "Active and agile, this rugged and athletic dog requires lots of outdoor exercise.",
+      "Coat": "The Akita carries a straight, harsh outer coat that stands off somewhat from the body. Beneath this is a short, soft and dense undercoat.",
+      "Colour": "Black, Black & grey, Black & silver, Black & white, Black brindle, Black brindle & white, black mask, Black brindle & white, self-colour mask, Black brindle pinto, Black brindle, black mask, Black fawn & white, Black pinto, Blue brindle, Brindle, Brindle & white, Brown, Brown & black, Brown & white, black mask, Brown & white, self-colour mask, Brown black & white, Brown brindle & white, Brown pinto, Brown, black mask, Chocolate, Chocolate brown & white, Fawn, Fawn & black overlay with white, Fawn & black overlay with white, black mask, Fawn & black overlay with white, self-colour mask, Fawn & black overlay, black mask, Fawn & black overlay, black mask, Fawn & white, Fawn & white, black mask, Fawn & white, self-colour mask, Fawn pinto, Fawn, black mask, Fawn, black overlay, Grey & white, Grey black, Mahogany & white, Mahogany & white, black mask, Red, Red & black overlay, Red & black overlay with white, Red & black overlay with white, black mask, Red & black overlay with white, self-colour mask, Red & black overlay, black mask, Red & white, Red & white, black mask, Red & white, self-colour mask, Red black & white, Red brindle, Red brindle & white, black mask, Red brindle & white, self-colour mask, Red brindle pinto, Red brindle, black mask, Red fawn & white, Red pinto, Red, black mask, Red, black mask, Red, white mask, Sable, Sable & white, Silver, Silver & black overlay, Silver & black overlay with white, Silver & black overlay with white, black mask, Silver & black overlay, black mask, Silver & white, Silver & white, black mask, Silver black & white, Silver pinto, Silver & black overlay with white, self-colour mask, Silver & white, self-colour mask, Silver, black mask, White, White & black, White & fawn, White, black mask",
+      "Grooming": "There are no special grooming requirements, but the Akita will benefit from a very thorough, weekly brushing session."
+    },
+    "akc_text": {
+      "Summary": "Akitas are muscular, double-coated dogs of ancient Japanese lineage famous for their dignity, courage, and loyalty. In their native land, they are venerated as family protectors and symbols of good health, happiness, and long life.",
+      "General Appearance": "Large, powerful, alert, with much substance and heavy bone. The broad head, forming a blunt triangle, with deep muzzle, small eyes and erect ears carried forward in line with back of neck, is characteristic of the breed. The large, curled tail, balancing the broad head, is also characteristic of the breed.",
+      "Coat": "Double-coated. Undercoat thick, soft, dense and shorter than outer coat. Outer coat straight, harsh and standing somewhat off body. Hair on head, legs and ears short. Length of hair at withers and rump approximately two inches, which is slightly longer than on rest of body, except tail, where coat is longest and most profuse. Fault-Any indication of ruff or feathering"
+    }
+  },
+  "_review_notes": "No RKC source. FCI gives no weight. Temperament note in FCI: may react strongly to other dogs, especially of the same sex (consider for app wording). No lifespan source.",
+  "_provisional": true
+}

@@ -1,0 +1,71 @@
+{
+  "id": "peach_kiwi_ice_cubes",
+  "status": "draft",
+  "title": "Peach & kiwi ice cubes",
+  "summary": "Orange and green fruit bits frozen in water for a crunchy, cooling summer lick.",
+  "kind": "treat",
+  "ingredients": [
+    {
+      "ingredient": "peach",
+      "grams": 120,
+      "note": "fresh, pit and stem removed, finely diced"
+    },
+    {
+      "ingredient": "kiwi",
+      "grams": 60,
+      "note": "peeled, finely diced"
+    },
+    {
+      "ingredient": "water",
+      "grams": 150
+    }
+  ],
+  "steps": [
+    "Spread the diced peach and kiwi across 18 ice-cube wells.",
+    "Top each well up with water.",
+    "Freeze at least 4 hours until solid.",
+    "Pop out one cube at a time and serve on a mat or outdoors."
+  ],
+  "active_minutes": 10,
+  "passive_minutes": 240,
+  "yield": {
+    "count": 18,
+    "unit": "cube"
+  },
+  "life_stages": [
+    "adult",
+    "senior"
+  ],
+  "tags": [
+    "frozen",
+    "no_cook",
+    "low_calorie",
+    "summer"
+  ],
+  "storage": "Keep frozen in a sealed container and use within a month.",
+  "sources": {
+    "akc_peaches": {
+      "title": "AKC: Can Dogs Eat Peaches?",
+      "url": "https://www.akc.org/expert-advice/advice/can-dogs-eat-peaches/"
+    },
+    "akc_kiwi": {
+      "title": "AKC: Can Dogs Eat Kiwi?",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-kiwi/"
+    }
+  },
+  "safety_notes": [
+    {
+      "text": "Use fresh peach flesh only; the pit, stem and leaves are dangerous, and canned peaches are too sugary.",
+      "src": [
+        "akc_peaches"
+      ]
+    },
+    {
+      "text": "Peel kiwi and cut it small; too much fiber can cause loose stools.",
+      "src": [
+        "akc_kiwi"
+      ]
+    }
+  ],
+  "image_prompt": "Clear ice cubes holding flecks of orange peach and green kiwi, piled in a small glass bowl with frost on the rim."
+}

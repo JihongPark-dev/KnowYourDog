@@ -1,0 +1,218 @@
+{
+  "id": "german_shepherd",
+  "status": "verified",
+  "reviewed_by": "JihongPark-dev (provisional: owner sign-off, not checked line by line)",
+  "reviewed_on": "2026-12-20",
+  "sources": {
+    "fci": {
+      "title": "FCI breed standard No. 166: Deutscher Schäferhund",
+      "url": "https://www.fci.be/Nomenclature/Standards/166g01-en.pdf"
+    },
+    "rkc": {
+      "title": "The Royal Kennel Club: German Shepherd breed information",
+      "url": "https://www.royalkennelclub.com/search/breeds-a-to-z/breeds/pastoral/german-shepherd-dog/"
+    },
+    "ckc": {
+      "title": "Canadian Kennel Club: German Shepherd breed information",
+      "url": "https://www.ckc.ca/en/breed/german-shepherd-dog/"
+    },
+    "akc": {
+      "title": "American Kennel Club: German Shepherd breed information",
+      "url": "https://www.akc.org/dog-breeds/german-shepherd-dog/"
+    }
+  },
+  "facts": {
+    "weight_kg": {
+      "value": [22, 40],
+      "src": [
+        "fci"
+      ]
+    },
+    "height_cm": {
+      "value": [55, 65],
+      "src": [
+        "fci"
+      ]
+    },
+    "origin": {
+      "value": "Germany",
+      "src": [
+        "fci"
+      ],
+      "auto": true
+    },
+    "bred_for": {
+      "value": "Versatile working, herding and service dog",
+      "src": [
+        "fci"
+      ],
+      "auto": true
+    },
+    "energy": {
+      "value": "high",
+      "src": [
+        "rkc"
+      ],
+      "auto": true
+    },
+    "grooming": {
+      "value": "moderate",
+      "src": [
+        "rkc"
+      ],
+      "auto": true
+    },
+    "temperament": {
+      "value": "Balanced, self-assured, good-natured, attentive and eager to please",
+      "src": [
+        "fci"
+      ]
+    },
+    "coat": {
+      "value": "Double coat, short or long, with undercoat; mostly black with tan to grey markings, black or grey; never white",
+      "src": [
+        "fci"
+      ]
+    },
+    "lifespan_years": {
+      "value": [12, 14],
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "barking": {
+      "value": "moderate",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "shedding": {
+      "value": "high",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "trainability": {
+      "value": "high",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    }
+  },
+  "health": [
+    {
+      "condition": "Recommended health screening",
+      "note": "Breeding dogs of this breed are recommended to have: DNA test for degenerative myelopathy (DM); Elbow testing (for elbow dysplasia) using the BVA/KC Elbow Dysplasia Scheme; Eye testing using the BVA/KC/ISDS Eye Scheme; Hip testing (for hip dysplasia) using the BVA/KC Hip Dysplasia Scheme. Ask the breeder for results.",
+      "src": [
+        "rkc"
+      ],
+      "auto": true
+    }
+  ],
+  "fun_facts": [
+    {
+      "text": "Planned breeding began in 1899, using herding dogs from central and southern Germany to create a high-achieving working dog.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "Beyond herding and police work, the breed has proven itself as a guide dog for blind people and as a tracking dog.",
+      "src": [
+        "rkc"
+      ]
+    },
+    {
+      "text": "The long-haired variety was once frowned upon in Germany but is now officially part of the breed standard.",
+      "src": [
+        "rkc"
+      ]
+    },
+    {
+      "text": "Its creator, cavalry officer Captain Max von Stephanitz, began breeding in the 1890s from the best German farm dogs he could find.",
+      "src": [
+        "ckc"
+      ]
+    },
+    {
+      "text": "It reached North America in the early 1900s and became hugely popular after World War I thanks to Rin Tin Tin's films.",
+      "src": [
+        "ckc"
+      ]
+    },
+    {
+      "text": "Its jobs have included drug and bomb detection, search and rescue, and even avalanche rescue.",
+      "src": [
+        "ckc"
+      ]
+    },
+    {
+      "text": "It was originally bred to trot all day; calm indoors, it needs plenty of exercise outside.",
+      "src": [
+        "ckc"
+      ]
+    },
+    {
+      "text": "Owners of puppies are advised to check that the ears are gradually standing up.",
+      "src": [
+        "ckc"
+      ]
+    }
+  ],
+  "_review_links": [
+    "https://en.wikipedia.org/wiki/German_Shepherd"
+  ],
+  "_review_notes": "Height/weight replaced Wikidata values with FCI (males 60-65 cm, 30-40 kg; females 55-60 cm, 22-32 kg). Lifespan removed (was Wikidata); RKC only states 'over 10 years'. Doubtful: RKC text says the first breed club formed in 1881, but FCI says the SV was founded in 1899 - not used.",
+  "_extracted": {
+    "fci": {},
+    "rkc": {
+      "Size": "Large",
+      "Exercise": "More than 2 hours per day",
+      "Grooming": "More than once a week",
+      "Coat length": "Short & long",
+      "Sheds": "Yes",
+      "Lifespan": "Over 10 years",
+      "Town or country": "Either"
+    },
+    "rkc_text": [
+      "The first breed club was formed in 1881 after Max von Stephanitz and his followers developed and promoted the breed as a herding dog, and later as a working dog used by the police and the armed forces. From the First World War the bravery and temperament of the German Shepherd has gained the breed worldwide recognition and praise and he has shown his worth in other disciplines too:- as a guide dog for the blind, as a tracking dog, and in obedience.",
+      "The evolution of the breed and its changed appearance in the last fifty years has provoked fierce debate: the German Shepherd has a marked division of breed “type”.",
+      "In recent years the long haired variety, once frowned upon in its native country has been officially recognised in the breed standard.",
+      "The Pastoral Group consists of herding dogs that are associated with working cattle, sheep, reindeer and other cloven footed animals.",
+      "Usually this type of dog has a weatherproof double coat to protect it from the elements when working in severe conditions. Breeds such as the Collie family, Old English Sheepdogs and Samoyeds who have been herding reindeer for centuries are but a few included in this group.",
+      "Category 3: Breeds with >10% to 30% registered NBS colours or between 500 and 1000 NBS registrations per annum",
+      "Non-breed-standard colour means that the colour is not accepted within the breed standard and whilst some dogs within the breed may be this colour, it is advised to only select a dog that fits within the breed standards for all points.",
+      "Colour is only one consideration when picking a breed or individual dog. Health and temperament should always be a priority over colour.Non-breed-standard colours in this breed are:",
+      "This breed can be affected by conformational concerns, more information can be found here.",
+      "This breed also has a breed club health scheme, with further information available here.",
+      "You can also view the inbreeding coefficient calculation for a puppy's parents, or for a dog you're thinking of breeding from.",
+      "You can read more about the breeding for health framework here, and watch this space as we update and progress this framework to apply to your breed",
+      "There are not currently any additional breed specific restrictions in place for this breed.",
+      "Looking for a German Shepherd? Explore our list of puppies and rescue dogs for sale near you.",
+      "Use our Find a Club service to locate a breed club who can offer support and advice for the breed you're interested in.",
+      "The Royal Kennel Club's Find a Puppy service connects you with breeders who have puppies available. Search our register, and let's help you find your new best friend.",
+      "At Royal Kennel Club Pet Insurance, we want you to focus on getting the best possible treatment for your dog without worrying about the cost."
+    ],
+    "ckc_text": {
+      "Summary": "He’s valued around the world as sentry, police dog, tracker, drug dog, search-and-rescue dog and guide dog for the blind.",
+      "Origin": "One of the most versatile and talented breeds in the world today, the German Shepherd Dog has been valued in police work, tracking, guiding the blind, drug and bomb detection, search and rescue, herding, avalanche rescue and so much more. In the 1890s, Captain Max von Stephanitz, a German cavalry officer, envisioned a superb and versatile herding dog and began a breeding program made up of the best German farm dogs available. He succeeded beyond all expectations. The German Shepherd Dog first came to North America in the early 1900s and got a huge boost in popularity here after World War I when Rin Tin Tin’s movie exploits captured the attention of the public.",
+      "Temperament": "– Extremely Important! Please take the time to read the Breed Standard (CKC website), as a very detailed explanation of what is CORRECT German Shepherd temperament is clearly described.",
+      "Activity Level": "A breed of exceptional stamina, the German Shepherd Dog was initially bred to trot all day long. Though relatively calm and quiet indoors, this breed needs lots of outdoor exercise to maintain condition.",
+      "Coat": "The breed’s outer coat is dense, straight, short and close. There is a soft undercoat.",
+      "Colour": "Bi-colour, Black, Black & red, Black & tan, Sable",
+      "Grooming": "Regular, thorough brushing is necessary.",
+      "Training, Socialization & Breed Specific Traits": "Ears – make sure they are progressing to being up. Pasterns – if down a change in diet may be necessary. Socialization – exposure to the sounds and obstacles of life. Training – Basic manners and tricks at a young age to occupy the mind with a positive attitude.",
+      "Health": "Responsible Breeders perform Hip & Elbow Certification , Congenital Heart Disease (CHD) and Degenerative Myelopathy (DM) health testing."
+    },
+    "akc_text": {
+      "Summary": "Generally considered dogkind’s finest all-purpose worker, the German Shepherd Dog is a large, agile, muscular dog of noble character and high intelligence. Loyal, confident, courageous, and steady, the German Shepherd is truly a dog lover’s delight.",
+      "General Appearance": "The first impression of a good German Shepherd Dog is that of a strong, agile, well muscled animal, alert and full of life. It is well balanced, with harmonious development of the forequarter and hindquarter. The dog is longer than tall, deep-bodied, and presents an outline of smooth curves rather than angles. It looks substantial and not spindly, giving the impression, both at rest and in motion, of muscular fitness and nimbleness without any look of clumsiness or soft living. The ideal dog is stamped with a look of quality and nobility - difficult to define, but unmistakable when present. Secondary sex characteristics are strongly marked, and every animal gives a definite impression of masculinity or femininity, according to its sex.",
+      "Coat": "The ideal dog has a double coat of medium length. The outer coat should be as dense as possible, hair straight, harsh and lying close to the body. A slightly wavy outer coat, often of wiry texture, is permissible. The head, including the inner ear and foreface, and the legs and paws are covered with short hair, and the neck with longer and thicker hair. The rear of the forelegs and hind legs has somewhat longer hair extending to the pastern and hock, respectively."
+    }
+  },
+  "_provisional": true
+}

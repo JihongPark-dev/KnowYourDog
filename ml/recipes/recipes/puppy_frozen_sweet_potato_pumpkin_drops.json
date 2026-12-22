@@ -1,0 +1,67 @@
+{
+  "id": "puppy_frozen_sweet_potato_pumpkin_drops",
+  "status": "draft",
+  "title": "Sweet potato & pumpkin puppy drops",
+  "summary": "Two plain orange purées swirled together and frozen into tiny meat-free drops.",
+  "kind": "treat",
+  "ingredients": [
+    {
+      "ingredient": "sweet_potato",
+      "grams": 100,
+      "note": "peeled"
+    },
+    {
+      "ingredient": "pumpkin_puree",
+      "grams": 150,
+      "note": "plain, not pie filling"
+    }
+  ],
+  "steps": [
+    "Mash the cooked, peeled sweet potato until smooth and stir in the pumpkin.",
+    "Spoon small dots into a mini silicone mold or onto a lined tray.",
+    "Freeze for about 3 hours, until firm."
+  ],
+  "active_minutes": 8,
+  "passive_minutes": 180,
+  "yield": {
+    "count": 30,
+    "unit": "bite"
+  },
+  "life_stages": [
+    "puppy",
+    "adult",
+    "senior"
+  ],
+  "tags": [
+    "frozen",
+    "make_ahead",
+    "summer",
+    "low_calorie"
+  ],
+  "storage": "Keep frozen in a sealed container and use within a month.",
+  "sources": {
+    "akc_sweet_potato": {
+      "title": "AKC: Can Dogs Eat Sweet Potatoes?",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-sweet-potatoes/"
+    },
+    "akc_pumpkin": {
+      "title": "AKC: Can Pumpkin Help Dogs With Diarrhea? Benefits, Dosage, & Tips",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-pumpkin-help-with-dog-diarrhea/"
+    }
+  },
+  "safety_notes": [
+    {
+      "text": "Sweet potato should be cooked, peeled and plain, never raw, and kept to a small share.",
+      "src": [
+        "akc_sweet_potato"
+      ]
+    },
+    {
+      "text": "Use plain pumpkin only, never pumpkin pie filling.",
+      "src": [
+        "akc_pumpkin"
+      ]
+    }
+  ],
+  "image_prompt": "Bright orange frozen drops in a silicone mold with a soft swirl pattern."
+}

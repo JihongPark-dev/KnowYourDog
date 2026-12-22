@@ -1,0 +1,224 @@
+{
+  "id": "shiba_inu",
+  "status": "verified",
+  "reviewed_by": "JihongPark-dev (provisional: owner sign-off, not checked line by line)",
+  "reviewed_on": "2026-12-20",
+  "sources": {
+    "fci": {
+      "title": "FCI breed standard No. 257: Shiba",
+      "url": "https://www.fci.be/Nomenclature/Standards/257g05-en.pdf"
+    },
+    "rkc": {
+      "title": "The Royal Kennel Club: Shiba Inu breed information",
+      "url": "https://www.royalkennelclub.com/search/breeds-a-to-z/breeds/utility/japanese-shiba-inu/"
+    },
+    "ckc": {
+      "title": "Canadian Kennel Club: Shiba Inu breed information",
+      "url": "https://www.ckc.ca/en/breed/shiba-inu/"
+    },
+    "akc": {
+      "title": "American Kennel Club: Shiba Inu breed information",
+      "url": "https://www.akc.org/dog-breeds/shiba-inu/"
+    }
+  },
+  "facts": {
+    "height_cm": {
+      "value": [36.5, 39.5],
+      "src": [
+        "fci"
+      ],
+      "auto": true
+    },
+    "origin": {
+      "value": "Japan",
+      "src": [
+        "fci"
+      ],
+      "auto": true
+    },
+    "bred_for": {
+      "value": "Hunting birds and small animals; now also a companion",
+      "src": [
+        "fci"
+      ]
+    },
+    "temperament": {
+      "value": "Faithful, keen-sensed and very alert",
+      "src": [
+        "fci"
+      ]
+    },
+    "coat": {
+      "value": "Harsh, straight outer coat and soft, dense undercoat; red, black and tan or sesame, with whitish 'urajiro' markings",
+      "src": [
+        "fci"
+      ]
+    },
+    "energy": {
+      "value": "moderate",
+      "src": [
+        "rkc"
+      ],
+      "auto": true
+    },
+    "grooming": {
+      "value": "low",
+      "src": [
+        "rkc"
+      ],
+      "auto": true
+    },
+    "lifespan_years": {
+      "value": [13, 16],
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "barking": {
+      "value": "moderate",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "shedding": {
+      "value": "moderate",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "trainability": {
+      "value": "low",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    }
+  },
+  "health": [
+    {
+      "condition": "Recommended health screening",
+      "note": "Breeding dogs of this breed are recommended to have: Eye testing (and gonioscopy for PLA) using the BVA/KC/ISDS Eye Scheme; Hip testing (for hip dysplasia) using the BVA/KC Hip Dysplasia Scheme. Ask the breeder for results.",
+      "src": [
+        "rkc"
+      ],
+      "auto": true
+    }
+  ],
+  "fun_facts": [
+    {
+      "text": "'Shiba' originally meant something small, so the name roughly translates as 'small dog'.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "Pure Shibas became very rare after crossing with imported English hunting dogs; in 1937 the Shiba was designated a 'natural monument'.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "Every Shiba colour must have 'urajiro': whitish fur on the cheeks, under the jaw, chest, belly and underside of the tail.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "The Shiba has lived in Japan since ancient times, originally in the mountains facing the Sea of Japan.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "Three Japanese regions once had their own Shiba types (Mino, Sanin and Shinshu); a 1928 rescue programme drew on all three.",
+      "src": [
+        "rkc"
+      ]
+    },
+    {
+      "text": "Shiba fanciers finally agreed on a single breed standard in 1934.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "It looks a bit like a smaller version of the Akita Inu.",
+      "src": [
+        "rkc"
+      ]
+    },
+    {
+      "text": "It is the smallest of Japan's native dogs.",
+      "src": [
+        "ckc"
+      ]
+    },
+    {
+      "text": "Shibas hunted by finding game, flushing it and driving it back to the hunter, rather than pointing or retrieving.",
+      "src": [
+        "ckc"
+      ]
+    },
+    {
+      "text": "Shibas are not reliable off-lead, so they need a securely fenced space.",
+      "src": [
+        "ckc"
+      ]
+    }
+  ],
+  "_review_links": [
+    "https://en.wikipedia.org/wiki/Shiba_Inu"
+  ],
+  "_review_notes": "Drafted from the FCI standard and/or Royal Kennel Club page. Height = FCI ideal heights (females 36.5, males 39.5 cm; tolerance ignored). No RKC data cached; FCI gives no weight. No health/lifespan source yet. 2026-12-21: date conflict: FCI says the Shiba was designated a 'natural monument' in 1937; RKC says 'National Monument' in 1936. Kept FCI's 1937.",
+  "_extracted": {
+    "fci": {
+      "brief historical summary": "The Shiba has been a native breed to Japan since the primitive ages. The word « Shiba » originally refers to something « small », a « small dog ». The Shiba’s habitat was in the mountainous area facing the Sea of Japan and was used as a hunting dog for small animals and birds. There were slight differences in the breeds according to the areas where they were raised. As dogs like English Setters and English Pointers were imported from England during the period of 1868-1912, hunting became a sport in Japan and crossbreeding of the Shiba with those English dogs became prevalent and a pure Shiba became rare so that by 1912-1926 pure Shibas confined to these areas became exceedingly scarce. Hunters and other educated persons became concerned with the preservation of the pure Shibas from around 1928 and the preservation of the limited number of pure strains began seriously, and the breed standard was finally unified in 1934. In 1937 the Shiba was designated as a « natural monument » after which the breed was bred and improved to become the breed known today.",
+      "temperament": "The temperament is faithful, with keenness in sense and high alertness.",
+      "general appearance": "Small-sized dog, well balanced, well boned with well developed muscles. Constitution strong. Action quick, free and beautiful.",
+      "size and weight": "Height at withers: Males 39.5 cm. Females 36.5 cm. There is a tolerance of 1,5 cm smaller or taller."
+    },
+    "rkc": {
+      "Size": "Small-Medium",
+      "Exercise": "Up to 1 hour per day",
+      "Grooming": "Once a week",
+      "Coat length": "Short",
+      "Sheds": "Yes",
+      "Lifespan": "Over 10 years",
+      "Town or country": "Either"
+    },
+    "rkc_text": [
+      "The name Shiba Inu translates as ‘small dog’ and the breed was developed to hunt small game birds. The Shiba Inu does bear some resemblance to the Akita Inu in a smaller frame. So popular was the breed that three separate regions of Japan developed their own type: Mino, Sanin and Shinshu.. However, after the First World War the population was dangerously low and in 1928 a survival programme was developed using dogs from all three types. In 1936 the Shiba Inu was declared a National Monument of Japan. This is another spitz and is characterised by its urajiro markings and its quick, light movement.",
+      "Category 1: Breeds with >0 to 2% registered NBS coloursRead more about Colour Watch.",
+      "Non-breed-standard colour means that the colour is not accepted within the breed standard and whilst some dogs within the breed may be this colour it is advised to only select a dog that fits within the breed standards for all points.",
+      "Colour is only one consideration when picking a breed or individual dog, health and temperament should always be a priority over colour.",
+      "You can also view the inbreeding coefficient calculation for a puppy's parents, or for a dog you're thinking of breeding from.",
+      "You can read more about the breeding for health framework here, and watch this space as we update and progress this framework to apply to your breed",
+      "Currently no points of concern specific to this breed have been identified for special attention by judges, other than those covered routinely by The Kennel Club breed standard.",
+      "There are not currently any additional breed specific restrictions in place for this breed.",
+      "Looking for a Japanese Shiba Inu? Explore our list of puppies and rescue dogs for sale near you.",
+      "Use our Find a Club service to locate a breed club who can offer support and advice for the breed you're interested in.",
+      "The Royal Kennel Club's Find a Puppy service connects you with breeders who have puppies available. Search our register, and let's help you find your new best friend.",
+      "At Royal Kennel Club Pet Insurance, we want you to focus on getting the best possible treatment for your dog without worrying about the cost."
+    ],
+    "ckc_text": {
+      "Summary": "The Shiba Inu is an ancient breed that originated in Japan. A small Spitz-type breed, the Shiba is agile and intelligent. Not recommended for a first-time dog owner.",
+      "Origin": "The smallest of Japan’s canines, recent research has shown the Shiba type is closely related to the Asian wolf. Developed in Japan’s mountainous regions and used to hunt rabbit, bird and boar. The hunting techniques involved locating, flushing, and driving the game back to the hunter – not pointing, setting, or retrieving. The native Japanese breeds were all considered one breed until the 1900s, divided regionally by size and colour. The terms “Inu” or “Ken” translate simply as “dog”.",
+      "Temperament": "With its keen senses, legendary cunning and quicksilver agility, the Shiba is an independent, outgoing companion and excellent watchdog. The breed has a spirited boldness and requires mental stimulation. He learns easily, but bores quickly as well. Not recommended for the first-time dog owner, as they are not good off leash and can be dominant.",
+      "Activity Level": "This nimble and agile breed has a lot of energy. Its small size makes it suitable for any dwelling but requires daily exercise of a somewhat strenuous nature.",
+      "Coat": "The Shiba’s outer coat is stiff, straight, harsh and short. The guard hairs stand off from the body. The undercoat is thick and soft.",
+      "Colour": "Black & tan, white markings, Red, white markings, Sesame, white markings",
+      "Grooming": "The coat needs only regular brushing. During the twice yearly shed, a bath and vigourous brushing speeds up the process. While not hypo-allergenic, the somewhat dry coat/skin is less aggravating to some sensitivities.",
+      "Training, Socialization & Breed Specific Traits": "Shiba Inu require secure fencing.",
+      "Health": "The Shiba Inu may experience skin sensitivities: vaccine schedules and diet should be considered. Glaucoma has also been an issue for the breed. Otherwise the Shiba Inu is a relatively healthy breed."
+    },
+    "akc_text": {
+      "Summary": "An ancient Japanese breed, the Shiba Inu is a little but well-muscled dog once employed as a hunter. Today, the spirited, good-natured Shiba is the most popular companion dog in Japan. The adaptable Shiba is at home in town or country.",
+      "General Appearance": "The Shiba is the smallest of the Japanese native breeds of dog and was originally developed for hunting by sight and scent in the dense undergrowth of Japan's mountainous areas. Alert and agile with keen senses, he is also an excellent watchdog and companion. His frame is compact with well-developed muscles. Males and females are distinctly different in appearance: males are masculine without coarseness, females are feminine without weakness of structure.",
+      "Coat": "Double coated with the outer coat being stiff and straight and the undercoat soft and thick. Fur is short and even on face, ears, and legs. Guard hairs stand off the body are about 1_ to 2 inches in length at the withers. Tail hair is slightly longer and stands open in a brush. It is preferred that the Shiba be presented in a natural state."
+    }
+  },
+  "_provisional": true
+}

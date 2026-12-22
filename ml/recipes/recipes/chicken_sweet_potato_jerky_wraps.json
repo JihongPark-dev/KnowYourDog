@@ -1,0 +1,70 @@
+{
+  "id": "chicken_sweet_potato_jerky_wraps",
+  "status": "draft",
+  "title": "Chicken-wrapped sweet potato chews",
+  "summary": "Sweet potato sticks wrapped in thin cooked chicken strips and dried together into chewy twists.",
+  "kind": "treat",
+  "ingredients": [
+    {
+      "ingredient": "chicken_breast",
+      "grams": 200,
+      "note": "cooked, boneless, skinless"
+    },
+    {
+      "ingredient": "sweet_potato",
+      "grams": 200,
+      "note": "peeled, cooked until just firm"
+    },
+    {
+      "ingredient": "water",
+      "grams": 1000
+    }
+  ],
+  "steps": [
+    "Simmer the chicken in the water until cooked through with no pink inside; cool it.",
+    "Cut the sweet potato into finger-thin sticks and slice the chicken into long thin strips.",
+    "Wind a chicken strip around each sweet potato stick and lay them on a lined tray.",
+    "Dry at 110 °C (230 °F) for 2–2½ hours, turning once, until firm and chewy; cool and cut into short pieces."
+  ],
+  "active_minutes": 20,
+  "passive_minutes": 160,
+  "yield": {
+    "count": 24,
+    "unit": "chew"
+  },
+  "life_stages": [
+    "adult"
+  ],
+  "tags": [
+    "baked",
+    "chewy",
+    "high_protein",
+    "make_ahead"
+  ],
+  "storage": "Store in an airtight container in the fridge and use within a week.",
+  "sources": {
+    "akc_chicken": {
+      "title": "AKC: Can Dogs Eat Chicken?",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-chicken/"
+    },
+    "akc_sweet_potato": {
+      "title": "AKC: Can Dogs Eat Sweet Potatoes?",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-sweet-potatoes/"
+    }
+  },
+  "safety_notes": [
+    {
+      "text": "Use boneless, skinless chicken with no seasoning, cooked all the way through.",
+      "src": [
+        "akc_chicken"
+      ]
+    },
+    {
+      "text": "Sweet potato must be cooked, peeled and plain, never raw; keep it a small part of the diet.",
+      "src": [
+        "akc_sweet_potato"
+      ]
+    }
+  ],
+  "image_prompt": "Orange sweet potato sticks spiral-wrapped in golden dried chicken strips, piled on a rustic board."
+}

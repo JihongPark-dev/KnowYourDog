@@ -1,0 +1,66 @@
+{
+  "id": "plain_chicken_shreds",
+  "status": "draft",
+  "title": "Plain chicken shreds",
+  "summary": "Simmered chicken breast pulled into fine shreds, an easy plain topper to keep in the fridge.",
+  "kind": "topper",
+  "ingredients": [
+    {
+      "ingredient": "chicken_breast",
+      "grams": 200,
+      "note": "boneless, skinless, no seasoning"
+    },
+    {
+      "ingredient": "water",
+      "grams": 750
+    }
+  ],
+  "steps": [
+    "Simmer the chicken in the water for about 20 minutes, until cooked through with no pink inside.",
+    "Let it cool in the liquid, then lift it out.",
+    "Pull it into very fine shreds with two forks; chop the shreds shorter for small dogs and puppies."
+  ],
+  "active_minutes": 10,
+  "passive_minutes": 20,
+  "yield": {
+    "count": 14,
+    "unit": "tablespoon"
+  },
+  "life_stages": [
+    "puppy",
+    "adult",
+    "senior"
+  ],
+  "tags": [
+    "stovetop",
+    "soft",
+    "sensitive_stomach",
+    "high_protein"
+  ],
+  "storage": "Refrigerate in a sealed container and use within 3 days, or freeze for up to a month.",
+  "sources": {
+    "akc_chicken": {
+      "title": "AKC: Can Dogs Eat Chicken?",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-chicken/"
+    },
+    "akc_upset": {
+      "title": "AKC: Best Foods to Soothe Your Dog's Upset Stomach",
+      "url": "https://www.akc.org/expert-advice/nutrition/food-for-dogs-stomach-upset/"
+    }
+  },
+  "safety_notes": [
+    {
+      "text": "Use boneless chicken with no seasoning; plain chicken is a classic bland-diet food.",
+      "src": [
+        "akc_chicken"
+      ]
+    },
+    {
+      "text": "If an upset stomach lasts or comes back, ask your vet instead of relying on home food.",
+      "src": [
+        "akc_upset"
+      ]
+    }
+  ],
+  "image_prompt": "A small bowl of finely pulled plain white chicken shreds on a wooden board, soft kitchen light."
+}

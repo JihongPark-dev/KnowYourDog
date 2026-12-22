@@ -1,0 +1,55 @@
+{
+  "id": "chicken_jerky_strips",
+  "status": "draft",
+  "title": "Chicken jerky strips",
+  "summary": "Plain chicken breast, cooked and then dried low and slow into chewy strips, with nothing added.",
+  "kind": "treat",
+  "ingredients": [
+    {
+      "ingredient": "chicken_breast",
+      "grams": 300,
+      "note": "boneless, skinless, no seasoning"
+    },
+    {
+      "ingredient": "water",
+      "grams": 1000
+    }
+  ],
+  "steps": [
+    "Simmer the chicken in the water for about 20 minutes, until cooked through.",
+    "Let it cool, then slice it along the grain into thin strips about 5 mm thick.",
+    "Lay the strips on a lined tray and bake at 110 °C (230 °F) for about 2 hours, turning once, until dry and chewy.",
+    "Cool completely and cut any long strips into short pieces."
+  ],
+  "active_minutes": 20,
+  "passive_minutes": 140,
+  "yield": {
+    "count": 30,
+    "unit": "chew"
+  },
+  "life_stages": [
+    "adult"
+  ],
+  "tags": [
+    "baked",
+    "chewy",
+    "high_protein",
+    "make_ahead"
+  ],
+  "storage": "Store in an airtight container in the fridge and use within a week.",
+  "sources": {
+    "akc_chicken": {
+      "title": "AKC: Can Dogs Eat Chicken?",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-chicken/"
+    }
+  },
+  "safety_notes": [
+    {
+      "text": "Use boneless chicken with no seasoning.",
+      "src": [
+        "akc_chicken"
+      ]
+    }
+  ],
+  "image_prompt": "Thin golden-brown chicken jerky strips stacked on a wooden board, rustic kitchen background, soft daylight."
+}

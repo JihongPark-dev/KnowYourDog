@@ -1,0 +1,71 @@
+{
+  "id": "frozen_watermelon_blueberry_cubes",
+  "status": "draft",
+  "title": "Frozen watermelon & blueberry cubes",
+  "summary": "Juicy watermelon blended and frozen with a few whole blueberries: a cool, refreshing bite for hot afternoons.",
+  "kind": "treat",
+  "ingredients": [
+    {
+      "ingredient": "watermelon",
+      "grams": 300,
+      "note": "seedless flesh only, no rind"
+    },
+    {
+      "ingredient": "blueberries",
+      "grams": 75
+    },
+    {
+      "ingredient": "water",
+      "grams": 100
+    }
+  ],
+  "steps": [
+    "Cut the watermelon flesh into chunks, picking out any seeds, and discard the rind.",
+    "Blend the watermelon with the water until smooth.",
+    "Drop 3 or 4 blueberries into each section of an ice-cube tray and pour the watermelon mix over them.",
+    "Freeze until solid, at least 4 hours."
+  ],
+  "active_minutes": 10,
+  "passive_minutes": 240,
+  "yield": {
+    "count": 20,
+    "unit": "cube"
+  },
+  "life_stages": [
+    "adult",
+    "senior"
+  ],
+  "tags": [
+    "frozen",
+    "no_cook",
+    "summer",
+    "low_calorie",
+    "make_ahead"
+  ],
+  "storage": "Keep frozen in a sealed container; use within a month.",
+  "sources": {
+    "akc_blueberries": {
+      "title": "AKC: Can Dogs Eat Blueberries? Benefits, Risks, and Feeding Tips",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-blueberries/"
+    },
+    "akc_watermelon": {
+      "title": "AKC: Can Dogs Eat Watermelon? Benefits, Risks, and Safe Serving Tips",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-watermelon/"
+    }
+  },
+  "safety_notes": [
+    {
+      "text": "Remove every seed and all of the rind before using watermelon.",
+      "src": [
+        "akc_watermelon"
+      ]
+    },
+    {
+      "text": "Blueberries are small enough to serve whole as a bite-sized treat.",
+      "src": [
+        "akc_blueberries"
+      ]
+    }
+  ],
+  "image_prompt": "Pink frozen watermelon cubes with whole blueberries visible inside, piled in a small glass bowl, bright summer light, simple background."
+}

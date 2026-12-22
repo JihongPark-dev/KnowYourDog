@@ -1,0 +1,86 @@
+{
+  "id": "banana_peach_oat_bars",
+  "status": "draft",
+  "title": "Banana & peach oat bars",
+  "summary": "Soft baked oat bars with mashed banana and diced fresh peach, cut into small squares.",
+  "kind": "treat",
+  "ingredients": [
+    {
+      "ingredient": "banana",
+      "grams": 120,
+      "note": "1 medium, mashed"
+    },
+    {
+      "ingredient": "peach",
+      "grams": 100,
+      "note": "fresh, pit and stem removed, finely diced"
+    },
+    {
+      "ingredient": "oats_dry",
+      "grams": 150
+    },
+    {
+      "ingredient": "egg_for_baking",
+      "grams": 50,
+      "note": "1 egg"
+    }
+  ],
+  "steps": [
+    "Heat the oven to 180 °C (350 °F) and line a 20 cm (8 in) square tin.",
+    "Mash the banana, then mix in the egg, oats and diced peach.",
+    "Press into the tin and bake about 25 minutes until firm and golden.",
+    "Cool completely, then cut into 40 small squares."
+  ],
+  "active_minutes": 15,
+  "passive_minutes": 25,
+  "yield": {
+    "count": 40,
+    "unit": "piece"
+  },
+  "life_stages": [
+    "adult",
+    "senior"
+  ],
+  "tags": [
+    "baked",
+    "soft",
+    "summer",
+    "make_ahead"
+  ],
+  "storage": "Keep in an airtight container in the fridge for up to a week, or freeze for up to a month.",
+  "sources": {
+    "akc_banana": {
+      "title": "AKC: Can Dogs Eat Bananas? Benefits, Risks, and Safe Serving Tips",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-bananas/"
+    },
+    "akc_eggs": {
+      "title": "AKC: Can Dogs Eat Eggs? Benefits, Risks, and How to Feed Them",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-eggs/"
+    },
+    "akc_peach": {
+      "title": "AKC: Can Dogs Eat Peaches?",
+      "url": "https://www.akc.org/expert-advice/advice/can-dogs-eat-peaches/"
+    }
+  },
+  "safety_notes": [
+    {
+      "text": "Use fresh peach only; the pit, stem and leaves are dangerous, and canned peaches are out.",
+      "src": [
+        "akc_peach"
+      ]
+    },
+    {
+      "text": "Bananas are high in sugar, so keep these an occasional treat.",
+      "src": [
+        "akc_banana"
+      ]
+    },
+    {
+      "text": "Bake until the egg is fully cooked.",
+      "src": [
+        "akc_eggs"
+      ]
+    }
+  ],
+  "image_prompt": "Small golden oat squares with visible peach pieces, arranged on parchment with half a peach beside them."
+}

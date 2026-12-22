@@ -1,0 +1,65 @@
+{
+  "id": "frozen_mango_blueberry_drops",
+  "status": "draft",
+  "title": "Frozen mango & blueberry drops",
+  "summary": "Smooth mango purée dotted with a blueberry in each drop, frozen into bite-sized gems.",
+  "kind": "treat",
+  "ingredients": [
+    {
+      "ingredient": "mango",
+      "grams": 150,
+      "note": "peeled, pit removed"
+    },
+    {
+      "ingredient": "blueberries",
+      "grams": 80,
+      "note": "washed"
+    }
+  ],
+  "steps": [
+    "Peel the mango, cut the flesh away from the pit and throw the pit away.",
+    "Blend the mango until smooth and spoon small drops into a silicone mould.",
+    "Press one or two blueberries into each drop and freeze until solid, about 3 hours."
+  ],
+  "active_minutes": 10,
+  "passive_minutes": 180,
+  "yield": {
+    "count": 20,
+    "unit": "bite"
+  },
+  "life_stages": [
+    "adult",
+    "senior"
+  ],
+  "tags": [
+    "frozen",
+    "no_cook",
+    "make_ahead"
+  ],
+  "storage": "Keep frozen in a sealed container; use within a month.",
+  "sources": {
+    "akc_blueberries": {
+      "title": "AKC: Can Dogs Eat Blueberries? Benefits, Risks, and Feeding Tips",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-blueberries/"
+    },
+    "akc_mango": {
+      "title": "AKC: Can Dogs Eat Mango?",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-mango/"
+    }
+  },
+  "safety_notes": [
+    {
+      "text": "Peel the mango and throw away the pit, which can choke or block the gut.",
+      "src": [
+        "akc_mango"
+      ]
+    },
+    {
+      "text": "Blueberries are a bite-sized fruit dogs can eat; wash them first.",
+      "src": [
+        "akc_blueberries"
+      ]
+    }
+  ],
+  "image_prompt": "Round golden mango drops, each with a blueberry pressed in the centre, in a silicone mould."
+}

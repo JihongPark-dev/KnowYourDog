@@ -1,0 +1,81 @@
+{
+  "id": "sweet_potato_pea_frittata_bites",
+  "status": "draft",
+  "title": "Sweet potato & pea frittata bites",
+  "summary": "Mini egg bites baked with little cubes of sweet potato and green peas.",
+  "kind": "treat",
+  "ingredients": [
+    {
+      "ingredient": "egg_for_baking",
+      "grams": 200,
+      "note": "4 eggs"
+    },
+    {
+      "ingredient": "sweet_potato",
+      "grams": 80,
+      "note": "cooked, peeled, diced small"
+    },
+    {
+      "ingredient": "peas",
+      "grams": 40,
+      "note": "cooked"
+    }
+  ],
+  "steps": [
+    "Heat the oven to 180 °C (350 °F) and line mini muffin tins with paper cases.",
+    "Whisk the eggs, then divide the sweet potato and peas between the cases.",
+    "Pour the egg over the vegetables.",
+    "Bake 15–18 minutes until fully set in the middle; cool completely."
+  ],
+  "active_minutes": 10,
+  "passive_minutes": 18,
+  "yield": {
+    "count": 24,
+    "unit": "bite"
+  },
+  "life_stages": [
+    "adult",
+    "senior"
+  ],
+  "tags": [
+    "baked",
+    "soft",
+    "make_ahead"
+  ],
+  "storage": "Refrigerate in a sealed container and use within 3 days, or freeze for up to a month.",
+  "sources": {
+    "akc_eggs": {
+      "title": "AKC: Can Dogs Eat Eggs? Benefits, Risks, and How to Feed Them",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-eggs/"
+    },
+    "akc_peas": {
+      "title": "AKC: Can Dogs Eat Peas?",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-peas/"
+    },
+    "akc_sweet_potato": {
+      "title": "AKC: Can Dogs Eat Sweet Potatoes?",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-sweet-potatoes/"
+    }
+  },
+  "safety_notes": [
+    {
+      "text": "Bake until the egg is cooked all the way through; add no seasoning.",
+      "src": [
+        "akc_eggs"
+      ]
+    },
+    {
+      "text": "Sweet potato goes in cooked, peeled and plain, never raw.",
+      "src": [
+        "akc_sweet_potato"
+      ]
+    },
+    {
+      "text": "Use fresh or frozen peas; canned peas carry too much salt.",
+      "src": [
+        "akc_peas"
+      ]
+    }
+  ],
+  "image_prompt": "Mini yellow egg bites with orange sweet potato cubes and green peas, in paper cases."
+}

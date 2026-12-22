@@ -48,6 +48,7 @@ function RootLayoutNav() {
     <ThemeProvider value={colorScheme === 'dark' ? DarkTheme : DefaultTheme}>
       <Stack>
         <Stack.Screen name="(tabs)" options={{ headerShown: false }} />
+        <Stack.Screen name="dog" options={{ title: 'My dog', headerBackTitle: 'Back' }} />
       </Stack>
     </ThemeProvider>
   );

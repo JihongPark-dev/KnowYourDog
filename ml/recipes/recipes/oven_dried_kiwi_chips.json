@@ -1,0 +1,51 @@
+{
+  "id": "oven_dried_kiwi_chips",
+  "status": "draft",
+  "title": "Oven-dried kiwi chips",
+  "summary": "Peeled kiwi rounds dried into green, chewy-crisp chips.",
+  "kind": "treat",
+  "ingredients": [
+    {
+      "ingredient": "kiwi",
+      "grams": 250,
+      "note": "peeled, sliced 4 mm thin"
+    }
+  ],
+  "steps": [
+    "Heat the oven to 90 °C (195 °F) and line a tray with parchment.",
+    "Lay the peeled kiwi slices in a single layer.",
+    "Dry about 3 hours, turning once, until dry to the touch.",
+    "Cool completely and cut each chip into halves or quarters."
+  ],
+  "active_minutes": 10,
+  "passive_minutes": 190,
+  "yield": {
+    "count": 24,
+    "unit": "piece"
+  },
+  "life_stages": [
+    "adult"
+  ],
+  "tags": [
+    "baked",
+    "chewy",
+    "make_ahead",
+    "summer"
+  ],
+  "storage": "Store in an airtight container in the fridge and use within a week.",
+  "sources": {
+    "akc_kiwi": {
+      "title": "AKC: Can Dogs Eat Kiwi?",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-kiwi/"
+    }
+  },
+  "safety_notes": [
+    {
+      "text": "Peel kiwi and cut it small; too much fiber can cause loose stools.",
+      "src": [
+        "akc_kiwi"
+      ]
+    }
+  ],
+  "image_prompt": "Bright green round dried kiwi chips with tiny black seeds, spread on parchment, crisp daylight."
+}

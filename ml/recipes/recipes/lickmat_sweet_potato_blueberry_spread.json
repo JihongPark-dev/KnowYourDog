@@ -1,0 +1,67 @@
+{
+  "id": "lickmat_sweet_potato_blueberry_spread",
+  "status": "draft",
+  "title": "Sweet potato & blueberry lick-mat spread",
+  "summary": "Mashed sweet potato swirled with crushed blueberries, spread thin for slow licking.",
+  "kind": "treat",
+  "ingredients": [
+    {
+      "ingredient": "sweet_potato",
+      "grams": 150,
+      "note": "cooked, peeled"
+    },
+    {
+      "ingredient": "blueberries",
+      "grams": 30
+    },
+    {
+      "ingredient": "water",
+      "grams": 20
+    }
+  ],
+  "steps": [
+    "Use leftover plain cooked sweet potato; mash it smooth with the water.",
+    "Crush the blueberries with a fork and swirl them through.",
+    "Spread about one tablespoon thinly on a lick mat."
+  ],
+  "active_minutes": 5,
+  "passive_minutes": 0,
+  "yield": {
+    "count": 12,
+    "unit": "tablespoon"
+  },
+  "life_stages": [
+    "adult",
+    "senior"
+  ],
+  "tags": [
+    "no_cook",
+    "soft"
+  ],
+  "storage": "Keep covered in the fridge and use within 3 days.",
+  "sources": {
+    "akc_sweet_potato": {
+      "title": "AKC: Can Dogs Eat Sweet Potatoes?",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-sweet-potatoes/"
+    },
+    "akc_blueberries": {
+      "title": "AKC: Can Dogs Eat Blueberries? Benefits, Risks, and Feeding Tips",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-blueberries/"
+    }
+  },
+  "safety_notes": [
+    {
+      "text": "Sweet potato should be cooked, peeled and plain, never raw, and kept a small treat.",
+      "src": [
+        "akc_sweet_potato"
+      ]
+    },
+    {
+      "text": "Blueberries are a bite-sized treat.",
+      "src": [
+        "akc_blueberries"
+      ]
+    }
+  ],
+  "image_prompt": "A lick mat spread with orange sweet potato mash and purple swirls of crushed blueberry."
+}

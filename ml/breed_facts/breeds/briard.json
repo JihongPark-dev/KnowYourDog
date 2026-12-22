@@ -1,0 +1,221 @@
+{
+  "id": "briard",
+  "status": "verified",
+  "reviewed_by": "JihongPark-dev (provisional: owner sign-off, not checked line by line)",
+  "reviewed_on": "2026-12-21",
+  "sources": {
+    "fci": {
+      "title": "FCI breed standard No. 113: Berger De Brie",
+      "url": "https://www.fci.be/Nomenclature/Standards/113g01-en.pdf"
+    },
+    "rkc": {
+      "title": "The Royal Kennel Club: Briard breed information",
+      "url": "https://www.royalkennelclub.com/search/breeds-a-to-z/breeds/pastoral/briard/"
+    },
+    "ckc": {
+      "title": "Canadian Kennel Club: Briard breed information",
+      "url": "https://www.ckc.ca/en/breed/briard/"
+    },
+    "akc": {
+      "title": "American Kennel Club: Briard breed information",
+      "url": "https://www.akc.org/dog-breeds/briard/"
+    }
+  },
+  "facts": {
+    "origin": {
+      "value": "France",
+      "src": [
+        "fci"
+      ],
+      "auto": true
+    },
+    "bred_for": {
+      "value": "Sheepdog, bred to drive and guard flocks",
+      "src": [
+        "fci",
+        "rkc"
+      ]
+    },
+    "height_cm": {
+      "value": [56.0, 68.0],
+      "src": [
+        "fci"
+      ],
+      "auto": true
+    },
+    "energy": {
+      "value": "high",
+      "src": [
+        "rkc"
+      ],
+      "auto": true
+    },
+    "grooming": {
+      "value": "high",
+      "src": [
+        "rkc"
+      ],
+      "auto": true
+    },
+    "temperament": {
+      "value": "Steady, fearless and even-tempered",
+      "src": [
+        "fci"
+      ]
+    },
+    "coat": {
+      "value": "Long, dry, goat-like coat with a light undercoat; black, fawn, grey or blue",
+      "src": [
+        "fci"
+      ]
+    },
+    "barking": {
+      "value": "low",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "shedding": {
+      "value": "low",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "trainability": {
+      "value": "moderate",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    }
+  },
+  "health": [
+    {
+      "condition": "Recommended health screening",
+      "note": "Breeding dogs of this breed are recommended to have: DNA test for congenital sensory night blindness (CSNB); Hip testing (for hip dysplasia) using the BVA/KC Hip Dysplasia Scheme. Ask the breeder for results.",
+      "src": [
+        "rkc"
+      ],
+      "auto": true
+    }
+  ],
+  "fun_facts": [
+    {
+      "text": "The breed is named after its home, the province of Brie in France.",
+      "src": [
+        "rkc"
+      ]
+    },
+    {
+      "text": "For a long time the Briard was simply called the French Lowlands Sheepdog.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "The name 'chien de Brie' first appeared in print in 1809, in Abbot Rozier's book on agriculture.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "References to the breed turn up in legends dating back to the 14th century.",
+      "src": [
+        "rkc"
+      ]
+    },
+    {
+      "text": "Briards were exhibited at France's very first dog show in 1863, and the breed was officially recognised in 1897.",
+      "src": [
+        "rkc"
+      ]
+    },
+    {
+      "text": "In both World Wars the French army used Briards as sentries and to help search for wounded soldiers.",
+      "src": [
+        "fci",
+        "rkc"
+      ]
+    },
+    {
+      "text": "The Briard shares some ancestry with its short-coated French 'cousin', the Beauceron.",
+      "src": [
+        "rkc"
+      ]
+    },
+    {
+      "text": "A tapestry in the Louvre shows the emperor Charlemagne with two shaggy Briards beside him.",
+      "src": [
+        "ckc"
+      ]
+    },
+    {
+      "text": "Thomas Jefferson imported several Briards for his sheep after his friend Lafayette recommended them.",
+      "src": [
+        "ckc"
+      ]
+    },
+    {
+      "text": "Unusually, the Briard has double dewclaws on its hind legs.",
+      "src": [
+        "ckc"
+      ]
+    }
+  ],
+  "_extracted": {
+    "fci": {
+      "brief historical summary": "Known for a long time as Chiens de Berger français de Plaine (French Lowlands Sheepdog). It was in 1809, in the Abbot Rozier’s “Complete Agricultural Course””, that the name “chien de Brie” appeared for the first time. It was bred and selected for its herd-driving and guarding aptitudes. The French army also used it during the two world wars as, among other activities, sentinel and ambulance dog searching for the wounded in the war fields.",
+      "temperament": "Balanced temperament, neither aggressive nor timid. The Briard should be steady and fearless. St-FCI n°113/23.01.2009",
+      "general appearance": "The Briard is hardy, supple, muscled and well proportioned; lively and alert.",
+      "size and weight": "Males: 62 – 68 cm at the withers Females: 56 – 64 cm at the withers."
+    },
+    "rkc": {
+      "Size": "Large",
+      "Exercise": "More than 2 hours per day",
+      "Grooming": "Every day",
+      "Coat length": "Long",
+      "Sheds": "Yes",
+      "Lifespan": "Over 10 years",
+      "Town or country": "Either"
+    },
+    "rkc_text": [
+      "This long coated sheep herd and guard dog originates in the province of Brie in France. The breed shares some common ancestry with its short coated 'cousin' the Beauceron and references to the breed can be found in 14th century legends. The Briard was exhibited at the very first dog show in France in 1863 and gained official recognition in 1897. Briards was used in both World Wars by the French army as pack dogs, accompanying search parties looking for wounded soldiers.",
+      "The Pastoral Group consists of herding dogs that are associated with working cattle, sheep, reindeer and other cloven footed animals.",
+      "Usually this type of dog has a weatherproof double coat to protect it from the elements when working in severe conditions. Breeds such as the Collie family, Old English Sheepdogs and Samoyeds who have been herding reindeer for centuries are but a few included in this group.",
+      "Category 0: Breeds with no NBS colour registration options. Read more about Colour Watch.",
+      "Non-breed-standard colour means that the colour is not accepted within the breed standard and whilst some dogs within the breed may be this colour it is advised to only select a dog that fits within the breed standards for all points.",
+      "Colour is only one consideration when picking a breed or individual dog, health and temperament should always be a priority over colour.",
+      "You can also view the inbreeding coefficient calculation for a puppy's parents, or for a dog you're thinking of breeding from.",
+      "You can read more about the breeding for health framework here, and watch this space as we update and progress this framework to apply to your breed",
+      "Currently no points of concern specific to this breed have been identified for special attention by judges, other than those covered routinely by The Kennel Club's breed standard.",
+      "With effect from 6 January 2025, imported Briards and litters from overseas sires will only be eligible for Kennel Club registration if they are proven to be clear or carriers of congenital stationary night blindness (CSNB), or if they have hereditary clear status.",
+      "Identified carriers may be used for breeding, provided they are only mated to a Briard that is either hereditarily clear or DNA-tested clear of CSNB.",
+      "For litters with overseas sires, the sire must be proven to be either clear or a carrier of the condition.",
+      "This scheme has been introduced at the request of the Breed Club(s) to safeguard the UK Briard population from the introduction of this condition.",
+      "Looking for a Briard? Explore our list of puppies and rescue dogs for sale near you.",
+      "Use our Find a Club service to locate a breed club who can offer support and advice for the breed you're interested in.",
+      "The Royal Kennel Club's Find a Puppy service connects you with breeders who have puppies available. Search our register, and let's help you find your new best friend.",
+      "At Royal Kennel Club Pet Insurance, we want you to focus on getting the best possible treatment for your dog without worrying about the cost."
+    ],
+    "ckc_text": {
+      "Summary": "A shaggy-coated French sheepdog of ancient lineage, the Briard served his country with valour during World War I as a Red Cross dog and ammunition carrier.",
+      "Origin": "The Briard may well be the most ancient of the French herding breeds. A tapestry in the Louvre shows Charlemagne (742-814) flanked by two of the shaggy guardians. Napoleon was said to have owned a Briard as well. And when Thomas Jefferson was searching for herding dogs for his extensive sheep flocks, he imported several Briards on the recommendation of his friend, the Marquis de Lafayette. The Briard has the unique feature of double dewclaws on its hind legs.",
+      "Temperament": "Briard owners describe the breed as “a heart of gold wrapped in fur.” Briards are intelligent, loyal, eager to please and naturally protective of owner, home and property. But it is absolutely imperative that they receive early socialization.",
+      "Activity Level": "Though Briards can trot all day without tiring, they tend to be calm and relaxed in their home environment. However, they require a fair amount of outdoor exercise to stay in shape.",
+      "Coat": "The long outer coat is coarse, hard and dry. It lies flat on the body, falling naturally in a slight wave. The undercoat is soft and fine. The strong head is well covered with hair that arches into eyebrows and forms a beard under the chin.",
+      "Colour": "Black, Dark grey, Grey, Reddish fawn with black shading, Slate grey, Tawny, Tawny & black",
+      "Grooming": "Frequent weekly brushing is needed to ward off mats and keep the coat healthy and shining. Puppy coat transitioning to an adult coat may require grooming 2 to 3 times a week , depending on coat type.",
+      "Training, Socialization & Breed Specific Traits": "Without consistent and proper socialization the Briard can be difficult.",
+      "Health": "Major health concerns are bloat, hip dysplasia and Congenital stationary night blindness (CSNB). Responsible breeders perform health testing on potential breeding stock."
+    },
+    "akc_text": {
+      "Summary": "The Briard packs so much loyalty, love, and spirit into its ample frame that it’s often described as a “heart wrapped in fur.” The dashing good looks of these muscular Frenchmen radiate a distinct aura of Gallic romance and elegance.",
+      "General Appearance": "A dog of handsome form. Vigorous and alert, powerful without coarseness, strong in bone and muscle, exhibiting the strength and agility required of the herding dog. Dogs lacking these qualities, however concealed by the coat, are to be penalized.",
+      "Coat": "The outer coat is coarse, hard and dry (making a dry rasping sound between the fingers). It lies down flat, falling naturally in long, slightly waving locks, having the sheen of good health. On the shoulders the length of the hair is generally six inches or more. The undercoat is fine and tight on all the body. The head is well covered with hair which lies down, forming a natural part in the center. The eyebrows do not lie flat but, instead, arch up and out in a curve that lightly veils the eyes. The hair is never so abundant that it masks the form of the head or completely covers the eyes."
+    }
+  },
+  "_review_notes": "Drafted from the FCI standard and Royal Kennel Club page. Lifespan omitted: RKC only states 'Over 10 years' (not a range). FCI gives no weight.",
+  "_provisional": true
+}

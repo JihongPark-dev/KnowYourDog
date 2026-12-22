@@ -1,0 +1,69 @@
+{
+  "id": "carrot_cucumber_crunch_cup",
+  "status": "draft",
+  "title": "Carrot & cucumber crunch cup",
+  "summary": "A cup of cool, crunchy veggie pieces: carrot, cucumber and celery, cut small.",
+  "kind": "treat",
+  "ingredients": [
+    {
+      "ingredient": "carrot",
+      "grams": 80,
+      "note": "peeled"
+    },
+    {
+      "ingredient": "cucumber",
+      "grams": 100
+    },
+    {
+      "ingredient": "celery",
+      "grams": 40,
+      "note": "washed, strings removed"
+    }
+  ],
+  "steps": [
+    "Wash all the vegetables and peel the carrot.",
+    "Cut everything into small bite-size pieces suited to your dog's size.",
+    "Mix in a cup and serve a few pieces at a time."
+  ],
+  "active_minutes": 10,
+  "passive_minutes": 0,
+  "yield": {
+    "count": 30,
+    "unit": "piece"
+  },
+  "life_stages": [
+    "adult",
+    "senior"
+  ],
+  "tags": [
+    "no_cook",
+    "low_calorie",
+    "crunchy"
+  ],
+  "storage": "Best served fresh; cover and refrigerate leftovers for up to 2 days.",
+  "sources": {
+    "akc_celery": {
+      "title": "AKC: Can Dogs Eat Celery? Benefits, Risks, and Serving Tips",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-celery/"
+    },
+    "akc_carrot": {
+      "title": "AKC: Can Dogs Eat Carrots? Are Carrots Good for Dogs? Can Dogs Have Carrots?",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-carrots/"
+    }
+  },
+  "safety_notes": [
+    {
+      "text": "Cut celery into bite-size pieces to prevent choking.",
+      "src": [
+        "akc_celery"
+      ]
+    },
+    {
+      "text": "Carrots make a low-calorie, crunchy snack.",
+      "src": [
+        "akc_carrot"
+      ]
+    }
+  ],
+  "image_prompt": "A small cup of bright orange carrot, pale green cucumber and celery pieces cut into small bites, fresh daylight."
+}

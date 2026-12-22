@@ -1,0 +1,219 @@
+{
+  "id": "dandie_dinmont_terrier",
+  "status": "verified",
+  "reviewed_by": "JihongPark-dev (provisional: owner sign-off, not checked line by line)",
+  "reviewed_on": "2026-12-21",
+  "sources": {
+    "fci": {
+      "title": "FCI breed standard No. 168: Dandie Dinmont Terrier",
+      "url": "https://www.fci.be/Nomenclature/Standards/168g03-en.pdf"
+    },
+    "rkc": {
+      "title": "The Royal Kennel Club: Dandie Dinmont Terrier breed information",
+      "url": "https://www.royalkennelclub.com/search/breeds-a-to-z/breeds/terrier/dandie-dinmont-terrier/"
+    },
+    "ckc": {
+      "title": "Canadian Kennel Club: Dandie Dinmont Terrier breed information",
+      "url": "https://www.ckc.ca/en/breed/dandie-dinmont-terrier/"
+    },
+    "akc": {
+      "title": "American Kennel Club: Dandie Dinmont Terrier breed information",
+      "url": "https://www.akc.org/dog-breeds/dandie-dinmont-terrier/"
+    }
+  },
+  "facts": {
+    "origin": {
+      "value": "Great Britain (Border counties and Scotland)",
+      "src": [
+        "fci",
+        "rkc"
+      ]
+    },
+    "bred_for": {
+      "value": "Game working terrier",
+      "src": [
+        "fci"
+      ]
+    },
+    "height_cm": {
+      "value": [20, 28],
+      "src": [
+        "fci"
+      ]
+    },
+    "energy": {
+      "value": "moderate",
+      "src": [
+        "rkc"
+      ],
+      "auto": true
+    },
+    "grooming": {
+      "value": "moderate",
+      "src": [
+        "rkc"
+      ],
+      "auto": true
+    },
+    "shedding": {
+      "value": "low",
+      "src": [
+        "rkc"
+      ],
+      "auto": true
+    },
+    "weight_kg": {
+      "value": [8, 11],
+      "src": [
+        "fci"
+      ]
+    },
+    "temperament": {
+      "value": "Independent, determined, sensitive, affectionate and dignified",
+      "src": [
+        "fci"
+      ]
+    },
+    "coat": {
+      "value": "Crisp double coat about 5 cm long with a soft undercoat and silky topknot; pepper or mustard",
+      "src": [
+        "fci"
+      ]
+    },
+    "lifespan_years": {
+      "value": [12, 15],
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "barking": {
+      "value": "moderate",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "trainability": {
+      "value": "high",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    }
+  },
+  "health": [],
+  "fun_facts": [
+    {
+      "text": "The breed is named after a character in Sir Walter Scott's novel 'Guy Mannering'.",
+      "src": [
+        "rkc"
+      ]
+    },
+    {
+      "text": "Scott based the character on a farmer, James Davidson; locals teased him with the nickname, and his terriers took it on.",
+      "src": [
+        "rkc"
+      ]
+    },
+    {
+      "text": "Davidson's terriers were called Pepper and Mustard, and those names are still the breed's two colours.",
+      "src": [
+        "rkc"
+      ]
+    },
+    {
+      "text": "In 2015 the Duke of Buccleuch let the breed adopt the Sir Walter Scott tartan, making it the only breed allowed an official clan tartan.",
+      "src": [
+        "rkc"
+      ]
+    },
+    {
+      "text": "It has a long, low, weasel-like body with a curving topline.",
+      "src": [
+        "fci",
+        "rkc"
+      ]
+    },
+    {
+      "text": "A profuse topknot crowns its head: silvery white in peppers and creamy white in mustards.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "Its harder hairs poke through the soft undercoat so the coat lies in 'pencils'.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "It is said to be the only breed named after a fictional character; the 1815 novel was an instant bestseller.",
+      "src": [
+        "ckc"
+      ]
+    },
+    {
+      "text": "Queen Victoria both owned and bred Dandie Dinmonts.",
+      "src": [
+        "ckc"
+      ]
+    },
+    {
+      "text": "In the Border country it was used against badger, fox and otter.",
+      "src": [
+        "ckc"
+      ]
+    }
+  ],
+  "_extracted": {
+    "fci": {
+      "temperament": "Game, workmanlike Terrier. Independent, highly intelligent, determined, persistent, sensitive, affectionate and dignified.",
+      "general appearance": "Distinctive head with beautiful silky covering, with large, wise intelligent eyes offsetting long, low weaselly body. Short, strong legs; weatherproof coat.",
+      "size and weight": "The height at withers should be from 20 – 28 cm, length from withers to root of tail should not be more than twice the height, but preferably 2.5 to 5 cm less."
+    },
+    "rkc": {
+      "Size": "Small",
+      "Exercise": "Up to 1 hour per day",
+      "Grooming": "More than once a week",
+      "Coat length": "Medium",
+      "Sheds": "No",
+      "Lifespan": "Over 12 years",
+      "Town or country": "Either"
+    },
+    "rkc_text": [
+      "The breed was developed in the border Counties and Scotland and gained its present name after the publication of Sir Walter Scott's novel “Guy Mannering”. In the novel Scott modelled the character Dandie Dinmont on a neighbouring farmer who owned terriers which were called Pepper and Mustard.",
+      "Local readers of the novel recognised the farmer James Davidson and teased him with the nickname Dandie Dinmont and from that the terriers and all similar to them took their name. Furthermore, the colour of Davidson's terriers Mustard (sandy/brown) and Pepper (blue/grey) became the accepted descriptions of the recognised colours of the breed.",
+      "The unique features of the breed; the weasel like body and curving topline, its coat with silky topknot, and its large expressive eyes have made it increasingly popular in recent years, aided by its wonderful character.",
+      "In February 2015 the Duke of Buccleuch, (who is chief of Clan Scott) gave his blessing for the breed to adopt the Black and White (private) Sir Walter Scott tartan, making the Dandie Dinmont the only breed with permission to wear an official Scottish Clan Tartan.",
+      "Dogs originally bred and used for hunting vermin. 'Terrier' comes from the Latin word Terra, meaning earth. This hardy collection of dogs were selectively bred to be extremely brave and tough, and to pursue fox, badger, rat and otter (to name but a few) above and below ground. Dogs of terrier type have been known here since ancient times, and as early as the Middle Ages, these game breeds were portrayed by writers and painters.",
+      "Category 0: Breeds with no NBS colour registration options. Read more about Colour Watch.",
+      "Non-breed-standard colour means that the colour is not accepted within the breed standard and whilst some dogs within the breed may be this colour it is advised to only select a dog that fits within the breed standards for all points.",
+      "Colour is only one consideration when picking a breed or individual dog, health and temperament should always be a priority over colour.",
+      "You can also view the inbreeding coefficient calculation for a puppy's parents, or for a dog you're thinking of breeding from.",
+      "You can read more about the breeding for health framework here, and watch this space as we update and progress this framework to apply to your breed",
+      "Currently no points of concern specific to this breed have been identified for special attention by judges, other than those covered routinely by The Kennel Club's breed standard.",
+      "There are not currently any additional breed specific restrictions in place for this breed.",
+      "Looking for a Dandie Dinmont Terrier? Explore our list of puppies and rescue dogs for sale near you.",
+      "Use our Find a Club service to locate a breed club who can offer support and advice for the breed you're interested in.",
+      "The Royal Kennel Club's Find a Puppy service connects you with breeders who have puppies available. Search our register, and let's help you find your new best friend.",
+      "At Royal Kennel Club Pet Insurance, we want you to focus on getting the best possible treatment for your dog without worrying about the cost."
+    ],
+    "ckc_text": {
+      "Summary": "A sturdy, low-slung terrier measuring about 11 inches (25 cm) at the shoulder, the breed began life as an efficient killer of fur-bearing vermin in the border country between England and Scotland.",
+      "Origin": "The first named Terrier and the only breed to be named for a fictional character, the Dandie Dinmont acquired its unique name after Sir Walter Scott penned the novel Guy Mannering in 1815. In the book, the character Dandie Dinmont kept a strain of pepper-and-mustard terriers used to kill badger, fox and otter. The book was an instant best seller and people wanted “Dandie Dinmont’s Terriers”. The apostrophe was eventually removed. Queen Victoria owned and bred them. Sir Walter described the courage of the breed by writing, “… they fear naething that ever cam’ wi’ a hairy skin on’t.”",
+      "Temperament": "Despite the liquid hazel eyes and soft expression, the breed can be fearless. The Dandie is incredibly loving and loyal and combines this affectionate and dignified nature with a streak of intelligent independence.",
+      "Activity Level": "The adaptable Dandie can fit into a rugged outdoor existence or luxuriate in a comfortable city apartment. This hardy terrier enjoys a daily walk.",
+      "Coat": "The coat is about 2 in (5 cm) in length with a mixture of crisp and soft hair. The underbody hair is softer. The distinguishing feature of the breed is the unique soft white topknot that entirely covers the skull.",
+      "Colour": "Mustard, Pepper",
+      "Grooming": "The Dandie does not shed, but the crispy coat requires hand stripping to remove dead hair once or twice a year. Other than that, the breed needs only regular brushing and combing."
+    },
+    "akc_text": {
+      "Summary": "The unique-looking Dandie Dinmont Terrier is a tough but dignified little exterminator. Sturdily built for the rigors of farm life, they will agreeably adapt to city living. Dandies are compact companions blessed with a big personality.",
+      "General Appearance": "Originally bred to go to ground, the Dandie Dinmont Terrier is a long, low-stationed working terrier with a curved outline. The distinctive head with silken topknot is large but in proportion to the size of the dog. The dark eyes are large and round with a soft, wise expression. The sturdy, flexible body and scimitar shaped tail are covered with a rather crisp double coat, either mustard or pepper in color.",
+      "Coat": "This is a very important point: The hair should be about two inches long; the body coat is a mixture of about 2/3 hardish hair with about 1/3 soft hair, giving a sort of crisp texture. The hard is not wiry. The body coat is shortened by plucking. The coat is termed pily or pencilled, the effect of the natural intermingling of the two types of hair. The hair on the underpart of the body is softer than on the top."
+    }
+  },
+  "_review_notes": "Drafted from the FCI standard and Royal Kennel Club page. Height corrected from auto [2.5, 28] to FCI 20-28 cm; weight 8-11 kg added from FCI. Lifespan omitted: RKC 'Over 12 years' is not a range.",
+  "_provisional": true
+}

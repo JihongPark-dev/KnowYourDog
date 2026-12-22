@@ -1,0 +1,972 @@
+{
+  "facts": [
+    {
+      "id": "dogs_bark_back_at_unseen_dogs",
+      "topic": "communication",
+      "text": "Many dogs answer barking they hear across the neighborhood, offering a social hello to dogs they can't even see.",
+      "source": {
+        "title": "Why Do Dogs Bark at Each Other?",
+        "url": "https://www.akc.org/expert-advice/advice/why-do-dogs-bark-at-each-other/"
+      },
+      "evidence": "Plus, some dogs will chime in with a few barks when they hear other dogs barking in the neighborhood or park. They don’t even need to see the other dogs to socially greet them with a bark.",
+      "status": "verified"
+    },
+    {
+      "id": "warning_barks_are_deeper_and_longer",
+      "topic": "communication",
+      "text": "Warning barks from a fearful or annoyed dog are usually deeper in pitch and drawn out longer than playful ones.",
+      "source": {
+        "title": "Why Do Dogs Bark at Each Other?",
+        "url": "https://www.akc.org/expert-advice/advice/why-do-dogs-bark-at-each-other/"
+      },
+      "evidence": "It can also be a bark or growl of warning. These barks tend to be lower pitched and last longer.",
+      "status": "verified"
+    },
+    {
+      "id": "lonely_barking_is_high_pitched",
+      "topic": "communication",
+      "text": "Barking from an anxious dog left home alone is usually high-pitched, and some dogs bark simply to calm themselves.",
+      "source": {
+        "title": "Why Do Dogs Bark at Each Other?",
+        "url": "https://www.akc.org/expert-advice/advice/why-do-dogs-bark-at-each-other/"
+      },
+      "evidence": "Dogs with separation anxiety, fears, and phobias may bark to self-soothe. Some dogs will excessively bark when they’re left alone or when their humans are gone. This type of barking is typically high-pitched.",
+      "status": "verified"
+    },
+    {
+      "id": "dog_territory_includes_car_and_routes",
+      "topic": "behavior",
+      "text": "To a dog, territory isn't just the house: the yard, your block, the car and familiar walking routes can all count.",
+      "source": {
+        "title": "Why Do Dogs Bark at Each Other?",
+        "url": "https://www.akc.org/expert-advice/advice/why-do-dogs-bark-at-each-other/"
+      },
+      "evidence": "A dog typically considers their home their territory, but any place they associate with themselves or you can be their territory: even your yard, block, car, and walk routes.",
+      "status": "verified"
+    },
+    {
+      "id": "leash_frustration_barking",
+      "topic": "behavior",
+      "text": "Friendly dogs that love the dog park may still bark on walks, out of frustration that the leash keeps them from saying hello.",
+      "source": {
+        "title": "Why Do Dogs Bark at Each Other?",
+        "url": "https://www.akc.org/expert-advice/advice/why-do-dogs-bark-at-each-other/"
+      },
+      "evidence": "They want to say hello, but the leash prevents them from going over to the other dog. Since they’re frustrated, they bark.",
+      "status": "verified"
+    },
+    {
+      "id": "some_breeds_are_quiet_or_yodel",
+      "topic": "communication",
+      "text": "How much a dog barks depends partly on breed: Greyhounds and Akitas are known as quiet types, and the Basenji is famous for yodeling instead.",
+      "source": {
+        "title": "Why Do Dogs Bark at Each Other?",
+        "url": "https://www.akc.org/expert-advice/advice/why-do-dogs-bark-at-each-other/"
+      },
+      "evidence": "Some breeds, like Akitas , Afghan Hounds , Greyhounds , and Saint Bernards , are known for their quiet demeanor. You could even go with a Basenji , a breed known for its yodel.",
+      "status": "verified"
+    },
+    {
+      "id": "scent_glands_in_paw_pads",
+      "topic": "body",
+      "text": "Dogs have scent glands in their paw pads as well as near the tail, so kicking up the ground after pooping leaves a scent mark.",
+      "source": {
+        "title": "Why Do Dogs Spin Before They Poop?",
+        "url": "https://www.akc.org/expert-advice/advice/why-do-dogs-spin-before-poop/"
+      },
+      "evidence": "Dogs have scent glands near the anus and on the pads of their feet. Whirling and scratching up the ground before or after emptying their bowels is like marking their territory",
+      "status": "verified"
+    },
+    {
+      "id": "poop_spot_is_a_message_board",
+      "topic": "communication",
+      "text": "A sniff of another dog's bathroom spot can reveal who left it, roughly when, and possibly hints about that dog's health.",
+      "source": {
+        "title": "Why Do Dogs Spin Before They Poop?",
+        "url": "https://www.akc.org/expert-advice/advice/why-do-dogs-spin-before-poop/"
+      },
+      "evidence": "When other dogs get a whiff of the spot, it lets them know who showed up on the site, the time of day or night they appeared, and perhaps some information about their health.",
+      "status": "verified"
+    },
+    {
+      "id": "circling_checks_for_predators",
+      "topic": "behavior",
+      "text": "One theory holds that circling before pooping lets a dog catch the scent of any predator lurking upwind while it is most vulnerable.",
+      "source": {
+        "title": "Why Do Dogs Spin Before They Poop?",
+        "url": "https://www.akc.org/expert-advice/advice/why-do-dogs-spin-before-poop/"
+      },
+      "evidence": "Turning around a few times also allows a dog to pick up scents from a predator upwind who might be lurking nearby while the dog is squatting.",
+      "status": "verified"
+    },
+    {
+      "id": "spinning_flattens_the_bathroom_spot",
+      "topic": "behavior",
+      "text": "Spinning before pooping tramples grass into a cleaner spot, and dogs tend to end up facing the direction where they feel safest.",
+      "source": {
+        "title": "Why Do Dogs Spin Before They Poop?",
+        "url": "https://www.akc.org/expert-advice/advice/why-do-dogs-spin-before-poop/"
+      },
+      "evidence": "“The dog faces the direction where they feel most safe and comfortable,” Dr. Burch says. “The spinning helps the dog prepare the soil or flatten the grass to make the area cleaner.”",
+      "status": "verified"
+    },
+    {
+      "id": "velcro_dogs_nickname",
+      "topic": "behavior",
+      "text": "Dogs that trail their people from room to room are nicknamed Velcro dogs because they seem stuck to their owner's side.",
+      "source": {
+        "title": "Why Does My Dog Follow Me Everywhere?",
+        "url": "https://www.akc.org/expert-advice/advice/why-does-my-dog-follow-me-everywhere/"
+      },
+      "evidence": "Canine companions that follow their humans everywhere are often referred to as “Velcro dogs” because of their desire to be attached to your side.",
+      "status": "verified"
+    },
+    {
+      "id": "puppies_imprint_on_owners",
+      "topic": "puppies",
+      "text": "Puppies up to about six months old can imprint on their owners, treating them much like they would their own mother.",
+      "source": {
+        "title": "Why Does My Dog Follow Me Everywhere?",
+        "url": "https://www.akc.org/expert-advice/advice/why-does-my-dog-follow-me-everywhere/"
+      },
+      "evidence": "“Young puppies anywhere from birth to 6 months of age can often imprint on their owners and look to them as they would their mother,” says Dr. Rachel Barrack",
+      "status": "verified"
+    },
+    {
+      "id": "working_herding_breeds_attach_closely",
+      "topic": "behavior",
+      "text": "Working and herding breeds, developed to labor right alongside people, are especially likely to bond very tightly with their owners.",
+      "source": {
+        "title": "Why Does My Dog Follow Me Everywhere?",
+        "url": "https://www.akc.org/expert-advice/advice/why-does-my-dog-follow-me-everywhere/"
+      },
+      "evidence": "It’s not uncommon for certain breeds to over-attach to their owners. This includes dogs in the Working Group or Herding Group that are bred to work side-by-side with humans.",
+      "status": "verified"
+    },
+    {
+      "id": "velcro_dog_vs_separation_anxiety",
+      "topic": "mind",
+      "text": "A clingy dog isn't the same as an anxious one: Velcro dogs simply like being close, while dogs with true separation anxiety panic when apart.",
+      "source": {
+        "title": "Why Does My Dog Follow Me Everywhere?",
+        "url": "https://www.akc.org/expert-advice/advice/why-does-my-dog-follow-me-everywhere/"
+      },
+      "evidence": "While Velcro dogs prefer to be glued to their owners, dogs with true separation anxiety actually panic when they’re away from their owners.",
+      "status": "verified"
+    },
+    {
+      "id": "belly_up_sleep_releases_heat",
+      "topic": "body",
+      "text": "Sleeping belly-up helps a dog cool off, because the belly and paw pads have the thinnest fur and shed heat most easily.",
+      "source": {
+        "title": "Why Does My Dog Sleep on Their Back?",
+        "url": "https://www.akc.org/expert-advice/advice/why-does-my-dog-sleep-on-his-back/"
+      },
+      "evidence": "Because the belly and paw pads have less insulating fur, exposing those areas can help release heat more efficiently.",
+      "status": "verified"
+    },
+    {
+      "id": "adult_dogs_sleep_half_the_day",
+      "topic": "body",
+      "text": "A typical adult dog sleeps around 12 to 14 hours daily, and puppies and seniors often log even more.",
+      "source": {
+        "title": "Why Does My Dog Sleep on Their Back?",
+        "url": "https://www.akc.org/expert-advice/advice/why-does-my-dog-sleep-on-his-back/"
+      },
+      "evidence": "Because adult dogs average 12 to 14 hours of sleep per day , with puppies and seniors often sleeping even more",
+      "status": "verified"
+    },
+    {
+      "id": "flock_guardians_skip_belly_up_sleep",
+      "topic": "behavior",
+      "text": "According to AKC's chief vet, guardian and herding breeds that watch over flocks don't sleep on their backs; they seem to doze with one eye open.",
+      "source": {
+        "title": "Why Does My Dog Sleep on Their Back?",
+        "url": "https://www.akc.org/expert-advice/advice/why-does-my-dog-sleep-on-his-back/"
+      },
+      "evidence": "“ Guardian and herding breeds whose job involves watching flocks never sleep on their backs,” Dr. Klein explains. “Somehow, they manage to doze with one eye open in case they have to jump up in a hurry.",
+      "status": "verified"
+    },
+    {
+      "id": "belly_up_signals_feeling_safe",
+      "topic": "communication",
+      "text": "A dog snoozing belly-up is putting its most vulnerable spot on display, which usually means it feels safe and fully relaxed.",
+      "source": {
+        "title": "Why Does My Dog Sleep on Their Back?",
+        "url": "https://www.akc.org/expert-advice/advice/why-does-my-dog-sleep-on-his-back/"
+      },
+      "evidence": "When a dog exposes its belly, they’re placing a vulnerable area on display. That behavior often indicates they feel safe enough in their surroundings to fully relax.",
+      "status": "verified"
+    },
+    {
+      "id": "curled_up_sleep_saves_heat",
+      "topic": "body",
+      "text": "When a dog sleeps curled into a tight ball, stomach pressed to the ground, it is usually holding on to warmth and energy.",
+      "source": {
+        "title": "Why Does My Dog Sleep on Their Back?",
+        "url": "https://www.akc.org/expert-advice/advice/why-does-my-dog-sleep-on-his-back/"
+      },
+      "evidence": "When dogs curl into a tight ball with their stomach against the ground, they’re often conserving heat and energy.",
+      "status": "verified"
+    },
+    {
+      "id": "dogs_can_be_allergic_to_people",
+      "topic": "health",
+      "text": "Dogs can be allergic to people, because humans shed skin dander just like other animals do.",
+      "source": {
+        "title": "Can Dogs Be Allergic to Humans?",
+        "url": "https://www.akc.org/expert-advice/health/can-dogs-allergic-humans/"
+      },
+      "evidence": "After all, dogs can be allergic to the same types of things people can: pollen, food , and animal dander . And people are technically animals that produce dander.",
+      "status": "verified"
+    },
+    {
+      "id": "one_clinic_30_percent_human_dander",
+      "topic": "health",
+      "text": "At one veterinary dermatology practice, about 30 percent of dog and cat patients tested allergic to human dander, though the vet called it suggestive, not hard data.",
+      "source": {
+        "title": "Can Dogs Be Allergic to Humans?",
+        "url": "https://www.akc.org/expert-advice/health/can-dogs-allergic-humans/"
+      },
+      "evidence": "“In my last practice, between 2013 and 2015, we found that 30 percent of our canine and feline patients were allergic to human dander,” she says. “This is one practice, and not what I consider hard data, but is suggestive.”",
+      "status": "verified"
+    },
+    {
+      "id": "flea_control_brought_dogs_into_bed",
+      "topic": "history",
+      "text": "Modern flea control helped move dogs into their owners' beds, and one dermatologist suspects that closeness is why human-dander allergies now turn up more.",
+      "source": {
+        "title": "Can Dogs Be Allergic to Humans?",
+        "url": "https://www.akc.org/expert-advice/health/can-dogs-allergic-humans/"
+      },
+      "evidence": "“I suspect we might be seeing more reactions to human dander now because more dogs and cats are sleeping in the bed with their owners,” Dr. Fadok says. “When I started out as a young vet, we had no modern flea control. At that time, not many dogs were in the bed with their owners. Excellent flea control has led to dogs and cats becoming closer to their families and sleeping in their beds.”",
+      "status": "verified"
+    },
+    {
+      "id": "dog_allergies_show_up_as_itchy_skin",
+      "topic": "health",
+      "text": "In dogs, allergies mostly show up as itchy skin rather than sneezing; breathing or tummy symptoms are less common.",
+      "source": {
+        "title": "Can Dogs Be Allergic to Humans?",
+        "url": "https://www.akc.org/expert-advice/health/can-dogs-allergic-humans/"
+      },
+      "evidence": "On dogs, allergies most often manifest as itchy skin and less commonly, respiratory, or gastrointestinal signs.",
+      "status": "verified"
+    },
+    {
+      "id": "dogs_dont_get_hemorrhoids",
+      "topic": "body",
+      "text": "Dogs technically don't get hemorrhoids: their horizontal body puts far less pressure on the veins around the rectum than our upright posture does.",
+      "source": {
+        "title": "Can Dogs Get Hemorrhoids?",
+        "url": "https://www.akc.org/expert-advice/health/can-dogs-get-hemorrhoids/"
+      },
+      "evidence": "“Technically, dogs do not get hemorrhoids,” he says. “A dog’s body and gastrointestinal system is horizontal rather than vertical, causing less pressure on the blood vessels in the rectum and anus.”",
+      "status": "verified"
+    },
+    {
+      "id": "anal_glands_like_skunk_glands",
+      "topic": "body",
+      "text": "Dogs have two small scent sacs beside the anus, a bit like a skunk's, whose fishy fluid gives each dog's poop its own scent signature.",
+      "source": {
+        "title": "Can Dogs Get Hemorrhoids?",
+        "url": "https://www.akc.org/expert-advice/health/can-dogs-get-hemorrhoids/"
+      },
+      "evidence": "These are two oval-shaped sacs, one on either side of a dog’s anus, which are a bit like the scent glands in skunks. The glands produce a liquid with a strong, fishy stink . Dogs can’t spray their anal gland fluid; instead, it’s normally squeezed out when they poop, leaving a unique scent signature on their stool.",
+      "status": "verified"
+    },
+    {
+      "id": "small_breeds_prone_to_clogged_glands",
+      "topic": "health",
+      "text": "Big and giant dogs often go their whole lives without anal gland trouble, while small breeds are more prone to clogged glands.",
+      "source": {
+        "title": "Can Dogs Get Hemorrhoids?",
+        "url": "https://www.akc.org/expert-advice/health/can-dogs-get-hemorrhoids/"
+      },
+      "evidence": "Many dogs, especially large and giant breeds , never have problems with their anal glands. But other dogs, particularly small breeds , can suffer from clogged anal glands",
+      "status": "verified"
+    },
+    {
+      "id": "scooting_relieves_itch_or_pain",
+      "topic": "behavior",
+      "text": "When a dog drags its rear along the floor, it is trying to ease itching or pain around its bottom.",
+      "source": {
+        "title": "Can Dogs Get Hemorrhoids?",
+        "url": "https://www.akc.org/expert-advice/health/can-dogs-get-hemorrhoids/"
+      },
+      "evidence": "Scooting or dragging their behind along the ground. Dogs do this to relieve itching or pain in the anal area.",
+      "status": "verified"
+    },
+    {
+      "id": "dog_strep_is_group_g",
+      "topic": "health",
+      "text": "Dogs can get strep throat, but theirs comes from Group G streptococcus, a different strain from the Group A that infects people.",
+      "source": {
+        "title": "Can Dogs Get Strep Throat?",
+        "url": "https://www.akc.org/expert-advice/health/can-dogs-get-strep-throat/"
+      },
+      "evidence": "“Strep throat in dogs is caused by the Streptococcus bacterium Group G, whereas strep throat in humans is caused by Streptococcus pyogenes Group A,” he explains.",
+      "status": "verified"
+    },
+    {
+      "id": "dogs_rarely_catch_strep_from_people",
+      "topic": "health",
+      "text": "Because the strains differ, a dog with strep throat almost certainly didn't catch it from a human family member.",
+      "source": {
+        "title": "Can Dogs Get Strep Throat?",
+        "url": "https://www.akc.org/expert-advice/health/can-dogs-get-strep-throat/"
+      },
+      "evidence": "Because different strains of the bacteria are responsible for the illness in dogs than in humans, if a dog has strep throat, it’s unlikely that they caught the illness from a person.",
+      "status": "verified"
+    },
+    {
+      "id": "strep_hits_young_and_old_dogs",
+      "topic": "health",
+      "text": "Strep throat in dogs shows up mostly in very young puppies and seniors, whose immune systems are still developing or weakening with age.",
+      "source": {
+        "title": "Can Dogs Get Strep Throat?",
+        "url": "https://www.akc.org/expert-advice/health/can-dogs-get-strep-throat/"
+      },
+      "evidence": "Strep throat in dogs is mostly seen in very young puppies or senior dogs. (Puppies’ immune systems have yet to fully develop, and in senior dogs the immune system weakens with age.)",
+      "status": "verified"
+    },
+    {
+      "id": "bad_teeth_top_cause_of_sore_throats",
+      "topic": "health",
+      "text": "Poor dental health is the leading reason dogs develop throat infections and tonsillitis, according to AKC's chief vet.",
+      "source": {
+        "title": "Can Dogs Get Strep Throat?",
+        "url": "https://www.akc.org/expert-advice/health/can-dogs-get-strep-throat/"
+      },
+      "evidence": "However, Dr. Klein says the most common cause of throat infections and tonsillitis in dogs is poor dental health.",
+      "status": "verified"
+    },
+    {
+      "id": "dogs_notice_a_missing_companion",
+      "topic": "mind",
+      "text": "Dogs may not understand death itself, but they clearly notice when a companion is no longer around.",
+      "source": {
+        "title": "Do Dogs Grieve Other Dogs?",
+        "url": "https://www.akc.org/expert-advice/health/do-dogs-grieve-other-dogs/"
+      },
+      "evidence": "“Dogs don’t necessarily know that another dog in their life has died, but they know that individual is missing,”",
+      "status": "verified"
+    },
+    {
+      "id": "dog_grief_fades_in_months",
+      "topic": "mind",
+      "text": "Grieving behavior varies from dog to dog, but it typically settles back to normal within two to six months.",
+      "source": {
+        "title": "Do Dogs Grieve Other Dogs?",
+        "url": "https://www.akc.org/expert-advice/health/do-dogs-grieve-other-dogs/"
+      },
+      "evidence": "can vary from dog to dog, according to Dr. Jennifer Coates, DVM, an advisor for Pup Life Today . “Typically, their behavior returned to normal within two to six months.”",
+      "status": "verified"
+    },
+    {
+      "id": "grief_depends_on_the_bond",
+      "topic": "mind",
+      "text": "Dogs that merely shared a home without bonding may show no signs of grief at all when the other dog passes.",
+      "source": {
+        "title": "Do Dogs Grieve Other Dogs?",
+        "url": "https://www.akc.org/expert-advice/health/do-dogs-grieve-other-dogs/"
+      },
+      "evidence": "On the other hand, if the dogs weren’t close, there may be no signs of grief.",
+      "status": "verified"
+    },
+    {
+      "id": "stressed_owners_stressed_dogs",
+      "topic": "mind",
+      "text": "A 2019 study measuring cortisol in human hair and dog fur suggested that people under stress at home tend to have dogs showing stress too.",
+      "source": {
+        "title": "Do Dogs Grieve Other Dogs?",
+        "url": "https://www.akc.org/expert-advice/health/do-dogs-grieve-other-dogs/"
+      },
+      "evidence": "“A study in the June 2019 edition of Scientific Reports using cortisol measurements in the hair or fur of people and pets argued that people who are stressed at home have dogs who show signs of stress ,” says Dr. Hare.",
+      "status": "verified"
+    },
+    {
+      "id": "asphalt_hits_135_at_86_degrees",
+      "topic": "care",
+      "text": "On an 86°F day, asphalt can heat up to around 135°F, far hotter than the air feels.",
+      "source": {
+        "title": "How Hot Is Too Hot for a Dog’s Paws?",
+        "url": "https://www.akc.org/expert-advice/health/dog-paws-hot-pavement/"
+      },
+      "evidence": "According to data reported by the Journal of the American Medical Association , when the air temperature is 86 degrees, the asphalt temperature registers 135 degrees.",
+      "status": "verified"
+    },
+    {
+      "id": "overheating_stages_by_temperature",
+      "topic": "health",
+      "text": "In dogs, a body temperature above 104°F means heat stress, above 105°F heat exhaustion, and above 106°F heatstroke.",
+      "source": {
+        "title": "How Hot Is Too Hot for a Dog’s Paws?",
+        "url": "https://www.akc.org/expert-advice/health/dog-paws-hot-pavement/"
+      },
+      "evidence": "Any temperature over 104 signals heat stress. Over 105 registers as heat exhaustion, and more than 106 is heatstroke requiring emergency veterinary care.",
+      "status": "verified"
+    },
+    {
+      "id": "short_legs_mean_more_ground_heat",
+      "topic": "health",
+      "text": "Small and short-legged dogs overheat more easily because their bodies sit so close to the hot ground, and flat-faced breeds heat up faster too.",
+      "source": {
+        "title": "How Hot Is Too Hot for a Dog’s Paws?",
+        "url": "https://www.akc.org/expert-advice/health/dog-paws-hot-pavement/"
+      },
+      "evidence": "Small and short-legged dogs are particularly susceptible to overheating, as their bodies absorb heat closer to the hot ground. Flat-faced breeds heat up faster, too.",
+      "status": "verified"
+    },
+    {
+      "id": "paw_pads_toughen_with_use",
+      "topic": "body",
+      "text": "Paw pads adapt to their surfaces: regular walks on pavement in cool weather toughen them before summer heat arrives.",
+      "source": {
+        "title": "How Hot Is Too Hot for a Dog’s Paws?",
+        "url": "https://www.akc.org/expert-advice/health/dog-paws-hot-pavement/"
+      },
+      "evidence": "To help condition your dog’s paws, walk on the pavement during cool weather. The hard surface helps toughen them and builds resistance for when the temperature heats up.",
+      "status": "verified"
+    },
+    {
+      "id": "dry_paw_pads_burn_easier",
+      "topic": "body",
+      "text": "Dry, cracked paw pads are more vulnerable to burns from hot pavement than well-moisturized ones.",
+      "source": {
+        "title": "How Hot Is Too Hot for a Dog’s Paws?",
+        "url": "https://www.akc.org/expert-advice/health/dog-paws-hot-pavement/"
+      },
+      "evidence": "When pads are dry, they’re more susceptible to burns from hot pavement.",
+      "status": "verified"
+    },
+    {
+      "id": "puppies_sleep_18_to_20_hours",
+      "topic": "puppies",
+      "text": "Puppies usually snooze 18 to 20 hours a day, and that sleep helps build their brain, nervous system, immune system and muscles.",
+      "source": {
+        "title": "How to Make Sure Your Puppy Gets Enough Sleep",
+        "url": "https://www.akc.org/expert-advice/health/how-much-do-puppies-sleep/"
+      },
+      "evidence": "In fact, they usually sleep from 18 to 20 hours a day. Sleep is essential to healthy growth , contributing to the necessary development of the central nervous system, brain, immune system, and muscles.",
+      "status": "verified"
+    },
+    {
+      "id": "puppy_naps_every_hour",
+      "topic": "puppies",
+      "text": "A young puppy may nap roughly every hour, with each nap lasting anywhere from half an hour to two hours.",
+      "source": {
+        "title": "How to Make Sure Your Puppy Gets Enough Sleep",
+        "url": "https://www.akc.org/expert-advice/health/how-much-do-puppies-sleep/"
+      },
+      "evidence": "Your puppy may nap every hour or so, sleeping from 30 minutes to as long as two hours.",
+      "status": "verified"
+    },
+    {
+      "id": "puppies_potty_after_meals",
+      "topic": "puppies",
+      "text": "Eating gets a puppy's system moving, so most puppies need a bathroom break shortly after a meal.",
+      "source": {
+        "title": "How to Make Sure Your Puppy Gets Enough Sleep",
+        "url": "https://www.akc.org/expert-advice/health/how-much-do-puppies-sleep/"
+      },
+      "evidence": "Puppies usually need to relieve themselves after eating, so give them another potty break.",
+      "status": "verified"
+    },
+    {
+      "id": "panting_cools_by_evaporation",
+      "topic": "body",
+      "text": "Sweating does little to cool a dog; panting does the heavy lifting by evaporating moisture from the tongue and airways.",
+      "source": {
+        "title": "Why Does My Dog Pant? What to Know",
+        "url": "https://www.akc.org/expert-advice/health/why-do-dogs-pant/"
+      },
+      "evidence": "Another reason dogs rely on panting is that sweating plays only a minor role in keeping them cool. When dogs pant, the moisture on their tongues and airways evaporates, helping regulate their body temperature.",
+      "status": "verified"
+    },
+    {
+      "id": "fever_differs_from_overheating",
+      "topic": "health",
+      "text": "A fever and overheating are different: with a fever the brain raises body temperature on purpose, while hyperthermia means the body can't keep up with the heat.",
+      "source": {
+        "title": "Why Does My Dog Pant? What to Know",
+        "url": "https://www.akc.org/expert-advice/health/why-do-dogs-pant/"
+      },
+      "evidence": "It’s worth noting that hyperthermia is different from a fever . “A fever involves your brain altering the body temperature to fight something like an infection,” she says. “Your body is changing your internal thermostat to help you get better.” On the other hand, when a dog has hyperthermia, their body cannot compensate for the environment they’re in, Dr. Perry-Kaliati notes.",
+      "status": "verified"
+    },
+    {
+      "id": "resting_dogs_breathe_20_to_35",
+      "topic": "body",
+      "text": "A healthy dog at rest normally takes somewhere between 20 and 35 breaths each minute.",
+      "source": {
+        "title": "Why Does My Dog Pant? What to Know",
+        "url": "https://www.akc.org/expert-advice/health/why-do-dogs-pant/"
+      },
+      "evidence": "“A normal resting respiratory rate is between 20 and 35 breaths per minute,” she says.",
+      "status": "verified"
+    },
+    {
+      "id": "vet_visits_make_dogs_pant",
+      "topic": "behavior",
+      "text": "Panting isn't only about heat or exercise: some dogs pant from stress just from being in the vet's exam room.",
+      "source": {
+        "title": "Why Does My Dog Pant? What to Know",
+        "url": "https://www.akc.org/expert-advice/health/why-do-dogs-pant/"
+      },
+      "evidence": "“I have a lot of patients who come in for a physical exam, and just being in the doctor’s office causes them so much stress that they start panting,” she says.",
+      "status": "verified"
+    },
+    {
+      "id": "panting_can_signal_pain",
+      "topic": "health",
+      "text": "Panting can be a sign of pain, and dogs with arthritis often arrive at the vet panting.",
+      "source": {
+        "title": "Why Does My Dog Pant? What to Know",
+        "url": "https://www.akc.org/expert-advice/health/why-do-dogs-pant/"
+      },
+      "evidence": "“Oftentimes, dogs who have arthritis come in panting,” she says.",
+      "status": "verified"
+    },
+    {
+      "id": "healthy_gums_are_pale_pink",
+      "topic": "body",
+      "text": "A healthy dog's gums are normally a pale pink color.",
+      "source": {
+        "title": "Why Does My Dog Pant? What to Know",
+        "url": "https://www.akc.org/expert-advice/health/why-do-dogs-pant/"
+      },
+      "evidence": "Normally, a dog’s gums should be pale pink.",
+      "status": "verified"
+    },
+    {
+      "id": "dogs_have_20_75_vision",
+      "topic": "senses",
+      "text": "Dogs typically have about 20/75 eyesight, so fine detail is blurrier for them than for a person with normal vision.",
+      "source": {
+        "title": "Can Dogs See in the Dark?",
+        "url": "https://www.akc.org/expert-advice/lifestyle/can-dogs-see-in-the-dark/"
+      },
+      "evidence": "Sharpness of vision ( Dogs typically have 20/75 vision. )",
+      "status": "verified"
+    },
+    {
+      "id": "dog_ancestors_hunted_at_twilight",
+      "topic": "history",
+      "text": "Dogs' wild ancestors were crepuscular, most active at dawn and dusk, and dogs kept that knack for seeing in dim light.",
+      "source": {
+        "title": "Can Dogs See in the Dark?",
+        "url": "https://www.akc.org/expert-advice/lifestyle/can-dogs-see-in-the-dark/"
+      },
+      "evidence": "Wild canines were crepuscular, derived from the Latin word for twilight, meaning they were active primarily at dusk and dawn . They needed to be able to spot movement in the dim light in order to track and catch their dinner or breakfast. As dogs evolved, they retained this advantage to see in the dark, while adapting to function in broad daylight.",
+      "status": "verified"
+    },
+    {
+      "id": "tapetum_mirror_boosts_night_vision",
+      "topic": "senses",
+      "text": "Behind a dog's retina sits a mirror-like layer called the tapetum lucidum that bounces light back for a second look, something human eyes lack.",
+      "source": {
+        "title": "Can Dogs See in the Dark?",
+        "url": "https://www.akc.org/expert-advice/lifestyle/can-dogs-see-in-the-dark/"
+      },
+      "evidence": "The tapetum is a special layer of reflective cells behind the retina that acts as a mirror within the eye, reflecting the light that enters it and giving the retina another opportunity to register that light. This magnifies and enhances visual sensitivity under low light conditions and increases the dog’s ability to detect objects. Human eyes don’t have the tapetum.",
+      "status": "verified"
+    },
+    {
+      "id": "tv_may_flicker_for_dogs",
+      "topic": "senses",
+      "text": "Dogs detect flicker at higher rates than we do, so a TV image that looks smooth to you might appear to flicker to your dog.",
+      "source": {
+        "title": "Can Dogs See in the Dark?",
+        "url": "https://www.akc.org/expert-advice/lifestyle/can-dogs-see-in-the-dark/"
+      },
+      "evidence": "“Dogs have a higher flicker fusion threshold than humans, so a television screen that appears to show continuous motion to humans might appear to flicker to a dog",
+      "status": "verified"
+    },
+    {
+      "id": "blue_eyed_dogs_may_show_red_eye",
+      "topic": "senses",
+      "text": "Some dogs, most often blue-eyed ones, have no tapetum, so flash photos give them red eyes instead of the usual greenish glow.",
+      "source": {
+        "title": "Can Dogs See in the Dark?",
+        "url": "https://www.akc.org/expert-advice/lifestyle/can-dogs-see-in-the-dark/"
+      },
+      "evidence": "Some dogs, most commonly those with blue eyes , don’t have a tapetum. So, when you take a picture of these dogs, rather than getting the greenish-colored reflection from the tapetum, you instead often get red eyes",
+      "status": "verified"
+    },
+    {
+      "id": "puppy_eye_shine_color_changes",
+      "topic": "puppies",
+      "text": "A dog's eye shine can glow green, blue, orange or yellow, and the color often shifts during a puppy's first three months.",
+      "source": {
+        "title": "Can Dogs See in the Dark?",
+        "url": "https://www.akc.org/expert-advice/lifestyle/can-dogs-see-in-the-dark/"
+      },
+      "evidence": "The color of the tapetum as it reflects light back and forth can vary from a green, blue, orange, or yellow hue. This coloration often changes over the first three months of life.",
+      "status": "verified"
+    },
+    {
+      "id": "dogs_have_a_play_laugh",
+      "topic": "communication",
+      "text": "Researchers found dogs make a distinct breathy, forced exhale during play, dubbed the dog-laugh, and other dogs respond with play bows and tail wags.",
+      "source": {
+        "title": "Do Dogs Have a Sense of Humor?",
+        "url": "https://www.akc.org/expert-advice/lifestyle/do-dogs-have-a-sense-of-humor/"
+      },
+      "evidence": "But they identified a specific “pronounced breathy forced exhalation,” which they named the dog-laugh. In studies, when other dogs heard the dog-laugh, they responded by play-bowing, wagging their tails, or play-chasing.",
+      "status": "verified"
+    },
+    {
+      "id": "darwin_saw_dog_humor",
+      "topic": "history",
+      "text": "Charles Darwin believed dogs have a sense of humor, describing a dog that teases its owner by darting off with a thrown stick.",
+      "source": {
+        "title": "Do Dogs Have a Sense of Humor?",
+        "url": "https://www.akc.org/expert-advice/lifestyle/do-dogs-have-a-sense-of-humor/"
+      },
+      "evidence": "“Dogs show what may be fairly called a sense of humor, as distinct from mere play; if a bit of stick…be thrown to one, he will often carry it away for a short distance;",
+      "status": "verified"
+    },
+    {
+      "id": "play_bow_means_its_all_fun",
+      "topic": "communication",
+      "text": "The play bow, rear end up and front legs down, tells others that a dog wants to play and that whatever follows is just in fun.",
+      "source": {
+        "title": "Do Dogs Have a Sense of Humor?",
+        "url": "https://www.akc.org/expert-advice/lifestyle/do-dogs-have-a-sense-of-humor/"
+      },
+      "evidence": "Dogs “bow,” by putting their rear ends in the air and their front legs on the ground, as a way of indicating they want to play and that anything that follows is all in fun.",
+      "status": "verified"
+    },
+    {
+      "id": "small_dogs_live_longer_on_average",
+      "topic": "care",
+      "text": "Lifetime-cost estimates assume small dogs live about 15 years on average, medium dogs about 13, and large dogs about 10.",
+      "source": {
+        "title": "How Much Will You Spend on Your Dog in Their Lifetime?",
+        "url": "https://www.akc.org/expert-advice/lifestyle/how-much-spend-on-dog-in-lifetime/"
+      },
+      "evidence": "Small dog: $15,051 (average life expectancy of 15 years) Medium dog: $15,782 (average life expectancy of 13 years) Large dog: $14,480 (average life expectancy of 10 years)",
+      "status": "verified"
+    },
+    {
+      "id": "routine_vet_care_yearly_cost",
+      "topic": "care",
+      "text": "Routine vet care, including checkups, vaccines, lab tests and dental care, can run roughly $700 to $1,500 a year, before any emergencies.",
+      "source": {
+        "title": "How Much Will You Spend on Your Dog in Their Lifetime?",
+        "url": "https://www.akc.org/expert-advice/lifestyle/how-much-spend-on-dog-in-lifetime/"
+      },
+      "evidence": "Routine vet visits, once or twice a year, including wellness checkups, vaccines , lab tests, and dental care could cost between $700-$1,500 a year, depending on your dog and where you live. This doesn’t include emergencies",
+      "status": "verified"
+    },
+    {
+      "id": "air_licking_feeds_scent_organ",
+      "topic": "senses",
+      "text": "Licking the air helps a dog push odors toward its vomeronasal, or Jacobson's, organ, a scent detector in the roof of the mouth.",
+      "source": {
+        "title": "Why Does My Dog Lick the Air?",
+        "url": "https://www.akc.org/expert-advice/lifestyle/why-does-my-dog-lick-the-air/"
+      },
+      "evidence": "It’s because of the Jacobson’s organ, also known as the vomeronasal organ, located in the roof of a dog’s mouth. Bringing air into the mouth and towards the opening of the organ helps dogs take in more odor",
+      "status": "verified"
+    },
+    {
+      "id": "flehmen_response_lip_curl",
+      "topic": "senses",
+      "text": "A dog that curls its upper lip, wrinkles its nose and chatters its teeth while sniffing is doing the Flehmen response, steering scent to a special organ.",
+      "source": {
+        "title": "Why Does My Dog Lick the Air?",
+        "url": "https://www.akc.org/expert-advice/lifestyle/why-does-my-dog-lick-the-air/"
+      },
+      "evidence": "If you see your dog curling their upper lip and wrinkling their nose while air licking, you’ll know they are directing scent to the Jacobson’s organ. They might chatter their teeth as well. This is all part of what’s called the Flehmen response",
+      "status": "verified"
+    },
+    {
+      "id": "air_licking_during_scratches",
+      "topic": "communication",
+      "text": "Some dogs lick the air when you hit just the right spot during a scratch or petting session, showing how good it feels.",
+      "source": {
+        "title": "Why Does My Dog Lick the Air?",
+        "url": "https://www.akc.org/expert-advice/lifestyle/why-does-my-dog-lick-the-air/"
+      },
+      "evidence": "Some dogs lick the air when they are enjoying an especially good scratch or petting session.",
+      "status": "verified"
+    },
+    {
+      "id": "air_licking_moves_sticky_food",
+      "topic": "behavior",
+      "text": "Licking at the air can help a dog shift sticky food like peanut butter around its mouth so it can be swallowed.",
+      "source": {
+        "title": "Why Does My Dog Lick the Air?",
+        "url": "https://www.akc.org/expert-advice/lifestyle/why-does-my-dog-lick-the-air/"
+      },
+      "evidence": "“Sticky food such as peanut butter , or if the dog gets a piece of candy, may cause the dog to air lick. This sometimes has the function of moving the food so it can be swallowed.”",
+      "status": "verified"
+    },
+    {
+      "id": "dog_brains_detect_foreign_language",
+      "topic": "mind",
+      "text": "In a brain-scan study, dogs' brains reacted differently to their household language than to an unfamiliar one, even in a story full of words they didn't know.",
+      "source": {
+        "title": "Can Dogs Understand Different Languages? New Study Investigates",
+        "url": "https://www.akc.org/expert-advice/news/can-dogs-understand-different-languages/"
+      },
+      "evidence": "Next, the scientists compared the brain scans from when the dogs heard a familiar language versus an unfamiliar one. And again, the scans indicated the dogs could tell the difference",
+      "status": "verified"
+    },
+    {
+      "id": "dogs_first_animal_to_tell_languages",
+      "topic": "mind",
+      "text": "Dogs are the first non-human animal shown to tell two human languages apart, and they managed it with no training at all.",
+      "source": {
+        "title": "Can Dogs Understand Different Languages? New Study Investigates",
+        "url": "https://www.akc.org/expert-advice/news/can-dogs-understand-different-languages/"
+      },
+      "evidence": "Amazingly, dogs are the first non-human animal to show this ability to distinguish between languages. And they did it spontaneously. No training was required.",
+      "status": "verified"
+    },
+    {
+      "id": "older_dogs_better_at_languages",
+      "topic": "mind",
+      "text": "Older dogs showed stronger brain responses to language differences, perhaps thanks to extra years of listening to people talk.",
+      "source": {
+        "title": "Can Dogs Understand Different Languages? New Study Investigates",
+        "url": "https://www.akc.org/expert-advice/news/can-dogs-understand-different-languages/"
+      },
+      "evidence": "Interestingly, the brains of the older dogs showed more activity in their secondary auditory cortex. That hints that these animals were better able to distinguish between the two languages.",
+      "status": "verified"
+    },
+    {
+      "id": "dog_brains_spot_scrambled_speech",
+      "topic": "senses",
+      "text": "Dog brains respond differently to real speech than to computer-scrambled sound, though that may just mean they notice natural versus unnatural noise.",
+      "source": {
+        "title": "Can Dogs Understand Different Languages? New Study Investigates",
+        "url": "https://www.akc.org/expert-advice/news/can-dogs-understand-different-languages/"
+      },
+      "evidence": "The primary auditory cortex of the canine brains showed distinct activity patterns, depending on whether the subjects heard the scrambled passages or the original recordings. However, this does not necessarily mean canine brains are tuned to speech like human brains are.",
+      "status": "verified"
+    },
+    {
+      "id": "treat_rule_counts_calories",
+      "topic": "care",
+      "text": "The 10% treat guideline is about calories, not the number of treats, and it includes training rewards and table scraps.",
+      "source": {
+        "title": "How Many Treats Can Your Dog Have?",
+        "url": "https://www.akc.org/expert-advice/nutrition/how-many-treats-can-dog-have/"
+      },
+      "evidence": "The 10% refers to calories consumed, not volume or number of treats. It also includes everything your dog eats in a day—meals, snacks, training treats, and table scraps.",
+      "status": "verified"
+    },
+    {
+      "id": "kcal_means_calories_on_dog_food",
+      "topic": "care",
+      "text": "On pet food labels, kcal and calories are used interchangeably, so a food listing 364 kcal per cup just has 364 calories per cup.",
+      "source": {
+        "title": "How Many Treats Can Your Dog Have?",
+        "url": "https://www.akc.org/expert-advice/nutrition/how-many-treats-can-dog-have/"
+      },
+      "evidence": "A kcal is technically a kilocalorie, or 1,000 calories, but in pet food labeling , “kcal” and “calories” are used interchangeably. For example, 364 kcal per cup simply means 364 calories per cup.",
+      "status": "verified"
+    },
+    {
+      "id": "small_dogs_have_tiny_treat_budget",
+      "topic": "care",
+      "text": "A small dog eating about 182 calories a day has just around 18 calories left for treats, so one rich snack can blow the budget.",
+      "source": {
+        "title": "How Many Treats Can Your Dog Have?",
+        "url": "https://www.akc.org/expert-advice/nutrition/how-many-treats-can-dog-have/"
+      },
+      "evidence": "For instance, a small dog consuming about 182 calories per day has only around 18 calories available for treats. A single high-calorie snack could exceed that limit.",
+      "status": "verified"
+    },
+    {
+      "id": "dogs_recognize_words_across_voices",
+      "topic": "mind",
+      "text": "A University of Sussex study found dogs can recognize a word spoken by different strangers, an ability once thought to be uniquely human.",
+      "source": {
+        "title": "Can My Dog Recognize My Voice?",
+        "url": "https://www.akc.org/expert-advice/training/can-dogs-recognize-voices/"
+      },
+      "evidence": "The researchers found that the dogs that were able to recognize a word said by different people, could also recognize different people based on voice alone. Previously, speech perception, or the ability to recognize a word spoken by different people, was thought to be something unique to humans.",
+      "status": "verified"
+    },
+    {
+      "id": "dogs_find_hidden_owner_by_voice",
+      "topic": "mind",
+      "text": "In a Hungarian study of 28 dogs, most could locate their hidden owner from the sound of their voice alone.",
+      "source": {
+        "title": "Can My Dog Recognize My Voice?",
+        "url": "https://www.akc.org/expert-advice/training/can-dogs-recognize-voices/"
+      },
+      "evidence": "Researchers looked at 28 different dogs and owners. As part of the study, the dog’s owner and a stranger were hidden behind walls. Then, the dog owner’s voice was played from the owner’s hidden location and the stranger’s voice was played from their location. They found that the dogs were able to find their owners based only on voice most of the time.",
+      "status": "verified"
+    },
+    {
+      "id": "dogs_trust_voice_over_scent",
+      "topic": "senses",
+      "text": "When researchers played an owner's voice from a stranger's hiding spot, dogs went toward the voice even without their owner's scent there.",
+      "source": {
+        "title": "Can My Dog Recognize My Voice?",
+        "url": "https://www.akc.org/expert-advice/training/can-dogs-recognize-voices/"
+      },
+      "evidence": "In these cases, the dogs followed the audio of their owner’s voice when it was played from the stranger’s location even though the owner’s scent wasn’t there",
+      "status": "verified"
+    },
+    {
+      "id": "bites_usually_come_with_warnings",
+      "topic": "communication",
+      "text": "Dog bites rarely come out of the blue: most dogs first signal discomfort by barking, growling or snapping without contact.",
+      "source": {
+        "title": "Why Do Dogs Bite? Understanding the Reasons Why Dogs React",
+        "url": "https://www.akc.org/expert-advice/training/why-do-dogs-bite/"
+      },
+      "evidence": "With very rare exceptions, dog bites do not come out of nowhere, even if it sometimes seems that way. From small nicks that don’t break the skin to serious bites that require medical care, there are multiple reasons a dog might feel that biting is their best response. Unfortunately, people often miss the warning signs that a bite could happen. Most dogs will try to communicate discomfort prior to biting by barking, growling, or snapping at the air.",
+      "status": "verified"
+    },
+    {
+      "id": "aggression_rooted_in_fear",
+      "topic": "behavior",
+      "text": "At some level, most aggressive behavior in dogs is driven by fear.",
+      "source": {
+        "title": "Why Do Dogs Bite? Understanding the Reasons Why Dogs React",
+        "url": "https://www.akc.org/expert-advice/training/why-do-dogs-bite/"
+      },
+      "evidence": "Most aggressive behavior from dogs is on some level rooted in fear.",
+      "status": "verified"
+    },
+    {
+      "id": "punished_growls_skip_the_warning",
+      "topic": "behavior",
+      "text": "Dogs punished for growling may learn to drop the warning and go straight to biting when uncomfortable.",
+      "source": {
+        "title": "Why Do Dogs Bite? Understanding the Reasons Why Dogs React",
+        "url": "https://www.akc.org/expert-advice/training/why-do-dogs-bite/"
+      },
+      "evidence": "This is because your dog has learned that they shouldn’t warn (by growling or snapping) and may instead go directly to a bite response when uncomfortable.",
+      "status": "verified"
+    },
+    {
+      "id": "redirected_bite",
+      "topic": "behavior",
+      "text": "A frustrated dog held back by a leash or a hand may turn and bite whatever is restraining it, which is called a redirected bite.",
+      "source": {
+        "title": "Why Do Dogs Bite? Understanding the Reasons Why Dogs React",
+        "url": "https://www.akc.org/expert-advice/training/why-do-dogs-bite/"
+      },
+      "evidence": "Sometimes called redirecting or a redirected bite, dogs in some instances may turn and bite at what or whoever is holding them back.",
+      "status": "verified"
+    },
+    {
+      "id": "older_dogs_startle_awake",
+      "topic": "behavior",
+      "text": "Older dogs with fading sight or hearing can be especially disoriented when startled out of sleep, which can lead to a surprise bite.",
+      "source": {
+        "title": "Why Do Dogs Bite? Understanding the Reasons Why Dogs React",
+        "url": "https://www.akc.org/expert-advice/training/why-do-dogs-bite/"
+      },
+      "evidence": "This can be particularly common with older dogs who may have decreased sight and/or hearing so may be particularly confused if they are startled awake.",
+      "status": "verified"
+    },
+    {
+      "id": "mail_carrier_reinforces_barking",
+      "topic": "behavior",
+      "text": "Mail delivery accidentally rewards barking: the carrier always leaves, so the dog concludes its barking drove the intruder off.",
+      "source": {
+        "title": "Why Does My Dog Bark at the Mail Carrier?",
+        "url": "https://www.akc.org/expert-advice/training/why-does-my-dog-bark-at-the-mail-carrier/"
+      },
+      "evidence": "The pattern has the potential to teach your dog that when they bark, the intruder leaves.",
+      "status": "verified"
+    },
+    {
+      "id": "dogs_drawn_to_matching_temperament",
+      "topic": "mind",
+      "text": "Dogs may gravitate to the family member whose temperament matches their own, whether that is laid-back, high-energy or in between.",
+      "source": {
+        "title": "Why Does My Dog Prefer My Partner Over Me?",
+        "url": "https://www.akc.org/expert-advice/training/why-does-my-dog-prefer-my-partner-over-me/"
+      },
+      "evidence": "“If a couple gets a dog, you may find that there’s a wired-in attraction to the one partner who has a similar temperament as the dog, whether that be laidback, hyper, or in-between.”",
+      "status": "verified"
+    },
+    {
+      "id": "biggest_greeting_for_least_seen",
+      "topic": "behavior",
+      "text": "The biggest welcome often goes to whoever is home less, simply because their arrival breaks the dog's usual routine.",
+      "source": {
+        "title": "Why Does My Dog Prefer My Partner Over Me?",
+        "url": "https://www.akc.org/expert-advice/training/why-does-my-dog-prefer-my-partner-over-me/"
+      },
+      "evidence": "If one partner is home with the dog more often, the dog is naturally going to be more excited when the other person walks in the door.",
+      "status": "verified"
+    },
+    {
+      "id": "some_human_scents_put_dogs_off",
+      "topic": "senses",
+      "text": "Some people carry smells dogs find off-putting, like sweat or alcohol, which can make a dog less keen to snuggle up.",
+      "source": {
+        "title": "Why Does My Dog Prefer My Partner Over Me?",
+        "url": "https://www.akc.org/expert-advice/training/why-does-my-dog-prefer-my-partner-over-me/"
+      },
+      "evidence": "Dr. Gavriele-Gold notes that some people have scents that dogs find unpleasant, including odors related to sweat, alcohol, or strong smells.",
+      "status": "verified"
+    },
+    {
+      "id": "dogs_split_evenly_left_and_right",
+      "topic": "mind",
+      "text": "Dogs can be right- or left-pawed, but unlike people, who are mostly right-handed, dogs split far more evenly between the two.",
+      "source": {
+        "title": "Is Your Dog Right- or Left-Pawed?",
+        "url": "https://www.akc.org/expert-advice/lifestyle/dog-right-or-left-pawed/"
+      },
+      "evidence": "The majority of people are right-handed, with about only 10 percent of the world preferring to use their left hand. But the same can’t be said for dogs. Our canine companions show a more even distribution between rightys and leftys.",
+      "status": "verified"
+    },
+    {
+      "id": "kong_test_finds_equal_thirds",
+      "topic": "mind",
+      "text": "In food-toy tests of paw use, lefties, righties and dogs with no favorite paw tend to turn up in roughly equal numbers.",
+      "source": {
+        "title": "Is Your Dog Right- or Left-Pawed?",
+        "url": "https://www.akc.org/expert-advice/lifestyle/dog-right-or-left-pawed/"
+      },
+      "evidence": "These studies tend to show that there are an equal number of left-pawed dogs, right-pawed dogs, and dogs with no paw preference.",
+      "status": "verified"
+    },
+    {
+      "id": "first_step_test_favors_right_paw",
+      "topic": "mind",
+      "text": "Watching which front paw a dog steps off with first gives different results from food-toy tests, with many more dogs favoring the right.",
+      "source": {
+        "title": "Is Your Dog Right- or Left-Pawed?",
+        "url": "https://www.akc.org/expert-advice/lifestyle/dog-right-or-left-pawed/"
+      },
+      "evidence": "This technique has shown different results from the Kong Test, with far more dogs showing a right paw preference.",
+      "status": "verified"
+    },
+    {
+      "id": "right_pawed_guide_dogs_succeed",
+      "topic": "mind",
+      "text": "One study found that right-pawed guide dog candidates are more likely to make it through their training programs.",
+      "source": {
+        "title": "Is Your Dog Right- or Left-Pawed?",
+        "url": "https://www.akc.org/expert-advice/lifestyle/dog-right-or-left-pawed/"
+      },
+      "evidence": "Another study showed that potential guide dogs that are right-pawed have a higher success rate in their training programs.",
+      "status": "verified"
+    },
+    {
+      "id": "senior_dogs_night_waking",
+      "topic": "health",
+      "text": "Senior dogs can develop age-related dementia called canine cognitive dysfunction, one of several reasons an old dog may wake and bark at night.",
+      "source": {
+        "title": "5 Amazing Superpowers You Can Gain from Old Dogs",
+        "url": "https://www.akc.org/expert-advice/lifestyle/five-amazing-superpowers-you-can-gain-from-old-dogs/"
+      },
+      "evidence": "No matter what the species, seniors may experience changes in sleep/wake cycles. The result: You’re up until dawn. It’s easy to get angry but she’s not trying to be difficult. Pain, the urge to eliminate, anxiety, even a form of age-related dementia called “canine cognitive dysfunction” may be behind her night terrors.",
+      "status": "verified"
+    }
+  ]
+}

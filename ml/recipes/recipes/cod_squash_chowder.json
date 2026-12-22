@@ -1,0 +1,91 @@
+{
+  "id": "cod_squash_chowder",
+  "status": "draft",
+  "title": "Cod & squash chowder",
+  "summary": "A dairy-free chowder of cod, celery and carrot in blended squash, a winter bowl to serve occasionally in place of part of a meal.",
+  "kind": "special_meal",
+  "ingredients": [
+    {
+      "ingredient": "cod",
+      "grams": 180,
+      "note": "cooked, boneless, flaked"
+    },
+    {
+      "ingredient": "butternut_squash",
+      "grams": 200,
+      "note": "peeled, seeded, cooked"
+    },
+    {
+      "ingredient": "celery",
+      "grams": 40,
+      "note": "chopped small"
+    },
+    {
+      "ingredient": "carrot",
+      "grams": 60,
+      "note": "peeled, diced small"
+    },
+    {
+      "ingredient": "water",
+      "grams": 300
+    }
+  ],
+  "steps": [
+    "Simmer the celery and carrot in the water for about 10 minutes until soft.",
+    "Mash or blend the cooked squash into the pot to thicken it.",
+    "Add the flaked cod and warm through for 2–3 minutes, checking again for bones.",
+    "Cool to lukewarm before serving.",
+    "Serve it now and then in place of part of a regular meal; it is not a complete diet."
+  ],
+  "active_minutes": 15,
+  "passive_minutes": 15,
+  "yield": {
+    "count": 5,
+    "unit": "portion"
+  },
+  "life_stages": [
+    "adult",
+    "senior"
+  ],
+  "tags": [
+    "stovetop",
+    "soft",
+    "winter"
+  ],
+  "storage": "Refrigerate in a sealed container and use within 3 days, or freeze portions for up to a month.",
+  "sources": {
+    "akc_fish": {
+      "title": "AKC: Can Dogs Eat Fish?",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-fish/"
+    },
+    "akc_squash": {
+      "title": "AKC: Can Dogs Eat Squash?",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-squash/"
+    },
+    "akc_celery": {
+      "title": "AKC: Can Dogs Eat Celery? Benefits, Risks, and Serving Tips",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-celery/"
+    }
+  },
+  "safety_notes": [
+    {
+      "text": "Cook the fish fully with no oil or seasoning, remove all bones, and avoid high-mercury fish such as tuna.",
+      "src": [
+        "akc_fish"
+      ]
+    },
+    {
+      "text": "Remove the squash seeds and skin and cook it plain.",
+      "src": [
+        "akc_squash"
+      ]
+    },
+    {
+      "text": "Wash the celery and cut it into bite-size pieces to prevent choking.",
+      "src": [
+        "akc_celery"
+      ]
+    }
+  ],
+  "image_prompt": "A bowl of thick pale orange chowder with flakes of white cod and small pieces of carrot and celery, cozy winter setting."
+}

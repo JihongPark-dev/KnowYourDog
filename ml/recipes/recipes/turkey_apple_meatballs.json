@@ -1,0 +1,86 @@
+{
+  "id": "turkey_apple_meatballs",
+  "status": "draft",
+  "title": "Turkey & apple mini meatballs",
+  "summary": "Grape-sized baked meatballs of minced turkey and grated apple, held together with oats and egg.",
+  "kind": "treat",
+  "ingredients": [
+    {
+      "ingredient": "turkey_breast",
+      "grams": 200,
+      "note": "cooked, skinless, boneless, finely minced"
+    },
+    {
+      "ingredient": "apple",
+      "grams": 100,
+      "note": "core and seeds removed, grated"
+    },
+    {
+      "ingredient": "oats_dry",
+      "grams": 40,
+      "note": "blended into oat flour"
+    },
+    {
+      "ingredient": "egg_for_baking",
+      "grams": 50,
+      "note": "1 egg"
+    }
+  ],
+  "steps": [
+    "Heat the oven to 180 °C (350 °F) and line a baking tray with parchment.",
+    "Core the apple, removing every seed, then grate it and squeeze out some juice.",
+    "Mix the minced turkey, apple, oat flour and egg, then roll into grape-sized balls.",
+    "Bake 18–20 minutes until firm and the egg is fully cooked; cool completely."
+  ],
+  "active_minutes": 20,
+  "passive_minutes": 20,
+  "yield": {
+    "count": 40,
+    "unit": "bite"
+  },
+  "life_stages": [
+    "adult",
+    "senior"
+  ],
+  "tags": [
+    "baked",
+    "high_protein",
+    "make_ahead"
+  ],
+  "storage": "Refrigerate in a sealed container and use within 3 days, or freeze for up to a month.",
+  "sources": {
+    "akc_apple": {
+      "title": "AKC: Can Dogs Eat Apples? How to Safely Feed Apples to Dogs",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-apples/"
+    },
+    "akc_eggs": {
+      "title": "AKC: Can Dogs Eat Eggs? Benefits, Risks, and How to Feed Them",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-eggs/"
+    },
+    "akc_turkey": {
+      "title": "AKC: Can Dogs Eat Turkey? Benefits, Risks, and Safety Tips",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-turkey/"
+    }
+  },
+  "safety_notes": [
+    {
+      "text": "Remove the apple core and seeds first.",
+      "src": [
+        "akc_apple"
+      ]
+    },
+    {
+      "text": "Turkey should be plain, with skin, fat and bones removed.",
+      "src": [
+        "akc_turkey"
+      ]
+    },
+    {
+      "text": "Bake until the egg is fully cooked; no seasoning.",
+      "src": [
+        "akc_eggs"
+      ]
+    }
+  ],
+  "image_prompt": "Small golden-brown turkey meatballs with pale apple flecks on a parchment-lined tray."
+}

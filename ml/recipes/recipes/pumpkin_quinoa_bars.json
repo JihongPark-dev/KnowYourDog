@@ -1,0 +1,86 @@
+{
+  "id": "pumpkin_quinoa_bars",
+  "status": "draft",
+  "title": "Pumpkin quinoa bars",
+  "summary": "Chewy squares of cooked quinoa and pumpkin held together with oats and egg.",
+  "kind": "treat",
+  "ingredients": [
+    {
+      "ingredient": "quinoa",
+      "grams": 160,
+      "note": "rinsed, cooked in plain water"
+    },
+    {
+      "ingredient": "pumpkin_puree",
+      "grams": 150,
+      "note": "plain, not pie filling"
+    },
+    {
+      "ingredient": "oats_dry",
+      "grams": 100,
+      "note": "plain rolled oats"
+    },
+    {
+      "ingredient": "egg_for_baking",
+      "grams": 50,
+      "note": "1 egg"
+    }
+  ],
+  "steps": [
+    "Heat the oven to 180 °C (350 °F) and line a 20 cm (8 in) square pan with baking paper.",
+    "Stir the quinoa, pumpkin, oats and egg together and press firmly into the pan.",
+    "Bake 30–35 minutes until firm and the edges pull away.",
+    "Cool, then cut into 30 small squares."
+  ],
+  "active_minutes": 15,
+  "passive_minutes": 35,
+  "yield": {
+    "count": 30,
+    "unit": "piece"
+  },
+  "life_stages": [
+    "adult",
+    "senior"
+  ],
+  "tags": [
+    "baked",
+    "chewy",
+    "make_ahead"
+  ],
+  "storage": "Keep in an airtight container in the fridge for up to a week, or freeze for up to a month.",
+  "sources": {
+    "akc_eggs": {
+      "title": "AKC: Can Dogs Eat Eggs? Benefits, Risks, and How to Feed Them",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-eggs/"
+    },
+    "akc_pumpkin": {
+      "title": "AKC: Can Pumpkin Help Dogs With Diarrhea? Benefits, Dosage, & Tips",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-pumpkin-help-with-dog-diarrhea/"
+    },
+    "akc_quinoa": {
+      "title": "AKC: Can Dogs Eat Quinoa?",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-quinoa/"
+    }
+  },
+  "safety_notes": [
+    {
+      "text": "Rinse the quinoa and cook it in plain water with no salt, garlic or onion.",
+      "src": [
+        "akc_quinoa"
+      ]
+    },
+    {
+      "text": "Use plain pumpkin purée only, never pumpkin pie filling.",
+      "src": [
+        "akc_pumpkin"
+      ]
+    },
+    {
+      "text": "Bake until the egg is cooked all the way through; add no seasoning.",
+      "src": [
+        "akc_eggs"
+      ]
+    }
+  ],
+  "image_prompt": "Chewy orange bar squares with visible quinoa grains, arranged in rows on parchment."
+}

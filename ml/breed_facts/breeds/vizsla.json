@@ -1,0 +1,224 @@
+{
+  "id": "vizsla",
+  "status": "verified",
+  "reviewed_by": "JihongPark-dev (provisional: owner sign-off, not checked line by line)",
+  "reviewed_on": "2026-12-20",
+  "sources": {
+    "fci": {
+      "title": "FCI breed standard No. 57: Rövidszörü Magyar Vizsla",
+      "url": "https://www.fci.be/Nomenclature/Standards/057g07-en.pdf"
+    },
+    "rkc": {
+      "title": "The Royal Kennel Club: Vizsla breed information",
+      "url": "https://www.royalkennelclub.com/search/breeds-a-to-z/breeds/gundog/hungarian-vizsla/"
+    },
+    "ckc": {
+      "title": "Canadian Kennel Club: Vizsla breed information",
+      "url": "https://www.ckc.ca/en/breed/smooth-vizsla/"
+    },
+    "akc": {
+      "title": "American Kennel Club: Vizsla breed information",
+      "url": "https://www.akc.org/dog-breeds/vizsla/"
+    }
+  },
+  "facts": {
+    "height_cm": {
+      "value": [54, 64],
+      "src": [
+        "fci"
+      ]
+    },
+    "origin": {
+      "value": "Hungary",
+      "src": [
+        "fci"
+      ],
+      "auto": true
+    },
+    "bred_for": {
+      "value": "Versatile gun dog: pointing and retrieving in field, forest and water",
+      "src": [
+        "fci"
+      ]
+    },
+    "temperament": {
+      "value": "Lively, friendly, even-tempered and easy to train",
+      "src": [
+        "fci"
+      ]
+    },
+    "coat": {
+      "value": "Short, dense, hard-feeling coat in shades of russet gold; no undercoat",
+      "src": [
+        "fci"
+      ]
+    },
+    "energy": {
+      "value": "high",
+      "src": [
+        "rkc"
+      ],
+      "auto": true
+    },
+    "grooming": {
+      "value": "low",
+      "src": [
+        "rkc"
+      ],
+      "auto": true
+    },
+    "lifespan_years": {
+      "value": [12, 14],
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "barking": {
+      "value": "moderate",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "shedding": {
+      "value": "moderate",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "trainability": {
+      "value": "high",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    }
+  },
+  "health": [
+    {
+      "condition": "Recommended health screening",
+      "note": "Breeding dogs of this breed are recommended to have: Elbow testing (for elbow dysplasia) using the BVA/KC Elbow Dysplasia Scheme; Eye testing (and gonioscopy for PLA) using the BVA/KC/ISDS Eye Scheme; Hip testing (for hip dysplasia) using the BVA/KC Hip Dysplasia Scheme. Ask the breeder for results.",
+      "src": [
+        "rkc"
+      ],
+      "auto": true
+    }
+  ],
+  "fun_facts": [
+    {
+      "text": "Its ancestors are thought to have come to the Carpathian Basin alongside the wandering Hungarian tribes, and it is described in 14th-century documents.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "A key trait in the standard is how keen the Vizsla is to stay in contact with its owner while working; it does not cope with rough handling.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "The standard says it enjoys swimming and should keep following a scent even in the water.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "There is evidence that Vizslas were working alongside falconers on the Hungarian plains as early as the 1300s.",
+      "src": [
+        "rkc"
+      ]
+    },
+    {
+      "text": "Its fine, slightly oily coat helps it work in the heat of the Hungarian plains.",
+      "src": [
+        "rkc"
+      ]
+    },
+    {
+      "text": "Many Vizslas were lost during the World Wars; the breed was rebuilt from dogs that Hungarian refugees took with them.",
+      "src": [
+        "rkc"
+      ]
+    },
+    {
+      "text": "Hungary held pointing-dog competitions by the late 1800s, and Vizslas did very well in them.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "Modern breeding of the Vizsla began in 1920, and the FCI recognised the short-haired Vizsla in 1936.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "In 1825 the Vizsla was named the National Pointer of Hungary.",
+      "src": [
+        "ckc"
+      ]
+    },
+    {
+      "text": "Vizslas want to be close to their people and don't like being left alone.",
+      "src": [
+        "ckc"
+      ]
+    }
+  ],
+  "_review_links": [
+    "https://en.wikipedia.org/wiki/Vizsla"
+  ],
+  "_review_notes": "Drafted from the FCI standard only (no RKC page cached for this breed). Height from FCI (dogs 58-64, bitches 54-60 cm), replacing the Wikidata value. FCI gives no weight. No lifespan, energy, grooming or health data from a trusted source yet: add from RKC/vet sources if available.",
+  "_extracted": {
+    "fci": {
+      "brief historical summary": "The ancestors of the Hungarian Vizsla came into the Carpathian Basin with the nomadic Hungarian tribes. Written descriptions and graphic illustrations are found in documents of the 14th century already. From the 18th century, his importance as a hunting dog has been increasing steadily. As early as the end of the 19th century, competitions for pointing dogs were organised in Hungary, in which Hungarian Vizslas (among others) participated with great success. In those days, other Gundog breeds most likely played an important part in the development of the breed. The specific modern breeding started in 1920, as a result of which, the Short-Haired Hungarian Vizsla received recognition by the FCI in 1936.",
+      "temperament": "Lively, friendly, evenly tempered, to be trained easily. His outstanding willingness to keep contact with his master while working is one of his essential qualities. He cannot bear rough treatment and must be neither aggressive nor shy.",
+      "general appearance": "Medium sized, elegant gun dog of noble appearance with short russet gold coat. His rather light, dry, lean structure embodies the harmony of beauty and strength."
+    },
+    "rkc": {
+      "Size": "Large",
+      "Exercise": "More than 2 hours per day",
+      "Grooming": "Once a week",
+      "Coat length": "Short",
+      "Sheds": "Yes",
+      "Lifespan": "Over 12 years",
+      "Town or country": "Either"
+    },
+    "rkc_text": [
+      "There is evidence that the russet gold Vizsla was being used in falconry as far back as the 14th Century on the central plains of Hungary. His fine, slightly greasy coat equips him for working in the high temperatures of the plains.",
+      "In the late 19th Century some of the dwindling population were mated to pointing dogs. During the World Wars many of the Vizslas were destroyed, but fortunately, refugees from Hungary took their dogs with them and it is from this stock that the breed was resurrected. Elegant and moderately boned, the Vizsla has a nobility in its head and carriage.",
+      "Dogs that were originally trained to find live game and/or to retrieve game that had been shot and wounded. This group is divided into four categories - Retrievers, Spaniels, Hunt/Point/Retrieve, Pointers and Setters - although many of the breeds are capable of doing the same work as the other sub-groups. They make good companions, their temperament making them ideal all-round family dogs.",
+      "Category 0: Breeds with no NBS colour registration options. Read more about Colour Watch.",
+      "Non-breed-standard colour means that the colour is not accepted within the breed standard and whilst some dogs within the breed may be this colour it is advised to only select a dog that fits within the breed standards for all points.",
+      "Colour is only one consideration when picking a breed or individual dog, health and temperament should always be a priority over colour.",
+      "You can also view the inbreeding coefficient calculation for a puppy's parents, or for a dog you're thinking of breeding from.",
+      "You can read more about the breeding for health framework here, and watch this space as we update and progress this framework to apply to your breed",
+      "Currently no points of concern specific to this breed have been identified for special attention by judges, other than those covered routinely by The Kennel Club's breed standard.",
+      "There are not currently any additional breed specific restrictions in place for this breed.",
+      "Looking for a Hungarian Vizsla? Explore our list of puppies and rescue dogs for sale near you.",
+      "Use our Find a Club service to locate a breed club who can offer support and advice for the breed you're interested in.",
+      "The Royal Kennel Club's Find a Puppy service connects you with breeders who have puppies available. Search our register, and let's help you find your new best friend.",
+      "At Royal Kennel Club Pet Insurance, we want you to focus on getting the best possible treatment for your dog without worrying about the cost."
+    ],
+    "ckc_text": {
+      "Summary": "The Smooth Vizsla, or Hungarian Pointer, is golden-rust in colour, and a graceful and versatile dog who is a high- endurance athlete. Created many centuries ago to seek, point, and retrieve, the Vizsla excels in various performance sports.",
+      "Origin": "The Smooth Vizsla, or Hungarian Pointer, originated in the Carpathian Basin many centuries ago, with their ancestors traced back to as early as the 11th -14th century. Over many generations, Hungarians developed a swift and multi-functional hunter capable of seeking, pointing, and retrieving upland and waterfowl game, coordinating their efforts with owners. In 1825, the Vizsla became the National Pointer of Hungary. Two World Wars, occupations, and revolutions dealt harshly with the breed and only actions by committed breeders kept this unique breed from extinction.",
+      "Temperament": "Highly intelligent, obedient and easy to train, the Vizsla is a sensitive dog that is loyal and wants to spend their time near their owners and does not like to be left alone. The Vizsla is gentle-mannered and affectionate.",
+      "Activity Level": "The Vizsla is an eager, happy hunter in the field and a strong swimmer that also retrieves well from both land and water. This lively, active sporting dog requires daily exercise.",
+      "Coat": "The coat is short, smooth, dense and close-lying with a glossy sheen to it.",
+      "Colour": "Golden rust",
+      "Grooming": "Once over with a hound mitt will take care of the grooming for the most part.",
+      "Training, Socialization & Breed Specific Traits": "Vizslas need to live indoors, stay active and/or have a job, and be part of their humans’ everyday lives. They are well suited for most performance events.",
+      "Health": "Vizslas are a healthy and robust breed. Possible health issues are hip, elbow dysplasia, epilepsy, progressive retinal atrophy, cancers, autoimmune thyroiditis, and allergies. Reputable breeders carefully monitor and work to eliminate those dogs with heritable illnesses from their breeding program."
+    },
+    "akc_text": {
+      "Summary": "The Vizsla is a versatile, red-coated gundog built for long days in the field. For centuries, these rugged but elegant athletes have been the pride of Hungarian sportsmen and their popularity in America increases with each passing year.",
+      "General Appearance": "That of a medium-sized, short-coated, hunting dog of distinguished appearance and bearing. Robust but rather lightly built, the coat is an attractive shaded golden rust. Originating in Hungary, the Vizsla was bred to work in field, forest and water. Agile and energetic, this is a versatile dog of power, drive and endurancein the field yet a tractable and affectionate companion in the home. It is strongly emphasized that field conditioned coats, as well as brawny or sinewy muscular condition and honorable scars indicating a working and hunting dog are never to be penalized in this dog. The requisite instincts and abilities to maintain a \"dual dog\" are always to be fostered and appreciated, never deprecated.",
+      "Coat": "Short, smooth, dense and close-lying, without woolly undercoat. A distinctly long coat is a disqualification."
+    }
+  },
+  "_provisional": true
+}

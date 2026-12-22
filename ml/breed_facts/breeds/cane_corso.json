@@ -1,0 +1,175 @@
+{
+  "id": "cane_corso",
+  "status": "verified",
+  "reviewed_by": "JihongPark-dev (provisional: owner sign-off, not checked line by line)",
+  "reviewed_on": "2026-12-20",
+  "sources": {
+    "fci": {
+      "title": "FCI breed standard No. 343: Cane Corso Italiano",
+      "url": "https://www.fci.be/Nomenclature/Standards/343g02-en.pdf"
+    },
+    "ckc": {
+      "title": "Canadian Kennel Club: Cane Corso breed information",
+      "url": "https://www.ckc.ca/en/breed/cane-corso/"
+    },
+    "akc": {
+      "title": "American Kennel Club: Cane Corso breed information",
+      "url": "https://www.akc.org/dog-breeds/cane-corso/"
+    }
+  },
+  "facts": {
+    "weight_kg": {
+      "value": [40.0, 50.0],
+      "src": [
+        "fci"
+      ],
+      "auto": true
+    },
+    "height_cm": {
+      "value": [60, 68],
+      "src": [
+        "fci"
+      ]
+    },
+    "origin": {
+      "value": "Italy",
+      "src": [
+        "fci"
+      ],
+      "auto": true
+    },
+    "bred_for": {
+      "value": "Guardian of property, family and livestock; formerly also herded cattle and hunted big game",
+      "src": [
+        "fci"
+      ]
+    },
+    "temperament": {
+      "value": "Protective guardian; very agile and responsive",
+      "src": [
+        "fci"
+      ]
+    },
+    "coat": {
+      "value": "Short, shiny, very dense coat with a light undercoat; black, grey, fawn or brindle",
+      "src": [
+        "fci"
+      ]
+    },
+    "lifespan_years": {
+      "value": [9, 12],
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "barking": {
+      "value": "moderate",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "grooming": {
+      "value": "low",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "energy": {
+      "value": "high",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "shedding": {
+      "value": "low",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "trainability": {
+      "value": "high",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    }
+  },
+  "health": [],
+  "fun_facts": [
+    {
+      "text": "Its name is linked to the Latin 'cohors', meaning protector or guardian of the farmyard.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "It descends from the old Roman Molossian dog, and until recently survived mainly in Apulia in southern Italy.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "In the past it was used to herd cattle and to hunt big game.",
+      "src": [
+        "fci",
+        "ckc"
+      ]
+    },
+    {
+      "text": "Its ancestry is traced back to around AD 600 in Italy.",
+      "src": [
+        "ckc"
+      ]
+    },
+    {
+      "text": "The Italian Kennel Club only officially recognised the breed in 1994.",
+      "src": [
+        "ckc"
+      ]
+    },
+    {
+      "text": "Despite its powerful look, it is classed as a medium-sized mastiff.",
+      "src": [
+        "ckc"
+      ]
+    },
+    {
+      "text": "It has a fairly laid-back outlook, yet needs daily outdoor exercise to keep its muscular build.",
+      "src": [
+        "ckc"
+      ]
+    }
+  ],
+  "_review_links": [
+    "https://en.wikipedia.org/wiki/Cane_Corso"
+  ],
+  "_review_notes": "FCI standard only (no cached RKC page). Lifespan, energy and grooming need a trusted source.",
+  "_extracted": {
+    "fci": {
+      "brief historical summary": "Its direct ancestor is the old Roman Molossian. Formerly scattered all over Italy, in the recent past, the breed was only prevalent in the province of Apulia and in the adjacent regions of Southern Italy. His name derives from the Latin “cohors”, which means “protector, guardian of the farmyard”.",
+      "temperament": "Guardian of property, family and livestock; extremely agile and responsive. In the past, it has been used for herding cattle and hunting big game.",
+      "general appearance": "Medium to large sized. Robust and sturdy dog, nevertheless with some elegance. Lean and powerful muscles.",
+      "size and weight": "Height at the withers: Males: 64 cm – 68 cm. Females: 60 cm – 64 cm. With a tolerance of 2 cm, more or less taller. Weight: Males: 45 – 50 kg. Females: 40 – 45 kg. Weight according to the size of dog."
+    },
+    "ckc_text": {
+      "Summary": "The Cane Corso is a medium-sized mastiff whose ancestry dates back to AD 600.",
+      "Origin": "A modern descendant of the ancient Molossus dog, the Cane Corso is a medium-sized mastiff breed. Its ancestry dates back to AD 600 in its native Italy where it was originally used for hunting large game. The breed has also been employed as a cattle drover. The Cane Corso was first officially recognized by the Italian Kennel Club in 1994.",
+      "Temperament": "The Cane Corso is a highly trainable dog with a quiet working demeanour. It is a natural guard dog and is regarded as very intelligent.",
+      "Activity Level": "The Cane goes about its business with a certain air of purpose. It has a somewhat relaxed outlook on life. However, it needs daily outdoor exercise to maintain its well-muscled body and free-flowing gait.",
+      "Coat": "The coat is short, dense and harsh to the touch.",
+      "Colour": "Black, Blue fawn, Brindle, Fawn, black mask, Grey, Slate, Stag red",
+      "Grooming": "A hound mitt, bristle brush or rubber curry comb will remove dead hair and keep the coat neat and healthy."
+    },
+    "akc_text": {
+      "Summary": "Smart, trainable, and of noble bearing, the assertive and confident Cane Corso is a peerless protector. The Corso’s lineage goes back to ancient Roman times, and the breed’s name roughly translates from the Latin as “bodyguard dog.”",
+      "General Appearance": "Ancient Italian breed medium-large size Molossus Dog. Sturdy, with a strong skeleton. Muscular and athletic, it moves with considerable ease and elegance. It has always been a property watchdog and hunter of difficult game such as the wild boar.",
+      "Coat": "The coat is short, stiff, shiny, adherent and dense with a light undercoat that becomes thicker in cold weather."
+    }
+  },
+  "_provisional": true
+}

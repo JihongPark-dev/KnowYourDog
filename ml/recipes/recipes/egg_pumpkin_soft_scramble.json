@@ -1,0 +1,65 @@
+{
+  "id": "egg_pumpkin_soft_scramble",
+  "status": "draft",
+  "title": "Soft egg & pumpkin scramble",
+  "summary": "Eggs gently scrambled with plain pumpkin until fully set, soft and golden.",
+  "kind": "topper",
+  "ingredients": [
+    {
+      "ingredient": "egg",
+      "grams": 100,
+      "note": "2 eggs"
+    },
+    {
+      "ingredient": "pumpkin_puree",
+      "grams": 60,
+      "note": "plain, not pie filling"
+    }
+  ],
+  "steps": [
+    "Whisk the eggs with the pumpkin.",
+    "Cook in a dry nonstick pan over low heat, stirring, until no runny egg is left.",
+    "Cool and break into small soft pieces before spooning over food."
+  ],
+  "active_minutes": 8,
+  "passive_minutes": 0,
+  "yield": {
+    "count": 10,
+    "unit": "tablespoon"
+  },
+  "life_stages": [
+    "puppy",
+    "adult",
+    "senior"
+  ],
+  "tags": [
+    "stovetop",
+    "soft"
+  ],
+  "storage": "Refrigerate in a sealed container and use within 3 days.",
+  "sources": {
+    "akc_eggs": {
+      "title": "AKC: Can Dogs Eat Eggs? Benefits, Risks, and How to Feed Them",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-eggs/"
+    },
+    "akc_pumpkin": {
+      "title": "AKC: Can Pumpkin Help Dogs With Diarrhea? Benefits, Dosage, & Tips",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-pumpkin-help-with-dog-diarrhea/"
+    }
+  },
+  "safety_notes": [
+    {
+      "text": "Cook eggs all the way through and add no seasoning.",
+      "src": [
+        "akc_eggs"
+      ]
+    },
+    {
+      "text": "Use plain pumpkin only, never pumpkin pie filling.",
+      "src": [
+        "akc_pumpkin"
+      ]
+    }
+  ],
+  "image_prompt": "Soft golden-orange scrambled egg curds in a small nonstick pan."
+}

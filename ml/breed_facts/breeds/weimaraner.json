@@ -1,0 +1,232 @@
+{
+  "id": "weimaraner",
+  "status": "verified",
+  "reviewed_by": "JihongPark-dev (provisional: owner sign-off, not checked line by line)",
+  "reviewed_on": "2026-12-20",
+  "sources": {
+    "fci": {
+      "title": "FCI breed standard No. 99: Weimaraner",
+      "url": "https://www.fci.be/Nomenclature/Standards/099g07-en.pdf"
+    },
+    "rkc": {
+      "title": "The Royal Kennel Club: Weimaraner breed information",
+      "url": "https://www.royalkennelclub.com/search/breeds-a-to-z/breeds/gundog/weimaraner/"
+    },
+    "ckc": {
+      "title": "Canadian Kennel Club: Weimaraner breed information",
+      "url": "https://www.ckc.ca/en/breed/weimaraner/"
+    },
+    "akc": {
+      "title": "American Kennel Club: Weimaraner breed information",
+      "url": "https://www.akc.org/dog-breeds/weimaraner/"
+    }
+  },
+  "facts": {
+    "weight_kg": {
+      "value": [25.0, 40.0],
+      "src": [
+        "fci"
+      ],
+      "auto": true
+    },
+    "height_cm": {
+      "value": [57.0, 70.0],
+      "src": [
+        "fci"
+      ],
+      "auto": true
+    },
+    "origin": {
+      "value": "Germany",
+      "src": [
+        "fci"
+      ],
+      "auto": true
+    },
+    "bred_for": {
+      "value": "Versatile hunting dog: pointing, tracking and retrieving in field, wood and water",
+      "src": [
+        "fci"
+      ]
+    },
+    "energy": {
+      "value": "high",
+      "src": [
+        "rkc"
+      ],
+      "auto": true
+    },
+    "grooming": {
+      "value": "low",
+      "src": [
+        "rkc"
+      ],
+      "auto": true
+    },
+    "temperament": {
+      "value": "Steady, passionate hunter; easily trained, watchful but not aggressive",
+      "src": [
+        "fci"
+      ]
+    },
+    "coat": {
+      "value": "Short, dense, smooth coat or a soft long-haired variety; silver, roe or mouse grey",
+      "src": [
+        "fci"
+      ]
+    },
+    "lifespan_years": {
+      "value": [10, 13],
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "barking": {
+      "value": "moderate",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "shedding": {
+      "value": "moderate",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "trainability": {
+      "value": "high",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    }
+  },
+  "health": [
+    {
+      "condition": "Recommended health screening",
+      "note": "Breeding dogs of this breed are recommended to have: Elbow testing (for elbow dysplasia) using the BVA/KC Elbow Dysplasia Scheme; Eye testing using the BVA/KC/ISDS Eye Scheme; Hip testing (for hip dysplasia) using the BVA/KC Hip Dysplasia Scheme. Ask the breeder for results.",
+      "src": [
+        "rkc"
+      ],
+      "auto": true
+    }
+  ],
+  "fun_facts": [
+    {
+      "text": "Its silver-grey coat earned it the nickname 'Grey Ghost'.",
+      "src": [
+        "rkc",
+        "ckc"
+      ]
+    },
+    {
+      "text": "Weimar's nobility kept the breed exclusive: dogs sold to non-members of the breed club were secretly sterilised first.",
+      "src": [
+        "rkc"
+      ]
+    },
+    {
+      "text": "It is probably the oldest German pointing breed, bred pure since around 1900 without crosses to Pointers.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "It was perfected around 1810 as an all-round gun dog for nobles at the Weimar court of Grand Duke Karl August.",
+      "src": [
+        "ckc"
+      ]
+    },
+    {
+      "text": "Germany recognised the breed in 1896, and a club was formed the next year to protect it.",
+      "src": [
+        "ckc"
+      ]
+    },
+    {
+      "text": "An American who had joined the German breed club brought the first Weimaraners to North America.",
+      "src": [
+        "ckc"
+      ]
+    },
+    {
+      "text": "First used on big game, it now hunts almost only small game and birds.",
+      "src": [
+        "ckc"
+      ]
+    },
+    {
+      "text": "Used to living indoors with its family, it is unhappy when kept in an outdoor kennel.",
+      "src": [
+        "ckc"
+      ]
+    },
+    {
+      "text": "It has done very well in obedience and tracking work.",
+      "src": [
+        "ckc"
+      ]
+    },
+    {
+      "text": "It can be prone to separation anxiety, so crate training from puppyhood helps.",
+      "src": [
+        "ckc"
+      ]
+    }
+  ],
+  "_review_links": [
+    "https://en.wikipedia.org/wiki/Weimaraner"
+  ],
+  "_review_notes": "Drafted from the FCI standard and Royal Kennel Club page. Coat taken from the full FCI PDF (std_99; not in the cached excerpt). FCI weights are 'about' 25-40 kg. Lifespan omitted: RKC only states 'over 10 years' (not a range); add from a vet source (e.g. VetCompass) if available. 2026-12-21 CKC: Fun facts added from the CKC page.",
+  "_extracted": {
+    "fci": {
+      "brief historical summary": "There are numerous theories regarding the origin of the Weimaraner Pointing Dog. Only so much is certain: That the Weimaraner, which at that time still contained a great deal of liam hound blood (« Leithund ») was already kept at the Weimar court in the first third of the 19th century. In the middle of the 19th century, before pure breeding was started, breeding was mainly in the hands of professional hunters and gamekeepers in central Germany, mostly in the regions round Weimar and in Thuringia. As the days of the lima hounds passed, the dogs were crossed with the « Hühnerhund » and breeding was continued with this cross. From about 1890 on, the breed was produced according to a plan and regarded as suitable for registration in a stud book. Apart from the shorthaired Weimaraner, a longhaired variety occurred, if only singly, since the turn of the 20th century. Since being admitted to the studbook, the Weimaraner has been pure bred, remaining mostly free from crosses with any other breeds, in particular, Pointers. Therefore the Weimaraner is likely to be the oldest German « pointing » breed, which has been pure bred since 1900.",
+      "temperament": "Versatile, easily trained steady and passionate hunting dog. Persevering in systematic search, yet not too lively. Remarkable ability to pick up scent. Ready to seize game and other prey; he is a good watchdog, without aggressiveness however. Reliable pointing dog and worker in water. Remarkable inclination to work after the shot.",
+      "general appearance": "Medium to large size hunting dog. Functional working type, pleasing in shape, sinewy and very muscular. Difference in type between dogs and bitches easily distinguished.",
+      "size and weight": "Height at the the withers: Males: 59 – 70 cm. Females: 57 – 65 cm. Weight: Males: about 30 – 40 kg. Females: about 25 – 35 kg."
+    },
+    "rkc": {
+      "Size": "Large",
+      "Exercise": "More than 2 hours per day",
+      "Grooming": "Once a week",
+      "Coat length": "Short & long",
+      "Sheds": "Yes",
+      "Lifespan": "Over 10 years",
+      "Town or country": "Either"
+    },
+    "rkc_text": [
+      "The silver-grey coat of the Weimaraner has earned the epithet of the “Grey Ghost”. The breed was created at the German Court of Grand Duke Karl August of Weimar where it was developed as a pointing dog for the nobility in the early 19th century but there is a dog of Weimaraner type in a Van Dyke portrait three centuries before this date.",
+      "The nobility of Weimar wished to retain the dog as exclusive to the elite classes and a club was set up with strict enforcement of breeding and ownership. If a dog was sold to a non-member, the dog was secretly sterilised before passing it on. It was not until the advent of the Second World War, that the breed became better known outside of Germany with some exports to the USA and the UK. From that time the breed's popularity soared with much admiration of its skills in the hunting field. The breed was first seem in the UK in the 1950’s and he is now very popular in the show ring.",
+      "Dogs that were originally trained to find live game and/or to retrieve game that had been shot and wounded. This group is divided into four categories - Retrievers, Spaniels, Hunt/Point/Retrieve, Pointers and Setters - although many of the breeds are capable of doing the same work as the other sub-groups. They make good companions, their temperament making them ideal all-round family dogs.",
+      "Non-breed-standard colour means that the colour is not accepted within the breed standard and whilst some dogs within the breed may be this colour, it is advised to only select a dog that fits within the breed standards for all points.",
+      "Colour is only one consideration when picking a breed or individual dog. Health and temperament should always be a priority over colour.",
+      "You can also view the inbreeding coefficient calculation for a puppy's parents, or for a dog you're thinking of breeding from.",
+      "You can read more about the breeding for health framework here, and watch this space as we update and progress this framework to apply to your breed",
+      "Currently no points of concern specific to this breed have been identified for special attention by judges, other than those covered routinely by The Kennel Club breed standard.",
+      "There are two coat types known for this breed - smooth and long-haired. The option to select long-haired is provided when registering a litter online. For any paper applications, a note should be made next to the relevant puppy or in the form of an accompanying letter. If registered as such, the wording long-haired will appear after the breed name on the registration certificate and noted in the Breed Records Supplement, otherwise the dog is considered to be of the smooth-coated variety.",
+      "Looking for a Weimaraner? Explore our list of puppies and rescue dogs for sale near you.",
+      "Use our Find a Club service to locate a breed club who can offer support and advice for the breed you're interested in.",
+      "The Royal Kennel Club's Find a Puppy service connects you with breeders who have puppies available. Search our register, and let's help you find your new best friend.",
+      "At Royal Kennel Club Pet Insurance, we want you to focus on getting the best possible treatment for your dog without worrying about the cost."
+    ],
+    "ckc_text": {
+      "Summary": "Sometimes called the ‘grey ghost,’ this steel-grey sporting breed was developed in 1810 in Germany at the court of the Grand Duke Karl August of Weimar as an all-purpose gun dog for the nobility.",
+      "Origin": "Sometimes called “the grey ghost of Weimar,” this steel-grey sporting breed was developed in Germany at the court of the Grand Duke Karl August of Weimar as an all-purpose gun dog for the nobility. The breed was thought to have been perfected about 1810 and was carefully guarded by its developers, becoming a recognized breed in Germany in 1896. The following year, a club was formed to preserve and protect the breed from exploitation. Breeding was strictly controlled and only club members were allowed to own Weimaraners. The first specimens were brought to this continent by an American who was a member of the club and instrumental in forming a similar organization on this side of the Atlantic. Originally used to hunt big game, the Weimaraner is now used almost exclusively on small furred and feathered game.",
+      "Temperament": "Friendly, fearless and obedient, this alert dog makes a loyal and protective family pet. He is easily trained and has a fine record as an obedience and tracking dog.",
+      "Activity Level": "The Weimaraner demonstrates the ability to work hard in the field. He possesses stamina and driving power. He’s not happy when kennelled outdoors as he is accustomed to being indoors as a member of the family. The Weimaraner appreciates lots of exercise.",
+      "Coat": "The coat is short, smooth and sleek. The long hair variety has a soft lightly feathered coat.",
+      "Colour": "Blue grey, Dark grey, Fawn, Grey, Mouse grey, Silver fawn, Silver grey",
+      "Grooming": "The smooth coat requires minimum grooming attention. The long coat requires some grooming",
+      "Training, Socialization & Breed Specific Traits": "They can suffer from separation anxiety and do better when socialized at a young age. Crate training should be started as puppies since a crate can act as in-house dens when necessary."
+    },
+    "akc_text": {
+      "Summary": "The Weimaraner, Germany’s sleek and swift “Gray Ghost,” is beloved by hunters and pet owners alike for their friendliness, obedience, and beauty. They enjoy exercise, and plenty of it, along with lots of quality time with their humans.",
+      "General Appearance": "A medium-sized gray dog, with fine aristocratic features. He should present a picture of grace, speed, stamina, alertness and balance. Above all, the dog's conformation must indicate the ability to work with great speed and endurance in the field.",
+      "Coat": "Short, smooth and sleek, solid color, in shades of mouse-gray to silver-gray, usually blending to lighter shades on the head and ears. A small white marking on the chest is permitted, but should be penalized on any other portion of the body. White spots resulting from injury should not be penalized. A distinctly long coat is a disqualification. A distinctly blue or black coat is a disqualification."
+    }
+  },
+  "_provisional": true
+}

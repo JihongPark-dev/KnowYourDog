@@ -1,0 +1,18 @@
+{
+  "_doc": "D-011: the ONLY sites a breed fact may cite. Subdomains are included (www.akc.org, pubmed.ncbi.nlm.nih.gov). Adding a site is a reviewed change: say why in the commit. Wikidata/Wikipedia, blogs, breeder sites and forums are deliberately not here. Read by ml/kyd_ml/breed_facts.py and tests/breedFacts.test.ts.",
+  "domains": {
+    "fci.be": "Fédération Cynologique Internationale (official breed standards)",
+    "akc.org": "American Kennel Club (breed standards)",
+    "thekennelclub.org.uk": "The Kennel Club, UK (breed standards, breed health)",
+    "royalkennelclub.com": "The Royal Kennel Club, UK (new name and domain of The Kennel Club; thekennelclub.org.uk redirects here)",
+    "ukcdogs.com": "United Kennel Club (breed standards)",
+    "ckc.ca": "Canadian Kennel Club (breed standards)",
+    "rvc.ac.uk": "Royal Veterinary College (VetCompass studies)",
+    "ofa.org": "Orthopedic Foundation for Animals (breed health statistics)",
+    "merckvetmanual.com": "Merck Veterinary Manual",
+    "ucdavis.edu": "UC Davis School of Veterinary Medicine / Veterinary Genetics Laboratory",
+    "cornell.edu": "Cornell University College of Veterinary Medicine",
+    "ncbi.nlm.nih.gov": "PubMed / PMC (peer-reviewed literature)",
+    "doi.org": "DOI link to a peer-reviewed paper"
+  }
+}

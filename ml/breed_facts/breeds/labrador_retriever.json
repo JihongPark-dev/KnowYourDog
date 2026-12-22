@@ -1,0 +1,232 @@
+{
+  "id": "labrador_retriever",
+  "status": "verified",
+  "reviewed_by": "JihongPark-dev (provisional: owner sign-off, not checked line by line)",
+  "reviewed_on": "2026-12-20",
+  "sources": {
+    "fci": {
+      "title": "FCI breed standard No. 122: Labrador Retriever",
+      "url": "https://www.fci.be/Nomenclature/Standards/122g08-en.pdf"
+    },
+    "rkc": {
+      "title": "The Royal Kennel Club: Labrador Retriever breed information",
+      "url": "https://www.royalkennelclub.com/search/breeds-a-to-z/breeds/gundog/retriever-labrador/"
+    },
+    "ckc": {
+      "title": "Canadian Kennel Club: Labrador Retriever breed information",
+      "url": "https://www.ckc.ca/en/breed/labrador-retriever/"
+    },
+    "akc": {
+      "title": "American Kennel Club: Labrador Retriever breed information",
+      "url": "https://www.akc.org/dog-breeds/labrador-retriever/"
+    }
+  },
+  "facts": {
+    "height_cm": {
+      "value": [54.0, 57.0],
+      "src": [
+        "fci"
+      ],
+      "auto": true
+    },
+    "origin": {
+      "value": "Great Britain",
+      "src": [
+        "fci"
+      ],
+      "auto": true
+    },
+    "bred_for": {
+      "value": "Gundog that retrieves; first made its name in field trials",
+      "src": [
+        "fci"
+      ]
+    },
+    "temperament": {
+      "value": "Good-tempered, kindly, intelligent and eager to please",
+      "src": [
+        "fci"
+      ]
+    },
+    "coat": {
+      "value": "Short, dense, hard-feeling coat with no wave, over a weather-resistant undercoat; black, yellow or liver/chocolate",
+      "src": [
+        "fci"
+      ]
+    },
+    "energy": {
+      "value": "high",
+      "src": [
+        "rkc"
+      ],
+      "auto": true
+    },
+    "grooming": {
+      "value": "low",
+      "src": [
+        "rkc"
+      ],
+      "auto": true
+    },
+    "lifespan_years": {
+      "value": [11, 13],
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "barking": {
+      "value": "moderate",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "shedding": {
+      "value": "high",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "trainability": {
+      "value": "high",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    }
+  },
+  "health": [
+    {
+      "condition": "Recommended health screening",
+      "note": "Breeding dogs of this breed are recommended to have: DNA test for Centronuclear myopathy (CNM); DNA test for Exercise induced collapse (EIC); DNA test for Macular corneal dystrophy (MCD); DNA test for Progressive retinal atrophy (prcd-PRA); DNA test for Skeletal dysplasia (SD2); DNA test for Stargadt disease (STGD); DNA test for hereditary nasal parakeratosis (HNPK); Dilute coat colour DNA test; Elbow testing (for elbow dysplasia) using the BVA/RKC Elbow Dysplasia Scheme; Eye testing using the BVA/RKC/ISDS Eye Scheme; Hip testing (for hip dysplasia) using the BVA/RKC Hip Dysplasia Scheme. Ask the breeder for results.",
+      "src": [
+        "rkc"
+      ],
+      "auto": true
+    }
+  ],
+  "fun_facts": [
+    {
+      "text": "Despite the name, the breed is popularly thought to come from the coast of Newfoundland, where fishermen used similar dogs to retrieve fish.",
+      "src": [
+        "fci",
+        "ckc"
+      ]
+    },
+    {
+      "text": "A Labrador's thick tail is often likened to an otter's, one of the traits that make it an excellent water dog.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "Yellow Labradors range in colour from light cream all the way to fox red.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "No pedigree breed is more popular, thanks to its versatility: it works as a guide dog, service dog and gundog as well as a family pet.",
+      "src": [
+        "rkc"
+      ]
+    },
+    {
+      "text": "Its Newfoundland ancestors, including a smaller type called the St John's dog, also hauled nets and lines and pulled carts full of fish.",
+      "src": [
+        "rkc"
+      ]
+    },
+    {
+      "text": "The breed got its name from one of its early patrons, the Earl of Malmesbury.",
+      "src": [
+        "rkc"
+      ]
+    },
+    {
+      "text": "It's a fairly young breed: its first breed club was founded in 1916, and the Yellow Labrador Club followed in 1925.",
+      "src": [
+        "fci",
+        "rkc"
+      ]
+    },
+    {
+      "text": "Two yellow parents can only have yellow puppies, so The Royal Kennel Club registers only yellow pups from such a mating.",
+      "src": [
+        "rkc"
+      ]
+    },
+    {
+      "text": "Before it was called the Labrador, the breed was known as the St. John's Dog, the Lesser Newfoundland or the black Water Dog.",
+      "src": [
+        "ckc"
+      ]
+    },
+    {
+      "text": "The Kennel Club in England recognised the Labrador in 1903, and the Canadian Kennel Club followed in 1908.",
+      "src": [
+        "ckc"
+      ]
+    }
+  ],
+  "_review_links": [
+    "https://en.wikipedia.org/wiki/Labrador_Retriever"
+  ],
+  "_review_notes": "Drafted from the FCI standard and/or Royal Kennel Club page. No RKC data cached for this breed (energy/grooming/shedding/lifespan missing). FCI gives no weight; Wikidata lifespan removed (single value, untrusted). No health screening source yet.",
+  "_extracted": {
+    "fci": {
+      "brief historical summary": "It is popularly thought that the Labrador Retriever originated on the coast of Newfoundland where fishermen were seen to use a dog of similar appearance to retrieve fish. An excellent water dog, his weather-resistant coat and unique tail, likened to that of an otter because of its shape, emphasise this trait. Comparatively speaking, the Labrador is not a very old breed, its breed club having been formed in 1916 and the Yellow Labrador Club having been founded in 1925. It was in field trialling that the Labrador found early fame, having been originally introduced to these shores in the late 1800s by Col Peter Hawker and the Earl of Malmesbury. It was a dog called Malmesbury Tramp which was described by Lorna, Countess Howe as one of the ‘tap roots’ of the modern Labrador.",
+      "temperament": "Good-tempered, very agile. Excellent nose, soft mouth; keen lover of water. Adaptable, devoted companion. Intelligent, keen and biddable, with a strong will to please. Kindly nature, with no trace of aggression or undue shyness.",
+      "general appearance": "Strongly built, short-coupled, very active; (which precludes excessive body weight or substance) broad in skull; broad and deep through chest and ribs; broad and strong over loins and hindquarters.",
+      "size and weight": "Ideal height at the withers: Males: 56 – 57 cm. Females: 54 – 56 cm."
+    },
+    "rkc": {
+      "Size": "Large",
+      "Exercise": "More than 2 hours per day",
+      "Grooming": "Once a week",
+      "Coat length": "Short",
+      "Sheds": "Yes",
+      "Lifespan": "Over 10 years",
+      "Town or country": "Either"
+    },
+    "rkc_text": [
+      "The Labrador is the most popular of all pedigree breeds and his popularity comes from his versatility as family companion, service dog, guide dog as well as a working gundog.",
+      "The breed originates from Newfoundland, which from the 16th century was renowned for the fishing industry with well-established trading routes between England and Canada. Dogs were used there to help fishermen retrieve nets and lost lines and pull carts loaded with fish. The Newfoundland dogs were smaller than they are today and a smaller variety was known as the St John’s dog. It is thought that these breeds crossed with hunting dogs taken to Newfoundland by English traders and fishermen formed the basis for the modern Labrador.",
+      "Some of the dogs resulting from this breeding were taken back to England where their retrieving skills were recognised by the sporting gentry. One of the early patrons of the breed, the Earl of Malmesbury gave the breed its name. The first breed club was founded in 1916.",
+      "Dogs that were originally trained to find live game and/or to retrieve game that had been shot and wounded. This group is divided into four categories - Retrievers, Spaniels, Hunt/Point/Retrieve, Pointers and Setters - although many of the breeds are capable of doing the same work as the other sub-groups. They make good companions, their temperament making them ideal all-round family dogs.",
+      "Category 3: Breeds with >10% to 30% registered NBS colours or between 500 and 1000 NBS registrations per annum",
+      "Non-breed-standard colour means that the colour is not accepted within the breed standard and whilst some dogs within the breed may be this colour, it is advised to only select a dog that fits within the breed standards for all points.",
+      "Colour is only one consideration when picking a breed or individual dog. Health and temperament should always be a priority over colour.",
+      "We record the results for a dilute coat colour DNA test (d1) for Labrador Retrievers on our database. This particular gene variant affects the colouring of a dog’s hair, eyes and skin, including their nose, making them paler than expected (dilute). Learn more out about this DNA test and find a list of dogs that have tested clear for this dilute variant.",
+      "This breed can be affected by conformational concerns, more information can be found here",
+      "You can also view the inbreeding coefficient calculation for a puppy's parents, or for a dog you're thinking of breeding from.",
+      "You can read more about the breeding for health framework here, and watch this space as we update and progress this framework to apply to your breed",
+      "There are a number of The Royal Kennel Club rules and regulations that may prevent a litter from being registered, find out about our general and breed specific breeding restrictions below.",
+      "Where the two parent dogs are both yellow it is only genetically possible to produce yellow puppies. Therefore, The Kennel Club will only accept the registration of yellow puppies from this mating.",
+      "Where the two parent dogs are both chocolate (liver) it is only genetically possible to produce chocolate (liver) or yellow puppies. Therefore, The Royal Kennel Club will only accept the registration of chocolate (liver) or yellow puppies from this mating.",
+      "Looking for a Retriever (Labrador)? Explore our list of puppies and rescue dogs for sale near you.",
+      "Use our Find a Club service to locate a breed club who can offer support and advice for the breed you're interested in.",
+      "The Royal Kennel Club's Find a Puppy service connects you with breeders who have puppies available. Search our register, and let's help you find your new best friend.",
+      "At Royal Kennel Club Pet Insurance, we want you to focus on getting the best possible treatment for your dog without worrying about the cost."
+    ],
+    "ckc_text": {
+      "Summary": "The sweet-faced, lovable Labrador Retriever is friendly, outgoing and has more than enough affection to go around for a family looking for a medium to large dog.",
+      "Origin": "The Labrador descended from dogs taken to Newfoundland by explorers, fishermen and settlers and evolved there by natural selection. The breed was known by several names, among them the black Water Dog, the Lesser Newfoundland and the St. John’s Dog. Excellent retrievers of fish and game, they often sailed with the fishermen and in the early 1800s, English sportsmen acquired a few of the hardy dogs off the fishing boats. The British further developed the breed by crossing it with other sporting dogs, notably the Flat-coated Retriever, the Curly-coated Retriever and the Tweed Water Spaniel. It wasn’t long before the Lab took over as Britain’s most popular gun dog. The breed was first recognized by The Kennel Club (England) in 1903 and by the CKC in 1908. In addition to its prowess as a gun dog, the Lab has distinguished itself as a police dog, a guide dog for the blind, in search & rescue and as a family companion.",
+      "Temperament": "His gentle ways, intelligence and adaptability have done much to account for the Lab’s popularity as a pet. His disposition is kindly, outgoing and friendly coupled with an eager-to-please nature and general non-aggressiveness.",
+      "Activity Level": "Excelling in field and other performance events , the Labrador enjoys outdoor exercise and is especially fond of swimming. He’ll happily retrieve until your arm gives out. He’s a great family pet, good with children, adaptable to most settings.",
+      "Coat": "Outer coat short, straight, although a slight wave down the back is also correct; dense without feathering, giving fairly hard feel to the touch; soft, dense weather-resistant undercoat.",
+      "Colour": "Black, Chocolate, Yellow",
+      "Grooming": "Regular brushing will help to keep the shedding under control. Regular weekly trimming of nails & cleaning of ears are also required.",
+      "Training, Socialization & Breed Specific Traits": "Labs are very food oriented, so don’t let your dog get overweight. Let them swim & teach them to fetch as great ways to exercise them. Friendly to all & good trainability. Love family activities or organized dog sports. Early obedience training is essential. Bored, under active Labs can become destructive chewers.",
+      "Health": "In addition to Hip & Elbow clearances at 2 years of age from OFA and an annual DACVO/OFA eye exam, responsible & ethical breeders are also doing many genetic tests on their breeding stock to reduce the risk of producing problems, which may include: – Progressive Retinal Atrophy-Progressive Rod-Cone Degeneration (PRA-prcd) – Exercise Induced Collapse (EIC) – Centronuclear Myopathy (CNM) – Degenerative Myelopathy (DM) – Hereditary Nasal Parakeratosis (HNPK) – Dilute/D Locus – Copper Toxicosis – Heart (Echo, Auscultation)"
+    },
+    "akc_text": {
+      "Summary": "The sweet-faced, lovable Labrador Retriever is America’s most popular dog breed. Labs are friendly, outgoing, and high-spirited companions who have more than enough affection to go around for a family looking for a medium-to-large dog.",
+      "General Appearance": "The Labrador Retriever is a strongly built, medium-sized, short-coupled, dog possessing a sound, athletic, well-balanced conformation that enables it to function as a retrieving gun dog; the substance and soundness to hunt waterfowl or upland game for long hours under difficult conditions; the character and quality to win in the show ring; and the temperament to be a family companion. Physical features and mental characteristics should denote a dog bred to perform as an efficient Retriever of game with a stable temperament suitable for a variety of pursuits beyond the hunting environment. The most distinguishing characteristics of the Labrador Retriever are its short, dense, weather resistant coat; an \"otter\" tail; a clean-cut head with broad back skull and moderate stop; powerful jaws; and its \"kind,\" friendly eyes, expressing character, intelligence and good temperament.",
+      "Coat": "The coat is a distinctive feature of the Labrador Retriever. It should be short, straight and very dense, giving a fairly hard feeling to the hand. The Labrador should have a soft, weather-resistant undercoat that provides protection from water, cold and all types of ground cover. A slight wave down the back is permissible."
+    }
+  },
+  "_provisional": true
+}

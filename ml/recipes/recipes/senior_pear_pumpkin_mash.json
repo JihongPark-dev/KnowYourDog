@@ -1,0 +1,69 @@
+{
+  "id": "senior_pear_pumpkin_mash",
+  "status": "draft",
+  "title": "Soft pear & pumpkin mash",
+  "summary": "Peeled pear simmered until tender and mashed into plain pumpkin for a soft fruity spoonful.",
+  "kind": "topper",
+  "ingredients": [
+    {
+      "ingredient": "pear",
+      "grams": 150,
+      "note": "peeled, cored, no seeds, diced"
+    },
+    {
+      "ingredient": "pumpkin_puree",
+      "grams": 100,
+      "note": "plain, not pie filling"
+    },
+    {
+      "ingredient": "water",
+      "grams": 60
+    }
+  ],
+  "steps": [
+    "Simmer the diced pear in the water for about 8 minutes, until very soft.",
+    "Mash the pear with its cooking water and stir in the pumpkin until smooth.",
+    "Cool before serving."
+  ],
+  "active_minutes": 10,
+  "passive_minutes": 10,
+  "yield": {
+    "count": 14,
+    "unit": "tablespoon"
+  },
+  "life_stages": [
+    "adult",
+    "senior"
+  ],
+  "tags": [
+    "stovetop",
+    "soft",
+    "low_calorie"
+  ],
+  "storage": "Refrigerate in a sealed container and use within 3 days, or freeze for up to a month.",
+  "sources": {
+    "akc_pears": {
+      "title": "AKC: Can Dogs Eat Pears?",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-pears/"
+    },
+    "akc_pumpkin": {
+      "title": "AKC: Can Pumpkin Help Dogs With Diarrhea? Benefits, Dosage, & Tips",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-pumpkin-help-with-dog-diarrhea/"
+    }
+  },
+  "safety_notes": [
+    {
+      "text": "Remove the pear core and seeds; use fresh pears, not canned.",
+      "src": [
+        "akc_pears"
+      ]
+    },
+    {
+      "text": "Use plain pumpkin only, never pumpkin pie filling.",
+      "src": [
+        "akc_pumpkin"
+      ]
+    }
+  ],
+  "image_prompt": "A pale orange mash of soft pear and pumpkin in a small ceramic dish, a halved pear beside it."
+}

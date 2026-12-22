@@ -1,0 +1,217 @@
+{
+  "id": "jack_russell_terrier",
+  "status": "verified",
+  "reviewed_by": "JihongPark-dev (provisional: owner sign-off, not checked line by line)",
+  "reviewed_on": "2026-12-20",
+  "sources": {
+    "fci": {
+      "title": "FCI breed standard No. 345: Jack Russell Terrier",
+      "url": "https://www.fci.be/Nomenclature/Standards/345g03-en.pdf"
+    },
+    "rkc": {
+      "title": "The Royal Kennel Club: Jack Russell Terrier breed information",
+      "url": "https://www.royalkennelclub.com/search/breeds-a-to-z/breeds/terrier/jack-russell-terrier/"
+    },
+    "ckc": {
+      "title": "Canadian Kennel Club: Jack Russell Terrier breed information",
+      "url": "https://www.ckc.ca/en/breed/russell-terrier/"
+    },
+    "akc": {
+      "title": "American Kennel Club: Jack Russell Terrier breed information",
+      "url": "https://www.akc.org/dog-breeds/russell-terrier/"
+    }
+  },
+  "facts": {
+    "weight_kg": {
+      "value": [5.0, 6.0],
+      "src": [
+        "fci"
+      ],
+      "auto": true
+    },
+    "height_cm": {
+      "value": [25.0, 30.0],
+      "src": [
+        "fci"
+      ],
+      "auto": true
+    },
+    "origin": {
+      "value": "England (developed as a show breed in Australia)",
+      "src": [
+        "fci",
+        "rkc"
+      ]
+    },
+    "bred_for": {
+      "value": "Working terrier that ran with foxhounds and went to ground after foxes; now also a companion",
+      "src": [
+        "fci"
+      ]
+    },
+    "energy": {
+      "value": "moderate",
+      "src": [
+        "rkc"
+      ],
+      "auto": true
+    },
+    "grooming": {
+      "value": "low",
+      "src": [
+        "rkc"
+      ],
+      "auto": true
+    },
+    "temperament": {
+      "value": "Lively, alert, bold and friendly, quietly confident",
+      "src": [
+        "fci"
+      ]
+    },
+    "coat": {
+      "value": "Weatherproof smooth, broken or rough coat; mostly white with black and/or tan markings",
+      "src": [
+        "fci"
+      ]
+    },
+    "lifespan_years": {
+      "value": [12, 14],
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "barking": {
+      "value": "high",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "shedding": {
+      "value": "moderate",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "trainability": {
+      "value": "moderate",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    }
+  },
+  "health": [
+    {
+      "condition": "Recommended health screening",
+      "note": "Breeding dogs of this breed are recommended to have: DNA test for Late onset ataxia (LOA); DNA test for Spinocerebellar ataxia (SCA); DNA test for primary lens luxation (PLL); Eye testing using the BVA/KC/ISDS Eye Scheme. Ask the breeder for results.",
+      "src": [
+        "rkc"
+      ],
+      "auto": true
+    }
+  ],
+  "fun_facts": [
+    {
+      "text": "The breed is named after the Reverend John Russell, who developed a line of Fox Terriers in 1800s England to run with his foxhounds.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "The Jack Russell and the Parson Russell grew from the same roots: the taller, squarer type became the Parson, the shorter, slightly longer one the Jack.",
+      "src": [
+        "fci",
+        "ckc"
+      ]
+    },
+    {
+      "text": "Although its roots are English, the Jack Russell was first developed as a show dog in Australia, where a breed club was founded in 1972.",
+      "src": [
+        "rkc"
+      ]
+    },
+    {
+      "text": "Bred to go to ground after foxes, it should have a lithe, flexible body that can move around underground.",
+      "src": [
+        "ckc"
+      ]
+    },
+    {
+      "text": "It's still used as a working terrier today, as well as being a lively companion.",
+      "src": [
+        "ckc"
+      ]
+    },
+    {
+      "text": "Owners call it the original 'wash-and-wear' dog: a good going-over with a harsh brush is usually all it needs.",
+      "src": [
+        "ckc"
+      ]
+    },
+    {
+      "text": "Den trials, agility and obedience are good outlets for its boundless energy.",
+      "src": [
+        "ckc"
+      ]
+    }
+  ],
+  "_review_links": [
+    "https://en.wikipedia.org/wiki/Jack_Russell_Terrier"
+  ],
+  "_review_notes": "Drafted from the FCI standard and/or Royal Kennel Club page. Sizes from FCI (weight = about 1 kg per 5 cm of height). Lifespan omitted: RKC only says 'over 10 years'. 2026-12-21 CKC: CKC page is for the 'Russell Terrier' (CKC name for this breed).",
+  "_extracted": {
+    "fci": {
+      "brief historical summary": "The Jack Russell Terrier originated in England in the 1800’s due to the efforts of the Reverend John Russell. He developed a strain of Fox Terriers to suit his needs for a dog to run with his foxhounds and go to ground to bolt the fox and other quarry from their dens. Two varieties evolved with basically similar Standards except for differences, mainly in height and proportions. The taller, more squarely built dog is now known as the Parson Russell Terrier and the shorter, slightly longer proportioned do, is known as the Jack Russell Terrier.",
+      "temperament": "A lively, alert and active Terrier with a keen, intelligent expression. Bold and fearless, friendly but quietly confident. St-FCI n°345- 05.12.2012",
+      "general appearance": "A strong, active, lithe working Terrier of great character with flexible body of medium length. His smart movement matches his keen expression. Tail docking is optional and the coat may be smooth, rough or broken.",
+      "size and weight": "Ideal Height at the withers: 25 cms to 30 cms. Weight: Being the equivalent of 1 kg to each 5 cms in height, i.e. a 25 cms high dog should weigh approximately 5 kgs and a 30 cms high dog should weigh 6 kgs. St-FCI n°345- 05.12.2012"
+    },
+    "rkc": {
+      "Size": "Small",
+      "Exercise": "Up to 1 hour per day",
+      "Grooming": "Once a week",
+      "Coat length": "Short",
+      "Sheds": "Yes",
+      "Lifespan": "Over 10 years",
+      "Town or country": "Country"
+    },
+    "rkc_text": [
+      "The Jack Russell Terrier was given official recognition by The Kennel Club in 2016. Although the country of development is seen as Australia, the breed has its roots in the working Terriers of the British Isles, many of which were early exports with ex-pats who emigrated to Australia and which proved their worth keeping down vermin in the new homesteads. Many small working Terriers, some of them genuine Jack Russell Terriers and others loosely carrying the title, were exported to Australia in the 1960s and 1970s and in 1972 the Jack Russell Terrier Club of Australia was founded.",
+      "It was in Australia that the breed was first seen as a dog for the show ring. Developed there, with some differences from the foundation stock, the ‘Australian’ Jack Russell has become popular world-wide at dog shows and was recognised by the Fédération Cynologique Internationale in 1991. It must be said that the type developed in Australia has some differences from the type maintained by the Jack Russell breeders in the UK, who have retained the original type: a dog similar to the Parson Russell in proportion, but in a smaller frame. However, the British standard has been drawn up as a compilation based on the British breed club standard with the Australian and FCI standards. Owners of Jack Russell terriers registered with non-Kennel Club breed clubs have been invited to register their dogs with The Kennel Club, in the hope that they will add to the gene pool and compete at The Kennel Club's shows.",
+      "Despite its development in Australia, the nomenclature pays respect to the origins of the breed as a working Terrier in England, and it is hoped that the Jack Russell of the show ring will remain essentially a working Terrier both in type and temperament. (see also Parson Russell Terrier).",
+      "Dogs originally bred and used for hunting vermin. 'Terrier' comes from the Latin word Terra, meaning earth. This hardy collection of dogs were selectively bred to be extremely brave and tough, and to pursue fox, badger, rat and otter (to name but a few) above and below ground. Dogs of terrier type have been known here since ancient times, and as early as the Middle Ages, these game breeds were portrayed by writers and painters.",
+      "Category 0: Breeds with no NBS colour registration options. Read more about Colour Watch.",
+      "Non-breed-standard colour means that the colour is not accepted within the breed standard and whilst some dogs within the breed may be this colour it is advised to only select a dog that fits within the breed standards for all points.",
+      "Colour is only one consideration when picking a breed or individual dog, health and temperament should always be a priority over colour.",
+      "You can also view the inbreeding coefficient calculation for a puppy's parents, or for a dog you're thinking of breeding from.",
+      "You can read more about the breeding for health framework here, and watch this space as we update and progress this framework to apply to your breed",
+      "Currently no points of concern specific to this breed have been identified for special attention by judges, other than those covered routinely by The Kennel Club's breed standard.",
+      "There are not currently any additional breed specific restrictions in place for this breed.",
+      "Looking for a Jack Russell Terrier? Explore our list of puppies and rescue dogs for sale near you.",
+      "Use our Find a Club service to locate a breed club who can offer support and advice for the breed you're interested in.",
+      "The Royal Kennel Club's Find a Puppy service connects you with breeders who have puppies available. Search our register, and let's help you find your new best friend.",
+      "At Royal Kennel Club Pet Insurance, we want you to focus on getting the best possible treatment for your dog without worrying about the cost."
+    ],
+    "ckc_text": {
+      "Summary": "The Russell Terrier originated in England in the 19th century. Rev. John Russell, an avid fox hunter, wanted a feisty working dog that could hunt fox and go to ground to flush out fox and other prey.",
+      "Origin": "The Russell Terrier originated in England in the 19th century. Rev. John Russell, an avid fox hunter, wanted a feisty working dog that could hunt fox and go to ground to flush out fox and other prey. Over time two distinct breeds evolved – the tall and square Parson Russell Terrier and the shorter Russell Terrier with its distinctly rectangular shape. The body should be lithe and flexible to allow the Russell to maneuver underground. Today, the Russell Terrier is still utilized as a working terrier, in addition to its suitability as a lively companion.",
+      "Temperament": "The Russell Terrier is an intelligent, active and spirited hunter. As with any terrier, proper socialization is key for a well-behaved companion.",
+      "Activity Level": "Bred to run with hounds and go to ground, the Russell Terrier possesses a vast amount of energy. Interesting activities like agility, obedience and den trials will help channel this dog’s boundless enthusiasm.",
+      "Coat": "The coat may be smooth, broken or rough. All three coat types consist of an undercoat and a harsh and dense outer coat.",
+      "Colour": "White, White & Black & Tan markings, White & Black markings, White & Tan markings",
+      "Grooming": "Described by owners as the original “wash-and-wear” dog, the breed needs only a good brushing with a harsh brush or ‘terrier pad.’",
+      "Training, Socialization & Breed Specific Traits": "Early socialization and consistent training are ideal. Introducing them to a variety of people, animals, and situations when they’re young helps ensure they grow into well-adjusted adults.",
+      "Health": "Russell Terriers are generally healthy dogs, but like all breeds, they can be susceptible to certain health issues. Owners and potential buyers need to be aware of these concerns and consider appropriate health testing to identify or mitigate these conditions. Here are some health issues to be mindful of: Patellar Luxation (PL): This condition occurs when the patella (kneecap) slides out of its normal position, leading to lameness or an abnormal gait. Patellar Luxation is common among small breeds. Screening can help identify the severity of the condition, and surgery may be recommended in some cases to correct it. Primary Lens Luxation (PLL): PLL is a hereditary condition where the fibres that hold the eye’s lens in place break down, leading to lens displacement, which can cause blindness. DNA testing is available to identify carriers or dogs at risk of developing PLL."
+    },
+    "akc_text": {
+      "Summary": "Upbeat, lively, inquisitive, and friendly, the jaunty Russell Terrier was developed by England’s “Sporting Parson” for use in foxhunts. The adorable Russell Terrier looks like a plush toy come to life but is an eager, tireless working terrier.",
+      "Coat": "May be smooth, broken or rough. Must be weatherproof: all coat types have an undercoat and a harsh outer coat. Coats are preferably natural and unaltered. The conformation underneath is the same with no preference being given to any particular coat type. The belly and underside should be well covered. The terrier is shown in its natural coat with minimal grooming. Sculpted furnishings are to be severely penalized.",
+      "General Appearance": "The Russell Terrier is a strong, active, lithe, predominately white bodied working Terrier of character with a flexible body of moderate length and rectangular profile. The overall dog must present a balanced image with no one part exaggerated over another. The Russell Terrier is full of life, and moves with confidence that matches his keen expression. Coat may be smooth, broken or rough and may have tan and/or black markings with no preference for coat type or markings. Tail docking is optional."
+    }
+  },
+  "_provisional": true
+}

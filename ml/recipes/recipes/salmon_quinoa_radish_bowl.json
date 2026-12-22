@@ -1,0 +1,91 @@
+{
+  "id": "salmon_quinoa_radish_bowl",
+  "status": "draft",
+  "title": "Salmon, quinoa & radish garden bowl",
+  "summary": "Salmon on quinoa with peas, shredded lettuce and a little radish, a fresh garden bowl to serve occasionally as part of a meal.",
+  "kind": "special_meal",
+  "ingredients": [
+    {
+      "ingredient": "salmon",
+      "grams": 120,
+      "note": "cooked, boneless, flaked"
+    },
+    {
+      "ingredient": "quinoa",
+      "grams": 150,
+      "note": "rinsed, cooked in plain water"
+    },
+    {
+      "ingredient": "peas",
+      "grams": 50,
+      "note": "frozen, cooked"
+    },
+    {
+      "ingredient": "lettuce",
+      "grams": 30,
+      "note": "washed, shredded"
+    },
+    {
+      "ingredient": "radish",
+      "grams": 20,
+      "note": "peeled, chopped small"
+    }
+  ],
+  "steps": [
+    "Cook the salmon through, flake it and remove every bone.",
+    "Divide the quinoa into bowls and add peas, shredded lettuce and chopped radish.",
+    "Top with salmon flakes and serve cool or lukewarm.",
+    "Serve it now and then in place of part of a regular meal; it is not a complete diet."
+  ],
+  "active_minutes": 15,
+  "passive_minutes": 20,
+  "yield": {
+    "count": 4,
+    "unit": "portion"
+  },
+  "life_stages": [
+    "adult",
+    "senior"
+  ],
+  "tags": [
+    "stovetop",
+    "high_protein",
+    "summer"
+  ],
+  "storage": "Refrigerate in a sealed container and use within 3 days.",
+  "sources": {
+    "akc_salmon": {
+      "title": "AKC: Can Dogs Eat Salmon?",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-salmon/"
+    },
+    "akc_radishes": {
+      "title": "AKC: Can Dogs Eat Radishes?",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-radishes/"
+    },
+    "akc_peas": {
+      "title": "AKC: Can Dogs Eat Peas?",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-peas/"
+    }
+  },
+  "safety_notes": [
+    {
+      "text": "Cook the salmon all the way through and pick out every bone; never serve it raw.",
+      "src": [
+        "akc_salmon"
+      ]
+    },
+    {
+      "text": "Peel the radish and chop it small to avoid choking; leave out the greens.",
+      "src": [
+        "akc_radishes"
+      ]
+    },
+    {
+      "text": "Use fresh or frozen peas, not canned ones, which are too salty.",
+      "src": [
+        "akc_peas"
+      ]
+    }
+  ],
+  "image_prompt": "A bowl of fluffy quinoa topped with pink salmon flakes, green peas, shredded lettuce and tiny white radish pieces."
+}

@@ -1,0 +1,203 @@
+{
+  "id": "norfolk_terrier",
+  "status": "verified",
+  "reviewed_by": "JihongPark-dev (provisional: owner sign-off, not checked line by line)",
+  "reviewed_on": "2026-12-21",
+  "sources": {
+    "fci": {
+      "title": "FCI breed standard No. 272: Norfolk Terrier",
+      "url": "https://www.fci.be/Nomenclature/Standards/272g03-en.pdf"
+    },
+    "rkc": {
+      "title": "The Royal Kennel Club: Norfolk Terrier breed information",
+      "url": "https://www.royalkennelclub.com/search/breeds-a-to-z/breeds/terrier/norfolk-terrier/"
+    },
+    "ckc": {
+      "title": "Canadian Kennel Club: Norfolk Terrier breed information",
+      "url": "https://www.ckc.ca/en/breed/norfolk-terrier/"
+    },
+    "akc": {
+      "title": "American Kennel Club: Norfolk Terrier breed information",
+      "url": "https://www.akc.org/dog-breeds/norfolk-terrier/"
+    }
+  },
+  "facts": {
+    "origin": {
+      "value": "Great Britain",
+      "src": [
+        "fci"
+      ],
+      "auto": true
+    },
+    "bred_for": {
+      "value": "Working terrier for fox, badger and rats",
+      "src": [
+        "fci"
+      ]
+    },
+    "energy": {
+      "value": "moderate",
+      "src": [
+        "rkc"
+      ],
+      "auto": true
+    },
+    "grooming": {
+      "value": "moderate",
+      "src": [
+        "rkc"
+      ],
+      "auto": true
+    },
+    "temperament": {
+      "value": "Fearless, lovable, alert and not quarrelsome",
+      "src": [
+        "fci"
+      ]
+    },
+    "coat": {
+      "value": "Hard, wiry, straight coat, rougher on the neck; red, wheaten, black and tan or grizzle",
+      "src": [
+        "fci"
+      ]
+    },
+    "lifespan_years": {
+      "value": [12, 16],
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "barking": {
+      "value": "high",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "shedding": {
+      "value": "moderate",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "trainability": {
+      "value": "moderate",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    }
+  },
+  "health": [],
+  "fun_facts": [
+    {
+      "text": "Norfolk and Norwich Terriers were shown as one breed until 1964; the Norfolk was the drop-eared type.",
+      "src": [
+        "fci",
+        "rkc"
+      ]
+    },
+    {
+      "text": "Separating them was a sometimes heated campaign that began in 1957, when Norwich breeders stopped crossing the two types.",
+      "src": [
+        "rkc"
+      ]
+    },
+    {
+      "text": "Its standard allows 'honourable scars' from fair wear and tear, a nod to its working past.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "One of the smallest terriers, it is still described by its standard as a 'demon' for its size.",
+      "src": [
+        "fci",
+        "rkc",
+        "ckc"
+      ]
+    },
+    {
+      "text": "Its ancestry includes Glen of Imaal Terriers, red Cairns and Dandie Dinmonts.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "In the early to mid-1800s it was simply a general farm dog of East Anglia.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "Drop- and prick-eared dogs were shown together and interbred for about 30 years, until ear-carriage problems made breeders pair like with like.",
+      "src": [
+        "ckc"
+      ]
+    },
+    {
+      "text": "Its folded-down ears give it a gentle, inquisitive look.",
+      "src": [
+        "ckc"
+      ]
+    },
+    {
+      "text": "A good little watchdog, it is happy in town or country with one daily walk.",
+      "src": [
+        "ckc"
+      ]
+    }
+  ],
+  "_review_notes": "Height left out: FCI gives only an ideal of 25 cm (single value). No weight in FCI. Lifespan omitted: RKC only says 'Over 10 years'. 2026-12-21: removed single-value height_cm 25 (D-011 addendum 2: one value is not a range). 2026-12-21 CKC: CKC says The Kennel Club granted separate breed status in 1963; existing fact (FCI/RKC) says shown as one breed until 1964. CKC ancestry (small Irish Terriers x Border and Cairn) differs from FCI (Glen of Imaal, red Cairn, Dandie Dinmont) - not added.",
+  "_extracted": {
+    "fci": {
+      "brief historical summary": "The Norfolk and Norwich Terrier take their names, obviously, from the county and the city, though turning the clock back to the early and mid-1800s there was no such distinction, this being just a general farm dog. Glen of Imaals, red Cairn Terriers and Dandie Dinmonts are among the breeds behind these East Anglian terriers and from the resultant red progeny emerged the present Norwich and Norfolk Terrier. A typical short-legged terrier with a sound, compact body which has been used not only on fox and badger, but on rats as well. He has a delightful disposition, is totally fearless but is not one to start a fight. As a worker he does not give up in the face of a fierce adversary underground, and his standard’s reference to the acceptability of ‘honourable scars from fair wear and tear’ is a good indication of the type of. The Norwich Terrier was accepted on the Kennel Club Breed Register in 1932, and were known as the drop- eared Norwich Terrier (now known as the Norfolk Terrier) and prick- eared Norwich Terrier. The breeds were separated in 1964 and the drop-eared variety gained the name Norfolk Terrier.",
+      "temperament": "A “demon” for its size. Lovable disposition, not quarrelsome, hardy constitution; alert and fearless.",
+      "general appearance": "One of the smallest of terriers. Low, keen dog, compact and strong, short back, good substance and bone. Honourable scars from fair wear and tear permissible. St-FCI N° 272 / 06.10.2026",
+      "coat": "Hair: Hard, wiry, straight, lying close to body. Longer and rougher on neck and shoulders. Hair on head and ears short and smooth, except for slight whiskers and eyebrows. Excessive trimming undesirable. Colour: All shades of red, wheaten, black and tan or grizzle. White marks or patches undesirable but permissible. Any other colour or combination of colours unacceptable.",
+      "size and weight": "Ideal height at the withers: 25 cm."
+    },
+    "rkc": {
+      "Size": "Small",
+      "Exercise": "Up to 1 hour per day",
+      "Grooming": "More than once a week",
+      "Coat length": "Medium",
+      "Sheds": "Yes",
+      "Lifespan": "Over 10 years",
+      "Town or country": "Either"
+    },
+    "rkc_text": [
+      "Until 1964, what we now know as the Norfolk Terrier and the Norwich Terrier were both shown as the Norwich Terrier. This breed, recognised in 1932 had two permissible types of ear, the drop eared variety now known as the Norfolk and the prick eared variety now known as the Norwich. They are the smallest of the terrier breeds but with great substance for their size and characters to match.",
+      "In 1957 Norwich Terrier breeders decided to treat the two types as separate breeds and cross breeding was discouraged and so the campaign started to have the two types recognised as two separate breeds. They met some opposition from The Kennel Club and the campaign became at times quite heated. In 1964 The Kennel Club relented and the drop eared variety received its nomenclature as the Norfolk Terrier.",
+      "Dogs originally bred and used for hunting vermin. 'Terrier' comes from the Latin word Terra, meaning earth. This hardy collection of dogs were selectively bred to be extremely brave and tough, and to pursue fox, badger, rat and otter (to name but a few) above and below ground. Dogs of terrier type have been known here since ancient times, and as early as the Middle Ages, these game breeds were portrayed by writers and painters.",
+      "Category 0: Breeds with no NBS colour registration options. Read more about Colour Watch.",
+      "Non-breed-standard colour means that the colour is not accepted within the breed standard and whilst some dogs within the breed may be this colour it is advised to only select a dog that fits within the breed standards for all points.",
+      "Colour is only one consideration when picking a breed or individual dog, health and temperament should always be a priority over colour.",
+      "At this time this breed does not have any recommended pre-breeding health screening in place, however breeders and puppy buyers should check frequently as this may change once new evidence and research becomes available.",
+      "You can read more about the breeding for health framework here, and watch this space as we update and progress this framework to apply to your breed",
+      "Currently no points of concern specific to this breed have been identified for special attention by judges, other than those covered routinely by The Kennel Club's breed standard.",
+      "There are not currently any additional breed specific restrictions in place for this breed.",
+      "Looking for a Norfolk Terrier? Explore our list of puppies and rescue dogs for sale near you.",
+      "Use our Find a Club service to locate a breed club who can offer support and advice for the breed you're interested in.",
+      "The Royal Kennel Club's Find a Puppy service connects you with breeders who have puppies available. Search our register, and let's help you find your new best friend.",
+      "At Royal Kennel Club Pet Insurance, we want you to focus on getting the best possible treatment for your dog without worrying about the cost."
+    ],
+    "ckc_text": {
+      "Summary": "Drop ears give this breed a gentle and inquisitive expression.",
+      "Origin": "For many years, the Norfolk was the drop-eared version of the Norwich Terrier and shared its background, supposedly that of small Irish Terriers crossed with Border and Cairn Terriers. For 30 years, the two ear types – drop and prick – were shown together in competition and interbred. But interbreeding created problems with ear carriage so in time only prick ears were bred to prick ears and drop ears to drop ears. Within a few generations, two distinct breeds emerged. Promoters of the drop-eared dogs applied for separate breed classification and in 1963, The Kennel Club (England) granted it under the new breed name of Norfolk.",
+      "Temperament": "This alert and fearless little dog is a ‘demon’ for his size. He has a lovable disposition and a hardy constitution. He’s a delightful, perky companion in the home.",
+      "Activity Level": "An active terrier, the Norfolk is a good little watchdog. A daily walk satisfies his exercise needs. He fits nicely into city or country living.",
+      "Coat": "The hard, wiry coat lies close to the body. It is a little longer and rougher on the neck and shoulders.",
+      "Colour": "Black & tan, Grizzle, Light wheaten, Red, Red wheaten, Tan, Wheaten",
+      "Grooming": "The coat is easy to maintain in shape and condition."
+    },
+    "akc_text": {
+      "Summary": "Norfolk Terriers are little, cute, and loyal, and they will gladly curl up in your lap, but don’t dare call them lapdogs. Norfolks, despite their toyish qualities, are genuine terriers—feisty, confident, sturdy, and game for adventure.",
+      "General Appearance": "The Norfolk Terrier, game and hardy, with expressive dropped ears, is one of the smallest of the working terriers. It is active and compact, free-moving, with good substance and bone. With its natural, weather-resistant coat and short legs, it is a \"perfect demon\" in the field. This versatile, agreeable breed can go to ground, bolt a fox and tackle or dispatch other small vermin, working alone or with a pack. Honorable scars from wear and tear are acceptable in the ring.",
+      "Coat": "The protective coat is hard, wiry and straight, about 1_ to 2 inches long, lying close to the body, with a definite undercoat. The mane on neck and shoulders is longer and also forms a ruff at the base of the ears and the throat. Moderate furnishings of harsh texture on legs. Hair on the head and ears is short and smooth, except for slight eyebrows and whiskers. Some tidying is necessary to keep the dog neat, but shaping should be heavily penalized."
+    }
+  },
+  "_provisional": true
+}

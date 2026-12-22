@@ -1,0 +1,88 @@
+{
+  "id": "beef_shepherds_pie",
+  "status": "draft",
+  "title": "Beef shepherd's pie with sweet potato top",
+  "summary": "Plain beef with peas and carrot under a mashed sweet potato lid, a cozy dish to serve occasionally in place of part of a meal.",
+  "kind": "special_meal",
+  "ingredients": [
+    {
+      "ingredient": "lean_beef",
+      "grams": 200,
+      "note": "cooked, unseasoned, drained"
+    },
+    {
+      "ingredient": "peas",
+      "grams": 60,
+      "note": "frozen, cooked"
+    },
+    {
+      "ingredient": "carrot",
+      "grams": 60,
+      "note": "peeled, diced small"
+    },
+    {
+      "ingredient": "sweet_potato",
+      "grams": 250,
+      "note": "peeled, cooked, mashed plain"
+    }
+  ],
+  "steps": [
+    "Brown the lean beef in a dry nonstick pan until no pink remains, then drain off the fat.",
+    "Simmer the diced carrot and peas in plain water until soft and mix them with the beef.",
+    "Spread the mixture in a small baking dish and cover with plain mashed sweet potato.",
+    "Bake at 180 °C (350 °F) for 20 minutes and cool to lukewarm before serving.",
+    "Serve it now and then in place of part of a regular meal; it is not a complete diet."
+  ],
+  "active_minutes": 20,
+  "passive_minutes": 30,
+  "yield": {
+    "count": 5,
+    "unit": "portion"
+  },
+  "life_stages": [
+    "adult",
+    "senior"
+  ],
+  "tags": [
+    "baked",
+    "high_protein",
+    "winter",
+    "make_ahead"
+  ],
+  "storage": "Refrigerate in a sealed container and use within 3 days, or freeze portions for up to a month.",
+  "sources": {
+    "akc_hamburger": {
+      "title": "AKC: Can Dogs Eat Hamburgers?",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-hamburger/"
+    },
+    "akc_sweet_potatoes": {
+      "title": "AKC: Can Dogs Eat Sweet Potatoes?",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-sweet-potatoes/"
+    },
+    "akc_peas": {
+      "title": "AKC: Can Dogs Eat Peas?",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-peas/"
+    }
+  },
+  "safety_notes": [
+    {
+      "text": "Use plain cooked beef only: no onion, garlic, salt, toppings or bones, and cut it small.",
+      "src": [
+        "akc_hamburger"
+      ]
+    },
+    {
+      "text": "Sweet potato must be cooked, peeled and plain, never raw.",
+      "src": [
+        "akc_sweet_potatoes"
+      ]
+    },
+    {
+      "text": "Use fresh or frozen peas, not canned ones, which are too salty.",
+      "src": [
+        "akc_peas"
+      ]
+    }
+  ],
+  "image_prompt": "A small baking dish of shepherd's pie with a golden orange sweet potato top, a scoop removed to show beef, peas and carrot."
+}

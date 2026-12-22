@@ -1,0 +1,91 @@
+{
+  "id": "beef_rice_winter_stew",
+  "status": "draft",
+  "title": "Beef & rice winter stew",
+  "summary": "A warm, hearty stew of lean beef, rice, carrot and green beans simmered in plain water.",
+  "kind": "special_meal",
+  "ingredients": [
+    {
+      "ingredient": "lean_beef",
+      "grams": 200,
+      "note": "lean ground beef, unseasoned (cooked weight)"
+    },
+    {
+      "ingredient": "white_rice",
+      "grams": 160,
+      "note": "cooked"
+    },
+    {
+      "ingredient": "carrot",
+      "grams": 80,
+      "note": "peeled, diced small"
+    },
+    {
+      "ingredient": "green_beans",
+      "grams": 80,
+      "note": "plain, chopped"
+    },
+    {
+      "ingredient": "water",
+      "grams": 500
+    }
+  ],
+  "steps": [
+    "Crumble the beef into the water and simmer about 15 minutes, until no pink remains; skim off any fat.",
+    "Add the carrot and green beans and simmer 10 minutes more, until soft.",
+    "Stir in the cooked rice and heat through for 2 minutes.",
+    "Cool to lukewarm before serving."
+  ],
+  "active_minutes": 15,
+  "passive_minutes": 30,
+  "yield": {
+    "count": 4,
+    "unit": "portion"
+  },
+  "life_stages": [
+    "adult",
+    "senior"
+  ],
+  "tags": [
+    "stovetop",
+    "winter",
+    "soft",
+    "high_protein"
+  ],
+  "storage": "Keep in a sealed container in the fridge for up to 3 days, or freeze in portions for up to a month.",
+  "sources": {
+    "akc_beef": {
+      "title": "AKC: Can Dogs Eat Hamburgers?",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-hamburger/"
+    },
+    "akc_green_beans": {
+      "title": "AKC: Can Dogs Eat Green Beans?",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-have-green-beans/"
+    },
+    "akc_rice": {
+      "title": "AKC: Can Dogs Eat Rice?",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-rice/"
+    }
+  },
+  "safety_notes": [
+    {
+      "text": "Use plain cooked beef with no onion, garlic, salt or seasoning.",
+      "src": [
+        "akc_beef"
+      ]
+    },
+    {
+      "text": "Serve rice plain and cooked.",
+      "src": [
+        "akc_rice"
+      ]
+    },
+    {
+      "text": "Green beans should be plain and unsalted.",
+      "src": [
+        "akc_green_beans"
+      ]
+    }
+  ],
+  "image_prompt": "A bowl of brown beef and white rice stew with orange carrot and green bean pieces, steaming in winter light."
+}

@@ -1,0 +1,80 @@
+{
+  "id": "tropical_fruit_cup",
+  "status": "draft",
+  "title": "Tropical fruit cup",
+  "summary": "Tiny pieces of mango, pineapple and kiwi in a small summery cup.",
+  "kind": "treat",
+  "ingredients": [
+    {
+      "ingredient": "mango",
+      "grams": 60,
+      "note": "peeled, pit removed, diced small"
+    },
+    {
+      "ingredient": "pineapple",
+      "grams": 60,
+      "note": "fresh, skin and core removed, diced small"
+    },
+    {
+      "ingredient": "kiwi",
+      "grams": 40,
+      "note": "peeled, diced small"
+    }
+  ],
+  "steps": [
+    "Peel the mango and cut the flesh off the pit; throw the pit away.",
+    "Remove the pineapple skin and core, and peel the kiwi.",
+    "Dice all the fruit into small pieces, mix and divide into small portions."
+  ],
+  "active_minutes": 10,
+  "passive_minutes": 0,
+  "yield": {
+    "count": 6,
+    "unit": "portion"
+  },
+  "life_stages": [
+    "adult",
+    "senior"
+  ],
+  "tags": [
+    "no_cook",
+    "summer"
+  ],
+  "storage": "Best served fresh; cover and keep in the fridge and use within a day.",
+  "sources": {
+    "akc_kiwi": {
+      "title": "AKC: Can Dogs Eat Kiwi?",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-kiwi/"
+    },
+    "akc_mango": {
+      "title": "AKC: Can Dogs Eat Mango?",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-mango/"
+    },
+    "akc_pineapple": {
+      "title": "AKC: Can Dogs Eat Pineapple?",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-pineapple/"
+    }
+  },
+  "safety_notes": [
+    {
+      "text": "Use fresh pineapple, never canned in syrup.",
+      "src": [
+        "akc_pineapple"
+      ]
+    },
+    {
+      "text": "Peel the mango and discard the pit, which can choke or block the gut.",
+      "src": [
+        "akc_mango"
+      ]
+    },
+    {
+      "text": "These fruits are sugary and fibrous, so keep portions small; too much can cause diarrhea.",
+      "src": [
+        "akc_kiwi",
+        "akc_pineapple"
+      ]
+    }
+  ],
+  "image_prompt": "A small cup of diced golden mango, yellow pineapple and green kiwi pieces."
+}

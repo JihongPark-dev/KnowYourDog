@@ -1,0 +1,86 @@
+{
+  "id": "frozen_chicken_apple_pupsicles",
+  "status": "draft",
+  "title": "Chicken & apple pupsicles",
+  "summary": "Paper-cup pops of chicken cooking water with shredded chicken, apple and celery frozen inside.",
+  "kind": "treat",
+  "ingredients": [
+    {
+      "ingredient": "chicken_breast",
+      "grams": 80,
+      "note": "cooked, boneless, skinless"
+    },
+    {
+      "ingredient": "apple",
+      "grams": 60,
+      "note": "cored, no seeds, diced small"
+    },
+    {
+      "ingredient": "celery",
+      "grams": 40,
+      "note": "washed, diced small"
+    },
+    {
+      "ingredient": "water",
+      "grams": 400
+    }
+  ],
+  "steps": [
+    "Simmer the chicken in the water until cooked through (74 °C / 165 °F); lift it out and cool both.",
+    "Shred the chicken and divide it, with the apple and celery, between 8 small paper cups (no sticks).",
+    "Pour the cooled cooking water over and freeze for at least 5 hours.",
+    "Peel off the paper before serving. Serve one at a time outdoors or on a mat, and stay nearby while your dog eats it."
+  ],
+  "active_minutes": 15,
+  "passive_minutes": 300,
+  "yield": {
+    "count": 8,
+    "unit": "piece"
+  },
+  "life_stages": [
+    "adult",
+    "senior"
+  ],
+  "tags": [
+    "frozen",
+    "stovetop",
+    "summer",
+    "make_ahead"
+  ],
+  "storage": "Keep frozen in a sealed container and use within a month; never refreeze thawed pieces.",
+  "sources": {
+    "akc_apple": {
+      "title": "AKC: Can Dogs Eat Apples? How to Safely Feed Apples to Dogs",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-apples/"
+    },
+    "akc_celery": {
+      "title": "AKC: Can Dogs Eat Celery? Benefits, Risks, and Serving Tips",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-celery/"
+    },
+    "akc_chicken": {
+      "title": "AKC: Can Dogs Eat Chicken?",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-chicken/"
+    }
+  },
+  "safety_notes": [
+    {
+      "text": "Use boneless chicken cooked plain, with no seasoning at all.",
+      "src": [
+        "akc_chicken"
+      ]
+    },
+    {
+      "text": "Cut out the apple core and every seed before using it.",
+      "src": [
+        "akc_apple"
+      ]
+    },
+    {
+      "text": "Wash celery and cut it into small pieces so it cannot cause choking.",
+      "src": [
+        "akc_celery"
+      ]
+    }
+  ],
+  "image_prompt": "Frozen pops in peeled paper cups showing shredded chicken, apple and pale green celery pieces in clear ice."
+}

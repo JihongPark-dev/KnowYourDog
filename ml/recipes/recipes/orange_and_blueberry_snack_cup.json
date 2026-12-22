@@ -1,0 +1,65 @@
+{
+  "id": "orange_and_blueberry_snack_cup",
+  "status": "draft",
+  "title": "Orange & blueberry snack cup",
+  "summary": "Fresh blueberries with a small piece of peeled orange in each little cup.",
+  "kind": "treat",
+  "ingredients": [
+    {
+      "ingredient": "orange",
+      "grams": 40,
+      "note": "about 4 segments, peeled, seeds removed"
+    },
+    {
+      "ingredient": "blueberries",
+      "grams": 80,
+      "note": "washed"
+    }
+  ],
+  "steps": [
+    "Peel the orange and separate four segments; remove all seeds.",
+    "Cut each segment into small pieces.",
+    "Divide the blueberries into four small cups and add one segment's worth of orange to each."
+  ],
+  "active_minutes": 5,
+  "passive_minutes": 0,
+  "yield": {
+    "count": 4,
+    "unit": "portion"
+  },
+  "life_stages": [
+    "adult",
+    "senior"
+  ],
+  "tags": [
+    "no_cook",
+    "summer",
+    "low_calorie"
+  ],
+  "storage": "Best served fresh; cover and keep in the fridge and use within a day.",
+  "sources": {
+    "akc_blueberries": {
+      "title": "AKC: Can Dogs Eat Blueberries? Benefits, Risks, and Feeding Tips",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-blueberries/"
+    },
+    "akc_orange": {
+      "title": "AKC: Can Dogs Eat Oranges?",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-oranges/"
+    }
+  },
+  "safety_notes": [
+    {
+      "text": "One or two orange segments a day is plenty; remove the peel and seeds and skip the juice.",
+      "src": [
+        "akc_orange"
+      ]
+    },
+    {
+      "text": "Blueberries make a bite-sized treat.",
+      "src": [
+        "akc_blueberries"
+      ]
+    }
+  ],
+  "image_prompt": "A small cup of fresh blueberries with a few bright orange segment pieces on top."
+}

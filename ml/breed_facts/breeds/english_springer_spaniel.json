@@ -1,0 +1,217 @@
+{
+  "id": "english_springer_spaniel",
+  "status": "verified",
+  "reviewed_by": "JihongPark-dev (provisional: owner sign-off, not checked line by line)",
+  "reviewed_on": "2026-12-20",
+  "sources": {
+    "fci": {
+      "title": "FCI breed standard No. 125: English Springer Spaniel",
+      "url": "https://www.fci.be/Nomenclature/Standards/125g08-en.pdf"
+    },
+    "rkc": {
+      "title": "The Royal Kennel Club: English Springer Spaniel breed information",
+      "url": "https://www.royalkennelclub.com/search/breeds-a-to-z/breeds/gundog/spaniel-english-springer/"
+    },
+    "ckc": {
+      "title": "Canadian Kennel Club: English Springer Spaniel breed information",
+      "url": "https://www.ckc.ca/en/breed/english-springer-spaniel/"
+    },
+    "akc": {
+      "title": "American Kennel Club: English Springer Spaniel breed information",
+      "url": "https://www.akc.org/dog-breeds/english-springer-spaniel/"
+    }
+  },
+  "facts": {
+    "origin": {
+      "value": "Great Britain",
+      "src": [
+        "fci"
+      ],
+      "auto": true
+    },
+    "bred_for": {
+      "value": "Gundog that finds, flushes and retrieves game",
+      "src": [
+        "fci"
+      ]
+    },
+    "temperament": {
+      "value": "Friendly, happy and eager to please",
+      "src": [
+        "fci"
+      ]
+    },
+    "coat": {
+      "value": "Close, straight, weather-resistant coat with moderate feathering; liver or black with white, sometimes tan",
+      "src": [
+        "fci"
+      ]
+    },
+    "energy": {
+      "value": "high",
+      "src": [
+        "rkc"
+      ],
+      "auto": true
+    },
+    "grooming": {
+      "value": "moderate",
+      "src": [
+        "rkc"
+      ],
+      "auto": true
+    },
+    "lifespan_years": {
+      "value": [12, 14],
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "barking": {
+      "value": "moderate",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "shedding": {
+      "value": "moderate",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "trainability": {
+      "value": "high",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    }
+  },
+  "health": [
+    {
+      "condition": "Recommended health screening",
+      "note": "Breeding dogs of this breed are recommended to have: DNA test for Acral mutilation syndrome (AMS); DNA test for Dyserythropoietic anemia and myopathy syndrome (DAMS); DNA test for Fucosidosis (fuco); DNA test for Phosphofructokinase deficiency (PFK); DNA test for Progressive retinal atrophy PRA(cord1); Elbow testing (for elbow dysplasia) using the BVA/KC Elbow Dysplasia Scheme; Eye testing (and gonioscopy for PLA) using the BVA/KC/ISDS Eye Scheme; Hip testing (for hip dysplasia) using the BVA/KC Hip Dysplasia Scheme. Ask the breeder for results.",
+      "src": [
+        "rkc"
+      ],
+      "auto": true
+    }
+  ],
+  "fun_facts": [
+    {
+      "text": "Called the oldest of the sporting gundogs, it was first used to 'spring' game into nets or toward falcons and greyhounds.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "It is the tallest and raciest of all the British land spaniels.",
+      "src": [
+        "fci",
+        "ckc"
+      ]
+    },
+    {
+      "text": "It was once called the Norfolk Spaniel, because the Duke of Norfolk was said to have developed it.",
+      "src": [
+        "rkc"
+      ]
+    },
+    {
+      "text": "After guns were invented, it was used to flush game out of undergrowth instead of into nets.",
+      "src": [
+        "rkc"
+      ]
+    },
+    {
+      "text": "Among working spaniels in the field, the English Springer is the most popular choice.",
+      "src": [
+        "rkc"
+      ]
+    },
+    {
+      "text": "Liver and white is the most popular colour; black and white and tricolour dogs are less common.",
+      "src": [
+        "rkc"
+      ]
+    },
+    {
+      "text": "A distinct, robust type of spaniel emerged around 1810 in the English counties of Norfolk and Shropshire.",
+      "src": [
+        "ckc"
+      ]
+    },
+    {
+      "text": "It got its present name after The Kennel Club accepted the breed in 1902.",
+      "src": [
+        "ckc"
+      ]
+    },
+    {
+      "text": "Fans say its coat is self-cleaning, though it still needs frequent brushing to keep it tidy.",
+      "src": [
+        "ckc"
+      ]
+    },
+    {
+      "text": "It doesn't like being left alone for long periods.",
+      "src": [
+        "ckc"
+      ]
+    }
+  ],
+  "_review_notes": "2026-12-21: file restored from the built assets/data/breed_facts.json after an accidental truncation; original review notes were lost. RKC page added (spaniel-english-springer). FCI gives only 'approximately 51 cm': height left out (rule: single approximate value). 2026-12-21 CKC: RKC fact says the old name 'Norfolk Spaniel' came from the Duke of Norfolk; CKC instead says the type was developed in the counties of Norfolk and Shropshire. Not added as a conflict-free fact; human may want to soften the Duke wording.",
+  "_provisional": true,
+  "_extracted": {
+    "fci": {
+      "brief historical summary": "Breed is of ancient and pure origins, oldest of sporting gundogs; original purpose was finding and springing game for net, falcon or greyhound. Now used to find, flush and retrieve game for gun.",
+      "temperament": "Friendly, happy disposition, biddable. Timidity or aggression unacceptable.",
+      "general appearance": "Symmetrically built, compact, strong, merry, active. Highest on leg and raciest in build of all British land Spaniels.",
+      "size and weight": "Approximate height at withers: 51 cm."
+    },
+    "rkc": {
+      "Size": "Medium",
+      "Exercise": "More than 2 hours per day",
+      "Grooming": "More than once a week",
+      "Coat length": "Medium",
+      "Sheds": "Yes",
+      "Lifespan": "Over 10 years",
+      "Town or country": "Either"
+    },
+    "rkc_text": [
+      "The English Springer is the highest on the leg of all the Land Spaniels and he shares the same ancestry as the other spaniels. When classification took place, selective breeding for size and colour followed and that stabilised type. At one stage the breed was called the Norfolk Spaniel as it was reputed that the Duke of Norfolk developed the breed. The Springer Spaniels earned their name by their practice of 'springing' forward to flush the game into nets. After the invention of guns, the breed was used to flush game from undergrowth. The liver and white colour is the most popular but black and white and tri-colours occur in lower numbers. The English Springer is the most popular of the spaniels for working in the field.",
+      "Dogs that were originally trained to find live game and/or to retrieve game that had been shot and wounded. This group is divided into four categories - Retrievers, Spaniels, Hunt/Point/Retrieve, Pointers and Setters - although many of the breeds are capable of doing the same work as the other sub-groups. They make good companions, their temperament making them ideal all-round family dogs.",
+      "Category 0: Breeds with no NBS colour registration options. Read more about Colour Watch.",
+      "Non-breed-standard colour means that the colour is not accepted within the breed standard and whilst some dogs within the breed may be this colour it is advised to only select a dog that fits within the breed standards for all points.",
+      "Colour is only one consideration when picking a breed or individual dog, health and temperament should always be a priority over colour.",
+      "You can also view the inbreeding coefficient calculation for a puppy's parents, or for a dog you're thinking of breeding from.",
+      "You can read more about the breeding for health framework here, and watch this space as we update and progress this framework to apply to your breed",
+      "Find out more about health issues in this breed by visiting the UK English Springer Spaniel breed clubs' health website.",
+      "Currently no points of concern specific to this breed have been identified for special attention by judges, other than those covered routinely by The Kennel Club breed standard.",
+      "There are not currently any additional breed specific restrictions in place for this breed.",
+      "Looking for a Spaniel (English Springer)? Explore our list of puppies and rescue dogs for sale near you.",
+      "Use our Find a Club service to locate a breed club who can offer support and advice for the breed you're interested in.",
+      "The Royal Kennel Club's Find a Puppy service connects you with breeders who have puppies available. Search our register, and let's help you find your new best friend.",
+      "At Royal Kennel Club Pet Insurance, we want you to focus on getting the best possible treatment for your dog without worrying about the cost."
+    ],
+    "ckc_text": {
+      "Summary": "The English Springer Spaniel is a medium-sized sporting dog, well proportioned, free from exaggeration, nicely balanced in every part. He is the highest on leg and raciest in build of all British land Spaniels.",
+      "Origin": "Springing Spaniels – so named because they were used to spring at game to make it get up and run or fly – were great favourites with sportsmen in Britain for centuries. Around 1810, a distinct type of robust spaniel was developed in the counties of Norfolk and Shropshire. First exhibited as Norfolk Spaniels, they were given their present name after the breed was accepted by The Kennel Club in 1902.",
+      "Temperament": "The typical English Springer is eager to please, quick to learn and willing to take orders. A poised and attentive breed, the English Springer is noted for its friendliness.",
+      "Activity Level": "An able dog in the field, the Springer enjoys life as a family pet and companion. It is suited to homes that offer lots in the way of outdoor exercise.",
+      "Coat": "The medium-length body coat may be flat or wavy, has a glossy appearance and is sufficiently dense to be waterproof and weatherproof. On the ears, chest, legs and belly, the Springer carries moderate feathering.",
+      "Colour": "Black & white, tan markings, Black, white markings, Blue roan, Liver & white, tan markings, Liver roan, Liver, white markings, White, black markings, White, liver markings",
+      "Grooming": "Fanciers claim the coat is self-cleaning but frequent, thorough brushing is needed to keep it lying close and free of dead hair. Some trimming is also required on head, throat and feet.",
+      "Training, Socialization & Breed Specific Traits": "Does not like to be left alone for long periods of time. Weekly brushing & cleaning of ears is important. Absolutely enjoy learning.",
+      "Health": "Responsible breeders test for/consider Hip Dysplasia, Progressive Retrinal Atrophy (P.R.A.), Ear Infections due to the pendulous ear flap, some seizure disorders & some allergies."
+    },
+    "akc_text": {
+      "Summary": "The English Springer Spaniel is a sweet-faced, lovable bird dog of great energy, stamina, and brains. Sport hunters cherish the duality of working Springers: handsome, mannerly pets during the week, and trusty hunting buddies on weekends.",
+      "General Appearance": "The English Springer Spaniel is a medium-sized sporting dog, with a compact body and a docked tail. His coat is moderately long, with feathering on his legs, ears, chest and brisket. His pendulous ears, soft gentle expression, sturdy build and friendly wagging tail proclaim him unmistakably a member of the ancient family of Spaniels. He is above all a well-proportioned dog, free from exaggeration, nicely balanced in every part. His carriage is proud and upstanding, body deep, legs strong and muscular, with enough length to carry him with ease. Taken as a whole, the English Springer Spaniel suggests power, endurance and agility. He looks the part of a dog that can go, and keep going, under difficult hunting conditions. At his best, he is endowed with style, symmetry, balance and enthusiasm, and is every inch a sporting dog of distinct spaniel character, combining beauty and utility.",
+      "Coat": "The Springer has an outer coat and an undercoat. On the body, the outer coat is of medium length, flat or wavy, and is easily distinguishable from the undercoat, which is short, soft and dense. The quantity of undercoat is affected by climate and season. When in combination, outer coat and undercoat serve to make the dog substantially waterproof, weatherproof and thornproof. On ears, chest, legs and belly the Springer is nicely furnished with a fringe of feathering of moderate length and heaviness. On the head, front of the forelegs, and below the hock joints on the front of the hind legs, the hair is short and fine. The coat has the clean, glossy, \"live\" appearance indicative of good health. It is legitimate to trim about the head, ears, neck and feet, to remove dead undercoat, and to thin and shorten excess feathering as required to enhance a smart, functional appearance."
+    }
+  }
+}

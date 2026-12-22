@@ -1,0 +1,51 @@
+{
+  "id": "beef_jerky_strips",
+  "status": "draft",
+  "title": "Beef jerky strips",
+  "summary": "Lean ground beef baked thin, then dried low and slow into chewy strips with nothing added.",
+  "kind": "treat",
+  "ingredients": [
+    {
+      "ingredient": "lean_beef",
+      "grams": 400,
+      "note": "lean ground beef, unseasoned (cooked weight)"
+    }
+  ],
+  "steps": [
+    "Heat the oven to 160 °C (325 °F). Press the beef into a thin, even layer about 5 mm thick on a lined tray.",
+    "Bake about 20 minutes until cooked through with no pink left; blot off any fat.",
+    "Cut into strips, turn the oven down to 100 °C (210 °F) and dry for about 2 hours, until firm and chewy.",
+    "Cool completely and cut into short pieces."
+  ],
+  "active_minutes": 15,
+  "passive_minutes": 140,
+  "yield": {
+    "count": 40,
+    "unit": "chew"
+  },
+  "life_stages": [
+    "adult"
+  ],
+  "tags": [
+    "baked",
+    "chewy",
+    "high_protein",
+    "make_ahead"
+  ],
+  "storage": "Store in an airtight container in the fridge and use within a week.",
+  "sources": {
+    "akc_beef": {
+      "title": "AKC: Can Dogs Eat Hamburgers?",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-hamburger/"
+    }
+  },
+  "safety_notes": [
+    {
+      "text": "Use plain beef with no onion, garlic, salt or seasoning, and cut pieces small.",
+      "src": [
+        "akc_beef"
+      ]
+    }
+  ],
+  "image_prompt": "Dark brown beef jerky strips stacked on a wooden board, rustic kitchen background."
+}

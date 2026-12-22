@@ -1,0 +1,72 @@
+{
+  "id": "peach_oat_drop_cookies",
+  "status": "draft",
+  "title": "Peach & oat drop cookies",
+  "summary": "Soft little oat cookies studded with tiny cubes of fresh peach.",
+  "kind": "treat",
+  "ingredients": [
+    {
+      "ingredient": "oats_dry",
+      "grams": 100,
+      "note": "blended into a coarse flour"
+    },
+    {
+      "ingredient": "egg_for_baking",
+      "grams": 50,
+      "note": "1 egg"
+    },
+    {
+      "ingredient": "peach",
+      "grams": 120,
+      "note": "fresh, pit and stem removed, finely diced"
+    }
+  ],
+  "steps": [
+    "Heat the oven to 175 °C (350 °F) and line a baking tray with parchment.",
+    "Whisk the egg, then stir in the oat flour and diced peach to make a sticky dough.",
+    "Drop 30 small teaspoon-sized mounds onto the tray and flatten each slightly.",
+    "Bake 15–18 minutes until set and lightly golden underneath; cool fully before serving."
+  ],
+  "active_minutes": 15,
+  "passive_minutes": 20,
+  "yield": {
+    "count": 30,
+    "unit": "cookie"
+  },
+  "life_stages": [
+    "adult",
+    "senior"
+  ],
+  "tags": [
+    "baked",
+    "soft",
+    "make_ahead",
+    "summer"
+  ],
+  "storage": "Store in an airtight container in the fridge and use within a week.",
+  "sources": {
+    "akc_peaches": {
+      "title": "AKC: Can Dogs Eat Peaches?",
+      "url": "https://www.akc.org/expert-advice/advice/can-dogs-eat-peaches/"
+    },
+    "akc_oatmeal": {
+      "title": "AKC: Can Dogs Eat Oatmeal? Is Oatmeal Good for Dogs?",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-oatmeal/"
+    }
+  },
+  "safety_notes": [
+    {
+      "text": "Use fresh peach flesh only; the pit, stem and leaves are dangerous, and canned peaches are too sugary.",
+      "src": [
+        "akc_peaches"
+      ]
+    },
+    {
+      "text": "Cook oats in plain water with no sugar.",
+      "src": [
+        "akc_oatmeal"
+      ]
+    }
+  ],
+  "image_prompt": "Small round oat cookies flecked with orange peach pieces cooling on a wire rack beside half a fresh peach."
+}

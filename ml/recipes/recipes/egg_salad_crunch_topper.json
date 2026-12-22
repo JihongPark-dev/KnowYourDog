@@ -1,0 +1,68 @@
+{
+  "id": "egg_salad_crunch_topper",
+  "status": "draft",
+  "title": "Egg salad crunch topper",
+  "summary": "Chopped hard-boiled egg mixed with crisp celery and cucumber, with nothing else added.",
+  "kind": "topper",
+  "ingredients": [
+    {
+      "ingredient": "egg",
+      "grams": 100,
+      "note": "2 eggs, hard-boiled, peeled"
+    },
+    {
+      "ingredient": "celery",
+      "grams": 30,
+      "note": "strings removed"
+    },
+    {
+      "ingredient": "cucumber",
+      "grams": 50
+    }
+  ],
+  "steps": [
+    "Chop the hard-boiled eggs finely.",
+    "Dice the celery and cucumber very small.",
+    "Mix together and add a spoonful to your dog's food."
+  ],
+  "active_minutes": 10,
+  "passive_minutes": 0,
+  "yield": {
+    "count": 6,
+    "unit": "portion"
+  },
+  "life_stages": [
+    "adult",
+    "senior"
+  ],
+  "tags": [
+    "no_cook",
+    "high_protein"
+  ],
+  "storage": "Keep covered in the fridge and use within 3 days.",
+  "sources": {
+    "akc_eggs": {
+      "title": "AKC: Can Dogs Eat Eggs? Benefits, Risks, and How to Feed Them",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-eggs/"
+    },
+    "akc_celery": {
+      "title": "AKC: Can Dogs Eat Celery? Benefits, Risks, and Serving Tips",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-celery/"
+    }
+  },
+  "safety_notes": [
+    {
+      "text": "Eggs must be cooked and served with no seasoning.",
+      "src": [
+        "akc_eggs"
+      ]
+    },
+    {
+      "text": "Cut celery into bite-size pieces to prevent choking.",
+      "src": [
+        "akc_celery"
+      ]
+    }
+  ],
+  "image_prompt": "A small bowl of chopped yellow and white egg mixed with tiny green celery and cucumber pieces."
+}

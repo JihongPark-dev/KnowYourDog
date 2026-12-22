@@ -1,0 +1,118 @@
+{
+  "id": "treeing_walker_coonhound",
+  "status": "verified",
+  "reviewed_by": "JihongPark-dev (provisional: owner sign-off, not checked line by line)",
+  "reviewed_on": "2026-12-21",
+  "sources": {
+    "akc": {
+      "title": "American Kennel Club: Treeing Walker Coonhound breed information",
+      "url": "https://www.akc.org/dog-breeds/treeing-walker-coonhound/"
+    }
+  },
+  "facts": {
+    "lifespan_years": {
+      "value": [12, 13],
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "height_cm": {
+      "value": [50.8, 68.6],
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "weight_kg": {
+      "value": [22.7, 31.8],
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "barking": {
+      "value": "high",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "grooming": {
+      "value": "low",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "energy": {
+      "value": "high",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "shedding": {
+      "value": "moderate",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "trainability": {
+      "value": "high",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "bred_for": {
+      "value": "Tracking raccoons and chasing them up trees",
+      "src": [
+        "akc"
+      ]
+    },
+    "temperament": {
+      "value": "Alert, smart, brave and courteous, with huge endurance",
+      "src": [
+        "akc"
+      ]
+    },
+    "coat": {
+      "value": "Short, glossy, smooth coat, dense and hard enough for protection",
+      "src": [
+        "akc"
+      ]
+    }
+  },
+  "health": [],
+  "fun_facts": [
+    {
+      "text": "Among coonhounds it is nicknamed 'The People's Choice'.",
+      "src": [
+        "akc"
+      ]
+    },
+    {
+      "text": "Despite the name, Walkers are fast runners that cover a lot of ground quickly.",
+      "src": [
+        "akc"
+      ]
+    },
+    {
+      "text": "Its competitive drive makes it a star at coonhound competitions.",
+      "src": [
+        "akc"
+      ]
+    }
+  ],
+  "_extracted": {
+    "akc_text": {
+      "Summary": "A smart, brave, and sensible hunter, the Treeing Walker Coonhound is a genuine American favorite, nicknamed “The People’s Choice.” Don’t let the name fool you—Walkers are runners and are capable of covering a lot of ground in a hurry.",
+      "General Appearance": "Characteristics - Called 'the people's choice' among all coonhound breeds, the energetic Treeing Walker is perfectly suited for the task for which it was bred - tracking and treeing wild raccoons in their natural haunts. The breed's competitive spirit makes it an ideal choice for competitive coonhound events where the breed excels. The Treeing Walker Coonhound is alert, intelligent, active, courteous, and courageous with extreme endurance and the desire to perform.",
+      "Coat": "Smooth hair that is glossy and short, yet dense enough for protection while being a close and hard hound coat. Fault - too short or thin or too soft."
+    }
+  },
+  "_review_notes": "2026-12-21: written from the AKC breed page only (no FCI/RKC/CKC page). AKC gives a short summary + standard excerpts; history needs another source (UKC by hand).",
+  "_provisional": true
+}

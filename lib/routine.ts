@@ -32,9 +32,5 @@ export function slotsFor(r: Routine): TaskSlot[] {
 /** Per-day completion: slot id → ISO timestamp when it was checked. */
 export type DayLog = Record<string, string>;
 
-export interface DogProfile {
-  name: string;
-  weightKg: number | null;
-}
-
-export const DEFAULT_DOG: DogProfile = { name: '', weightKg: null };
+// The dog profile moved to lib/dog.ts; re-exported for existing imports.
+export { DEFAULT_DOG, type DogProfile } from './dog';

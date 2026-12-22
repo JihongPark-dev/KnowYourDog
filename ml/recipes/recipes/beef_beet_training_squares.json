@@ -1,0 +1,88 @@
+{
+  "id": "beef_beet_training_squares",
+  "status": "draft",
+  "title": "Beef & beet training squares",
+  "summary": "Lean beef with a small amount of beet, baked soft and cut into tiny ruby-tinted squares.",
+  "kind": "treat",
+  "ingredients": [
+    {
+      "ingredient": "lean_beef",
+      "grams": 150,
+      "note": "95% lean, unseasoned; cooked weight"
+    },
+    {
+      "ingredient": "beets",
+      "grams": 30,
+      "note": "peeled, cooked, finely grated"
+    },
+    {
+      "ingredient": "egg_for_baking",
+      "grams": 50,
+      "note": "1 large egg ≈ 50 g"
+    },
+    {
+      "ingredient": "oats_dry",
+      "grams": 50,
+      "note": "plain rolled oats"
+    }
+  ],
+  "steps": [
+    "Brown the beef in a dry nonstick pan until no pink remains; drain off fat and cool. Heat the oven to 175 °C (350 °F).",
+    "Blend the oats into flour, then blend in the beef, beet and egg.",
+    "Spread 1 cm thick in a parchment-lined pan and bake about 20 minutes, until set.",
+    "Cool, then cut into 1 cm squares."
+  ],
+  "active_minutes": 15,
+  "passive_minutes": 45,
+  "yield": {
+    "count": 90,
+    "unit": "piece"
+  },
+  "life_stages": [
+    "adult",
+    "senior"
+  ],
+  "tags": [
+    "baked",
+    "soft",
+    "high_protein",
+    "training_treat",
+    "make_ahead"
+  ],
+  "storage": "Refrigerate in a sealed container and use within 3 days, or freeze for up to a month.",
+  "sources": {
+    "akc_hamburger": {
+      "title": "AKC: Can Dogs Eat Hamburgers?",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-hamburger/"
+    },
+    "akc_beets": {
+      "title": "AKC: Can Dogs Eat Beets?",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-beets/"
+    },
+    "akc_eggs": {
+      "title": "AKC: Can Dogs Eat Eggs? Benefits, Risks, and How to Feed Them",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-eggs/"
+    }
+  },
+  "safety_notes": [
+    {
+      "text": "Use plain cooked ground beef only: no onion, garlic, salt or toppings, and cut it small.",
+      "src": [
+        "akc_hamburger"
+      ]
+    },
+    {
+      "text": "Peel beets and use small pieces; a day of reddish urine afterwards is harmless.",
+      "src": [
+        "akc_beets"
+      ]
+    },
+    {
+      "text": "Bake until the egg is fully set; serve eggs cooked and unseasoned, never raw.",
+      "src": [
+        "akc_eggs"
+      ]
+    }
+  ],
+  "image_prompt": "Tiny deep-red-brown squares in a neat grid on a cutting board."
+}

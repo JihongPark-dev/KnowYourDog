@@ -1,0 +1,211 @@
+{
+  "id": "ibizan_hound",
+  "status": "verified",
+  "reviewed_by": "JihongPark-dev (provisional: owner sign-off, not checked line by line)",
+  "reviewed_on": "2026-12-21",
+  "sources": {
+    "fci": {
+      "title": "FCI breed standard No. 89: Podenco Ibicenco",
+      "url": "https://www.fci.be/Nomenclature/Standards/089g05-en.pdf"
+    },
+    "rkc": {
+      "title": "The Royal Kennel Club: Ibizan Hound breed information",
+      "url": "https://www.royalkennelclub.com/search/breeds-a-to-z/breeds/hound/ibizan-hound/"
+    },
+    "ckc": {
+      "title": "Canadian Kennel Club: Ibizan Hound breed information",
+      "url": "https://www.ckc.ca/en/breed/ibizan-hound/"
+    },
+    "akc": {
+      "title": "American Kennel Club: Ibizan Hound breed information",
+      "url": "https://www.akc.org/dog-breeds/ibizan-hound/"
+    }
+  },
+  "facts": {
+    "origin": {
+      "value": "Spain (Balearic Islands)",
+      "src": [
+        "fci"
+      ],
+      "auto": true
+    },
+    "bred_for": {
+      "value": "Rabbit hunter working by scent and hearing, often in packs and without guns; also hunts hare and larger game",
+      "src": [
+        "fci"
+      ]
+    },
+    "energy": {
+      "value": "high",
+      "src": [
+        "rkc"
+      ],
+      "auto": true
+    },
+    "grooming": {
+      "value": "low",
+      "src": [
+        "rkc"
+      ],
+      "auto": true
+    },
+    "height_cm": {
+      "value": [60, 72],
+      "src": [
+        "fci"
+      ]
+    },
+    "coat": {
+      "value": "Smooth, rough or long coat; white and red, or solid white or red",
+      "src": [
+        "fci"
+      ]
+    },
+    "temperament": {
+      "value": "Even-tempered, affectionate and loyal; may be reserved with strangers",
+      "src": [
+        "ckc"
+      ]
+    },
+    "lifespan_years": {
+      "value": [11, 14],
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "barking": {
+      "value": "moderate",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "shedding": {
+      "value": "low",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "trainability": {
+      "value": "moderate",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    }
+  },
+  "health": [],
+  "fun_facts": [
+    {
+      "text": "It hunts rabbits by day and night, relying more on scent and hearing than on sight.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "A pack surrounds the game, keeps its distance and only barks once it has seen or heard it; every tail wags fast.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "After catching several thousand rabbits, some dogs refuse to hunt until well rested, which Spanish hunters call 'enconillarse'.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "Packs are usually all females with at most one male, since males squabble and don't cooperate on the hunt.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "Phoenicians, Carthaginians and Romans probably brought these dogs to the Balearic Islands; similar dogs appear in Pharaohs' graves from 3400 BC.",
+      "src": [
+        "fci",
+        "rkc"
+      ]
+    },
+    {
+      "text": "Its original island name is 'Ca Eivissec'.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "Its stiff ears are very mobile and stand straight up when the dog gets excited.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "It is known for a light, 'suspended' trot.",
+      "src": [
+        "fci",
+        "rkc"
+      ]
+    },
+    {
+      "text": "It looks strikingly like Anubis, the jackal-headed Egyptian 'watchdog of the dead'.",
+      "src": [
+        "ckc"
+      ]
+    },
+    {
+      "text": "Ibizans are amazing jumpers with intense prey drive: they need a secure fence, and a reliable recall should never be assumed.",
+      "src": [
+        "ckc"
+      ]
+    }
+  ],
+  "_extracted": {
+    "fci": {
+      "brief historical summary": "This breed originates in the Balearic Islands of Majorca, Ibiza, Minorca and Formentera, where it is known by the original name of « Ca Eivissec ». It is also widely found in Catalonia, round Valencia, in the Roussillon and in the Provence, where it is known by the names Mallorquí, Xarnelo, Mayorquais, Charnegue, Charnegui and Balearic Dog. Probably these dogs were brought to the islands by the Phoenecians, Carthaginians and eventually also the Romans. This dog is a typical primitive and robust representative of one of the oldest still existing breeds. Illustrations of these dogs are found in the graves of the Pharaohs and on objects in museums, so that the existence of the breed can already be proved in the year 3400"
+    },
+    "rkc": {
+      "Size": "Large",
+      "Exercise": "More than 2 hours per day",
+      "Grooming": "Once a week",
+      "Coat length": "Short",
+      "Sheds": "Yes",
+      "Lifespan": "Over 10 years",
+      "Town or country": "Country"
+    },
+    "rkc_text": [
+      "The elegant outline of the Ibizan with its large ears can be seen in the drawings on Ancient Egyptian tombs. He is the rabbit hunter of Ibiza (Podenco Ibicenco) and has been seen in Ibiza and the neighbouring Island of Formentera for thousands of years. The small island population meant a relatively small gene pool which was kept pure and this resulted in consistency in type. There are two types of coat, the smooth and rough. The breed is noted for its relatively straight forehand angulation and light hovering gait.",
+      "Breeds originally used for hunting either by scent or by sight. The scent hounds include the Beagle and Bloodhound and the sight hounds such breeds as the Whippet and Greyhound. Many of them enjoy a significant amount of exercise and can be described as dignified, aloof but trustworthy companions.",
+      "Category 0: Breeds with no NBS colour registration options. Read more about Colour Watch.",
+      "Non-breed-standard colour means that the colour is not accepted within the breed standard and whilst some dogs within the breed may be this colour it is advised to only select a dog that fits within the breed standards for all points.",
+      "Colour is only one consideration when picking a breed or individual dog, health and temperament should always be a priority over colour.",
+      "You can also view the inbreeding coefficient calculation for a puppy's parents, or for a dog you're thinking of breeding from.",
+      "You can read more about the breeding for health framework here, and watch this space as we update and progress this framework to apply to your breed",
+      "Currently no points of concern specific to this breed have been identified for special attention by judges, other than those covered routinely by The Kennel Club breed standard.",
+      "There are not currently any additional breed specific restrictions in place for this breed.",
+      "Looking for an Ibizan Hound? Explore our list of puppies and rescue dogs for sale near you.",
+      "Use our Find a Club service to locate a breed club who can offer support and advice for the breed you're interested in.",
+      "The Royal Kennel Club's Find a Puppy service connects you with breeders who have puppies available. Search our register, and let's help you find your new best friend.",
+      "At Royal Kennel Club Pet Insurance, we want you to focus on getting the best possible treatment for your dog without worrying about the cost."
+    ],
+    "ckc_text": {
+      "Summary": "The Ibizan is a tall, slender, ancient sporting hound breed with distinctive erect mobile ears that possesses a deer-like elegance.",
+      "Origin": "This slender and elegant sporting hound with its erect, mobile ears bears a striking resemblance to Anubis, the Egyptian “watchdog of the dead” and is believed to have originated in Egypt many centuries ago. Many likenesses of this unique breed have been found in tombs. Phoenician traders probably took the hounds to the Balearic island of Ibiza in the pre-Christian era and there in isolation they bred true for many centuries. The Ibizan is prized as a hunter of small game. And, unlike most coursing hounds that hunt by sight, the Ibizan uses sight, scent and hearing when in pursuit.",
+      "Temperament": "The Ibizan is even-tempered, affectionate, and loyal. He is a very trainable and easygoing companion. The Ibizan may be reserved with strangers; wary of strange places but not nervous, shy or aggressive.",
+      "Activity Level": "Strong, fit, lively and vigorous, the Ibizan is well suited to obedience, tracking lure coursing. He exhibits lots of stamina and shows a natural hunting instinct The Ibizan benefits from regular exercise and lots of safe running room.",
+      "Coat": "The cost is short, harsh in texture and may be either smooth or wire.",
+      "Colour": "Lion, Lion & white, Lion with white, Red, Red & white, Red with white, White, White with lion, White with red",
+      "Grooming": "Either coat type needs no more than regular brushing and occasional bath.",
+      "Training, Socialization & Breed Specific Traits": "Ibizans have amazing jumping ability, and need a secure fenced yard. No matter of your skill expertise in training, the intense prey drive in this breed makes it impulsive and ready to run and chase. Recall should never be an “expectation.”",
+      "Health": "The most common health issues affecting the Ibizan Hound are Eye Disease such as cataracts, Bloat / Gastric Dilation and Volvulus (GDV) (also referred to as Gastric Torsion), Allergies, Seizure, Thyroid, orthopedic issues such as hip dysplasia, deafness, and some cancers. Health testing of the parents can reduce the incidence."
+    },
+    "akc_text": {
+      "Summary": "The Ibizan Hound is a lithe and leggy visitor from the dawn of civilization, bred as a rabbit courser on the rocky shores of Spain’s Balearic Islands. World-class sprinters and leapers, Ibizans need ample space to air out their engines.",
+      "General Appearance": "The Ibizan's clean-cut lines, large prick ears and light pigment give it a unique appearance. A hunting dog whose quarry is primarily rabbits, this ancient hound was bred for thousands of years with function being of prime importance. Lithe and racy, the Ibizan possesses a deerlike elegance combined with the power of a hunter. Strong, without appearing heavily muscled, the Ibizan is a hound of moderation. With the exception of the ears, he should not appear extreme or exaggerated.",
+      "Coat": "There are two types of coat; both untrimmed. Short-shortest on head and ears and longest at back of the thighs and under the tail. Wire-haired can be from one to three inches in length with a possible generous mustache. There is more hair on the back, back of thighs, and tail. Both types of coat are hard in texture and neither coat is preferable to the other."
+    }
+  },
+  "_review_notes": "Drafted from the FCI standard and Royal Kennel Club page. Temperament omitted: neither FCI nor RKC describes it. Weight omitted: FCI gives no weight. Fawn is only allowed in rough/long coats (FCI). Lifespan omitted: RKC only states 'Over 10 years'. 2026-12-21 CKC: CKC says the coat is smooth or wire; FCI allows smooth, rough or long. Coat text kept as FCI.",
+  "_provisional": true
+}

@@ -1,0 +1,118 @@
+{
+  "id": "plott_hound",
+  "status": "verified",
+  "reviewed_by": "JihongPark-dev (provisional: owner sign-off, not checked line by line)",
+  "reviewed_on": "2026-12-21",
+  "sources": {
+    "akc": {
+      "title": "American Kennel Club: Plott Hound breed information",
+      "url": "https://www.akc.org/dog-breeds/plott-hound/"
+    }
+  },
+  "facts": {
+    "lifespan_years": {
+      "value": [12, 14],
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "height_cm": {
+      "value": [50.8, 63.5],
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "weight_kg": {
+      "value": [18.1, 27.2],
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "barking": {
+      "value": "high",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "grooming": {
+      "value": "low",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "energy": {
+      "value": "high",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "shedding": {
+      "value": "low",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "trainability": {
+      "value": "high",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "bred_for": {
+      "value": "Hunting hound that holds big game at bay or drives it up a tree",
+      "src": [
+        "akc"
+      ]
+    },
+    "temperament": {
+      "value": "Calm and easy-going at home; bold and tireless on the hunt",
+      "src": [
+        "akc"
+      ]
+    },
+    "coat": {
+      "value": "Smooth, fine, glossy coat that shields against wind and water; a few dogs have a soft undercoat",
+      "src": [
+        "akc"
+      ]
+    }
+  },
+  "health": [],
+  "fun_facts": [
+    {
+      "text": "It is the official state dog of North Carolina.",
+      "src": [
+        "akc"
+      ]
+    },
+    {
+      "text": "Plotts traditionally hunt big game, either holding it at bay or chasing it up a tree.",
+      "src": [
+        "akc"
+      ]
+    },
+    {
+      "text": "Its stamina, agility and determination on the trail come in a streamlined but powerful build.",
+      "src": [
+        "akc"
+      ]
+    }
+  ],
+  "_extracted": {
+    "akc_text": {
+      "Summary": "The Plott Hound, a hound with a curious name and a unique history, is a rugged, relentless hunting dog who is a mellow gentleman at home but fearless, implacable, and bold at work. This eye-catching scenthound is North Carolina’s state dog.",
+      "General Appearance": "A hunting hound of striking color that traditionally brings big game to bay or tree, the Plott is intelligent, alert and confident. Noted for stamina, endurance, agility, determination and aggressiveness when hunting, the powerful, well muscled, yet streamlined Plott combines courage with athletic ability.",
+      "Coat": "Smooth, fine, glossy, but thick enough to provide protection from wind and water. Rare specimens are double coated, with a short, soft, thick inner coat concealed by a longer, smoother and stiffer outer coat."
+    }
+  },
+  "_review_notes": "2026-12-21: written from the AKC breed page only (no FCI/RKC/CKC page). AKC gives a short summary + standard excerpts; history needs another source (UKC by hand).",
+  "_provisional": true
+}

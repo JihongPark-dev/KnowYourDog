@@ -1,0 +1,88 @@
+{
+  "id": "quinoa_pumpkin_training_puffs",
+  "status": "draft",
+  "title": "Quinoa & pumpkin training puffs",
+  "summary": "Light little puffs of quinoa, pumpkin and egg, a meat-free reward for short sessions.",
+  "kind": "treat",
+  "ingredients": [
+    {
+      "ingredient": "quinoa",
+      "grams": 100,
+      "note": "rinsed, cooked in plain water"
+    },
+    {
+      "ingredient": "pumpkin_puree",
+      "grams": 100,
+      "note": "plain, not pie filling"
+    },
+    {
+      "ingredient": "egg_for_baking",
+      "grams": 50,
+      "note": "1 large egg ≈ 50 g"
+    },
+    {
+      "ingredient": "oats_dry",
+      "grams": 30,
+      "note": "plain rolled oats"
+    }
+  ],
+  "steps": [
+    "Heat the oven to 175 °C (350 °F).",
+    "Blend the oats into flour, then mix in the quinoa, pumpkin and egg.",
+    "Drop half-teaspoons onto a lined tray.",
+    "Bake about 15 minutes, until set and lightly golden; cool completely."
+  ],
+  "active_minutes": 10,
+  "passive_minutes": 35,
+  "yield": {
+    "count": 60,
+    "unit": "bite"
+  },
+  "life_stages": [
+    "adult",
+    "senior"
+  ],
+  "tags": [
+    "baked",
+    "soft",
+    "training_treat",
+    "low_calorie",
+    "make_ahead"
+  ],
+  "storage": "Refrigerate in a sealed container and use within 3 days, or freeze for up to a month.",
+  "sources": {
+    "akc_quinoa": {
+      "title": "AKC: Can Dogs Eat Quinoa?",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-quinoa/"
+    },
+    "akc_pumpkin": {
+      "title": "AKC: Can Pumpkin Help Dogs With Diarrhea? Benefits, Dosage, & Tips",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-pumpkin-help-with-dog-diarrhea/"
+    },
+    "akc_eggs": {
+      "title": "AKC: Can Dogs Eat Eggs? Benefits, Risks, and How to Feed Them",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-eggs/"
+    }
+  },
+  "safety_notes": [
+    {
+      "text": "Rinse quinoa and cook it in plain water; start with a small amount and stop if it upsets the stomach.",
+      "src": [
+        "akc_quinoa"
+      ]
+    },
+    {
+      "text": "Use plain pumpkin only, never pumpkin pie filling.",
+      "src": [
+        "akc_pumpkin"
+      ]
+    },
+    {
+      "text": "Bake until the egg is fully set; serve eggs cooked and unseasoned, never raw.",
+      "src": [
+        "akc_eggs"
+      ]
+    }
+  ],
+  "image_prompt": "Small orange puffs with visible quinoa grains on a lined baking tray."
+}

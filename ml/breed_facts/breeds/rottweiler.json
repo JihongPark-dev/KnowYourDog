@@ -1,0 +1,217 @@
+{
+  "id": "rottweiler",
+  "status": "verified",
+  "reviewed_by": "JihongPark-dev (provisional: owner sign-off, not checked line by line)",
+  "reviewed_on": "2026-12-20",
+  "sources": {
+    "fci": {
+      "title": "FCI breed standard No. 147: Rottweiler",
+      "url": "https://www.fci.be/Nomenclature/Standards/147g02-en.pdf"
+    },
+    "rkc": {
+      "title": "The Royal Kennel Club: Rottweiler breed information",
+      "url": "https://www.royalkennelclub.com/search/breeds-a-to-z/breeds/working/rottweiler/"
+    },
+    "ckc": {
+      "title": "Canadian Kennel Club: Rottweiler breed information",
+      "url": "https://www.ckc.ca/en/breed/rottweiler/"
+    },
+    "akc": {
+      "title": "American Kennel Club: Rottweiler breed information",
+      "url": "https://www.akc.org/dog-breeds/rottweiler/"
+    }
+  },
+  "facts": {
+    "weight_kg": {
+      "value": [42.0, 50.0],
+      "src": [
+        "fci"
+      ],
+      "auto": true
+    },
+    "height_cm": {
+      "value": [56, 68],
+      "src": [
+        "fci"
+      ]
+    },
+    "origin": {
+      "value": "Germany",
+      "src": [
+        "fci"
+      ],
+      "auto": true
+    },
+    "bred_for": {
+      "value": "Cattle driving and guarding; now companion, service and working dog",
+      "src": [
+        "fci"
+      ]
+    },
+    "energy": {
+      "value": "high",
+      "src": [
+        "rkc"
+      ],
+      "auto": true
+    },
+    "grooming": {
+      "value": "low",
+      "src": [
+        "rkc"
+      ],
+      "auto": true
+    },
+    "temperament": {
+      "value": "Good-natured, devoted, steady and fearless",
+      "src": [
+        "fci"
+      ]
+    },
+    "coat": {
+      "value": "Coarse, dense, flat medium-length top coat over a hidden undercoat; black with rich tan markings",
+      "src": [
+        "fci"
+      ]
+    },
+    "lifespan_years": {
+      "value": [9, 10],
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "barking": {
+      "value": "low",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "shedding": {
+      "value": "moderate",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "trainability": {
+      "value": "high",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    }
+  },
+  "health": [
+    {
+      "condition": "Recommended health screening",
+      "note": "Breeding dogs of this breed are recommended to have: DNA test for juvenile laryngeal paralysis and polyneuropathy (JLPP); DNA test for leukoencephalomyelopathy (LEMP-2); Elbow testing (for elbow dysplasia) using the BVA/KC Elbow Dysplasia Scheme; Eye testing using the BVA/KC/ISDS Eye Scheme; Hip testing (for hip dysplasia) using the BVA/KC Hip Dysplasia Scheme. Ask the breeder for results.",
+      "src": [
+        "rkc"
+      ],
+      "auto": true
+    }
+  ],
+  "fun_facts": [
+    {
+      "text": "The breed is named after the German town of Rottweil and was once known as the 'Rottweil butcher's dog'.",
+      "src": [
+        "fci",
+        "ckc"
+      ]
+    },
+    {
+      "text": "Farmers returning from market would tie their money bags to their Rottweiler's collar to keep them safe from robbers.",
+      "src": [
+        "rkc",
+        "ckc"
+      ]
+    },
+    {
+      "text": "Rottweilers were officially recognised as police dogs in 1910.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "Its ancestors were mastiff-type dogs that drove and guarded the cattle feeding Roman legions on their march across Europe.",
+      "src": [
+        "ckc"
+      ]
+    },
+    {
+      "text": "Some of those dogs stayed at Roman outposts such as Rottweil, where they mixed with local herding dogs.",
+      "src": [
+        "ckc"
+      ]
+    },
+    {
+      "text": "When mechanised transport took over cattle droving, the breed nearly disappeared until fans of rare breeds revived it.",
+      "src": [
+        "ckc"
+      ]
+    },
+    {
+      "text": "Besides police work, Rottweilers have served as war dogs.",
+      "src": [
+        "ckc"
+      ]
+    }
+  ],
+  "_review_links": [
+    "https://en.wikipedia.org/wiki/Rottweiler"
+  ],
+  "_review_notes": "Drafted from the FCI standard and/or Royal Kennel Club page. Weight from FCI is one value per sex (males 50 kg, females ~42 kg), shown as a range. Lifespan: RKC says 'under 10 years'.",
+  "_extracted": {
+    "fci": {
+      "brief historical summary": "The Rottweiler is considered to be one of the oldest dog breeds. Its origin goes back to Roman times. These dogs were kept as herder or driving dogs. They marched over the Alps with the Roman legions, protecting the humans and driving their cattle. In the region of Rottweil, these dogs met and mixed with the native dogs in a natural crossing. The main task of the Rottweiler now became the driving and guarding of the herds of cattle and the defense of their masters and their property. This breed acquired its name from the old free city of Rottweil and was known as the « Rottweil butcher’s dog’ ». The butchers bred this type of dog purely for performance and usefulness. In due course, a first rate watch and driving dog evolved which could also be used as a draught dog. When, at the beginning of the twentieth century, various breeds were needed for police service, the Rottweiler was amongst those tested. It soon became evident that the breed was highly suitable for the tasks set by police service and therefore they were officially recognized as police dogs in 1910. Rottweiler breeders aim at a dog of abundant strength, black coated with clearly defined rich tan markings, whose powerful appearance does not lack nobility, and which is exceptionally well suited to being a companion, service, rescue and working dog.",
+      "temperament": "The Rottweiler is good- natured, placid in basic disposition, very devoted, obedient, biddable and eager to work. His appearance is natural and rustic, his behaviour self-assured, steady and fearless. He reacts to his surroundings with great alertness and at the same time even- tempered.",
+      "general appearance": "The Rottweiler is a medium to large size, stalwart dog, neither heavy nor light and neither leggy nor weedy. His correctly proportioned, compact and powerful build leads to the conclusion of great strength, agility and endurance.",
+      "size and weight": "Height at withers: For males is 61 - 68 cm. 61 - 62 cm is small 63 - 64 cm medium height. 65 - 66 cm is large - correct height 67 - 68 cm very large. Weight: 50 kg. Height at withers: For bitches is 56 - 63 cm. 56 - 57 cm is small 58 - 59 cm medium height. 60 - 61 cm is large - correct height 62 - 63 cm very large. Weight: Approximately 42 kg."
+    },
+    "rkc": {
+      "Size": "Large",
+      "Exercise": "More than 2 hours per day",
+      "Grooming": "Once a week",
+      "Coat length": "Short",
+      "Sheds": "Yes",
+      "Lifespan": "Under 10 years",
+      "Town or country": "Either"
+    },
+    "rkc_text": [
+      "It is thought that the Roman army, marching north on their campaigns, took cattle with them to provide meat and so their herding dogs accompanied them. As the herd diminished, the dogs became redundant and were often left behind. The town of Rottweil in Southwest Germany was for centuries a livestock market and the breed was developed there by cattle dealers and farmers who wanted a strong drovers' dog, which could also act as a guard dog against robbers. The mastiff-type dogs inherited from the Romans, mixed with some sheepdog blood, lead to the creation of the Rottweiler. The Rottweiler proved excellent in both disciplines, combining the athletic movement and stamina of a drovers’ dog with a courageous temperament.",
+      "Farmers on their way home from market, fearful of having their money bags stolen, attached them to a collar around the dog's neck – a very safe place as the Rottweiler is territorial and protective of his owner and his property.",
+      "Sadly, the breed has often suffered from bad press: the Rottweiler became very popular, often with those seeking a macho image. The breed needs responsible and intelligent owners who can harness the Rottweiler’s intelligence and activity. A well-trained Rottweiler makes a wonderful family companion.",
+      "In modern times the Rottweiler has been used by the armed forces and by the police.",
+      "Over the centuries these dogs were selectively bred to become guards and search and rescue dogs. Arguably, the working group consists of some of the most heroic canines in the world, aiding humans in many walks of life, including the Boxer, Great Dane and St. Bernard. This group consists of the real specialists in their field who excel in their line of work.",
+      "Category 0: Breeds with no NBS colour registration options. Read more about Colour Watch.",
+      "Colour is only one consideration when picking a breed or individual dog, health and temperament should always be a priority over colour.",
+      "This breed can be affected by conformational concerns, more information can be found here",
+      "You can also view the inbreeding coefficient calculation for a puppy's parents, or for a dog you're thinking of breeding from.",
+      "You can read more about the breeding for health framework here, and watch this space as we update and progress this framework to apply to your breed",
+      "There are not currently any additional breed specific restrictions in place for this breed.",
+      "Looking for a Rottweiler? Explore our list of puppies and rescue dogs for sale near you.",
+      "Use our Find a Club service to locate a breed club who can offer support and advice for the breed you're interested in.",
+      "The Royal Kennel Club's Find a Puppy service connects you with breeders who have puppies available. Search our register, and let's help you find your new best friend.",
+      "At Royal Kennel Club Pet Insurance, we want you to focus on getting the best possible treatment for your dog without worrying about the cost."
+    ],
+    "ckc_text": {
+      "Summary": "Some of the descendants of the powerful dogs that drove and guarded the cattle that accompanied the Roman army in its march across Europe were left behind to guard outposts along the route.",
+      "Origin": "Beef to feed the Roman legions travelled ‘on the hoof’ and the soldiers used mastiff-type dogs to drive and guard the cattle on the journey across Europe. Some were left behind to guard outposts established along the way. One of these was in the community of Rottweil, Germany, which became the centre of a cattle-producing area. There, the mastiff-type dogs interbred with local herding dogs to become a strong breed known as ‘the butcher’s dog of Rottweil’ because the dog wore his master’s money on his collar on the way to market and drove the cattle home on the return trip. When mechanized transport threatened to put the breed out of work, the Rottweiler might have disappeared had it not been for an interest in preserving rare and unusual breeds. The rediscovered Rottweiler proved useful in many other ways such as a police dog, a war dog and the consummate protection and guard dog.",
+      "Temperament": "The Rottweiler is an aloof, fearless dog that maintains an air of self-assurance. They are calm and confident, and possess an inherent desire to protect home and family.",
+      "Activity Level": "Willingness to work is bred into the Rottweiler. Due to their size, they do well with fenced areas to get lots of safe, outdoor exercise.",
+      "Coat": "The Rottweiler has a straight, coarse, dense, medium-length outer coat with a softer undercoat present on the neck and thighs.",
+      "Colour": "Black & mahogany, Black & tan, Black, mahogany markings, Black, tan markings",
+      "Grooming": "Weekly, thorough brushing is needed.",
+      "Training, Socialization & Breed Specific Traits": "The well-bred Rottweiler is a devoted family dog. Early obedience training and socialization is recommended.",
+      "Health": "Rottweilers should come from reputable breeders. Breeders must health test all of their breeding pairs with OFA or an equivalent organization. At a minimum they must test and have valid proof (posted on OFA site or official certificates available) of testing for: hips, elbows, heart, eyes, Juvenile Laryngeal Paralysis & Polyneuropathy (JPLL) and LEMP"
+    },
+    "akc_text": {
+      "Summary": "The Rottweiler is a robust working breed of great strength descended from the mastiffs of the Roman legions. A gentle playmate and protector within the family circle, the Rottie observes the outside world with a self-assured aloofness.",
+      "General Appearance": "The ideal Rottweiler is a medium large, robust and powerful dog, black with clearly defined rust markings. His compact and substantial build denotes great strength, agility and endurance. Dogs are characteristically more massive throughout with larger frame and heavier bone than bitches. Bitches are distinctly feminine, but without weakness of substance or structure.",
+      "Coat": "Outer coat is straight, coarse, dense, of medium length and lying flat. Undercoat should be present on neck and thighs, but the amount is influenced by climatic conditions. Undercoat should not show through outer coat. The coat is shortest on head, ears and legs, longest on breeching. The Rottweiler is to be exhibited in the natural condition with no trimming."
+    }
+  },
+  "_provisional": true
+}

@@ -1,0 +1,64 @@
+{
+  "id": "senior_salmon_pumpkin_mash",
+  "status": "draft",
+  "title": "Salmon & pumpkin mash",
+  "summary": "Flaked cooked salmon stirred into plain pumpkin for a soft, colorful topper.",
+  "kind": "topper",
+  "ingredients": [
+    {
+      "ingredient": "salmon",
+      "grams": 120,
+      "note": "cooked, boneless, skinless"
+    },
+    {
+      "ingredient": "pumpkin_puree",
+      "grams": 150,
+      "note": "plain, not pie filling"
+    }
+  ],
+  "steps": [
+    "Bake or poach the salmon until cooked through and it flakes easily; let it cool.",
+    "Flake it finely and check carefully for any bones.",
+    "Mash the salmon into the pumpkin until evenly mixed and soft."
+  ],
+  "active_minutes": 10,
+  "passive_minutes": 20,
+  "yield": {
+    "count": 14,
+    "unit": "tablespoon"
+  },
+  "life_stages": [
+    "adult",
+    "senior"
+  ],
+  "tags": [
+    "soft",
+    "make_ahead"
+  ],
+  "storage": "Refrigerate in a sealed container and use within 3 days, or freeze for up to a month.",
+  "sources": {
+    "akc_salmon": {
+      "title": "AKC: Can Dogs Eat Salmon?",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-salmon/"
+    },
+    "akc_pumpkin": {
+      "title": "AKC: Can Pumpkin Help Dogs With Diarrhea? Benefits, Dosage, & Tips",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-pumpkin-help-with-dog-diarrhea/"
+    }
+  },
+  "safety_notes": [
+    {
+      "text": "Salmon must be fully cooked and boneless; never feed it raw.",
+      "src": [
+        "akc_salmon"
+      ]
+    },
+    {
+      "text": "Use plain pumpkin only, never pumpkin pie filling.",
+      "src": [
+        "akc_pumpkin"
+      ]
+    }
+  ],
+  "image_prompt": "Bright orange pumpkin mash with flakes of pink salmon mixed through, in a small ceramic bowl."
+}

@@ -1,0 +1,80 @@
+{
+  "id": "beet_carrot_cucumber_slaw",
+  "status": "draft",
+  "title": "Beet, carrot & cucumber slaw",
+  "summary": "A crunchy slaw of grated carrot and cucumber with just a little cooked beet for color.",
+  "kind": "topper",
+  "ingredients": [
+    {
+      "ingredient": "carrot",
+      "grams": 100,
+      "note": "peeled, grated"
+    },
+    {
+      "ingredient": "cucumber",
+      "grams": 100,
+      "note": "washed, grated and squeezed"
+    },
+    {
+      "ingredient": "beets",
+      "grams": 30,
+      "note": "cooked, peeled, grated"
+    }
+  ],
+  "steps": [
+    "Grate the carrot and cucumber; squeeze extra water out of the cucumber.",
+    "Grate a small piece of cooked, peeled beet.",
+    "Mix everything together and spoon a little on top of your dog's food."
+  ],
+  "active_minutes": 10,
+  "passive_minutes": 0,
+  "yield": {
+    "count": 12,
+    "unit": "tablespoon"
+  },
+  "life_stages": [
+    "adult",
+    "senior"
+  ],
+  "tags": [
+    "no_cook",
+    "low_calorie",
+    "crunchy"
+  ],
+  "storage": "Refrigerate in a sealed container and use within 2 days.",
+  "sources": {
+    "akc_beets": {
+      "title": "AKC: Can Dogs Eat Beets?",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-beets/"
+    },
+    "akc_carrots": {
+      "title": "AKC: Can Dogs Eat Carrots? Are Carrots Good for Dogs? Can Dogs Have Carrots?",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-carrots/"
+    },
+    "akc_cucumber": {
+      "title": "AKC: Can Dogs Eat Cucumbers?",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-cucumbers/"
+    }
+  },
+  "safety_notes": [
+    {
+      "text": "Carrots are a low-calorie vegetable that dogs can enjoy plain.",
+      "src": [
+        "akc_carrots"
+      ]
+    },
+    {
+      "text": "Cucumber is very low in calories and full of water.",
+      "src": [
+        "akc_cucumber"
+      ]
+    },
+    {
+      "text": "Peel beets and cut them small; a reddish tint in urine for a day afterwards is harmless.",
+      "src": [
+        "akc_beets"
+      ]
+    }
+  ],
+  "image_prompt": "A small mound of grated orange carrot and pale cucumber slaw streaked with deep pink beet."
+}

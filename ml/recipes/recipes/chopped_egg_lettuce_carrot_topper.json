@@ -1,0 +1,79 @@
+{
+  "id": "chopped_egg_lettuce_carrot_topper",
+  "status": "draft",
+  "title": "Chopped egg, lettuce & carrot topper",
+  "summary": "A hard-boiled egg chopped fine with lettuce and grated carrot for a quick, colorful topper.",
+  "kind": "topper",
+  "ingredients": [
+    {
+      "ingredient": "egg",
+      "grams": 100,
+      "note": "2 eggs, hard-boiled, peeled"
+    },
+    {
+      "ingredient": "lettuce",
+      "grams": 40,
+      "note": "washed, finely chopped"
+    },
+    {
+      "ingredient": "carrot",
+      "grams": 50,
+      "note": "peeled, grated"
+    }
+  ],
+  "steps": [
+    "Hard-boil the eggs for 10–12 minutes until both white and yolk are firm; cool in cold water and peel.",
+    "Chop the eggs finely.",
+    "Toss with finely chopped lettuce and grated carrot, then spoon a little over food."
+  ],
+  "active_minutes": 10,
+  "passive_minutes": 12,
+  "yield": {
+    "count": 12,
+    "unit": "tablespoon"
+  },
+  "life_stages": [
+    "adult",
+    "senior"
+  ],
+  "tags": [
+    "stovetop",
+    "high_protein"
+  ],
+  "storage": "Refrigerate in a sealed container and use within 3 days.",
+  "sources": {
+    "akc_carrots": {
+      "title": "AKC: Can Dogs Eat Carrots? Are Carrots Good for Dogs? Can Dogs Have Carrots?",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-carrots/"
+    },
+    "akc_eggs": {
+      "title": "AKC: Can Dogs Eat Eggs? Benefits, Risks, and How to Feed Them",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-eggs/"
+    },
+    "akc_lettuce": {
+      "title": "AKC: Can Dogs Eat Lettuce?",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-lettuce/"
+    }
+  },
+  "safety_notes": [
+    {
+      "text": "Cook eggs all the way through and add no seasoning.",
+      "src": [
+        "akc_eggs"
+      ]
+    },
+    {
+      "text": "Wash lettuce and chop it small; plain leaves only, and too much may cause diarrhea.",
+      "src": [
+        "akc_lettuce"
+      ]
+    },
+    {
+      "text": "Carrots are a low-calorie vegetable that dogs can enjoy plain.",
+      "src": [
+        "akc_carrots"
+      ]
+    }
+  ],
+  "image_prompt": "Finely chopped egg white and yolk with green lettuce and orange carrot shreds in a small dish."
+}

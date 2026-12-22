@@ -1,0 +1,81 @@
+{
+  "id": "senior_chicken_green_bean_stew",
+  "status": "draft",
+  "title": "Soft chicken & green bean stew",
+  "summary": "A gentle stew of chicken, rice, green beans and carrot, simmered until every piece is soft.",
+  "kind": "special_meal",
+  "ingredients": [
+    {
+      "ingredient": "chicken_breast",
+      "grams": 150,
+      "note": "cooked, boneless, skinless"
+    },
+    {
+      "ingredient": "white_rice",
+      "grams": 100,
+      "note": "cooked"
+    },
+    {
+      "ingredient": "green_beans",
+      "grams": 100,
+      "note": "plain, trimmed, cut small"
+    },
+    {
+      "ingredient": "carrot",
+      "grams": 60,
+      "note": "peeled, finely diced"
+    },
+    {
+      "ingredient": "water",
+      "grams": 300
+    }
+  ],
+  "steps": [
+    "Simmer the chicken in the water until cooked through with no pink inside; lift it out and shred finely.",
+    "Simmer the green beans and carrot in the same water for about 12 minutes, until very soft.",
+    "Add the shredded chicken and rice and warm through for 2–3 minutes.",
+    "Cool to lukewarm and check that no pieces are large before serving."
+  ],
+  "active_minutes": 15,
+  "passive_minutes": 25,
+  "yield": {
+    "count": 4,
+    "unit": "portion"
+  },
+  "life_stages": [
+    "adult",
+    "senior"
+  ],
+  "tags": [
+    "stovetop",
+    "soft",
+    "high_protein",
+    "winter"
+  ],
+  "storage": "Refrigerate in a sealed container and use within 3 days, or freeze for up to a month.",
+  "sources": {
+    "akc_chicken": {
+      "title": "AKC: Can Dogs Eat Chicken?",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-chicken/"
+    },
+    "akc_green_beans": {
+      "title": "AKC: Can Dogs Eat Green Beans?",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-have-green-beans/"
+    }
+  },
+  "safety_notes": [
+    {
+      "text": "Use boneless, skinless chicken with no seasoning, cooked all the way through.",
+      "src": [
+        "akc_chicken"
+      ]
+    },
+    {
+      "text": "Use plain, unsalted green beans.",
+      "src": [
+        "akc_green_beans"
+      ]
+    }
+  ],
+  "image_prompt": "A shallow bowl of soft stew with shredded chicken, white rice, short green bean pieces and tiny carrot cubes."
+}

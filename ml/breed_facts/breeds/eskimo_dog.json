@@ -1,0 +1,221 @@
+{
+  "id": "eskimo_dog",
+  "status": "verified",
+  "reviewed_by": "JihongPark-dev (provisional: owner sign-off, not checked line by line)",
+  "reviewed_on": "2026-12-21",
+  "sources": {
+    "fci": {
+      "title": "FCI breed standard No. 211: Canadian Eskimo Dog",
+      "url": "https://www.fci.be/Nomenclature/Standards/211g05-en.pdf"
+    },
+    "rkc": {
+      "title": "The Royal Kennel Club: Eskimo Dog breed information",
+      "url": "https://www.royalkennelclub.com/search/breeds-a-to-z/breeds/working/canadian-eskimo-dog/"
+    },
+    "ckc": {
+      "title": "Canadian Kennel Club: Eskimo Dog breed information",
+      "url": "https://www.ckc.ca/en/breed/canadian-eskimo-dog/"
+    },
+    "akc": {
+      "title": "American Kennel Club: Eskimo Dog breed information",
+      "url": "https://www.akc.org/dog-breeds/canadian-eskimo-dog/"
+    }
+  },
+  "facts": {
+    "origin": {
+      "value": "Canada",
+      "src": [
+        "fci"
+      ],
+      "auto": true
+    },
+    "bred_for": {
+      "value": "Inuit sled, pack and hunting dog of the Canadian Arctic",
+      "src": [
+        "fci",
+        "rkc"
+      ]
+    },
+    "height_cm": {
+      "value": [50.0, 70.0],
+      "src": [
+        "fci"
+      ],
+      "auto": true
+    },
+    "weight_kg": {
+      "value": [18.0, 40.0],
+      "src": [
+        "fci"
+      ],
+      "auto": true
+    },
+    "energy": {
+      "value": "high",
+      "src": [
+        "rkc"
+      ],
+      "auto": true
+    },
+    "grooming": {
+      "value": "low",
+      "src": [
+        "rkc"
+      ],
+      "auto": true
+    },
+    "temperament": {
+      "value": "Tough and hard-working; quietly friendly with adults and strongly pack-minded",
+      "src": [
+        "fci"
+      ]
+    },
+    "coat": {
+      "value": "Thick double coat with stiff guard hairs 7-15 cm long over very dense underfur; many colours; males grow a mane",
+      "src": [
+        "fci"
+      ]
+    },
+    "lifespan_years": {
+      "value": [10, 15],
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "shedding": {
+      "value": "high",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "trainability": {
+      "value": "moderate",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    }
+  },
+  "health": [
+    {
+      "condition": "Recommended health screening",
+      "note": "Breeding dogs of this breed are recommended to have: Hip testing (for hip dysplasia) using the BVA/KC Hip Dysplasia Scheme. Ask the breeder for results.",
+      "src": [
+        "rkc"
+      ],
+      "auto": true
+    }
+  ],
+  "fun_facts": [
+    {
+      "text": "A single dog could haul 45-80 kg and cover 15 to 70 miles a day.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "Inuit hunters used these dogs to find seal breathing holes and to hold musk ox and polar bears at bay.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "The breed has lived and worked alongside the Thule Inuit culture for some 1,100 to 2,000 years.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "Its traditional diet was seal, walrus, fish or caribou.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "Faster Siberian Huskies for sled racing, then snowmobiles in the 1960s, pushed it toward extinction until the Canadian Kennel Club and others stepped in.",
+      "src": [
+        "rkc"
+      ]
+    },
+    {
+      "text": "Today's dogs descend from a government-funded project that bought dogs from Inuit on the Boothia and Melville peninsulas and Baffin Island.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "Puppies reach working size at around seven months but keep maturing until they are at least three.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "It reacts very strongly to food, work and play, so its standard says it is a companion for adults rather than a child's pet.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "The Inuit call this dog 'Qimmiq'.",
+      "src": [
+        "ckc"
+      ]
+    },
+    {
+      "text": "No other breed has worked on expeditions at both poles: the Arctic and the Antarctic.",
+      "src": [
+        "ckc"
+      ]
+    }
+  ],
+  "_extracted": {
+    "fci": {
+      "brief historical summary": "The breed has an 1100 to 2000 year history of being interdependent with the Thule culture of Inuit (Eskimo people) who, following the Dorset culture, occupied the coastal and archipelago area of what is now Arctic Canada. Although within the spitz family of dogs, the Canadian Eskimo Dog’s origin prior to this is lost in the Inuit prehistory which includes the migration of the Mongolian race from the Asian continent to North America. The existing strain of Canadian Eskimo Dog originated from stock primarily bred by the Eskimo Dog Research Foundation in the Northwest Territories. The foundation’s work over a six-year period was primarily funded by the Governments of Canada and the Northwest Territories and involved the purchase of specimens from the remnant population of dogs kept by the Inuit of the Boothia Peninsula, Melville Peninsula and parts of Baffin Island. The Canadian Eskimo Dog, as a primitive dog, is primarily a carnivorous breed, whose natural diet consisted of seal, walrus, fish, or caribou.",
+      "temperament": "The temperament of the Canadian Eskimo Dog should reflect the tough, hard-working breed that he is. He is not to be viewed as a domestic pet but rather as a primitive dog originally domesticated by Inuit for specific tasks in a harsh arctic environment. In general disposition, the mature Canadian Eskimo Dog is gentle and affectionate with the average individual, enjoying attention. Even with total strangers the dogs are rarely standoffish. Usually they will exhibit a rather quiet friendliness and harmless curiosity or become completely distant. The dog is very pack oriented and if raised as a group, dominant and subordinate roles will be acted out under the leadership of a totally dominant or boss dog. Behaviour within a group or pack is usually well structured and controlled but it is not uncommon to see battle scars or torn ears on dogs originating from kennel areas where the dogs are raised in groups or packs. Compared to modern domestic breeds, the Canadian Eskimo Dog has an almost over response to any stimulus whether it be food, work, defense or play. For this reason, the dog should be a companion for adults and is not to be considered a child’s pet.",
+      "general appearance": "The Canadian Eskimo Dog is a powerfully built, moderately sized dog with a thick neck and chest and medium length legs. Typical of the spitz family of dogs he has a wedge-shaped head held high with thick erect ears. The eyes are obliquely set giving a serious appearance. The dog has a bushy tail carried up or curled over the back. Of almost equal height at the hips as at the withers, medium to large boned and well muscled the dog displays a majestic and powerful physique giving the impression that he is not built for speed but rather for hard work. Above all the body should be muscled and not fat. Females will have a smaller and less muscled body than the males. During the winter the body is thickly clothed with an outer coat of straight or erect hair; below is dense underfur which enables the animal to easily withstand the rigours of high latitudes. A mane-like growth of longer hair over the neck and shoulder will appear on male specimens. The whole conformation of the Canadian Eskimo Dog should be one of strength, power and endurance balanced with agility, alertness and boldness. The female of the breed will usually have a shorter coat than the male and will always be significantly smaller than the male. As young bitches, they will be finer boned giving among other things a narrower head which tends to produce a friendlier looking face than with males. Both males and females of the breed are known to have a rapid growth rate reaching working size around seven months. Howeve",
+      "size and weight": "Height at the withers: Males: 58-70 cm Females: 50-60 cm Weight: Males: 30-40 kg Females: 18-30 kg"
+    },
+    "rkc": {
+      "Size": "Medium",
+      "Exercise": "More than 2 hours per day",
+      "Grooming": "Once a week",
+      "Coat length": "Short",
+      "Sheds": "Yes",
+      "Lifespan": "Over 10 years",
+      "Town or country": "Country"
+    },
+    "rkc_text": [
+      "This is the ancient sled dog of the Canadian Arctic regions, a powerful dog of spitz features which possesses strength and stamina, and is built for long distance work rather than speed. The introduction of the faster Siberian Husky into Canada for the popular sport of sledding led to a decline in the popularity of the Canadian Eskimo Dog. The advent of the snowmobile in the 1960s further threatened the population of the breed. The Canadian Kennel Club stepped in with other associations to protect the breed and ensure its survival. Numbers are still relatively small and few are seen as domestic pets.",
+      "Over the centuries these dogs were selectively bred to become guards and search and rescue dogs. Arguably, the working group consists of some of the most heroic canines in the world, aiding humans in many walks of life, including the Boxer, Great Dane and St. Bernard. This group consists of the real specialists in their field who excel in their line of work.",
+      "Category 0: Breeds with no NBS colour registration options. Read more about Colour Watch.",
+      "Non-breed-standard colour means that the colour is not accepted within the breed standard and whilst some dogs within the breed may be this colour it is advised to only select a dog that fits within the breed standards for all points.",
+      "Colour is only one consideration when picking a breed or individual dog, health and temperament should always be a priority over colour.",
+      "You can also view the inbreeding coefficient calculation for a puppy's parents, or for a dog you're thinking of breeding from.",
+      "You can read more about the breeding for health framework here, and watch this space as we update and progress this framework to apply to your breed",
+      "There are not currently any additional breed specific restrictions in place for this breed.",
+      "Currently no points of concern specific to this breed have been identified for special attention by judges, other than those covered routinely by The Kennel Club's breed standard.",
+      "Looking for a Canadian Eskimo Dog? Explore our list of puppies and rescue dogs for sale near you.",
+      "Use our Find a Club service to locate a breed club who can offer support and advice for the breed you're interested in.",
+      "The Royal Kennel Club's Find a Puppy service connects you with breeders who have puppies available. Search our register, and let's help you find your new best friend.",
+      "At Royal Kennel Club Pet Insurance, we want you to focus on getting the best possible treatment for your dog without worrying about the cost."
+    ],
+    "ckc_text": {
+      "Summary": "A strong working sled dog of the Canadian Arctic, the Canadian Eskimo Dog has a history dating back about 2,000 years and is the only breed to have been used for expeditions in both the Arctic as well as Antarctica.",
+      "Origin": "A dog of the Canadian Arctic, the Canadian Eskimo Dog is called ‘Qimmiq’ by the Inuit. The breed proved popular with Arctic explorers and earned a reputation as a sled dog that could pull the heaviest loads over the greatest distances on the least amount of food. As snowmobiles gained favour, the number of Eskimo Dogs declined dramatically. In the 1970s, a project headed by William Carpenter and funded by The Canadian Kennel Club, the Canada Council and private individuals saved the breed from extinction. The breed remains very rare to this day and is still considered to be endangered.",
+      "Temperament": "Though a primitive dog, the Canadian Eskimo Dog has had a long association with humans and is a gentle and affectionate companion. The breed can be overly responsive to any stimuli and are best suited to an adult or an active household. In true northern fashion, they can be vocal at times. The breed does not adapt well to temperate climates.",
+      "Activity Level": "These powerful dogs were born to pull and will go all day in harness. They need lots of outdoor exercise and revel in sub-freezing temperatures.",
+      "Coat": "The coat is thick and dense with hard, stiff guard hairs. It varies from 3-6 in (7.5-15 cm) in length with a thick, mane-like growth over the neck and shoulders. The dense undercoat protects the dog from extreme temperatures.",
+      "Colour": "Black & white, Brown & black, Buff, Buff & black, Buff & grey, Buff & white, Cinnamon, Cinnamon & black, Cinnamon & grey, Cinnamon & white, Dark grey, Dark grey & white, Grey & white, Greyish white, Light grey, Red, Red & white, Sable, Sable & white, Silver grey, White, White & black, White & buff, White & cinnamon, White & dark grey, White & grey, White & red",
+      "Grooming": "Normal brushing may suffice most of the year but when the Canadian Eskimo Dog drops his dense undercoat with the approach of warmer weather, it’s imperative to use a coat rake to keep him clear of mats that can quickly form.",
+      "Training, Socialization & Breed Specific Traits": "This is a very active and intelligent breed that must be worked in ways that reflect its intended purposes. Sledding, skijoring, drafting are all excellent activities to be involved in with your CED. Proper socialization is highly recommended and finding a trainer that has experience with the breed or with sled dogs in general is also advisable.",
+      "Health": "Older dogs can be affected by hip dysplasia, arthritis and cataracts. Heat intolerance can be an issue in temperate climates."
+    },
+    "akc_text": {
+      "Summary": "The AKC is the recognized and trusted expert in breed, health and training information for dogs."
+    }
+  },
+  "_review_notes": "Drafted from the FCI standard and Royal Kennel Club page. Lifespan omitted: RKC only states 'Over 10 years'. RKC lists coat length 'Short' while FCI describes a 7-15 cm outer coat; coat text follows FCI.",
+  "_provisional": true
+}

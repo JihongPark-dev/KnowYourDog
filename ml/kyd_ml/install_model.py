@@ -38,6 +38,11 @@ def main() -> None:
     shutil.copy2(src / "breed_labels.json", dest / "breed_labels.json")
     (REPO / "lib" / "breed" / "customModel.ts").write_text(TEMPLATE.format(input_size=int(meta["input_size"])))
     print(f"installed {len(meta['labels'])}-class model; run the app to use it")
+    # D-013: breed facts must keep up with the model's classes. Show the gap right away.
+    from .breed_facts import known_breeds, load_all, model_coverage
+
+    print("\n".join(model_coverage([d for _, d in load_all()], known_breeds())))
+    print("fill gaps: python -m kyd_ml.fact_sources autofill --all, then write + review (ml/breed_facts/README.md)")
 
 
 if __name__ == "__main__":

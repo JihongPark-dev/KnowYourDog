@@ -1,0 +1,70 @@
+{
+  "id": "eggplant_zucchini_mash",
+  "status": "draft",
+  "title": "Eggplant & zucchini mash",
+  "summary": "Peeled eggplant and zucchini cooked soft and mashed together into a mild, silky spoonful.",
+  "kind": "topper",
+  "ingredients": [
+    {
+      "ingredient": "eggplant",
+      "grams": 100,
+      "note": "peeled, cubed"
+    },
+    {
+      "ingredient": "zucchini",
+      "grams": 150,
+      "note": "washed, cubed"
+    },
+    {
+      "ingredient": "water",
+      "grams": 300
+    }
+  ],
+  "steps": [
+    "Peel the eggplant and cut it and the zucchini into small cubes.",
+    "Simmer in the water for 10–12 minutes until very soft, then drain well.",
+    "Mash until smooth and let cool.",
+    "Offer a small spoonful first to see how your dog does."
+  ],
+  "active_minutes": 8,
+  "passive_minutes": 15,
+  "yield": {
+    "count": 14,
+    "unit": "tablespoon"
+  },
+  "life_stages": [
+    "adult",
+    "senior"
+  ],
+  "tags": [
+    "stovetop",
+    "low_calorie",
+    "soft"
+  ],
+  "storage": "Refrigerate in a sealed container and use within 3 days, or freeze in portions for up to 1 month.",
+  "sources": {
+    "akc_eggplant": {
+      "title": "AKC: Can Dogs Eat Eggplants?",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-eggplants/"
+    },
+    "akc_zucchini": {
+      "title": "AKC: Can Dogs Eat Zucchini?",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-zucchini/"
+    }
+  },
+  "safety_notes": [
+    {
+      "text": "Serve eggplant cooked and peeled, and start small, as too much can upset the stomach.",
+      "src": [
+        "akc_eggplant"
+      ]
+    },
+    {
+      "text": "Serve zucchini plain and chopped small, never in seasoned dishes or zucchini bread.",
+      "src": [
+        "akc_zucchini"
+      ]
+    }
+  ],
+  "image_prompt": "A smooth pale green and cream vegetable mash in a small ceramic bowl."
+}

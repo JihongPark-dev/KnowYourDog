@@ -1,0 +1,75 @@
+{
+  "id": "beef_pea_training_crumbles",
+  "status": "draft",
+  "title": "Beef & pea training crumbles",
+  "summary": "A thin baked beef, pea and oat sheet broken into tiny crumbles for rapid-fire rewards.",
+  "kind": "treat",
+  "ingredients": [
+    {
+      "ingredient": "lean_beef",
+      "grams": 150,
+      "note": "95% lean, unseasoned; cooked weight"
+    },
+    {
+      "ingredient": "peas",
+      "grams": 60,
+      "note": "frozen, not canned"
+    },
+    {
+      "ingredient": "oats_dry",
+      "grams": 50,
+      "note": "plain rolled oats"
+    },
+    {
+      "ingredient": "water",
+      "grams": 60
+    }
+  ],
+  "steps": [
+    "Brown the beef in a dry nonstick pan until no pink remains; drain off fat and cool. Heat the oven to 175 °C (350 °F).",
+    "Blend the oats into flour, then blend in the beef, cooked peas and water to a thick paste.",
+    "Spread 5 mm thick on parchment and bake about 25 minutes, until dry and firm.",
+    "Cool, then break into pea-sized crumbles."
+  ],
+  "active_minutes": 15,
+  "passive_minutes": 45,
+  "yield": {
+    "count": 100,
+    "unit": "bite"
+  },
+  "life_stages": [
+    "adult"
+  ],
+  "tags": [
+    "baked",
+    "high_protein",
+    "training_treat",
+    "make_ahead"
+  ],
+  "storage": "Refrigerate in a sealed container and use within 1 week, or freeze for up to a month.",
+  "sources": {
+    "akc_hamburger": {
+      "title": "AKC: Can Dogs Eat Hamburgers?",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-hamburger/"
+    },
+    "akc_peas": {
+      "title": "AKC: Can Dogs Eat Peas?",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-peas/"
+    }
+  },
+  "safety_notes": [
+    {
+      "text": "Use plain cooked ground beef only: no onion, garlic, salt or toppings, and cut it small.",
+      "src": [
+        "akc_hamburger"
+      ]
+    },
+    {
+      "text": "Use fresh or frozen peas, not canned (too salty), in small amounts.",
+      "src": [
+        "akc_peas"
+      ]
+    }
+  ],
+  "image_prompt": "A pile of small brown crumbles with green flecks beside a broken baked sheet."
+}

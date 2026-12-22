@@ -1,0 +1,223 @@
+{
+  "id": "shih_tzu",
+  "status": "verified",
+  "reviewed_by": "JihongPark-dev (provisional: owner sign-off, not checked line by line)",
+  "reviewed_on": "2026-12-20",
+  "sources": {
+    "fci": {
+      "title": "FCI breed standard No. 208: Shih Tzu",
+      "url": "https://www.fci.be/Nomenclature/Standards/208g09-en.pdf"
+    },
+    "rkc": {
+      "title": "The Royal Kennel Club: Shih Tzu breed information",
+      "url": "https://www.royalkennelclub.com/search/breeds-a-to-z/breeds/utility/shih-tzu/"
+    },
+    "ckc": {
+      "title": "Canadian Kennel Club: Shih Tzu breed information",
+      "url": "https://www.ckc.ca/en/breed/shih-tzu/"
+    },
+    "akc": {
+      "title": "American Kennel Club: Shih Tzu breed information",
+      "url": "https://www.akc.org/dog-breeds/shih-tzu/"
+    }
+  },
+  "facts": {
+    "weight_kg": {
+      "value": [4.5, 8.0],
+      "src": [
+        "fci"
+      ],
+      "auto": true
+    },
+    "origin": {
+      "value": "Roots in Tibet, developed in China's imperial palaces (breed patronage: Great Britain)",
+      "src": [
+        "fci"
+      ]
+    },
+    "bred_for": {
+      "value": "Companion dog",
+      "src": [
+        "fci"
+      ]
+    },
+    "energy": {
+      "value": "moderate",
+      "src": [
+        "rkc"
+      ],
+      "auto": true
+    },
+    "grooming": {
+      "value": "high",
+      "src": [
+        "rkc"
+      ],
+      "auto": true
+    },
+    "shedding": {
+      "value": "low",
+      "src": [
+        "rkc"
+      ],
+      "auto": true
+    },
+    "temperament": {
+      "value": "Intelligent, active, alert, friendly and independent",
+      "src": [
+        "fci"
+      ]
+    },
+    "coat": {
+      "value": "Long, dense outer coat (straight or slightly wavy) with a moderate undercoat; any colour except merle",
+      "src": [
+        "fci"
+      ]
+    },
+    "lifespan_years": {
+      "value": [10, 18],
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "barking": {
+      "value": "moderate",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "trainability": {
+      "value": "high",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    }
+  },
+  "health": [
+    {
+      "condition": "Recommended health screening",
+      "note": "Breeding dogs of this breed are recommended to have: Breathing testing (for brachycephalic obstructive airway syndrome (BOAS)) using the KC Respiratory Function Grading scheme.; Eye testing using the BVA/KC/ISDS Eye Scheme. Ask the breeder for results.",
+      "src": [
+        "rkc"
+      ],
+      "auto": true
+    }
+  ],
+  "fun_facts": [
+    {
+      "text": "Its 'chrysanthemum' face comes from hair that grows upward on the bridge of the nose.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "In its early days the breed was known as the Lhasa Lion dog, and the first Shih Tzus shown in England in 1933 were judged alongside Lhasa Apsos.",
+      "src": [
+        "rkc"
+      ]
+    },
+    {
+      "text": "Dogs like the Shih Tzu lived in China's imperial palaces; the breed only reached the West after China became a republic in 1912.",
+      "src": [
+        "fci",
+        "ckc"
+      ]
+    },
+    {
+      "text": "Its ancestors are thought to be Tibetan temple dogs, bred there for over 2,000 years.",
+      "src": [
+        "ckc"
+      ]
+    },
+    {
+      "text": "Tibet's rulers gave such dogs to Chinese royalty, where they were crossed with Pekingese.",
+      "src": [
+        "ckc"
+      ]
+    },
+    {
+      "text": "Shih Tzu means 'lion dog' in Chinese.",
+      "src": [
+        "ckc"
+      ]
+    },
+    {
+      "text": "General Sir Douglas and Lady Brownrigg spotted the breed in China in 1920 and took a pair back to Britain.",
+      "src": [
+        "ckc"
+      ]
+    },
+    {
+      "text": "Being a companion is its sole purpose, and it adapts well to apartment life.",
+      "src": [
+        "ckc"
+      ]
+    },
+    {
+      "text": "It doesn't shed, but a professional groom every 6 to 8 weeks is recommended.",
+      "src": [
+        "ckc"
+      ]
+    }
+  ],
+  "_review_links": [
+    "https://en.wikipedia.org/wiki/Shih_Tzu"
+  ],
+  "_review_notes": "Drafted from the FCI standard and Royal Kennel Club page. Height omitted: FCI gives only an upper bound ('not more than 27 cm'), not a range; Wikidata height removed. Lifespan omitted: RKC only states 'over 10 years' (not a range); add from a vet source (e.g. VetCompass) if available. 2026-12-21 CKC: Fun facts added from the CKC page.",
+  "_extracted": {
+    "fci": {
+      "brief historical summary": "People tend to get confused between the Apso and the Shih Tzu, but there are a number of very distinct differences. Roots of this breed are in Tibet but it was developed in China, where dogs like these lived in the imperial palaces. China became a republic in 1912 after which examples of the breed found their way to the West, though the first recorded importation to Britain was not until 1931. It was recognised as a breed separate from other Oriental breeds in 1934 and granted a separate register by the Kennel Club in 1940, with challenge certificates on offer from 1949. The chrysanthemum look to the Shih Tzu’s head is most appealing, and this is caused by the hair growing upwards on the bridge of the nose.",
+      "temperament": "Intelligent, active and alert. Friendly and independent. HEAD Head broad, round, wide between the eyes. Shock-headed with good beard and whiskers, hair growing upwards on the muzzle giving a distinctly ‘chrysanthemum-like’ effect. Not affecting the dog’s ability to see. CRANIAL REGION: Stop: Definite. FACIAL REGION: Nose: Black but dark liver in liver or liver marked dogs. Top of nose leather should be on a line with or slightly below lower eye rim. Nose level or slightly tip-tilted. Wide-open nostrils. Down-pointed nose highly undesirable, as are pinched nostrils. Muzzle: Of ample width, square, short, not wrinkled; flat and hairy. Length about 2,5 cms from tip to stop. Pigmentation of muzzle as unbroken as possible. Lips: Level. Jaws / Teeth: Wide, slightly undershot or level (pincer bite, edge to edge). EYES: Large, dark, round, placed well apart but not prominent. Warm expression. In liver or liver-marked dogs, lighter eye colour permissible. No white of eye showing. EARS: Large, with long leathers, carried drooping. Set slightly below crown of skull, so heavily coated they appear to blend into hair of neck.",
+      "general appearance": "Sturdy, abundantly but not excessively coated dog with distinctly arrogant carriage and ‘chrysanthemum-like’ face.",
+      "coat": "Hair: Outer coat long, dense, not curly, with moderate undercoat, not woolly. Slight wave permitted. Hair not affecting the dog’s ability to see. Length of coat should not restrict movement. It is strongly recommended that the hair on head is tied up without adornment. Colour: All colours permissible except merle, which is unacceptable. White blaze on forehead and white tip to tail highly desirable in parti-colours.",
+      "size and weight": "Height at the withers: Not more than 27 cm. Type and breed characteristics of the utmost importance and on no account to be sacrificed to size alone. Weight: 4.5 to 8 kg. Ideal weight 4,5 – 7,5 kg"
+    },
+    "rkc": {
+      "Size": "Small",
+      "Exercise": "Up to 1 hour per day",
+      "Grooming": "Every day",
+      "Coat length": "Long",
+      "Sheds": "No",
+      "Lifespan": "Over 10 years",
+      "Town or country": "Either"
+    },
+    "rkc_text": [
+      "It is popularly accepted that the Shih Tzu originated in China with an ancestry of Tibetan breeds. Indeed, in its early days it was known as the Lhasa Lion dog. The Pekingese may also have played a part in the development of the breed. The first Shih Tzus were shown in England in 1933 and they were shown alongside Lhasa Apsos. Comparison of head type and other features soon established them as separate breeds. In 1934 the Shih Tzu Club of England was founded and the breed was officially recognised in the 1940s.",
+      "Category 3: Breeds with >10% to 30% registered NBS colours or between 500 and 1000 NBS registrations per annum",
+      "Non-breed-standard colour means that the colour is not accepted within the breed standard and whilst some dogs within the breed may be this colour, it is advised to only select a dog that fits within the breed standards for all points.",
+      "Colour is only one consideration when picking a breed or individual dog. Health and temperament should always be a priority over colour.",
+      "You can also view the inbreeding coefficient calculation for a puppy's parents, or for a dog you're thinking of breeding from.",
+      "You can read more about the breeding for health framework here, and watch this space as we update and progress this framework to apply to your breed",
+      "Dogs with a flat, wide shaped head, are said to be brachycephalic (brachy, meaning short and cephalic, meaning head). This particular skull shape will often give these dogs a characteristic flattened face and a short muzzle. Although the shape of these dogs’ heads can make them look very cute, dogs with a very flat face and short muzzle have a higher risk of developing certain health issues associated with their features. Some of these issues are outlined below, but for more information on the health and welfare of flat-faced dogs, visit our brachycephalic hub.",
+      "The soft tissue in the nose and throat of some brachycephalic dogs may be excessive for the airways, making it difficult for them to breathe normally (causing heavy panting or noisy breathing). Some dogs may also have narrow nostrils making it even more difficult to breathe.",
+      "Some brachycephalic dogs may have an excess of skin, which creates folds, especially around the front of the face. These folds can make a warm, moist environment which is perfect for bacteria and yeast to grow, possibly leading to infection and severe itching.More information can be found in our article on skin problems in flat-faced dogs.",
+      "Dogs with a shortened skull will often have a shortened jaw, but the number and size of teeth will stay the same. This can mean that the teeth become overcrowded and can cause dental and gum problems.More information can be found on our advice page on how to take care of your dogs teeth.",
+      "Some brachycephalic dogs may have shallow eye sockets, causing their eyes to become more prominent and at a higher risk of trauma, ulcers and increasing the chance of them becoming dry and painful (due to not being able to blink properly).More information can be found in our article on eye problems in flat-faced dogs.",
+      "Currently no points of concern specific to this breed have been identified for special attention by judges, other than those covered routinely by The Kennel Club breed standard.",
+      "There are not currently any additional breed specific restrictions in place for this breed.",
+      "Looking for a Shih Tzu? Explore our list of puppies and rescue dogs for sale near you.",
+      "Use our Find a Club service to locate a breed club who can offer support and advice for the breed you're interested in.",
+      "The Royal Kennel Club's Find a Puppy service connects you with breeders who have puppies available. Search our register, and let's help you find your new best friend.",
+      "At Royal Kennel Club Pet Insurance, we want you to focus on getting the best possible treatment for your dog without worrying about the cost."
+    ],
+    "ckc_text": {
+      "Summary": "Descended from the temple dogs of Tibet, which had been bred in that country for 2,000 years, the Shih Tzu was presented to the Chinese as gifts.",
+      "Origin": "The Shih Tzu is believed to trace its ancestry back to the temple dogs of Tibet, which had been bred in that country for over 2,000 years. Contact between the rulers of Tibet and China led to several of these dogs being presented as gifts of esteem to Chinese royalty. There, the Lhasa-like dogs were crossed with resident Pekingese to produce the breed we now call the Shih Tzu, meaning “lion dog” in Chinese. The Shih Tzu lived a life of luxury as a pampered palace pet and was not seen outside the court until 1912 when China became a republic. On a visit to China in 1920, General Sir Douglas and Lady Brownrigg saw the breed and brought a pair back to Britain where the Shih Tzu quickly caught the public fancy.",
+      "Temperament": "The role of companion and housepet is the sole purpose of the Shih Tzu. Therefore, the personality is outgoing, affectionate, happy and friendly. Intelligent and easy going, the breed readily attracts admirers.",
+      "Activity Level": "This alert and lively dog carries itself with a distinctly arrogant air. Though the Shih Tzu enjoys a good walk, it does not require an excessive amount of exercise and adapts well to apartment dwelling.",
+      "Coat": "The coat is dense, long and flowing. There is also a soft undercoat.",
+      "Colour": "Beige, Black, Black & brown, Black & silver, Black & tan, Black & white, Black white & golden, Black, white & tan, Black, white markings, Blue, Blue & cream, Blue & white, Brindle, Brindle & white, Brown, Brown & white, Champagne, Chocolate, Chocolate & cream, Chocolate & white, Chocolate brown, Cream & blue, Cream & golden, Cream, black & gold, Cream, black mask & markings, Gold, Gold & white, Gold black & white, Grey, Liver, Liver & cream, Liver & white, Orange, black mask, Red, Red & white, Red, black mask, Silver & white, Solid gold, Solid gold, black mask, White & black, White & sable",
+      "Grooming": "Where Shih Tzu are a non shedding breed, they do require regular grooming. Professional grooming every 6-8 weeks is recommended.",
+      "Health": "Recommended but not Compulsory OFA Eye Certification be performed on all breeding stock."
+    },
+    "akc_text": {
+      "Summary": "That face! Those big dark eyes looking up at you with that sweet expression! It’s no surprise that Shih Tzu owners have been so delighted with this little “Lion Dog” for a thousand years. Where Shih Tzu go, giggles and mischief follow.",
+      "General Appearance": "The Shih Tzu is a sturdy, lively, alert toy dog with long flowing double coat. Befitting his noble Chinese ancestry as a highly valued, prized companion and palace pet, the Shih Tzu is proud of bearing, has a distinctively arrogant carriage with head well up and tail curved over the back. Although there has always been considerable size variation, the Shih Tzu must be compact, solid, carrying good weight and substance. Even though a toy dog, the Shih Tzu must be subject to the same requirements of soundness and structure prescribed for all breeds, and any deviation from the ideal described in the standard should be penalized to the extent of the deviation.",
+      "Coat": "Luxurious, double-coated, dense, long, and flowing. Slight wave permissible. Hair on top of head is tied up. Fault: Sparse coat, single coat, curly coat. Trimming - Feet, bottom of coat, and anus may be done for neatness and to facilitate movement. Fault - Excessive trimming."
+    }
+  },
+  "_provisional": true
+}

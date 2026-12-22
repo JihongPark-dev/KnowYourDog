@@ -1,0 +1,81 @@
+{
+  "id": "turkey_radish_celery_crumble",
+  "status": "draft",
+  "title": "Turkey, radish & celery crumble",
+  "summary": "Plain turkey crumbles mixed with tiny pieces of peeled radish and celery for some crunch.",
+  "kind": "topper",
+  "ingredients": [
+    {
+      "ingredient": "turkey_breast",
+      "grams": 150,
+      "note": "cooked, skinless, boneless"
+    },
+    {
+      "ingredient": "radish",
+      "grams": 40,
+      "note": "greens removed, peeled"
+    },
+    {
+      "ingredient": "celery",
+      "grams": 50,
+      "note": "washed, strings removed"
+    }
+  ],
+  "steps": [
+    "Cook the turkey breast in simmering water or a dry nonstick pan until cooked through (74 °C / 165 °F inside); cool.",
+    "Chop the turkey into small crumbles.",
+    "Peel the radishes and dice them and the celery very small.",
+    "Mix together and add a spoonful to your dog's food."
+  ],
+  "active_minutes": 15,
+  "passive_minutes": 20,
+  "yield": {
+    "count": 16,
+    "unit": "tablespoon"
+  },
+  "life_stages": [
+    "adult",
+    "senior"
+  ],
+  "tags": [
+    "stovetop",
+    "high_protein",
+    "crunchy"
+  ],
+  "storage": "Refrigerate in a sealed container and use within 3 days, or freeze in portions for up to 1 month.",
+  "sources": {
+    "akc_celery": {
+      "title": "AKC: Can Dogs Eat Celery? Benefits, Risks, and Serving Tips",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-celery/"
+    },
+    "akc_radishes": {
+      "title": "AKC: Can Dogs Eat Radishes?",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-radishes/"
+    },
+    "akc_turkey": {
+      "title": "AKC: Can Dogs Eat Turkey? Benefits, Risks, and Safety Tips",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-turkey/"
+    }
+  },
+  "safety_notes": [
+    {
+      "text": "Take off the turkey skin, fat and bones before serving.",
+      "src": [
+        "akc_turkey"
+      ]
+    },
+    {
+      "text": "Peel radishes, discard the greens and chop them small to avoid choking.",
+      "src": [
+        "akc_radishes"
+      ]
+    },
+    {
+      "text": "Wash celery and cut it into small pieces so it cannot cause choking.",
+      "src": [
+        "akc_celery"
+      ]
+    }
+  ],
+  "image_prompt": "Golden turkey crumbles mixed with tiny white radish and pale green celery pieces in a bowl."
+}

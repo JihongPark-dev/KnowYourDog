@@ -1,0 +1,75 @@
+{
+  "id": "beet_and_pear_oat_cookies",
+  "status": "draft",
+  "title": "Beet & pear oat cookies",
+  "summary": "Pink oat cookies made with grated cooked beet and fresh pear.",
+  "kind": "treat",
+  "ingredients": [
+    {
+      "ingredient": "beets",
+      "grams": 80,
+      "note": "peeled, cooked, finely grated"
+    },
+    {
+      "ingredient": "pear",
+      "grams": 80,
+      "note": "core and seeds removed, grated"
+    },
+    {
+      "ingredient": "oats_dry",
+      "grams": 120,
+      "note": "blended into oat flour"
+    },
+    {
+      "ingredient": "egg_for_baking",
+      "grams": 50,
+      "note": "1 egg"
+    }
+  ],
+  "steps": [
+    "Heat the oven to 180 °C (350 °F) and line a baking tray.",
+    "Mix the grated beet and pear with the egg, then stir in the oat flour to a soft dough.",
+    "Drop small teaspoonfuls onto the tray and flatten.",
+    "Bake 18–20 minutes until firm and dry at the edges; cool completely."
+  ],
+  "active_minutes": 15,
+  "passive_minutes": 20,
+  "yield": {
+    "count": 24,
+    "unit": "cookie"
+  },
+  "life_stages": [
+    "adult",
+    "senior"
+  ],
+  "tags": [
+    "baked",
+    "make_ahead"
+  ],
+  "storage": "Once fully cooled, keep in an airtight container in the fridge for up to a week, or freeze for up to a month.",
+  "sources": {
+    "akc_beets": {
+      "title": "AKC: Can Dogs Eat Beets?",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-beets/"
+    },
+    "akc_pear": {
+      "title": "AKC: Can Dogs Eat Pears?",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-pears/"
+    }
+  },
+  "safety_notes": [
+    {
+      "text": "Peel beets and serve them plain; their pigment can turn urine red for a day or so, which is harmless.",
+      "src": [
+        "akc_beets"
+      ]
+    },
+    {
+      "text": "Remove the pear core and seeds and use fresh pear, not canned.",
+      "src": [
+        "akc_pear"
+      ]
+    }
+  ],
+  "image_prompt": "Small round pink-red oat cookies cooling on a wire rack beside a halved pear, soft daylight."
+}

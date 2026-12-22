@@ -1,0 +1,92 @@
+{
+  "id": "gotcha_day_chicken_apple_cupcakes",
+  "status": "draft",
+  "title": "Gotcha day chicken & apple pupcakes",
+  "summary": "Mini savory cupcakes of chicken and apple with a swirl of sweet potato on top, for an adoption anniversary.",
+  "kind": "treat",
+  "ingredients": [
+    {
+      "ingredient": "chicken_breast",
+      "grams": 150,
+      "note": "cooked, boneless, skinless, finely minced"
+    },
+    {
+      "ingredient": "apple",
+      "grams": 80,
+      "note": "peeled, cored, finely grated"
+    },
+    {
+      "ingredient": "egg_for_baking",
+      "grams": 100,
+      "note": "2 eggs"
+    },
+    {
+      "ingredient": "oats_dry",
+      "grams": 80,
+      "note": "blended into oat flour"
+    },
+    {
+      "ingredient": "sweet_potato",
+      "grams": 120,
+      "note": "cooked, peeled, mashed smooth, for topping"
+    }
+  ],
+  "steps": [
+    "Heat the oven to 180 °C (350 °F) and line mini muffin tins with paper cases.",
+    "Mix the chicken, apple, eggs and oat flour and fill the cases.",
+    "Bake 18 minutes until firm and fully set; cool completely.",
+    "Pipe or spoon a small swirl of mashed sweet potato onto each one."
+  ],
+  "active_minutes": 20,
+  "passive_minutes": 18,
+  "yield": {
+    "count": 30,
+    "unit": "piece"
+  },
+  "life_stages": [
+    "adult",
+    "senior"
+  ],
+  "tags": [
+    "baked",
+    "birthday",
+    "soft",
+    "high_protein"
+  ],
+  "storage": "Refrigerate in a sealed container and use within 3 days, or freeze for up to a month.",
+  "sources": {
+    "akc_apple": {
+      "title": "AKC: Can Dogs Eat Apples? How to Safely Feed Apples to Dogs",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-apples/"
+    },
+    "akc_chicken": {
+      "title": "AKC: Can Dogs Eat Chicken?",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-chicken/"
+    },
+    "akc_eggs": {
+      "title": "AKC: Can Dogs Eat Eggs? Benefits, Risks, and How to Feed Them",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-eggs/"
+    }
+  },
+  "safety_notes": [
+    {
+      "text": "Use boneless chicken cooked with no seasoning.",
+      "src": [
+        "akc_chicken"
+      ]
+    },
+    {
+      "text": "Cut out the apple core and seeds.",
+      "src": [
+        "akc_apple"
+      ]
+    },
+    {
+      "text": "Bake until the egg is cooked all the way through; add no seasoning.",
+      "src": [
+        "akc_eggs"
+      ]
+    }
+  ],
+  "image_prompt": "Mini cupcakes with orange sweet potato swirls on top in festive paper cases, arranged on a tray."
+}

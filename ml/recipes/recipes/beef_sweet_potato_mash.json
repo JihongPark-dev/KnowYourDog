@@ -1,0 +1,69 @@
+{
+  "id": "beef_sweet_potato_mash",
+  "status": "draft",
+  "title": "Beef & sweet potato mash",
+  "summary": "Soft mashed sweet potato with fine lean beef crumbles stirred through.",
+  "kind": "topper",
+  "ingredients": [
+    {
+      "ingredient": "lean_beef",
+      "grams": 120,
+      "note": "cooked, drained, unseasoned"
+    },
+    {
+      "ingredient": "sweet_potato",
+      "grams": 200,
+      "note": "peeled, cubed"
+    },
+    {
+      "ingredient": "water",
+      "grams": 500
+    }
+  ],
+  "steps": [
+    "Simmer the peeled sweet potato cubes in the water for 15 minutes until very soft; drain and mash.",
+    "Brown the beef in a dry nonstick pan until no pink remains (71 °C / 160 °F), breaking it up finely; drain the fat.",
+    "Fold the beef into the mash and cool before serving a spoonful over food."
+  ],
+  "active_minutes": 15,
+  "passive_minutes": 15,
+  "yield": {
+    "count": 20,
+    "unit": "tablespoon"
+  },
+  "life_stages": [
+    "adult",
+    "senior"
+  ],
+  "tags": [
+    "stovetop",
+    "soft",
+    "high_protein"
+  ],
+  "storage": "Refrigerate in a sealed container and use within 3 days, or freeze in portions for up to 1 month.",
+  "sources": {
+    "akc_beef": {
+      "title": "AKC: Can Dogs Eat Hamburgers?",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-hamburger/"
+    },
+    "akc_sweet_potato": {
+      "title": "AKC: Can Dogs Eat Sweet Potatoes?",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-sweet-potatoes/"
+    }
+  },
+  "safety_notes": [
+    {
+      "text": "Use plain cooked beef with no onion, garlic, salt or toppings, broken into small pieces.",
+      "src": [
+        "akc_beef"
+      ]
+    },
+    {
+      "text": "Serve sweet potato cooked, peeled and plain, never raw, and keep the amount small.",
+      "src": [
+        "akc_sweet_potato"
+      ]
+    }
+  ],
+  "image_prompt": "Bright orange mashed sweet potato with fine brown beef crumbles folded in, in a bowl."
+}

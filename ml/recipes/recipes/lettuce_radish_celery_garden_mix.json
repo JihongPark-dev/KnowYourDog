@@ -1,0 +1,81 @@
+{
+  "id": "lettuce_radish_celery_garden_mix",
+  "status": "draft",
+  "title": "Lettuce, radish & celery garden mix",
+  "summary": "A crunchy chopped garden mix of lettuce, peeled radish and celery to scatter over dinner.",
+  "kind": "topper",
+  "ingredients": [
+    {
+      "ingredient": "lettuce",
+      "grams": 60,
+      "note": "washed, finely chopped"
+    },
+    {
+      "ingredient": "radish",
+      "grams": 40,
+      "note": "greens removed, peeled"
+    },
+    {
+      "ingredient": "celery",
+      "grams": 60,
+      "note": "washed, strings removed"
+    }
+  ],
+  "steps": [
+    "Discard the radish greens; wash and peel the radishes.",
+    "Wash the lettuce and celery and pull any strings off the celery.",
+    "Chop everything into very small pieces and toss together.",
+    "Sprinkle a spoonful over your dog's usual food."
+  ],
+  "active_minutes": 10,
+  "passive_minutes": 0,
+  "yield": {
+    "count": 10,
+    "unit": "tablespoon"
+  },
+  "life_stages": [
+    "adult",
+    "senior"
+  ],
+  "tags": [
+    "no_cook",
+    "low_calorie",
+    "crunchy"
+  ],
+  "storage": "Refrigerate in a sealed container and use within 2 days.",
+  "sources": {
+    "akc_celery": {
+      "title": "AKC: Can Dogs Eat Celery? Benefits, Risks, and Serving Tips",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-celery/"
+    },
+    "akc_lettuce": {
+      "title": "AKC: Can Dogs Eat Lettuce?",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-lettuce/"
+    },
+    "akc_radishes": {
+      "title": "AKC: Can Dogs Eat Radishes?",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-radishes/"
+    }
+  },
+  "safety_notes": [
+    {
+      "text": "Wash lettuce and chop it small; plain leaves only, and too much may cause diarrhea.",
+      "src": [
+        "akc_lettuce"
+      ]
+    },
+    {
+      "text": "Peel radishes, discard the greens and chop them small to avoid choking.",
+      "src": [
+        "akc_radishes"
+      ]
+    },
+    {
+      "text": "Wash celery and cut it into small pieces so it cannot cause choking.",
+      "src": [
+        "akc_celery"
+      ]
+    }
+  ],
+  "image_prompt": "A bowl of finely chopped green lettuce, white radish bits and pale celery, fresh and crisp."
+}

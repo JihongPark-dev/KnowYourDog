@@ -1,0 +1,71 @@
+{
+  "id": "sweet_potato_oat_crackers",
+  "status": "draft",
+  "title": "Sweet potato oat crackers",
+  "summary": "Two-ingredient egg-free crackers made from mashed sweet potato and oat flour.",
+  "kind": "treat",
+  "ingredients": [
+    {
+      "ingredient": "sweet_potato",
+      "grams": 200,
+      "note": "cooked, peeled, mashed smooth"
+    },
+    {
+      "ingredient": "oats_dry",
+      "grams": 160,
+      "note": "blended into oat flour"
+    },
+    {
+      "ingredient": "water",
+      "grams": 30
+    }
+  ],
+  "steps": [
+    "Heat the oven to 160 °C (325 °F) and line two baking trays with baking paper.",
+    "Mix the mashed sweet potato and oat flour, adding water a spoon at a time until a soft dough forms.",
+    "Roll about 3 mm thick between sheets of baking paper and cut small squares.",
+    "Bake 35–40 minutes, turning once, until dry and crisp; cool on a rack."
+  ],
+  "active_minutes": 15,
+  "passive_minutes": 40,
+  "yield": {
+    "count": 50,
+    "unit": "piece"
+  },
+  "life_stages": [
+    "adult",
+    "senior"
+  ],
+  "tags": [
+    "baked",
+    "crunchy",
+    "training_treat",
+    "make_ahead"
+  ],
+  "storage": "Keep in an airtight container in the fridge for up to a week, or freeze for up to a month.",
+  "sources": {
+    "akc_oatmeal": {
+      "title": "AKC: Can Dogs Eat Oatmeal? Is Oatmeal Good for Dogs?",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-oatmeal/"
+    },
+    "akc_sweet_potato": {
+      "title": "AKC: Can Dogs Eat Sweet Potatoes?",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-sweet-potatoes/"
+    }
+  },
+  "safety_notes": [
+    {
+      "text": "Sweet potato goes in cooked, peeled and plain, never raw.",
+      "src": [
+        "akc_sweet_potato"
+      ]
+    },
+    {
+      "text": "Pick plain oats with no added sugar.",
+      "src": [
+        "akc_oatmeal"
+      ]
+    }
+  ],
+  "image_prompt": "Thin orange crackers cut into neat squares with a light oat texture, spread on parchment."
+}

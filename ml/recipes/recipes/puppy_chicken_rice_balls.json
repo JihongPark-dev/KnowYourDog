@@ -1,0 +1,71 @@
+{
+  "id": "puppy_chicken_rice_balls",
+  "status": "draft",
+  "title": "Puppy chicken & rice balls",
+  "summary": "Sticky white rice rolled around finely chopped chicken into tiny soft balls.",
+  "kind": "treat",
+  "ingredients": [
+    {
+      "ingredient": "chicken_breast",
+      "grams": 80,
+      "note": "boneless, skinless, no seasoning"
+    },
+    {
+      "ingredient": "white_rice",
+      "grams": 160,
+      "note": "freshly cooked, still warm"
+    },
+    {
+      "ingredient": "water",
+      "grams": 500
+    }
+  ],
+  "steps": [
+    "Simmer the chicken in the water for about 20 minutes, until cooked through; cool.",
+    "Chop the chicken very finely and mix it into the warm rice.",
+    "With wet hands, roll into balls about 1.5 cm across.",
+    "Cool completely before serving."
+  ],
+  "active_minutes": 15,
+  "passive_minutes": 25,
+  "yield": {
+    "count": 30,
+    "unit": "bite"
+  },
+  "life_stages": [
+    "puppy",
+    "adult",
+    "senior"
+  ],
+  "tags": [
+    "stovetop",
+    "soft",
+    "sensitive_stomach"
+  ],
+  "storage": "Refrigerate in a sealed container and use within 3 days, or freeze portions for up to a month.",
+  "sources": {
+    "akc_chicken": {
+      "title": "AKC: Can Dogs Eat Chicken?",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-chicken/"
+    },
+    "akc_upset": {
+      "title": "AKC: Best Foods to Soothe Your Dog's Upset Stomach",
+      "url": "https://www.akc.org/expert-advice/nutrition/food-for-dogs-stomach-upset/"
+    }
+  },
+  "safety_notes": [
+    {
+      "text": "Use boneless chicken with no seasoning; plain chicken is a classic bland-diet food.",
+      "src": [
+        "akc_chicken"
+      ]
+    },
+    {
+      "text": "Plain boneless chicken and plain white rice are classic foods for an upset stomach.",
+      "src": [
+        "akc_upset"
+      ]
+    }
+  ],
+  "image_prompt": "Tiny white rice balls speckled with chicken arranged on a small plate."
+}

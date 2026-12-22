@@ -1,0 +1,232 @@
+{
+  "id": "wheaten_terrier",
+  "status": "verified",
+  "reviewed_by": "JihongPark-dev (provisional: owner sign-off, not checked line by line)",
+  "reviewed_on": "2026-12-21",
+  "sources": {
+    "fci": {
+      "title": "FCI breed standard No. 40: Irish Soft Coated Wheaten Terrier",
+      "url": "https://www.fci.be/Nomenclature/Standards/040g03-en.pdf"
+    },
+    "rkc": {
+      "title": "The Royal Kennel Club: Soft Coated Wheaten Terrier breed information",
+      "url": "https://www.royalkennelclub.com/search/breeds-a-to-z/breeds/terrier/soft-coated-wheaten-terrier/"
+    },
+    "ckc": {
+      "title": "Canadian Kennel Club: Soft Coated Wheaten Terrier breed information",
+      "url": "https://www.ckc.ca/en/breed/soft-coated-wheaten-terrier/"
+    },
+    "akc": {
+      "title": "American Kennel Club: Soft Coated Wheaten Terrier breed information",
+      "url": "https://www.akc.org/dog-breeds/soft-coated-wheaten-terrier/"
+    }
+  },
+  "facts": {
+    "origin": {
+      "value": "Ireland",
+      "src": [
+        "fci"
+      ],
+      "auto": true
+    },
+    "bred_for": {
+      "value": "Farm terrier for killing vermin and hunting badgers and otters",
+      "src": [
+        "fci",
+        "rkc"
+      ]
+    },
+    "height_cm": {
+      "value": [46.0, 48.0],
+      "src": [
+        "fci"
+      ],
+      "auto": true
+    },
+    "weight_kg": {
+      "value": [18.0, 20.5],
+      "src": [
+        "fci"
+      ],
+      "auto": true
+    },
+    "energy": {
+      "value": "moderate",
+      "src": [
+        "rkc"
+      ],
+      "auto": true
+    },
+    "grooming": {
+      "value": "high",
+      "src": [
+        "rkc"
+      ],
+      "auto": true
+    },
+    "shedding": {
+      "value": "low",
+      "src": [
+        "rkc"
+      ],
+      "auto": true
+    },
+    "temperament": {
+      "value": "Spirited, good-tempered, affectionate and loyal",
+      "src": [
+        "fci"
+      ]
+    },
+    "coat": {
+      "value": "Single, soft, silky coat, wavy or loosely curled; clear wheaten from light to golden red",
+      "src": [
+        "fci"
+      ]
+    },
+    "lifespan_years": {
+      "value": [12, 14],
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "barking": {
+      "value": "moderate",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "trainability": {
+      "value": "moderate",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    }
+  },
+  "health": [
+    {
+      "condition": "Recommended health screening",
+      "note": "Breeding dogs of this breed are recommended to have: Eye testing using the BVA/KC/ISDS Eye Scheme; Hip testing (for hip dysplasia) using the BVA/KC Hip Dysplasia Scheme. Ask the breeder for results.",
+      "src": [
+        "rkc"
+      ],
+      "auto": true
+    }
+  ],
+  "fun_facts": [
+    {
+      "text": "It is probably the oldest of the four Irish terrier breeds.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "References to 'soft-coated' dogs suggest the breed has existed for at least 200 years.",
+      "src": [
+        "fci",
+        "ckc"
+      ]
+    },
+    {
+      "text": "The Irish Kennel Club recognised the breed in 1937, and The Kennel Club followed in 1943.",
+      "src": [
+        "fci",
+        "rkc"
+      ]
+    },
+    {
+      "text": "Some believe the Kerry Blue and the Irish Terrier descend from it.",
+      "src": [
+        "rkc"
+      ]
+    },
+    {
+      "text": "Its name describes its two hallmarks: the colour and the texture of its coat.",
+      "src": [
+        "rkc"
+      ]
+    },
+    {
+      "text": "Puppies are often reddish or greyish with dark masks, and the adult coat usually settles between 18 months and 2.5 years.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "It is a single-coated dog; the base of the ears is the only place undercoat is allowed.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "It was once the poor man's all-round dog in Ireland: vermin killer, herder, watchdog and hunting companion.",
+      "src": [
+        "ckc"
+      ]
+    },
+    {
+      "text": "It was first called the Irish Wheaten Terrier, but the name was changed because it was too close to 'Irish Terrier'.",
+      "src": [
+        "ckc"
+      ]
+    },
+    {
+      "text": "Wheatens were first shown in their natural shaggy state; teased that they looked like haystacks, owners began tidying them, leading to today's scissored trim.",
+      "src": [
+        "ckc"
+      ]
+    }
+  ],
+  "_extracted": {
+    "fci": {
+      "brief historical summary": "The history of the Irish Soft Coated Wheaten Terrier has been somewhat obscured by its closeness to the other Irish Terrier breeds. The Wheaten is probably the oldest of the four breeds. Its existence for at least 200 years can be inferred from textual references to \"soft-coated\" dogs. The relation of the modern Irish Terrier to the Wheaten, though less well documented, appears to have been the result of deliberate breeding experiments. So the humble Wheaten probably has a fairly mixed ancestry. Despite the long history of the Wheaten, it wasn't until 1937, that the Soft Coated Wheaten was officially recognised by the Irish Kennel Club. The breed has grown steadily in popularity since and is now well known world-wide.",
+      "temperament": "Spirited and game. Good tempered. Most affectionate and loyal to his owners. Most intelligent. A trusty, faithful friend, defensive without aggression. St-FCI n°40/25.04.2001",
+      "general appearance": "A hardy, active, short coupled dog, well built, giving the idea of strength. Not too leggy nor too low to the ground.",
+      "size and weight": "Height at the withers: Dogs 18-19 inches (46-48 cm). Bitches somewhat less. Weight: Dogs 40-45 lbs (18- 20, 5 kg). Bitches somewhat less."
+    },
+    "rkc": {
+      "Size": "Medium",
+      "Exercise": "Up to 1 hour per day",
+      "Grooming": "Every day",
+      "Coat length": "Medium",
+      "Sheds": "No",
+      "Lifespan": "Over 12 years",
+      "Town or country": "Either"
+    },
+    "rkc_text": [
+      "Colour and texture of coat, two of the breed's main features are described in its name. Some claim the Soft Coated Wheaten to be an ancestor of the Irish Terrier and the Kerry Blue. The Wheaten was used for hunting badger and otter. The breed was recognised by the Irish Kennel Club in 1937 and in 1943 by The Kennel Club.",
+      "Dogs originally bred and used for hunting vermin. 'Terrier' comes from the Latin word Terra, meaning earth. This hardy collection of dogs were selectively bred to be extremely brave and tough, and to pursue fox, badger, rat and otter (to name but a few) above and below ground. Dogs of terrier type have been known here since ancient times, and as early as the Middle Ages, these game breeds were portrayed by writers and painters.",
+      "Category 0: Breeds with no NBS colour registration options. Read more about Colour Watch.",
+      "Non-breed-standard colour means that the colour is not accepted within the breed standard and whilst some dogs within the breed may be this colour it is advised to only select a dog that fits within the breed standards for all points.",
+      "Colour is only one consideration when picking a breed or individual dog, health and temperament should always be a priority over colour.",
+      "This breed also has a breed club health scheme, with further information available here",
+      "You can also view the inbreeding coefficient calculation for a puppy's parents, or for a dog you're thinking of breeding from.",
+      "You can read more about the breeding for health framework here, and watch this space as we update and progress this framework to apply to your breed",
+      "Currently no points of concern specific to this breed have been identified for special attention by judges, other than those covered routinely by The Kennel Club's breed standard.",
+      "There are not currently any additional breed specific restrictions in place for this breed.",
+      "Looking for a Soft Coated Wheaten Terrier? Explore our list of puppies and rescue dogs for sale near you.",
+      "Use our Find a Club service to locate a breed club who can offer support and advice for the breed you're interested in.",
+      "The Royal Kennel Club's Find a Puppy service connects you with breeders who have puppies available. Search our register, and let's help you find your new best friend.",
+      "At Royal Kennel Club Pet Insurance, we want you to focus on getting the best possible treatment for your dog without worrying about the cost."
+    ],
+    "ckc_text": {
+      "Summary": "A tousled-looking dog-of-all-work that has been known in Ireland for more than 200 years, being used to herd cattle, pursue and destroy vermin, and enjoy a day’s shooting in the company of its master.",
+      "Origin": "Known in Ireland for more than two centuries, the Soft-coated Wheaten Terrier was the poor man’s hunting dog, a slayer of vermin, a herding dog and a watchdog. Wheatens are thought to be one of the ancestors of the Kerry Blue Terrier. The tousled-looking farmer’s dog attracted little attention until a terrier match in 1932 when a group of fanciers decided to form a club. The breed was first dubbed the Irish Wheaten Terrier, but that was considered too close to the Irish Terrier, so it was changed to the present name. The breed was first exhibited in 1937 and placed on the list of native Irish breeds. In the beginning, the breed was shown in its natural shaggy state but when other terrier fanciers derided them as looking like so many haystacks, the owners began to ‘top and tidy’ them, eventually resulting in the familiar scissored trim now seen in the North American show ring.",
+      "Temperament": "This is indeed a dog that licked the Blarney Stone. The Wheaten is a happy, steady dog with an aura of self-confidence, inquisitive and alert.",
+      "Activity Level": "A bit more laid-back than many other terriers, the Wheaten is still spirited, enjoys activity and is ready and willing to learn. They requires no less than a daily brisk walk to satisfy their exercise needs and more will be appreciated.",
+      "Coat": "Abundant, single-coated, soft, silky textured, having a gentle wave that is apparent when standing. When the dog moves the coat has a free and flowing character to it.",
+      "Colour": "Dark wheaten, Light wheaten, Red wheaten, Wheaten",
+      "Grooming": "Thorough brushing is needed on a regular basis to prevent mats. Trimming is suggested to keep the coat easier to care for. It takes considerable scissoring skills to trim the coat in the accepted show style.",
+      "Health": "Protein Losing Nephropathy (PLN) and Protein Losing Enteropathy (PLE)"
+    },
+    "akc_text": {
+      "Summary": "The Soft Coated Wheaten Terrier, an exuberant Irish farm dog, is happy, friendly, deeply devoted, and just stubborn enough to remind you he’s a terrier. The unique wheaten coat is low-shedding but needs diligent care to avoid matting.",
+      "General Appearance": "The Soft Coated Wheaten Terrier is a medium-sized, hardy, well balanced sporting terrier, square in outline. He is distinguished by his soft, silky, gently waving coat of warm wheaten color and his particularly steady disposition. The breed requires moderation both in structure and presentation, and any exaggerations are to be shunned. He should present the overall appearance of an alert and happy animal, graceful, strong and well coordinated.",
+      "Coat": "A distinguishing characteristic of the breed which sets the dog apart from all other terriers. An abundant single coat covering the entire body, legs and head; coat on the latter falls forward to shade the eyes. Texture soft and silky with a gentle wave. In both puppies and adolescents, the mature wavy coat is generally not yet evident. Major Faults - Woolly or harsh, crisp or cottony, frizzy, kinky or standaway coat; in the adult, a straight coat is also objectionable."
+    }
+  },
+  "_review_notes": "Drafted from FCI No. 40 and the Royal Kennel Club page. Height 46-48 cm and weight 18-20.5 kg are FCI male figures; bitches are 'somewhat less' with no figure. Lifespan omitted: RKC only says 'Over 12 years'.",
+  "_provisional": true
+}

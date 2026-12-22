@@ -1,0 +1,87 @@
+{
+  "id": "beef_pumpkin_crackers",
+  "status": "draft",
+  "title": "Beef & pumpkin crackers",
+  "summary": "Thin baked crackers of lean beef and pumpkin that break into tiny pieces for training.",
+  "kind": "treat",
+  "ingredients": [
+    {
+      "ingredient": "lean_beef",
+      "grams": 120,
+      "note": "cooked, unseasoned, fat drained"
+    },
+    {
+      "ingredient": "pumpkin_puree",
+      "grams": 120,
+      "note": "plain, not pie filling"
+    },
+    {
+      "ingredient": "oats_dry",
+      "grams": 160,
+      "note": "blended into oat flour"
+    },
+    {
+      "ingredient": "egg_for_baking",
+      "grams": 50,
+      "note": "1 egg"
+    }
+  ],
+  "steps": [
+    "Heat the oven to 160 °C (325 °F) and line two baking trays with baking paper.",
+    "Blend the cooked beef, pumpkin, oat flour and egg into a thick paste.",
+    "Spread about 3 mm thick on the trays and score into small squares.",
+    "Bake 30–35 minutes until dry and firm, then cool and break apart."
+  ],
+  "active_minutes": 15,
+  "passive_minutes": 35,
+  "yield": {
+    "count": 60,
+    "unit": "piece"
+  },
+  "life_stages": [
+    "adult",
+    "senior"
+  ],
+  "tags": [
+    "baked",
+    "crunchy",
+    "training_treat",
+    "make_ahead"
+  ],
+  "storage": "Refrigerate in a sealed container and use within 3 days, or freeze for up to a month.",
+  "sources": {
+    "akc_eggs": {
+      "title": "AKC: Can Dogs Eat Eggs? Benefits, Risks, and How to Feed Them",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-eggs/"
+    },
+    "akc_hamburger": {
+      "title": "AKC: Can Dogs Eat Hamburgers?",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-hamburger/"
+    },
+    "akc_pumpkin": {
+      "title": "AKC: Can Pumpkin Help Dogs With Diarrhea? Benefits, Dosage, & Tips",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-pumpkin-help-with-dog-diarrhea/"
+    }
+  },
+  "safety_notes": [
+    {
+      "text": "Use plain cooked ground beef: no onion, garlic, salt or other seasoning.",
+      "src": [
+        "akc_hamburger"
+      ]
+    },
+    {
+      "text": "Use plain pumpkin purée only, never pumpkin pie filling.",
+      "src": [
+        "akc_pumpkin"
+      ]
+    },
+    {
+      "text": "Bake until the egg is cooked all the way through; add no seasoning.",
+      "src": [
+        "akc_eggs"
+      ]
+    }
+  ],
+  "image_prompt": "Small brown-orange square crackers piled in a jar, with a few broken pieces on the table."
+}

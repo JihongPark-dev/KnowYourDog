@@ -1,0 +1,67 @@
+{
+  "id": "carrot_beet_chips",
+  "status": "draft",
+  "title": "Carrot & beet chips",
+  "summary": "Thin carrot coins with a few beet slices, oven-dried into colorful crunchy chips.",
+  "kind": "treat",
+  "ingredients": [
+    {
+      "ingredient": "carrot",
+      "grams": 300,
+      "note": "peeled, sliced 3 mm thin"
+    },
+    {
+      "ingredient": "beets",
+      "grams": 80,
+      "note": "peeled, sliced 2 mm thin"
+    }
+  ],
+  "steps": [
+    "Heat the oven to 100 °C (210 °F) and line two trays with parchment.",
+    "Pat the slices dry and spread them in one layer, keeping the beet slices apart from the carrots.",
+    "Dry for 2–2½ hours, turning once, until crisp and leathery-dry.",
+    "Cool completely and cut any large beet chips into small pieces."
+  ],
+  "active_minutes": 15,
+  "passive_minutes": 150,
+  "yield": {
+    "count": 30,
+    "unit": "piece"
+  },
+  "life_stages": [
+    "adult"
+  ],
+  "tags": [
+    "baked",
+    "crunchy",
+    "low_calorie",
+    "make_ahead",
+    "winter"
+  ],
+  "storage": "Store in an airtight container in the fridge and use within a week.",
+  "sources": {
+    "akc_carrots": {
+      "title": "AKC: Can Dogs Eat Carrots? Are Carrots Good for Dogs? Can Dogs Have Carrots?",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-carrots/"
+    },
+    "akc_beets": {
+      "title": "AKC: Can Dogs Eat Beets?",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-beets/"
+    }
+  },
+  "safety_notes": [
+    {
+      "text": "Carrots are a low-calorie snack; cut them small for small dogs.",
+      "src": [
+        "akc_carrots"
+      ]
+    },
+    {
+      "text": "Peel beets and serve them plain in small pieces; red-tinted urine for a day afterwards is harmless.",
+      "src": [
+        "akc_beets"
+      ]
+    }
+  ],
+  "image_prompt": "Crinkly orange carrot chips mixed with a few deep magenta beet chips on a wooden board, autumn light."
+}

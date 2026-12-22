@@ -1,0 +1,66 @@
+{
+  "id": "frozen_pumpkin_green_bean_topper_cubes",
+  "status": "draft",
+  "title": "Pumpkin & green bean topper cubes",
+  "summary": "Blended pumpkin and green beans frozen in an ice cube tray, so one ready-made topper cube thaws for each meal.",
+  "kind": "topper",
+  "ingredients": [
+    {
+      "ingredient": "pumpkin_puree",
+      "grams": 250,
+      "note": "plain, not pie filling"
+    },
+    {
+      "ingredient": "green_beans",
+      "grams": 150,
+      "note": "cooked plain, cooled"
+    }
+  ],
+  "steps": [
+    "Cook the green beans in plain water until soft, then cool.",
+    "Blend the beans with the pumpkin until smooth.",
+    "Spoon into an ice cube tray and freeze for at least 4 hours.",
+    "Thaw one cube in the fridge and stir it into your dog's food."
+  ],
+  "active_minutes": 10,
+  "passive_minutes": 240,
+  "yield": {
+    "count": 16,
+    "unit": "cube"
+  },
+  "life_stages": [
+    "adult",
+    "senior"
+  ],
+  "tags": [
+    "frozen",
+    "low_calorie",
+    "make_ahead"
+  ],
+  "storage": "Keep frozen in a sealed container and use within 1 month.",
+  "sources": {
+    "akc_green_beans": {
+      "title": "AKC: Can Dogs Eat Green Beans?",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-have-green-beans/"
+    },
+    "akc_pumpkin": {
+      "title": "AKC: Can Pumpkin Help Dogs With Diarrhea? Benefits, Dosage, & Tips",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-pumpkin-help-with-dog-diarrhea/"
+    }
+  },
+  "safety_notes": [
+    {
+      "text": "Use plain pumpkin only, never pumpkin pie filling.",
+      "src": [
+        "akc_pumpkin"
+      ]
+    },
+    {
+      "text": "Keep green beans plain and unsalted; they make a low-calorie filler.",
+      "src": [
+        "akc_green_beans"
+      ]
+    }
+  ],
+  "image_prompt": "Neat orange-green frozen cubes of pumpkin and green bean purée in an ice cube tray."
+}

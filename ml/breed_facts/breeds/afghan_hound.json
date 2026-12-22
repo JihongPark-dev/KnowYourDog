@@ -1,0 +1,224 @@
+{
+  "id": "afghan_hound",
+  "status": "verified",
+  "reviewed_by": "JihongPark-dev (provisional: owner sign-off, not checked line by line)",
+  "reviewed_on": "2026-12-21",
+  "sources": {
+    "rkc": {
+      "title": "The Royal Kennel Club: Afghan Hound breed information",
+      "url": "https://www.royalkennelclub.com/search/breeds-a-to-z/breeds/hound/afghan-hound/"
+    },
+    "fci": {
+      "title": "FCI breed standard No. 228: Afghan Hound",
+      "url": "https://www.fci.be/Nomenclature/Standards/228g10-en.pdf"
+    },
+    "ckc": {
+      "title": "Canadian Kennel Club: Afghan Hound breed information",
+      "url": "https://www.ckc.ca/en/breed/afghan-hound/"
+    },
+    "akc": {
+      "title": "American Kennel Club: Afghan Hound breed information",
+      "url": "https://www.akc.org/dog-breeds/afghan-hound/"
+    }
+  },
+  "facts": {
+    "energy": {
+      "value": "high",
+      "src": [
+        "rkc"
+      ],
+      "auto": true
+    },
+    "grooming": {
+      "value": "high",
+      "src": [
+        "rkc"
+      ],
+      "auto": true
+    },
+    "origin": {
+      "value": "Afghanistan (breed patronage: Great Britain)",
+      "src": [
+        "fci"
+      ],
+      "auto": true
+    },
+    "bred_for": {
+      "value": "Sighthound, bred to hunt deer, gazelle, hare and fox",
+      "src": [
+        "fci",
+        "rkc"
+      ]
+    },
+    "height_cm": {
+      "value": [63.0, 74.0],
+      "src": [
+        "fci"
+      ],
+      "auto": true
+    },
+    "temperament": {
+      "value": "Dignified and aloof, with a keen fierceness",
+      "src": [
+        "fci"
+      ]
+    },
+    "coat": {
+      "value": "Long, very fine coat with a silky topknot and short saddle on mature dogs; any colour but merle",
+      "src": [
+        "fci"
+      ]
+    },
+    "lifespan_years": {
+      "value": [12, 18],
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "barking": {
+      "value": "moderate",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "shedding": {
+      "value": "low",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "trainability": {
+      "value": "low",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    }
+  },
+  "health": [
+    {
+      "condition": "Recommended health screening",
+      "note": "Breeding dogs of this breed are recommended to have: Hip testing (for hip dysplasia) using the BVA/KC Hip Dysplasia Scheme. Ask the breeder for results.",
+      "src": [
+        "rkc"
+      ],
+      "auto": true
+    }
+  ],
+  "fun_facts": [
+    {
+      "text": "Afghans first reached Britain in the early 1900s; a dog named Zardin made a spectacular win at London's Crystal Palace show in 1907.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "Another name for the breed is the Tazi.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "Its Eastern expression is said to look at you and straight through you.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "Show Afghans must grow their coat naturally: any sign of clipping or scissoring is penalised.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "The breed's size range reflects different types once used on different terrain, from desert plains to mountains.",
+      "src": [
+        "rkc"
+      ]
+    },
+    {
+      "text": "Afghans may descend from Salukis brought from Persia, with the long coat developing against the cold of Afghanistan's mountains.",
+      "src": [
+        "rkc",
+        "ckc"
+      ]
+    },
+    {
+      "text": "Afghans caught the eye of British soldiers on the border of Afghanistan and India in the late 1800s, and some were taken home.",
+      "src": [
+        "ckc"
+      ]
+    },
+    {
+      "text": "At its first British show in 1907 the breed was entered as the 'Oriental Greyhound'.",
+      "src": [
+        "ckc"
+      ]
+    },
+    {
+      "text": "Bred to run down swift game such as gazelle, an Afghan should only be let off lead in a safely fenced area.",
+      "src": [
+        "ckc"
+      ]
+    },
+    {
+      "text": "Owners often call Afghans cat-like: sensitive, independent and best taught with positive methods.",
+      "src": [
+        "ckc"
+      ]
+    }
+  ],
+  "_extracted": {
+    "rkc": {
+      "Size": "Large",
+      "Exercise": "More than 2 hours per day",
+      "Grooming": "Every day",
+      "Coat length": "Long",
+      "Sheds": "Yes",
+      "Lifespan": "Over 10 years",
+      "Town or country": "Country"
+    },
+    "rkc_text": [
+      "Elegance in movement and carriage topped by a glamorous coat typify the sighthound from Afghanistan. The size range covers the different types used for different terrains: the desert plains or the mountains. Long limbs, a long punishing jaw and amazing speed equip him for his job of hunting deer, gazelle and smaller game like the hare and the fox. It is thought that the Afghan may well have been developed from Salukis brought to Afghanistan from neighbouring Persia and the longer coat develop as protection against the cold environment of the mountainous regions of Afghanistan.",
+      "Breeds originally used for hunting either by scent or by sight. The scent hounds include the Beagle and Bloodhound and the sight hounds such breeds as the Whippet and Greyhound. Many of them enjoy a significant amount of exercise and can be described as dignified, aloof but trustworthy companions.",
+      "Category 0: Breeds with no NBS colour registration options. Read more about Colour Watch.",
+      "Colour is only one consideration when picking a breed or individual dog, health and temperament should always be a priority over colour.",
+      "You can also view the inbreeding coefficient calculation for a puppy's parents, or for a dog you're thinking of breeding from.",
+      "You can read more about the breeding for health framework here, and watch this space as we update and progress this framework to apply to your breed",
+      "Currently no points of concern specific to this breed have been identified for special attention by judges, other than those covered routinely by The Kennel Club's breed standard.",
+      "There are not currently any additional breed specific restrictions in place for this breed.",
+      "Looking for an Afghan Hound? Explore our list of puppies and rescue dogs for sale near you.",
+      "Use our Find a Club service to locate a breed club who can offer support and advice for the breed you're interested in.",
+      "The Royal Kennel Club's Find a Puppy service connects you with breeders who have puppies available. Search our register, and let's help you find your new best friend.",
+      "At Royal Kennel Club Pet Insurance, we want you to focus on getting the best possible treatment for your dog without worrying about the cost."
+    ],
+    "fci": {
+      "brief historical summary": "The first Afghans arrived in Britain in the early 1900s and one, called Zardin, won in spectacular style at the 1907 Crystal Palace show in London. The breed is also known as the Tazi, supporting its resemblance to a Russian breed of that name. One of the typical sighthounds of the world, the Afghan - who, as his name implies, comes from the mountains of Afghanistan - is a hunter and will chase if given opportunity. Nowadays also a glamorous show dog which must combine strength and dignity with a long, silky coat as well as having an Oriental expression.",
+      "temperament": "Eastern or Oriental expression is typical of breed. The Afghan looks at and through one. Dignified and aloof, with a certain keen fierceness.",
+      "general appearance": "Gives the impression of strength and dignity, combining speed and power. Head held proudly.",
+      "coat": "Hair: Long and very fine texture on ribs, fore and hindquarters and flanks. In mature dogs from shoulder backwards and along the saddle, hair short and close. Hair long from forehead backwards, with a distinct silky “top-knot”. On the foreface hair short. Ears and legs well coated. Pasterns can be bare. Coat must develop naturally. Any evidence of clipping or scissoring should be penalized. Colour: All colours, except merle which is unacceptable. However white markings on the head or collar are highly undesirable.",
+      "size and weight": "Ideal height at the withers: Males: 68 – 74 cm Females: 63 – 69 cm"
+    },
+    "ckc_text": {
+      "Summary": "An ancient member of the greyhound family, the Afghan was believed to have been brought from Arabia and Persia to Afghanistan where the breed’s long coat developed in response to the harsh climate.",
+      "Origin": "An ancient member of the greyhound family, the Afghan was believed to have been brought from Arabia and Persia to Afghanistan where the breed’s long coat developed in response to the harsh climate. It was there on the border between Afghanistan and India that the breed attracted the attention of British soldiers in the latter part of the 19th century. As a result, some were brought back to Britain and were first exhibited in a show in 1907 as “Oriental Greyhounds.”",
+      "Temperament": "The Afghan Hound is a dignified and aloof aristocrat. He is independent, clever and can be strong willed. While he can be aloof and reserved with strangers, he is sweet, loyal and clownish with the people he has bonded with.",
+      "Activity Level": "Bred to course game such as the swift gazelle, the Afghan is an athlete that requires regular outdoor exercise. Due to his instinct to chase, free running is best done in a safe, fenced area.",
+      "Coat": "The Afghan Hound has a protective covering of long, fine, silky hair with a natural, short-coated saddle that runs from in front of the shoulders down the length of the back. The face is smooth, with the head, neck and ears coated.",
+      "Colour": "Apricot, Black, Black & brindle, Black & silver, Black & tan, Blue, Blue & cream, Blue cream domino, Brindle, Brindle domino, Brindle, black mask, Cream, Cream, black mask & markings, Domino, Oyster domino, Red, Red brindle, Red cream, Red, black mask, Silver, White",
+      "Grooming": "The long, silky adult coat requires a routine of up to weekly bathing and brushing. Keeping the hair clean, free of debris and mat free is key to keeping the Afghan coat looking it’s best.",
+      "Training, Socialization & Breed Specific Traits": "Can be cat like with their sensitive and independent nature. Training is best accomplished through positive training methods.",
+      "Health": "Health testing should include evaluations for hip dysplasia, juvenile cataracts and thyroiditis."
+    },
+    "akc_text": {
+      "Summary": "The Afghan Hound is an aloof and dignified aristocrat of sublime beauty. Despite his regal appearance, he is known for his profound loyalty, sensitive nature, and absolute love for those he calls his own.",
+      "General Appearance": "The Afghan Hound is an aristocrat, his whole appearance one of dignity and aloofness with no trace of plainness or coarseness. He has a straight front, proudly carried head, eyes gazing into the distance as if in memory of ages past. The striking characteristics of the breed-exotic, or \"Eastern,\" expression, long silky topknot, peculiar coat pattern, very prominent hipbones, large feet, and the impression of a somewhat exaggerated bend in the stifle due to profuse trouserings-stand out clearly, giving the Afghan Hound the appearance of what he is, a king of dogs, that has held true to tradition throughout the ages.",
+      "Coat": "Hindquarters, flanks, ribs, forequarters, and legs well covered with thick, silky hair, very fine in texture; ears and all four feet well feathered; from in front of the shoulders; and also backwards from the shoulders along the saddle from the flanks and the ribs upwards, the hair is short and close, forming a smooth back in mature dogs - this is a traditional characteristic of the Afghan Hound. The Afghan Hound should be shown in its natural state; the coat is not clipped or trimmed; the head is surmounted (in the full sense of the word) with a topknot of long, silky hair - that is also an outstanding characteristic of the Afghan Hound. Showing of short hair on cuffs on either front or back legs is permissible. Fault-Lack of shorthaired saddle in mature dogs."
+    }
+  },
+  "_review_notes": "No weight in FCI. Lifespan omitted: RKC only states 'Over 10 years'.",
+  "_provisional": true
+}

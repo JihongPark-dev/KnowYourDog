@@ -1,0 +1,224 @@
+{
+  "id": "greyhound",
+  "status": "verified",
+  "reviewed_by": "JihongPark-dev (provisional: owner sign-off, not checked line by line)",
+  "reviewed_on": "2026-12-21",
+  "sources": {
+    "fci": {
+      "title": "FCI breed standard No. 158: Greyhound",
+      "url": "https://www.fci.be/Nomenclature/Standards/158g10-en.pdf"
+    },
+    "rkc": {
+      "title": "The Royal Kennel Club: Greyhound breed information",
+      "url": "https://www.royalkennelclub.com/search/breeds-a-to-z/breeds/hound/greyhound/"
+    },
+    "ckc": {
+      "title": "Canadian Kennel Club: Greyhound breed information",
+      "url": "https://www.ckc.ca/en/breed/greyhound/"
+    },
+    "akc": {
+      "title": "American Kennel Club: Greyhound breed information",
+      "url": "https://www.akc.org/dog-breeds/greyhound/"
+    }
+  },
+  "facts": {
+    "origin": {
+      "value": "Great Britain",
+      "src": [
+        "fci"
+      ],
+      "auto": true
+    },
+    "bred_for": {
+      "value": "Sighthound, developed from coursing hounds that hunted hare",
+      "src": [
+        "fci"
+      ]
+    },
+    "height_cm": {
+      "value": [68.0, 76.0],
+      "src": [
+        "fci"
+      ],
+      "auto": true
+    },
+    "energy": {
+      "value": "moderate",
+      "src": [
+        "rkc"
+      ],
+      "auto": true
+    },
+    "grooming": {
+      "value": "low",
+      "src": [
+        "rkc"
+      ],
+      "auto": true
+    },
+    "temperament": {
+      "value": "Gentle, affectionate, intelligent and even-tempered",
+      "src": [
+        "fci"
+      ]
+    },
+    "coat": {
+      "value": "Fine, close short coat in black, white, red, blue, fallow or brindle, or any of these with white",
+      "src": [
+        "fci"
+      ]
+    },
+    "lifespan_years": {
+      "value": [10, 13],
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "barking": {
+      "value": "moderate",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "shedding": {
+      "value": "low",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "trainability": {
+      "value": "moderate",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    }
+  },
+  "health": [
+    {
+      "condition": "Recommended health screening",
+      "note": "Breeding dogs of this breed are recommended to have: DNA test for Greyhound neuropathy (GN). Ask the breeder for results.",
+      "src": [
+        "rkc"
+      ],
+      "auto": true
+    }
+  ],
+  "fun_facts": [
+    {
+      "text": "Greyhound-type dogs are drawn on the walls of Ancient Egyptian tombs dating back as far as 4000 BC.",
+      "src": [
+        "fci",
+        "rkc"
+      ]
+    },
+    {
+      "text": "Only the cheetah is faster: one racing Greyhound was timed at over 45 mph.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "In the Middle Ages a law allowed only royalty and nobility to hunt with Greyhounds.",
+      "src": [
+        "rkc"
+      ]
+    },
+    {
+      "text": "Show Greyhounds are larger and heavier than racing Greyhounds.",
+      "src": [
+        "rkc"
+      ]
+    },
+    {
+      "text": "Experts don't fully agree, but the breed may have begun in the Middle East before being standardised in Britain.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "It is considered the prototype of the sighthounds, also called gazehounds.",
+      "src": [
+        "fci",
+        "rkc"
+      ]
+    },
+    {
+      "text": "Depending on which historian you ask, its history spans 4,000 to 7,000 years.",
+      "src": [
+        "ckc"
+      ]
+    },
+    {
+      "text": "It hunted stag, gazelle, fox and hare, so it was a natural for hare coursing in 16th-century Britain and later for racing.",
+      "src": [
+        "ckc"
+      ]
+    },
+    {
+      "text": "Well exercised, this speedster is a clean, quiet house dog happy to take over your sofa.",
+      "src": [
+        "ckc"
+      ]
+    },
+    {
+      "text": "Its strong prey drive means it needs watching around cats, wildlife and even small dogs.",
+      "src": [
+        "ckc"
+      ]
+    }
+  ],
+  "_extracted": {
+    "fci": {
+      "brief historical summary": "The experts, although not unanimous, consider that the Greyhound could have had its origins in the Middle East. Drawings of Greyhound-type dogs have been found on walls in Ancient Egyptian tombs, dating as far back as 4000 BC. Though dogs of the type spread through Europe over the years, it was in Britain that they were developed to a standard. The prototype of the so-called sighthounds, or gazehounds, the Greyhound is well known to many people. The coursing hound, which hunts the live hare, is what the racing Greyhound were developed from, only the cheetah tops the Greyhound for speed. One racing Greyhound was clocked at over 45 mph.",
+      "temperament": "Possessing remarkable stamina and endurance. Intelligent, gentle, affectionate and even tempered. HEAD Long, moderate width. CRANIAL REGION: Skull: Flat. Stop: Slight. FACIAL REGION: Muzzle: Jaws powerful and well chiselled. Jaws / Teeth: Jaws strong, with a perfect, regular and complete scissor bite, i.e. the upper teeth closely overlapping the lower teeth and set square to the jaws. EYES : Bright, intelligent, oval and obliquely set. Preferably dark. EARS : Small, rose-shape, of fine texture.",
+      "general appearance": "Strongly built, upstanding, of generous proportions, muscular power and symmetrical formation, with long head and neck, clean well laid shoulders, deep chest, capacious body, slightly arched loin, powerful quarters, sound legs and feet, and a suppleness of limb, which emphasise in a marked degree its distinctive type and quality.",
+      "size and weight": "Ideal height: Males: 71 – 76 cm Females: 68 – 71 cm"
+    },
+    "rkc": {
+      "Size": "Large",
+      "Exercise": "Up to 1 hour per day",
+      "Grooming": "Once a week",
+      "Coat length": "Short",
+      "Sheds": "Yes",
+      "Lifespan": "Over 10 years",
+      "Town or country": "Either"
+    },
+    "rkc_text": [
+      "Long legged hounds of greyhound type were depicted on the walls of Ancient Egyptian tombs and it is thought that these were the prototype of the sighthounds. These dogs with athletic streamlined bodies and acute sight were soon popular throughout Europe for their hunting prowess. The Greyhound was developed in Britain and in the Middle Ages a law was passed stating the only royalty and nobility could hunt with greyhounds, such was their prestige. The Greyhound seen in the show ring is larger and heavier than the racing track greyhound.",
+      "Breeds originally used for hunting either by scent or by sight. The scent hounds include the Beagle and Bloodhound and the sight hounds such breeds as the Whippet and Greyhound. Many of them enjoy a significant amount of exercise and can be described as dignified, aloof but trustworthy companions.",
+      "Category 0: Breeds with no NBS colour registration options. Read more about Colour Watch.",
+      "Non-breed-standard colour means that the colour is not accepted within the breed standard and whilst some dogs within the breed may be this colour it is advised to only select a dog that fits within the breed standards for all points.",
+      "Colour is only one consideration when picking a breed or individual dog, health and temperament should always be a priority over colour.",
+      "You can also view the inbreeding coefficient calculation for a puppy's parents, or for a dog you're thinking of breeding from.",
+      "You can read more about the breeding for health framework here, and watch this space as we update and progress this framework to apply to your breed",
+      "Currently no points of concern specific to this breed have been identified for special attention by judges, other than those covered routinely by The Kennel Club's breed standard.",
+      "There are not currently any additional breed specific restrictions in place for this breed.",
+      "Looking for a Greyhound? Explore our list of puppies and rescue dogs for sale near you.",
+      "Use our Find a Club service to locate a breed club who can offer support and advice for the breed you're interested in.",
+      "The Royal Kennel Club's Find a Puppy service connects you with breeders who have puppies available. Search our register, and let's help you find your new best friend.",
+      "At Royal Kennel Club Pet Insurance, we want you to focus on getting the best possible treatment for your dog without worrying about the cost."
+    ],
+    "ckc_text": {
+      "Summary": "One of the world’s swiftest dogs – the greyhound, the epitome of form and function, is capable of speeds in excess of 40 mph.",
+      "Origin": "One of the world’s swiftest dogs may also be one of the world’s oldest breeds. The Greyhound’s history dates back 4,000 to 7,000 years, depending on which historian you choose to believe. Egypt is the Greyhound’s country of origin and even before the advent of Christianity, it was taken by traders to Europe, the Orient and Britain, and it is in Britain that the breed was developed into the dog we know today. The Greyhound was valued as a hunter of stag, gazelle, fox and hare, so when hare coursing was introduced as a British sport in the 16th century, the Greyhound was a natural participant. Later, when dog racing became popular, the Greyhound was in his its element. The Greyhound is believed to be the progenitor of several other sighthound breeds.",
+      "Temperament": "Alert, responsive and somewhat sensitive, the Greyhound makes a clean and quiet family pet. Once solely the property of nobility, this aristocratic breed is happy to occupy your chesterfield.",
+      "Activity Level": "Although the breed is calm and quiet in the home when properly exercised, it is capable of great bursts of speed and should have plenty of safe running room to stretch its long limbs.",
+      "Coat": "The smoothly elegant outline of the Greyhound is cloaked in a short, smooth and firm-textured coat.",
+      "Colour": "Black, Black & white, Black brindle, Blue, Blue & white, Blue brindle, Blue brindle & white, Blue fawn & white, Brindle, Fallow, Fawn, Fawn & white, Fawn brindle, Fawn, black mask, Red, Red & white, Red brindle, Red brindle & white, White",
+      "Grooming": "Only a rubdown with a hound’s glove is needed to keep the coat gleaming and free of dead hair.",
+      "Training, Socialization & Breed Specific Traits": "The Greyhound is fast and exhibits a strong prey drive. Care must be taken when exercising the breed in areas where it might encounter small animals, including small dogs, cats, and wildlife.",
+      "Health": "Greyhound polyneuropathy (GHPN) is a neurologic disease caused by a mutation on the NDRG1 gene. This is an autosomal recessive disease that causes peripheral nerves to degenerate, leading to muscle weakness and atrophy. A DNA test can be used to determine a dog’s gene status."
+    },
+    "akc_text": {
+      "Summary": "The champion sprinter of dogdom, the Greyhound is a gentle, noble, and sweet-tempered companion with an independent spirit. For thousands of years these graceful hounds have been an object of fascination for artists, poets, and kings.",
+      "General Appearance": "Long and narrow, fairly wide between the ears, scarcely perceptible stop, little or no development of nasal sinuses, good length of muzzle, which should be powerful without coarseness. Teeth very strong and even in front. Ears are mall and fine in texture, thrown back and folded, except when excited, when they are semi-pricked. Eyes are dark, bright, intelligent, indicating spirit.",
+      "Coat": "Short, smooth and firm in texture."
+    }
+  },
+  "_review_notes": "Drafted from the FCI standard and Royal Kennel Club page. Weight omitted: FCI gives no weight. Lifespan omitted: RKC only states 'Over 10 years'. 2026-12-21 CKC: Fun facts added from the CKC page.",
+  "_provisional": true
+}

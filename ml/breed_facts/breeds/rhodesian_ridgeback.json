@@ -1,0 +1,233 @@
+{
+  "id": "rhodesian_ridgeback",
+  "status": "verified",
+  "reviewed_by": "JihongPark-dev (provisional: owner sign-off, not checked line by line)",
+  "reviewed_on": "2026-12-21",
+  "sources": {
+    "fci": {
+      "title": "FCI breed standard No. 146: Rhodesian Ridgeback",
+      "url": "https://www.fci.be/Nomenclature/Standards/146g06-en.pdf"
+    },
+    "rkc": {
+      "title": "The Royal Kennel Club: Rhodesian Ridgeback breed information",
+      "url": "https://www.royalkennelclub.com/search/breeds-a-to-z/breeds/hound/rhodesian-ridgeback/"
+    },
+    "ckc": {
+      "title": "Canadian Kennel Club: Rhodesian Ridgeback breed information",
+      "url": "https://www.ckc.ca/en/breed/rhodesian-ridgeback/"
+    },
+    "akc": {
+      "title": "American Kennel Club: Rhodesian Ridgeback breed information",
+      "url": "https://www.akc.org/dog-breeds/rhodesian-ridgeback/"
+    }
+  },
+  "facts": {
+    "origin": {
+      "value": "Southern Africa",
+      "src": [
+        "fci"
+      ]
+    },
+    "bred_for": {
+      "value": "Tracking game, especially lion, and holding it at bay; today also a watchdog and family dog",
+      "src": [
+        "fci",
+        "rkc"
+      ]
+    },
+    "weight_kg": {
+      "value": [32.0, 36.5],
+      "src": [
+        "fci"
+      ],
+      "auto": true
+    },
+    "energy": {
+      "value": "high",
+      "src": [
+        "rkc"
+      ],
+      "auto": true
+    },
+    "grooming": {
+      "value": "low",
+      "src": [
+        "rkc"
+      ],
+      "auto": true
+    },
+    "temperament": {
+      "value": "Dignified, intelligent, aloof with strangers",
+      "src": [
+        "fci"
+      ]
+    },
+    "coat": {
+      "value": "Short, dense, sleek coat in light to red wheaten, with a ridge of hair growing the opposite way along the back",
+      "src": [
+        "fci"
+      ]
+    },
+    "height_cm": {
+      "value": [61.0, 69.0],
+      "src": [
+        "fci"
+      ]
+    },
+    "lifespan_years": {
+      "value": [10, 12],
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "barking": {
+      "value": "low",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "shedding": {
+      "value": "moderate",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "trainability": {
+      "value": "high",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    }
+  },
+  "health": [
+    {
+      "condition": "Recommended health screening",
+      "note": "Breeding dogs of this breed are recommended to have: DNA test for degenerative myelopathy (DM); DNA test for juvenile myoclonic epilepsy (JME); Elbow testing (for elbow dysplasia) using the BVA/KC Elbow Dysplasia Scheme; Hip testing (for hip dysplasia) using the BVA/KC Hip Dysplasia Scheme. Ask the breeder for results.",
+      "src": [
+        "rkc"
+      ],
+      "auto": true
+    }
+  ],
+  "fun_facts": [
+    {
+      "text": "Its name comes from the ridge down its back, where the hair grows the wrong way compared with the rest of the coat.",
+      "src": [
+        "fci",
+        "rkc"
+      ]
+    },
+    {
+      "text": "A correct ridge has exactly two matching whorls (crowns) facing each other.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "Once called the Lion Dog, it hunted in twos or threes to track lions and keep them at bay until the hunter arrived.",
+      "src": [
+        "fci",
+        "rkc"
+      ]
+    },
+    {
+      "text": "It is the only registered breed native to southern Africa.",
+      "src": [
+        "fci",
+        "ckc"
+      ]
+    },
+    {
+      "text": "The first standard was drafted in Bulawayo in 1922, modelled on the Dalmatian's.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "Old dog lore said a clearly marked ridge meant a brave dog.",
+      "src": [
+        "rkc"
+      ]
+    },
+    {
+      "text": "Its ancestors include ridged hunting dogs kept by the Khoikhoi people.",
+      "src": [
+        "fci",
+        "rkc"
+      ]
+    },
+    {
+      "text": "About 5% of Ridgebacks are born without a ridge, yet they keep every other breed trait.",
+      "src": [
+        "ckc"
+      ]
+    },
+    {
+      "text": "Despite the popular myth, Ridgebacks didn't kill lions: working as a pack, they held the quarry at bay for the hunter.",
+      "src": [
+        "ckc"
+      ]
+    },
+    {
+      "text": "On the veldt they went ahead of farmers, warning of dangers from lions to spitting adders.",
+      "src": [
+        "ckc"
+      ]
+    }
+  ],
+  "_extracted": {
+    "fci": {
+      "brief historical summary": "The Rhodesian Ridgeback is presently the only registered breed indigenous to southern Africa. Its forbears can be traced to the Cape Colony of southern Africa where they crossed with the early pioneers’ dogs and the semi domesticated, ridged, Hottentot hunting dogs. Hunting mainly in groups of two or three, the original function of the Rhodesian Ridgeback, or Lion Dog, was to track game, especially lion, and with great agility, keep it at bay until the arrival of the hunter. The original standard, which was drafted by F.R.Barnes, in Bulawayo, Rhodesia, in 1922, was based on that of the Dalmatian and was approved by the South African Kennel Union in 1926.",
+      "temperament": "Dignified, intelligent, aloof with strangers, but showing no aggression or shyness.",
+      "general appearance": "The Rhodesian Ridgeback should represent a well balanced, strong, muscular, agile and active dog, symmetrical in outline, and capable of great endurance with a fair amount of speed. The emphasis is on agility, elegance and soundness with no tendency towards massiveness. The peculiarity of the breed is the ridge on the back, which is formed by the hair growing in the opposite direction to the rest of the coat. The ridge is the escutcheon of the breed. The ridge must be clearly defined, symmetrical and tapering towards the haunch. It must start immediately behind the shoulders and continue to the hip (haunches) bones. The ridge must contain only two crowns, identical and opposite each other. The lower edges of the crowns must not extend further down the ridge than one third of its length. A good average width of the ridge is 5cm.",
+      "size and weight": "Height at the withers: Males: 63 cm to 69 cm Females: 61cm to 66 cm Weight: Males: 36,5 kg Females: 32 kg"
+    },
+    "rkc": {
+      "Size": "Large",
+      "Exercise": "More than 2 hours per day",
+      "Grooming": "Once a week",
+      "Coat length": "Short",
+      "Sheds": "Yes",
+      "Lifespan": "Over 10 years",
+      "Town or country": "Either"
+    },
+    "rkc_text": [
+      "The breed was originally developed as a scent hound in South Africa to track a variety of game. When the breed was taken to Rhodesia (now Zimbabwe) it was used largely for tracking lions, fast on the scent, athletic in tracking and courageous in holding the lions at bay until the hunters arrived. The breed takes its name from a ridge of hair growing in the reverse direction along its spine. His ancestry is linked to the ancient dogs of the Khoikhoi People which possessed this same feature. Canine folklore suggested that a well-marked ridge was a sign of courage.",
+      "Breeds originally used for hunting either by scent or by sight. The scent hounds include the Beagle and Bloodhound and the sight hounds such breeds as the Whippet and Greyhound. Many of them enjoy a significant amount of exercise and can be described as dignified, aloof but trustworthy companions.",
+      "Category 0: Breeds with no NBS colour registration options. Read more about Colour Watch.",
+      "Non-breed-standard colour means that the colour is not accepted within the breed standard and whilst some dogs within the breed may be this colour it is advised to only select a dog that fits within the breed standards for all points.",
+      "Colour is only one consideration when picking a breed or individual dog, health and temperament should always be a priority over colour.",
+      "This breed also has a breed club health scheme, with further information available here",
+      "You can also view the inbreeding coefficient calculation for a puppy's parents, or for a dog you're thinking of breeding from.",
+      "You can read more about the breeding for health framework here, and watch this space as we update and progress this framework to apply to your breed",
+      "Currently no points of concern specific to this breed have been identified for special attention by judges, other than those covered routinely by The Kennel Club's breed standard.",
+      "There are not currently any additional breed specific restrictions in place for this breed.",
+      "Looking for a Rhodesian Ridgeback? Explore our list of puppies and rescue dogs for sale near you.",
+      "Use our Find a Club service to locate a breed club who can offer support and advice for the breed you're interested in.",
+      "The Royal Kennel Club's Find a Puppy service connects you with breeders who have puppies available. Search our register, and let's help you find your new best friend.",
+      "At Royal Kennel Club Pet Insurance, we want you to focus on getting the best possible treatment for your dog without worrying about the cost."
+    ],
+    "ckc_text": {
+      "Summary": "The Rhodesian Ridgeback is currently the only recognized breed originating in Southern Africa. A descendant of the native ridged dogs, the distinctive ridge on the back, which is formed by the hair growing in the opposite direction to the rest of the",
+      "Origin": "The Rhodesian Ridgeback is currently the only recognized breed originating in Southern Africa. A descendant of the native ridged dogs, the distinctive ridge on the back, which is formed by the hair growing in the opposite direction to the rest of the coat, is the hallmark of the breed. Approximately 5% of Rhodesian Ridgebacks are born without ridges (i.e., are ridgeless) – while these dogs lack the hallmark ridge, they make wonderful pets, retaining all other breed characteristics. The Rhodesian Ridgeback was bred by the farmers and hunters of southern Africa to fulfill the needs of both; a hunting dog and a protector of the farm, its animals and people from the wild animals of the African veldt. They would accompany the farmers as they trekked across the veldt warning of dangers ahead ranging from lions to spitting adders, while with hunters they would cover many miles following the spoor of the target animals. Accordingly, the Rhodesian Ridgeback is an endurance hound, requiring great stamina. Working together in a pack, these dogs would hold the quarry at bay until the hunter was able to catch up. Courage, intelligence, independent thinking, stamina, and faithfulness were required for this breed to fulfill its role. It is important to note that notwithstanding the urban myth, these dogs did not kill lions! The written breed standard that is in place today is a direct reflection of these attributes",
+      "Temperament": "Dignified, prey driven, strong- willed, independent thinking, even-tempered, reserved with strangers. Regarded as a strong protector of the home. MUST be extensively socialized throughout its entire life. Lifetime obedience training is recommended.",
+      "Activity Level": "Muscular and active, the Ridgeback is capable of great endurance and a fair amount of speed. They need a lot of outdoor exercise and their prey drive must be taken into consideration when off leash in an unsecured area.",
+      "Coat": "The coat is short, dense, sleek and glossy.",
+      "Colour": "Light wheaten, Red wheaten, Wheaten",
+      "Grooming": "While the breed does shed, minimal grooming is needed. A stiff brush or rubdown with a hound mitt will suffice. Nail maintenance should be introduced as a young puppy and performed frequently.",
+      "Training, Socialization & Breed Specific Traits": "Puppies should be checked by the breeder for Dermoid Sinus, a genetic defect that may cause harm if not surgically removed. RRs are an independent thinking hound, programmed to achieve its own goals. First time dog homes/owners of more biddable breeds should carefully assess the breed before getting one. Lifelong socialization is required.",
+      "Health": "The following tests are strongly recommended: Hip and elbow dysplasia, Degenerative Mylopathy (DM), and Thyroid and the following diseases also have tests available for breeders to obtain: Cardiac (heart), Companion Animal Eye Registry (CAER)"
+    },
+    "akc_text": {
+      "Summary": "The Rhodesian Ridgeback is an all-purpose “Renaissance hound” whose hallmark is the ridge, or stripe of backward-growing hair, on his back. Though the breed was made famous in its native Africa for its skill at tracking and baying – but never, ever killing – lions, today Ridgebacks are cherished family dogs whose owners must be […]",
+      "General Appearance": "The Ridgeback represents a strong, muscular and active hound, symmetrical and balanced in outline. A mature Ridgeback is a handsome, upstanding and athletic dog, capable of great endurance with a fair (good) amount of speed. Of even, dignified temperament, the Ridgeback is devoted and affectionate to his master, reserved with strangers. The peculiarity of this breed is the ridge on the back. The ridge must be regarded as the characteristic feature of the breed.",
+      "Coat": "The hallmark of this breed is the ridge on the back which is formed by the hair growing in the opposite direction to the rest of the coat. The ridge must be regarded as the characteristic feature of the breed. The ridge should be clearly defined, tapering and symmetrical. It should start immediately behind the shoulders and continue to a point between the prominence of the hips and should contain two identical crowns (whorls) directly opposite each other."
+    }
+  },
+  "_review_notes": "FCI weight is a single value per sex (males 36.5 kg, females 32 kg), used as [32, 36.5]. FCI calls the ancestral dogs 'Hottentot', RKC 'Khoikhoi'; fun fact uses Khoikhoi. RKC lifespan 'Over 10 years' is not a range. 2026-12-21 CKC: Fun facts added from the CKC page.",
+  "_provisional": true
+}

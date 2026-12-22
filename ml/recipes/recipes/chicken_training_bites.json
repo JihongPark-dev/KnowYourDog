@@ -1,0 +1,57 @@
+{
+  "id": "chicken_training_bites",
+  "status": "draft",
+  "title": "Chicken training bites",
+  "summary": "Tiny soft cubes of plain cooked chicken, lightly baked so they are easy to carry on walks and training sessions.",
+  "kind": "treat",
+  "ingredients": [
+    {
+      "ingredient": "chicken_breast",
+      "grams": 200,
+      "note": "boneless, skinless, no seasoning"
+    },
+    {
+      "ingredient": "water",
+      "grams": 750
+    }
+  ],
+  "steps": [
+    "Simmer the chicken in the water for about 20 minutes, until cooked through.",
+    "Let it cool, then cut into tiny cubes about 1 cm across.",
+    "Spread on a lined tray and bake at 150 °C (300 °F) for 15 minutes so the outside firms up; they should stay soft inside.",
+    "Cool completely before using."
+  ],
+  "active_minutes": 15,
+  "passive_minutes": 35,
+  "yield": {
+    "count": 60,
+    "unit": "cube"
+  },
+  "life_stages": [
+    "puppy",
+    "adult",
+    "senior"
+  ],
+  "tags": [
+    "baked",
+    "soft",
+    "high_protein",
+    "training_treat"
+  ],
+  "storage": "Refrigerate in a sealed container and use within 3 days, or freeze for up to a month.",
+  "sources": {
+    "akc_chicken": {
+      "title": "AKC: Can Dogs Eat Chicken?",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-chicken/"
+    }
+  },
+  "safety_notes": [
+    {
+      "text": "Use boneless chicken with no seasoning; plain chicken is a classic bland-diet food.",
+      "src": [
+        "akc_chicken"
+      ]
+    }
+  ],
+  "image_prompt": "A small pile of tiny pale-golden chicken cubes in a treat pouch and on a wooden surface, soft daylight."
+}

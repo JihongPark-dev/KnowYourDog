@@ -1,0 +1,69 @@
+{
+  "id": "shrimp_and_zucchini_rice",
+  "status": "draft",
+  "title": "Shrimp & zucchini rice",
+  "summary": "A small, occasional dish of white rice and zucchini with just two cooked, peeled shrimp, chopped small.",
+  "kind": "special_meal",
+  "ingredients": [
+    {
+      "ingredient": "shrimp",
+      "grams": 15,
+      "note": "2 medium shrimp, cooked, fully peeled, tails removed"
+    },
+    {
+      "ingredient": "zucchini",
+      "grams": 80,
+      "note": "diced"
+    },
+    {
+      "ingredient": "white_rice",
+      "grams": 100,
+      "note": "cooked"
+    }
+  ],
+  "steps": [
+    "Steam or boil the shrimp until opaque and fully cooked; remove the whole shell, tail and dark vein.",
+    "Steam the diced zucchini until soft, about 4 minutes.",
+    "Chop the shrimp very finely and mix with the zucchini and rice.",
+    "Cool before serving; keep this an occasional dish."
+  ],
+  "active_minutes": 15,
+  "passive_minutes": 5,
+  "yield": {
+    "count": 8,
+    "unit": "tablespoon"
+  },
+  "life_stages": [
+    "adult",
+    "senior"
+  ],
+  "tags": [
+    "stovetop"
+  ],
+  "storage": "Refrigerate in a sealed container and use within 3 days.",
+  "sources": {
+    "akc_shrimp": {
+      "title": "AKC: Can Dogs Eat Shrimp?",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-shrimp/"
+    },
+    "akc_zucchini": {
+      "title": "AKC: Can Dogs Eat Zucchini?",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-zucchini/"
+    }
+  },
+  "safety_notes": [
+    {
+      "text": "Shrimp must be fully cooked and completely shelled; one or two pieces is plenty for most dogs.",
+      "src": [
+        "akc_shrimp"
+      ]
+    },
+    {
+      "text": "Serve zucchini plain and chopped small.",
+      "src": [
+        "akc_zucchini"
+      ]
+    }
+  ],
+  "image_prompt": "White rice with soft green zucchini and a few tiny pink shrimp pieces in a small bowl, light coastal feel, simple background."
+}

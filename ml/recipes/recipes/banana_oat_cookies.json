@@ -1,0 +1,80 @@
+{
+  "id": "banana_oat_cookies",
+  "status": "draft",
+  "title": "Banana oat cookies",
+  "summary": "Soft-baked cookies made from ripe banana, oats and an egg, nothing else.",
+  "kind": "treat",
+  "ingredients": [
+    {
+      "ingredient": "banana",
+      "grams": 240,
+      "note": "2 ripe bananas, peeled"
+    },
+    {
+      "ingredient": "oats_dry",
+      "grams": 160
+    },
+    {
+      "ingredient": "egg_for_baking",
+      "grams": 50,
+      "note": "1 egg"
+    }
+  ],
+  "steps": [
+    "Heat the oven to 175 °C (350 °F) and line a baking tray.",
+    "Mash the bananas, then stir in the egg and oats until evenly mixed.",
+    "Drop small teaspoons of the mixture onto the tray and flatten them slightly.",
+    "Bake for 15–18 minutes until set and lightly golden, then cool completely."
+  ],
+  "active_minutes": 15,
+  "passive_minutes": 20,
+  "yield": {
+    "count": 40,
+    "unit": "cookie"
+  },
+  "life_stages": [
+    "adult",
+    "senior"
+  ],
+  "tags": [
+    "baked",
+    "soft",
+    "make_ahead"
+  ],
+  "storage": "Store in an airtight container in the fridge for up to a week.",
+  "sources": {
+    "akc_banana": {
+      "title": "AKC: Can Dogs Eat Bananas? Benefits, Risks, and Safe Serving Tips",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-bananas/"
+    },
+    "akc_eggs": {
+      "title": "AKC: Can Dogs Eat Eggs? Benefits, Risks, and How to Feed Them",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-eggs/"
+    },
+    "akc_oatmeal": {
+      "title": "AKC: Can Dogs Eat Oatmeal? Is Oatmeal Good for Dogs?",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-oatmeal/"
+    }
+  },
+  "safety_notes": [
+    {
+      "text": "Bananas are high in sugar, so keep these an occasional treat.",
+      "src": [
+        "akc_banana"
+      ]
+    },
+    {
+      "text": "Use plain oats with no added sugar.",
+      "src": [
+        "akc_oatmeal"
+      ]
+    },
+    {
+      "text": "Bake until the egg is fully cooked; no seasoning.",
+      "src": [
+        "akc_eggs"
+      ]
+    }
+  ],
+  "image_prompt": "Small round golden oat cookies on a baking tray lined with paper, a ripe banana in the background, soft kitchen light."
+}

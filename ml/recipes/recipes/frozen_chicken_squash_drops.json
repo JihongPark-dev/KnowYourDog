@@ -1,0 +1,68 @@
+{
+  "id": "frozen_chicken_squash_drops",
+  "status": "draft",
+  "title": "Frozen chicken & squash drops",
+  "summary": "Plain chicken and butternut squash mashed smooth and frozen into small, soft drops.",
+  "kind": "treat",
+  "ingredients": [
+    {
+      "ingredient": "chicken_breast",
+      "grams": 60,
+      "note": "cooked, boneless, skinless"
+    },
+    {
+      "ingredient": "butternut_squash",
+      "grams": 120,
+      "note": "cooked, no seeds or skin"
+    }
+  ],
+  "steps": [
+    "Simmer the chicken in plain water until cooked through with no pink inside (74 °C / 165 °F), then cool.",
+    "Blend the chicken and squash until smooth.",
+    "Spoon 14 small drops onto a lined tray and freeze for 2 hours."
+  ],
+  "active_minutes": 15,
+  "passive_minutes": 120,
+  "yield": {
+    "count": 14,
+    "unit": "bite"
+  },
+  "life_stages": [
+    "puppy",
+    "adult",
+    "senior"
+  ],
+  "tags": [
+    "frozen",
+    "stovetop",
+    "soft",
+    "summer",
+    "make_ahead"
+  ],
+  "storage": "Keep frozen in a sealed container and use within a month; never refreeze thawed pieces.",
+  "sources": {
+    "akc_chicken": {
+      "title": "AKC: Can Dogs Eat Chicken?",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-chicken/"
+    },
+    "akc_squash": {
+      "title": "AKC: Can Dogs Eat Squash?",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-squash/"
+    }
+  },
+  "safety_notes": [
+    {
+      "text": "Use boneless chicken cooked plain, with no seasoning at all.",
+      "src": [
+        "akc_chicken"
+      ]
+    },
+    {
+      "text": "Cook the squash plain and remove the seeds and skin first.",
+      "src": [
+        "akc_squash"
+      ]
+    }
+  ],
+  "image_prompt": "Smooth golden frozen drops of squash and chicken lined up on a parchment tray."
+}

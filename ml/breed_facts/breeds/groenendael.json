@@ -1,0 +1,229 @@
+{
+  "id": "groenendael",
+  "status": "verified",
+  "reviewed_by": "JihongPark-dev (provisional: owner sign-off, not checked line by line)",
+  "reviewed_on": "2026-12-21",
+  "sources": {
+    "fci": {
+      "title": "FCI breed standard No. 15: Chien De Berger Belge",
+      "url": "https://www.fci.be/Nomenclature/Standards/015g01-en.pdf"
+    },
+    "rkc": {
+      "title": "The Royal Kennel Club: Belgian Sheepdog (Groenendael) breed information",
+      "url": "https://www.royalkennelclub.com/search/breeds-a-to-z/breeds/pastoral/belgian-shepherd-dog-groenendael/"
+    },
+    "ckc": {
+      "title": "Canadian Kennel Club: Belgian Sheepdog (Groenendael) breed information",
+      "url": "https://www.ckc.ca/en/breed/belgian-shepherd-dog/"
+    },
+    "akc": {
+      "title": "American Kennel Club: Belgian Sheepdog (Groenendael) breed information",
+      "url": "https://www.akc.org/dog-breeds/belgian-sheepdog/"
+    }
+  },
+  "facts": {
+    "origin": {
+      "value": "Belgium",
+      "src": [
+        "fci"
+      ],
+      "auto": true
+    },
+    "bred_for": {
+      "value": "Sheepdog; today a guard, tracking and service dog, and a family dog",
+      "src": [
+        "fci",
+        "rkc"
+      ]
+    },
+    "energy": {
+      "value": "high",
+      "src": [
+        "rkc"
+      ],
+      "auto": true
+    },
+    "grooming": {
+      "value": "moderate",
+      "src": [
+        "rkc"
+      ],
+      "auto": true
+    },
+    "height_cm": {
+      "value": [58, 62],
+      "src": [
+        "fci"
+      ]
+    },
+    "weight_kg": {
+      "value": [20, 30],
+      "src": [
+        "fci"
+      ]
+    },
+    "temperament": {
+      "value": "Watchful, energetic, confident and protective",
+      "src": [
+        "fci"
+      ]
+    },
+    "coat": {
+      "value": "Long, smooth coat with a ruff, breeches and plumed tail over a woolly undercoat; solid black only",
+      "src": [
+        "fci",
+        "rkc"
+      ]
+    },
+    "lifespan_years": {
+      "value": [12, 14],
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "barking": {
+      "value": "moderate",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "shedding": {
+      "value": "moderate",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "trainability": {
+      "value": "high",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    }
+  },
+  "health": [
+    {
+      "condition": "Recommended health screening",
+      "note": "Breeding dogs of this breed are recommended to have: Elbow testing (for elbow dysplasia) using the BVA/KC Elbow Dysplasia Scheme; Eye testing using the BVA/KC/ISDS Eye Scheme; Hip testing (for hip dysplasia) using the BVA/KC Hip Dysplasia Scheme. Ask the breeder for results.",
+      "src": [
+        "rkc"
+      ],
+      "auto": true
+    }
+  ],
+  "fun_facts": [
+    {
+      "text": "The Groenendael is the long-haired, all-black one of the four Belgian Shepherd varieties, alongside the Tervueren, Malinois and Laekenois.",
+      "src": [
+        "fci",
+        "rkc",
+        "ckc"
+      ]
+    },
+    {
+      "text": "In 1891 Professor Adolphe Reul gathered 117 dogs to sort out the varieties; he is seen as the breed's real founder.",
+      "src": [
+        "fci",
+        "rkc"
+      ]
+    },
+    {
+      "text": "Groenendael parents can produce Tervueren puppies in the same litter.",
+      "src": [
+        "rkc"
+      ]
+    },
+    {
+      "text": "Each Belgian Shepherd variety is named after the area of Belgium it came from.",
+      "src": [
+        "rkc",
+        "ckc"
+      ]
+    },
+    {
+      "text": "Because it was seen as an ordinary people's dog, the first Belgian Shepherds weren't entered in the Belgian stud book until 1901.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "Belgian Shepherds are widely used by police and armed forces.",
+      "src": [
+        "rkc"
+      ]
+    },
+    {
+      "text": "All four Belgian Shepherd varieties share the same size and outline; they differ only in coat length, colour and texture.",
+      "src": [
+        "ckc"
+      ]
+    },
+    {
+      "text": "Belgian Shepherds began as herding dogs and are still noted for their talent for guarding flocks.",
+      "src": [
+        "ckc"
+      ]
+    },
+    {
+      "text": "A bored Belgian Shepherd may develop unwanted habits, so it needs regular mental and physical work.",
+      "src": [
+        "ckc"
+      ]
+    }
+  ],
+  "_extracted": {
+    "fci": {
+      "brief historical summary": "In Belgium, at the end of the 1800s, there were a great many herding dogs, whose type was varied and whose coats were extremely dissimilar. In order to rationalise this state of affairs, some enthusiastic dog fanciers formed a group and sought guidance from Prof. A. Reul of the Cureghem Veterinary Medical School, whom one must consider to have been the real pioneer and founder of the breed. The breed was officially born between 1891 and 1897. On September 29th, 1891, the Belgian Shepherd Dog Club (Club du Chien de Berger Belge) was founded in Brussels and in the same year on November 15th in Cureghem, Professor A. Reul organised a gathering of 117 dogs, which allowed him to carry out a return and choose the best specimens. In the following years they began a real programme of selection, carrying out some very close interbreeding involving a few stud dogs. By April 3rd, 1892, a first detailed breed standard had already been drawn up by the Belgian Shepherd Dog Club. One single breed was allowed, with three coat varieties. However, as was said at the time, the Belgian Shepherd only belonged to ordinary people and therefore the breed still lacked status. St-FCI n°15/ 19.04.2002 As a result, it wasn’t until 1901 that the first Belgian Shepherds were registered with the Royal Saint-Hubert Society Stud Book (L.O.S.H.). During the following years, the prime movers among the Belgian Shepherd enthusiasts set to work with great determination to unify the type and correct the faults. It",
+      "temperament": "The Belgian Shepherd is a watchful and active dog, bursting with energy, and always ready to leap into action. As well as its innate skill at guarding flocks, it also possesses the highly prized qualities of the best guard dog of property. Without any hesitation it is the stubborn and keen protector of its owner. It brings together all those qualities necessary for a shepherd, guard, defence and service dog. St-FCI n°15/ 19.04.2002 Its lively, alert temperament and its confident nature, showing no fear or aggressiveness, should be obvious in its body stance and the proud attentive expression in its sparkling eyes. When judging this breed, one should take into consideration its calm and fearless temperament.",
+      "general appearance": "The Belgian Shepherd is a mediolineal dog, harmoniously proportioned, combining elegance and power, of medium size, with dry, strong muscle, fitting into a square, rustic, used to the open air life and built to resist the frequent atmospheric variations of the Belgian climate. Through the harmony of its shape and its high head-carriage, the Belgian Shepherd should give the impression of that elegant strength which has become the heritage of the selected representatives of a working breed. The Belgian Shepherd is to be judged in its natural stance, without physical contact with the handler."
+    },
+    "rkc": {
+      "Size": "Medium-Large",
+      "Exercise": "More than 2 hours per day",
+      "Grooming": "More than once a week",
+      "Coat length": "Medium",
+      "Sheds": "Yes",
+      "Lifespan": "Over 10 years",
+      "Town or country": "Either"
+    },
+    "rkc_text": [
+      "Sheepdogs of this type date back in Belgium to the Middle Ages. Four varieties of the breed exist sharing the same physical attributes and alluded only by coat and colour - Groenendael: black and long coat; Tervueren: long coated and seen in red, fawn or grey, often with a black mask and overlay; Malinois: with a dense, short coat and with the same colourings as the Tervueren; Laekenois: a harsh wiry coat, red/fawn with some black shadings.",
+      "It was not until 1891, the first breed club was formed and Professor Adolphe Reul of the Belgian veterinary school examined 117 examples of the breed and classified the varieties which were named according to the area of Belgium where they originated. The Laekenois gained its name from the Château of Laeken – a royal residence of Queen Marie Henriette who favoured the variety.",
+      "Their physical attributes equip them to be excellent herding dogs: they are agile, fast and lightly built yet robust, but the breed has shown its versatility as a service dog, widely used by the police and armed forces. They have an appetite for work, being watchful, wary and highly intelligent.",
+      "The Pastoral Group consists of herding dogs that are associated with working cattle, sheep, reindeer and other cloven footed animals.",
+      "Usually this type of dog has a weatherproof double coat to protect it from the elements when working in severe conditions. Breeds such as the Collie family, Old English Sheepdogs and Samoyeds who have been herding reindeer for centuries are but a few included in this group.",
+      "Category 0: Breeds with no NBS colour registration options. Read more about Colour Watch.",
+      "Non-breed-standard colour means that the colour is not accepted within the breed standard and whilst some dogs within the breed may be this colour it is advised to only select a dog that fits within the breed standards for all points.",
+      "Colour is only one consideration when picking a breed or individual dog, health and temperament should always be a priority over colour.",
+      "You can also view the inbreeding coefficient calculation for a puppy's parents, or for a dog you're thinking of breeding from.",
+      "You can read more about the breeding for health framework here, and watch this space as we update and progress this framework to apply to your breed",
+      "Currently no points of concern specific to this breed have been identified for special attention by judges, other than those covered routinely by The Kennel Club's breed standard.",
+      "Belgian Shepherd (Groenendael) parents may produce one or more Belgian Shepherd (Tervueren) puppies in a litter. The option to register online is not available and must be submitted by post on a litter application form. A note should be made next to the relevant puppy or in the form of an accompanying letter.",
+      "Looking for a Belgian Shepherd (Groenendael)? Explore our list of puppies and rescue dogs for sale near you.",
+      "Use our Find a Club service to locate a breed club who can offer support and advice for the breed you're interested in.",
+      "The Royal Kennel Club's Find a Puppy service connects you with breeders who have puppies available. Search our register, and let's help you find your new best friend.",
+      "At Royal Kennel Club Pet Insurance, we want you to focus on getting the best possible treatment for your dog without worrying about the cost."
+    ],
+    "ckc_text": {
+      "Summary": "A square-bodied, medium-sized breed that combines strength and agility exhibiting the alertness, intelligence, and trainability required of herding dogs. Four varieties identical in size and body outline, differing in coat length, colour and texture",
+      "Origin": "The Belgian Shepherd Dog originated as a herding dog in Belgium. When the breed was standardized in the 1890s, certain combinations of coat type and colour were more popular in different areas. The four varieties recognized today were named for towns in Belgium where that particular combination of coat length, colour, and texture was especially popular: the long-haired Groenendael and Tervueren, short-haired Malinois, and rough-haired Laekenois.",
+      "Temperament": "Noted for its intelligence, courage, alertness, devotion and aptitude as guardian of flocks, Belgians are protective of owner and property, with a strong sense of family. Watchful, attentive, without showing fear or viciousness.",
+      "Activity Level": "An active family dog and loyal companion with a high energy level. All varieties have a strong desire to work, and require regular mental and physical exercise. This versatile breed can excel in a range of work and performance sports.",
+      "Coat": "There are two long-haired varieties: the Tervueren and the Groenendael. The short-coated variety is the Malinois, and the rough-coated variety is the Laekenois.",
+      "Colour": "Black, Black, white markings, Fawn, black overlay, Grey, black overlay, Mahogany, black overlay, Reddish brown, black overlay",
+      "Grooming": "Grooming requirements vary with the type of coat, but in general the long-coated varieties require thorough weekly brushing. All varieties are double-coated with a soft undercoat and a harsh topcoat.",
+      "Training, Socialization & Breed Specific Traits": "Mental and physical stimulation must be provided as a bored Belgian may develop unacceptable behaviours.",
+      "Health": "Health issues: epilepsy and, particularly in the long-coated varieties, stomach cancer. Responsible breeders certify hips, elbows, eyes."
+    },
+    "akc_text": {
+      "Summary": "The Belgian Sheepdog is a highly trainable herder whose versatility and intelligence is the stuff of canine legend. This is a breed built for hard work, and plenty of it. These sensitive souls crave human companionship and abhor neglect.",
+      "General Appearance": "The first impression of the Belgian Sheepdog is that of a well balanced, square dog, elegant in appearance, with an exceedingly proud carriage of the head and neck. He is a strong, agile, well-muscled animal, alert and full of life. His whole conformation gives the impression of depth and solidity without bulkiness. The male dog is usually somewhat more impressive and grand than his female counterpart. The bitch should have a distinctly feminine look.",
+      "Coat": "The guard hairs of the coat must be long, well fitting, straight and abundant. They should not be silky or wiry. The texture should be a medium harshness. The undercoat should be extremely dense, commensurate, however, with climatic conditions. The Belgian Sheepdog is particularly adaptable to extremes of temperature or climate. The hair is shorter on the head, outside of the ears, and lower part of the legs. The opening of the ear is protected by tufts of hair."
+    }
+  },
+  "_review_notes": "Drafted from the FCI standard and Royal Kennel Club page. FCI No. 15 covers all four Belgian Shepherd varieties; facts here use only the Groenendael parts. Height = FCI ideal averages (males 62 cm, females 58 cm; limits -2/+4 cm ignored). Weight = FCI 'about' ranges (males 25-30, females 20-25 kg). Lifespan omitted: RKC only states 'Over 10 years'. 2026-12-21 CKC: CKC page is shared by all four Belgian Shepherd varieties; only facts true for the whole breed were used.",
+  "_provisional": true
+}

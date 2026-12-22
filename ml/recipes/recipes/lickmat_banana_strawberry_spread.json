@@ -1,0 +1,65 @@
+{
+  "id": "lickmat_banana_strawberry_spread",
+  "status": "draft",
+  "title": "Banana & strawberry lick-mat spread",
+  "summary": "Ripe banana mashed with fresh strawberries into a pink spread for an occasional lick-mat treat.",
+  "kind": "treat",
+  "ingredients": [
+    {
+      "ingredient": "banana",
+      "grams": 100,
+      "note": "ripe, peeled"
+    },
+    {
+      "ingredient": "strawberries",
+      "grams": 60,
+      "note": "washed, tops removed"
+    }
+  ],
+  "steps": [
+    "Mash the banana smooth.",
+    "Chop the strawberries very finely and mash them in.",
+    "Spread about one tablespoon thinly on a lick mat; this one is sweet, so keep it occasional."
+  ],
+  "active_minutes": 5,
+  "passive_minutes": 0,
+  "yield": {
+    "count": 10,
+    "unit": "tablespoon"
+  },
+  "life_stages": [
+    "adult",
+    "senior"
+  ],
+  "tags": [
+    "no_cook",
+    "soft",
+    "summer"
+  ],
+  "storage": "Keep covered in the fridge and use within 1 day.",
+  "sources": {
+    "akc_banana": {
+      "title": "AKC: Can Dogs Eat Bananas? Benefits, Risks, and Safe Serving Tips",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-bananas/"
+    },
+    "akc_strawberries": {
+      "title": "AKC: Can Dogs Eat Strawberries?",
+      "url": "https://www.akc.org/expert-advice/nutrition/natural-foods/feed-dog-strawberries/"
+    }
+  },
+  "safety_notes": [
+    {
+      "text": "Bananas are high in sugar, so keep them an occasional treat.",
+      "src": [
+        "akc_banana"
+      ]
+    },
+    {
+      "text": "Wash strawberries and cut them into small pieces.",
+      "src": [
+        "akc_strawberries"
+      ]
+    }
+  ],
+  "image_prompt": "A lick mat with a thin pale pink layer of mashed banana and strawberry."
+}

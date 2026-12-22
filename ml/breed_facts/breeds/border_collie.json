@@ -1,0 +1,173 @@
+{
+  "id": "border_collie",
+  "status": "verified",
+  "reviewed_by": "JihongPark-dev (provisional: owner sign-off, not checked line by line)",
+  "reviewed_on": "2026-12-20",
+  "sources": {
+    "fci": {
+      "title": "FCI breed standard No. 297: Border Collie",
+      "url": "https://www.fci.be/Nomenclature/Standards/297g01-en.pdf"
+    },
+    "rkc": {
+      "title": "The Royal Kennel Club: Border Collie breed information",
+      "url": "https://www.royalkennelclub.com/search/breeds-a-to-z/breeds/pastoral/border-collie/"
+    },
+    "akc": {
+      "title": "American Kennel Club: Border Collie breed information",
+      "url": "https://www.akc.org/dog-breeds/border-collie/"
+    }
+  },
+  "facts": {
+    "origin": {
+      "value": "Great Britain",
+      "src": [
+        "fci"
+      ]
+    },
+    "bred_for": {
+      "value": "Sheepdog",
+      "src": [
+        "fci"
+      ],
+      "auto": true
+    },
+    "energy": {
+      "value": "high",
+      "src": [
+        "rkc"
+      ],
+      "auto": true
+    },
+    "grooming": {
+      "value": "moderate",
+      "src": [
+        "rkc"
+      ],
+      "auto": true
+    },
+    "temperament": {
+      "value": "Tenacious, hard-working, keen, alert and intelligent",
+      "src": [
+        "fci"
+      ]
+    },
+    "coat": {
+      "value": "Moderately long or smooth; dense topcoat over a soft undercoat for weather resistance",
+      "src": [
+        "fci"
+      ]
+    },
+    "lifespan_years": {
+      "value": [12, 15],
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "barking": {
+      "value": "high",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "shedding": {
+      "value": "moderate",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "trainability": {
+      "value": "high",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    }
+  },
+  "health": [
+    {
+      "condition": "Recommended health screening",
+      "note": "Breeding dogs of this breed are recommended to have: DNA test for Ceroid lipofuscinosis (CL); DNA test for Collie eye anomaly/ choroidal hypoplasia (CEA/CH); DNA test for Imerslund-Gräsbeck syndrome (IGS); DNA test for Multi-drug resistance (MDR1); DNA test for Raine’s syndrome; DNA test for Sensory neuropathy (SN); DNA test for Severe goniodysgenesis & glaucoma risk (gonio) (GGD); DNA test for Trapped neutrophil syndrome (TNS); Elbow testing (for elbow dysplasia) using the BVA/KC Elbow Dysplasia Scheme; Eye testing (and gonioscopy for PLA) using the BVA/KC/ISDS Eye Scheme; Hearing testing (for deafness) using the KC BAER Scheme (including litter screening).; Hip testing (for hip dysplasia) using the BVA/KC Hip Dysplasia Scheme. Ask the breeder for results.",
+      "src": [
+        "rkc"
+      ],
+      "auto": true
+    }
+  ],
+  "fun_facts": [
+    {
+      "text": "The name comes from the border country of England, Scotland and Wales, where these dogs herded sheep in the hills.",
+      "src": [
+        "rkc"
+      ]
+    },
+    {
+      "text": "Besides herding, Border Collies have worked as sniffer dogs, detecting explosives and drugs.",
+      "src": [
+        "rkc"
+      ]
+    },
+    {
+      "text": "On the show bench, honourable scars and broken teeth earned while working are not held against a Border Collie.",
+      "src": [
+        "akc"
+      ]
+    },
+    {
+      "text": "It comes in two coats, rough and smooth, and judges treat both as equally correct.",
+      "src": [
+        "akc"
+      ]
+    },
+    {
+      "text": "Bred as a tireless worker, it is happy to settle down for cuddles once the day is done.",
+      "src": [
+        "akc"
+      ]
+    }
+  ],
+  "_review_links": [
+    "https://en.wikipedia.org/wiki/Border_Collie"
+  ],
+  "_review_notes": "Drafted from the FCI standard and Royal Kennel Club page. Height removed: FCI gives only an ideal 53 cm for males and 'slightly less' for females (not a range). Weight omitted: FCI gives none. Lifespan omitted: RKC only states 'Over 12 years' (not a range); add from a vet source (e.g. VetCompass).",
+  "_extracted": {
+    "fci": {
+      "general appearance": "Well proportioned, smooth outline showing quality, gracefulness and perfect balance, combined with sufficient substance to give impression of endurance. Any tendency to coarseness or weediness undesirable.",
+      "size and weight": "Ideal height at withers: Males: 53 cm (21 ins), Females: slightly less."
+    },
+    "rkc": {
+      "Size": "Medium",
+      "Exercise": "More than 2 hours per day",
+      "Grooming": "More than once a week",
+      "Coat length": "Medium",
+      "Sheds": "Yes",
+      "Lifespan": "Over 12 years",
+      "Town or country": "Either"
+    },
+    "rkc_text": [
+      "The Border Collie is still seen performing the task for which it was bred, working sheep (and cattle) and its fitness for function is seen in its speed, its innate herding instinct and its stealthy gait and carriage.",
+      "The name derives from the border regions of England, Scotland and Wales where he originally showed his worth, working sheep in the hills and mountains. His intelligence, speed and versatility have brought the Border Collie success in many canine activities such as obedience, agility and as a sniffer dog for detecting explosives and drugs. In relatively recent times the breed has become highly popular in the show ring. The natural activity and intelligence of the Border Collie means that he needs to be engaged to lead a fulfilled life.",
+      "The Pastoral Group consists of herding dogs that are associated with working cattle, sheep, reindeer and other cloven footed animals.",
+      "Usually this type of dog has a weatherproof double coat to protect it from the elements when working in severe conditions. Breeds such as the Collie family, Old English Sheepdogs and Samoyeds who have been herding reindeer for centuries are but a few included in this group.",
+      "Category 0: Breeds with no NBS colour registration options. Read more about Colour Watch.",
+      "Non-breed-standard colour means that the colour is not accepted within the breed standard and whilst some dogs within the breed may be this colour it is advised to only select a dog that fits within the breed standards for all points.",
+      "Colour is only one consideration when picking a breed or individual dog, health and temperament should always be a priority over colour.",
+      "You can also view the inbreeding coefficient calculation for a puppy's parents, or for a dog you're thinking of breeding from.",
+      "You can read more about the breeding for health framework here, and watch this space as we update and progress this framework to apply to your breed",
+      "Currently no points of concern specific to this breed have been identified for special attention by judges, other than those covered routinely by The Kennel Club breed standard.",
+      "With effect from 1 January 2013, The Kennel Club will not register puppies whelped from a merle to merle mating born on or after this date. This is due to associated health risks of impaired vision and hearing associated with the merle gene in this breed.",
+      "Looking for a Border Collie? Explore our list of puppies and rescue dogs for sale near you.",
+      "Use our Find a Club service to locate a breed club who can offer support and advice for the breed you're interested in.",
+      "The Royal Kennel Club's Find a Puppy service connects you with breeders who have puppies available. Search our register, and let's help you find your new best friend.",
+      "At Royal Kennel Club Pet Insurance, we want you to focus on getting the best possible treatment for your dog without worrying about the cost."
+    ],
+    "akc_text": {
+      "Summary": "A remarkably bright workaholic, the Border Collie is an amazing dog—maybe a bit too amazing for owners without the time, energy, or means to keep it occupied. These energetic dogs will settle down for cuddle time when the workday is done.",
+      "General Appearance": "The Border Collie is a well balanced, medium-sized dog of athletic appearance, displaying style and agility in equal measure with soundness and strength. Its hard, muscular body conveys the impression of effortless movement and endless endurance. The Border Collie is extremely intelligent, with its keen, alert expression being a very important characteristic of the breed. Any aspect of structure or temperament that would impede the dog's ability to function as a herding dog should be severely faulted. The Border Collie is, and should remain, a natural and unspoiled true working sheepdog whose conformation is described herein. Honorable scars and broken teeth incurred in the line of duty are acceptable.",
+      "Coat": "Two varieties are permissible, both having close-fitting, dense, weather resistant double coats with the top coat either straight or wavy and coarser in texture than the undercoat which is soft, short and dense. The rough variety is medium in length without being excessive. Forelegs, haunches, chest and underside are feathered and the coat on face, ears, feet, fronts of legs is short and smooth. The smooth variety is short over entire body, is usually coarser in texture than the rough variety and may have slight feathering on forelegs, haunches, chest and ruff. Neither coat type is preferred over the other. Seasonal shedding is normal and should not be penalized. The Border Collie's purpose as an actively working herding dog shall be clearly evident in its presentation."
+    }
+  },
+  "_provisional": true
+}

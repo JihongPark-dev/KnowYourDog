@@ -1,0 +1,233 @@
+{
+  "id": "english_cocker_spaniel",
+  "status": "verified",
+  "reviewed_by": "JihongPark-dev (provisional: owner sign-off, not checked line by line)",
+  "reviewed_on": "2026-12-20",
+  "sources": {
+    "fci": {
+      "title": "FCI breed standard No. 5: English Cocker Spaniel",
+      "url": "https://www.fci.be/Nomenclature/Standards/005g08-en.pdf"
+    },
+    "rkc": {
+      "title": "The Royal Kennel Club: English Cocker Spaniel breed information",
+      "url": "https://www.royalkennelclub.com/search/breeds-a-to-z/breeds/gundog/spaniel-cocker/"
+    },
+    "ckc": {
+      "title": "Canadian Kennel Club: English Cocker Spaniel breed information",
+      "url": "https://www.ckc.ca/en/breed/english-cocker-spaniel/"
+    },
+    "akc": {
+      "title": "American Kennel Club: English Cocker Spaniel breed information",
+      "url": "https://www.akc.org/dog-breeds/english-cocker-spaniel/"
+    }
+  },
+  "facts": {
+    "weight_kg": {
+      "value": [13.0, 14.5],
+      "src": [
+        "fci"
+      ],
+      "auto": true
+    },
+    "height_cm": {
+      "value": [38.0, 41.0],
+      "src": [
+        "fci"
+      ],
+      "auto": true
+    },
+    "origin": {
+      "value": "Great Britain",
+      "src": [
+        "fci"
+      ],
+      "auto": true
+    },
+    "bred_for": {
+      "value": "Flushing gundog, originally for woodcock",
+      "src": [
+        "fci"
+      ]
+    },
+    "temperament": {
+      "value": "Merry, gentle and affectionate, full of life",
+      "src": [
+        "fci"
+      ]
+    },
+    "coat": {
+      "value": "Flat, silky, feathered coat; many solid, particolour and roan colours",
+      "src": [
+        "fci"
+      ]
+    },
+    "energy": {
+      "value": "moderate",
+      "src": [
+        "rkc"
+      ],
+      "auto": true
+    },
+    "grooming": {
+      "value": "high",
+      "src": [
+        "rkc"
+      ],
+      "auto": true
+    },
+    "lifespan_years": {
+      "value": [12, 16],
+      "src": [
+        "ckc"
+      ]
+    },
+    "barking": {
+      "value": "moderate",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "shedding": {
+      "value": "moderate",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "trainability": {
+      "value": "high",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    }
+  },
+  "health": [
+    {
+      "condition": "Recommended health screening",
+      "note": "Breeding dogs of this breed are recommended to have: DNA test for Acral mutilation syndrome (AMS); DNA test for Adult-onset neuropathy (AON); DNA test for Familial nephropathy (FN); DNA test for Progressive retinal atrophy (prcd-PRA); Eye testing (and gonioscopy for PLA) using the BVA/KC/ISDS Eye Scheme; Hip testing (for hip dysplasia) using the BVA/KC Hip Dysplasia Scheme. Ask the breeder for results.",
+      "src": [
+        "rkc"
+      ],
+      "auto": true
+    }
+  ],
+  "fun_facts": [
+    {
+      "text": "The name comes from the 'cocking spaniel', a dog used to flush woodcock.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "Show Cockers today are sturdier and heavier than the working-line Cockers used in the field.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "Its standard calls for an ever-wagging tail and a busy, bustling way of moving when it's following a scent.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "Until it was recognised as a separate variety in 1893, all 'Land Spaniels' were bred together and sorted later by size and colour.",
+      "src": [
+        "rkc"
+      ]
+    },
+    {
+      "text": "In the early days, the only requirement for a Cocker Spaniel was to weigh under 25 lb.",
+      "src": [
+        "rkc"
+      ]
+    },
+    {
+      "text": "Black dogs ruled the early show rings; crosses with Welsh Springers were used to create parti-coloured lines.",
+      "src": [
+        "rkc"
+      ]
+    },
+    {
+      "text": "The breed hit its peak of popularity in the early 20th century and is still a hugely popular family pet.",
+      "src": [
+        "rkc"
+      ]
+    },
+    {
+      "text": "Brought to North America in the 1880s, it was reshaped there into the more compact American Cocker; the two became separate breeds in 1946.",
+      "src": [
+        "ckc"
+      ]
+    },
+    {
+      "text": "English Cockers are often very food-motivated, so portions need watching to keep them from getting overweight.",
+      "src": [
+        "ckc"
+      ]
+    },
+    {
+      "text": "The breed ages gracefully, and many veterans still compete in shows and performance events.",
+      "src": [
+        "ckc"
+      ]
+    }
+  ],
+  "_review_links": [
+    "https://en.wikipedia.org/wiki/English_Cocker_Spaniel"
+  ],
+  "_review_notes": "Drafted from the FCI standard (sizes are 'approximately'). No RKC page cached: lifespan, energy, shedding, grooming and health need a trusted source. 2026-12-21: FCI says it was recognised as separate 'soon after' the Kennel Club's 1873 founding; RKC gives 1893 (RKC date used in fun fact). 2026-12-21 CKC: Lifespan 12-16 years added from CKC (only source giving a range); confirm with a vet source.",
+  "_extracted": {
+    "fci": {
+      "brief historical summary": "Cocker Spaniels were recognized as a separate breed from Field and Springer Spaniels soon after the formation of the Kennel Club in 1873. He originated as the ‘cocking spaniel’, and derived this name from flushing woodcock. As with a number of gundog breeds there is nowadays a difference between those used for work and those used for show: the show Cocker is a sturdier, heavier version of his working counterpart.",
+      "temperament": "Merry nature with ever- wagging tail shows a typical bustling movement, particularly when following scent, fearless of heavy cover. Gentle and affectionate, yet full of life and exuberance.",
+      "general appearance": "Merry, sturdy, sporting; well balanced; compact.",
+      "size and weight": "Height approximately: Males 39 - 41 cm Females 38 - 39 cm Weight approximately 13 - 14, 5 kg"
+    },
+    "rkc": {
+      "Size": "Small",
+      "Exercise": "Up to 1 hour per day",
+      "Grooming": "Every day",
+      "Coat length": "Medium",
+      "Sheds": "Yes",
+      "Lifespan": "Over 10 years",
+      "Town or country": "Either"
+    },
+    "rkc_text": [
+      "The breed's name comes from its original function, as he was used to hunt woodcock. The breed was not recognised as a separate variety until 1893 and until that time all the spaniels, collectively known as Land Spaniels, were bred together and later classified depending on size and colour. They were selectively bred for suitability for their work and for the terrain. It was a requirement that a Cocker Spaniel should simply be under 25 lbs in weight. Whilst blacks dominated the rings in the early shows, Welsh Springer outcross was used to establish parti-coloured lines.",
+      "The Cocker Spaniel earns the epithet 'the merry cocker' for his ever-wagging tail denoting his happy temperament. In the early 20th century the breed was at its height of popularity and it remains hugely popular as a family pet.",
+      "Dogs that were originally trained to find live game and/or to retrieve game that had been shot and wounded. This group is divided into four categories - Retrievers, Spaniels, Hunt/Point/Retrieve, Pointers and Setters - although many of the breeds are capable of doing the same work as the other sub-groups. They make good companions, their temperament making them ideal all-round family dogs.",
+      "Category 4: Breeds with >30% registered NBS colours or more than 1000 NBS registrations per annum",
+      "Non-breed-standard colour means that the colour is not accepted within the breed standard and whilst some dogs within the breed may be this colour, it is advised to only select a dog that fits within the breed standards for all points.",
+      "Colour is only one consideration when picking a breed or individual dog. Health and temperament should always be a priority over colour.",
+      "You can also view the inbreeding coefficient calculation for a puppy's parents, or for a dog you're thinking of breeding from.",
+      "You can read more about the breeding for health framework here, and watch this space as we update and progress this framework to apply to your breed",
+      "Currently no points of concern specific to this breed have been identified for special attention by judges, other than those covered routinely by The Royal Kennel Club's breed standard.",
+      "There are a number of The Royal Kennel Club's rules and regulations that may prevent a litter from being registered, find out about our general and breed specific breeding restrictions below.",
+      "There are not currently any additional breed specific restrictions in place for this breed.",
+      "Looking for a Spaniel (Cocker)? Explore our list of puppies and rescue dogs for sale near you.",
+      "Use our Find a Club service to locate a breed club who can offer support and advice for the breed you're interested in.",
+      "The Royal Kennel Club's Find a Puppy service connects you with breeders who have puppies available. Search our register, and let's help you find your new best friend.",
+      "At Royal Kennel Club Pet Insurance, we want you to focus on getting the best possible treatment for your dog without worrying about the cost."
+    ],
+    "ckc_text": {
+      "Summary": "Spaniels in various shapes and sizes have been known in Britain and throughout Europe since the 14th century.",
+      "Origin": "Reflecting its breed name, the country of origin for the English Cocker Spaniel is the British Isles where it has been identified as part of a number of “Spaniels” that were developed from the 14th Century onward and by 1800 were divided into land spaniels and water spaniels. Later each type was named for the work that it did. So, it was the small, active, keen-nosed spaniels that worked in dense undergrowth to flush the woodcock that became known as “Cockers”. The breed was imported into North America in the 1880’s where American breeders developed a different Cocker that was more compact and with different head proportions. In 1946 the Cocker Spaniel (American) and the Cocker Spaniel (English) were officially separated into two breeds.",
+      "Temperament": "The merry cocker is noted for both its intelligence and happy disposition. It is an affectionate dog that tries to please, faithful and devoted to its family.",
+      "Activity Level": "A willing and adaptable dog, the cocker enjoys family life. Moderate exercise is desirable but the breed will adjust to the family’s activity level.",
+      "Coat": "Coat is silky with a flat or wavy feathering. Coat on head, neck, tail and feet is general clipped or scissored to be kept short.The legs are feathered and the body has a shorter, water protecting jacket.",
+      "Colour": "Black, Black & tan, Black & white, Black roan, Black tan & white, Blue roan, Blue roan & tan, Golden, Lemon & white, Lemon roan, Liver, Liver & tan, Liver & white, Liver roan, Liver roan & tan, Liver, white & tan, Orange & white, Orange roan, Red, Red & tan, Red & white, Red roan, Sable, Sable & tan",
+      "Grooming": "Regular brushing is required to prevent matting and remove dead hair. Ears and feet need to be kept trimmed for good hygiene. Regular teeth brushing/cleaning is also very important. Shedding can be reduced by frequent grooming. Bathing every 2-3 weeks is desirable depending on level of outdoor exercise.",
+      "Training, Socialization & Breed Specific Traits": "The English Cocker is an easy breed to care for as a family dog. It requires routine socialization as a puppy with exposure to new experiences but is a naturally confident and friendly breed. It can often be food oriented and should be fed carefully to avoid becoming overweight. Moderate exercise is necessary.",
+      "Health": "The English Cocker Spaniel is a relatively healthy breed and generally has a life expectancy of 12 to 16 years. English Cockers also age gracefully and often are still participating in conformation and performance events as veterans. The English Cocker should be from stock that is DNA tested for Progressive Rod and Cone Disorder (PRCD) which can cause blindness. Occasionally dogs can be deaf unilaterally (in one ear) which can be evaluated by a brain stem hearing test (BAER).Hip dysplasia is not commonly seen in the English Cocker but breeding stock should be evaluated by X-ray with the Orthopedic Foundation of America (OFA)."
+    },
+    "akc_text": {
+      "Summary": "English Cocker Spaniel lovers often use the word “merry” to describe their breed. Upbeat in the field and mellow at home, this compact, silky-coated bird dog is widely admired for his delightful personality and irresistible good looks.",
+      "General Appearance": "The English Cocker Spaniel is an active, merry sporting dog, standing well up at the withers and compactly built. He is alive with energy; his gait is powerful and frictionless, capable both of covering ground effortlessly and penetrating dense cover to flush and retrieve game. His enthusiasm in the field and the incessant action of his tail while at work indicate how much he enjoys the hunting for which he was bred. His head is especially characteristic. He is, above all, a dog of balance, both standing and moving, without exaggeration in any part, the whole worth more than the sum of its parts.",
+      "Coat": "On head, short and fine; of medium length on body; flat or slightly wavy; silky in texture. The English Cocker is well-feathered, but not so profusely as to interfere with field work. Trimming is permitted to remove overabundant hair and to enhance the dogs true lines. It should be done so as to appear as natural as possible."
+    }
+  },
+  "_provisional": true
+}

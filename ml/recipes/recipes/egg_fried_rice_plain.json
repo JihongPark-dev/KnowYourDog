@@ -1,0 +1,84 @@
+{
+  "id": "egg_fried_rice_plain",
+  "status": "draft",
+  "title": "Plain egg 'fried' rice",
+  "summary": "A dog-friendly fried rice made in a dry pan with egg, peas and carrot (no oil or soy sauce), for an occasional meal swap.",
+  "kind": "special_meal",
+  "ingredients": [
+    {
+      "ingredient": "white_rice",
+      "grams": 200,
+      "note": "cooked, day-old"
+    },
+    {
+      "ingredient": "egg",
+      "grams": 100,
+      "note": "2 eggs, beaten"
+    },
+    {
+      "ingredient": "peas",
+      "grams": 60,
+      "note": "frozen"
+    },
+    {
+      "ingredient": "carrot",
+      "grams": 60,
+      "note": "peeled, diced small"
+    }
+  ],
+  "steps": [
+    "Simmer the peas and carrot in plain water for 5 minutes and drain.",
+    "Scramble the eggs in a dry nonstick pan until fully set.",
+    "Add the rice and vegetables and stir with a splash of water until warm; cool before serving.",
+    "Serve it now and then in place of part of a regular meal; it is not a complete diet."
+  ],
+  "active_minutes": 15,
+  "passive_minutes": 0,
+  "yield": {
+    "count": 4,
+    "unit": "portion"
+  },
+  "life_stages": [
+    "adult",
+    "senior"
+  ],
+  "tags": [
+    "stovetop"
+  ],
+  "storage": "Refrigerate in a sealed container and use within 3 days.",
+  "sources": {
+    "akc_eggs": {
+      "title": "AKC: Can Dogs Eat Eggs? Benefits, Risks, and How to Feed Them",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-eggs/"
+    },
+    "akc_peas": {
+      "title": "AKC: Can Dogs Eat Peas?",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-peas/"
+    },
+    "akc_rice": {
+      "title": "AKC: Can Dogs Eat Rice?",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-rice/"
+    }
+  },
+  "safety_notes": [
+    {
+      "text": "Cook the egg fully and leave out all seasoning.",
+      "src": [
+        "akc_eggs"
+      ]
+    },
+    {
+      "text": "Use fresh or frozen peas, not canned ones, which are too salty.",
+      "src": [
+        "akc_peas"
+      ]
+    },
+    {
+      "text": "Plain cooked white rice is a mild food that is easy on upset stomachs.",
+      "src": [
+        "akc_rice"
+      ]
+    }
+  ],
+  "image_prompt": "A bowl of fried-rice style white rice with scrambled egg pieces, green peas and orange carrot cubes."
+}

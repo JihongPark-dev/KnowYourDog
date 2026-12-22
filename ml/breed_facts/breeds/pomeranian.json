@@ -1,0 +1,211 @@
+{
+  "id": "pomeranian",
+  "status": "verified",
+  "reviewed_by": "JihongPark-dev (provisional: owner sign-off, not checked line by line)",
+  "reviewed_on": "2026-12-20",
+  "sources": {
+    "rkc": {
+      "title": "The Royal Kennel Club: Pomeranian breed information",
+      "url": "https://www.royalkennelclub.com/search/breeds-a-to-z/breeds/toy/pomeranian/"
+    },
+    "fci": {
+      "title": "FCI breed standard No. 97: Deutscher Spitz",
+      "url": "https://www.fci.be/Nomenclature/Standards/097g05-en.pdf"
+    },
+    "ckc": {
+      "title": "Canadian Kennel Club: Pomeranian breed information",
+      "url": "https://www.ckc.ca/en/breed/pomeranian/"
+    },
+    "akc": {
+      "title": "American Kennel Club: Pomeranian breed information",
+      "url": "https://www.akc.org/dog-breeds/pomeranian/"
+    }
+  },
+  "facts": {
+    "energy": {
+      "value": "low",
+      "src": [
+        "rkc"
+      ],
+      "auto": true
+    },
+    "grooming": {
+      "value": "moderate",
+      "src": [
+        "rkc"
+      ],
+      "auto": true
+    },
+    "bred_for": {
+      "value": "Companion; bred down in size from the German Spitz",
+      "src": [
+        "rkc"
+      ]
+    },
+    "temperament": {
+      "value": "Extrovert character",
+      "src": [
+        "rkc"
+      ]
+    },
+    "origin": {
+      "value": "Germany",
+      "src": [
+        "fci"
+      ],
+      "auto": true
+    },
+    "height_cm": {
+      "value": [18.0, 24.0],
+      "src": [
+        "fci"
+      ]
+    },
+    "coat": {
+      "value": "Long, straight, glistening outer coat over a soft, fluffy undercoat, with a profuse frill at the neck and chest",
+      "src": [
+        "ckc"
+      ]
+    },
+    "lifespan_years": {
+      "value": [12, 16],
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "barking": {
+      "value": "high",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "shedding": {
+      "value": "low",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "trainability": {
+      "value": "moderate",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    }
+  },
+  "health": [
+    {
+      "condition": "Recommended health screening",
+      "note": "Breeding dogs of this breed are recommended to have: Eye testing using the BVA/KC/ISDS Eye Scheme. Ask the breeder for results.",
+      "src": [
+        "rkc"
+      ],
+      "auto": true
+    }
+  ],
+  "fun_facts": [
+    {
+      "text": "Smallest of all the spitz breeds, the Pomeranian was bred down in size from the German Spitz.",
+      "src": [
+        "rkc",
+        "ckc"
+      ]
+    },
+    {
+      "text": "Queen Victoria was a big fan: her Pomeranians were shown at London dog shows, which helped make the breed popular.",
+      "src": [
+        "rkc"
+      ]
+    },
+    {
+      "text": "The original Pomeranian was much bigger, weighing up to about 13.5 kg (30 lb).",
+      "src": [
+        "ckc"
+      ]
+    },
+    {
+      "text": "Queen Victoria preferred smaller Poms, and British breeders went on to shrink the breed to around 1.5–4 kg.",
+      "src": [
+        "ckc"
+      ]
+    },
+    {
+      "text": "Its name comes from Pomerania, a region that was once part of Germany.",
+      "src": [
+        "ckc"
+      ]
+    },
+    {
+      "text": "It has become one of the most popular toy breeds.",
+      "src": [
+        "ckc"
+      ]
+    },
+    {
+      "text": "Despite its size it makes a good watchdog, and it needs only a little exercise.",
+      "src": [
+        "ckc"
+      ]
+    },
+    {
+      "text": "It is not considered an ideal breed for homes with small children.",
+      "src": [
+        "ckc"
+      ]
+    }
+  ],
+  "_review_notes": "Drafted from the FCI standard and/or Royal Kennel Club page. No FCI excerpt (FCI covers it under German Spitz, std not cached): need origin, size/weight and coat from that standard. RKC page gives no coat description. Lifespan: RKC says 'over 12 years'. 2026-12-21: FCI No. 97 (German Spitz) now cached: origin Germany, height 21 ± 3 cm → 18–24 cm (Toy Spitz/Pomeranian section; FCI gives no weight).",
+  "_extracted": {
+    "rkc": {
+      "Size": "Small",
+      "Exercise": "Up to 30 minutes per day",
+      "Grooming": "More than once a week",
+      "Coat length": "Medium",
+      "Sheds": "Yes",
+      "Lifespan": "Over 12 years",
+      "Town or country": "Either"
+    },
+    "rkc_text": [
+      "The Pomeranian is the smallest of the spitz breed and was bred down from the German Spitz, which is found in the Utility Group. The breed was first seen in the UK in the Victorian Era and became a great favourite of Queen Victoria whose dogs were exhibited at dog shows in London. Royal patronage played no small part in popularising the breed, aided by its dainty appearance and extrovert character.",
+      "The Toy breeds are small companion or lap dogs. Many of the Toy breeds were bred for this capacity although some have been placed into this category simply due to their size. They should have friendly personalities and love attention. They do not need a large amount of exercise and some can be finicky eaters.",
+      "Category 3: Breeds with >10% to 30% registered NBS colours or between 500 and 1000 NBS registrations per annum",
+      "Non-breed-standard colour means that the colour is not accepted within the breed standard and whilst some dogs within the breed may be this colour, it is advised to only select a dog that fits within the breed standards for all points.",
+      "Colour is only one consideration when picking a breed or individual dog. Health and temperament should always be a priority over colour.",
+      "Orange Sable (including red orange sable, light orange sable, bright orange sable)",
+      "Parti Colour (Any whole colour or sable evenly marked patches on White eg Black & White Parti, Red Orange & White Parti, Blue & White Parti Orange Sable and White Parti etc.)",
+      "This breed can be affected by conformational concerns, more information can be found here",
+      "You can also view the inbreeding coefficient calculation for a puppy's parents, or for a dog you're thinking of breeding from.",
+      "You can read more about the breeding for health framework here, and watch this space as we update and progress this framework to apply to your breed",
+      "There are not currently any additional breed specific restrictions in place for this breed.",
+      "Looking for a Pomeranian? Explore our list of puppies and rescue dogs for sale near you.",
+      "Use our Find a Club service to locate a breed club who can offer support and advice for the breed you're interested in.",
+      "The Royal Kennel Club's Find a Puppy service connects you with breeders who have puppies available. Search our register, and let's help you find your new best friend.",
+      "At Royal Kennel Club Pet Insurance, we want you to focus on getting the best possible treatment for your dog without worrying about the cost."
+    ],
+    "fci": {
+      "brief historical summary": "German Spitz dogs are descendants of the stoneage «Peat Dogs» (Torfhunde) « Canis familiaris palustris Rütimeyer» and the later Lake Dwelling Spitz (Pfahlbauspitz); it is the oldest breed of dog in Central Europe. Numerous other breeds have been developed from them. In non- German speaking countries Wolfsspitz dogs are known as Keeshonds.",
+      "general appearance": "Spitz breeds are captivating on account of their beautiful coats, made to stand off by plentiful undercoat. Particularly impressive are the strong, mane-like collar round the neck (ruff) and the bushy tail carried boldly over the back. The foxy head with alert eyes and the small pointed, closely set ears give the Spitz its unique characteristic, cheeky appearance.",
+      "coat": "Hair: German Wolfsspitz/Keeshond has a double coat: Long, straight and firm standing off top coat and short, thick, cotton-wool-like undercoat. Head, ears, front side of front and hind legs and the paws are covered by short, thick (velvety) hair. The rest of the body has a long, rich, hairy coat. Not wavy, curly or shaggy, not parted along the back. Neck and shoulders are covered by a thick mane. The backside of the front legs is well feathered, the hind legs have ample feathering from croup to hocks. The tail is bushy. Hair must not look like being modelled. Colour: Wolfsspitz/Keeshond: Grey-shaded. Grey-shaded is a silver-grey with black hair-tips. Muzzle and ears are dark in colour, round the eyes well defined <spectacles> shown as a delicately pencilled black line slanting from outer corner of eye to lower corner of ear, coupled with distinct markings and shading forming short but expressive eyebrows; mane and ring on shoulder lighter; fore- and hind legs silver-grey without any black markings under the elbows or stifles, except slight pencilling on the toes; black tip of tail; underside of tail and trousers pale silver-grey.",
+      "size and weight": "Height at the withers: Wolfsspitz/Keeshond: 49 ± 6 cm . The Wolfsspitz dog/Keeshond should have a weight corresponding to its size."
+    },
+    "ckc_text": {
+      "Summary": "Smallest member of the Spitz family of dogs, the Pomeranian has little prick ears, a wedge shapped muzzle and a plumed tail carried over the back.",
+      "Origin": "A true Spitz breed in miniature, the Pomeranian is the smallest member of that family of northern breeds. But that wasn’t always the case. The original Pomeranian weighed up to 30 lb (13.5 kg). When the breed was imported to Britain during the reign of Queen Victoria, Her Majesty took an interest in the Poms but preferred a smaller dog weighing 12-18 lb (5.5-8 kg). British breeders took up the challenge and succeeded in reducing the breed even further in size, producing dogs 3-7 lb (1.5-4 kg). The Pom has since become one of the most popular of the Toy breeds. The breed takes its name from Pomerania, once a part of Germany.",
+      "Temperament": "The extroverted Pomeranian exhibits intelligence and a vivacious spirit. With his docile temper, pert animation and cocky attitude, he is a most appealing pet and companion.",
+      "Activity Level": "Buoyant, alert and inquisitive, the Pom is an ideal housepet for adults who spend a lot of time indoors. He makes a good watchdog, manages with a minimum of exercise and enjoys being pampered.",
+      "Coat": "Over the soft, fluffy undercoat there’s a long, perfectly straight and glistening outer coat covering the body. It’s abundant around the neck, shoulders and chest where it forms a frill of profuse, off-standing hair.",
+      "Colour": "Beaver, Black, Black & tan, Black & white, tan markings, Black brindle, Blue, Blue brindle, Blue sable, Blue, tan markings, Chocolate, Chocolate brindle, Chocolate sable, Chocolate, tan markings, Cream, Cream brindle, Cream sable, Cream, white markings, Orange, Orange sable, Red, Red brindle, Red sable, Red, tan markings, White, White & black, White & blue, White & chocolate, White & cream, White & orange, White & red, Wolf sable",
+      "Grooming": "Gentle weekly brushing is needed to keep the coat free of mats.",
+      "Training, Socialization & Breed Specific Traits": "Teeth ideally should be brushed daily. Do not overfeed or allow to become overweight. This breed is not ideal for small children."
+    },
+    "akc_text": {
+      "Summary": "The tiny Pomeranian, long a favorite of royals and commoners alike, has been called the ideal companion. The glorious coat, smiling, foxy face, and vivacious personality have helped make the Pom one of the world’s most popular toy breeds.",
+      "General Appearance": "The Pomeranian is a compact, short-backed, active toy dog of Nordic descent. The double coat consists of a short dense undercoat with a profuse harsh-textured longer outer coat. The heavily plumed tail is one of the characteristics of the breed. It is set high and lies flat on the back. He is alert in character, exhibits intelligence in expression, is buoyant in deportment, and is inquisitive by nature. The Pomeranian is cocky, commanding, and animated as he gaits. He is sound in composition and action.",
+      "Coat": "The Pomeranian is a double-coated breed. The body should be well covered with a short, dense undercoat with long harsh-textured guard hair growing through, forming the longer abundant outer coat which stands off from the body. The coat should form a ruff around the neck, framing the head, extending over the shoulders and chest."
+    }
+  },
+  "_provisional": true
+}

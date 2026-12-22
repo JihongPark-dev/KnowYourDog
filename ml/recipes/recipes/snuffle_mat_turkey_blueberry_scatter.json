@@ -1,0 +1,69 @@
+{
+  "id": "snuffle_mat_turkey_blueberry_scatter",
+  "status": "draft",
+  "title": "Snuffle-mat turkey & blueberry scatter",
+  "summary": "Little cubes of turkey and carrot with blueberries, scattered for a nose-work snack.",
+  "kind": "treat",
+  "ingredients": [
+    {
+      "ingredient": "turkey_breast",
+      "grams": 50,
+      "note": "cooked, skin and fat removed"
+    },
+    {
+      "ingredient": "blueberries",
+      "grams": 30
+    },
+    {
+      "ingredient": "carrot",
+      "grams": 20,
+      "note": "peeled"
+    }
+  ],
+  "steps": [
+    "Cut leftover plain turkey into small cubes; dice the carrot very small.",
+    "Mix with the blueberries.",
+    "Scatter one portion through a snuffle mat."
+  ],
+  "active_minutes": 8,
+  "passive_minutes": 0,
+  "yield": {
+    "count": 4,
+    "unit": "portion"
+  },
+  "life_stages": [
+    "adult",
+    "senior"
+  ],
+  "tags": [
+    "no_cook",
+    "high_protein",
+    "training_treat"
+  ],
+  "storage": "Keep covered in the fridge and use within 3 days.",
+  "sources": {
+    "akc_turkey": {
+      "title": "AKC: Can Dogs Eat Turkey? Benefits, Risks, and Safety Tips",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-turkey/"
+    },
+    "akc_blueberries": {
+      "title": "AKC: Can Dogs Eat Blueberries? Benefits, Risks, and Feeding Tips",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-blueberries/"
+    }
+  },
+  "safety_notes": [
+    {
+      "text": "Use plain cooked turkey with the skin, fat and bones removed.",
+      "src": [
+        "akc_turkey"
+      ]
+    },
+    {
+      "text": "Blueberries are a bite-sized treat.",
+      "src": [
+        "akc_blueberries"
+      ]
+    }
+  ],
+  "image_prompt": "A snuffle mat with small turkey cubes, blueberries and tiny carrot pieces tucked into it."
+}

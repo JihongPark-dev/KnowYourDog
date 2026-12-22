@@ -1,0 +1,230 @@
+{
+  "id": "chihuahua",
+  "status": "verified",
+  "reviewed_by": "JihongPark-dev (provisional: owner sign-off, not checked line by line)",
+  "reviewed_on": "2026-12-20",
+  "sources": {
+    "fci": {
+      "title": "FCI breed standard No. 218: Chihuahueño",
+      "url": "https://www.fci.be/Nomenclature/Standards/218g09-en.pdf"
+    },
+    "rkc": {
+      "title": "The Royal Kennel Club: Chihuahua breed information",
+      "url": "https://www.royalkennelclub.com/search/breeds-a-to-z/breeds/toy/chihuahua-smooth-coat/"
+    },
+    "ckc": {
+      "title": "Canadian Kennel Club: Chihuahua breed information",
+      "url": "https://www.ckc.ca/en/breed/chihuahua-short-coat/"
+    },
+    "akc": {
+      "title": "American Kennel Club: Chihuahua breed information",
+      "url": "https://www.akc.org/dog-breeds/chihuahua/"
+    }
+  },
+  "facts": {
+    "weight_kg": {
+      "value": [1.0, 3.0],
+      "src": [
+        "fci"
+      ],
+      "auto": true
+    },
+    "origin": {
+      "value": "Mexico",
+      "src": [
+        "fci"
+      ],
+      "auto": true
+    },
+    "bred_for": {
+      "value": "Companion dog",
+      "src": [
+        "fci"
+      ],
+      "auto": true
+    },
+    "temperament": {
+      "value": "Quick, alert, lively and very brave",
+      "src": [
+        "fci"
+      ]
+    },
+    "coat": {
+      "value": "Two varieties: smooth (short, glossy, soft) or long (fine, silky, with feathering); any colour except merle",
+      "src": [
+        "fci"
+      ]
+    },
+    "energy": {
+      "value": "low",
+      "src": [
+        "rkc"
+      ],
+      "auto": true
+    },
+    "grooming": {
+      "value": "low",
+      "src": [
+        "rkc"
+      ],
+      "auto": true
+    },
+    "lifespan_years": {
+      "value": [14, 16],
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "barking": {
+      "value": "high",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "shedding": {
+      "value": "low",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "trainability": {
+      "value": "moderate",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    }
+  },
+  "health": [
+    {
+      "condition": "Recommended health screening",
+      "note": "Breeding dogs of this breed are recommended to have: Breathing testing (for brachycephalic obstructive airway syndrome (BOAS)) using the KC Respiratory Function Grading scheme.; Eye testing using the BVA/KC/ISDS Eye Scheme. Ask the breeder for results.",
+      "src": [
+        "rkc"
+      ],
+      "auto": true
+    }
+  ],
+  "fun_facts": [
+    {
+      "text": "No pedigree breed is thought to be smaller, and it is named after Chihuahua, the biggest state in Mexico.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "Statues of a tiny dog called the 'Techichi', found on buildings in the ancient Toltec city of Tula, look a lot like today's Chihuahua.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "Its ancestors are thought to have lived wild until people of the Toltec civilisation caught and tamed them.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "It became fashionable in its namesake Mexican state in the late 1800s, then spread to America, helped by celebrity and film-star owners.",
+      "src": [
+        "rkc"
+      ]
+    },
+    {
+      "text": "Show judges weigh it rather than measure it: 1 to 3 kg is allowed, with 1.5 to 2.5 kg ideal.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "A rounded 'apple head' is one of the breed's defining features.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "Smooth and long coats are one breed that differs only in coat, and smooth-coat parents can have a long-coat puppy.",
+      "src": [
+        "rkc"
+      ]
+    },
+    {
+      "text": "Merle is not an accepted colour: the merle gene raises the risk of hearing and sight problems, so the UK Kennel Club no longer registers merle puppies.",
+      "src": [
+        "fci",
+        "rkc"
+      ]
+    },
+    {
+      "text": "One theory says it lived in Mexico before 1519, took part in religious ceremonies and was carried to Spain after the Spanish Conquest.",
+      "src": [
+        "ckc"
+      ]
+    },
+    {
+      "text": "It is so small that running around a house or apartment covers much of its exercise.",
+      "src": [
+        "ckc"
+      ]
+    }
+  ],
+  "_review_links": [
+    "https://en.wikipedia.org/wiki/Chihuahua_(dog_breed)"
+  ],
+  "_review_notes": "Drafted from the FCI standard (no RKC page cached). Height omitted: the FCI standard judges this breed by weight only. Lifespan, energy, shedding and grooming need a trusted source (e.g. RKC page / vet source). 2026-12-21: RKC page is the smooth coat variety; only breed-wide facts used. 2026-12-21 CKC: Fun facts added from the CKC page.",
+  "_extracted": {
+    "fci": {
+      "brief historical summary": "The Chihuahua is regarded as the smallest pedigree dog in the world and carries the name of the largest state of the Mexican Republic (Chihuahua). One assumes that these dogs used to live in the wild and, at the time of the Toltec civilization, were captured and domesticated by the natives. Representations of a Toy dog called « Techichi » which lived in Tula, were used as decorations on town architecture. These statues are very similar to the present-day Chihuahua.",
+      "temperament": "Quick, alert, lively and very courageous.",
+      "general appearance": "This dog has a compact body. Of great importance is the fact that his skull is apple-shaped and that he carries his moderately long tail very high, either curved or forming the shape of a semicircle with the tip pointing towards the loin region.",
+      "size and weight": "In this breed, only the weight is taken into consideration, not the height. Weight: 1 to 3 kg. Ideal weight: between 1,5 and 2,5 kg. Subjects weighing less than 1 kg and more than 3 kg shall be disqualified."
+    },
+    "rkc": {
+      "Size": "Small",
+      "Exercise": "Up to 30 minutes per day",
+      "Grooming": "Once a week",
+      "Coat length": "Short",
+      "Sheds": "Yes",
+      "Lifespan": "Over 12 years",
+      "Town or country": "Either"
+    },
+    "rkc_text": [
+      "The smallest breed in the world takes its name from the Mexican state where it became fashionable in the late 19th Century. From there its popularity spread to America, and with the publicity gained through celebrity and film star owners the breed became a canine sensation. Bold and saucy in temperament, the breed comes in two varieties: the smooth coat and the long coat, and share the same physical attributes apart from coat type. Outgoing and confident, the Chihuahua has a huge personality in a tiny frame.",
+      "The Toy breeds are small companion or lap dogs. Many of the Toy breeds were bred for this capacity although some have been placed into this category simply due to their size. They should have friendly personalities and love attention. They do not need a large amount of exercise and some can be finicky eaters.",
+      "Category 0: Breeds with no NBS colour registration options. Read more about Colour Watch.",
+      "Non-breed-standard colour means that the colour is not accepted within the breed standard and whilst some dogs within the breed may be this colour it is advised to only select a dog that fits within the breed standards for all points.",
+      "Colour is only one consideration when picking a breed or individual dog, health and temperament should always be a priority over colour.",
+      "This breed can be affected by conformational concerns, more information can be found here",
+      "You can also view the inbreeding coefficient calculation for a puppy's parents, or for a dog you're thinking of breeding from.",
+      "You can read more about the breeding for health framework here, and watch this space as we update and progress this framework to apply to your breed",
+      "With effect 1 March 2007, The Kennel Club will no longer register merle puppies whelped from a mating on or after this date. This is because the merle gene in this breed carries an increased risk of impaired hearing and sight problems.",
+      "With effect 1 March 2009, The Kennel Club will no longer register puppies whelped from a merle parent, mated on or after this date. This is because the merle gene in this breed carries an increased risk of impaired hearing and sight problems.",
+      "With effect from 1 January 2013, The Kennel Club will not register puppies whelped from a merle to merle mating born on or after this date. This is due to associated health risks of impaired vision and hearing associated with the merle gene in this breed.",
+      "Chihuahua (Smooth Coat) parents may produce one or more Chihuahua (Long Coat) puppy in a litter. The option to register online is not available and must be submitted by post on a litter application form. A note should be made next to the relevant puppy or in the form of an accompanying letter.",
+      "Looking for a Chihuahua (Smooth Coat)? Explore our list of puppies and rescue dogs for sale near you.",
+      "Use our Find a Club service to locate a breed club who can offer support and advice for the breed you're interested in.",
+      "The Royal Kennel Club's Find a Puppy service connects you with breeders who have puppies available. Search our register, and let's help you find your new best friend.",
+      "At Royal Kennel Club Pet Insurance, we want you to focus on getting the best possible treatment for your dog without worrying about the cost."
+    ],
+    "ckc_text": {
+      "Summary": "Breed dates back to the 16th Century of the Aztecs and Toltec. Found in the state of Chihuahua in Mexico in the late 1800s by an American tourist and brought to the USA and evolved from there. The Chihuahua is the world’s smallest dog.",
+      "Origin": "The origin of the world’s smallest dog is one of the world’s biggest puzzles.Some say that the Chihuahua was domesticated in Mexico prior to 1519 and played a part in religious ceremonies. They believe the dogs were taken back to Spain after the Spanish Conquest and then spread throughout Europe and the Mediterranean. Whatever the breed’s beginnings, it was discovered late in the 19th century by American tourists in Mexico who took some of these dogs back to the States and it is from these that the breed developed. They were named for the Mexican state, Chihuahua, where they were found.",
+      "Temperament": "Alert and spirited, the Chihuahua is personality in a small package. The Chihuahua may become very attached to its owner and willing to please. They are very intelligent, fiesty, charming, loyal to their people and reserved to stangers.",
+      "Activity Level": "This swift-moving little dog with its saucy expression. It is so small that it can get the exercise it needs just by running around the house or apartment.",
+      "Coat": "In the Smooth, the coat should be soft in texture, close and glossy.",
+      "Colour": "Black, Black & tan, Black & white, Black white & tan, Blonde, Blue, Blue white & tan, Brindle, Chocolate, Chocolate & tan, Chocolate, white & tan, Cream, Fawn, Light tan, black muzzle & markings, Mole, Particolour, Red, Red tan, black markings, Sable, White, White & black, White & blue, White & chocolate, White & fawn",
+      "Grooming": "Grooming needs are minimal. Groom once a week, short coat use soft brush, long coat use soft bristle brush, bath when necessary, use only DOG SHAMPOO and rinse well and dry.",
+      "Training, Socialization & Breed Specific Traits": "Quality nutrition, puppy to adult, clean warm environment, moderate exercise and socialization is essential. Veterinary visit once a year.",
+      "Health": "It recommended that they are tested for patella luxation, heart disease and eyes diseases."
+    },
+    "akc_text": {
+      "Summary": "The Chihuahua is a tiny dog with a huge personality. A national symbol of Mexico, these alert and amusing “purse dogs” stand among the oldest breeds of the Americas, with a lineage going back to the ancient kingdoms of pre-Columbian times.",
+      "General Appearance": "A graceful, alert, swift-moving compact little dog with saucy expression, and with terrier-like qualities of temperament.",
+      "Coat": "In the Smooth Coats, the coat should be of soft texture, close and glossy. (Heavier coats with undercoats permissible.) Coat placed well over body with ruff on neck preferred, and more scanty on head and ears. Hair on tail preferred furry. In Long Coats, the coat should be of a soft texture, either flat or slightly wavy, with undercoat preferred. Ears - Fringed. Tail - Full and long (as a plume). Feathering on feet and legs, pants on hind legs and large ruff on the neck desired and preferred. (The Chihuahua should be groomed only to create a neat appearance.) Disqualification - In Long Coats, too thin coat that resembles bareness."
+    }
+  },
+  "_provisional": true
+}

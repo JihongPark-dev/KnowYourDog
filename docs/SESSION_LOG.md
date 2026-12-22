@@ -77,3 +77,303 @@ photo-quality check; Petfinder (API terms unverified).
 - Share card hardened: `shareSupported` checks for the ExpoSharing and RNViewShot native modules; `expo-sharing`
   is required lazily. Older app binaries (e.g. the Dec 17 Android build) hide the Share button instead of throwing
   "Cannot find native module 'ExpoSharing'". Lesson: adding a native module = rebuild **every** device's dev build.
+
+## Session 4 (2026-12-20): dog profile
+- **Dog profile** (`app/dog.tsx`): photo (copied to the document dir via expo-file-system, `lib/dogPhoto.ts`), name,
+  breed, age (stored as an approximate birth date), weight (lb/kg), sex, spayed/neutered, and "About the breed"
+  cards. Breed comes from **"Save to profile"** on a scan result (shares kept, "based on looks" note) or a
+  **manual picker** (up to 3 breeds from `lib/breed/catalog.ts`: 118 ImageNet breeds + the custom model's labels).
+- Today tab: the name field became a dog card (photo, name, breed summary, age) that opens the profile.
+- Food tab: life stage defaults from the profile (`suggestedLifeStage`).
+- `usePersistentState` now shares values per key across mounted screens (tabs stay mounted, so edits on one tab
+  were invisible on others until restart).
+- `DogProfile` moved to `lib/dog.ts` with optional new fields: old `{ name, weightKg }` data loads unchanged.
+- `expo-file-system` declared directly (already in every build via `expo`, so **no rebuild needed**).
+- 6 new unit tests (`tests/dog.test.ts`), 14 total.
+
+## Session 5 (2026-12-20): profile fixes, look-alikes, breed facts (D-011)
+- Profile: "Save to profile" from a scan updates immediately (photo copies in the background); first save opens the
+  profile. **Remove this dog** on the profile (deletes photo + profile; checklist kept).
+- Colab notebook: `run()` now streams each step's output into the cell (Colab hides child-process output).
+- Look-alike breeds: no dedicated model yet. Plan: read `eval_report.md` confused pairs from the current run, then
+  specialist models per look-alike group + label smoothing / extra weight on confused pairs (not started).
+- **Breed facts (D-011):** bundled static JSON from trusted sources only, every fact cited, drafts never ship.
+  Pipeline: `kyd_ml.breed_facts` (prefill/check/build), `kyd_ml.fact_sources` (fetch FCI standard PDFs + Royal
+  Kennel Club pages, cached, 2 s/request; autofill drafts). App: `lib/breed/facts.ts` (lookup, designer → parents,
+  `mixTraits` by scan share) + `tests/breedFacts.test.ts` (shipped file must cite trusted sources).
+- Batch 1: 58 drafts (6 hand-written look-alikes, 52 auto-filled). Bugs found by spot check and fixed: PDF headings
+  wrapping across lines / misspelt in the standard; navigation text picked up as a health test. Machine values are
+  marked `"auto": true` so re-runs can correct them; human edits are never overwritten.
+- Next: see PROGRESS.md row 0 (write own-words text + fun facts, fix skipped sizes, review, verify, show in UI).
+
+## Session 6 (2026-12-20): breed facts batch 1 written
+- `fact_sources` parser fixes: `parse_size` handles per-sex single values, "at least X … should not exceed Y",
+  "cms", "14, 5 kg"; refuses lone open bounds and multi-variety standards (returns None for a human). Poodles now
+  matched to FCI No. 172 + RKC `poodle-*` pages (`FCI_SHARED`, `RKC_ALIASES`). RKC "DNA test for" lines split
+  from the condition link are joined. Tests: 24 ML tests pass.
+- All 58 batch-1 drafts filled (4 parallel writer agents, one breed group each): own-words temperament/coat,
+  2–3 sourced fun facts each (152 total), sizes per D-011 addendum 2, all Wikidata values removed.
+- Verification: `breed_facts check` clean; copy check (8+ word runs shared with source excerpts) → 6 near-verbatim
+  texts rephrased; grounding spot-check of risky fun facts against cached FCI PDFs / RKC pages (all found).
+- Source conflicts left for the reviewer in `_review_notes`: Poodle origin (FCI France vs RKC Germany), Coton
+  recognition year (1970 vs 1990), Lhasa arrival date, German Shepherd club year, Husky origin wording.
+- Known extraction gaps: Dachshund "COUNTRY OF ORIGIN" heading not parsed; English Bulldog temperament excerpt
+  runs into HEAD. Not fixed yet (drafts were corrected by hand).
+- Next: human review → verified → build; manual sources (APBT, Papillon, Pomeranian); UI.
+- **Breed facts UI** (same session): pure display helpers in `lib/breed/facts.ts` (`formatRange` imperial-first with
+  metric in brackets and "about" for single values, `citedSources`, `sourceName`, `MIX_MIN_COVERAGE`), 2 new tests
+  (21 app tests pass). `components/BreedFacts.tsx`: `BreedFactsSection` (compact on scan cards, full on the profile;
+  designer crosses described from parents with a note) and `MixTraitsCard` (profile, scan-sourced breeds only; the
+  "Other breeds" share counts as unknown so coverage isn't overstated). Typecheck + iOS/Android export pass.
+  Renders nothing while `assets/data/breed_facts.json` has no verified breeds, so it's safe to ship now; not yet
+  checked visually (needs a verified breed + device/simulator).
+- Clarified with the user: "verified" = human review per D-011 (check each value against its source, resolve
+  `_review_notes`, set status/reviewed_by/reviewed_on, run `build`). AI can't self-verify its drafts. Offered a
+  review page to speed this up.
+- **Owner decision (D-012):** treat batch 1 as verified for now. 57 files set to `verified` with
+  `"_provisional": true` and a provisional `reviewed_by`; APBT stays draft (no content). `build` → 57 breeds,
+  84 KB. App tests (21, incl. "shipped file cites trusted sources"), typecheck, ML tests, iOS export all pass with
+  the real data. Next: look at the screens on a simulator; real review before public launch.
+- **Owner rule (D-013):** breed facts must keep up with the model: after training, facts for ≥ 90% of model classes,
+  none thin (≥ 4 facts + 1 fun fact). Added `model_coverage()` to `kyd_ml.breed_facts` (printed by check/build and by
+  `install_model`), with a test (25 ML tests pass). No fine-tuned model is installed yet, so it reports "target
+  applies after install".
+- **Owner idea (D-014):** premium "Try this meal": a personalized meal/treat suggestion with recipe and portion,
+  picked on-device from the dog profile. Needs a bigger, structured recipe dataset (~60 before launch, 100+ later)
+  than D-010's 10–15. Added two v1.5 rows to PROGRESS (feature + dataset). Planning only, no code.
+- **Owner rule (D-015):** recipe content must cite trusted websites, like breed facts. Initial food/recipe trusted
+  list (ASPCA, Pet Poison Helpline, Merck Vet Manual, FDA, WSAVA, ACVN, Tufts/Cornell/UC Davis, AKC, PubMed/DOI,
+  USDA FoodData Central). Found that `lib/data/foods.ts` has no per-item sources → added a PROGRESS row to retrofit
+  them first. Planning only, no code.
+- **Owner direction (D-016):** daily "Try this meal today!" → target **400+ recipes**, each with an image and its
+  source/license. Kept D-010 framing (topper/treat, ≤ 10% budget, not a diet). Noted consequences: images can't
+  all be bundled (thumbnails + static CDN), recipes need a validated pipeline like `ml/breed_facts`, vet review
+  cost at scale. Updated the two PROGRESS rows. Planning only, no code.
+- **Plan (D-017, not final):** fetch recipes + images from a static file host (cached, starter set bundled),
+  no database until per-user features need one. Added a PROGRESS row. Planning only, no code.
+
+## Session 7 (2026-12-21): training survives Colab disconnects
+- Problem: Colab disconnects (GPU limit) before training ends; `train.py` only wrote the TFLite at the very end,
+  so nothing usable was exported, and there was no way to continue.
+- `ml/kyd_ml/train.py`: progress saved after **every epoch** (both phases) to `export/last.weights.h5`,
+  `best.weights.h5` (best val accuracy across phases/sessions) and `train_state.json` (classes, settings, epoch
+  targets, epochs done), with atomic writes. `--resume` continues at the next epoch with the saved classes/settings
+  (cosine schedule kept on track); `--export-only` evaluates + exports the best checkpoint, and `eval_report.md`
+  marks unfinished runs **PARTIAL**. The shipped model is always the best checkpoint. `--mixed-precision`
+  (≈2x faster on a T4); export rebuilds the model in float32 because TFLite can't convert float16 convolutions
+  (found by testing).
+- Tested locally on the 2-class smoke dataset: fresh run, resume + extend, export-only (PARTIAL label), real
+  `kill -9` mid-training then resume (continued at epoch 4/6), TFLite loads with float32 in/out. Original local
+  `ml/export` restored afterwards. Not yet run on Colab with the full dataset.
+- `train_colab.ipynb`: Train cell uses `--resume --mixed-precision`; new "Export the best model so far" cell;
+  intro explains what to do after a disconnect. `ml/README.md`: "Interrupted training" section.
+- **Colab follow-up (same session):** the owner uploads the code to Colab manually (GitHub clone unreliable), and
+  running only the last cells after a disconnect failed: every cell depended on setup state that a new runtime
+  loses. Fixes:
+  - `kyd_ml.pack_colab` → `ml/dist/KnowYourDog-colab.zip` (15 files incl. `lib/breed/breeds.ts` + ImageNet labels,
+    which `taxonomy.py` needs). Upload to `My Drive/know-your-dog/`.
+  - `train_colab.ipynb` rewritten as 5 steps: **Setup (run every time)** finds the newest zip on Drive / Files panel
+    (GitHub fallback), links data/export to Drive, reports saved progress; Datasets (skips if manifest exists);
+    Train (`--resume --mixed-precision`); Export best so far; Results + download. Steps 2–5 refuse to run without
+    Setup and say why.
+  - `train.py`: imports an old-script `best.keras` on `--resume` / `--export-only` (head counted done, fine-tune
+    continues), clear error when no breed meets `--min-per-breed`, `keras.models.load_model` (tf.keras has no
+    `keras.saving`).
+  - Tested with a local Colab simulator (real notebook cells, Drive mount stubbed, `/content` remapped): Train
+    without Setup → clear error; Setup + Train; "disconnect" + Setup + Train resumed at fine-tune 3/4; dataset step
+    skips; old `best.keras` → export-only (PARTIAL, val unknown) and → resume. Not yet run on real Colab.
+- Confirmed with the owner: the new notebook has no token prompt (the old cell 2 `getpass` is gone). With the zip on
+  Drive, GitHub is never used; without it, the GitHub fallback reads the `GH_TOKEN` secret silently and otherwise
+  tells you to upload the zip.
+- **Backend plan (D-018, planned):** Supabase preferred (Storage for recipe content now; Postgres + Edge Functions
+  when per-user features come). Notifications via `expo-notifications`: local first (meal of the day, care
+  reminders, no server), remote push later via Expo Push sent from Supabase. Firebase optional: only a project for
+  Android FCM credentials. Updated the PROGRESS rows (remote content, new remote-push row).
+- Owner may make the GitHub repo private: nothing depends on it being public (Colab uses the Drive zip; GitHub
+  fallback supports a token). Only the Wikimedia contact URL in the notebook would become a dead link (courtesy only).
+- **Data priorities agreed** (no GPU today): 1) food-safety sources, 2) breed facts for remaining breeds (needs the
+  full `taxonomy.json` + `report.md` from Drive to know the model's classes), 3) recipe format + validator then
+  batches, 4) ~365 daily dog facts, 5) health watchlist content.
+- **#1 done: food-safety sources (D-015).** Two research agents opened a trusted page for every one of the 42 items
+  (AKC "can dogs eat X" pages, ASPCA, Pet Poison Helpline, Merck Vet Manual, FDA). `lib/data/foods.ts` items now have
+  `sources`; `lib/data/foodSources.ts` holds the trusted food/recipe site list + `isTrustedFoodUrl`;
+  `tests/foods.test.ts` fails on an unsourced/untrusted item; the Food Guide shows "Source: …" links.
+  Corrections from the sources: **plain yogurt safe → caution** (AKC: many dogs can't digest lactose); avocado kept
+  "don't feed" but note now says the pit is the main risk and persin upsets the stomach (ASPCA/FDA: only mildly
+  toxic to dogs); cashews (no "roasted"), sweet potato (cooked, peeled, never raw), strawberries, grapes, coffee
+  reworded. Audit trail: `docs/research/food_sources_2026-12-21.json`. 24 app tests pass.
+- **#2 started: breed facts for the remaining 97 known breeds** (facts don't need the model; the model's list
+  only sets priority/coverage). First autofill was blocked by the sandbox network allowlist (fci.be,
+  royalkennelclub.com): it only created 97 empty draft files, filled on re-run. Added Belgian Shepherd varieties
+  (Malinois, Tervuren, Groenendael) to `FCI_SHARED` (FCI No. 15) + `RKC_ALIASES`. Still no FCI/RKC page (manual
+  source later, like APBT): American Bulldog, Patterdale Terrier, Bluetick / Plott / Redbone / Treeing Walker
+  coonhounds.
+- **Owner principle:** more data is better. Datasets should be large in volume, not only trusted. Trusted
+  sources stay mandatory (D-011/D-015), but volume is a goal: more breeds (all FCI breeds, beyond the model's
+  classes), more facts per breed (~8–10 fun facts, several trusted sources per breed: FCI + RKC + AKC), 400+
+  recipes, ~365 daily facts. Never pad with unsourced content.
+- Batch 2 sources fetched (after the owner allowed royalkennelclub.com + fci.be in the sandbox): 98 drafts,
+  91 with source text (FCI 90, RKC 72). No FCI/RKC page (manual source later): American Bulldog, APBT, Patterdale
+  Terrier, Bluetick / Plott / Redbone / Treeing Walker coonhounds. Writing pass started: 6 parallel writer agents
+  (~15 breeds each), shared brief, target 4–8 sourced fun facts per breed from the full FCI PDF + RKC text.
+- **Batch 2 breed facts done (91 breeds, provisional per D-012 addendum).** 6 writer agents wrote own-words
+  temperament/coat and **537 sourced fun facts** from the full FCI standard + RKC text; open source conflicts and
+  thin-source notes are in each file's `_review_notes`. Finishing steps:
+  - German Spitz (FCI No. 97) mapped to Keeshond + Pomeranian in `FCI_SHARED` (Pomeranian is verified, so
+    autofill skips it). `parse_size` now reads "49 ± 6 cm" / "45 cm ± 5 cm" as a range (Keeshond 43–55 cm;
+    test `test_size_plus_minus`). Re-ran autofill on all drafts: 79 auto values filled/refreshed (human values untouched).
+  - Copy check (8-gram vs source text): 3 near-verbatim lines rephrased (Appenzeller temperament, Entlebucher and
+    Shar Pei fun facts); colour lists left as-is (factual enumerations).
+  - Grounding check (every number + proper name in a fun fact must appear in its cited source): 39 / 537 flagged,
+    all checked by hand: paraphrase only ("1700s" = "18th century", "Britain" = "UK", Napoleon = Bonaparte), except
+    the Norwegian Lundehund distemper period, corrected ("between the World Wars and just after WW II").
+  - toy_terrier = English Toy Terrier (taxonomy.py), so FCI No. 13 is the right source.
+  - **148 / 166 known breeds now ship** (`assets/data/breed_facts.json`, 253 KB, was 57 / 84 KB). Still drafts with
+    no trusted source: APBT, American Bulldog, Patterdale Terrier, Bluetick / Plott / Redbone / Treeing Walker
+    coonhounds. 24 app tests, typecheck, 26 ML tests pass.
+- **Breed facts batch 3 ("remaining things"): RKC pages for 23 more breeds + 98 new fun facts.**
+  - RKC lists many breeds as "Group (Variety)" (`retriever-golden`, `spaniel-cocker`, `foxhound`, `hungarian-vizsla`,
+    `japanese-shiba-inu`, ...): 23 aliases added to `RKC_ALIASES`, incl. batch-1 breeds (Golden, Labrador, Cocker,
+    English Cocker, Springer, Vizsla, Shiba, Dachshund, Chihuahua). Dachshund/Chihuahua use the smooth variety page.
+  - **Bug fixed:** the RKC "Akita" page is the *American* type (UK naming); our Japanese `akita` cited it. Now
+    `akita` → "Japanese Akita Inu", `american_akita` → "Akita". Removed the wrong values + 1 fun fact, cleared the
+    stale cache (`ml/data/fact_sources/rkc/<id>.html` is keyed by our id: delete it when a mapping changes).
+  - `autofill --fill-verified`: adds missing values / new source pages to verified files; never replaces a value
+    or health entry and never adds sizes (they need a human: a first run re-added 4 sizes batch-1 reviewers had
+    removed, and took Pomeranian's height from the Keeshond section of the shared German Spitz standard; all
+    reverted, Pomeranian set to 18–24 cm by hand). Autofill also never writes a single-value size `[x, x]` now;
+    13 such auto values in batch 2 were removed (D-011 addendum 2). Tests: 28 ML tests.
+  - 2 writer agents (R1 retrievers/spaniels, R2 the rest): **98 new sourced fun facts** (51 + 47 + 2 Akita after
+    the refetch). Thin files fixed: Curly-coated 1 → 6, Flat-coated 2 → 7, Sussex 3 → 8, Golden 0 → 5, Chihuahua
+    2 → 8, Akita → 9. Copy check: 2 more rephrased by me (Vizsla, Chihuahua); grounding: 18 flags, all paraphrase.
+    New `_review_notes`: Shiba "natural monument" 1937 (FCI) vs 1936 (RKC); English Cocker recognition year;
+    American Cocker weight [9, 13] cited from RKC (FCI has none); Akita "unchanged for centuries" (RKC) vs crosses
+    from 1868 (FCI).
+  - Accident: a reformat one-liner truncated `english_springer_spaniel.json`; restored from the built
+    `assets/data/breed_facts.json` (all shipped content intact; old `_review_notes` lost) + re-autofill.
+  - **Ships: 148 breeds, 779 fun facts, 279 KB.** 24 app tests, typecheck, 28 ML tests pass.
+  - Blocked: the 7 breeds without FCI/RKC page (APBT, American Bulldog, Patterdale, Bluetick/Plott/Redbone/Treeing
+    Walker) and AKC as a 3rd source need `www.akc.org` (and optionally `www.ckc.ca`) allowed in the sandbox; the
+    owner was asked. UKC: hand citation only (robots.txt reserves AI use).
+- **CKC added as 3rd breed source (owner allowed www.ckc.ca).** robots.txt: `Disallow:` (empty) = all allowed.
+  `fact_sources.py`: `ckc_index` (breed-sitemap.xml, English pages only, 224), `ckc_match` (+ `CKC_ALIASES`;
+  tuple values for one page → several ids, e.g. Belgian Shepherd → malinois/tervuren/groenendael; CKC "Akita" =
+  American type, "Japanese Akita" = `akita`), `ckc_sections` (whitelist: Summary/og:description, Origin,
+  Temperament, Activity Level, Coat, Colour, Grooming, Training, Health → `_extracted.ckc_text`), `sources.ckc`.
+  141 / 155 breed files have a CKC page. Not on CKC: the 7 US breeds, Border Collie, Bolognese, Coton (404).
+  30 ML tests.
+  - 6 writer agents (C1–C6, brief `writer_brief_ckc.md`): **+555 CKC-sourced fun facts** (up to 10 per breed),
+    ~100 existing facts gained a `ckc` citation, missing temperament/coat filled (Keeshond, Papillon, Ibizan,
+    Pomeranian). Conflicting CKC claims were NOT added, only logged in `_review_notes` ("2026-12-21 CKC:"),
+    e.g. Leonberger dates, Pekingese 4 vs 5 dogs, Borzoi standard 1650 vs 1888, Japanese Chin arrival, Norwich/
+    Norfolk split 1963 vs 1964, Newfoundland Viking dates, Toy Poodle origin + size.
+  - Lifespans from CKC ranges (allowed by the brief: a cited source gives a range): English Cocker 12–16,
+    Irish Water Spaniel 10–12; still to confirm against a vet source.
+  - My checks: copy check over all files (1 more rephrased: Coton; colour lists left); grounding of all 639
+    ckc-cited fun facts: 48 flags, all paraphrase / unit conversion (Saint Bernard "a pound a day" = 0.45 kg).
+  - **Ships: 148 breeds, 1,334 fun facts (was 779), 363 KB.** 24 app tests, typecheck, 30 ML tests pass.
+  - Still < 4 fun facts (thin FCI/RKC text, no CKC page): Border Collie (2), Bolognese (2), Coton (2) → AKC.
+- **AKC added as 4th breed source (owner allowed www.akc.org).** robots.txt checked first (only /wp-admin/,
+  /hidden_tag/, /tag/, puppy listings blocked). `fact_sources.py`: `akc_index` (wp-json breedlist.json, 297
+  breeds), `akc_match` (+ `AKC_ALIASES`: AKC "Akita" = American type, `japanese-akitainu` = `akita`, poodles,
+  Belgian varieties, Chinese Shar-Pei), `akc_parse` (page `<Attribute>` height/weight/life expectancy;
+  `data-js-props` JSON trait scores + standard sections), gap-filling in `autofill_doc`. 32 ML tests.
+  - Autofill over all 155 files: **608 values** (146 lifespans, 150 trainability, 150 barking, 125 shedding,
+    14 energy, 13 grooming, sizes for the 5 US drafts). Lifespan extremes checked (Irish Wolfhound 6–8 … Coton
+    15–19), all as AKC states.
+  - Wrote the 5 US breeds by hand from AKC text only (Plott, Bluetick, Redbone, Treeing Walker, American
+    Bulldog: temperament/coat/bred_for + 2–4 fun facts each) and promoted them provisionally (D-012). Added AKC
+    fun facts to Border Collie (+3), Bolognese (+2), Coton (+3). Copy check incl. AKC text (2 reworded).
+  - Still drafts (no FCI/RKC/CKC/AKC page): American Pit Bull Terrier, Patterdale Terrier (UKC by hand only).
+  - **Ships: 153 breeds, 1,357 fun facts, 422 KB; lifespan for 148, trainability 152, barking 151.**
+    24 app tests, typecheck, 32 ML tests pass.
+- **Recipe format + validator (D-019).** `ml/kyd_ml/recipes.py` (check / build / stats), `ml/recipes/README.md`,
+  `ml/recipes/ingredients.json` (16 safe foods + water; calories empty until USDA FDC is reachable), 3 example
+  drafts (frozen pumpkin & banana bites, chicken & rice topper, baked sweet potato chews; safety notes restate the
+  checked `foods.ts` notes with their AKC pages). Validator reads `lib/data/foods.ts` + `foodSources.ts` directly
+  (no copies). App: `lib/recipes/recipes.ts` (types, `treatPortion` ≤ 10% daily kcal, `imageCredit`),
+  `recipesData.ts`, `assets/data/recipes.json` (0 verified yet), `tests/recipes.test.ts` (portion math, credits,
+  built JSON: trusted sources, license, safe foods). Rule found while testing: D-010's "3–5 ingredients"
+  contradicts its own sweet-potato-chews example → 1–5. Tests: 27 app, 37 ML; typecheck ok.
+  - Blocked: `fdc.nal.usda.gov` / `api.nal.usda.gov` not allowed in the sandbox (asked the owner); only 16 safe
+    foods (next: add sourced AKC "can dogs eat X" items to `foods.ts`); image source not chosen yet.
+- **Ingredient calories from USDA FoodData Central** (owner allowed api.nal.usda.gov). 10 / 16 filled (SR Legacy,
+  exact entries recorded in `fdc_description`: pumpkin canned 34, banana 89, blueberries 57, strawberries 32,
+  apple w/o skin 48, watermelon 30, carrot 41, green beans boiled 35, cucumber 15, sweet potato boiled 76 kcal/100 g).
+  The shared DEMO_KEY hit its rate limit (429); the other 6 (chicken, turkey, salmon, egg, rice, oats) have an
+  `fdc_query` and fill with `python -m kyd_ml.recipes fdc` (new command; `FDC_API_KEY` env, exact matches only).
+  Pumpkin bites + sweet potato chews now only lack an image.
+- **Food-safety guide 42 → 104 items** (D-015). Listed AKC's 103 "Can dogs eat X?" articles from the AKC sitemap,
+  fetched the 63 for foods not yet covered (2 s apart), saved the article text, and had 3 agents classify them
+  (safe = AKC says yes as an occasional treat; caution = small amounts / real risks; toxic = don't feed), each
+  with a verbatim evidence quote. My audit script checked every quote against the page, AKC URLs, unique names,
+  ≤ 120-char notes, no 8-word copying: all 62 passed (wheat skipped: article is about grain allergies).
+  Added 24 safe, 29 caution, 9 toxic. Now 40 safe / 41 caution / 23 toxic. Audit trail:
+  `docs/research/food_sources_akc_2026-12-21.json`. Judgement calls: citrus (grapefruit, lemons, limes) toxic
+  (AKC: don't feed, rinds dangerous); walnuts toxic (black/moldy toxic); cherries caution (flesh only);
+  popcorn / pumpkin spice / pork / potatoes caution.
+  - Recipe ingredients 17 → 37 (20 new safe foods, each with an `fdc_query`); calories pending: the shared USDA
+    DEMO_KEY is still rate-limited → run `python -m kyd_ml.recipes fdc` later or with `FDC_API_KEY`.
+  - 27 app tests, typecheck ok.
+- Owner: recipe image route **TBD, leaning to AI illustrations** (D-016 addendum). Added optional `image_prompt`
+  (validated 20–400 chars, not shipped) so drafts can carry an illustration description for later batch
+  generation.
+- **Recipe batch 1: 38 new drafts (41 total).** Planned for variety first (frozen / baked / no-cook / stovetop;
+  treats, toppers, special meals; summer/winter; birthday; training), then 2 writer agents (brief:
+  scratchpad `recipe_brief.md`). Added baking ingredients `oats_dry` and `egg_for_baking` (map to the safe oatmeal
+  / cooked-egg items; always baked through). Writers' choices: chicken is simmered before jerky/training bites
+  (safer than drying raw); shrimp recipe uses 2 shrimp per batch (AKC "one or two"); puppy only on plain,
+  soft, single-protein recipes (6). `check`: 0 errors; my 8-word copy check vs all AKC food pages: 0 hits.
+  Stats: 27 treats / 10 toppers / 4 special meals; puppy 6, adult 41, senior 40; thin: sensitive_stomach (1),
+  training_treat (2), birthday (2) → target in batch 2.
+  - Removed zero-width characters copied from AKC page titles (foods.ts celery title, 2 recipes, audit file).
+  - Still blocking `verified`: calories for 28 ingredients (USDA DEMO_KEY still rate-limited) and images
+    (route TBD, leaning AI illustrations; every draft has an `image_prompt`).
+- **Recipe batch 2: 40 new drafts (81 total)**, aimed at batch-1 gaps: bland/upset-stomach toppers, puppy,
+  training treats, birthday/gotcha day, plus frozen/baked/topper/no-cook recipes using little-used ingredients
+  (orange, kiwi, eggplant, bell pepper, quinoa, beets, mango). Rules added to the writer brief:
+  `sensitive_stomach` only for chicken / white rice / pumpkin recipes (the foods AKC's upset-stomach page
+  supports; turkey/cod bland toppers are `soft` only); no health claims (e.g. no teething claim on frozen carrot
+  coins; "soothing" dropped from a title); orange kept to ~1 segment per portion (AKC "one or two segments").
+  `check`: 0 errors; 8-word copy check of all recipe prose vs AKC food pages: 0 hits. Stats: 51 treats /
+  23 toppers / 7 special meals; puppy 17, adult 81, senior 78; sensitive_stomach 4, training_treat 9,
+  birthday 6. USDA DEMO_KEY still 429 → calories for 28 ingredients still pending. 27 app tests, ML tests,
+  typecheck ok.
+- **Recipe batch 3: 40 new drafts (121 total)**, past the ~100 launch target for "Try this meal today" (once
+  calories + images + review make them `verified`). Focus: senior soft meals, low-calorie toppers, quinoa/shrimp/
+  beef bowls, baked meatballs/frittata bites/pancakes/cookies, frozen treats, no-cook fruit cups, oven-dried
+  chips and jerky (meat cooked through first; dried/chewy items adult only), winter stews, 2 birthday treats.
+  Writers kept each recipe distinct from similar existing ones (e.g. beef broth with green beans vs chicken/
+  carrot; shrimp ≤ 1 per portion; beet a small share per AKC sugar note). `check`: 0 errors; prose 8-word copy
+  check vs AKC pages: 0 hits. Stats: 79 treats / 30 toppers / 12 special meals; puppy 18, adult 121, senior 108;
+  sensitive_stomach 5, birthday 8, training 9. ML tests OK.
+- **Recipe batch 4: 121 → 405 drafts (400+ target reached).**
+  - Added the 4 remaining safe foods as ingredients: `cilantro`, `lettuce`, `radish`, `nori` (with `fdc_query`).
+  - 7 writers × 40 by theme (brief addendum: scratchpad `recipe_brief_b4.md`): puppy + training, frozen,
+    baked, toppers (15+ low-calorie), special meals (incl. sushi-style nori dishes with cooked fish only),
+    no-cook (lick-mat spreads, snuffle-mat mixes, lettuce wraps), senior + bland + oven-dried.
+  - New near-duplicate checker (scratchpad `dupcheck.py`: same kind + ingredient set + form, duplicate titles,
+    AKC 8-gram prose, shared step text). Removed 10 same-dish-relabelled recipes (puppy_/senior_ copies of
+    existing mashes, scrambles, muffins; cucumber-melon cup vs melon medley), then 1 writer added 14 replacements
+    built on under-used ingredients (brussels sprouts, eggplant, cantaloupe, peach, kiwi, berries, beets).
+    11 groups still share kind + ingredients + form but are different shapes (e.g. jerky strips vs training
+    cubes, meatballs vs training squares) — kept.
+  - `check`: 0 errors; AKC copy check: 0 hits; ML tests OK; 27 app tests pass.
+  - Stats: 245 treats / 103 toppers / 57 special meals; puppy 64, adult 405, senior 373; sensitive_stomach 20,
+    training 35, birthday 15, summer 118, winter 53.
+  - USDA DEMO_KEY let one request through: chicken_breast = 165 kcal/100 g (fdc 171477). 31 ingredients still
+    need calories (`python -m kyd_ml.recipes fdc`, best with `FDC_API_KEY`).
+- **Daily dog facts (D-020): 481 facts, all evidence-checked.**
+  - New pipeline `ml/kyd_ml/dog_facts.py` (fetch / check / build / stats) + `ml/dog_facts/` (README, `pages.txt`,
+    `facts/D1–D6.json`) + `ml/tests/test_dog_facts.py` (10 tests). App: `lib/facts/dailyFacts.ts` (`factForDay`,
+    one fact per local day, optional per-install offset), `lib/facts/dogFactsData.ts`, `tests/dogFacts.test.ts`
+    (4 tests), `assets/data/dog_facts.json` (177 KB, topics interleaved).
+  - Sources: 143 AKC expert-advice articles (senses, body, behavior, cognition, puppies, history, health), picked
+    from AKC's article sitemaps (5,155 URLs); text extracted from `div.article-body` and cached in
+    `ml/data/dog_facts/` (git-ignored).
+  - 6 writer agents (~24 pages each, brief: scratchpad `dogfacts_brief.md`). Every fact has a word-for-word
+    `evidence` quote that `check` finds on the cached page, and no 8-word run copied from the page. Writers
+    skipped ads, product/event news and advice; breed trivia only when it illustrates a general point.
+  - 486 written → removed 5 same-fact-different-words pairs (whiskers, vomeronasal organ, paw scent glands, head
+    tilt) and tightened the near-duplicate threshold to 45% word overlap → 481. 142 pages cited.
+  - ML tests OK; 31 app tests pass; typecheck ok.

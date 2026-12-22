@@ -1,0 +1,86 @@
+{
+  "id": "beef_stuffed_pepper_halves",
+  "status": "draft",
+  "title": "Beef & rice stuffed pepper halves",
+  "summary": "Red pepper halves filled with plain beef, rice and zucchini, then chopped up for the bowl, as an occasional swap for part of a meal.",
+  "kind": "special_meal",
+  "ingredients": [
+    {
+      "ingredient": "bell_pepper",
+      "grams": 120,
+      "note": "1 red pepper, halved, seeds and stem removed"
+    },
+    {
+      "ingredient": "lean_beef",
+      "grams": 150,
+      "note": "cooked, unseasoned, drained"
+    },
+    {
+      "ingredient": "white_rice",
+      "grams": 120,
+      "note": "cooked"
+    },
+    {
+      "ingredient": "zucchini",
+      "grams": 60,
+      "note": "grated"
+    }
+  ],
+  "steps": [
+    "Brown the beef in a dry nonstick pan until no pink remains and drain the fat.",
+    "Mix the beef with the rice and grated zucchini and fill the pepper halves.",
+    "Bake at 180 °C (350 °F) for 25 minutes until the pepper is soft.",
+    "Cool, then chop each half into small pieces; give only a small share of pepper per serving.",
+    "Serve it now and then in place of part of a regular meal; it is not a complete diet."
+  ],
+  "active_minutes": 15,
+  "passive_minutes": 25,
+  "yield": {
+    "count": 4,
+    "unit": "portion"
+  },
+  "life_stages": [
+    "adult",
+    "senior"
+  ],
+  "tags": [
+    "baked",
+    "high_protein"
+  ],
+  "storage": "Refrigerate in a sealed container and use within 3 days.",
+  "sources": {
+    "akc_hamburger": {
+      "title": "AKC: Can Dogs Eat Hamburgers?",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-hamburger/"
+    },
+    "akc_bell_peppers": {
+      "title": "AKC: Can Dogs Eat Bell Peppers? Benefits, Risks, and Serving Tips",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-bell-peppers/"
+    },
+    "akc_zucchini": {
+      "title": "AKC: Can Dogs Eat Zucchini?",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-zucchini/"
+    }
+  },
+  "safety_notes": [
+    {
+      "text": "Use plain cooked beef only: no onion, garlic, salt, toppings or bones, and cut it small.",
+      "src": [
+        "akc_hamburger"
+      ]
+    },
+    {
+      "text": "Remove the pepper's seeds and stem, keep the share small, and never use spicy peppers.",
+      "src": [
+        "akc_bell_peppers"
+      ]
+    },
+    {
+      "text": "Serve zucchini plain and chopped small, never from seasoned dishes.",
+      "src": [
+        "akc_zucchini"
+      ]
+    }
+  ],
+  "image_prompt": "Two roasted red pepper halves filled with browned beef, white rice and grated zucchini, one chopped into small pieces beside it."
+}

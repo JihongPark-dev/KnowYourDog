@@ -1,0 +1,572 @@
+{
+ "_doc": "Audit trail for the 62 food-safety items added 2026-12-21 (D-015): each status was decided from the AKC 'Can dogs eat X?' page text; 'evidence' is a verbatim quote from that page (checked by script). Pages fetched 2026-12-21 (akc.org robots.txt allows them).",
+ "items": [
+  {
+   "slug": "acorns-tree-nuts",
+   "name": "Acorns & oak leaves",
+   "status": "toxic",
+   "note": "Tannins can cause severe stomach upset and kidney failure; call your vet if eaten. Shells also choke.",
+   "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-acorns-tree-nuts/",
+   "title": "Can Dogs Eat Acorns and Other Tree Nuts?",
+   "evidence": "Acorns are nuts from oak trees and contain compounds called tannins that are harmful to dogs."
+  },
+  {
+   "slug": "asparagus",
+   "name": "Asparagus (cooked, chopped)",
+   "status": "caution",
+   "note": "Raw spears are a choking risk and hard to digest; cook lightly and chop. The fern plant is toxic.",
+   "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-asparagus/",
+   "title": "Can Dogs Eat Asparagus?",
+   "evidence": "Asparagus isn’t toxic to dogs, but there are a few things you should keep in mind before feeding them this vegetable."
+  },
+  {
+   "slug": "beets",
+   "name": "Beets (plain, peeled)",
+   "status": "safe",
+   "note": "Scrub, peel and serve plain, raw or cooked, in small pieces. Red urine for a day is harmless.",
+   "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-beets/",
+   "title": "Can Dogs Eat Beets?",
+   "evidence": "Yes, they are, when served fresh and in moderation."
+  },
+  {
+   "slug": "bell-peppers",
+   "name": "Bell peppers",
+   "status": "safe",
+   "note": "Any color, plain; remove seeds and stem. Too much upsets the stomach. Never spicy peppers.",
+   "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-bell-peppers/",
+   "title": "Can Dogs Eat Bell Peppers? Benefits, Risks, and Serving Tips",
+   "evidence": "Bell peppers are non-toxic and generally safe for dogs."
+  },
+  {
+   "slug": "blackberries",
+   "name": "Blackberries",
+   "status": "safe",
+   "note": "A few fresh berries make a low-sugar treat; skip sweetened frozen berries.",
+   "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-blackberries/",
+   "title": "Can Dogs Eat Blackberries?",
+   "evidence": "While this particular fruit is safe for dogs, there are many more that may not be."
+  },
+  {
+   "slug": "bread",
+   "name": "Bread (plain, baked)",
+   "status": "caution",
+   "note": "A little plain bread is okay but adds empty calories. Avoid raisin, garlic, nut or xylitol breads.",
+   "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-bread/",
+   "title": "Can Dogs Eat Bread?",
+   "evidence": "Dogs can eat small amounts of plain, fully baked bread."
+  },
+  {
+   "slug": "broccoli",
+   "name": "Broccoli",
+   "status": "caution",
+   "note": "Tiny amounts only, plain; florets can irritate the stomach. Cut stalks small to avoid choking.",
+   "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-broccoli/",
+   "title": "Can Dogs Eat Broccoli?",
+   "evidence": "this vegetable should always be given in very small quantities, especially because the florets contain isothiocyanates, which can cause gastric irritation in dogs."
+  },
+  {
+   "slug": "brussels-sprouts",
+   "name": "Brussels sprouts (cooked)",
+   "status": "safe",
+   "note": "Steam or boil plain and trim the stem. Too many cause gas and diarrhea.",
+   "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-brussels-sprouts/",
+   "title": "Can Dogs Eat Brussels Sprouts?",
+   "evidence": "The answer is yes, with a few precautions."
+  },
+  {
+   "slug": "cabbage",
+   "name": "Cabbage (plain, chopped)",
+   "status": "caution",
+   "note": "Small, diced, preferably cooked portions; it causes gas, so ask your vet if your dog is prone to bloat.",
+   "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-cabbage/",
+   "title": "Can Dogs Eat Cabbage?",
+   "evidence": "Although cabbage is safe to feed to dogs, it should only be fed in moderation."
+  },
+  {
+   "slug": "cantaloupe",
+   "name": "Cantaloupe (no rind or seeds)",
+   "status": "safe",
+   "note": "Remove the rind and seeds. Sugary, so keep portions small and ask your vet if your dog is diabetic.",
+   "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-cantaloupe/",
+   "title": "Can Dogs Eat Cantaloupe?",
+   "evidence": "Dogs can safely eat cantaloupe in moderation."
+  },
+  {
+   "slug": "celery",
+   "name": "Celery",
+   "status": "safe",
+   "note": "Low-calorie crunch; wash and cut into bite-size pieces to prevent choking.",
+   "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-celery/",
+   "title": "Can Dogs Eat Celery? Benefits, Risks, and Serving Tips",
+   "evidence": "Yes, celery is generally safe for dogs."
+  },
+  {
+   "slug": "cherries",
+   "name": "Cherries (flesh only)",
+   "status": "caution",
+   "note": "Pits, stems and leaves hold cyanide and pits can block the gut; other fruits are a better choice.",
+   "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-have-cherries/",
+   "title": "Can Dogs Eat Cherries?",
+   "evidence": "While dogs can eat small amounts of cherry flesh, cherries are not recommended because they come with several risks"
+  },
+  {
+   "slug": "cilantro",
+   "name": "Cilantro (leaves only)",
+   "status": "safe",
+   "note": "A few leaves are fine; skip the stems. Too much can upset the stomach.",
+   "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-cilantro/",
+   "title": "Can Dogs Eat Cilantro?",
+   "evidence": "In small quantities, cilantro is perfectly safe to share with your dog."
+  },
+  {
+   "slug": "cinnamon",
+   "name": "Cinnamon",
+   "status": "caution",
+   "note": "Not toxic, but large amounts irritate the mouth and gut. Keep cinnamon essential oil away.",
+   "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-cinnamon/",
+   "title": "Can Dogs Eat Cinnamon?",
+   "evidence": "Cinnamon is not toxic to dogs, but it isn’t recommended as a regular treat."
+  },
+  {
+   "slug": "coconut",
+   "name": "Coconut (unsweetened flesh)",
+   "status": "caution",
+   "note": "Small amounts of unsweetened meat, milk or water only; high in fat. Never the shell or husk.",
+   "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-coconut/",
+   "title": "Can Dogs Eat Coconut?",
+   "evidence": "Small amounts of coconut flesh are safe to give to healthy dogs as a treat."
+  },
+  {
+   "slug": "cranberries",
+   "name": "Cranberries (plain)",
+   "status": "caution",
+   "note": "A few plain berries only; large amounts may lead to bladder stones. Avoid sauces and raisin mixes.",
+   "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-cranberries/",
+   "title": "Can Dogs Eat Cranberries?",
+   "evidence": "Both fresh and dried cranberries are safe to feed to dogs in small quantities."
+  },
+  {
+   "slug": "dates",
+   "name": "Dates (pitted)",
+   "status": "caution",
+   "note": "Remove the pit first. Sugary and high in fiber, so give only a bite or two. Don't confuse with raisins.",
+   "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-dates/",
+   "title": "Can Dogs Eat Dates?",
+   "evidence": "While dates aren’t highly toxic for dogs like grapes , that doesn’t mean dates should be a go-to treat."
+  },
+  {
+   "slug": "edamame",
+   "name": "Edamame (plain, shelled)",
+   "status": "caution",
+   "note": "Soy is a common allergen: try one or two plain beans out of the pod. No salt, sauce or oil.",
+   "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-edamame/",
+   "title": "Can Dogs Eat Edamame?",
+   "evidence": "is a common allergy in dogs, so it’s best to only offer your dog a very small amount of edamame."
+  },
+  {
+   "slug": "eggplants",
+   "name": "Eggplant (cooked, peeled)",
+   "status": "safe",
+   "note": "Start with a small cooked, peeled piece; too much can upset the stomach.",
+   "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-eggplants/",
+   "title": "Can Dogs Eat Eggplants?",
+   "evidence": "Yes, eggplant is safe for dogs to eat when served in moderation."
+  },
+  {
+   "slug": "fish",
+   "name": "Fish (cooked, plain, boneless)",
+   "status": "safe",
+   "note": "Fully cooked without oil or seasoning, all bones removed. Avoid high-mercury fish like tuna.",
+   "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-fish/",
+   "title": "Can Dogs Eat Fish?",
+   "evidence": "Plain, cooked, steamed, or grilled fish is fine for dogs to eat in moderation."
+  },
+  {
+   "slug": "ginger",
+   "name": "Ginger (small amounts)",
+   "status": "caution",
+   "note": "A pinch is fine; it thins the blood, so skip it before surgery, with NSAIDs or bleeding disorders.",
+   "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-ginger/",
+   "title": "Can Dogs Eat Ginger?",
+   "evidence": "Avoid giving ginger to dogs with bleeding disorders, dogs having surgery soon, and dogs taking Non-Steroidal Anti-Inflammatory Drugs (NSAIDs)"
+  },
+  {
+   "slug": "grapefruit",
+   "name": "Grapefruit",
+   "status": "toxic",
+   "note": "Flesh isn't poisonous but irritates the gut; the peel and rind are toxic. Call a vet if eaten.",
+   "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-grapefruit/",
+   "title": "Can Dogs Eat Grapefruit?",
+   "evidence": "it’s best to avoid feeding it to them"
+  },
+  {
+   "slug": "hamburger",
+   "name": "Hamburger meat (plain, cooked)",
+   "status": "safe",
+   "note": "Unseasoned, cooked patty only, cut small. No onion, garlic, salt, toppings or bones.",
+   "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-hamburger/",
+   "title": "Can Dogs Eat Hamburgers?",
+   "evidence": "unseasoned and cooked hamburger meat can be a healthy source of protein"
+  },
+  {
+   "slug": "honey",
+   "name": "Honey",
+   "status": "caution",
+   "note": "A tiny amount only; high in sugar. No raw honey for puppies; avoid for diabetic dogs.",
+   "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-honey/",
+   "title": "Can Dogs Eat Honey?",
+   "evidence": "Raw honey shouldn’t be fed to puppies or dogs with compromised immune systems"
+  },
+  {
+   "slug": "hot-dogs",
+   "name": "Hot dogs",
+   "status": "caution",
+   "note": "Very salty, may contain garlic/onion powder, and a choking risk. Offer plain meat instead.",
+   "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-hot-dogs/",
+   "title": "Can Dogs Eat Hot Dogs?",
+   "evidence": "The biggest problem with hot dogs, though, is salt."
+  },
+  {
+   "slug": "ice-cream",
+   "name": "Ice cream",
+   "status": "caution",
+   "note": "Dairy and sugar upset many dogs; never chocolate or xylitol flavors. Try frozen banana instead.",
+   "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-ice-cream/",
+   "title": "Can Dogs Eat Ice Cream?",
+   "evidence": "it’s best to avoid giving ice cream to dogs"
+  },
+  {
+   "slug": "kale",
+   "name": "Kale",
+   "status": "caution",
+   "note": "Tiny amounts only, not a regular treat. Oxalates and isothiocyanates can cause stones or gut upset.",
+   "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-kale/",
+   "title": "Can Dogs Eat Kale?",
+   "evidence": "while kale could be safe in small quantities, it should not be a regular treat"
+  },
+  {
+   "slug": "kiwi",
+   "name": "Kiwi (peeled, cut up)",
+   "status": "safe",
+   "note": "Peel it and cut into small pieces; a whole kiwi can choke. Too much fiber can cause diarrhea.",
+   "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-kiwi/",
+   "title": "Can Dogs Eat Kiwi?",
+   "evidence": "dogs can have small amounts of kiwi as an occasional treat, as long as it’s prepared properly and fed in moderation"
+  },
+  {
+   "slug": "lemons",
+   "name": "Lemons",
+   "status": "toxic",
+   "note": "Juice, rind and lemon oil are harmful; rinds can block the gut. Call a vet if a whole lemon is eaten.",
+   "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-lemons/",
+   "title": "Can Dogs Eat Lemons?",
+   "evidence": "But can dogs eat lemons? No, and here’s why."
+  },
+  {
+   "slug": "lettuce",
+   "name": "Lettuce (plain, chopped)",
+   "status": "safe",
+   "note": "Wash well and chop; plain leaves only, not salad with onions or dressing. Too much may cause diarrhea.",
+   "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-lettuce/",
+   "title": "Can Dogs Eat Lettuce?",
+   "evidence": "Lettuce is generally safe for dogs to eat in moderation."
+  },
+  {
+   "slug": "limes",
+   "name": "Limes",
+   "status": "toxic",
+   "note": "Citric acid upsets the stomach; the rind and its oils are dangerous. Keep juice and peels away.",
+   "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-limes/",
+   "title": "Can Dogs Eat Limes?",
+   "evidence": "It’s best to not feed limes to dogs."
+  },
+  {
+   "slug": "mango",
+   "name": "Mango (no skin or pit)",
+   "status": "safe",
+   "note": "Peel, remove the pit and cut into small pieces. The pit can choke or block the gut.",
+   "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-mango/",
+   "title": "Can Dogs Eat Mango?",
+   "evidence": "Dogs can safely eat ripe mango in moderation."
+  },
+  {
+   "slug": "marshmallows",
+   "name": "Marshmallows",
+   "status": "toxic",
+   "note": "Pure sugar with no benefit; xylitol versions can be deadly. Call a vet if several are eaten.",
+   "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-marshmallows/",
+   "title": "Can Dogs Eat Marshmallows?",
+   "evidence": "But, can dogs eat marshmallows? The answer is no."
+  },
+  {
+   "slug": "mushrooms",
+   "name": "Wild mushrooms",
+   "status": "toxic",
+   "note": "Treat any wild mushroom as an emergency. Plain store-bought ones are generally fine but unnecessary.",
+   "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-mushrooms/",
+   "title": "Can Dogs Eat Mushrooms?",
+   "evidence": "veterinarians recommend treating all wild mushrooms as potentially toxic and eating them as a veterinary emergency"
+  },
+  {
+   "slug": "olives",
+   "name": "Olives (plain, pitted)",
+   "status": "caution",
+   "note": "A few plain, pitted ones only. Pits can choke; canned or pickled olives are very salty.",
+   "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-olives/",
+   "title": "Can Dogs Eat Olives?",
+   "evidence": "However, ones that are canned or pickled often contain excessive amounts of sodium."
+  },
+  {
+   "slug": "oranges",
+   "name": "Oranges (peeled, no seeds)",
+   "status": "safe",
+   "note": "One or two segments; remove peel and seeds. Skip the juice; too much can cause diarrhea.",
+   "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-oranges/",
+   "title": "Can Dogs Eat Oranges?",
+   "evidence": "Dogs can safely eat oranges in small amounts as an occasional treat."
+  },
+  {
+   "slug": "parsley",
+   "name": "Parsley (curly only)",
+   "status": "caution",
+   "note": "A small sprinkle of curly parsley only; Italian and other types can be harmful in large amounts.",
+   "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-parsley/",
+   "title": "Can Dogs Eat Parsley?",
+   "evidence": "Dogs can eat parsley in moderation, but only curly parsley is considered safe"
+  },
+  {
+   "slug": "peaches",
+   "name": "Peaches (fresh, no pit or stem)",
+   "status": "safe",
+   "note": "Fresh flesh in small cubes; high in sugar. The pit, stem and leaves are dangerous. No canned peaches.",
+   "url": "https://www.akc.org/expert-advice/advice/can-dogs-eat-peaches/",
+   "title": "Can Dogs Eat Peaches?",
+   "evidence": "In short, dogs can eat peaches but only in moderation."
+  },
+  {
+   "slug": "peanuts",
+   "name": "Peanuts (plain, unsalted, shelled)",
+   "status": "caution",
+   "note": "Just a few, not daily. High fat risks pancreatitis; no salted, flavored nuts or shells.",
+   "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-peanuts/",
+   "title": "Can Dogs Eat Peanuts?",
+   "evidence": "Too many peanuts can cause digestive upset or pancreatitis."
+  },
+  {
+   "slug": "pears",
+   "name": "Pears (no seeds or core)",
+   "status": "safe",
+   "note": "Cut into bite-size pieces and remove the seeds. Fresh only; canned pears are too sugary.",
+   "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-pears/",
+   "title": "Can Dogs Eat Pears?",
+   "evidence": "can dogs eat pears? Thankfully, the answer is yes."
+  },
+  {
+   "slug": "peas",
+   "name": "Peas (fresh or frozen, not canned)",
+   "status": "safe",
+   "note": "Small amounts as a treat; shell garden peas. Canned peas are too salty; pods can choke.",
+   "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-peas/",
+   "title": "Can Dogs Eat Peas?",
+   "evidence": "You can feed your dog peas when they are fresh, frozen, or thawed, but do not give your dog canned peas."
+  },
+  {
+   "slug": "pecans",
+   "name": "Pecans",
+   "status": "toxic",
+   "note": "Juglone and mold toxins can cause vomiting, tremors or seizures. Call a vet if eaten.",
+   "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-pecans/",
+   "title": "Can Dogs Eat Pecans?",
+   "evidence": "Unfortunately, pecans aren’t good for dogs."
+  },
+  {
+   "slug": "pepperoni",
+   "name": "Pepperoni",
+   "status": "toxic",
+   "note": "Too salty, fatty and spicy; risks pancreatitis and salt poisoning, and seasonings may include garlic or onion.",
+   "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-pepperoni/",
+   "title": "Can Dogs Eat Pepperoni?",
+   "evidence": "No, and here’s why it’s not safe for your pet."
+  },
+  {
+   "slug": "pickles",
+   "name": "Pickles",
+   "status": "caution",
+   "note": "Very high in sodium. Skip sweet (onion/garlic) and spicy kinds; plain cucumber is the better snack.",
+   "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-pickles/",
+   "title": "Can Dogs Eat Pickles?",
+   "evidence": "While pickles aren’t necessarily harmful, they are extremely high in sodium, and lots of salt isn’t healthy for dogs"
+  },
+  {
+   "slug": "pineapple",
+   "name": "Pineapple (fresh, no skin or core)",
+   "status": "safe",
+   "note": "A few peeled, bite-sized chunks of raw fruit. Skip canned in syrup; too much can upset the stomach.",
+   "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-pineapple/",
+   "title": "Can Dogs Eat Pineapple?",
+   "evidence": "Raw pineapple, in small amounts, is an excellent snack for dogs."
+  },
+  {
+   "slug": "pistachios",
+   "name": "Pistachios",
+   "status": "caution",
+   "note": "Not toxic, but fatty and salty (pancreatitis risk); shells can choke. Better avoided.",
+   "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-pistachios/",
+   "title": "Can Dogs Eat Pistachios?",
+   "evidence": "For your dog’s safety, it’s best to avoid feeding them pistachios."
+  },
+  {
+   "slug": "pomegranates",
+   "name": "Pomegranates",
+   "status": "caution",
+   "note": "Not toxic, but seeds upset the stomach and rind or stem can cause blockages. Better not to share.",
+   "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-pomegranates/",
+   "title": "Can Dogs Eat Pomegranates?",
+   "evidence": "pomegranates aren’t toxic to dogs. However, that doesn’t mean that the fruit is safe for dogs to eat."
+  },
+  {
+   "slug": "popcorn",
+   "name": "Popcorn (plain, air-popped)",
+   "status": "caution",
+   "note": "A few plain pieces are fine; no butter, salt or toppings. Unpopped kernels can choke or stick in teeth.",
+   "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-popcorn/",
+   "title": "Can Dogs Eat Popcorn?",
+   "evidence": "Unpopped and partially popped kernels can become stuck between teeth and may pose a choking hazard, especially for smaller dogs."
+  },
+  {
+   "slug": "pork",
+   "name": "Pork (plain, cooked, lean)",
+   "status": "caution",
+   "note": "Small amounts, fully cooked and unseasoned. Never raw, no bones; fatty cuts can trigger pancreatitis.",
+   "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-pork/",
+   "title": "Can Dogs Eat Pork?",
+   "evidence": "Dogs can eat small amounts of plain, thoroughly cooked pork."
+  },
+  {
+   "slug": "potatoes",
+   "name": "White potatoes (plain, cooked)",
+   "status": "caution",
+   "note": "Cook until soft, no butter or seasoning. Never feed raw or green potatoes, which contain solanine.",
+   "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-potatoes/",
+   "title": "Can Dogs Eat Potatoes?",
+   "evidence": "Raw or green potatoes are unsafe and potentially toxic."
+  },
+  {
+   "slug": "pumpkin-spice",
+   "name": "Pumpkin spice treats & drinks",
+   "status": "caution",
+   "note": "The blend includes nutmeg; lattes and baked goods may hide caffeine, raisins or xylitol. Don't share.",
+   "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-have-pumpkin-spice/",
+   "title": "Can Dogs Have Pumpkin Spice?",
+   "evidence": "So, to be safe, it’s better to avoid feeding foods flavored with pumpkin spice to your pets."
+  },
+  {
+   "slug": "quinoa",
+   "name": "Quinoa (plain, cooked)",
+   "status": "safe",
+   "note": "Rinse, then cook in plain water with no salt, garlic or onion. Start small; stop if it upsets the stomach.",
+   "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-quinoa/",
+   "title": "Can Dogs Eat Quinoa?",
+   "evidence": "Dogs can generally eat small amounts of plain, cooked quinoa."
+  },
+  {
+   "slug": "radishes",
+   "name": "Radishes (no greens, chopped)",
+   "status": "safe",
+   "note": "Peel and chop small to avoid choking. Skip the greens, horseradish and wild radish.",
+   "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-radishes/",
+   "title": "Can Dogs Eat Radishes?",
+   "evidence": "In moderation, radishes are safe for dogs to eat."
+  },
+  {
+   "slug": "seaweed",
+   "name": "Seaweed / nori (plain)",
+   "status": "safe",
+   "note": "Small amounts of unseasoned sheets only, no soy sauce or salt. Keep dogs off wild beach seaweed.",
+   "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-seaweed/",
+   "title": "Can Dogs Eat Seaweed?",
+   "evidence": "dogs can eat processed sheets of seaweed or nori, as long as it does not contain added salt or garlic"
+  },
+  {
+   "slug": "shrimp",
+   "name": "Shrimp (cooked, peeled)",
+   "status": "safe",
+   "note": "Steamed and fully shelled; one or two is plenty. Never raw, fried or breaded.",
+   "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-shrimp/",
+   "title": "Can Dogs Eat Shrimp?",
+   "evidence": "Not only can dogs eat shrimp, but a few pieces now and then may even offer them some health benefits."
+  },
+  {
+   "slug": "spinach",
+   "name": "Spinach",
+   "status": "caution",
+   "note": "High in oxalates; avoid if prone to kidney or bladder stones. Otherwise small steamed, chopped bits only.",
+   "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-spinach/",
+   "title": "Can Dogs Eat Spinach?",
+   "evidence": "Spinach is very high in oxalic acid, which blocks the body’s ability to absorb calcium and can lead to kidney damage"
+  },
+  {
+   "slug": "squash",
+   "name": "Squash (cooked, no seeds or skin)",
+   "status": "safe",
+   "note": "Butternut, acorn or zucchini, steamed or roasted and plain. Remove seeds, skin and rind first.",
+   "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-squash/",
+   "title": "Can Dogs Eat Squash?",
+   "evidence": "squash itself is safe for dogs to eat, “provided seeds, skin, and rinds have been removed.”"
+  },
+  {
+   "slug": "sunflower-seeds",
+   "name": "Sunflower seeds (shelled, unsalted)",
+   "status": "caution",
+   "note": "A few plain kernels a week at most. Shells can choke or block the gut; high fat upsets sensitive dogs.",
+   "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-sunflower-seeds/",
+   "title": "Can Dogs Eat Sunflower Seeds?",
+   "evidence": "Most important, don’t allow your dog to eat sunflower seed shells."
+  },
+  {
+   "slug": "tofu",
+   "name": "Tofu (plain, cooked)",
+   "status": "caution",
+   "note": "Occasional small cubes only. Can cause gas, so avoid for bloat-prone dogs or those with soy allergy.",
+   "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-tofu/",
+   "title": "Can Dogs Eat Tofu?",
+   "evidence": "Be warned that many dogs may have difficulty processing tofu and will produce a lot of gas"
+  },
+  {
+   "slug": "tuna",
+   "name": "Tuna",
+   "status": "caution",
+   "note": "Mercury builds up over time. Rarely, a little light tuna in water with no salt; never raw.",
+   "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-tuna/",
+   "title": "Can Dogs Eat Tuna?",
+   "evidence": "Even small amounts can be a problem, particularly if eaten regularly."
+  },
+  {
+   "slug": "walnuts",
+   "name": "Walnuts",
+   "status": "toxic",
+   "note": "Black or moldy walnuts can poison dogs; even store-bought ones are fatty and a choking risk. Avoid.",
+   "url": "https://www.akc.org/expert-advice/advice/can-dogs-eat-walnuts/",
+   "title": "Can Dogs Eat Walnuts?",
+   "evidence": "black walnuts are still extremely toxic to dogs"
+  },
+  {
+   "slug": "wheat",
+   "name": "Wheat & grains",
+   "status": "skip",
+   "note": "",
+   "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-wheat/",
+   "title": "Can Dogs Eat Wheat And Other Grains?",
+   "evidence": "Grains don’t cause allergies. They can, however, be the target of allergies"
+  },
+  {
+   "slug": "zucchini",
+   "name": "Zucchini",
+   "status": "safe",
+   "note": "Raw or steamed, plain and chopped small. Skip zucchini bread and seasoned dishes.",
+   "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-zucchini/",
+   "title": "Can Dogs Eat Zucchini?",
+   "evidence": "Zucchini is perfectly safe for dogs."
+  }
+ ]
+}

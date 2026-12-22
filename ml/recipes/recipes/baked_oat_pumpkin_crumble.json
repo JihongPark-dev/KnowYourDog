@@ -1,0 +1,66 @@
+{
+  "id": "baked_oat_pumpkin_crumble",
+  "status": "draft",
+  "title": "Baked oat & pumpkin crumble",
+  "summary": "Oats and pumpkin baked into a dry, crumbly topping to scatter over food for a little crunch.",
+  "kind": "topper",
+  "ingredients": [
+    {
+      "ingredient": "oats_dry",
+      "grams": 120,
+      "note": "plain rolled oats"
+    },
+    {
+      "ingredient": "pumpkin_puree",
+      "grams": 120,
+      "note": "plain, not pie filling"
+    }
+  ],
+  "steps": [
+    "Heat the oven to 160 °C (325 °F) and line a tray with baking paper.",
+    "Stir the oats and pumpkin together and spread thinly on the tray.",
+    "Bake for 30–35 minutes, breaking it up halfway, until dry and golden.",
+    "Cool completely, crumble into small pieces and sprinkle a spoonful over food."
+  ],
+  "active_minutes": 8,
+  "passive_minutes": 40,
+  "yield": {
+    "count": 20,
+    "unit": "tablespoon"
+  },
+  "life_stages": [
+    "adult",
+    "senior"
+  ],
+  "tags": [
+    "baked",
+    "crunchy",
+    "make_ahead"
+  ],
+  "storage": "Store in an airtight container in the fridge for up to 1 week.",
+  "sources": {
+    "akc_oatmeal": {
+      "title": "AKC: Can Dogs Eat Oatmeal? Is Oatmeal Good for Dogs?",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-oatmeal/"
+    },
+    "akc_pumpkin": {
+      "title": "AKC: Can Pumpkin Help Dogs With Diarrhea? Benefits, Dosage, & Tips",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-pumpkin-help-with-dog-diarrhea/"
+    }
+  },
+  "safety_notes": [
+    {
+      "text": "Use plain oats with no added sugar or flavoring.",
+      "src": [
+        "akc_oatmeal"
+      ]
+    },
+    {
+      "text": "Use plain pumpkin only, never pumpkin pie filling.",
+      "src": [
+        "akc_pumpkin"
+      ]
+    }
+  ],
+  "image_prompt": "Golden, crumbly baked oat and pumpkin clusters scattered on a baking tray."
+}

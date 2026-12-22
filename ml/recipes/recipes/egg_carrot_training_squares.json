@@ -1,0 +1,83 @@
+{
+  "id": "egg_carrot_training_squares",
+  "status": "draft",
+  "title": "Egg & carrot training squares",
+  "summary": "A soft egg, carrot and oat bake cut into tiny squares; plain enough for young training sessions.",
+  "kind": "treat",
+  "ingredients": [
+    {
+      "ingredient": "egg_for_baking",
+      "grams": 100,
+      "note": "2 eggs"
+    },
+    {
+      "ingredient": "carrot",
+      "grams": 80,
+      "note": "peeled, finely grated"
+    },
+    {
+      "ingredient": "oats_dry",
+      "grams": 60,
+      "note": "plain rolled oats"
+    }
+  ],
+  "steps": [
+    "Heat the oven to 175 °C (350 °F) and line a small pan with parchment.",
+    "Blend the oats into flour, then whisk in the eggs and the grated carrot.",
+    "Spread about 1 cm thick and bake 18 to 20 minutes, until fully set.",
+    "Cool, then cut into 1 cm squares."
+  ],
+  "active_minutes": 10,
+  "passive_minutes": 40,
+  "yield": {
+    "count": 70,
+    "unit": "piece"
+  },
+  "life_stages": [
+    "puppy",
+    "adult",
+    "senior"
+  ],
+  "tags": [
+    "baked",
+    "soft",
+    "training_treat",
+    "make_ahead"
+  ],
+  "storage": "Refrigerate in a sealed container and use within 3 days, or freeze for up to a month.",
+  "sources": {
+    "akc_eggs": {
+      "title": "AKC: Can Dogs Eat Eggs? Benefits, Risks, and How to Feed Them",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-eggs/"
+    },
+    "akc_carrots": {
+      "title": "AKC: Can Dogs Eat Carrots? Are Carrots Good for Dogs? Can Dogs Have Carrots?",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-carrots/"
+    },
+    "akc_oatmeal": {
+      "title": "AKC: Can Dogs Eat Oatmeal? Is Oatmeal Good for Dogs?",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-oatmeal/"
+    }
+  },
+  "safety_notes": [
+    {
+      "text": "Bake until the egg is fully set; serve eggs cooked and unseasoned, never raw.",
+      "src": [
+        "akc_eggs"
+      ]
+    },
+    {
+      "text": "Carrots are a low-calorie vegetable; cut or grate them small.",
+      "src": [
+        "akc_carrots"
+      ]
+    },
+    {
+      "text": "Use plain oats with no sugar or flavorings.",
+      "src": [
+        "akc_oatmeal"
+      ]
+    }
+  ],
+  "image_prompt": "A tray of tiny soft yellow squares speckled with orange carrot, cut in a neat grid."
+}

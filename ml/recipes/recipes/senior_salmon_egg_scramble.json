@@ -1,0 +1,69 @@
+{
+  "id": "senior_salmon_egg_scramble",
+  "status": "draft",
+  "title": "Salmon & egg soft scramble",
+  "summary": "Soft scrambled egg folded with small flakes of cooked salmon for a tender topper.",
+  "kind": "topper",
+  "ingredients": [
+    {
+      "ingredient": "egg",
+      "grams": 100,
+      "note": "2 eggs"
+    },
+    {
+      "ingredient": "salmon",
+      "grams": 60,
+      "note": "cooked, boneless, skinless"
+    },
+    {
+      "ingredient": "water",
+      "grams": 30
+    }
+  ],
+  "steps": [
+    "Flake the cooked salmon finely and check it for bones.",
+    "Whisk the eggs with the water and cook in a dry nonstick pan over low heat, stirring, until fully set.",
+    "Fold in the salmon flakes, break into small soft pieces and cool before serving."
+  ],
+  "active_minutes": 10,
+  "passive_minutes": 5,
+  "yield": {
+    "count": 8,
+    "unit": "tablespoon"
+  },
+  "life_stages": [
+    "adult",
+    "senior"
+  ],
+  "tags": [
+    "stovetop",
+    "soft",
+    "high_protein"
+  ],
+  "storage": "Refrigerate in a sealed container and use within 3 days, or freeze for up to a month.",
+  "sources": {
+    "akc_eggs": {
+      "title": "AKC: Can Dogs Eat Eggs? Benefits, Risks, and How to Feed Them",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-eggs/"
+    },
+    "akc_salmon": {
+      "title": "AKC: Can Dogs Eat Salmon?",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-salmon/"
+    }
+  },
+  "safety_notes": [
+    {
+      "text": "Cook the egg fully and add no seasoning.",
+      "src": [
+        "akc_eggs"
+      ]
+    },
+    {
+      "text": "Salmon must be fully cooked and boneless; never feed it raw.",
+      "src": [
+        "akc_salmon"
+      ]
+    }
+  ],
+  "image_prompt": "Soft yellow scrambled egg with pink salmon flakes in a small bowl, simple breakfast table."
+}

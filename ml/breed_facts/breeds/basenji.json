@@ -1,0 +1,218 @@
+{
+  "id": "basenji",
+  "status": "verified",
+  "reviewed_by": "JihongPark-dev (provisional: owner sign-off, not checked line by line)",
+  "reviewed_on": "2026-12-21",
+  "sources": {
+    "fci": {
+      "title": "FCI breed standard No. 43: Basenji",
+      "url": "https://www.fci.be/Nomenclature/Standards/043g05-en.pdf"
+    },
+    "rkc": {
+      "title": "The Royal Kennel Club: Basenji breed information",
+      "url": "https://www.royalkennelclub.com/search/breeds-a-to-z/breeds/hound/basenji/"
+    },
+    "ckc": {
+      "title": "Canadian Kennel Club: Basenji breed information",
+      "url": "https://www.ckc.ca/en/breed/basenji/"
+    },
+    "akc": {
+      "title": "American Kennel Club: Basenji breed information",
+      "url": "https://www.akc.org/dog-breeds/basenji/"
+    }
+  },
+  "facts": {
+    "origin": {
+      "value": "Central Africa (breed patronage: Great Britain)",
+      "src": [
+        "fci"
+      ],
+      "auto": true
+    },
+    "bred_for": {
+      "value": "Hunting dog working by sight and scent; companion",
+      "src": [
+        "fci",
+        "rkc"
+      ]
+    },
+    "height_cm": {
+      "value": [40.0, 43.0],
+      "src": [
+        "fci"
+      ],
+      "auto": true
+    },
+    "weight_kg": {
+      "value": [9.5, 11],
+      "src": [
+        "fci"
+      ]
+    },
+    "energy": {
+      "value": "moderate",
+      "src": [
+        "rkc"
+      ],
+      "auto": true
+    },
+    "grooming": {
+      "value": "low",
+      "src": [
+        "rkc"
+      ],
+      "auto": true
+    },
+    "temperament": {
+      "value": "Intelligent, independent, affectionate and alert; can be aloof with strangers",
+      "src": [
+        "fci"
+      ]
+    },
+    "coat": {
+      "value": "Short, sleek, very fine coat; black, red, tan or brindle with white feet, chest and tail tip",
+      "src": [
+        "fci"
+      ]
+    },
+    "lifespan_years": {
+      "value": [13, 14],
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "barking": {
+      "value": "low",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "shedding": {
+      "value": "low",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "trainability": {
+      "value": "low",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    }
+  },
+  "health": [
+    {
+      "condition": "Recommended health screening",
+      "note": "Breeding dogs of this breed are recommended to have: Eye testing using the BVA/KC/ISDS Eye Scheme. Ask the breeder for results.",
+      "src": [
+        "rkc"
+      ],
+      "auto": true
+    }
+  ],
+  "fun_facts": [
+    {
+      "text": "Basenjis are barkless but not silent: their own special call is a mix of a chortle and a yodel.",
+      "src": [
+        "fci",
+        "ckc"
+      ]
+    },
+    {
+      "text": "The breed is noted for being remarkably clean in every way.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "A wrinkled forehead and a tightly curled tail give the Basenji its distinctive look.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "The breed was established in England in 1936 from dogs imported from the Congo region.",
+      "src": [
+        "rkc"
+      ]
+    },
+    {
+      "text": "In the Congo, Basenjis were all-round hunters that worked by both sight and scent.",
+      "src": [
+        "rkc"
+      ]
+    },
+    {
+      "text": "Early Basenjis were taken from central Africa to Egypt and offered to the Pharaohs as gifts.",
+      "src": [
+        "ckc"
+      ]
+    },
+    {
+      "text": "A Basenji keeps itself clean much as a cat does, so owners have very little brushing to do.",
+      "src": [
+        "ckc"
+      ]
+    },
+    {
+      "text": "Training goes best in short, patient, reward-based sessions; a heavy-handed approach does not work with this breed.",
+      "src": [
+        "ckc"
+      ]
+    }
+  ],
+  "_extracted": {
+    "fci": {
+      "temperament": "Barkless but not mute, its own special noise a mixture of a chortle and a yodel. Remarkable for its cleanliness in every way. An intelligent, independent, but affectionate and alert breed. Can be aloof with strangers.",
+      "general appearance": "Lightly built, finely boned aristocratic looking animal, high on legs compared with its length, always poised, alert and intelligent. Wrinkled head, with pricked ears, proudly carried on a well arched neck. Deep brisket runs up into a definite waist, tail tightly curled presenting a picture of a well balanced dog of gazelle-like grace. IMPORTANT PROPORTION: Distance from top of head to stop slightly more than from stop to tip of nose.",
+      "size and weight": "Ideal height: Males 43 cm at withers Females 40 cm at withers Ideal weight: Males 11 kg Females 9 1/2 kg"
+    },
+    "rkc": {
+      "Size": "Small",
+      "Exercise": "Up to 1 hour per day",
+      "Grooming": "Once a week",
+      "Coat length": "Short",
+      "Sheds": "Yes",
+      "Lifespan": "Over 12 years",
+      "Town or country": "Either"
+    },
+    "rkc_text": [
+      "The Basenji breed was established in England in 1936 with imports from the Congo region, where they had been used as an all-purpose hunter working by sight and by scent.",
+      "Their history appears to extend back to the time of the Pharaohs and paintings in their tombs bear a similar resemblance to the breed. Gazelle like in his elegance and with a stylish, swinging stride, he is catlike in his cleanliness and has no bark which is replaced by a yodelling sound.",
+      "Breeds originally used for hunting either by scent or by sight. The scent hounds include the Beagle and Bloodhound and the sight hounds such breeds as the Whippet and Greyhound. Many of them enjoy a significant amount of exercise and can be described as dignified, aloof but trustworthy companions.",
+      "Category 0: Breeds with no NBS colour registration options. Read more about Colour Watch.",
+      "Non-breed-standard colour means that the colour is not accepted within the breed standard and whilst some dogs within the breed may be this colour it is advised to only select a dog that fits within the breed standards for all points.",
+      "Colour is only one consideration when picking a breed or individual dog, health and temperament should always be a priority over colour.",
+      "You can also view the inbreeding coefficient calculation for a puppy's parents, or for a dog you're thinking of breeding from.",
+      "You can read more about the breeding for health framework here, and watch this space as we update and progress this framework to apply to your breed",
+      "Currently no points of concern specific to this breed have been identified for special attention by judges, other than those covered routinely by The Kennel Club's breed standard.",
+      "There are not currently any additional breed specific restrictions in place for this breed.",
+      "Looking for a Basenji? Explore our list of puppies and rescue dogs for sale near you.",
+      "Use our Find a Club service to locate a breed club who can offer support and advice for the breed you're interested in.",
+      "The Royal Kennel Club's Find a Puppy service connects you with breeders who have puppies available. Search our register, and let's help you find your new best friend.",
+      "At Royal Kennel Club Pet Insurance, we want you to focus on getting the best possible treatment for your dog without worrying about the cost."
+    ],
+    "ckc_text": {
+      "Summary": "Recognized as a ‘sighthound,’ the Basenji is the barkless dog of central Africa.",
+      "Origin": "A breed of truly ancient origin, early Basenjis were brought from their native central Africa and presented to the Pharaohs of Egypt as gifts. In Africa, the Basenji was prized as a speedy, silent and intelligent hunting dog. Famed as the “barkless dog,” this breed does not bark like the average canine but it can and does make other noises including an individualistic sound somewhere between a chortle and a yodel.",
+      "Temperament": "While the Basenji may be aloof with strangers, he’s playful, alert and affectionate with those he knows. Highly intelligent, he may be a challenge for some owners.",
+      "Activity Level": "The Basenji is active, curious and amazingly agile. A brisk daily walk and some vigorous playtime should satisfy his exercise requirements.",
+      "Coat": "The coat is short, fine and has a lovely shine to it.",
+      "Colour": "Black & white, Black tan & white, Black, white markings, Brindle & white, Brindle, white markings, Red & white, Red, white markings, Trindle (red brindle, white & tan markings)",
+      "Grooming": "The Basenji tends to groom itself like a cat, relieving owners of much of the work. Minimal brushing is required.",
+      "Training, Socialization & Breed Specific Traits": "Early socialisation is a must. One needs to be consistent, persistent, patient with positive reinforcement when training; short sessions. Never use a heavy hand. Never feed food over 27% protein.",
+      "Health": "Hips, Eyes (AVCO), Thyroid, Fanconi, Progressive retinal atrophy (PRA) testing should all be done before breeding."
+    },
+    "akc_text": {
+      "Summary": "The Basenji, Africa’s “Barkless Dog,” is a compact, sweet-faced hunter of intelligence and poise. They are unique and beguiling pets, best for owners who can meet their exercise needs and the challenge of training this catlike canine.",
+      "General Appearance": "The Basenji is a small, short haired hunting dog from Africa. It is short backed and lightly built, appearing high on the leg compared to its length. The wrinkled head is proudly carried on a well arched neck and the tail is set high and curled. Elegant and graceful, the whole demeanor is one of poise and inquiring alertness. The balanced structure and the smooth musculature enable it to move with ease and agility. The Basenji hunts by both sight and scent. Characteristics-The Basenji should not bark but is not mute. The wrinkled forehead, tightly curled tail and swift, effortless gait (resembling a racehorse trotting full out) are typical of the breed. Faults-Any departure from the following points must be considered a fault, and the seriousness with which the fault is regarded is to be in exact proportion to its degree.",
+      "Coat": "Coat short and fine. Skin very pliant. Color-Chestnut red; pure black; tricolor (pure black and chestnut red); or brindle (black stripes on a background of chestnut red); all with white feet, chest and tail tip. White legs, blaze and collar optional. The amount of white should never predominate over primary color. Color and markings should be rich, clear and well-defined, with a distinct line of demarcation between the black and red of tricolors and the stripes of brindles."
+    }
+  },
+  "_review_notes": "FCI sizes are ideals (males 43 cm / 11 kg, females 40 cm / 9.5 kg); auto weight [11, 11] corrected to [9.5, 11]. Lifespan omitted: RKC only states 'Over 12 years'.",
+  "_provisional": true
+}

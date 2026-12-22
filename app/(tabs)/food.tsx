@@ -1,10 +1,10 @@
 import { useMemo, useState } from 'react';
-import { Pressable, ScrollView, StyleSheet, Text, TextInput, View } from 'react-native';
+import { Linking, Pressable, ScrollView, StyleSheet, Text, TextInput, View } from 'react-native';
 
 import { Card, SectionTitle, useColors } from '@/components/ui';
 import { FOODS, type FoodStatus } from '@/lib/data/foods';
 import { dailyCalories, LB_PER_KG, LIFE_STAGES, type LifeStage } from '@/lib/data/nutrition';
-import { DEFAULT_DOG, type DogProfile } from '@/lib/routine';
+import { DEFAULT_DOG, suggestedLifeStage, type DogProfile } from '@/lib/dog';
 import { KEYS, usePersistentState } from '@/lib/storage';
 
 const STATUS_LABEL: Record<FoodStatus, string> = { safe: 'Okay', caution: 'Caution', toxic: "Don't feed" };
@@ -15,7 +15,9 @@ export default function FoodScreen() {
   const [query, setQuery] = useState('');
   const [filter, setFilter] = useState<FoodStatus | 'all'>('all');
   const [dog, setDog] = usePersistentState<DogProfile>(KEYS.dog, DEFAULT_DOG);
-  const [stage, setStage] = useState<LifeStage>('adult_neutered');
+  // Defaults from the dog's profile (age, spayed/neutered); a tap on a chip overrides it for this session.
+  const [stageOverride, setStage] = useState<LifeStage | null>(null);
+  const stage: LifeStage = stageOverride ?? suggestedLifeStage(dog) ?? 'adult_neutered';
   const [unit, setUnit] = useState<'kg' | 'lb'>('lb');
   const [weightText, setWeightText] = useState<string | null>(null);
 
@@ -114,6 +116,17 @@ export default function FoodScreen() {
               </View>
             </View>
             <Text style={{ color: c.muted, marginTop: 4, lineHeight: 19 }}>{f.note}</Text>
+            <Text style={[styles.source, { color: c.muted }]}>
+              Source:{' '}
+              {f.sources.map((s, j) => (
+                <Text key={s.url}>
+                  {j > 0 ? ', ' : ''}
+                  <Text style={{ textDecorationLine: 'underline' }} onPress={() => Linking.openURL(s.url)} accessibilityRole="link">
+                    {s.site}
+                  </Text>
+                </Text>
+              ))}
+            </Text>
           </View>
         ))}
       </Card>
@@ -139,4 +152,5 @@ const styles = StyleSheet.create({
   badge: { borderRadius: 999, paddingHorizontal: 10, paddingVertical: 3 },
   badgeText: { color: '#fff', fontSize: 12, fontWeight: '700' },
   footer: { fontSize: 12, lineHeight: 17, marginTop: 16, textAlign: 'center' },
+  source: { fontSize: 12, marginTop: 4 },
 });

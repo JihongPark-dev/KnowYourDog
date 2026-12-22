@@ -1,0 +1,86 @@
+{
+  "id": "frozen_green_garden_pear_cubes",
+  "status": "draft",
+  "title": "Frozen green garden & pear cubes",
+  "summary": "A cool mix of lettuce, cucumber, celery and pear, blended and frozen into green cubes.",
+  "kind": "treat",
+  "ingredients": [
+    {
+      "ingredient": "lettuce",
+      "grams": 40,
+      "note": "washed, chopped"
+    },
+    {
+      "ingredient": "cucumber",
+      "grams": 120,
+      "note": "washed"
+    },
+    {
+      "ingredient": "celery",
+      "grams": 60,
+      "note": "washed, strings removed"
+    },
+    {
+      "ingredient": "pear",
+      "grams": 80,
+      "note": "no core or seeds"
+    }
+  ],
+  "steps": [
+    "Blend everything until smooth; add a little water if needed.",
+    "Pour into 12 ice-cube spaces and freeze for 3 hours.",
+    "Serve one at a time outdoors or on a mat, and stay nearby while your dog eats it."
+  ],
+  "active_minutes": 10,
+  "passive_minutes": 180,
+  "yield": {
+    "count": 12,
+    "unit": "cube"
+  },
+  "life_stages": [
+    "adult",
+    "senior"
+  ],
+  "tags": [
+    "frozen",
+    "no_cook",
+    "low_calorie",
+    "summer"
+  ],
+  "storage": "Keep frozen in a sealed container or bag and use within a month.",
+  "sources": {
+    "akc_celery": {
+      "title": "AKC: Can Dogs Eat Celery? Benefits, Risks, and Serving Tips",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-celery/"
+    },
+    "akc_lettuce": {
+      "title": "AKC: Can Dogs Eat Lettuce?",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-lettuce/"
+    },
+    "akc_pear": {
+      "title": "AKC: Can Dogs Eat Pears?",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-pears/"
+    }
+  },
+  "safety_notes": [
+    {
+      "text": "Wash and chop plain lettuce leaves; never use dressed salad.",
+      "src": [
+        "akc_lettuce"
+      ]
+    },
+    {
+      "text": "Wash celery and cut it into small pieces so it cannot cause choking.",
+      "src": [
+        "akc_celery"
+      ]
+    },
+    {
+      "text": "Remove the pear's core and seeds and use fresh fruit, not canned.",
+      "src": [
+        "akc_pear"
+      ]
+    }
+  ],
+  "image_prompt": "Pale green frozen cubes with a fine leafy texture, piled in a small white bowl."
+}

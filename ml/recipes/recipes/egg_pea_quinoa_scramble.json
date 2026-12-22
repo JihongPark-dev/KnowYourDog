@@ -1,0 +1,79 @@
+{
+  "id": "egg_pea_quinoa_scramble",
+  "status": "draft",
+  "title": "Egg, pea & quinoa scramble",
+  "summary": "Fully set scrambled egg tossed with green peas and quinoa for a protein-rich spoonful.",
+  "kind": "topper",
+  "ingredients": [
+    {
+      "ingredient": "egg",
+      "grams": 100,
+      "note": "2 eggs"
+    },
+    {
+      "ingredient": "quinoa",
+      "grams": 100,
+      "note": "rinsed, cooked in plain water"
+    },
+    {
+      "ingredient": "peas",
+      "grams": 50,
+      "note": "frozen (not canned)"
+    }
+  ],
+  "steps": [
+    "Boil the frozen peas for 3 minutes and drain.",
+    "Scramble the eggs in a dry nonstick pan over low heat until completely set.",
+    "Stir in the peas and cooked quinoa and cool before serving."
+  ],
+  "active_minutes": 12,
+  "passive_minutes": 5,
+  "yield": {
+    "count": 16,
+    "unit": "tablespoon"
+  },
+  "life_stages": [
+    "adult",
+    "senior"
+  ],
+  "tags": [
+    "stovetop",
+    "high_protein"
+  ],
+  "storage": "Refrigerate in a sealed container and use within 3 days.",
+  "sources": {
+    "akc_eggs": {
+      "title": "AKC: Can Dogs Eat Eggs? Benefits, Risks, and How to Feed Them",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-eggs/"
+    },
+    "akc_peas": {
+      "title": "AKC: Can Dogs Eat Peas?",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-peas/"
+    },
+    "akc_quinoa": {
+      "title": "AKC: Can Dogs Eat Quinoa?",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-quinoa/"
+    }
+  },
+  "safety_notes": [
+    {
+      "text": "Cook eggs all the way through and add no seasoning.",
+      "src": [
+        "akc_eggs"
+      ]
+    },
+    {
+      "text": "Rinse quinoa and cook it in plain water with nothing added; start with a little.",
+      "src": [
+        "akc_quinoa"
+      ]
+    },
+    {
+      "text": "Use fresh or frozen peas, never canned ones, which are too salty.",
+      "src": [
+        "akc_peas"
+      ]
+    }
+  ],
+  "image_prompt": "Yellow scrambled egg pieces with green peas and fluffy quinoa in a bowl."
+}

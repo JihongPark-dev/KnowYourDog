@@ -1,0 +1,66 @@
+{
+  "id": "puppy_pumpkin_oat_lick_mat",
+  "status": "draft",
+  "title": "Pumpkin & oat lick-mat spread",
+  "summary": "A smooth pumpkin and oatmeal paste to spread thin on a lick mat, plain or frozen.",
+  "kind": "treat",
+  "ingredients": [
+    {
+      "ingredient": "pumpkin_puree",
+      "grams": 150,
+      "note": "plain, not pie filling"
+    },
+    {
+      "ingredient": "oats",
+      "grams": 100,
+      "note": "cooked in water, cooled"
+    }
+  ],
+  "steps": [
+    "Blend or mash the pumpkin and cooked oats until very smooth.",
+    "Spread a thin layer (about 2 tablespoons) over a lick mat.",
+    "Serve as is, or freeze the mat for about 2 hours for a longer-lasting lick."
+  ],
+  "active_minutes": 5,
+  "passive_minutes": 0,
+  "yield": {
+    "count": 12,
+    "unit": "tablespoon"
+  },
+  "life_stages": [
+    "puppy",
+    "adult",
+    "senior"
+  ],
+  "tags": [
+    "soft",
+    "low_calorie",
+    "make_ahead"
+  ],
+  "storage": "Refrigerate the spread in a sealed jar and use within 3 days.",
+  "sources": {
+    "akc_pumpkin": {
+      "title": "AKC: Can Pumpkin Help Dogs With Diarrhea? Benefits, Dosage, & Tips",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-pumpkin-help-with-dog-diarrhea/"
+    },
+    "akc_oatmeal": {
+      "title": "AKC: Can Dogs Eat Oatmeal? Is Oatmeal Good for Dogs?",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-oatmeal/"
+    }
+  },
+  "safety_notes": [
+    {
+      "text": "Use plain pumpkin only, never pumpkin pie filling.",
+      "src": [
+        "akc_pumpkin"
+      ]
+    },
+    {
+      "text": "Use plain oats with no sugar or flavorings.",
+      "src": [
+        "akc_oatmeal"
+      ]
+    }
+  ],
+  "image_prompt": "A silicone lick mat with a thin swirl of smooth orange pumpkin paste in its grooves."
+}

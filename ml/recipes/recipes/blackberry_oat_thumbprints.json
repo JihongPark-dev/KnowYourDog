@@ -1,0 +1,88 @@
+{
+  "id": "blackberry_oat_thumbprints",
+  "status": "draft",
+  "title": "Blackberry oat thumbprint cookies",
+  "summary": "Little oat cookies with a thumb-pressed dip, each holding a single fresh blackberry.",
+  "kind": "treat",
+  "ingredients": [
+    {
+      "ingredient": "oats_dry",
+      "grams": 180,
+      "note": "blended into oat flour"
+    },
+    {
+      "ingredient": "banana",
+      "grams": 120,
+      "note": "1 ripe medium banana, mashed"
+    },
+    {
+      "ingredient": "egg_for_baking",
+      "grams": 50,
+      "note": "1 egg"
+    },
+    {
+      "ingredient": "blackberries",
+      "grams": 60,
+      "note": "fresh, washed, halved"
+    }
+  ],
+  "steps": [
+    "Heat the oven to 180 °C (350 °F) and line a baking tray with baking paper.",
+    "Mix the oat flour, mashed banana and egg into a soft dough.",
+    "Roll into small balls, place on the tray and press a dip into each with your thumb.",
+    "Put half a blackberry in each dip and bake 18–20 minutes until set and lightly golden.",
+    "Cool completely before serving."
+  ],
+  "active_minutes": 20,
+  "passive_minutes": 20,
+  "yield": {
+    "count": 36,
+    "unit": "cookie"
+  },
+  "life_stages": [
+    "adult",
+    "senior"
+  ],
+  "tags": [
+    "baked",
+    "soft",
+    "make_ahead",
+    "summer"
+  ],
+  "storage": "Keep in an airtight container in the fridge for up to a week, or freeze for up to a month.",
+  "sources": {
+    "akc_banana": {
+      "title": "AKC: Can Dogs Eat Bananas? Benefits, Risks, and Safe Serving Tips",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-bananas/"
+    },
+    "akc_blackberries": {
+      "title": "AKC: Can Dogs Eat Blackberries?",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-blackberries/"
+    },
+    "akc_eggs": {
+      "title": "AKC: Can Dogs Eat Eggs? Benefits, Risks, and How to Feed Them",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-eggs/"
+    }
+  },
+  "safety_notes": [
+    {
+      "text": "Use fresh blackberries, not sweetened frozen ones.",
+      "src": [
+        "akc_blackberries"
+      ]
+    },
+    {
+      "text": "Bananas are sugary, so keep these an occasional treat.",
+      "src": [
+        "akc_banana"
+      ]
+    },
+    {
+      "text": "Bake until the egg is cooked all the way through; add no seasoning.",
+      "src": [
+        "akc_eggs"
+      ]
+    }
+  ],
+  "image_prompt": "Round oat thumbprint cookies, each with a glossy dark blackberry half in the centre, on a cooling rack."
+}

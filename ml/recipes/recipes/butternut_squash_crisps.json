@@ -1,0 +1,53 @@
+{
+  "id": "butternut_squash_crisps",
+  "status": "draft",
+  "title": "Butternut squash crisps",
+  "summary": "Thin slices of peeled butternut squash baked slowly until they turn into crunchy crisps.",
+  "kind": "treat",
+  "ingredients": [
+    {
+      "ingredient": "butternut_squash",
+      "grams": 400,
+      "note": "peeled and seeded; weight before baking"
+    }
+  ],
+  "steps": [
+    "Heat the oven to 120 °C (250 °F) and line two baking trays.",
+    "Peel the squash, scoop out all the seeds and slice the neck into rounds about 3 mm thick.",
+    "Spread the slices in a single layer and bake for about 2 hours, turning once, until dry and crisp.",
+    "Let them cool completely on the tray; they crisp up more as they cool."
+  ],
+  "active_minutes": 15,
+  "passive_minutes": 120,
+  "yield": {
+    "count": 30,
+    "unit": "piece"
+  },
+  "life_stages": [
+    "adult",
+    "senior"
+  ],
+  "tags": [
+    "baked",
+    "crunchy",
+    "winter",
+    "make_ahead",
+    "low_calorie"
+  ],
+  "storage": "Store in an airtight container in the fridge for up to a week.",
+  "sources": {
+    "akc_squash": {
+      "title": "AKC: Can Dogs Eat Squash?",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-squash/"
+    }
+  },
+  "safety_notes": [
+    {
+      "text": "Serve squash plain and cooked, with the seeds, skin and rind removed.",
+      "src": [
+        "akc_squash"
+      ]
+    }
+  ],
+  "image_prompt": "Thin round orange squash crisps with slightly curled edges in a small bowl, winter kitchen table, soft light."
+}

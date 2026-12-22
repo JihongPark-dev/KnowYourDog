@@ -1,0 +1,67 @@
+{
+  "id": "frozen_banana_kiwi_lick_mat",
+  "status": "draft",
+  "title": "Frozen banana & kiwi lick-mat spread",
+  "summary": "Mashed banana with a little peeled kiwi, spread on a lick mat and frozen for a fruity cool-down.",
+  "kind": "treat",
+  "ingredients": [
+    {
+      "ingredient": "banana",
+      "grams": 120,
+      "note": "ripe, peeled"
+    },
+    {
+      "ingredient": "kiwi",
+      "grams": 50,
+      "note": "peeled"
+    }
+  ],
+  "steps": [
+    "Mash the banana and kiwi together until smooth with no large pieces.",
+    "Spread a thin layer into a lick mat; freeze any extra in a small tub.",
+    "Freeze for at least 2 hours.",
+    "Give the frozen mat for a short supervised session, then wash it well."
+  ],
+  "active_minutes": 5,
+  "passive_minutes": 120,
+  "yield": {
+    "count": 10,
+    "unit": "tablespoon"
+  },
+  "life_stages": [
+    "adult",
+    "senior"
+  ],
+  "tags": [
+    "frozen",
+    "no_cook",
+    "soft",
+    "summer"
+  ],
+  "storage": "Keep frozen in a sealed container or bag and use within a month.",
+  "sources": {
+    "akc_banana": {
+      "title": "AKC: Can Dogs Eat Bananas? Benefits, Risks, and Safe Serving Tips",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-bananas/"
+    },
+    "akc_kiwi": {
+      "title": "AKC: Can Dogs Eat Kiwi?",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-kiwi/"
+    }
+  },
+  "safety_notes": [
+    {
+      "text": "Banana is high in sugar, so keep it an occasional treat.",
+      "src": [
+        "akc_banana"
+      ]
+    },
+    {
+      "text": "Peel kiwi and cut it small; too much fibre can cause loose stools.",
+      "src": [
+        "akc_kiwi"
+      ]
+    }
+  ],
+  "image_prompt": "A lick mat with a creamy pale-yellow banana spread flecked with green kiwi and tiny black seeds, frosted."
+}

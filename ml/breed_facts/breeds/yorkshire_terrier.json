@@ -1,0 +1,199 @@
+{
+  "id": "yorkshire_terrier",
+  "status": "verified",
+  "reviewed_by": "JihongPark-dev (provisional: owner sign-off, not checked line by line)",
+  "reviewed_on": "2026-12-20",
+  "sources": {
+    "fci": {
+      "title": "FCI breed standard No. 86: Yorkshire Terrier",
+      "url": "https://www.fci.be/Nomenclature/Standards/086g03-en.pdf"
+    },
+    "rkc": {
+      "title": "The Royal Kennel Club: Yorkshire Terrier breed information",
+      "url": "https://www.royalkennelclub.com/search/breeds-a-to-z/breeds/toy/yorkshire-terrier/"
+    },
+    "ckc": {
+      "title": "Canadian Kennel Club: Yorkshire Terrier breed information",
+      "url": "https://www.ckc.ca/en/breed/yorkshire-terrier/"
+    },
+    "akc": {
+      "title": "American Kennel Club: Yorkshire Terrier breed information",
+      "url": "https://www.akc.org/dog-breeds/yorkshire-terrier/"
+    }
+  },
+  "facts": {
+    "origin": {
+      "value": "Great Britain",
+      "src": [
+        "fci"
+      ],
+      "auto": true
+    },
+    "bred_for": {
+      "value": "Companion Dog",
+      "src": [
+        "fci"
+      ],
+      "auto": true
+    },
+    "energy": {
+      "value": "low",
+      "src": [
+        "rkc"
+      ],
+      "auto": true
+    },
+    "grooming": {
+      "value": "high",
+      "src": [
+        "rkc"
+      ],
+      "auto": true
+    },
+    "shedding": {
+      "value": "low",
+      "src": [
+        "rkc"
+      ],
+      "auto": true
+    },
+    "temperament": {
+      "value": "Alert, intelligent and spirited, with an even disposition",
+      "src": [
+        "fci"
+      ]
+    },
+    "coat": {
+      "value": "Long, straight, glossy silky coat: dark steel blue body with rich tan head and chest",
+      "src": [
+        "fci"
+      ]
+    },
+    "lifespan_years": {
+      "value": [11, 15],
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "barking": {
+      "value": "high",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "trainability": {
+      "value": "high",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    }
+  },
+  "health": [],
+  "fun_facts": [
+    {
+      "text": "Yorkie puppies are born black and tan; the coat changes to steel blue and tan as they mature.",
+      "src": [
+        "rkc"
+      ]
+    },
+    {
+      "text": "The breed traces back to terriers brought to Yorkshire's mines and mills by Scottish workers; a dog named Huddersfield Ben (born 1865) is seen as its foundation.",
+      "src": [
+        "rkc"
+      ]
+    },
+    {
+      "text": "In the show ring it is the only breed that sits on a decorative box, a nod to early shows where Yorkies sat on silk cushions.",
+      "src": [
+        "rkc"
+      ]
+    },
+    {
+      "text": "Yorkies were first bred to keep rats down in coal pits and cotton mills.",
+      "src": [
+        "ckc"
+      ]
+    },
+    {
+      "text": "Tiny as it is, a Yorkie doesn't seem to know or care how small it is.",
+      "src": [
+        "ckc"
+      ]
+    },
+    {
+      "text": "Left untrimmed, its fine silky coat can grow all the way to the floor.",
+      "src": [
+        "ckc"
+      ]
+    },
+    {
+      "text": "Yorkies are curious escape artists, so garden fences need to be free of gaps.",
+      "src": [
+        "ckc"
+      ]
+    },
+    {
+      "text": "Its exercise needs are small, which suits people who spend a lot of time at home.",
+      "src": [
+        "ckc"
+      ]
+    }
+  ],
+  "_review_links": [
+    "https://en.wikipedia.org/wiki/Yorkshire_Terrier"
+  ],
+  "_review_notes": "Drafted from the FCI standard and Royal Kennel Club page. Weight omitted: FCI gives only an upper bound ('up to 3.2 kg'), not a range; Wikidata weight removed. No height in FCI. Lifespan omitted: RKC only states 'over 12 years' (not a range); add from a vet source (e.g. VetCompass) if available.",
+  "_extracted": {
+    "fci": {
+      "brief historical summary": "The Yorkshire Terrier comes from the same locale as the Airedale Terrier and was first seen around the 1850s. The old Black and Tan Terrier is behind the Yorkshire Terrier, together with other breeds such as the Maltese and the Skye Terrier. The current name was accepted in 1870. The breed’s terrier-like qualities include the hunting instinct, be it for a toy in the house or a rodent in the garden.",
+      "temperament": "Alert, intelligent toy terrier. Spirited with even disposition.",
+      "general appearance": "Long-coated, coat hanging quite straight and evenly down each side, a parting extending from nose to end of tail. Very compact and neat, carriage very upright conveying an important air.",
+      "size and weight": "Weight: Up to 3,2 kg."
+    },
+    "rkc": {
+      "Size": "Small",
+      "Exercise": "Up to 30 minutes per day",
+      "Grooming": "Every day",
+      "Coat length": "Long",
+      "Sheds": "No",
+      "Lifespan": "Over 12 years",
+      "Town or country": "Either"
+    },
+    "rkc_text": [
+      "The breed owes its origins to the old working Black and Tan Terrier with infusions of Maltese and Skye Terrier blood. It is thought that Scottish labourers travelling to work in the mines and cotton mills of Yorkshire brought their terriers with them and these provided the basis of the breed. This ancestry is seen in the colour of the coat – the breed is born black and tan and changes to a steel blue and tan of silky texture with maturity. A dog named Huddersfield Ben born in 1865 is created as the foundation of the breed. The Yorkshire Terrier soon became popular with ladies as a house pet but he still retains some of the features of his terrier background and can account for any domestic rodent. In the early exhibition of the breed, the Yorkshire Terrier was shown on a silk cloth or cushion and now he remains the only breed which is exhibited on a decorative box in the show ring.",
+      "The Toy breeds are small companion or lap dogs. Many of the Toy breeds were bred for this capacity although some have been placed into this category simply due to their size. They should have friendly personalities and love attention. They do not need a large amount of exercise and some can be finicky eaters.",
+      "Category 0: Breeds with no NBS colour registration options. Read more about Colour Watch.",
+      "Non-breed-standard colour means that the colour is not accepted within the breed standard and whilst some dogs within the breed may be this colour it is advised to only select a dog that fits within the breed standards for all points.",
+      "Colour is only one consideration when picking a breed or individual dog, health and temperament should always be a priority over colour.",
+      "At this time this breed does not have any recommended pre-breeding health screening in place, however breeders and puppy buyers should check frequently as this may change once new evidence and research becomes available.",
+      "You can also view the inbreeding coefficient calculation for a puppy's parents, or for a dog you're thinking of breeding from.",
+      "You can read more about the breeding for health framework here, and watch this space as we update and progress this framework to apply to your breed",
+      "Currently no points of concern specific to this breed have been identified for special attention by judges, other than those covered routinely by The Kennel Club's breed standard.",
+      "There are not currently any additional breed specific restrictions in place for this breed.",
+      "Looking for a Yorkshire Terrier? Explore our list of puppies and rescue dogs for sale near you.",
+      "Use our Find a Club service to locate a breed club who can offer support and advice for the breed you're interested in.",
+      "The Royal Kennel Club's Find a Puppy service connects you with breeders who have puppies available. Search our register, and let's help you find your new best friend.",
+      "At Royal Kennel Club Pet Insurance, we want you to focus on getting the best possible treatment for your dog without worrying about the cost."
+    ],
+    "ckc_text": {
+      "Summary": "A \"true\" terrier with all the characteristics of its larger cousins - fiercely loyal and extremely dedicated to family.  Grows a lustrous, silky non-shedding coat much like human hair.  Suited to an owner who is firm and consistent.",
+      "Origin": "Developed in Northern England in the mid-19th century, the Yorkshire Terrier was mainly bred for the controlling the rat population in the coal pits and cotton mills. These feisty little dogs made an easy transition to a loyal and loving household companions of today.",
+      "Temperament": "Even though the Yorkshire Terrier is often a very pampered pet, it is still loaded with spirit and displays its terrier heritage, making an alert watchdog.",
+      "Activity Level": "Intelligent, inquisitive, playful and bouncy, the Yorkie is an active dog that really doesn’t know or care how small he might be. Exercise needs are minimal making this breed a good choice for stay-at-home persons or couch potatoes. A yard should be well secured with no gaps in fencing. This is not a breed for small children.",
+      "Coat": "Coat is long, silky, glossy and fine, which hangs straight from the head, muzzle and body that can grow to floor level.",
+      "Colour": "Black saddle & gold, Black saddle and tan, Blue & gold, Blue & tan, Steel blue & tan",
+      "Grooming": "Daily brushing is essential if the coat is long. A trimmed coat can be easily cared for with a once a week brushing. Bath every 7 – 14 days. Regular hair trims every 6-8 weeks.",
+      "Training, Socialization & Breed Specific Traits": "May be injured if allowed to jump from high places, including furniture. Inquisitive enough to escape enclosures. Intelligent minds that need behavioral boundaries.",
+      "Health": "This hearty breed has no required health testing."
+    },
+    "akc_text": {
+      "Summary": "Beneath the dainty, glossy, floor-length coat of a Yorkshire Terrier beats the heart of a feisty, old-time terrier. Yorkies earned their living as ratters in mines and mills long before they became the beribboned lapdogs of Victorian ladies.",
+      "General Appearance": "That of a long-haired toy terrier whose blue and tan coat is parted on the face and from the base of the skull to the end of the tail and hangs evenly and quite straight down each side of body. The body is neat, compact and well proportioned. The dog's high head carriage and confident manner should give the appearance of vigor and self-importance.",
+      "Coat": "Quality, texture and quantity of coat are of prime importance. Hair is glossy, fine and silky in texture. Coat on the body is moderately long and perfectly straight (not wavy). It may be trimmed to floor length to give ease of movement and a neater appearance, if desired. The fall on the head is long, tied with one bow in center of head or parted in the middle and tied with two bows. Hair on muzzle is very long. Hair should be trimmed short on tips of ears and may be trimmed on feet to give them a neat appearance."
+    }
+  },
+  "_provisional": true
+}

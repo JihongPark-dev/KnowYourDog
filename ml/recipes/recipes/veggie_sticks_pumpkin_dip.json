@@ -1,0 +1,80 @@
+{
+  "id": "veggie_sticks_pumpkin_dip",
+  "status": "draft",
+  "title": "Veggie sticks with pumpkin dip",
+  "summary": "Short zucchini and bell pepper sticks with a small dish of plain pumpkin for dipping.",
+  "kind": "treat",
+  "ingredients": [
+    {
+      "ingredient": "zucchini",
+      "grams": 80,
+      "note": "washed"
+    },
+    {
+      "ingredient": "bell_pepper",
+      "grams": 60,
+      "note": "seeds and stem removed"
+    },
+    {
+      "ingredient": "pumpkin_puree",
+      "grams": 60,
+      "note": "plain, not pie filling"
+    }
+  ],
+  "steps": [
+    "Cut the zucchini and pepper into short sticks sized for your dog.",
+    "Put the pumpkin in a small dish.",
+    "Dip the end of each stick in pumpkin and hand it over, one at a time."
+  ],
+  "active_minutes": 10,
+  "passive_minutes": 0,
+  "yield": {
+    "count": 10,
+    "unit": "piece"
+  },
+  "life_stages": [
+    "adult",
+    "senior"
+  ],
+  "tags": [
+    "no_cook",
+    "low_calorie",
+    "crunchy"
+  ],
+  "storage": "Best served fresh; cover and refrigerate leftovers for up to 2 days.",
+  "sources": {
+    "akc_zucchini": {
+      "title": "AKC: Can Dogs Eat Zucchini?",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-zucchini/"
+    },
+    "akc_bell_pepper": {
+      "title": "AKC: Can Dogs Eat Bell Peppers? Benefits, Risks, and Serving Tips",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-bell-peppers/"
+    },
+    "akc_pumpkin": {
+      "title": "AKC: Can Pumpkin Help Dogs With Diarrhea? Benefits, Dosage, & Tips",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-pumpkin-help-with-dog-diarrhea/"
+    }
+  },
+  "safety_notes": [
+    {
+      "text": "Zucchini can be served raw, plain and chopped small.",
+      "src": [
+        "akc_zucchini"
+      ]
+    },
+    {
+      "text": "Remove the bell pepper seeds and stem; too much can upset the stomach. Never use spicy peppers.",
+      "src": [
+        "akc_bell_pepper"
+      ]
+    },
+    {
+      "text": "Use plain pumpkin only, never pumpkin pie filling.",
+      "src": [
+        "akc_pumpkin"
+      ]
+    }
+  ],
+  "image_prompt": "Short green zucchini and red pepper sticks beside a small bowl of smooth orange pumpkin."
+}

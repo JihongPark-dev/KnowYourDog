@@ -1,0 +1,653 @@
+{
+ "_doc": "Food-safety source check (D-015), 2026-12-21. Each page was opened and checked against the item's status and note. 'supports' paraphrases the page; 'issue' records disagreements and how they were resolved in lib/data/foods.ts (yogurt moved safe→caution; avocado, cashews, sweet potato, strawberries, grapes, coffee notes reworded to match sources).",
+ "items": [
+  {
+   "name": "Chocolate",
+   "sources": [
+    {
+     "site": "Pet Poison Helpline",
+     "title": "Chocolate Are Toxic To Pets",
+     "url": "https://www.petpoisonhelpline.com/poison/chocolate/",
+     "supports": "Chocolate contains methylxanthines, specifically theobromine and caffeine, causing GI, heart and nervous-system signs (tremors, seizures)."
+    },
+    {
+     "site": "Merck Veterinary Manual",
+     "title": "Food Hazards - Special Pet Topics",
+     "url": "https://www.merckvetmanual.com/special-pet-topics/poisoning/food-hazards",
+     "supports": "Ranks toxin content highest in dry cocoa powder and unsweetened (baker's) chocolate, then semisweet; milk chocolate lowest; white chocolate insignificant."
+    }
+   ],
+   "issue": null
+  },
+  {
+   "name": "Grapes & raisins",
+   "sources": [
+    {
+     "site": "AKC",
+     "title": "Can Dogs Eat Grapes? Why Grapes and Raisins Are Dangerous for Dogs",
+     "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-grapes/",
+     "supports": "Even a single grape can cause serious illness including kidney failure; kidney failure linked to as little as one grape or raisin per 10 lb body weight."
+    },
+    {
+     "site": "Merck Veterinary Manual",
+     "title": "Food Hazards - Special Pet Topics",
+     "url": "https://www.merckvetmanual.com/special-pet-topics/poisoning/food-hazards",
+     "supports": "Ingestion of grapes or raisins has led to kidney failure in some dogs; more than one per 10 lb body weight may pose a risk."
+    }
+   ],
+   "issue": null
+  },
+  {
+   "name": "Xylitol (sugar-free gum, some peanut butters)",
+   "sources": [
+    {
+     "site": "Pet Poison Helpline",
+     "title": "Xylitol Is Toxic To Dogs",
+     "url": "https://www.petpoisonhelpline.com/poison/xylitol/",
+     "supports": "Can cause life-threatening low blood sugar within 10-15 minutes and acute liver failure; chewing gum is a common source."
+    },
+    {
+     "site": "Merck Veterinary Manual",
+     "title": "Food Hazards - Special Pet Topics",
+     "url": "https://www.merckvetmanual.com/special-pet-topics/poisoning/food-hazards",
+     "supports": "Found in sugar-free gums, candies and nut butters; causes rapid, severe hypoglycemia and liver injury or failure at high doses."
+    }
+   ],
+   "issue": null
+  },
+  {
+   "name": "Onions",
+   "sources": [
+    {
+     "site": "AKC",
+     "title": "Can Dogs Eat Onions? Is Onion Safe for Dogs?",
+     "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-onions/",
+     "supports": "N-propyl disulfide breaks down red blood cells causing anemia; 'Dogs should never eat raw, cooked, or powdered onions.'"
+    },
+    {
+     "site": "ASPCA",
+     "title": "People Foods to Avoid Feeding Your Pets",
+     "url": "https://www.aspca.org/pet-care/aspca-poison-control/people-foods-avoid-feeding-your-pets",
+     "supports": "Onions, garlic and chives can cause GI irritation and red blood cell damage leading to anemia."
+    }
+   ],
+   "issue": null
+  },
+  {
+   "name": "Garlic",
+   "sources": [
+    {
+     "site": "AKC",
+     "title": "Can Dogs Eat Garlic? Why Garlic Isn't Safe for Dogs",
+     "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-garlic/",
+     "supports": "'Garlic is five times more toxic than onions'; causes oxidative damage to red blood cells; stays harmful when cooked; powders most potent."
+    },
+    {
+     "site": "Pet Poison Helpline",
+     "title": "Garlic Is Toxic To Dogs",
+     "url": "https://www.petpoisonhelpline.com/poison/garlic/",
+     "supports": "Garlic, chives, onion and leeks are all Allium family and poisonous to dogs; damage red blood cells leading to anemia."
+    }
+   ],
+   "issue": null
+  },
+  {
+   "name": "Leeks & chives",
+   "sources": [
+    {
+     "site": "Pet Poison Helpline",
+     "title": "Leeks Are Toxic To Dogs",
+     "url": "https://www.petpoisonhelpline.com/poison/leeks/",
+     "supports": "Leeks, along with onion, garlic and chives, belong to the Allium family; all are poisonous to dogs and damage red blood cells."
+    },
+    {
+     "site": "ASPCA",
+     "title": "People Foods to Avoid Feeding Your Pets",
+     "url": "https://www.aspca.org/pet-care/aspca-poison-control/people-foods-avoid-feeding-your-pets",
+     "supports": "Onions, garlic and chives (Allium) can cause red blood cell damage and anemia."
+    }
+   ],
+   "issue": null
+  },
+  {
+   "name": "Macadamia nuts",
+   "sources": [
+    {
+     "site": "ASPCA",
+     "title": "People Foods to Avoid Feeding Your Pets",
+     "url": "https://www.aspca.org/pet-care/aspca-poison-control/people-foods-avoid-feeding-your-pets",
+     "supports": "Macadamia nuts can cause weakness, incoordination, depression, vomiting, tremors and hyperthermia in dogs."
+    },
+    {
+     "site": "Pet Poison Helpline",
+     "title": "Macadamia Nuts Is Toxic To Dogs",
+     "url": "https://www.petpoisonhelpline.com/poison/macadamia-nuts/",
+     "supports": "Signs include severe lethargy, increased body temperature, vomiting, tremors, joint stiffness and hind-limb weakness."
+    }
+   ],
+   "issue": null
+  },
+  {
+   "name": "Alcohol",
+   "sources": [
+    {
+     "site": "AKC",
+     "title": "Can Dogs Drink Alcohol? Can Dogs Have Beer or Dog Beer?",
+     "url": "https://www.akc.org/expert-advice/vets-corner/is-alcohol-dangerous-for-dogs/",
+     "supports": "Alcohol is toxic for dogs; 'Even a little beer can cause alcohol poisoning, especially if the dog is small.'"
+    },
+    {
+     "site": "ASPCA",
+     "title": "People Foods to Avoid Feeding Your Pets",
+     "url": "https://www.aspca.org/pet-care/aspca-poison-control/people-foods-avoid-feeding-your-pets",
+     "supports": "Alcoholic beverages and foods containing alcohol can cause vomiting, diarrhea, incoordination and worse."
+    }
+   ],
+   "issue": null
+  },
+  {
+   "name": "Coffee, tea & energy drinks",
+   "sources": [
+    {
+     "site": "AKC",
+     "title": "Can Dogs Drink Coffee?",
+     "url": "https://www.akc.org/expert-advice/advice/can-dogs-drink-coffee/",
+     "supports": "Caffeine signs include restlessness, agitation, elevated heart rate; severe cases collapse, tremors and seizures. Grounds, beans and tea bags can cause serious toxicity."
+    },
+    {
+     "site": "FDA",
+     "title": "Potentially Dangerous Items for Your Pet",
+     "url": "https://www.fda.gov/animal-veterinary/animal-health-literacy/potentially-dangerous-items-your-pet",
+     "supports": "Lists caffeine, found in coffee, tea, soda and energy drinks, as dangerous for pets."
+    }
+   ],
+   "issue": null
+  },
+  {
+   "name": "Raw yeast dough",
+   "sources": [
+    {
+     "site": "Merck Veterinary Manual",
+     "title": "Bread Dough Toxicosis in Animals",
+     "url": "https://www.merckvetmanual.com/toxicology/food-hazards/bread-dough-toxicosis-in-animals",
+     "supports": "Yeast replication causes dough expansion in the stomach and ethanol production; ethanol is absorbed causing inebriation and metabolic acidosis."
+    },
+    {
+     "site": "ASPCA",
+     "title": "People Foods to Avoid Feeding Your Pets",
+     "url": "https://www.aspca.org/pet-care/aspca-poison-control/people-foods-avoid-feeding-your-pets",
+     "supports": "Yeast dough can rise and cause gas/bloating in the digestive system and produce alcohol."
+    }
+   ],
+   "issue": null
+  },
+  {
+   "name": "Avocado (pit, skin, leaves)",
+   "sources": [
+    {
+     "site": "AKC",
+     "title": "Can Dogs Eat Avocado? Are Avocados Bad for Dogs?",
+     "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-avocado/",
+     "supports": "Pit, leaves and skin contain persin; the pit can be a choking hazard and cause intestinal blockage; remove skin, pit and leaves."
+    },
+    {
+     "site": "ASPCA",
+     "title": "The Scoop on Avocado and Your Pets",
+     "url": "https://www.aspca.org/news/scoop-avocado-and-your-pets",
+     "supports": "Leaves, fruit, seeds and bark contain persin, which can cause vomiting and diarrhea in dogs."
+    }
+   ],
+   "issue": "Severity is overstated for dogs. ASPCA's foods page: avocado 'is primarily a problem for birds, rabbits, donkeys, horses and ruminants'; FDA 'Potentially Dangerous Items': avocado is 'only mildly toxic to dogs and cats'; Merck does not list dogs among susceptible species. The main dog risk is the pit (blockage). Suggested note: 'The pit is a choking and blockage risk. Skin and leaves contain persin, which can upset a dog's stomach.' Consider keeping status toxic only because of the pit, or label it caution."
+  },
+  {
+   "name": "Cooked bones",
+   "sources": [
+    {
+     "site": "AKC",
+     "title": "Can Dogs Eat Chicken Bones?",
+     "url": "https://www.akc.org/expert-advice/health/what-to-do-dog-eats-chicken-bone/",
+     "supports": "Cooked bones tend to splinter more easily; can cause injury, blockage or perforation of the esophagus."
+    },
+    {
+     "site": "FDA",
+     "title": "Take the \"Oh No!\" Out of Your and Your Pets' Holiday \"Ho-Ho-Ho!\"",
+     "url": "https://www.fda.gov/animal-veterinary/animal-health-literacy/take-oh-no-out-your-and-your-pets-holiday-ho-ho-ho",
+     "supports": "Bones break into sharp pieces that injure mouth, esophagus and stomach, can puncture the intestines, and can create blockages that must be removed."
+    }
+   ],
+   "issue": null
+  },
+  {
+   "name": "Fruit pits & seeds (cherry, peach, plum, apple)",
+   "sources": [
+    {
+     "site": "AKC",
+     "title": "Can Dogs Eat Cherries?",
+     "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-have-cherries/",
+     "supports": "Cyanide is present in pits, stems and leaves; even one pit can pose a choking or intestinal blockage risk."
+    },
+    {
+     "site": "AKC",
+     "title": "Can Dogs Eat Peaches? Fruits Dogs Can Safely Eat",
+     "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-peaches/",
+     "supports": "Peach pits contain amygdalin/a form of cyanide; the pit is a choking hazard and can cause intestinal blockage."
+    }
+   ],
+   "issue": null
+  },
+  {
+   "name": "Nutmeg",
+   "sources": [
+    {
+     "site": "Pet Poison Helpline",
+     "title": "Nutmeg And Cinnamon Toxicity",
+     "url": "https://www.petpoisonhelpline.com/pet-safety-tips/nutmeg-cinnamon-toxicity/",
+     "supports": "If a very large amount is ingested, myristicin toxicity can cause hallucinations, increased heart rate and possibly seizures."
+    },
+    {
+     "site": "AKC",
+     "title": "Can Dogs Eat Nutmeg?",
+     "url": "https://www.akc.org/expert-advice/nutrition/can-my-dog-eat-nutmeg/",
+     "supports": "Nutmeg contains myristicin; warning signs include tremors, disorientation, vomiting, and seizures are possible."
+    }
+   ],
+   "issue": null
+  },
+  {
+   "name": "Cheese",
+   "sources": [
+    {
+     "site": "AKC",
+     "title": "Can Dogs Eat Cheese?",
+     "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-cheese/",
+     "supports": "Feed only occasionally (a small cube or a few shreds); dogs with lactose intolerance may react; cheese is high in fat and can cause weight gain/pancreatitis."
+    }
+   ],
+   "issue": null
+  },
+  {
+   "name": "Milk",
+   "sources": [
+    {
+     "site": "AKC",
+     "title": "Can Dogs Drink Milk? Is Milk Bad for Dogs?",
+     "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-drink-milk/",
+     "supports": "Many dogs are lactose intolerant; diarrhea is a common symptom."
+    },
+    {
+     "site": "ASPCA",
+     "title": "People Foods to Avoid Feeding Your Pets",
+     "url": "https://www.aspca.org/pet-care/aspca-poison-control/people-foods-avoid-feeding-your-pets",
+     "supports": "Pets lack significant lactase, so milk and dairy can cause diarrhea or other digestive upset."
+    }
+   ],
+   "issue": null
+  },
+  {
+   "name": "Peanut butter",
+   "sources": [
+    {
+     "site": "AKC",
+     "title": "Can Dogs Eat Peanut Butter?",
+     "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-peanut-butter/",
+     "supports": "Fine in moderation if it contains no xylitol; unsalted is healthiest; rich in fat, too much leads to obesity; treats under 10% of daily calories."
+    }
+   ],
+   "issue": null
+  },
+  {
+   "name": "Ham & bacon",
+   "sources": [
+    {
+     "site": "AKC",
+     "title": "Can Dogs Eat Ham?",
+     "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-ham/",
+     "supports": "Excess salt can be toxic; ham has higher fat than many meats; too much fat can lead to pancreatitis."
+    },
+    {
+     "site": "Pet Poison Helpline",
+     "title": "Table Food Dogs Should Not Eat",
+     "url": "https://www.petpoisonhelpline.com/pet-safety-tips/is-table-food-poisonous-for-dogs/",
+     "supports": "Fatty table foods such as bacon can cause gastroenteritis up to severe, fatal pancreatitis."
+    }
+   ],
+   "issue": null
+  },
+  {
+   "name": "Corn",
+   "sources": [
+    {
+     "site": "AKC",
+     "title": "Can Dogs Eat Corn?",
+     "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-corn/",
+     "supports": "Plain kernels cut off the cob are safe in small amounts; cobs are a serious risk because dogs swallow pieces or the whole cob."
+    },
+    {
+     "site": "FDA",
+     "title": "Potentially Dangerous Items for Your Pet",
+     "url": "https://www.fda.gov/animal-veterinary/animal-health-literacy/potentially-dangerous-items-your-pet",
+     "supports": "Corn cobs can get stuck in a pet's esophagus, stomach or intestines."
+    }
+   ],
+   "issue": null
+  },
+  {
+   "name": "Tomatoes",
+   "sources": [
+    {
+     "site": "AKC",
+     "title": "Can Dogs Eat Tomatoes?",
+     "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-tomatoes/",
+     "supports": "Ripe tomatoes are non-toxic in moderation; solanine/tomatine are mostly in green parts; never eat leaves and stems, avoid green tomatoes."
+    }
+   ],
+   "issue": null
+  },
+  {
+   "name": "Cashews",
+   "sources": [
+    {
+     "site": "AKC",
+     "title": "Can Dogs Eat Cashews? Are Cashews Bad for Dogs?",
+     "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-cashews/",
+     "supports": "OK occasionally if not salted or seasoned; high-fat snack and high-fat diets can lead to pancreatitis; problems mainly in large numbers."
+    }
+   ],
+   "issue": "Minor: 'roasted' is not stated in the source (AKC says unsalted and unseasoned, not mixed with other nuts). Suggested note: 'Only one or two, plain and unsalted. They are high in fat.'"
+  },
+  {
+   "name": "Almonds",
+   "sources": [
+    {
+     "site": "AKC",
+     "title": "Can Dogs Eat Almonds? Are Almonds Bad for Dogs?",
+     "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-almonds/",
+     "supports": "Dogs can't easily digest almonds; can block esophagus, intestines or windpipe; high fat may cause pancreatitis; recommendation is no."
+    },
+    {
+     "site": "ASPCA",
+     "title": "People Foods to Avoid Feeding Your Pets",
+     "url": "https://www.aspca.org/pet-care/aspca-poison-control/people-foods-avoid-feeding-your-pets",
+     "supports": "Nuts including almonds are high in oils and fats and can cause vomiting, diarrhea and possibly pancreatitis."
+    }
+   ],
+   "issue": null
+  },
+  {
+   "name": "Raw eggs",
+   "sources": [
+    {
+     "site": "AKC",
+     "title": "Can Dogs Eat Eggs? Benefits, Risks, and Safety Tips",
+     "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-eggs/",
+     "supports": "Raw eggs carry salmonella risk; eggs are safe when cooked and served plain."
+    },
+    {
+     "site": "ASPCA",
+     "title": "People Foods to Avoid Feeding Your Pets",
+     "url": "https://www.aspca.org/pet-care/aspca-poison-control/people-foods-avoid-feeding-your-pets",
+     "supports": "Raw eggs can contain Salmonella and E. coli; raw egg contains an enzyme that can interfere with vitamin absorption."
+    }
+   ],
+   "issue": null
+  },
+  {
+   "name": "Raw meat & fish",
+   "sources": [
+    {
+     "site": "FDA",
+     "title": "Get the Facts! Raw Pet Food Diets can be Dangerous to You and Your Pet",
+     "url": "https://www.fda.gov/animal-veterinary/animal-health-literacy/get-facts-raw-pet-food-diets-can-be-dangerous-you-and-your-pet",
+     "supports": "Raw pet food was more likely to contain Salmonella and Listeria than other pet food types; risk to pets and owners."
+    },
+    {
+     "site": "AKC",
+     "title": "People Foods Dogs Can and Can't Eat",
+     "url": "https://www.akc.org/expert-advice/nutrition/human-foods-dogs-can-and-cant-eat/",
+     "supports": "Raw or undercooked salmon can carry parasites and bacteria that can make dogs extremely sick."
+    }
+   ],
+   "issue": null
+  },
+  {
+   "name": "Salt & salty snacks",
+   "sources": [
+    {
+     "site": "ASPCA",
+     "title": "People Foods to Avoid Feeding Your Pets",
+     "url": "https://www.aspca.org/pet-care/aspca-poison-control/people-foods-avoid-feeding-your-pets",
+     "supports": "Excessive salt can produce increased thirst and urination and, in severe cases, tremors, seizures or death."
+    },
+    {
+     "site": "Pet Poison Helpline",
+     "title": "Salt Poisoning Symptoms",
+     "url": "https://www.petpoisonhelpline.com/pet-tips/salt-poisoning-symptoms/",
+     "supports": "Excessive thirst or urination is a sign of too much salt; salty treats like pretzels can lead to poisoning."
+    }
+   ],
+   "issue": null
+  },
+  {
+   "name": "Carrots",
+   "sources": [
+    {
+     "site": "AKC",
+     "title": "Can Dogs Eat Carrots? Are Carrots Good for Dogs? Can Dogs Have Carrots?",
+     "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-carrots/",
+     "supports": "Yes, dogs can eat carrots; a healthy, low-calorie snack; chewing carrots can help improve dental health. Cut into bite-size chunks to prevent choking."
+    }
+   ],
+   "issue": null
+  },
+  {
+   "name": "Blueberries",
+   "sources": [
+    {
+     "site": "AKC",
+     "title": "Can Dogs Eat Blueberries? Benefits, Risks, and Feeding Tips",
+     "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-blueberries/",
+     "supports": "Dogs can eat blueberries in moderation; best known for high antioxidant content. Size can be a choking risk for very small dogs (cut in half)."
+    }
+   ],
+   "issue": null
+  },
+  {
+   "name": "Apples (no core or seeds)",
+   "sources": [
+    {
+     "site": "AKC",
+     "title": "Can Dogs Eat Apples? How to Safely Feed Apples to Dogs",
+     "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-apples/",
+     "supports": "Apples are a safe, nutritious treat in moderation; seeds contain a small amount of cyanide and the core and stem can be a choking hazard, so remove them."
+    }
+   ],
+   "issue": null
+  },
+  {
+   "name": "Bananas",
+   "sources": [
+    {
+     "site": "AKC",
+     "title": "Can Dogs Eat Bananas? Benefits, Risks, and Safe Serving Tips",
+     "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-bananas/",
+     "supports": "Dogs can safely eat bananas in moderation; natural sugars mean they are best as an occasional treat. Remove the peel (hard to digest)."
+    }
+   ],
+   "issue": null
+  },
+  {
+   "name": "Watermelon (seedless, no rind)",
+   "sources": [
+    {
+     "site": "AKC",
+     "title": "Can Dogs Eat Watermelon? Benefits, Risks, and Safe Serving Tips",
+     "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-watermelon/",
+     "supports": "Safe when prepared correctly; high water content gives extra hydration. Seeds are a choking/blockage risk and the rind is not recommended."
+    }
+   ],
+   "issue": null
+  },
+  {
+   "name": "Strawberries",
+   "sources": [
+    {
+     "site": "AKC",
+     "title": "Can Dogs Eat Strawberries?",
+     "url": "https://www.akc.org/expert-advice/nutrition/natural-foods/feed-dog-strawberries/",
+     "supports": "Yes, in moderation (no more than 10% of daily calories). Wash and cut into small pieces to reduce choking risk; for small dogs, mash or puree."
+    }
+   ],
+   "issue": "Minor: AKC advises cutting strawberries into small pieces for all dogs, not only small dogs. Suggested: \"Fine in moderation; wash and cut them into small pieces.\""
+  },
+  {
+   "name": "Pumpkin (plain, cooked)",
+   "sources": [
+    {
+     "site": "AKC",
+     "title": "Can Pumpkin Help Dogs With Diarrhea? Benefits, Dosage, & Tips",
+     "url": "https://www.akc.org/expert-advice/nutrition/can-pumpkin-help-with-dog-diarrhea/",
+     "supports": "Plain canned pumpkin is the healthiest choice; its fiber can ease digestion. Never use pumpkin pie mix (may contain xylitol)."
+    },
+    {
+     "site": "AKC",
+     "title": "Best Foods to Soothe Your Dog's Upset Stomach",
+     "url": "https://www.akc.org/expert-advice/nutrition/food-for-dogs-stomach-upset/",
+     "supports": "Plain, unsweetened, unspiced pumpkin is a popular digestive aid; avoid pumpkin pie filling."
+    }
+   ],
+   "issue": null
+  },
+  {
+   "name": "Sweet potato (cooked)",
+   "sources": [
+    {
+     "site": "AKC",
+     "title": "Can Dogs Eat Sweet Potatoes?",
+     "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-sweet-potatoes/",
+     "supports": "Yes, dogs can eat sweet potatoes; make sure it is cooked and the skin removed; never feed raw."
+    }
+   ],
+   "issue": "The page does not mention butter or spices, but it does say to remove the skin, and it carries an update: 'Recent research has suggested that sweet potatoes, while not poisonous, may not be appropriate for a dog's diet' (FDA DCM alert about potato-heavy pet foods). Suggested: \"Cooked, peeled and plain only, never raw. Keep it to a small treat, not a regular part of meals.\""
+  },
+  {
+   "name": "Green beans",
+   "sources": [
+    {
+     "site": "AKC",
+     "title": "Can Dogs Eat Green Beans?",
+     "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-have-green-beans/",
+     "supports": "Safe in moderation; keep them plain (canned ones are high in salt); give as low-calorie treats; bulk and fiber help dogs feel full without many calories."
+    }
+   ],
+   "issue": null
+  },
+  {
+   "name": "Cucumber",
+   "sources": [
+    {
+     "site": "AKC",
+     "title": "Can Dogs Eat Cucumbers?",
+     "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-cucumbers/",
+     "supports": "Perfectly safe; about 8 calories per half cup of slices; about 96% water, a hydrating treat."
+    }
+   ],
+   "issue": null
+  },
+  {
+   "name": "Plain cooked chicken",
+   "sources": [
+    {
+     "site": "AKC",
+     "title": "Can Dogs Eat Chicken?",
+     "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-chicken/",
+     "supports": "Safe to feed unseasoned roasted, poached, grilled or baked chicken; remove from the bone (cooked bones splinter); avoid raw chicken (salmonella)."
+    },
+    {
+     "site": "AKC",
+     "title": "Best Foods to Soothe Your Dog's Upset Stomach",
+     "url": "https://www.akc.org/expert-advice/nutrition/food-for-dogs-stomach-upset/",
+     "supports": "Boiled boneless, skinless chicken with plain white rice is a commonly recommended bland diet for mild stomach upset."
+    }
+   ],
+   "issue": null
+  },
+  {
+   "name": "Plain cooked turkey",
+   "sources": [
+    {
+     "site": "AKC",
+     "title": "Can Dogs Eat Turkey? Benefits, Risks, and Safety Tips",
+     "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-turkey/",
+     "supports": "Plain, fully cooked turkey is safe in small amounts; remove all skin; extra fat can contribute to pancreatitis; never give cooked turkey bones (they splinter)."
+    }
+   ],
+   "issue": null
+  },
+  {
+   "name": "Cooked salmon",
+   "sources": [
+    {
+     "site": "AKC",
+     "title": "Can Dogs Eat Salmon?",
+     "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-salmon/",
+     "supports": "Dogs can safely eat plain, fully cooked, boneless salmon; raw salmon is not safe (parasites causing potentially fatal salmon poisoning disease); small bones are a choking hazard."
+    }
+   ],
+   "issue": null
+  },
+  {
+   "name": "Cooked eggs",
+   "sources": [
+    {
+     "site": "AKC",
+     "title": "Can Dogs Eat Eggs? Benefits, Risks, and How to Feed Them",
+     "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-eggs/",
+     "supports": "Eggs are safe and nutritious when cooked and fed in moderation; rich in protein; prepare plain without oil, butter, salt or seasonings."
+    }
+   ],
+   "issue": null
+  },
+  {
+   "name": "White rice (cooked)",
+   "sources": [
+    {
+     "site": "AKC",
+     "title": "Can Dogs Eat Rice?",
+     "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-rice/",
+     "supports": "Yes; white rice is easy to digest and low in fiber and is used as the carb source in a bland diet after GI upset; boil in water with no seasonings."
+    },
+    {
+     "site": "AKC",
+     "title": "Best Foods to Soothe Your Dog's Upset Stomach",
+     "url": "https://www.akc.org/expert-advice/nutrition/food-for-dogs-stomach-upset/",
+     "supports": "White rice is often the better choice for digestive upset because it is gentler on the stomach."
+    }
+   ],
+   "issue": null
+  },
+  {
+   "name": "Plain oatmeal (cooked)",
+   "sources": [
+    {
+     "site": "AKC",
+     "title": "Can Dogs Eat Oatmeal? Is Oatmeal Good for Dogs?",
+     "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-oatmeal/",
+     "supports": "Yes, with conditions: cook it with water rather than milk, keep it plain, never feed flavored oatmeal (sugar, possibly xylitol), and do not serve it raw."
+    }
+   ],
+   "issue": null
+  },
+  {
+   "name": "Plain yogurt",
+   "sources": [
+    {
+     "site": "AKC",
+     "title": "Can Dogs Eat Yogurt?",
+     "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-yogurt/",
+     "supports": "Yogurt isn't toxic; choose plain yogurt free of added sweeteners and make sure it contains no xylitol."
+    }
+   ],
+   "issue": "AKC is more cautious than 'safe': it says yogurt 'isn't toxic to dogs' but 'is not always a good idea' because 'many dogs have trouble digesting foods that contain lactose' (gas, diarrhea, vomiting). Consider keeping it safe but adding the caveat, or moving it to caution. Suggested: \"Small amounts only, unsweetened and xylitol-free. Some dogs can't digest dairy well.\""
+  }
+ ]
+}

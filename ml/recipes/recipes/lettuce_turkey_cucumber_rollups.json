@@ -1,0 +1,79 @@
+{
+  "id": "lettuce_turkey_cucumber_rollups",
+  "status": "draft",
+  "title": "Turkey & cucumber lettuce roll-ups",
+  "summary": "Crisp lettuce rolled around plain turkey and thin cucumber sticks, sliced into little rounds.",
+  "kind": "treat",
+  "ingredients": [
+    {
+      "ingredient": "turkey_breast",
+      "grams": 100,
+      "note": "cooked, skin and fat removed"
+    },
+    {
+      "ingredient": "lettuce",
+      "grams": 30,
+      "note": "washed"
+    },
+    {
+      "ingredient": "cucumber",
+      "grams": 60,
+      "note": "cut into thin sticks"
+    }
+  ],
+  "steps": [
+    "Use leftover plain cooked turkey; pull it into thin shreds.",
+    "Wash and dry the lettuce leaves.",
+    "Place turkey and a cucumber stick on each leaf, roll it up firmly and slice into small rounds."
+  ],
+  "active_minutes": 12,
+  "passive_minutes": 0,
+  "yield": {
+    "count": 15,
+    "unit": "bite"
+  },
+  "life_stages": [
+    "adult",
+    "senior"
+  ],
+  "tags": [
+    "no_cook",
+    "high_protein"
+  ],
+  "storage": "Keep covered in the fridge and use within 3 days.",
+  "sources": {
+    "akc_turkey": {
+      "title": "AKC: Can Dogs Eat Turkey? Benefits, Risks, and Safety Tips",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-turkey/"
+    },
+    "akc_lettuce": {
+      "title": "AKC: Can Dogs Eat Lettuce?",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-lettuce/"
+    },
+    "akc_cucumber": {
+      "title": "AKC: Can Dogs Eat Cucumbers?",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-cucumbers/"
+    }
+  },
+  "safety_notes": [
+    {
+      "text": "Use plain cooked turkey with the skin, fat and bones removed.",
+      "src": [
+        "akc_turkey"
+      ]
+    },
+    {
+      "text": "Wash lettuce well and chop it; whole leaves are hard to digest, and too much may cause diarrhea.",
+      "src": [
+        "akc_lettuce"
+      ]
+    },
+    {
+      "text": "Cucumber is very low in calories and mostly water.",
+      "src": [
+        "akc_cucumber"
+      ]
+    }
+  ],
+  "image_prompt": "Neat little lettuce roll-up rounds showing pale turkey and a green cucumber center, arranged in a row on a board."
+}

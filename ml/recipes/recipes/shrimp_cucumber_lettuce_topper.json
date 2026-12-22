@@ -1,0 +1,81 @@
+{
+  "id": "shrimp_cucumber_lettuce_topper",
+  "status": "draft",
+  "title": "Shrimp, cucumber & lettuce topper",
+  "summary": "One chopped steamed shrimp per serving over crisp cucumber and lettuce, an occasional seafood treat.",
+  "kind": "topper",
+  "ingredients": [
+    {
+      "ingredient": "shrimp",
+      "grams": 30,
+      "note": "2 medium shrimp, peeled, deveined, tails off"
+    },
+    {
+      "ingredient": "cucumber",
+      "grams": 60,
+      "note": "washed, diced small"
+    },
+    {
+      "ingredient": "lettuce",
+      "grams": 30,
+      "note": "washed, finely chopped"
+    }
+  ],
+  "steps": [
+    "Steam the shrimp for 3–4 minutes until pink and opaque all the way through; cool.",
+    "Make sure every bit of shell and tail is removed, then chop the shrimp small.",
+    "Toss with the diced cucumber and chopped lettuce.",
+    "Divide into two servings, so each one has about one shrimp."
+  ],
+  "active_minutes": 10,
+  "passive_minutes": 5,
+  "yield": {
+    "count": 2,
+    "unit": "portion"
+  },
+  "life_stages": [
+    "adult",
+    "senior"
+  ],
+  "tags": [
+    "stovetop",
+    "low_calorie",
+    "summer"
+  ],
+  "storage": "Refrigerate in a sealed container and use within 2 days.",
+  "sources": {
+    "akc_cucumber": {
+      "title": "AKC: Can Dogs Eat Cucumbers?",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-cucumbers/"
+    },
+    "akc_lettuce": {
+      "title": "AKC: Can Dogs Eat Lettuce?",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-lettuce/"
+    },
+    "akc_shrimp": {
+      "title": "AKC: Can Dogs Eat Shrimp?",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-shrimp/"
+    }
+  },
+  "safety_notes": [
+    {
+      "text": "Shrimp must be cooked and fully shelled; one or two per serving is plenty.",
+      "src": [
+        "akc_shrimp"
+      ]
+    },
+    {
+      "text": "Cucumber is very low in calories and full of water.",
+      "src": [
+        "akc_cucumber"
+      ]
+    },
+    {
+      "text": "Wash lettuce and chop it small; plain leaves only, and too much may cause diarrhea.",
+      "src": [
+        "akc_lettuce"
+      ]
+    }
+  ],
+  "image_prompt": "Small pink pieces of steamed shrimp over diced cucumber and chopped lettuce in a little bowl."
+}

@@ -1,0 +1,64 @@
+{
+  "id": "snuffle_mat_beef_green_bean_scatter",
+  "status": "draft",
+  "title": "Snuffle-mat beef & green bean scatter",
+  "summary": "Crumbles of plain cooked beef with short pieces of plain green beans to hunt for in a snuffle mat.",
+  "kind": "treat",
+  "ingredients": [
+    {
+      "ingredient": "lean_beef",
+      "grams": 40,
+      "note": "cooked plain, fat drained"
+    },
+    {
+      "ingredient": "green_beans",
+      "grams": 50,
+      "note": "cooked plain, unsalted"
+    }
+  ],
+  "steps": [
+    "Use leftover plain cooked beef and green beans with nothing added.",
+    "Crumble the beef into small pieces and cut the beans into short lengths.",
+    "Scatter one portion through a snuffle mat."
+  ],
+  "active_minutes": 8,
+  "passive_minutes": 0,
+  "yield": {
+    "count": 5,
+    "unit": "portion"
+  },
+  "life_stages": [
+    "adult",
+    "senior"
+  ],
+  "tags": [
+    "no_cook",
+    "high_protein"
+  ],
+  "storage": "Keep covered in the fridge and use within 3 days.",
+  "sources": {
+    "akc_hamburger": {
+      "title": "AKC: Can Dogs Eat Hamburgers?",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-hamburger/"
+    },
+    "akc_green_beans": {
+      "title": "AKC: Can Dogs Eat Green Beans?",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-have-green-beans/"
+    }
+  },
+  "safety_notes": [
+    {
+      "text": "Use plain cooked beef only, cut small: no onion, garlic, salt or bones.",
+      "src": [
+        "akc_hamburger"
+      ]
+    },
+    {
+      "text": "Green beans should be plain and unsalted.",
+      "src": [
+        "akc_green_beans"
+      ]
+    }
+  ],
+  "image_prompt": "A snuffle mat with crumbles of brown beef and short green bean pieces hidden among the strips."
+}

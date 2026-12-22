@@ -1,0 +1,86 @@
+{
+  "id": "beef_eggplant_moussaka_bake",
+  "status": "draft",
+  "title": "Beef & eggplant moussaka-style bake",
+  "summary": "Layers of plain beef, peeled eggplant and zucchini under a baked egg topping, a festive dish served occasionally as part of a meal.",
+  "kind": "special_meal",
+  "ingredients": [
+    {
+      "ingredient": "lean_beef",
+      "grams": 200,
+      "note": "cooked, unseasoned, drained"
+    },
+    {
+      "ingredient": "eggplant",
+      "grams": 80,
+      "note": "peeled, sliced, cooked"
+    },
+    {
+      "ingredient": "zucchini",
+      "grams": 100,
+      "note": "sliced thin"
+    },
+    {
+      "ingredient": "egg_for_baking",
+      "grams": 100,
+      "note": "2 eggs, beaten"
+    }
+  ],
+  "steps": [
+    "Brown the beef in a dry nonstick pan until fully cooked and drain the fat.",
+    "Simmer the peeled eggplant and zucchini slices in plain water for 5–8 minutes until soft, then drain.",
+    "Layer vegetables and beef in a small baking dish and pour the beaten eggs over the top.",
+    "Bake at 180 °C (350 °F) for 25 minutes until the egg is fully set, then cool and cut small.",
+    "Serve it now and then in place of part of a regular meal; it is not a complete diet."
+  ],
+  "active_minutes": 20,
+  "passive_minutes": 30,
+  "yield": {
+    "count": 5,
+    "unit": "portion"
+  },
+  "life_stages": [
+    "adult",
+    "senior"
+  ],
+  "tags": [
+    "baked",
+    "high_protein"
+  ],
+  "storage": "Refrigerate in a sealed container and use within 3 days.",
+  "sources": {
+    "akc_hamburger": {
+      "title": "AKC: Can Dogs Eat Hamburgers?",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-hamburger/"
+    },
+    "akc_eggplants": {
+      "title": "AKC: Can Dogs Eat Eggplants?",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-eggplants/"
+    },
+    "akc_eggs": {
+      "title": "AKC: Can Dogs Eat Eggs? Benefits, Risks, and How to Feed Them",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-eggs/"
+    }
+  },
+  "safety_notes": [
+    {
+      "text": "Use plain cooked beef only: no onion, garlic, salt, toppings or bones, and cut it small.",
+      "src": [
+        "akc_hamburger"
+      ]
+    },
+    {
+      "text": "Serve eggplant cooked and peeled, in a small amount; too much can upset the stomach.",
+      "src": [
+        "akc_eggplants"
+      ]
+    },
+    {
+      "text": "The egg is baked all the way through; add no seasoning.",
+      "src": [
+        "akc_eggs"
+      ]
+    }
+  ],
+  "image_prompt": "A square of layered bake with a set golden egg top, showing layers of browned beef, pale eggplant and green zucchini."
+}

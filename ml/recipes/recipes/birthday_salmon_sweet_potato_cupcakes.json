@@ -1,0 +1,86 @@
+{
+  "id": "birthday_salmon_sweet_potato_cupcakes",
+  "status": "draft",
+  "title": "Birthday salmon cupcakes",
+  "summary": "Mini salmon and oat cupcakes topped with a swirl of mashed sweet potato for a birthday treat.",
+  "kind": "treat",
+  "ingredients": [
+    {
+      "ingredient": "salmon",
+      "grams": 150,
+      "note": "cooked, boneless, skinless, flaked"
+    },
+    {
+      "ingredient": "egg_for_baking",
+      "grams": 50,
+      "note": "1 egg"
+    },
+    {
+      "ingredient": "oats_dry",
+      "grams": 40,
+      "note": "blended into oat flour"
+    },
+    {
+      "ingredient": "sweet_potato",
+      "grams": 150,
+      "note": "cooked, peeled, mashed"
+    }
+  ],
+  "steps": [
+    "Heat the oven to 180 °C (350 °F) and line a mini-muffin tin.",
+    "Check the flaked salmon for bones, then mix it with the egg and oat flour.",
+    "Fill the cups two-thirds full and bake 15–18 minutes until firm and the egg is fully cooked.",
+    "Cool completely, then pipe or spoon a little mashed sweet potato on each."
+  ],
+  "active_minutes": 20,
+  "passive_minutes": 20,
+  "yield": {
+    "count": 24,
+    "unit": "piece"
+  },
+  "life_stages": [
+    "adult",
+    "senior"
+  ],
+  "tags": [
+    "birthday",
+    "baked",
+    "high_protein"
+  ],
+  "storage": "Keep in a sealed container in the fridge for up to 3 days, or freeze in portions for up to a month.",
+  "sources": {
+    "akc_eggs": {
+      "title": "AKC: Can Dogs Eat Eggs? Benefits, Risks, and How to Feed Them",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-eggs/"
+    },
+    "akc_salmon": {
+      "title": "AKC: Can Dogs Eat Salmon?",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-salmon/"
+    },
+    "akc_sweet_potato": {
+      "title": "AKC: Can Dogs Eat Sweet Potatoes?",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-sweet-potatoes/"
+    }
+  },
+  "safety_notes": [
+    {
+      "text": "Salmon must be fully cooked and boneless, never raw.",
+      "src": [
+        "akc_salmon"
+      ]
+    },
+    {
+      "text": "Bake the egg all the way through and add no seasoning.",
+      "src": [
+        "akc_eggs"
+      ]
+    },
+    {
+      "text": "Serve sweet potato cooked, peeled and plain, never raw.",
+      "src": [
+        "akc_sweet_potato"
+      ]
+    }
+  ],
+  "image_prompt": "Mini pink-flecked salmon cupcakes topped with orange sweet potato swirls on a festive plate."
+}

@@ -1,0 +1,72 @@
+{
+  "id": "beef_training_bites",
+  "status": "draft",
+  "title": "Beef training bites",
+  "summary": "Little baked balls of plain ground beef and oats, small enough for training.",
+  "kind": "treat",
+  "ingredients": [
+    {
+      "ingredient": "lean_beef",
+      "grams": 150,
+      "note": "cooked plain, fat drained"
+    },
+    {
+      "ingredient": "egg_for_baking",
+      "grams": 50,
+      "note": "1 egg"
+    },
+    {
+      "ingredient": "oats_dry",
+      "grams": 50,
+      "note": "blended into oat flour"
+    }
+  ],
+  "steps": [
+    "Heat the oven to 180 °C (350 °F) and line a baking tray.",
+    "Crumble the cooked beef finely and mix it with the egg and oat flour.",
+    "Roll into pea-sized balls and set them on the tray.",
+    "Bake 15–20 minutes, until firm, then cool completely."
+  ],
+  "active_minutes": 20,
+  "passive_minutes": 20,
+  "yield": {
+    "count": 70,
+    "unit": "bite"
+  },
+  "life_stages": [
+    "adult",
+    "senior"
+  ],
+  "tags": [
+    "baked",
+    "high_protein",
+    "training_treat",
+    "make_ahead"
+  ],
+  "storage": "Once fully cooled, keep in a sealed container in the fridge for up to a week, or freeze for up to a month.",
+  "sources": {
+    "akc_hamburger": {
+      "title": "AKC: Can Dogs Eat Hamburgers?",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-hamburger/"
+    },
+    "akc_egg": {
+      "title": "AKC: Can Dogs Eat Eggs? Benefits, Risks, and How to Feed Them",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-eggs/"
+    }
+  },
+  "safety_notes": [
+    {
+      "text": "Use plain cooked ground beef only, cut small: no onion, garlic, salt or other seasoning.",
+      "src": [
+        "akc_hamburger"
+      ]
+    },
+    {
+      "text": "Serve eggs cooked and plain, with no seasoning.",
+      "src": [
+        "akc_egg"
+      ]
+    }
+  ],
+  "image_prompt": "Dozens of tiny brown baked beef balls on parchment paper, a few in a small dish."
+}

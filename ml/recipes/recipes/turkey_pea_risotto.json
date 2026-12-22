@@ -1,0 +1,90 @@
+{
+  "id": "turkey_pea_risotto",
+  "status": "draft",
+  "title": "Turkey & pea rice risotto",
+  "summary": "Soft, creamy-textured rice simmered with turkey, peas and zucchini (no butter or cheese), for an occasional meal swap.",
+  "kind": "special_meal",
+  "ingredients": [
+    {
+      "ingredient": "turkey_breast",
+      "grams": 150,
+      "note": "cooked, skinless, boneless, diced small"
+    },
+    {
+      "ingredient": "white_rice",
+      "grams": 200,
+      "note": "cooked"
+    },
+    {
+      "ingredient": "peas",
+      "grams": 60,
+      "note": "frozen"
+    },
+    {
+      "ingredient": "zucchini",
+      "grams": 80,
+      "note": "grated"
+    },
+    {
+      "ingredient": "water",
+      "grams": 200
+    }
+  ],
+  "steps": [
+    "Simmer the peas and grated zucchini in the water for 5 minutes.",
+    "Add the cooked rice and stir over low heat for 5–8 minutes until soft and creamy-looking.",
+    "Stir in the diced turkey, warm through and cool before serving.",
+    "Serve it now and then in place of part of a regular meal; it is not a complete diet."
+  ],
+  "active_minutes": 15,
+  "passive_minutes": 15,
+  "yield": {
+    "count": 4,
+    "unit": "portion"
+  },
+  "life_stages": [
+    "puppy",
+    "adult",
+    "senior"
+  ],
+  "tags": [
+    "stovetop",
+    "soft"
+  ],
+  "storage": "Refrigerate in a sealed container and use within 3 days.",
+  "sources": {
+    "akc_turkey": {
+      "title": "AKC: Can Dogs Eat Turkey? Benefits, Risks, and Safety Tips",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-turkey/"
+    },
+    "akc_peas": {
+      "title": "AKC: Can Dogs Eat Peas?",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-peas/"
+    },
+    "akc_zucchini": {
+      "title": "AKC: Can Dogs Eat Zucchini?",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-zucchini/"
+    }
+  },
+  "safety_notes": [
+    {
+      "text": "Take off the turkey skin and fat and check there are no bones.",
+      "src": [
+        "akc_turkey"
+      ]
+    },
+    {
+      "text": "Use fresh or frozen peas, not canned ones, which are too salty.",
+      "src": [
+        "akc_peas"
+      ]
+    },
+    {
+      "text": "Serve zucchini plain and chopped small, never from seasoned dishes.",
+      "src": [
+        "akc_zucchini"
+      ]
+    }
+  ],
+  "image_prompt": "A bowl of soft creamy rice speckled with green peas, grated zucchini and diced white turkey."
+}

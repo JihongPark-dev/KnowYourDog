@@ -1,0 +1,91 @@
+{
+  "id": "turkey_quinoa_pumpkin_stew",
+  "status": "draft",
+  "title": "Turkey, quinoa & pumpkin stew",
+  "summary": "Turkey and zucchini simmered with quinoa and stirred through with pumpkin for a cosy winter bowl.",
+  "kind": "special_meal",
+  "ingredients": [
+    {
+      "ingredient": "turkey_breast",
+      "grams": 200,
+      "note": "boneless, skinless (cooked weight)"
+    },
+    {
+      "ingredient": "quinoa",
+      "grams": 150,
+      "note": "rinsed, cooked plain"
+    },
+    {
+      "ingredient": "pumpkin_puree",
+      "grams": 120,
+      "note": "plain, not pie filling"
+    },
+    {
+      "ingredient": "zucchini",
+      "grams": 80,
+      "note": "diced small"
+    },
+    {
+      "ingredient": "water",
+      "grams": 400
+    }
+  ],
+  "steps": [
+    "Simmer the turkey in the water about 20 minutes until cooked through; lift it out and shred it finely.",
+    "Add the zucchini to the pot and simmer 5 minutes until soft.",
+    "Return the turkey, stir in the cooked quinoa and pumpkin, and heat for 2 minutes.",
+    "Cool to lukewarm before serving."
+  ],
+  "active_minutes": 15,
+  "passive_minutes": 30,
+  "yield": {
+    "count": 4,
+    "unit": "portion"
+  },
+  "life_stages": [
+    "adult",
+    "senior"
+  ],
+  "tags": [
+    "stovetop",
+    "winter",
+    "soft",
+    "high_protein"
+  ],
+  "storage": "Keep in a sealed container in the fridge for up to 3 days, or freeze in portions for up to a month.",
+  "sources": {
+    "akc_pumpkin": {
+      "title": "AKC: Can Pumpkin Help Dogs With Diarrhea? Benefits, Dosage, & Tips",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-pumpkin-help-with-dog-diarrhea/"
+    },
+    "akc_quinoa": {
+      "title": "AKC: Can Dogs Eat Quinoa?",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-quinoa/"
+    },
+    "akc_turkey": {
+      "title": "AKC: Can Dogs Eat Turkey? Benefits, Risks, and Safety Tips",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-turkey/"
+    }
+  },
+  "safety_notes": [
+    {
+      "text": "Use turkey meat only, with the skin, fat and bones removed.",
+      "src": [
+        "akc_turkey"
+      ]
+    },
+    {
+      "text": "Rinse quinoa and cook it in plain water with no salt, garlic or onion; start with a small amount.",
+      "src": [
+        "akc_quinoa"
+      ]
+    },
+    {
+      "text": "Use plain pumpkin only, never pumpkin pie filling.",
+      "src": [
+        "akc_pumpkin"
+      ]
+    }
+  ],
+  "image_prompt": "A cosy bowl of shredded turkey, fluffy quinoa and golden pumpkin with green zucchini cubes."
+}

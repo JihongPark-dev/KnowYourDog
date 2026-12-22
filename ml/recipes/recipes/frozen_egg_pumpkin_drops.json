@@ -1,0 +1,68 @@
+{
+  "id": "frozen_egg_pumpkin_drops",
+  "status": "draft",
+  "title": "Frozen egg & pumpkin drops",
+  "summary": "Plain scrambled egg mashed into pumpkin and frozen into soft little drops.",
+  "kind": "treat",
+  "ingredients": [
+    {
+      "ingredient": "egg",
+      "grams": 100,
+      "note": "2 eggs, scrambled dry with no seasoning"
+    },
+    {
+      "ingredient": "pumpkin_puree",
+      "grams": 100,
+      "note": "plain, not pie filling"
+    }
+  ],
+  "steps": [
+    "Scramble the eggs in a dry nonstick pan until fully set, with nothing added, then cool.",
+    "Mash the egg into the pumpkin until fairly smooth.",
+    "Spoon 16 small drops onto a lined tray and freeze for 2 hours."
+  ],
+  "active_minutes": 10,
+  "passive_minutes": 120,
+  "yield": {
+    "count": 16,
+    "unit": "bite"
+  },
+  "life_stages": [
+    "puppy",
+    "adult",
+    "senior"
+  ],
+  "tags": [
+    "frozen",
+    "stovetop",
+    "soft",
+    "summer",
+    "make_ahead"
+  ],
+  "storage": "Keep frozen in a sealed container and use within a month; never refreeze thawed pieces.",
+  "sources": {
+    "akc_eggs": {
+      "title": "AKC: Can Dogs Eat Eggs? Benefits, Risks, and How to Feed Them",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-eggs/"
+    },
+    "akc_pumpkin": {
+      "title": "AKC: Can Pumpkin Help Dogs With Diarrhea? Benefits, Dosage, & Tips",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-pumpkin-help-with-dog-diarrhea/"
+    }
+  },
+  "safety_notes": [
+    {
+      "text": "Cook eggs through and leave out any seasoning.",
+      "src": [
+        "akc_eggs"
+      ]
+    },
+    {
+      "text": "Use plain cooked or canned pumpkin, never sweetened pumpkin pie filling.",
+      "src": [
+        "akc_pumpkin"
+      ]
+    }
+  ],
+  "image_prompt": "Little frozen drops of orange pumpkin flecked with yellow egg on a parchment-lined tray."
+}

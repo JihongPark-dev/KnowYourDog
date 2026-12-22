@@ -1,0 +1,86 @@
+{
+  "id": "pear_banana_mini_muffins",
+  "status": "draft",
+  "title": "Pear & banana mini muffins",
+  "summary": "Soft, naturally sweet oat mini muffins made with grated pear and ripe banana.",
+  "kind": "treat",
+  "ingredients": [
+    {
+      "ingredient": "pear",
+      "grams": 100,
+      "note": "cored, seeds removed, grated"
+    },
+    {
+      "ingredient": "banana",
+      "grams": 120,
+      "note": "1 ripe medium banana, mashed"
+    },
+    {
+      "ingredient": "oats_dry",
+      "grams": 150,
+      "note": "blended into oat flour"
+    },
+    {
+      "ingredient": "egg_for_baking",
+      "grams": 100,
+      "note": "2 eggs"
+    }
+  ],
+  "steps": [
+    "Heat the oven to 180 °C (350 °F) and line mini muffin tins with paper cases.",
+    "Mash the banana, then mix in the pear, eggs and oat flour.",
+    "Fill the cases about three-quarters full.",
+    "Bake 15–18 minutes until golden and springy; cool completely."
+  ],
+  "active_minutes": 15,
+  "passive_minutes": 18,
+  "yield": {
+    "count": 32,
+    "unit": "piece"
+  },
+  "life_stages": [
+    "adult",
+    "senior"
+  ],
+  "tags": [
+    "baked",
+    "soft",
+    "make_ahead"
+  ],
+  "storage": "Refrigerate in a sealed container and use within 3 days, or freeze for up to a month.",
+  "sources": {
+    "akc_banana": {
+      "title": "AKC: Can Dogs Eat Bananas? Benefits, Risks, and Safe Serving Tips",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-bananas/"
+    },
+    "akc_eggs": {
+      "title": "AKC: Can Dogs Eat Eggs? Benefits, Risks, and How to Feed Them",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-eggs/"
+    },
+    "akc_pear": {
+      "title": "AKC: Can Dogs Eat Pears?",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-pears/"
+    }
+  },
+  "safety_notes": [
+    {
+      "text": "Use fresh pear with the seeds and core removed; canned pears are too sugary.",
+      "src": [
+        "akc_pear"
+      ]
+    },
+    {
+      "text": "Bananas are sugary, so keep these an occasional treat.",
+      "src": [
+        "akc_banana"
+      ]
+    },
+    {
+      "text": "Bake until the egg is cooked all the way through; add no seasoning.",
+      "src": [
+        "akc_eggs"
+      ]
+    }
+  ],
+  "image_prompt": "Golden domed mini muffins in paper cases next to a fresh pear on a kitchen counter."
+}

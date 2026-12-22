@@ -1,0 +1,79 @@
+{
+  "id": "lettuce_cups_salmon_sweet_potato",
+  "status": "draft",
+  "title": "Salmon & sweet potato lettuce cups",
+  "summary": "Mashed sweet potato topped with flaked salmon in small lettuce cups, a quick no-cook assembly of leftovers.",
+  "kind": "treat",
+  "ingredients": [
+    {
+      "ingredient": "salmon",
+      "grams": 50,
+      "note": "cooked, boneless, flaked"
+    },
+    {
+      "ingredient": "sweet_potato",
+      "grams": 80,
+      "note": "cooked, peeled, mashed"
+    },
+    {
+      "ingredient": "lettuce",
+      "grams": 30,
+      "note": "washed"
+    }
+  ],
+  "steps": [
+    "Use leftover cooked salmon and sweet potato with nothing added; check the salmon for bones.",
+    "Spread a little sweet potato on each small lettuce piece and top with salmon flakes.",
+    "Cut into small pieces and serve."
+  ],
+  "active_minutes": 10,
+  "passive_minutes": 0,
+  "yield": {
+    "count": 12,
+    "unit": "piece"
+  },
+  "life_stages": [
+    "adult",
+    "senior"
+  ],
+  "tags": [
+    "no_cook",
+    "soft"
+  ],
+  "storage": "Keep covered in the fridge and use within 3 days.",
+  "sources": {
+    "akc_salmon": {
+      "title": "AKC: Can Dogs Eat Salmon?",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-salmon/"
+    },
+    "akc_sweet_potato": {
+      "title": "AKC: Can Dogs Eat Sweet Potatoes?",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-sweet-potatoes/"
+    },
+    "akc_lettuce": {
+      "title": "AKC: Can Dogs Eat Lettuce?",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-lettuce/"
+    }
+  },
+  "safety_notes": [
+    {
+      "text": "Salmon must be fully cooked and boneless; never feed it raw.",
+      "src": [
+        "akc_salmon"
+      ]
+    },
+    {
+      "text": "Sweet potato should be cooked, peeled and plain, never raw, and kept a small treat.",
+      "src": [
+        "akc_sweet_potato"
+      ]
+    },
+    {
+      "text": "Wash lettuce well and chop it; whole leaves are hard to digest, and too much may cause diarrhea.",
+      "src": [
+        "akc_lettuce"
+      ]
+    }
+  ],
+  "image_prompt": "Small lettuce leaves with a dollop of orange sweet potato mash and pink salmon flakes on top."
+}

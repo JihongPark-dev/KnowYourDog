@@ -1,0 +1,158 @@
+{
+  "id": "toy_terrier",
+  "status": "verified",
+  "reviewed_by": "JihongPark-dev (provisional: owner sign-off, not checked line by line)",
+  "reviewed_on": "2026-12-21",
+  "sources": {
+    "fci": {
+      "title": "FCI breed standard No. 13: English Toy Terrier",
+      "url": "https://www.fci.be/Nomenclature/Standards/013g03-en.pdf"
+    },
+    "rkc": {
+      "title": "The Royal Kennel Club: Toy Terrier breed information",
+      "url": "https://www.royalkennelclub.com/search/breeds-a-to-z/breeds/toy/english-toy-terrier-black-tan/"
+    }
+  },
+  "facts": {
+    "origin": {
+      "value": "Great Britain",
+      "src": [
+        "fci"
+      ],
+      "auto": true
+    },
+    "bred_for": {
+      "value": "Toy companion with terrier roots in rat catching",
+      "src": [
+        "fci"
+      ]
+    },
+    "height_cm": {
+      "value": [25, 30],
+      "src": [
+        "fci"
+      ]
+    },
+    "weight_kg": {
+      "value": [2.7, 3.6],
+      "src": [
+        "fci"
+      ]
+    },
+    "temperament": {
+      "value": "Alert toy with terrier spirit; never unduly nervous",
+      "src": [
+        "fci"
+      ]
+    },
+    "coat": {
+      "value": "Thick, close, glossy short coat; ebony black and rich chestnut tan with sharply divided markings",
+      "src": [
+        "fci"
+      ]
+    },
+    "energy": {
+      "value": "low",
+      "src": [
+        "rkc"
+      ],
+      "auto": true
+    },
+    "grooming": {
+      "value": "low",
+      "src": [
+        "rkc"
+      ],
+      "auto": true
+    }
+  },
+  "health": [
+    {
+      "condition": "Recommended health screening",
+      "note": "Breeding dogs of this breed are recommended to have: Eye testing using the BVA/RKC/ISDS Eye Scheme. Ask the breeder for results.",
+      "src": [
+        "rkc"
+      ],
+      "auto": true
+    }
+  ],
+  "fun_facts": [
+    {
+      "text": "Historically this little terrier could hold its own in the rat pit.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "Its ears are shaped like a candle flame and must stand erect from nine months of age.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "Each toe has a thin black 'pencil' line and each pastern a black 'thumb mark' on the tan.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "The two middle toes of the front feet are noticeably longer than the others.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "It has had several names: it was once called the miniature Black and Tan, and Americans know it as the Toy Manchester Terrier.",
+      "src": [
+        "rkc"
+      ]
+    },
+    {
+      "text": "It descends from the Manchester Terrier, a ratter of the Industrial Revolution, scaled down possibly with a little Italian Greyhound blood.",
+      "src": [
+        "rkc"
+      ]
+    },
+    {
+      "text": "Its ideal movement is a reaching 'extended trot'; a high-stepping hackney action is not wanted.",
+      "src": [
+        "fci",
+        "rkc"
+      ]
+    }
+  ],
+  "_extracted": {
+    "fci": {
+      "temperament": "Toy with Terrier characteristics. Alert, remembering that historically he could acquit himself satisfactorily in the rat pit. Never unduly nervous.",
+      "general appearance": "Well balanced, elegant and compact, sleek and cleanly built. Head and legs proportionate thus producing the correct balance."
+    },
+    "rkc": {
+      "Size": "Small",
+      "Exercise": "Up to 30 minutes per day",
+      "Grooming": "Once a week",
+      "Coat length": "Short",
+      "Sheds": "Yes",
+      "Lifespan": "Over 12 years",
+      "Town or country": "Either"
+    },
+    "rkc_text": [
+      "The English Toy Terrier has had a variety of names – the miniature Black and Tan, and in the USA the Toy Manchester Terrier; all point to his ancestry in the Manchester Terrier, the rat killer developed in the industrial Revolution. The miniaturisation of the breed, perhaps with some input of Italian Greyhound, resulted in the fine boned black and tan breed with candle flame ears. However, despite the reduction in size and the finer bone the English Toy Terrier are still able to acquit themselves as a dispatcher of vermin, which they did in the 19th century when they were used in the rat pits. They are a delightfully intelligent breed with a stylish extended trotting action.",
+      "The Toy breeds are small companion or lap dogs. Many of the Toy breeds were bred for this capacity although some have been placed into this category simply due to their size. They should have friendly personalities and love attention. They do not need a large amount of exercise and some can be finicky eaters.",
+      "Category 0: Breeds with no NBS colour registration options. Read more about Colour Watch.",
+      "Non-breed-standard colour means that the colour is not accepted within the breed standard and whilst some dogs within the breed may be this colour it is advised to only select a dog that fits within the breed standards for all points.",
+      "Colour is only one consideration when picking a breed or individual dog, health and temperament should always be a priority over colour.",
+      "This breed also has a breed club health scheme, with further information available here",
+      "You can also view the inbreeding coefficient calculation for a puppy's parents, or for a dog you're thinking of breeding from.",
+      "You can read more about the breeding for health framework here, and watch this space as we update and progress this framework to apply to your breed",
+      "Currently no points of concern specific to this breed have been identified for special attention by judges, other than those covered routinely by The Kennel Club's breed standard.",
+      "There are a number of The Royal Kennel Club's rules and regulations that may prevent a litter from being registered, find out about our general and breed specific breeding restrictions below.",
+      "There are not currently any additional breed specific restrictions in place for this breed.",
+      "Looking for an English Toy Terrier (Black & Tan)? Explore our list of puppies and rescue dogs for sale near you.",
+      "Use our Find a Club service to locate a breed club who can offer support and advice for the breed you're interested in.",
+      "The Royal Kennel Club's Find a Puppy service connects you with breeders who have puppies available. Search our register, and let's help you find your new best friend.",
+      "At Royal Kennel Club Pet Insurance, we want you to focus on getting the best possible treatment for your dog without worrying about the cost."
+    ]
+  },
+  "_review_notes": "Thin sources: FCI No. 13 (English Toy Terrier, Black & Tan) only; no RKC page cached. Check that our 'toy_terrier' class really means the English Toy Terrier (the ImageNet 'toy terrier' label may cover other toy terriers). Sizes are FCI's ideal ranges. FCI gives no utilisation line: bred_for is from the temperament section (rat pit). No lifespan or health source yet.",
+  "_provisional": true
+}

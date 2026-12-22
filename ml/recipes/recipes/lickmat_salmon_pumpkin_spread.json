@@ -1,0 +1,64 @@
+{
+  "id": "lickmat_salmon_pumpkin_spread",
+  "status": "draft",
+  "title": "Salmon & pumpkin lick-mat spread",
+  "summary": "Finely mashed cooked salmon blended into plain pumpkin for a savoury lick-mat layer.",
+  "kind": "treat",
+  "ingredients": [
+    {
+      "ingredient": "salmon",
+      "grams": 50,
+      "note": "cooked, boneless"
+    },
+    {
+      "ingredient": "pumpkin_puree",
+      "grams": 100,
+      "note": "plain, not pie filling"
+    }
+  ],
+  "steps": [
+    "Check leftover cooked salmon for bones and mash it very finely with a fork.",
+    "Stir it into the pumpkin until smooth.",
+    "Spread about one tablespoon thinly on a lick mat."
+  ],
+  "active_minutes": 5,
+  "passive_minutes": 0,
+  "yield": {
+    "count": 10,
+    "unit": "tablespoon"
+  },
+  "life_stages": [
+    "adult",
+    "senior"
+  ],
+  "tags": [
+    "no_cook",
+    "soft"
+  ],
+  "storage": "Keep covered in the fridge and use within 3 days.",
+  "sources": {
+    "akc_salmon": {
+      "title": "AKC: Can Dogs Eat Salmon?",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-salmon/"
+    },
+    "akc_pumpkin": {
+      "title": "AKC: Can Pumpkin Help Dogs With Diarrhea? Benefits, Dosage, & Tips",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-pumpkin-help-with-dog-diarrhea/"
+    }
+  },
+  "safety_notes": [
+    {
+      "text": "Salmon must be fully cooked and boneless; never feed it raw.",
+      "src": [
+        "akc_salmon"
+      ]
+    },
+    {
+      "text": "Use plain pumpkin only, never pumpkin pie filling.",
+      "src": [
+        "akc_pumpkin"
+      ]
+    }
+  ],
+  "image_prompt": "A lick mat with a thin layer of orange pumpkin flecked with pink salmon pressed into the pattern."
+}

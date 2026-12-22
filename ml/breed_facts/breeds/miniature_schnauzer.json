@@ -1,0 +1,216 @@
+{
+  "id": "miniature_schnauzer",
+  "status": "verified",
+  "reviewed_by": "JihongPark-dev (provisional: owner sign-off, not checked line by line)",
+  "reviewed_on": "2026-12-20",
+  "sources": {
+    "fci": {
+      "title": "FCI breed standard No. 183: Zwergschnauzer",
+      "url": "https://www.fci.be/Nomenclature/Standards/183g02-en.pdf"
+    },
+    "rkc": {
+      "title": "The Royal Kennel Club: Miniature Schnauzer breed information",
+      "url": "https://www.royalkennelclub.com/search/breeds-a-to-z/breeds/utility/miniature-schnauzer/"
+    },
+    "ckc": {
+      "title": "Canadian Kennel Club: Miniature Schnauzer breed information",
+      "url": "https://www.ckc.ca/en/breed/miniature-schnauzer/"
+    },
+    "akc": {
+      "title": "American Kennel Club: Miniature Schnauzer breed information",
+      "url": "https://www.akc.org/dog-breeds/miniature-schnauzer/"
+    }
+  },
+  "facts": {
+    "weight_kg": {
+      "value": [4.0, 8.0],
+      "src": [
+        "fci"
+      ],
+      "auto": true
+    },
+    "height_cm": {
+      "value": [30.0, 35.0],
+      "src": [
+        "fci"
+      ],
+      "auto": true
+    },
+    "origin": {
+      "value": "Germany (Frankfurt am Main area)",
+      "src": [
+        "fci"
+      ]
+    },
+    "bred_for": {
+      "value": "House, watch and companion dog",
+      "src": [
+        "fci"
+      ]
+    },
+    "energy": {
+      "value": "moderate",
+      "src": [
+        "rkc"
+      ],
+      "auto": true
+    },
+    "grooming": {
+      "value": "moderate",
+      "src": [
+        "rkc"
+      ],
+      "auto": true
+    },
+    "shedding": {
+      "value": "low",
+      "src": [
+        "rkc"
+      ],
+      "auto": true
+    },
+    "temperament": {
+      "value": "Intelligent, fearless, alert and hardy",
+      "src": [
+        "fci"
+      ]
+    },
+    "coat": {
+      "value": "Wiry, harsh, dense coat with undercoat, beard and bushy eyebrows; black, pepper and salt, black/silver or white",
+      "src": [
+        "fci"
+      ]
+    },
+    "lifespan_years": {
+      "value": [12, 15],
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "barking": {
+      "value": "high",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "trainability": {
+      "value": "high",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    }
+  },
+  "health": [
+    {
+      "condition": "Recommended health screening",
+      "note": "Breeding dogs of this breed are recommended to have: DNA test for mycobacterium avium (MAC); Eye testing using the BVA/KC/ISDS Eye Scheme (including litter screening). Ask the breeder for results.",
+      "src": [
+        "rkc"
+      ],
+      "auto": true
+    }
+  ],
+  "fun_facts": [
+    {
+      "text": "The first miniature Schnauzers were described as rough-haired Miniature Pinschers, from the Frankfurt area around 1900.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "The small variety first appears in official records in 1888, and some of its small size is thought to come from Affenpinscher blood.",
+      "src": [
+        "rkc"
+      ]
+    },
+    {
+      "text": "The bushy eyebrows and beard are official breed features: the standard asks for eyebrows that slightly shade the eyes.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "In Canada it is the only one of the three Schnauzers classed as a terrier; the other two count as working breeds.",
+      "src": [
+        "ckc"
+      ]
+    },
+    {
+      "text": "Its name comes from the German 'Schnauze' (snout), or perhaps 'Schnauzbart', a striking moustache.",
+      "src": [
+        "ckc"
+      ]
+    },
+    {
+      "text": "It started out as a tough farmyard ratter before moving indoors as a family pet.",
+      "src": [
+        "ckc"
+      ]
+    },
+    {
+      "text": "Its wiry coat doesn't shed, which suits very tidy households.",
+      "src": [
+        "ckc"
+      ]
+    },
+    {
+      "text": "A daily walk is enough, but it will keep going for as long as you do.",
+      "src": [
+        "ckc"
+      ]
+    }
+  ],
+  "_review_links": [
+    "https://en.wikipedia.org/wiki/Miniature_Schnauzer"
+  ],
+  "_review_notes": "Drafted from the FCI standard and/or Royal Kennel Club page. Lifespan omitted: RKC says 'over 10 years'. Check the 1888 date (RKC) against the FCI 'around the turn of the century' wording. 2026-12-21 CKC: CKC dates the breed's creation to the 1890s (adds to the FCI ~1900 vs RKC 1888 question); not added as a fact.",
+  "_extracted": {
+    "fci": {
+      "brief historical summary": "Around the turn of the century a dwarf Schnauzer from the Frankfurt/Main area went on his way, then still described as a rough haired Zwergpinscher (Miniature Pinscher). Due to the different shapes, sizes and types and the muddle of harsh, soft and silky coat textures, it was no easy task to evolve a small dog with the appearance and the characteristic qualities of his bigger brother, the Schnauzer.",
+      "temperament": "His nature is similar to that of the Schnauzer and is determined by the temperament and the behaviour of a small dog. Intelligence, fearlessness, endurance, and alertness make the Miniature Schnauzer an agreeable house dog as well as a watch and companion dog which can be kept even in a small apartment without problems. HEAD CRANIAL REGION Skull: Strong, long without markedly protruding occiput. The head should be in keeping with the dog’s force. The forehead is flat, without wrinkles and parallel to the bridge of nose. Stop: Appears well defined due to the brows FACIAL REGION Nose: Well developed nose leather, always black. Muzzle: Ending in a blunt wedge. Bridge of nose straight. Lips: Black, smoot and tight-fitting to the jaws. Corners of lips closed. Jaws/Teeth: Strong upper and lower jaw. The complete scissor bite (42 pure white teeth according to the dentition formula), is strongly developed and firmly closing. The chewing muscles are strongly developed but the cheeks must not interfere with the rectangular shape of the head (with the beard). EYES: Medium sized, oval, facing forward, dark with lively expression. Eyelids close fitting. EARS: Drop ears, set high, V-shaped with inner edges lying close to the cheeks, evenly carried, turned forward towards temples. Folds parallel, should not be above the top of the skull.",
+      "general appearance": "Small, strong, stocky rather than slim, rough coated, elegant. A reduced image of the Schnauzer without the drawback of a dwarfed appearance.",
+      "size and weight": "Height at withers: Dogs and bitches between 30 and 35 cm. Weight: Dogs and bitches approximately 4 to 8 kg."
+    },
+    "rkc": {
+      "Size": "Small",
+      "Exercise": "Up to 1 hour per day",
+      "Grooming": "More than once a week",
+      "Coat length": "Medium",
+      "Sheds": "No",
+      "Lifespan": "Over 10 years",
+      "Town or country": "Either"
+    },
+    "rkc_text": [
+      "The original Schnauzer has been known in Germany from at least the 14th Century. It is thought that the miniaturisation was brought about by the infusion of Affenpinscher blood. The miniature variety was first officially recorded in 1888. Despite the reduction of size, there is no reduction in spirit – and they are hugely popular as companion dogs.",
+      "Non-breed-standard colour means that the colour is not accepted within the breed standard and whilst some dogs within the breed may be this colour, it is advised to only select a dog that fits within the breed standards for all points.",
+      "Colour is only one consideration when picking a breed or individual dog. Health and temperament should always be a priority over colour.",
+      "You can also view the inbreeding coefficient calculation for a puppy's parents, or for a dog you're thinking of breeding from.",
+      "You can read more about the breeding for health framework here, and watch this space as we update and progress this framework to apply to your breed",
+      "Currently no points of concern specific to this breed have been identified for special attention by judges, other than those covered routinely by The Kennel Club breed standard.",
+      "There are not currently any additional breed specific restrictions in place for this breed.",
+      "Looking for a Miniature Schnauzer? Explore our list of puppies and rescue dogs for sale near you.",
+      "Use our Find a Club service to locate a breed club who can offer support and advice for the breed you're interested in.",
+      "The Royal Kennel Club's Find a Puppy service connects you with breeders who have puppies available. Search our register, and let's help you find your new best friend.",
+      "At Royal Kennel Club Pet Insurance, we want you to focus on getting the best possible treatment for your dog without worrying about the cost."
+    ],
+    "ckc_text": {
+      "Summary": "One of the most popular of the terrier breeds, the Miniature Schnauzer is of German origin and was developed in the 1890s by crossing small specimens of the Standard Schnauzer with the Miniature Pinscher and/or the Affenpinscher.",
+      "Origin": "Of the three Schnauzers, only the Miniature is classified as a terrier, the other two being regarded as working breeds. German in origin, it is believed the Miniature was created in the 1890s by crossing small specimens of the Standard Schnauzer with either the Affenpinscher or Miniature Pinscher – or perhaps both. The breed name comes from the German word Schnauze meaning “snout or muzzle” or perhaps, more specifically from Schnauzbart meaning “a conspicuous moustache,” a characteristic of all Schnauzers. Starting out in life as a tough barnyard ratter, the Miniature Schnauzer’s engaging personality soon won a place indoors for him as a family pet where he’s been firmly entrenched ever since.",
+      "Temperament": "Friendly, intelligent and willing to please, the Miniature Schnauzer is spirited but obedient.",
+      "Activity Level": "Alert and active, the Miniature Schnauzer is a delightful companion and a super watchdog. A daily walk is all the exercise he needs but be forewarned, he’ll keep going as long as you do.",
+      "Coat": "The Miniature sports a hard, wiry outer coat and close undercoat. His non-shedding coat makes him a good choice for fussy housekeepers as well as allergy sufferers.",
+      "Colour": "Black, Black & silver, Salt & pepper",
+      "Grooming": "The head, neck, ears, chest, tail and body coat must be plucked (hand-stripped) for showing. Beard and leg furnishings need frequent combing to keep them free of mats. Some owners avail themselves of the services of a professional groomer to keep that smart Schnauzer appearance.",
+      "Training, Socialization & Breed Specific Traits": "Beware unscrupulous people marketing dogs of non-standard colour, “toy” size, and incorrect coat types as Miniature Schnauzers. These should be avoided, as such practices are disreputable."
+    },
+    "akc_text": {
+      "Summary": "The Miniature Schnauzer, the smallest of the three Schnauzer breeds, is a generally healthy, long-lived, and low-shedding companion. Add an outgoing personality, a portable size, and sporty good looks, and you’ve got an ideal family dog.",
+      "General Appearance": "The Miniature Schnauzer is a robust, active dog of terrier type, resembling his larger cousin, the Standard Schnauzer, in general appearance, and of an alert, active disposition. Faults - Type - Toyishness, ranginess or coarseness.",
+      "Coat": "Double, with hard, wiry, outer coat and close undercoat. The head, neck, ears, chest, tail, and body coat must be plucked. When in show condition, the body coat should be of sufficient length to determine texture. Close covering on neck, ears and skull. Furnishings are fairly thick but not silky. Faults - Coat too soft or too smooth and slick in appearance."
+    }
+  },
+  "_provisional": true
+}

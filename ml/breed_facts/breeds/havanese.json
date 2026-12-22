@@ -1,0 +1,211 @@
+{
+  "id": "havanese",
+  "status": "verified",
+  "reviewed_by": "JihongPark-dev (provisional: owner sign-off, not checked line by line)",
+  "reviewed_on": "2026-12-20",
+  "sources": {
+    "fci": {
+      "title": "FCI breed standard No. 250: Bichon Havanais",
+      "url": "https://www.fci.be/Nomenclature/Standards/250g09-en.pdf"
+    },
+    "rkc": {
+      "title": "The Royal Kennel Club: Havanese breed information",
+      "url": "https://www.royalkennelclub.com/search/breeds-a-to-z/breeds/toy/havanese/"
+    },
+    "ckc": {
+      "title": "Canadian Kennel Club: Havanese breed information",
+      "url": "https://www.ckc.ca/en/breed/havanese/"
+    },
+    "akc": {
+      "title": "American Kennel Club: Havanese breed information",
+      "url": "https://www.akc.org/dog-breeds/havanese/"
+    }
+  },
+  "facts": {
+    "origin": {
+      "value": "Cuba (developed from Western Mediterranean bichon-type dogs)",
+      "src": [
+        "fci"
+      ]
+    },
+    "bred_for": {
+      "value": "Companion and toy dog",
+      "src": [
+        "fci"
+      ]
+    },
+    "height_cm": {
+      "value": [23, 27],
+      "src": [
+        "fci"
+      ]
+    },
+    "coat": {
+      "value": "Very long (12–18 cm), soft, flat or wavy coat with little or no undercoat; many colours",
+      "src": [
+        "fci"
+      ]
+    },
+    "temperament": {
+      "value": "Bright, affectionate, playful and a bit of a clown; loves children",
+      "src": [
+        "fci"
+      ]
+    },
+    "trainability": {
+      "value": "high",
+      "src": [
+        "fci"
+      ]
+    },
+    "energy": {
+      "value": "low",
+      "src": [
+        "rkc"
+      ]
+    },
+    "shedding": {
+      "value": "low",
+      "src": [
+        "rkc"
+      ]
+    },
+    "grooming": {
+      "value": "high",
+      "src": [
+        "rkc"
+      ]
+    },
+    "lifespan_years": {
+      "value": [14, 16],
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "barking": {
+      "value": "high",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    }
+  },
+  "health": [
+    {
+      "condition": "Inherited eye conditions",
+      "note": "Eye screening of breeding dogs (BVA/KC/ISDS Eye Scheme) is recommended for this breed. Ask the breeder for results and your vet about eye checks.",
+      "src": [
+        "rkc"
+      ]
+    },
+    {
+      "condition": "Elbow dysplasia",
+      "note": "Elbow screening of breeding dogs (BVA/KC scheme) is recommended for this breed. Ask your vet if you notice limping or stiffness.",
+      "src": [
+        "rkc"
+      ]
+    }
+  ],
+  "fun_facts": [
+    {
+      "text": "Its common tobacco-brown colour helped spread the legend that the breed came from Havana.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "The old Cuban bloodlines disappeared; today's Havanese descend largely from a few dogs taken from Cuba to the USA.",
+      "src": [
+        "fci",
+        "rkc"
+      ]
+    },
+    {
+      "text": "Havanese have no prey drive, so they tend to get on with all kinds of animals.",
+      "src": [
+        "ckc"
+      ]
+    },
+    {
+      "text": "These small dogs take part in agility and obedience, and some even try herding.",
+      "src": [
+        "ckc"
+      ]
+    },
+    {
+      "text": "Its coat usually grows to a certain length and then stops.",
+      "src": [
+        "ckc"
+      ]
+    },
+    {
+      "text": "Merle is not part of the breed's genetics, so a purebred Havanese is never merle.",
+      "src": [
+        "ckc"
+      ]
+    },
+    {
+      "text": "Many Havanese happily join in swimming, boating and travel with their families.",
+      "src": [
+        "ckc"
+      ]
+    },
+    {
+      "text": "It needs little walking, but loves running around the house and playing fetch or chase.",
+      "src": [
+        "ckc"
+      ]
+    }
+  ],
+  "_review_notes": "Drafted from the FCI standard and Royal Kennel Club page. Lifespan omitted: RKC only states 'over 12 years' (not a range); add from a vet source (e.g. VetCompass) if available.",
+  "_extracted": {
+    "fci": {
+      "brief historical summary": "The breed comes from the Western Mediterranean region and has developed along the Spanish and Italian coastal region. It would seem that these dogs were imported early in Cuba by ocean navigating Italian captains. Erroneously, the most frequent brown colour of these dogs (tobacco) gave birth to the legend which would mean it to be a breed originating from Havana, capital of Cuba. The political events however have led to the total disappearance of the old blood lines of the Havanese in Cuba; apparently a few dogs could be successfully smuggled out from Cuba; their descendants have survived in the U.S.A.",
+      "temperament": "Exceptionally bright he is easy to train as alarm dog. Affectionate, of a happy nature, he is amiable, a charmer, playful and even a bit of a clown. He loves children and plays endlessly with them.",
+      "general appearance": "The Havanese is a sturdy little dog, low on his legs, with long abundant hair, soft and preferably wavy. His movement is lively and elastic.",
+      "size and weight": "Height at the withers: From 23 to 27 cm. Tolerance: from 21 to 29 cm."
+    },
+    "rkc": {
+      "Size": "Small",
+      "Exercise": "Up to 30 minutes per day",
+      "Grooming": "Every day",
+      "Coat length": "Long",
+      "Sheds": "No",
+      "Lifespan": "Over 12 years",
+      "Town or country": "Either"
+    },
+    "rkc_text": [
+      "This member of the Bichon family is the national dog of Cuba and it is thought that he was taken from the Mediterranean to Cuba by Spanish or Italian traders. The breed became more widely known when the Communist regime took control of Cuba and many people fled to the USA taking their dogs with them. The Havanese has the silky textured coat of the other Bichon breeds but comes in a wide variety of colours.",
+      "The Toy breeds are small companion or lap dogs. Many of the Toy breeds were bred for this capacity although some have been placed into this category simply due to their size. They should have friendly personalities and love attention. They do not need a large amount of exercise and some can be finicky eaters.",
+      "Category 0: Breeds with no NBS colour registration options. Read more about Colour Watch.",
+      "Non-breed-standard colour means that the colour is not accepted within the breed standard and whilst some dogs within the breed may be this colour it is advised to only select a dog that fits within the breed standards for all points.",
+      "Colour is only one consideration when picking a breed or individual dog, health and temperament should always be a priority over colour.",
+      "This breed also has a breed club health scheme, with further information available here",
+      "You can also view the inbreeding coefficient calculation for a puppy's parents, or for a dog you're thinking of breeding from.",
+      "You can read more about the breeding for health framework here, and watch this space as we update and progress this framework to apply to your breed",
+      "Currently no points of concern specific to this breed have been identified for special attention by judges, other than those covered routinely by The Kennel Club's breed standard.",
+      "There are not currently any additional breed specific restrictions in place for this breed.",
+      "Looking for a Havanese? Explore our list of puppies and rescue dogs for sale near you.",
+      "Use our Find a Club service to locate a breed club who can offer support and advice for the breed you're interested in.",
+      "The Royal Kennel Club's Find a Puppy service connects you with breeders who have puppies available. Search our register, and let's help you find your new best friend.",
+      "At Royal Kennel Club Pet Insurance, we want you to focus on getting the best possible treatment for your dog without worrying about the cost."
+    ],
+    "ckc_text": {
+      "Summary": "A delightful small breed dog, well known for its happy nature, trainability, and versatility. The Havanese is a double coated breed and has a soft flowing coat. Exceptionally bright and attentive, easily trained and very responsive to praise and treats.",
+      "Origin": "The Havanese is a member of the Toy Dog Category. A sturdy up for anything breed that loves doing whatever their family members are doing. You will see havanese doing agility, obedience and even herding. They are confident and have very high trust in their owner. You may also see them swimming, boating, travelling, and always up for playing. Havanese do not have a prey drive so they get along with all animals and make friends everywhere they go.",
+      "Temperament": "Happy, outgoing and quite trainable, the Havanese is a pleasant and affectionate companion. Responds to positive upbeat training.",
+      "Activity Level": "A sturdy, happy dog who is outgoing and adventerous. Havanese loves to play, and run, and do tricks. They do not require a lot of walking but do have energy and a playful temperment. They will run around the house, the back yard, great at fetch and chase games. They do great at agility and rally.",
+      "Coat": "The coat is long, soft and often has a slight curl to the coat. Often referred to as non shedding, the havanese do not go through seasonal coat changes so their coat does change with the seasons. Much like human hair the The coat is never wirery or course. Because the breed is double coated If not groomed regularly the coat will matt.",
+      "Colour": "Apricot, Black, Black & silver, Black & tan, Black & white, Black brown & white, Black red & white, Black tan & white, Black, tan markings, Blue, Blue tan & white, Brindle, Brindle & white, Champagne, Champagne & white, Chocolate, Chocolate & tan, Chocolate & white, Chocolate sable & white, Chocolate, white & tan, Cream, Cream & champagne, Dark brown, Gold, Gold & champagne, Gold & white, Gold sable & white, Particolour, Red, Red & white, Red black & white, Red brindle & white, Red sable, Red sable & white, Sable, Sable & white, Silver, Silver & white, Tan, White, White & fawn",
+      "Grooming": "Known for their soft and flowing coat, the Havanese coat grows generally grows to a certain length then stops. Many pet homes prefer to maintain a clipped coat which still requires regular brushing to prevent matting.",
+      "Training, Socialization & Breed Specific Traits": "The popularity breed has resulted in breeding practices aimed more at profits then the protection of the breed. Breeding nonstandard small Havanese can result in health issues over time, such as liver and heart over time. Merle’s are not part of the breeds DNA and do not exist in purebred Havanese."
+    },
+    "akc_text": {
+      "Summary": "Havanese, the only dog breed native to Cuba, are cheerful little dogs with a spring in their step and a gleam in their big, brown eyes. These vivacious and sociable companions are becoming especially popular with American city dwellers.",
+      "General Appearance": "The Havanese is a small, sturdy dog of immense charm. The native dog of Cuba, he is beloved as a friendly, intelligent and playful companion. He is slightly longer than tall, with a long, untrimmed, double coat. The Havanese has a short upper arm with moderate shoulder layback and a straight topline that rises slightly from the withers to the croup. The plumed tail is carried arched forward up over the back. The unique springy gait is a result of the breed's structure and playful, spirited personality. These characteristics of temperament, coat, structure and gait are essential to type.",
+      "Coat": "Silky to the touch, the coat is soft and light in texture in both outer and undercoat, although the outer coat carries slightly more weight. The coat is long, abundant and wavy. It stands off the body slightly, but flows with movement. An ideal coat will permit the natural lines of the dog to be seen. Puppy coat may be shorter and have a softer texture than adult coat. The coat may be corded. Corded coats will naturally separate into wavy sections in young dogs and will in time develop into cords. Adult corded dogs will be completely covered with a full coat of tassel-like cords."
+    }
+  },
+  "_provisional": true
+}

@@ -1,0 +1,65 @@
+{
+  "id": "strawberry_pear_lick_mat_spread",
+  "status": "draft",
+  "title": "Strawberry & pear lick-mat spread",
+  "summary": "A smooth fresh fruit purée spread thin on a lick mat for slow snacking.",
+  "kind": "topper",
+  "ingredients": [
+    {
+      "ingredient": "strawberries",
+      "grams": 100,
+      "note": "washed, hulled"
+    },
+    {
+      "ingredient": "pear",
+      "grams": 100,
+      "note": "fresh, cored, seeds removed"
+    }
+  ],
+  "steps": [
+    "Chop the strawberries and pear and blend until completely smooth.",
+    "Spread 1–2 tablespoons thinly over a lick mat.",
+    "Serve straight away, or freeze the mat for an hour for a longer lick."
+  ],
+  "active_minutes": 8,
+  "passive_minutes": 0,
+  "yield": {
+    "count": 12,
+    "unit": "tablespoon"
+  },
+  "life_stages": [
+    "adult",
+    "senior"
+  ],
+  "tags": [
+    "no_cook",
+    "low_calorie",
+    "summer"
+  ],
+  "storage": "Refrigerate in a sealed jar and use within 2 days.",
+  "sources": {
+    "akc_strawberries": {
+      "title": "AKC: Can Dogs Eat Strawberries?",
+      "url": "https://www.akc.org/expert-advice/nutrition/natural-foods/feed-dog-strawberries/"
+    },
+    "akc_pears": {
+      "title": "AKC: Can Dogs Eat Pears?",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-pears/"
+    }
+  },
+  "safety_notes": [
+    {
+      "text": "Wash strawberries and cut them into small pieces; feed in moderation.",
+      "src": [
+        "akc_strawberries"
+      ]
+    },
+    {
+      "text": "Remove the pear core and seeds; use fresh pears, not canned.",
+      "src": [
+        "akc_pears"
+      ]
+    }
+  ],
+  "image_prompt": "A pale pink fruit purée spread across a textured silicone lick mat, a halved pear and strawberries beside it."
+}

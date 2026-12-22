@@ -1,0 +1,63 @@
+{
+  "id": "cod_and_rice_bland_topper",
+  "status": "draft",
+  "title": "Plain cod & rice topper",
+  "summary": "Flaky poached cod folded into white rice, a soft and simple fish topper.",
+  "kind": "topper",
+  "ingredients": [
+    {
+      "ingredient": "cod",
+      "grams": 150,
+      "note": "boneless, skinless fillet"
+    },
+    {
+      "ingredient": "white_rice",
+      "grams": 150
+    },
+    {
+      "ingredient": "water",
+      "grams": 500
+    }
+  ],
+  "steps": [
+    "Gently simmer the cod in the water for 8–10 minutes, until it is opaque and flakes easily.",
+    "Let it cool, then flake it with a fork and check carefully for any bones.",
+    "Fold the flakes into the cooked rice with a spoonful of the cooking water."
+  ],
+  "active_minutes": 15,
+  "passive_minutes": 10,
+  "yield": {
+    "count": 12,
+    "unit": "tablespoon"
+  },
+  "life_stages": [
+    "puppy",
+    "adult",
+    "senior"
+  ],
+  "tags": [
+    "stovetop",
+    "soft",
+    "high_protein"
+  ],
+  "storage": "Refrigerate in a sealed container and use within 3 days.",
+  "sources": {
+    "akc_fish": {
+      "title": "AKC: Can Dogs Eat Fish?",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-fish/"
+    },
+    "akc_rice": {
+      "title": "AKC: Can Dogs Eat Rice?",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-rice/"
+    }
+  },
+  "safety_notes": [
+    {
+      "text": "Cook the fish fully with no oil or seasoning, and remove every bone.",
+      "src": [
+        "akc_fish"
+      ]
+    }
+  ],
+  "image_prompt": "White flakes of poached cod mixed into white rice in a small ceramic bowl, soft daylight."
+}

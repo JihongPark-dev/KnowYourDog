@@ -1,0 +1,212 @@
+{
+  "id": "english_foxhound",
+  "status": "verified",
+  "reviewed_by": "JihongPark-dev (provisional: owner sign-off, not checked line by line)",
+  "reviewed_on": "2026-12-21",
+  "sources": {
+    "fci": {
+      "title": "FCI breed standard No. 159: English Foxhound",
+      "url": "https://www.fci.be/Nomenclature/Standards/159g06-en.pdf"
+    },
+    "rkc": {
+      "title": "The Royal Kennel Club: English Foxhound breed information",
+      "url": "https://www.royalkennelclub.com/search/breeds-a-to-z/breeds/hound/foxhound/"
+    },
+    "ckc": {
+      "title": "Canadian Kennel Club: English Foxhound breed information",
+      "url": "https://www.ckc.ca/en/breed/english-foxhound/"
+    },
+    "akc": {
+      "title": "American Kennel Club: English Foxhound breed information",
+      "url": "https://www.akc.org/dog-breeds/english-foxhound/"
+    }
+  },
+  "facts": {
+    "origin": {
+      "value": "Great Britain",
+      "src": [
+        "fci"
+      ],
+      "auto": true
+    },
+    "bred_for": {
+      "value": "Pack hound for mounted fox hunting",
+      "src": [
+        "fci"
+      ]
+    },
+    "height_cm": {
+      "value": [58.0, 64.0],
+      "src": [
+        "fci"
+      ],
+      "auto": true
+    },
+    "temperament": {
+      "value": "Friendly and non-aggressive, with great stamina",
+      "src": [
+        "fci"
+      ]
+    },
+    "coat": {
+      "value": "Short, dense, weatherproof coat in any recognised hound colour and markings",
+      "src": [
+        "fci"
+      ]
+    },
+    "energy": {
+      "value": "high",
+      "src": [
+        "rkc"
+      ],
+      "auto": true
+    },
+    "grooming": {
+      "value": "low",
+      "src": [
+        "rkc"
+      ],
+      "auto": true
+    },
+    "lifespan_years": {
+      "value": [10, 13],
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "barking": {
+      "value": "high",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "shedding": {
+      "value": "moderate",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "trainability": {
+      "value": "high",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    }
+  },
+  "health": [],
+  "fun_facts": [
+    {
+      "text": "English Foxhounds have been carefully bred for over 200 years, with stud books going back before 1800.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "Masters of Foxhounds kept meticulous breeding records, so a Foxhound's pedigree is easy to trace.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "Great Britain has had more than 250 Foxhound packs.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "The FCI recognised the breed in 1964.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "Foxhounds have traditionally lived and worked as packs, and many hunts bred their own easily recognised type of hound.",
+      "src": [
+        "rkc"
+      ]
+    },
+    {
+      "text": "Every year packs from across the country compete against each other at the Festival of Hunting in Peterborough.",
+      "src": [
+        "rkc"
+      ]
+    },
+    {
+      "text": "Foxhounds are a fairly new sight in British show rings, though they were shown in the USA and Australia long before.",
+      "src": [
+        "rkc"
+      ]
+    },
+    {
+      "text": "When stags became scarce, Britain's landed gentry turned to hunting the more plentiful fox.",
+      "src": [
+        "ckc"
+      ]
+    },
+    {
+      "text": "The first kennel devoted to these hounds dates from 1696, and by 1750 England had 50 Foxhound kennels.",
+      "src": [
+        "ckc"
+      ]
+    },
+    {
+      "text": "Few are kept as family pets: most packs belong to hunt associations and are run several miles a day to stay fit.",
+      "src": [
+        "ckc"
+      ]
+    }
+  ],
+  "_extracted": {
+    "fci": {
+      "brief historical summary": "The English Foxhound has been bred along careful lines for over two hundred years, the stud books published by the Masters of Foxhounds Association of England dating back before 1800; it is an easy matter for any owner of an English Foxhound to trace the pedigree back. The breeding of Foxhounds in England has always been and is still today in hands of the masters of Foxhounds, who kept the most careful records of their breeding operations. Lately, the English Kennel Club has published an interim standard for the Foxhound. The F.C.I has recognized the breed in 1964. There have been over two hundred and fifty packs of Foxhounds in Great Britain.",
+      "temperament": "Stamina and endurance, natural ability to hunt. Friendly and not aggressive.",
+      "general appearance": "Well balanced, powerful and clean cut.",
+      "size and weight": "Height at withers approx. 58-64 cm."
+    },
+    "rkc": {
+      "Size": "Large",
+      "Exercise": "More than 2 hours per day",
+      "Grooming": "Once a week",
+      "Coat length": "Short",
+      "Sheds": "Yes",
+      "Lifespan": "Over 12 years",
+      "Town or country": "Country"
+    },
+    "rkc_text": [
+      "Traditionally, the English Foxhound has always been a pack hound and with many hunts developing their own readily identified 'type'. The annual Festival of Hunting at Peterborough sees the spectacle of exhibits from many packs throughout country in competition.",
+      "Only in the recent past have we seen Foxhounds in the show ring in the UK although they have been established in the show rings of the USA and Australia for much longer.",
+      "Breeds originally used for hunting either by scent or by sight. The scent hounds include the Beagle and Bloodhound and the sight hounds such breeds as the Whippet and Greyhound. Many of them enjoy a significant amount of exercise and can be described as dignified, aloof but trustworthy companions.",
+      "Category 0: Breeds with no NBS colour registration options. Read more about Colour Watch.",
+      "Non-breed-standard colour means that the colour is not accepted within the breed standard and whilst some dogs within the breed may be this colour it is advised to only select a dog that fits within the breed standards for all points.",
+      "Colour is only one consideration when picking a breed or individual dog, health and temperament should always be a priority over colour.",
+      "You can also view the inbreeding coefficient calculation for a puppy's parents, or for a dog you're thinking of breeding from.",
+      "You can read more about the breeding for health framework here, and watch this space as we update and progress this framework to apply to your breed",
+      "Currently no points of concern specific to this breed have been identified for special attention by judges, other than those covered routinely by The Kennel Club breed standard.",
+      "There are not currently any additional breed specific restrictions in place for this breed.",
+      "Looking for a Foxhound? Explore our list of puppies and rescue dogs for sale near you.",
+      "Use our Find a Club service to locate a breed club who can offer support and advice for the breed you're interested in.",
+      "The Royal Kennel Club's Find a Puppy service connects you with breeders who have puppies available. Search our register, and let's help you find your new best friend.",
+      "At Royal Kennel Club Pet Insurance, we want you to focus on getting the best possible treatment for your dog without worrying about the cost."
+    ],
+    "ckc_text": {
+      "Summary": "A rare breed in Canadian show circles, the English Foxhound boasts an ancestry that dates back to the late 1600’s.",
+      "Origin": "Stag hunting was once the sport of Britain’s landed gentry but when stag became scarce, they turned to pursuing the more abundant fox. The farmers’ hounds that were first used were reliable but slow and not suited to working with hunters on horseback. Early hunters wanted a hound with a keen nose, sound paws, speed, enthusiasm and stamina. By selective breeding, hounds were created to meet their demands. The first kennel specializing in these hounds dates to 1696; by 1750 there were 50 Foxhound kennels in England.",
+      "Temperament": "Having been bred for so many generations as pack dogs, Foxhounds are happiest with their own kind. Few are kept as family pets.",
+      "Activity Level": "Today, most Foxhound packs are owned by hunt associations. To keep them in shape for the sport, most are run several miles a day.",
+      "Coat": "The coat is short, dense, hard and glossy.",
+      "Colour": "Black white & tan, Lemon & white, White black & tan",
+      "Grooming": "The handsome sporting hound requires only minimal grooming."
+    },
+    "akc_text": {
+      "Summary": "The English Foxhound is a substantial galloping hound of great stamina. His long legs are straight as a gatepost, and just as sturdy. The back is perfectly level. And the chest is very deep, “girthing” as much as 31 inches on a hound measuring 24 inches at the shoulder, ensuring plenty of lung power for […]",
+      "General Appearance": "Should be of full size, but by no means heavy. Brow pronounced, but not high or sharp. There should be a good length and breadth, sufficient to give in a dog hound a girth in front of the ears of fully 16 inches. The nose should be long (4_ inches) and wide, with open nostrils. Ears set on low and lying close to the cheeks. Most English hounds are \"rounded\" which means that about 1_ inches is taken off the end of the ear. The teeth must meet squarely, either a pig-mouth (overshot) or undershot being a disqualification",
+      "Coat": "Not regarded as very important, so long as the former is a good \"hound color,\" and the latter is short, dense, hard, and glossy. Hound colors are black, tan, and white, or any combination of these three, also the various \"pies\" compounded of white and the color of the hare and badger, or yellow, or tan. The symmetry of the Foxhound is of the greatest importance, and what is known as \"quality\" is highly regarded by all good judges."
+    }
+  },
+  "_review_notes": "Drafted from the FCI standard. Height from FCI 'approx. 58-64 cm' (kept as range). No RKC source; FCI gives no weight; no lifespan source. 2026-12-21 CKC: Fun facts added from the CKC page.",
+  "_provisional": true
+}

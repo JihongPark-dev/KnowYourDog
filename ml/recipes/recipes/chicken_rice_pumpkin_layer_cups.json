@@ -1,0 +1,87 @@
+{
+  "id": "chicken_rice_pumpkin_layer_cups",
+  "status": "draft",
+  "title": "Chicken, rice & pumpkin layer cups",
+  "summary": "Three plain layers of pumpkin, soft rice and shredded chicken, portioned into small cups for an easy special meal.",
+  "kind": "special_meal",
+  "ingredients": [
+    {
+      "ingredient": "chicken_breast",
+      "grams": 150,
+      "note": "cooked, boneless, skinless"
+    },
+    {
+      "ingredient": "white_rice",
+      "grams": 160,
+      "note": "cooked"
+    },
+    {
+      "ingredient": "pumpkin_puree",
+      "grams": 120,
+      "note": "plain, not pie filling"
+    },
+    {
+      "ingredient": "water",
+      "grams": 600
+    }
+  ],
+  "steps": [
+    "Simmer the chicken in the water until cooked through with no pink inside; cool and shred finely.",
+    "Moisten the rice with 3–4 spoonfuls of the cooking water.",
+    "In 4 small cups or containers, spoon a layer of pumpkin, then rice, then chicken on top.",
+    "Serve one cup at room temperature; refrigerate the rest with lids on."
+  ],
+  "active_minutes": 15,
+  "passive_minutes": 15,
+  "yield": {
+    "count": 4,
+    "unit": "portion"
+  },
+  "life_stages": [
+    "puppy",
+    "adult",
+    "senior"
+  ],
+  "tags": [
+    "stovetop",
+    "soft",
+    "sensitive_stomach",
+    "make_ahead"
+  ],
+  "storage": "Refrigerate in a sealed container and use within 3 days, or freeze for up to a month.",
+  "sources": {
+    "akc_chicken": {
+      "title": "AKC: Can Dogs Eat Chicken?",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-chicken/"
+    },
+    "akc_pumpkin": {
+      "title": "AKC: Can Pumpkin Help Dogs With Diarrhea? Benefits, Dosage, & Tips",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-pumpkin-help-with-dog-diarrhea/"
+    },
+    "akc_upset": {
+      "title": "AKC: Best Foods to Soothe Your Dog's Upset Stomach",
+      "url": "https://www.akc.org/expert-advice/nutrition/food-for-dogs-stomach-upset/"
+    }
+  },
+  "safety_notes": [
+    {
+      "text": "Use boneless, skinless chicken with no seasoning, cooked all the way through.",
+      "src": [
+        "akc_chicken"
+      ]
+    },
+    {
+      "text": "Use plain pumpkin only, never pumpkin pie filling.",
+      "src": [
+        "akc_pumpkin"
+      ]
+    },
+    {
+      "text": "Plain chicken, white rice and pumpkin are bland foods often offered for an upset stomach.",
+      "src": [
+        "akc_upset"
+      ]
+    }
+  ],
+  "image_prompt": "Four small clear cups showing neat layers of orange pumpkin, white rice and shredded chicken, on a light counter."
+}

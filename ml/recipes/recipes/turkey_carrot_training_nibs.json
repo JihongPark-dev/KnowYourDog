@@ -1,0 +1,76 @@
+{
+  "id": "turkey_carrot_training_nibs",
+  "status": "draft",
+  "title": "Turkey & carrot training nibs",
+  "summary": "Turkey, carrot and oats pressed thin, baked, then dried low into small chewy nibs.",
+  "kind": "treat",
+  "ingredients": [
+    {
+      "ingredient": "turkey_breast",
+      "grams": 150,
+      "note": "boneless, skinless, no seasoning"
+    },
+    {
+      "ingredient": "carrot",
+      "grams": 60,
+      "note": "peeled, finely grated"
+    },
+    {
+      "ingredient": "oats_dry",
+      "grams": 50,
+      "note": "plain rolled oats"
+    },
+    {
+      "ingredient": "water",
+      "grams": 600
+    }
+  ],
+  "steps": [
+    "Simmer the turkey in the water for about 20 minutes, until cooked through; cool. Heat the oven to 160 °C (325 °F).",
+    "Blend the oats into flour, then blend in the turkey, carrot and 3 tablespoons of the cooking water.",
+    "Press 5 mm thick on parchment, score into 1 cm pieces and bake 20 minutes.",
+    "Lower the oven to 90 °C (200 °F) and dry about 60 minutes more; cool and break apart."
+  ],
+  "active_minutes": 18,
+  "passive_minutes": 100,
+  "yield": {
+    "count": 90,
+    "unit": "bite"
+  },
+  "life_stages": [
+    "adult"
+  ],
+  "tags": [
+    "baked",
+    "chewy",
+    "high_protein",
+    "training_treat",
+    "make_ahead"
+  ],
+  "storage": "Refrigerate in a sealed container and use within 1 week, or freeze for up to a month.",
+  "sources": {
+    "akc_turkey": {
+      "title": "AKC: Can Dogs Eat Turkey? Benefits, Risks, and Safety Tips",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-turkey/"
+    },
+    "akc_carrots": {
+      "title": "AKC: Can Dogs Eat Carrots? Are Carrots Good for Dogs? Can Dogs Have Carrots?",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-carrots/"
+    }
+  },
+  "safety_notes": [
+    {
+      "text": "Take off all skin, fat and bones before using the turkey.",
+      "src": [
+        "akc_turkey"
+      ]
+    },
+    {
+      "text": "Carrots are a low-calorie vegetable; cut or grate them small.",
+      "src": [
+        "akc_carrots"
+      ]
+    }
+  ],
+  "image_prompt": "Small rectangular tan nibs with orange flecks, broken along score lines on parchment."
+}

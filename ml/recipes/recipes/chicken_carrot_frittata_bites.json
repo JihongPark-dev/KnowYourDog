@@ -1,0 +1,72 @@
+{
+  "id": "chicken_carrot_frittata_bites",
+  "status": "draft",
+  "title": "Chicken & carrot frittata bites",
+  "summary": "Mini egg bites with shredded chicken and grated carrot, baked in a muffin tin.",
+  "kind": "treat",
+  "ingredients": [
+    {
+      "ingredient": "egg_for_baking",
+      "grams": 200,
+      "note": "4 eggs"
+    },
+    {
+      "ingredient": "chicken_breast",
+      "grams": 60,
+      "note": "cooked, boneless, skinless, finely shredded"
+    },
+    {
+      "ingredient": "carrot",
+      "grams": 50,
+      "note": "peeled, finely grated"
+    }
+  ],
+  "steps": [
+    "Heat the oven to 180 °C (350 °F) and line mini muffin tins with paper cases.",
+    "Whisk the eggs and stir in the chicken and carrot.",
+    "Spoon into the cases and bake 15–18 minutes until fully set in the middle.",
+    "Cool completely; halve for small dogs."
+  ],
+  "active_minutes": 10,
+  "passive_minutes": 18,
+  "yield": {
+    "count": 24,
+    "unit": "bite"
+  },
+  "life_stages": [
+    "adult",
+    "senior"
+  ],
+  "tags": [
+    "baked",
+    "soft",
+    "high_protein",
+    "make_ahead"
+  ],
+  "storage": "Refrigerate in a sealed container and use within 3 days, or freeze for up to a month.",
+  "sources": {
+    "akc_chicken": {
+      "title": "AKC: Can Dogs Eat Chicken?",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-chicken/"
+    },
+    "akc_eggs": {
+      "title": "AKC: Can Dogs Eat Eggs? Benefits, Risks, and How to Feed Them",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-eggs/"
+    }
+  },
+  "safety_notes": [
+    {
+      "text": "Bake until the egg is cooked all the way through; add no seasoning.",
+      "src": [
+        "akc_eggs"
+      ]
+    },
+    {
+      "text": "Use boneless chicken cooked with no seasoning.",
+      "src": [
+        "akc_chicken"
+      ]
+    }
+  ],
+  "image_prompt": "Mini yellow frittata bites flecked with orange carrot and chicken shreds, on a cooling rack."
+}

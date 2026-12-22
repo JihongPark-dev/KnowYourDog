@@ -1,0 +1,81 @@
+{
+  "id": "salmon_nori_rice_training_coins",
+  "status": "draft",
+  "title": "Salmon, rice & nori training coins",
+  "summary": "A mini sushi-style roll of rice and flaked salmon in plain nori, sliced into thin soft coins.",
+  "kind": "treat",
+  "ingredients": [
+    {
+      "ingredient": "salmon",
+      "grams": 80,
+      "note": "boneless, skin removed; cooked weight"
+    },
+    {
+      "ingredient": "white_rice",
+      "grams": 160,
+      "note": "freshly cooked, sticky"
+    },
+    {
+      "ingredient": "nori",
+      "grams": 3,
+      "note": "1 plain sheet"
+    }
+  ],
+  "steps": [
+    "Bake the salmon at 200 °C (400 °F) for about 15 minutes, until cooked through; cool, remove skin and bones and flake finely.",
+    "Spread the warm rice over the nori sheet, leaving a 2 cm edge, and scatter the salmon on top.",
+    "Roll up tightly, wet the edge to seal, and chill 20 minutes.",
+    "Slice into thin coins with a wet knife, then halve each coin."
+  ],
+  "active_minutes": 18,
+  "passive_minutes": 40,
+  "yield": {
+    "count": 40,
+    "unit": "piece"
+  },
+  "life_stages": [
+    "adult",
+    "senior"
+  ],
+  "tags": [
+    "soft",
+    "high_protein",
+    "training_treat"
+  ],
+  "storage": "Refrigerate in a sealed container and use within 3 days, or freeze portions for up to a month.",
+  "sources": {
+    "akc_salmon": {
+      "title": "AKC: Can Dogs Eat Salmon?",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-salmon/"
+    },
+    "akc_seaweed": {
+      "title": "AKC: Can Dogs Eat Seaweed?",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-seaweed/"
+    },
+    "akc_rice": {
+      "title": "AKC: Can Dogs Eat Rice?",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-rice/"
+    }
+  },
+  "safety_notes": [
+    {
+      "text": "Salmon must be fully cooked and boneless; never feed it raw.",
+      "src": [
+        "akc_salmon"
+      ]
+    },
+    {
+      "text": "Use only small amounts of plain, unseasoned nori, with no soy sauce or salt.",
+      "src": [
+        "akc_seaweed"
+      ]
+    },
+    {
+      "text": "Plain cooked white rice is easy on the stomach.",
+      "src": [
+        "akc_rice"
+      ]
+    }
+  ],
+  "image_prompt": "Small sushi-style coins of white rice and pink salmon wrapped in dark nori, on a slate board."
+}

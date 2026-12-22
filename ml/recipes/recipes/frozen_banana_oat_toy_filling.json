@@ -1,0 +1,82 @@
+{
+  "id": "frozen_banana_oat_toy_filling",
+  "status": "draft",
+  "title": "Frozen banana & oat toy filling",
+  "summary": "Mashed banana and cooked oats studded with blueberries, frozen inside a chew toy.",
+  "kind": "treat",
+  "ingredients": [
+    {
+      "ingredient": "banana",
+      "grams": 120,
+      "note": "ripe, peeled"
+    },
+    {
+      "ingredient": "oats",
+      "grams": 100,
+      "note": "cooked in water, cooled"
+    },
+    {
+      "ingredient": "blueberries",
+      "grams": 30,
+      "note": "washed"
+    }
+  ],
+  "steps": [
+    "Cook the oats in plain water and let them cool.",
+    "Mash the banana into the oats and fold in the blueberries.",
+    "Pack the mix into a hollow chew toy and freeze upright for at least 4 hours.",
+    "Choose a toy that is too large to swallow, supervise while your dog works on it and wash it after each use."
+  ],
+  "active_minutes": 10,
+  "passive_minutes": 240,
+  "yield": {
+    "count": 14,
+    "unit": "tablespoon"
+  },
+  "life_stages": [
+    "adult",
+    "senior"
+  ],
+  "tags": [
+    "frozen",
+    "stovetop",
+    "summer",
+    "make_ahead"
+  ],
+  "storage": "Keep frozen in a sealed container or bag and use within a month.",
+  "sources": {
+    "akc_banana": {
+      "title": "AKC: Can Dogs Eat Bananas? Benefits, Risks, and Safe Serving Tips",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-bananas/"
+    },
+    "akc_blueberries": {
+      "title": "AKC: Can Dogs Eat Blueberries? Benefits, Risks, and Feeding Tips",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-blueberries/"
+    },
+    "akc_oatmeal": {
+      "title": "AKC: Can Dogs Eat Oatmeal? Is Oatmeal Good for Dogs?",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-oatmeal/"
+    }
+  },
+  "safety_notes": [
+    {
+      "text": "Banana is high in sugar, so keep it an occasional treat.",
+      "src": [
+        "akc_banana"
+      ]
+    },
+    {
+      "text": "Cook the oats in plain water with no sugar added.",
+      "src": [
+        "akc_oatmeal"
+      ]
+    },
+    {
+      "text": "Blueberries are a small, bite-sized fruit that dogs can eat.",
+      "src": [
+        "akc_blueberries"
+      ]
+    }
+  ],
+  "image_prompt": "A hollow chew toy packed with frozen creamy banana oatmeal dotted with blueberries."
+}

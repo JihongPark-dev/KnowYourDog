@@ -1,0 +1,210 @@
+{
+  "id": "japanese_spitz",
+  "status": "verified",
+  "reviewed_by": "JihongPark-dev (provisional: owner sign-off, not checked line by line)",
+  "reviewed_on": "2026-12-21",
+  "sources": {
+    "fci": {
+      "title": "FCI breed standard No. 262: Nihon Supittsu",
+      "url": "https://www.fci.be/Nomenclature/Standards/262g05-en.pdf"
+    },
+    "rkc": {
+      "title": "The Royal Kennel Club: Japanese Spitz breed information",
+      "url": "https://www.royalkennelclub.com/search/breeds-a-to-z/breeds/utility/japanese-spitz/"
+    },
+    "ckc": {
+      "title": "Canadian Kennel Club: Japanese Spitz breed information",
+      "url": "https://www.ckc.ca/en/breed/japanese-spitz/"
+    },
+    "akc": {
+      "title": "American Kennel Club: Japanese Spitz breed information",
+      "url": "https://www.akc.org/dog-breeds/japanese-spitz/"
+    }
+  },
+  "facts": {
+    "origin": {
+      "value": "Japan",
+      "src": [
+        "fci"
+      ],
+      "auto": true
+    },
+    "bred_for": {
+      "value": "Companion dog",
+      "src": [
+        "fci"
+      ],
+      "auto": true
+    },
+    "height_cm": {
+      "value": [30.0, 38.0],
+      "src": [
+        "fci"
+      ],
+      "auto": true
+    },
+    "energy": {
+      "value": "moderate",
+      "src": [
+        "rkc"
+      ],
+      "auto": true
+    },
+    "grooming": {
+      "value": "high",
+      "src": [
+        "rkc"
+      ],
+      "auto": true
+    },
+    "temperament": {
+      "value": "Intelligent, cheerful and alert; not noisy",
+      "src": [
+        "fci"
+      ]
+    },
+    "coat": {
+      "value": "Pure white stand-off outer coat over a dense, soft undercoat, with a showy neck frill and plumed tail",
+      "src": [
+        "fci"
+      ]
+    },
+    "lifespan_years": {
+      "value": [10, 14],
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "barking": {
+      "value": "moderate",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "shedding": {
+      "value": "moderate",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "trainability": {
+      "value": "high",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    }
+  },
+  "health": [],
+  "fun_facts": [
+    {
+      "text": "The breed is said to descend from large white German Spitz that reached Japan around 1920 by way of Siberia.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "Japanese Spitz were first shown at a dog show in Tokyo around 1921.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "Between 1925 and about 1936, white Spitz imported from Canada, the USA, Australia and elsewhere were bred in to improve the breed.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "The Japan Kennel Club set its unified standard in 1948; The Kennel Club in the UK recognised the breed in 1977.",
+      "src": [
+        "fci",
+        "rkc"
+      ]
+    },
+    {
+      "text": "Its standard lists noisiness as a fault, so a yappy Japanese Spitz is not typical of the breed.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "The breed became known outside Japan after dogs went to Sweden and then spread on to the rest of Europe.",
+      "src": [
+        "rkc"
+      ]
+    },
+    {
+      "text": "It looks strikingly like a Samoyed, only much smaller.",
+      "src": [
+        "ckc"
+      ]
+    },
+    {
+      "text": "Although white spitz-type dogs were in Japan from about 1900, the breed only became established after World War II.",
+      "src": [
+        "ckc"
+      ]
+    },
+    {
+      "text": "It is still fairly rare in North America.",
+      "src": [
+        "ckc"
+      ]
+    },
+    {
+      "text": "With its sharp hearing, it is quick to alert you when strangers approach.",
+      "src": [
+        "ckc"
+      ]
+    }
+  ],
+  "_review_notes": "Height [30, 38] is the FCI range for males; females are only 'slightly smaller', so the true lower bound for females is unstated. No weight in FCI. Lifespan omitted: RKC only says 'Over 12 years'. 2026-12-21 CKC: Ancestry: CKC says early Japanese white spitz were probably Samoyed descendants; FCI says large white German Spitz via Siberia. Not added; reviewer to decide.",
+  "_extracted": {
+    "fci": {
+      "brief historical summary": "The origin of the Japanese Spitz is said to be the large-sized white German Spitz brought to Japan around 1920 via the continent of Siberia and northeast part of China. Around the year 1921 the breed was first exhibited at a dog show in Tokyo. Subsequently, in 1925, two pairs of white Spitz were imported from Canada, and until around 1936, imports came from Canada, the U.S., Australia and China. Eventually their offspring were crossbred to produce a better breed. After the 2nd World War, the unified breed standard was established by the Japan Kennel Club in 1948 to be valid to the present.",
+      "temperament": "Intelligent, cheerful, keen in sense. Noisy not permitted.",
+      "general appearance": "Covered with profuse pure white coat, with pointed muzzle, triangular pricked ears, and feathering tail over back. The constitution tough and the whole well balanced, its harmonious beauty causing spirit and dignity peculiar to this breed, and expressing elegance. IMPORTANT PROPORTION : The ratio of height at withers to length of body is 10 : 11.",
+      "size and weight": "Height at withers : Dogs 30-38 cm. Bitches slightly smaller than dogs."
+    },
+    "rkc": {
+      "Size": "Small",
+      "Exercise": "Up to 1 hour per day",
+      "Grooming": "Every day",
+      "Coat length": "Medium",
+      "Sheds": "Yes",
+      "Lifespan": "Over 12 years",
+      "Town or country": "Either"
+    },
+    "rkc_text": [
+      "The Japanese Spitz is a relatively modern breed, being recognised by the Japanese Kennel Club in 1948 and then by The Kennel Club in 1977. The Japanese Spitz is a white dog and it is thought by some that Samoyed and White German Spitz were influential in the founding of the breed in the early years of the 20th Century. They became known outside Japan after some were exported to Sweden and from there to other European countries.",
+      "Category 0: Breeds with no NBS colour registration options. Read more about Colour Watch.",
+      "Non-breed-standard colour means that the colour is not accepted within the breed standard and whilst some dogs within the breed may be this colour it is advised to only select a dog that fits within the breed standards for all points.",
+      "Colour is only one consideration when picking a breed or individual dog, health and temperament should always be a priority over colour.",
+      "You can also view the inbreeding coefficient calculation for a puppy's parents, or for a dog you're thinking of breeding from.",
+      "You can read more about the breeding for health framework here, and watch this space as we update and progress this framework to apply to your breed",
+      "Currently no points of concern specific to this breed have been identified for special attention by judges, other than those covered routinely by The Kennel Club's breed standard.",
+      "There are not currently any additional breed specific restrictions in place for this breed.",
+      "Looking for a Japanese Spitz? Explore our list of puppies and rescue dogs for sale near you.",
+      "Use our Find a Club service to locate a breed club who can offer support and advice for the breed you're interested in.",
+      "The Royal Kennel Club's Find a Puppy service connects you with breeders who have puppies available. Search our register, and let's help you find your new best friend.",
+      "At Royal Kennel Club Pet Insurance, we want you to focus on getting the best possible treatment for your dog without worrying about the cost."
+    ],
+    "ckc_text": {
+      "Summary": "Although there were white spitz-like dogs in Japan from about 1900 – probably descendants of the Samoyed – the breed didn’t become established in Japan until after World War II.",
+      "Origin": "Although white Spitz-like dogs were known in Japan from about 1900, the breed didn’t become established until after World War II. Bearing a remarkable physical resemblance to the Samoyed, it is considerably smaller in size. The British Kennel Club recognized the breed in 1977, establishing it in that country as well. It is still rather rare on this continent.",
+      "Temperament": "The breed is known to be lively, affectionate and intelligent.",
+      "Activity Level": "Alert, with acute hearing, the breed is always ready to sound the alarm when strangers approach. The Japanese Spitz enjoys playtime but does not need excessive exercise.",
+      "Coat": "The breed has the typical Spitz double coat with a profuse, standoff outer coat and a soft, dense undercoat.",
+      "Colour": "White",
+      "Grooming": "Regular grooming is important."
+    },
+    "akc_text": {
+      "Summary": "The Japanese Spitz are little comedians who want to make you happy and laugh. They are very loyal and smart and make wonderful companions. Game for adventures, they will tag along on a hike, a car ride, or a trip to the beach or lake. They love their humans and just enjoy being with them."
+    }
+  },
+  "_provisional": true
+}

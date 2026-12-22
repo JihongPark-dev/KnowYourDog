@@ -1,0 +1,76 @@
+{
+  "id": "cod_sweet_potato_training_squares",
+  "status": "draft",
+  "title": "Cod & sweet potato training squares",
+  "summary": "Mild cod mashed with sweet potato and oats, baked soft and cut into tiny squares.",
+  "kind": "treat",
+  "ingredients": [
+    {
+      "ingredient": "cod",
+      "grams": 150,
+      "note": "boneless, skin removed"
+    },
+    {
+      "ingredient": "sweet_potato",
+      "grams": 100,
+      "note": "peeled"
+    },
+    {
+      "ingredient": "oats_dry",
+      "grams": 60,
+      "note": "plain rolled oats"
+    },
+    {
+      "ingredient": "water",
+      "grams": 400
+    }
+  ],
+  "steps": [
+    "Simmer the cod in the water for about 10 minutes, until it flakes; cool and remove every bone. Heat the oven to 175 °C (350 °F).",
+    "Blend the oats into flour and mix with the fish and the cooked, peeled sweet potato into a thick dough.",
+    "Press 1 cm thick into a parchment-lined pan and bake about 25 minutes, until firm.",
+    "Cool, then cut into 1 cm squares."
+  ],
+  "active_minutes": 15,
+  "passive_minutes": 45,
+  "yield": {
+    "count": 80,
+    "unit": "piece"
+  },
+  "life_stages": [
+    "adult",
+    "senior"
+  ],
+  "tags": [
+    "baked",
+    "soft",
+    "training_treat",
+    "make_ahead"
+  ],
+  "storage": "Refrigerate in a sealed container and use within 3 days, or freeze for up to a month.",
+  "sources": {
+    "akc_fish": {
+      "title": "AKC: Can Dogs Eat Fish?",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-fish/"
+    },
+    "akc_sweet_potato": {
+      "title": "AKC: Can Dogs Eat Sweet Potatoes?",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-sweet-potatoes/"
+    }
+  },
+  "safety_notes": [
+    {
+      "text": "Cook fish fully with no oil or seasoning and remove every bone.",
+      "src": [
+        "akc_fish"
+      ]
+    },
+    {
+      "text": "Sweet potato should be cooked, peeled and plain, never raw, and kept to a small share.",
+      "src": [
+        "akc_sweet_potato"
+      ]
+    }
+  ],
+  "image_prompt": "Small orange-tan squares on a wooden board, a fork resting beside them."
+}

@@ -1,0 +1,233 @@
+{
+  "id": "irish_wolfhound",
+  "status": "verified",
+  "reviewed_by": "JihongPark-dev (provisional: owner sign-off, not checked line by line)",
+  "reviewed_on": "2026-12-21",
+  "sources": {
+    "fci": {
+      "title": "FCI breed standard No. 160: Irish Wolfhound",
+      "url": "https://www.fci.be/Nomenclature/Standards/160g10-en.pdf"
+    },
+    "rkc": {
+      "title": "The Royal Kennel Club: Irish Wolfhound breed information",
+      "url": "https://www.royalkennelclub.com/search/breeds-a-to-z/breeds/hound/irish-wolfhound/"
+    },
+    "ckc": {
+      "title": "Canadian Kennel Club: Irish Wolfhound breed information",
+      "url": "https://www.ckc.ca/en/breed/irish-wolfhound/"
+    },
+    "akc": {
+      "title": "American Kennel Club: Irish Wolfhound breed information",
+      "url": "https://www.akc.org/dog-breeds/irish-wolfhound/"
+    }
+  },
+  "facts": {
+    "origin": {
+      "value": "Ireland",
+      "src": [
+        "fci"
+      ],
+      "auto": true
+    },
+    "bred_for": {
+      "value": "Sighthound, once used to hunt wolves, wild boar and deer",
+      "src": [
+        "fci"
+      ]
+    },
+    "energy": {
+      "value": "high",
+      "src": [
+        "rkc"
+      ],
+      "auto": true
+    },
+    "grooming": {
+      "value": "moderate",
+      "src": [
+        "rkc"
+      ],
+      "auto": true
+    },
+    "temperament": {
+      "value": "Gentle, kind and loyal; friendly to people and dogs",
+      "src": [
+        "fci"
+      ]
+    },
+    "coat": {
+      "value": "Rough, hard coat, extra wiry over the eyes and beard; grey, brindle, red, black, white, fawn or wheaten",
+      "src": [
+        "fci"
+      ]
+    },
+    "height_cm": {
+      "value": [71.0, 79.0],
+      "src": [
+        "fci"
+      ],
+      "auto": true
+    },
+    "weight_kg": {
+      "value": [40.5, 54.5],
+      "src": [
+        "fci"
+      ],
+      "auto": true
+    },
+    "lifespan_years": {
+      "value": [6, 8],
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "barking": {
+      "value": "low",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "shedding": {
+      "value": "moderate",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "trainability": {
+      "value": "moderate",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    }
+  },
+  "health": [
+    {
+      "condition": "Recommended health screening",
+      "note": "Breeding dogs of this breed are recommended to have: Eye testing using the BVA/KC/ISDS Eye Scheme. Ask the breeder for results.",
+      "src": [
+        "rkc"
+      ],
+      "auto": true
+    }
+  ],
+  "fun_facts": [
+    {
+      "text": "The breed was already established in Ireland by the 1st century AD, and the first written account of it dates from 391 AD.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "The Irish Wolfhound counts among Ireland's five official national symbols, and the Irish government has granted it heritage status.",
+      "src": [
+        "fci",
+        "ckc"
+      ]
+    },
+    {
+      "text": "Its standard sums up its character as a lamb at home and a lion on the hunt.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "It is the tallest of the sighthounds; the standard aims for males averaging at least 86 cm at the shoulder.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "Irish Wolfhounds got their own classes for the first time at a Dublin show in 1879, and the first breed standard followed in 1885.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "By the late 1700s wolves had died out in Ireland, and after the Great Famine of the 1840s the breed became very rare.",
+      "src": [
+        "rkc"
+      ]
+    },
+    {
+      "text": "Scotsman Captain George Augustus Graham revived the breed, crossing the few survivors with Deerhound, Great Dane and Tibetan Mastiff.",
+      "src": [
+        "rkc",
+        "ckc"
+      ]
+    },
+    {
+      "text": "The breed once came in smooth and rough coats, but only the rough-coated variety survives today.",
+      "src": [
+        "rkc"
+      ]
+    },
+    {
+      "text": "It is believed to descend from the 'cu', a giant rough-coated greyhound of Irish legend that only kings, nobles and poets could own.",
+      "src": [
+        "ckc"
+      ]
+    },
+    {
+      "text": "Giant-breed puppies are hard to raise, so young Wolfhounds need carefully measured exercise to build muscle for their growth.",
+      "src": [
+        "ckc"
+      ]
+    }
+  ],
+  "_review_notes": "FCI gives only a desired minimum height (79 cm males, 71 cm females) and a minimum expected weight (54.5 / 40.5 kg), so height and weight were left out (lone bounds). RKC calls it the tallest hound and 'biggest of all breeds'; not used as a fact. Lifespan omitted: RKC only says 'Under 10 years'. 2026-12-21 CKC: CKC calls it the world's tallest breed; not used (existing fact says tallest sighthound).",
+  "_extracted": {
+    "fci": {
+      "brief historical summary": "Irish Wolfhounds were already well established in Ireland in the first century A.D. The first written account of the breed appears in 391 AD. Irish Wolfhounds are mentioned throughout history intertwined with the great kings of Ireland. The first breed standard was written in 1885 and a breed club formed. In Dublin at the kennel club show in 1879 the first classes were given to the Irish Wolfhound. The Irish Wolfhound is a living symbol of Irish culture and is one of the five official symbols of Ireland and has been granted heritage status by the Government of Ireland.",
+      "temperament": "A Gentle kind loyal hound with a friendly nature towards people and other dogs. “A Lamb in the Home and Lion in the Chase”. A loyal companion.",
+      "general appearance": "The largest and tallest of the sighthounds is a rough coated hound of great size and commanding appearance, including height at shoulder and proportionate length of body, very strong and muscular though gracefully built. Easy and active movement, head and neck proudly carried, long tail and carried lower with a slight curve towards the extremity. A smaller, lighter, parallel type (so called \"of sport\") is in no way either accepted or compliant with the breed standard. It is desired to firmly establish a breed that shall have a minimum average height of 86 cm in the male, showing the required power, activity, courage and symmetry.",
+      "size and weight": "Desired minimum height: males 79 cm females 71 cm Minimum weight expected: males 54,5 kg for 79 cm of size females 40,5 kg for 71 cm of size This weight must increase proportionally with increasing size. This applies to mature hounds."
+    },
+    "rkc": {
+      "Size": "Extra large",
+      "Exercise": "More than 2 hours per day",
+      "Grooming": "More than once a week",
+      "Coat length": "Medium",
+      "Sheds": "Yes",
+      "Lifespan": "Under 10 years",
+      "Town or country": "Country"
+    },
+    "rkc_text": [
+      "Although originally the breed was smooth coated or rough coated, only the rough coated variety exists today. It is thought that Phoenician sailors brought dogs of greyhound type from the Middles East to Ireland and these dogs were crossed with Mastiffs to produce a dog of gigantic size with the speed and strength to see off wolves which were a great threat to livestock in Ireland. By the end of the 18th century the wolf was extinct in Ireland and breed numbers dwindled. With the Great Famine in Ireland 1840s the breed became very rare.",
+      "However, a group of devotees lead by the Scotsman Captain George Augustus Graham developed a breeding programme to revive the breed, with the few Irish Wolfhounds which had survived using outcrosses with the heavier type of Deerhound, the Great Dane and the Tibetan Mastiff. The Irish Wolfhound is reputed to be the tallest of the hound breeds and the biggest of all breeds. Despite his size he is gentle and calm: truly a gentle giant.",
+      "Breeds originally used for hunting either by scent or by sight. The scent hounds include the Beagle and Bloodhound and the sight hounds such breeds as the Whippet and Greyhound. Many of them enjoy a significant amount of exercise and can be described as dignified, aloof but trustworthy companions.",
+      "Category 0: Breeds with no NBS colour registration options. Read more about Colour Watch.",
+      "Non-breed-standard colour means that the colour is not accepted within the breed standard and whilst some dogs within the breed may be this colour it is advised to only select a dog that fits within the breed standards for all points.",
+      "Colour is only one consideration when picking a breed or individual dog, health and temperament should always be a priority over colour.",
+      "This breed also has a breed club health scheme, with further information available here.",
+      "This breed can be affected by conformational concerns, more information can be found here.",
+      "You can also view the inbreeding coefficient calculation for a puppy's parents, or for a dog you're thinking of breeding from.",
+      "You can read more about the breeding for health framework here, and watch this space as we update and progress this framework to apply to your breed",
+      "There are not currently any additional breed specific restrictions in place for this breed.",
+      "Looking for an Irish Wolfhound? Explore our list of puppies and rescue dogs for sale near you.",
+      "Use our Find a Club service to locate a breed club who can offer support and advice for the breed you're interested in.",
+      "The Royal Kennel Club's Find a Puppy service connects you with breeders who have puppies available. Search our register, and let's help you find your new best friend.",
+      "At Royal Kennel Club Pet Insurance, we want you to focus on getting the best possible treatment for your dog without worrying about the cost."
+    ],
+    "ckc_text": {
+      "Summary": "One of the world’s tallest dogs, the Irish Wolfhound is believed to be directly descended from the ‘cu,’ a large, rough-coated greyhound that had been known in Ireland from pre-Christian times.",
+      "Origin": "The Irish Wolfhound, the world’s tallest breed of dog, is believed to have descended from the ‘cu,’ a giant, rough-coated type of Greyhound known in Ireland from pre-Christian times. The cu was renowned in story and legend as a ferocious dog in battle, a tenacious courser of large game and a trustworthy guardian. Ownership of the cu was restricted to kings, nobles and poets. When the last wolf left Ireland, it was said the Irish Wolfhound vanished with it but Capt. G.A. Graham, a Scottish officer in the British army, made it his life’s work to search out specimens of the breed and, with the help of other interested fanciers, re-establish the breed to its former size and type. The breed has been named the national dog of Ireland.",
+      "Temperament": "They are protective of home and family, fond of children and courageous in the commission of his self-appointed tasks. These giants are among the gentlest of breeds but because of their size, require supervision around children.",
+      "Activity Level": "They are hounds that hunt by sight. Athletes that require large, preferably fenced areas to grow out as puppies and to maintain health as adults. They must be kept exercised with a lean body weight to encourage longevity. Obedience training is recommended.",
+      "Coat": "The Irish Wolfhound’s coat is rough and hard on the body, legs and head. It is especially long and wiry over the eyes and underjaw.",
+      "Colour": "Black, Black brindle, Brindle, Brown, Brown brindle, Fawn, Fawn brindle, Grey, Grey brindle, Red, Red brindle, Wheaten, Wheaten & brindle, White, Yellow, Yellow brindle",
+      "Grooming": "The rough coat needs frequent brushing and some trimming (ideally hand-stripping) to maintain the correct outline.",
+      "Training, Socialization & Breed Specific Traits": "Giant breed dogs are difficult to grow from puppy to adult. Careful exercise is required to build muscle to support their growth and to maintain their health as an adult.",
+      "Health": "Many breeds including the IW are prone to Dilated Cardiomyopathy and Osteosarcoma. Due to their deep chest they are susceptible to pneumonia and Gastric Torsion. There’s no magic breeding to guarantee a perfectly healthy dog but a combination of selective breeding, full health screening & proper feeding, exercise & care, will help your dog have a long happy life."
+    },
+    "akc_text": {
+      "Summary": "The calm, dignified, and kindly Irish Wolfhound is the tallest of all AKC breeds. Once fearless big-game hunters capable of dispatching a wolf in single combat, Wolfhounds today are the most serene and agreeable of companions.",
+      "General Appearance": "Of great size and commanding appearance, the Irish Wolfhound is remarkable in combining power and swiftness with keen sight. The largest and tallest of the galloping hounds, in general type he is a rough-coated, Greyhound-like breed; very muscular, strong though gracefully built; movements easy and active; head and neck carried high, the tail carried with an upward sweep with a slight curve towards the extremity. The minimum height and weight of dogs should be 32 inches and 120 pounds; of bitches, 30 inches and 105 pounds; these to apply only to hounds over 18 months of age. Anything below this should be debarred from competition. Great size, including height at shoulder and proportionate length of body, is the desideratum to be aimed at, and it is desired to firmly establish a race that shall average from 32 to 34 inches in dogs, showing the requisite power, activity, courage and symmetry.",
+      "Coat": "Rough and hard on body, legs and head; especially wiry and long over eyes and underjaw."
+    }
+  },
+  "_provisional": true
+}

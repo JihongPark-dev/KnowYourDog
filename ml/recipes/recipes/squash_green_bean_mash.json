@@ -1,0 +1,71 @@
+{
+  "id": "squash_green_bean_mash",
+  "status": "draft",
+  "title": "Butternut squash & green bean mash",
+  "summary": "Sweet roasted butternut squash mashed with soft green beans, a cozy low-calorie spoonful.",
+  "kind": "topper",
+  "ingredients": [
+    {
+      "ingredient": "butternut_squash",
+      "grams": 200,
+      "note": "peeled, seeds removed, cubed"
+    },
+    {
+      "ingredient": "green_beans",
+      "grams": 100,
+      "note": "plain, ends trimmed"
+    },
+    {
+      "ingredient": "water",
+      "grams": 400
+    }
+  ],
+  "steps": [
+    "Peel the squash, scoop out all seeds and cut it into small cubes; trim the green beans.",
+    "Simmer the squash and beans in the water for 12–15 minutes until both are very tender.",
+    "Drain, mash together and cool before serving a spoonful on top of food."
+  ],
+  "active_minutes": 10,
+  "passive_minutes": 15,
+  "yield": {
+    "count": 18,
+    "unit": "tablespoon"
+  },
+  "life_stages": [
+    "adult",
+    "senior"
+  ],
+  "tags": [
+    "stovetop",
+    "low_calorie",
+    "soft",
+    "winter",
+    "make_ahead"
+  ],
+  "storage": "Refrigerate in a sealed container and use within 3 days, or freeze in portions for up to 1 month.",
+  "sources": {
+    "akc_green_beans": {
+      "title": "AKC: Can Dogs Eat Green Beans?",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-have-green-beans/"
+    },
+    "akc_squash": {
+      "title": "AKC: Can Dogs Eat Squash?",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-squash/"
+    }
+  },
+  "safety_notes": [
+    {
+      "text": "Cook squash plain and take off the seeds and skin first.",
+      "src": [
+        "akc_squash"
+      ]
+    },
+    {
+      "text": "Keep green beans plain and unsalted; they make a low-calorie filler.",
+      "src": [
+        "akc_green_beans"
+      ]
+    }
+  ],
+  "image_prompt": "A smooth orange butternut squash mash flecked with chopped green beans in a rustic bowl."
+}

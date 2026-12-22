@@ -1,0 +1,65 @@
+{
+  "id": "lickmat_egg_squash_spread",
+  "status": "draft",
+  "title": "Egg & squash lick-mat spread",
+  "summary": "Hard-boiled egg mashed into plain cooked butternut squash for a soft, golden spread.",
+  "kind": "treat",
+  "ingredients": [
+    {
+      "ingredient": "egg",
+      "grams": 50,
+      "note": "hard-boiled, peeled"
+    },
+    {
+      "ingredient": "butternut_squash",
+      "grams": 120,
+      "note": "cooked, seeds and skin removed"
+    }
+  ],
+  "steps": [
+    "Mash the leftover plain cooked squash until smooth.",
+    "Grate or mash the egg very finely and stir it in.",
+    "Spread about one tablespoon thinly on a lick mat."
+  ],
+  "active_minutes": 6,
+  "passive_minutes": 0,
+  "yield": {
+    "count": 10,
+    "unit": "tablespoon"
+  },
+  "life_stages": [
+    "puppy",
+    "adult",
+    "senior"
+  ],
+  "tags": [
+    "no_cook",
+    "soft"
+  ],
+  "storage": "Keep covered in the fridge and use within 3 days.",
+  "sources": {
+    "akc_eggs": {
+      "title": "AKC: Can Dogs Eat Eggs? Benefits, Risks, and How to Feed Them",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-eggs/"
+    },
+    "akc_squash": {
+      "title": "AKC: Can Dogs Eat Squash?",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-squash/"
+    }
+  },
+  "safety_notes": [
+    {
+      "text": "Eggs must be cooked and served with no seasoning.",
+      "src": [
+        "akc_eggs"
+      ]
+    },
+    {
+      "text": "Serve squash cooked and plain, with the seeds and skin removed.",
+      "src": [
+        "akc_squash"
+      ]
+    }
+  ],
+  "image_prompt": "A lick mat covered with a thin golden-orange layer of mashed squash and egg."
+}

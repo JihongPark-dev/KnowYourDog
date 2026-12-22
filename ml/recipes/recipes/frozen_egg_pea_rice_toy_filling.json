@@ -1,0 +1,83 @@
+{
+  "id": "frozen_egg_pea_rice_toy_filling",
+  "status": "draft",
+  "title": "Frozen egg, pea & rice toy filling",
+  "summary": "Plain scrambled egg with white rice and peas, packed into a chew toy and frozen.",
+  "kind": "treat",
+  "ingredients": [
+    {
+      "ingredient": "egg",
+      "grams": 100,
+      "note": "2 eggs, scrambled dry with no seasoning"
+    },
+    {
+      "ingredient": "white_rice",
+      "grams": 80,
+      "note": "cooked, plain"
+    },
+    {
+      "ingredient": "peas",
+      "grams": 40,
+      "note": "frozen, cooked plain"
+    }
+  ],
+  "steps": [
+    "Scramble the eggs in a dry nonstick pan until fully set, with nothing added, then cool.",
+    "Chop the egg small and mix it with the rice and peas.",
+    "Pack the mix into a hollow chew toy and freeze upright for at least 4 hours.",
+    "Choose a toy that is too large to swallow, supervise while your dog works on it and wash it after each use."
+  ],
+  "active_minutes": 15,
+  "passive_minutes": 240,
+  "yield": {
+    "count": 16,
+    "unit": "tablespoon"
+  },
+  "life_stages": [
+    "adult",
+    "senior"
+  ],
+  "tags": [
+    "frozen",
+    "stovetop",
+    "high_protein",
+    "summer",
+    "make_ahead"
+  ],
+  "storage": "Keep frozen in a sealed container and use within a month; never refreeze thawed pieces.",
+  "sources": {
+    "akc_eggs": {
+      "title": "AKC: Can Dogs Eat Eggs? Benefits, Risks, and How to Feed Them",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-eggs/"
+    },
+    "akc_peas": {
+      "title": "AKC: Can Dogs Eat Peas?",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-peas/"
+    },
+    "akc_rice": {
+      "title": "AKC: Can Dogs Eat Rice?",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-rice/"
+    }
+  },
+  "safety_notes": [
+    {
+      "text": "Cook eggs through and leave out any seasoning.",
+      "src": [
+        "akc_eggs"
+      ]
+    },
+    {
+      "text": "Plain white rice cooked in water is gentle on the stomach.",
+      "src": [
+        "akc_rice"
+      ]
+    },
+    {
+      "text": "Use fresh or frozen peas in small amounts; canned peas are too salty.",
+      "src": [
+        "akc_peas"
+      ]
+    }
+  ],
+  "image_prompt": "A chew toy stuffed with a frozen mix of yellow scrambled egg, white rice and bright green peas."
+}

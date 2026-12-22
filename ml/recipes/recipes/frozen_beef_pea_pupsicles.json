@@ -1,0 +1,86 @@
+{
+  "id": "frozen_beef_pea_pupsicles",
+  "status": "draft",
+  "title": "Beef & pea pupsicles",
+  "summary": "Small paper-cup pops of plain beef, peas and carrot set in their own cooking water.",
+  "kind": "treat",
+  "ingredients": [
+    {
+      "ingredient": "lean_beef",
+      "grams": 60,
+      "note": "cooked, unseasoned, fat drained"
+    },
+    {
+      "ingredient": "peas",
+      "grams": 40,
+      "note": "frozen"
+    },
+    {
+      "ingredient": "carrot",
+      "grams": 40,
+      "note": "peeled, diced small"
+    },
+    {
+      "ingredient": "water",
+      "grams": 400
+    }
+  ],
+  "steps": [
+    "Simmer the beef, peas and carrot in the water for 15 minutes until the beef is cooked through (71 °C / 160 °F).",
+    "Cool, then skim off and discard any fat on top.",
+    "Divide between 8 small paper cups (no sticks) and freeze for at least 5 hours.",
+    "Peel off the paper before serving. Serve one at a time outdoors or on a mat, and stay nearby while your dog eats it."
+  ],
+  "active_minutes": 15,
+  "passive_minutes": 300,
+  "yield": {
+    "count": 8,
+    "unit": "piece"
+  },
+  "life_stages": [
+    "adult",
+    "senior"
+  ],
+  "tags": [
+    "frozen",
+    "stovetop",
+    "summer",
+    "make_ahead"
+  ],
+  "storage": "Keep frozen in a sealed container and use within a month; never refreeze thawed pieces.",
+  "sources": {
+    "akc_beef": {
+      "title": "AKC: Can Dogs Eat Hamburgers?",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-hamburger/"
+    },
+    "akc_carrot": {
+      "title": "AKC: Can Dogs Eat Carrots? Are Carrots Good for Dogs? Can Dogs Have Carrots?",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-carrots/"
+    },
+    "akc_peas": {
+      "title": "AKC: Can Dogs Eat Peas?",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-peas/"
+    }
+  },
+  "safety_notes": [
+    {
+      "text": "Cook the beef plain, with no onion, garlic, salt or toppings, and break it up small.",
+      "src": [
+        "akc_beef"
+      ]
+    },
+    {
+      "text": "Use fresh or frozen peas in small amounts; canned peas are too salty.",
+      "src": [
+        "akc_peas"
+      ]
+    },
+    {
+      "text": "Plain carrot is a low-calorie, crunchy vegetable for dogs.",
+      "src": [
+        "akc_carrot"
+      ]
+    }
+  ],
+  "image_prompt": "Small frozen cylinders of light broth with beef crumbles, green peas and orange carrot cubes, paper cups peeled away."
+}

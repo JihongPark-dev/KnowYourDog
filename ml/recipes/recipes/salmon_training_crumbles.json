@@ -1,0 +1,72 @@
+{
+  "id": "salmon_training_crumbles",
+  "status": "draft",
+  "title": "Salmon training crumbles",
+  "summary": "A thin baked salmon and oat sheet broken into tiny crumbles for quick training rewards.",
+  "kind": "treat",
+  "ingredients": [
+    {
+      "ingredient": "salmon",
+      "grams": 150,
+      "note": "boneless, skinless fillet"
+    },
+    {
+      "ingredient": "egg_for_baking",
+      "grams": 50,
+      "note": "1 egg"
+    },
+    {
+      "ingredient": "oats_dry",
+      "grams": 60,
+      "note": "blended into oat flour"
+    }
+  ],
+  "steps": [
+    "Heat the oven to 160 °C (320 °F) and line a baking tray.",
+    "Flake the cooked salmon, checking for bones, then mash it with the egg and oat flour.",
+    "Spread very thin (about 5 mm) on the tray and bake 25–30 minutes, until firm and dry.",
+    "Cool completely, then break into tiny crumbles."
+  ],
+  "active_minutes": 15,
+  "passive_minutes": 30,
+  "yield": {
+    "count": 80,
+    "unit": "bite"
+  },
+  "life_stages": [
+    "adult",
+    "senior"
+  ],
+  "tags": [
+    "baked",
+    "high_protein",
+    "training_treat",
+    "make_ahead"
+  ],
+  "storage": "Once fully cooled, keep in a sealed container in the fridge for up to a week, or freeze for up to a month.",
+  "sources": {
+    "akc_salmon": {
+      "title": "AKC: Can Dogs Eat Salmon?",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-salmon/"
+    },
+    "akc_egg": {
+      "title": "AKC: Can Dogs Eat Eggs? Benefits, Risks, and How to Feed Them",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-eggs/"
+    }
+  },
+  "safety_notes": [
+    {
+      "text": "Salmon must be fully cooked and boneless; never feed it raw.",
+      "src": [
+        "akc_salmon"
+      ]
+    },
+    {
+      "text": "Serve eggs cooked and plain, with no seasoning.",
+      "src": [
+        "akc_egg"
+      ]
+    }
+  ],
+  "image_prompt": "Small golden-pink crumbles of baked salmon and oat on a tray, a few scattered beside a treat pouch."
+}

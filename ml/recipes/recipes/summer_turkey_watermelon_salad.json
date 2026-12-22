@@ -1,0 +1,85 @@
+{
+  "id": "summer_turkey_watermelon_salad",
+  "status": "draft",
+  "title": "Summer turkey & watermelon salad",
+  "summary": "Turkey with lettuce, cucumber and a few seedless watermelon cubes, a light picnic plate served now and then as part of a meal.",
+  "kind": "special_meal",
+  "ingredients": [
+    {
+      "ingredient": "turkey_breast",
+      "grams": 150,
+      "note": "cooked, skinless, boneless, diced small"
+    },
+    {
+      "ingredient": "lettuce",
+      "grams": 40,
+      "note": "washed, chopped"
+    },
+    {
+      "ingredient": "cucumber",
+      "grams": 80,
+      "note": "diced small"
+    },
+    {
+      "ingredient": "watermelon",
+      "grams": 60,
+      "note": "seedless, no rind, diced small"
+    }
+  ],
+  "steps": [
+    "Chop the lettuce and dice the cucumber and watermelon, removing any seeds and all rind.",
+    "Toss with the diced turkey and divide into 4 portions.",
+    "Serve it now and then in place of part of a regular meal; it is not a complete diet."
+  ],
+  "active_minutes": 10,
+  "passive_minutes": 0,
+  "yield": {
+    "count": 4,
+    "unit": "portion"
+  },
+  "life_stages": [
+    "adult",
+    "senior"
+  ],
+  "tags": [
+    "no_cook",
+    "summer",
+    "low_calorie"
+  ],
+  "storage": "Refrigerate in a sealed container and use within 3 days.",
+  "sources": {
+    "akc_turkey": {
+      "title": "AKC: Can Dogs Eat Turkey? Benefits, Risks, and Safety Tips",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-turkey/"
+    },
+    "akc_watermelon": {
+      "title": "AKC: Can Dogs Eat Watermelon? Benefits, Risks, and Safe Serving Tips",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-watermelon/"
+    },
+    "akc_lettuce": {
+      "title": "AKC: Can Dogs Eat Lettuce?",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-lettuce/"
+    }
+  },
+  "safety_notes": [
+    {
+      "text": "Take off the turkey skin and fat and check there are no bones.",
+      "src": [
+        "akc_turkey"
+      ]
+    },
+    {
+      "text": "Remove all watermelon seeds and the rind.",
+      "src": [
+        "akc_watermelon"
+      ]
+    },
+    {
+      "text": "Wash plain lettuce and chop it; keep the amount modest, as too much may cause diarrhea.",
+      "src": [
+        "akc_lettuce"
+      ]
+    }
+  ],
+  "image_prompt": "A light salad of diced turkey, chopped lettuce, cucumber cubes and red watermelon cubes in a shallow bowl, sunny picnic setting."
+}

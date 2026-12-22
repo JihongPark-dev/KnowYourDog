@@ -1,0 +1,71 @@
+{
+  "id": "frozen_beef_bell_pepper_cubes",
+  "status": "draft",
+  "title": "Frozen beef & red pepper cubes",
+  "summary": "Plain cooked beef and finely diced red bell pepper frozen in water for a colourful savoury cube.",
+  "kind": "treat",
+  "ingredients": [
+    {
+      "ingredient": "lean_beef",
+      "grams": 60,
+      "note": "cooked, unseasoned, fat drained"
+    },
+    {
+      "ingredient": "bell_pepper",
+      "grams": 60,
+      "note": "no stem or seeds, diced small"
+    },
+    {
+      "ingredient": "water",
+      "grams": 250
+    }
+  ],
+  "steps": [
+    "Brown the beef in a dry nonstick pan until no pink remains (71 °C / 160 °F); drain off the fat and cool.",
+    "Divide the beef and diced pepper between 16 ice-cube spaces.",
+    "Top up with water and freeze for at least 4 hours.",
+    "Serve one at a time outdoors or on a mat, and stay nearby while your dog eats it."
+  ],
+  "active_minutes": 15,
+  "passive_minutes": 240,
+  "yield": {
+    "count": 16,
+    "unit": "cube"
+  },
+  "life_stages": [
+    "adult",
+    "senior"
+  ],
+  "tags": [
+    "frozen",
+    "stovetop",
+    "high_protein",
+    "summer"
+  ],
+  "storage": "Keep frozen in a sealed container and use within a month; never refreeze thawed pieces.",
+  "sources": {
+    "akc_beef": {
+      "title": "AKC: Can Dogs Eat Hamburgers?",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-hamburger/"
+    },
+    "akc_bell_pepper": {
+      "title": "AKC: Can Dogs Eat Bell Peppers? Benefits, Risks, and Serving Tips",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-bell-peppers/"
+    }
+  },
+  "safety_notes": [
+    {
+      "text": "Cook the beef plain, with no onion, garlic, salt or toppings, and break it up small.",
+      "src": [
+        "akc_beef"
+      ]
+    },
+    {
+      "text": "Remove the stem and seeds from the bell pepper; a large amount can upset the stomach.",
+      "src": [
+        "akc_bell_pepper"
+      ]
+    }
+  ],
+  "image_prompt": "Ice cubes with crumbled brown beef and bright red pepper dice frozen inside."
+}

@@ -1,0 +1,65 @@
+{
+  "id": "snuffle_mat_chicken_pea_scatter",
+  "status": "draft",
+  "title": "Snuffle-mat chicken & pea scatter",
+  "summary": "Tiny cubes of plain chicken and thawed peas to scatter in a snuffle mat for a sniffing game.",
+  "kind": "treat",
+  "ingredients": [
+    {
+      "ingredient": "chicken_breast",
+      "grams": 50,
+      "note": "cooked, boneless, skinless, unseasoned"
+    },
+    {
+      "ingredient": "peas",
+      "grams": 30,
+      "note": "frozen, thawed"
+    }
+  ],
+  "steps": [
+    "Cut leftover plain chicken into very small cubes.",
+    "Thaw the peas under cool running water and pat dry.",
+    "Scatter one portion through a snuffle mat."
+  ],
+  "active_minutes": 8,
+  "passive_minutes": 0,
+  "yield": {
+    "count": 4,
+    "unit": "portion"
+  },
+  "life_stages": [
+    "adult",
+    "senior"
+  ],
+  "tags": [
+    "no_cook",
+    "high_protein",
+    "training_treat"
+  ],
+  "storage": "Keep covered in the fridge and use within 3 days.",
+  "sources": {
+    "akc_chicken": {
+      "title": "AKC: Can Dogs Eat Chicken?",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-chicken/"
+    },
+    "akc_peas": {
+      "title": "AKC: Can Dogs Eat Peas?",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-peas/"
+    }
+  },
+  "safety_notes": [
+    {
+      "text": "Use plain cooked chicken: boneless, skinless and unseasoned.",
+      "src": [
+        "akc_chicken"
+      ]
+    },
+    {
+      "text": "Use fresh or frozen peas, not canned ones, which are too salty.",
+      "src": [
+        "akc_peas"
+      ]
+    }
+  ],
+  "image_prompt": "A snuffle mat with small white chicken cubes and green peas hidden among the fabric strips."
+}

@@ -1,0 +1,88 @@
+{
+  "id": "turkey_squash_cottage_pie",
+  "status": "draft",
+  "title": "Turkey cottage pie with squash top",
+  "summary": "Diced turkey with green beans and celery under a smooth butternut squash mash, a winter dish for occasional meal swaps.",
+  "kind": "special_meal",
+  "ingredients": [
+    {
+      "ingredient": "turkey_breast",
+      "grams": 200,
+      "note": "cooked, skinless, boneless, diced small"
+    },
+    {
+      "ingredient": "green_beans",
+      "grams": 80,
+      "note": "cooked, cut short"
+    },
+    {
+      "ingredient": "celery",
+      "grams": 40,
+      "note": "chopped small"
+    },
+    {
+      "ingredient": "butternut_squash",
+      "grams": 250,
+      "note": "peeled, seeded, cooked, mashed plain"
+    }
+  ],
+  "steps": [
+    "Simmer the chopped celery and green beans in plain water until soft, then drain.",
+    "Mix them with the diced cooked turkey and spread in a small baking dish.",
+    "Top with the plain mashed squash and bake at 180 °C (350 °F) for 15–20 minutes.",
+    "Cool to lukewarm and spoon out small portions.",
+    "Serve it now and then in place of part of a regular meal; it is not a complete diet."
+  ],
+  "active_minutes": 20,
+  "passive_minutes": 30,
+  "yield": {
+    "count": 5,
+    "unit": "portion"
+  },
+  "life_stages": [
+    "adult",
+    "senior"
+  ],
+  "tags": [
+    "baked",
+    "high_protein",
+    "winter",
+    "make_ahead"
+  ],
+  "storage": "Refrigerate in a sealed container and use within 3 days, or freeze portions for up to a month.",
+  "sources": {
+    "akc_turkey": {
+      "title": "AKC: Can Dogs Eat Turkey? Benefits, Risks, and Safety Tips",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-turkey/"
+    },
+    "akc_squash": {
+      "title": "AKC: Can Dogs Eat Squash?",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-squash/"
+    },
+    "akc_celery": {
+      "title": "AKC: Can Dogs Eat Celery? Benefits, Risks, and Serving Tips",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-celery/"
+    }
+  },
+  "safety_notes": [
+    {
+      "text": "Take off the turkey skin and fat and check there are no bones.",
+      "src": [
+        "akc_turkey"
+      ]
+    },
+    {
+      "text": "Remove the squash seeds and skin and cook it plain.",
+      "src": [
+        "akc_squash"
+      ]
+    },
+    {
+      "text": "Wash the celery and cut it into bite-size pieces to prevent choking.",
+      "src": [
+        "akc_celery"
+      ]
+    }
+  ],
+  "image_prompt": "A rustic cottage pie with a smooth pale orange squash topping, served portion showing white turkey and green beans."
+}

@@ -1,0 +1,220 @@
+{
+  "id": "pembroke_welsh_corgi",
+  "status": "verified",
+  "reviewed_by": "JihongPark-dev (provisional: owner sign-off, not checked line by line)",
+  "reviewed_on": "2026-12-20",
+  "sources": {
+    "fci": {
+      "title": "FCI breed standard No. 39: Welsh Corgi (Pembroke)",
+      "url": "https://www.fci.be/Nomenclature/Standards/039g01-en.pdf"
+    },
+    "rkc": {
+      "title": "The Royal Kennel Club: Pembroke Welsh Corgi breed information",
+      "url": "https://www.royalkennelclub.com/search/breeds-a-to-z/breeds/pastoral/welsh-corgi-pembroke/"
+    },
+    "ckc": {
+      "title": "Canadian Kennel Club: Pembroke Welsh Corgi breed information",
+      "url": "https://www.ckc.ca/en/breed/pembroke-welsh-corgi/"
+    },
+    "akc": {
+      "title": "American Kennel Club: Pembroke Welsh Corgi breed information",
+      "url": "https://www.akc.org/dog-breeds/pembroke-welsh-corgi/"
+    }
+  },
+  "facts": {
+    "weight_kg": {
+      "value": [9.0, 12.0],
+      "src": [
+        "fci"
+      ],
+      "auto": true
+    },
+    "height_cm": {
+      "value": [25.0, 30.0],
+      "src": [
+        "fci"
+      ],
+      "auto": true
+    },
+    "origin": {
+      "value": "Great Britain",
+      "src": [
+        "fci"
+      ],
+      "auto": true
+    },
+    "bred_for": {
+      "value": "Herding dog (sheepdog)",
+      "src": [
+        "fci"
+      ]
+    },
+    "energy": {
+      "value": "moderate",
+      "src": [
+        "rkc"
+      ],
+      "auto": true
+    },
+    "grooming": {
+      "value": "moderate",
+      "src": [
+        "rkc"
+      ],
+      "auto": true
+    },
+    "temperament": {
+      "value": "Bold, workmanlike, outgoing and friendly",
+      "src": [
+        "fci"
+      ]
+    },
+    "coat": {
+      "value": "Medium-length straight coat with dense undercoat; red, sable, fawn or black and tan, white markings allowed",
+      "src": [
+        "fci"
+      ]
+    },
+    "lifespan_years": {
+      "value": [12, 13],
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "barking": {
+      "value": "high",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "shedding": {
+      "value": "high",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "trainability": {
+      "value": "high",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    }
+  },
+  "health": [
+    {
+      "condition": "Recommended health screening",
+      "note": "Breeding dogs of this breed are recommended to have: Hip testing (for hip dysplasia) using the BVA/KC Hip Dysplasia Scheme. Ask the breeder for results.",
+      "src": [
+        "rkc"
+      ],
+      "auto": true
+    }
+  ],
+  "fun_facts": [
+    {
+      "text": "The Pembroke has enjoyed royal patronage since King George VI, a tradition carried on by Queen Elizabeth II.",
+      "src": [
+        "rkc"
+      ]
+    },
+    {
+      "text": "Some Pembrokes are born with a natural bobtail; since 2008 the Kennel Club has recorded this on registration certificates.",
+      "src": [
+        "rkc"
+      ]
+    },
+    {
+      "text": "The Pembroke is the smaller cousin of the Cardigan Corgi, with a shorter body, smaller ears and straighter front legs.",
+      "src": [
+        "rkc"
+      ]
+    },
+    {
+      "text": "Its Spitz-type ancestors may have come with Flemish weavers who settled in Pembrokeshire in the 12th century.",
+      "src": [
+        "ckc"
+      ]
+    },
+    {
+      "text": "In 1933 the Duke of York, later King George VI, bought a Pembroke puppy for his daughters from the Rozavel kennel.",
+      "src": [
+        "ckc"
+      ]
+    },
+    {
+      "text": "Both Corgi breeds were shown as one until Britain gave them separate breed status in 1934.",
+      "src": [
+        "ckc"
+      ]
+    },
+    {
+      "text": "Pembrokes worked on Welsh farms for centuries, driving cattle to market and guarding homesteads.",
+      "src": [
+        "ckc"
+      ]
+    },
+    {
+      "text": "Owners say the two big challenges are shedding and a love of food that can lead to weight gain.",
+      "src": [
+        "ckc"
+      ]
+    }
+  ],
+  "_review_links": [
+    "https://en.wikipedia.org/wiki/Pembroke_Welsh_Corgi"
+  ],
+  "_review_notes": "Drafted from the FCI standard and/or Royal Kennel Club page. Wikidata lifespan removed; RKC says 'over 12 years'.",
+  "_extracted": {
+    "fci": {
+      "temperament": "Bold in outlook, workmanlike. Outgoing and friendly never nervous or aggressive. HEAD Head foxy in shape and appearance, with alert, intelligent expression CRANIAL REGION: Skull: Fairly wide and flat between ears. Stop: Moderate. FACIAL REGION: Nose: Black. Muzzle: Slightly tapering. St-FCI N° 39 / 06.10.2026 Jaws/Teeth: Strong with perfect, regular and complete scissor bite, i.e. upper teeth closely overlapping the lower teeth and set square to the jaws. EYES : Well set, round, medium size, brown, blending with colour of coat. EARS : Pricked, medium sized, slightly rounded. Line drawn from tip of nose through eye should, if extended, pass through, or close to tip of ear.",
+      "general appearance": "Low set, strong, sturdily built, alert and active, giving impression of substance and stamina in small space.",
+      "size and weight": "Height at the withers: Approximately 25 – 30 cm. Weight: Males: 10-12 kg. Females: 9-11 kg."
+    },
+    "rkc": {
+      "Size": "Small",
+      "Exercise": "Up to 1 hour per day",
+      "Grooming": "More than once a week",
+      "Coat length": "Short",
+      "Sheds": "Yes",
+      "Lifespan": "Over 12 years",
+      "Town or country": "Either"
+    },
+    "rkc_text": [
+      "Slightly smaller than the Cardigan, not quite as long in body and with a smaller ear and straighter front legs, the Pembroke was traditionally docked, but that differentiation no longer exists since the docking ban. However some breeders have worked hard to produce natural bobtails. The Pembroke has always been the more popular breed, perhaps helped by the Royal patronage it has received since the reign of King George VI and carried on by Queen Elizabeth II.",
+      "The Pastoral Group consists of herding dogs that are associated with working cattle, sheep, reindeer and other cloven footed animals.",
+      "Usually this type of dog has a weatherproof double coat to protect it from the elements when working in severe conditions. Breeds such as the Collie family, Old English Sheepdogs and Samoyeds who have been herding reindeer for centuries are but a few included in this group.",
+      "Category 0: Breeds with no NBS colour registration options. Read more about Colour Watch.",
+      "Non-breed-standard colour means that the colour is not accepted within the breed standard and whilst some dogs within the breed may be this colour it is advised to only select a dog that fits within the breed standards for all points.",
+      "Colour is only one consideration when picking a breed or individual dog, health and temperament should always be a priority over colour.",
+      "You can also view the inbreeding coefficient calculation for a puppy's parents, or for a dog you're thinking of breeding from.",
+      "You can read more about the breeding for health framework here, and watch this space as we update and progress this framework to apply to your breed",
+      "Currently no points of concern specific to this breed have been identified for special attention by judges, other than those covered routinely by The Kennel Club breed standard.",
+      "In October 2008, our board agreed to record puppies that are born with naturally bobbed tails on registration certificates. The decision was made in order to help breeders identify which dogs or lines carry the tailless gene. The word bobtail is the only description of the tail which is accepted. The description of any other tail length or tails which are not naturally bobbed, such as full tail or legally docked will not be recorded. Confirmation of the tail status of puppies must be accompanied by veterinary certification (on practice headed paper) and sent with the litter registration form. As veterinary certification is required to record the status, this service is not available online.",
+      "Looking for a Welsh Corgi (Pembroke)? Explore our list of puppies and rescue dogs for sale near you.",
+      "Use our Find a Club service to locate a breed club who can offer support and advice for the breed you're interested in.",
+      "The Royal Kennel Club's Find a Puppy service connects you with breeders who have puppies available. Search our register, and let's help you find your new best friend.",
+      "At Royal Kennel Club Pet Insurance, we want you to focus on getting the best possible treatment for your dog without worrying about the cost."
+    ],
+    "ckc_text": {
+      "Summary": "The foxy Pembroke Welsh Corgi has always had enormous appeal; working the farms, driving cattle to market and guarding the Welsh homesteads for many centuries.",
+      "Origin": "Historians theorize that ancestors of the Pembroke Welsh Corgi are recorded as early as the 10th Century. They are thought to further descend from members of the Spitz family, likely brought to Wales when Flemish weavers settled in the Welsh county of Pembrokeshire in the 12th century. Whatever its ancestry, the foxy Pembroke has always had enormous appeal; working the farms, driving cattle to market and guarding the Welsh homesteads for many centuries. Royal patronage brought the breed international fame. In 1933, King George VI, then Duke of York, purchased a Pembroke Corgi puppy from Thelma Gray, Rozavel Kennels, for his daughters. Queen Elizabeth’s keen interest in the breed continues to this day. At one time, both Corgi breeds were shown as one, despite fanciers of each variety maintaining separation – Britain granted them separate breed status in 1934. The Pembroke is smaller and more foxy in appearance than its Cardigan cousin. It can be born tailless or be docked.",
+      "Temperament": "Intelligent, charming and affectionate in nature, the Pembroke is alert and vigilant but kindly.",
+      "Activity Level": "An active breed, it makes a fine family companion in any setting where it gets lots of outdoor exercise as befits a herding dog.",
+      "Coat": "The thick, coarse outer coat is medium in length with a slightly thicker and longer ruff around the neck, chest and shoulders. The breed has a weather-resistant undercoat that sheds seasonally. It requires no trimming except to tidy the feet.",
+      "Colour": "Black & tan, Black white & tan, Fawn, Fawn & white, Fawn sable, Fawn sable & white, Red, Red & white, Red sable, Red sable & white, Red white & sable, Sable, Sable & white",
+      "Grooming": "Regular brushing keeps the coat shiny clean and helps to minimize seasonal shedding.",
+      "Training, Socialization & Breed Specific Traits": "Owners of the PWC agree that shedding and their love of food leading to obesity are the primary challenges to owning this breed.",
+      "Health": "The PWC is a relatively healthy breed but reputable breeders should screen for Hip Dysplasia and Eye abnormalities prior to breeding. Additional tests can also include vonWillebrands Disease and Degenerative Myelopathy. Intervertebral Disk Disease (IVDD) can also show up like in any achondroplastic breed. Maintaining proper weight and appropriate exercise can help to prevent many health issues."
+    },
+    "akc_text": {
+      "Summary": "Among the most agreeable of all small housedogs, the Pembroke Welsh Corgi is a strong, athletic, and lively little herder who is affectionate and companionable without being needy. They are one of the world’s most popular herding breeds.",
+      "General Appearance": "Low-set, strong, sturdily built and active, giving an impression of substance and stamina in a small space. Should not be so low and heavy-boned as to appear coarse or overdone, nor so light-boned as to appear racy. Outlook bold, but kindly. Expression intelligent and interested. Never shy nor vicious.",
+      "Coat": "Medium length; short, thick, weather- resistant undercoat with a coarser, longer outer coat. Over-all length varies, with slightly thicker and longer ruff around the neck, chest and on the shoulders. The body coat lies flat. Hair is slightly longer on back of forelegs and underparts and somewhat fuller and longer on rear of hindquarters. The coat is preferably straight, but some waviness is permitted. This breed has a shedding coat, and seasonal lack of undercoat should not be too severely penalized, providing the hair is glossy, healthy and well groomed. A wiry, tightly marcelled coat is very faulty, as is an overly short, smooth and thin coat. Very Serious Fault - Fluffies - a coat of extreme length with exaggerated feathering on ears, chest, legs and feet, underparts and hindquarters. Trimming such a coat does not make it any more acceptable. The Corgi should be shown in its natural condition, with no trimming permitted except to tidy the feet, and, if desired, remove the whiskers."
+    }
+  },
+  "_provisional": true
+}

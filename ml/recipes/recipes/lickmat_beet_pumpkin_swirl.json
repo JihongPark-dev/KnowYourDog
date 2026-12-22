@@ -1,0 +1,65 @@
+{
+  "id": "lickmat_beet_pumpkin_swirl",
+  "status": "draft",
+  "title": "Beet & pumpkin lick-mat swirl",
+  "summary": "Plain pumpkin with a small swirl of mashed cooked beet for a bright two-tone lick mat.",
+  "kind": "treat",
+  "ingredients": [
+    {
+      "ingredient": "pumpkin_puree",
+      "grams": 120,
+      "note": "plain, not pie filling"
+    },
+    {
+      "ingredient": "beets",
+      "grams": 20,
+      "note": "boiled plain, peeled, cooled"
+    }
+  ],
+  "steps": [
+    "Mash the cooked beet very smooth.",
+    "Spread about one tablespoon of pumpkin on a lick mat.",
+    "Dot a little beet on top and drag a spoon through it to swirl."
+  ],
+  "active_minutes": 5,
+  "passive_minutes": 0,
+  "yield": {
+    "count": 9,
+    "unit": "tablespoon"
+  },
+  "life_stages": [
+    "adult",
+    "senior"
+  ],
+  "tags": [
+    "no_cook",
+    "soft",
+    "low_calorie"
+  ],
+  "storage": "Keep covered in the fridge and use within 3 days.",
+  "sources": {
+    "akc_pumpkin": {
+      "title": "AKC: Can Pumpkin Help Dogs With Diarrhea? Benefits, Dosage, & Tips",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-pumpkin-help-with-dog-diarrhea/"
+    },
+    "akc_beets": {
+      "title": "AKC: Can Dogs Eat Beets?",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-beets/"
+    }
+  },
+  "safety_notes": [
+    {
+      "text": "Use plain pumpkin only, never pumpkin pie filling.",
+      "src": [
+        "akc_pumpkin"
+      ]
+    },
+    {
+      "text": "Keep beets plain and peeled; red urine for a day afterwards is harmless.",
+      "src": [
+        "akc_beets"
+      ]
+    }
+  ],
+  "image_prompt": "A lick mat with an orange pumpkin layer swirled with deep magenta beet."
+}

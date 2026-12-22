@@ -1,0 +1,82 @@
+{
+  "id": "frozen_chicken_rice_toy_filling",
+  "status": "draft",
+  "title": "Frozen chicken & rice toy filling",
+  "summary": "A plain chicken, rice and pumpkin mix packed into a stuffable rubber toy and frozen.",
+  "kind": "treat",
+  "ingredients": [
+    {
+      "ingredient": "chicken_breast",
+      "grams": 50,
+      "note": "cooked, boneless, skinless, finely shredded"
+    },
+    {
+      "ingredient": "white_rice",
+      "grams": 50,
+      "note": "cooked"
+    },
+    {
+      "ingredient": "pumpkin_puree",
+      "grams": 60,
+      "note": "plain, not pie filling"
+    }
+  ],
+  "steps": [
+    "Mix the shredded chicken, rice and pumpkin together and divide it into 6 small portions.",
+    "Pack one portion into a stuffable rubber toy, pressing it in firmly; wrap and freeze the rest separately.",
+    "Freeze for at least 3 hours before giving the toy."
+  ],
+  "active_minutes": 10,
+  "passive_minutes": 180,
+  "yield": {
+    "count": 6,
+    "unit": "portion"
+  },
+  "life_stages": [
+    "puppy",
+    "adult",
+    "senior"
+  ],
+  "tags": [
+    "frozen",
+    "sensitive_stomach",
+    "make_ahead",
+    "summer"
+  ],
+  "storage": "Keep frozen in a sealed container and use within a month.",
+  "sources": {
+    "akc_chicken": {
+      "title": "AKC: Can Dogs Eat Chicken?",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-chicken/"
+    },
+    "akc_pumpkin": {
+      "title": "AKC: Can Pumpkin Help Dogs With Diarrhea? Benefits, Dosage, & Tips",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-pumpkin-help-with-dog-diarrhea/"
+    },
+    "akc_upset": {
+      "title": "AKC: Best Foods to Soothe Your Dog's Upset Stomach",
+      "url": "https://www.akc.org/expert-advice/nutrition/food-for-dogs-stomach-upset/"
+    }
+  },
+  "safety_notes": [
+    {
+      "text": "Use boneless, skinless chicken with no seasoning, cooked all the way through.",
+      "src": [
+        "akc_chicken"
+      ]
+    },
+    {
+      "text": "Use plain pumpkin only, never pumpkin pie filling.",
+      "src": [
+        "akc_pumpkin"
+      ]
+    },
+    {
+      "text": "Plain chicken, white rice and pumpkin are bland foods often offered for an upset stomach.",
+      "src": [
+        "akc_upset"
+      ]
+    }
+  ],
+  "image_prompt": "A red hollow rubber dog toy stuffed with a frozen mix of shredded chicken, rice and orange pumpkin, on a kitchen counter."
+}

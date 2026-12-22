@@ -1,0 +1,75 @@
+{
+  "id": "radish_pear_matchsticks",
+  "status": "draft",
+  "title": "Radish & pear matchsticks",
+  "summary": "Thin matchsticks of pear, cucumber and a little peeled radish for a crisp, juicy snack.",
+  "kind": "treat",
+  "ingredients": [
+    {
+      "ingredient": "radish",
+      "grams": 25,
+      "note": "peeled, greens removed"
+    },
+    {
+      "ingredient": "pear",
+      "grams": 80,
+      "note": "core and seeds removed"
+    },
+    {
+      "ingredient": "cucumber",
+      "grams": 80
+    }
+  ],
+  "steps": [
+    "Core the pear and remove every seed; peel the radish.",
+    "Cut the pear, cucumber and radish into thin, short matchsticks.",
+    "Toss together and serve a small handful."
+  ],
+  "active_minutes": 10,
+  "passive_minutes": 0,
+  "yield": {
+    "count": 5,
+    "unit": "portion"
+  },
+  "life_stages": [
+    "adult",
+    "senior"
+  ],
+  "tags": [
+    "no_cook",
+    "crunchy",
+    "low_calorie"
+  ],
+  "storage": "Best served fresh; cover and refrigerate leftovers for up to 2 days.",
+  "sources": {
+    "akc_radish": {
+      "title": "AKC: Can Dogs Eat Radishes?",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-radishes/"
+    },
+    "akc_pear": {
+      "title": "AKC: Can Dogs Eat Pears?",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-pears/"
+    }
+  },
+  "safety_notes": [
+    {
+      "text": "Peel radishes and chop them small; never feed the greens, horseradish or wild radish.",
+      "src": [
+        "akc_radish"
+      ]
+    },
+    {
+      "text": "Start with a small amount of radish, since some dogs do not like the taste.",
+      "src": [
+        "akc_radish"
+      ]
+    },
+    {
+      "text": "Remove the pear seeds and core; fresh pears only, as canned ones are too sugary.",
+      "src": [
+        "akc_pear"
+      ]
+    }
+  ],
+  "image_prompt": "A neat pile of thin pale pear, green cucumber and white radish matchsticks in a small bowl."
+}

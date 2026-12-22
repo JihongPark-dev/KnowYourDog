@@ -1,0 +1,83 @@
+{
+  "id": "mango_oat_crunch_biscuits",
+  "status": "draft",
+  "title": "Mango oat crunch biscuits",
+  "summary": "Crisp little biscuits with a golden mango colour, rolled thin and cut into small shapes.",
+  "kind": "treat",
+  "ingredients": [
+    {
+      "ingredient": "mango",
+      "grams": 120,
+      "note": "peeled, pit removed, puréed"
+    },
+    {
+      "ingredient": "oats_dry",
+      "grams": 200,
+      "note": "blended into oat flour"
+    },
+    {
+      "ingredient": "egg_for_baking",
+      "grams": 50,
+      "note": "1 egg"
+    }
+  ],
+  "steps": [
+    "Heat the oven to 170 °C (340 °F) and line a baking tray.",
+    "Blend the mango smooth, then mix with the oat flour and egg into a firm dough.",
+    "Roll about 5 mm thick between two sheets of baking paper and cut small shapes.",
+    "Bake 25–30 minutes until firm, then leave in the switched-off oven for 1 hour to crisp.",
+    "Cool completely before serving."
+  ],
+  "active_minutes": 20,
+  "passive_minutes": 90,
+  "yield": {
+    "count": 45,
+    "unit": "cookie"
+  },
+  "life_stages": [
+    "adult",
+    "senior"
+  ],
+  "tags": [
+    "baked",
+    "crunchy",
+    "make_ahead",
+    "summer"
+  ],
+  "storage": "Keep in an airtight container in the fridge for up to a week, or freeze for up to a month.",
+  "sources": {
+    "akc_eggs": {
+      "title": "AKC: Can Dogs Eat Eggs? Benefits, Risks, and How to Feed Them",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-eggs/"
+    },
+    "akc_mango": {
+      "title": "AKC: Can Dogs Eat Mango?",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-mango/"
+    },
+    "akc_oatmeal": {
+      "title": "AKC: Can Dogs Eat Oatmeal? Is Oatmeal Good for Dogs?",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-oatmeal/"
+    }
+  },
+  "safety_notes": [
+    {
+      "text": "Peel the mango and discard the pit, which can choke a dog or block the gut.",
+      "src": [
+        "akc_mango"
+      ]
+    },
+    {
+      "text": "Pick plain oats with no added sugar.",
+      "src": [
+        "akc_oatmeal"
+      ]
+    },
+    {
+      "text": "Bake until the egg is cooked all the way through; add no seasoning.",
+      "src": [
+        "akc_eggs"
+      ]
+    }
+  ],
+  "image_prompt": "Small sunny-yellow biscuits cut into star and bone shapes with a rustic oat texture, on baking paper."
+}

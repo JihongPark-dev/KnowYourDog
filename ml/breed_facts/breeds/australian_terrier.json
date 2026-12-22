@@ -1,0 +1,209 @@
+{
+  "id": "australian_terrier",
+  "status": "verified",
+  "reviewed_by": "JihongPark-dev (provisional: owner sign-off, not checked line by line)",
+  "reviewed_on": "2026-12-21",
+  "sources": {
+    "fci": {
+      "title": "FCI breed standard No. 8: Australian Terrier",
+      "url": "https://www.fci.be/Nomenclature/Standards/008g03-en.pdf"
+    },
+    "rkc": {
+      "title": "The Royal Kennel Club: Australian Terrier breed information",
+      "url": "https://www.royalkennelclub.com/search/breeds-a-to-z/breeds/terrier/australian-terrier/"
+    },
+    "ckc": {
+      "title": "Canadian Kennel Club: Australian Terrier breed information",
+      "url": "https://www.ckc.ca/en/breed/australian-terrier/"
+    },
+    "akc": {
+      "title": "American Kennel Club: Australian Terrier breed information",
+      "url": "https://www.akc.org/dog-breeds/australian-terrier/"
+    }
+  },
+  "facts": {
+    "origin": {
+      "value": "Australia",
+      "src": [
+        "fci"
+      ],
+      "auto": true
+    },
+    "bred_for": {
+      "value": "Working terrier, a helper and companion to settlers; kept down rodents and vermin",
+      "src": [
+        "fci",
+        "rkc"
+      ]
+    },
+    "energy": {
+      "value": "moderate",
+      "src": [
+        "rkc"
+      ],
+      "auto": true
+    },
+    "grooming": {
+      "value": "moderate",
+      "src": [
+        "rkc"
+      ],
+      "auto": true
+    },
+    "temperament": {
+      "value": "Loyal and even-tempered, with strong terrier character",
+      "src": [
+        "fci"
+      ]
+    },
+    "coat": {
+      "value": "Harsh, straight, untrimmed topcoat about 6 cm long with a neck ruff; blue and tan, or sandy or red",
+      "src": [
+        "fci"
+      ]
+    },
+    "lifespan_years": {
+      "value": [11, 15],
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "barking": {
+      "value": "moderate",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "shedding": {
+      "value": "low",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "trainability": {
+      "value": "high",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    }
+  },
+  "health": [],
+  "fun_facts": [
+    {
+      "text": "It is considered Australia's first home-grown breed, and one of few terriers created outside the UK.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "It shares its roots with the Australian Silky Terrier: both descend from Broken Coated Terriers of Tasmania, New South Wales and Victoria.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "Its ancestors are thought to be British terriers such as the Skye and Scottish Terrier, with the Dandie Dinmont, Yorkshire or Cairn also named.",
+      "src": [
+        "fci",
+        "rkc"
+      ]
+    },
+    {
+      "text": "In the early 1800s Tasmanian settlers bred blue-sheened, tan-marked terriers of about ten pounds that were famous as watchdogs.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "One of the smallest working terriers, it was bred to help settlers through rough times and terrain, including keeping vermin down.",
+      "src": [
+        "fci",
+        "rkc"
+      ]
+    },
+    {
+      "text": "A breed standard for the Australian Terrier was fixed in 1896.",
+      "src": [
+        "ckc"
+      ]
+    },
+    {
+      "text": "In Australia it kept down vermin and small animals and was even used to hunt snakes.",
+      "src": [
+        "ckc"
+      ]
+    },
+    {
+      "text": "Its likely ancestors include the old Black and Tan Terrier, forerunner of today's Manchester Terrier.",
+      "src": [
+        "ckc"
+      ]
+    },
+    {
+      "text": "Fans call it a big dog in a small body.",
+      "src": [
+        "ckc"
+      ]
+    },
+    {
+      "text": "Its hunting instinct is so strong that once it chases a cat or small animal it won't stop, so it shouldn't run loose; it's also a fine jumper.",
+      "src": [
+        "ckc"
+      ]
+    }
+  ],
+  "_extracted": {
+    "fci": {
+      "brief historical summary": "Although produced from British ancestors, the Australian Terrier is one of the few breeds in the terrier group to have been developed outside the United Kingdom. It can also rightly claim to be the first breed developed in Australia. It appears reasonably certain that both the Australian Silky Terrier and Australian Terrier had a common ancestry from stock in Tasmania, New South Wales and Victoria, namely the Broken Coated Terriers. It is assumed this type of dog originated from a mixture of British breeds, namely: the Skye Terrier, Scottish Terrier (Aberdeen) and the Dandie Dinmont Terrier. At intervals the Yorkshire Terrier was introduced. It is reported that in the early 1800's free settlers around Campbelltown and Ross in Tasmania were breeding broken coated dogs of a blue sheen body colour and tan markings. They were renowned for their prowess as watchdogs and weighed about ten pounds.",
+      "temperament": "Essentially a working terrier, but its loyalty and even disposition make it equally suitable as a companion dog.",
+      "general appearance": "A sturdy low-set dog, rather long in proportion to height with strong Terrier character, alertness, activity and soundness. Its untrimmed, harsh coat with definite ruff around the neck extending to the breastbone and its long strong head assist in developing its hard bitten, rugged appearance. St-FCI n°8- 05.12.2012",
+      "size and weight": "Height at the withers: The desirable height is approximately 25 cms, , with bitches slightly less. Weight: The desirable weight is approximately 6,5 kgs for dogs, with bitches slightly less."
+    },
+    "rkc": {
+      "Size": "Small",
+      "Exercise": "Up to 1 hour per day",
+      "Grooming": "More than once a week",
+      "Coat length": "Medium",
+      "Sheds": "Yes",
+      "Lifespan": "Over 12 years",
+      "Town or country": "Either"
+    },
+    "rkc_text": [
+      "The breed was probably developed from native British terriers taken to Australia by settlers in the 19th century – It is thought that the Scottish Terrier, Skye and Cairn played their part in the breed's development. He was used by settlers to keep down rodents and other vermin in their new territory.",
+      "Dogs originally bred and used for hunting vermin. 'Terrier' comes from the Latin word Terra, meaning earth. This hardy collection of dogs were selectively bred to be extremely brave and tough, and to pursue fox, badger, rat and otter (to name but a few) above and below ground. Dogs of terrier type have been known here since ancient times, and as early as the Middle Ages, these game breeds were portrayed by writers and painters.",
+      "Category 0: Breeds with no NBS colour registration options. Read more about Colour Watch.",
+      "Non-breed-standard colour means that the colour is not accepted within the breed standard and whilst some dogs within the breed may be this colour it is advised to only select a dog that fits within the breed standards for all points.",
+      "Colour is only one consideration when picking a breed or individual dog, health and temperament should always be a priority over colour.",
+      "You can also view the inbreeding coefficient calculation for a puppy's parents, or for a dog you're thinking of breeding from.",
+      "You can read more about the breeding for health framework here, and watch this space as we update and progress this framework to apply to your breed",
+      "Currently no points of concern specific to this breed have been identified for special attention by judges, other than those covered routinely by The Kennel Club's breed standard.",
+      "There are not currently any additional breed specific restrictions in place for this breed.",
+      "Looking for an Australian Terrier? Explore our list of puppies and rescue dogs for sale near you.",
+      "Use our Find a Club service to locate a breed club who can offer support and advice for the breed you're interested in.",
+      "The Royal Kennel Club's Find a Puppy service connects you with breeders who have puppies available. Search our register, and let's help you find your new best friend.",
+      "At Royal Kennel Club Pet Insurance, we want you to focus on getting the best possible treatment for your dog without worrying about the cost."
+    ],
+    "ckc_text": {
+      "Summary": "A small terrier with a body longer that height. The Australian Terrier was bred as a working terrier, although equally suited as a companion due to its loyalty and even disposition.",
+      "Origin": "The Australian Terrier was the first Australian-bred dog to be recognized and shown in Australia and the only terrier developed outside the British Isles. Though opinions differ, most historians agree that breeds used to develop these rugged little dogs included the precursor to the Dandie Dinmont Terrier, Skye Terrier, Yorkshire Terrier and the old Black and Tan (today’s Manchester). The Irish and Cairn Terriers may also have been used. Through these crosses, a standard was set for the breed in 1896. The breed was used to control vermin, small animals, as a snake hunter as well as a watch dog and loyal companion in Australia.",
+      "Temperament": "Tough, smart, alert, courageous with a healthy helping of self-confidence, the Australian Terrier is noted for being friendly and affectionate with humans. Good with children and seniors though like many terriers, they may be aggressive with other dogs.",
+      "Activity Level": "Should never run loose as their instinct to hunt is very strong and they will not stop when chasing a small animal or cat. They have a high energy level and require regular exercise including a few walks a day along with playtime, to prevent boredom. Excellent jumpers and natural watchdogs that do not do well left outside nor confined in a run.",
+      "Coat": "The breed is double coated with a harsh outer coat about 2 ½ inches (6.5 cm) long and a soft undercoat. Longer hair forms the ruff around the neck and the chest apron whereas the feet and ears are trimmed short and the topknot is fine and soft.",
+      "Colour": "Blue & tan, Grey blue & tan, Red, Sandy, Steel blue & tan",
+      "Grooming": "Body coat is harsh and requires a thorough brushing for routine care. Aussies are a hand stripped terrier however they may be clippered by a groomer every few months.",
+      "Training, Socialization & Breed Specific Traits": "The Australian Terrier has been described as a big dog in a small body. They do well in all companion and performance events especially if you make it fun.",
+      "Health": "Overall, the Australian Terrier is a sturdy breed with few health problems. Responsible breeders check their breeding stock prior to breeding. As with all breeds owners should check the skin and ears when brushing, trim their nails and brush their teeth on a regular basis."
+    },
+    "akc_text": {
+      "Summary": "The diminutive Australian Terrier is plucky, spirited, and smart—how did they fit so much dog into such a bitty package? Upbeat and lively, the self-assured Aussie approaches life with plenty of the old-time terrier curiosity and grit.",
+      "General Appearance": "A small, sturdy, medium-boned working terrier, rather long in proportion to height with pricked ears and docked tail. Blue and tan, solid sandy or solid red in color, with harsh-textured outer coat, a distinctive ruff and apron, and a soft, silky topknot. As befits their heritage as versatile workers, Australian Terriers are sound and free moving with good reach and drive. Their expression keen and intelligent; their manner spirited and self-assured.",
+      "Coat": "Outer Coat - Harsh and straight; 2_ inches all over the body except the tail, pasterns, rear legs from the hocks down, and the feet which are kept free of long hair. Hair on the ears is kept very short. Undercoat - Short and soft. Furnishings - Softer than body coat. The neck is well furnished with hair, which forms a protective ruff blending into the apron. The forelegs are slightly feathered to the pasterns. Topknot - Covering only the top of the skull; of finer and softer texture than the rest of the coat."
+    }
+  },
+  "_review_notes": "Height and weight removed: FCI gives only 'approximately 25 cm' and 'approximately 6.5 kg' for dogs, bitches slightly less (no range). FCI and RKC differ slightly on ancestry (FCI: Skye, Scottish, Dandie Dinmont, Yorkshire; RKC: Scottish, Skye, Cairn). Lifespan omitted: RKC only states 'Over 12 years'. 2026-12-21: removed single-value height_cm 25, weight_kg 6.5 (D-011 addendum 2: one value is not a range). 2026-12-21 CKC: CKC calls it the ONLY terrier developed outside the British Isles (existing fact says 'one of few', per FCI); CKC also names Black and Tan (Manchester), Irish and Cairn among ancestors.",
+  "_provisional": true
+}

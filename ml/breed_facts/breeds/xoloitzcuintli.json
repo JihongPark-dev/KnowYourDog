@@ -1,0 +1,182 @@
+{
+  "id": "xoloitzcuintli",
+  "status": "verified",
+  "reviewed_by": "JihongPark-dev (provisional: owner sign-off, not checked line by line)",
+  "reviewed_on": "2026-12-21",
+  "sources": {
+    "fci": {
+      "title": "FCI breed standard No. 234: Xoloitzcuintle",
+      "url": "https://www.fci.be/Nomenclature/Standards/234g05-en.pdf"
+    },
+    "ckc": {
+      "title": "Canadian Kennel Club: Xoloitzcuintli (Mexican Hairless) breed information",
+      "url": "https://www.ckc.ca/en/breed/standard-xoloitzcuintli/"
+    },
+    "akc": {
+      "title": "American Kennel Club: Xoloitzcuintli (Mexican Hairless) breed information",
+      "url": "https://www.akc.org/dog-breeds/xoloitzcuintli/"
+    }
+  },
+  "facts": {
+    "origin": {
+      "value": "Mexico",
+      "src": [
+        "fci"
+      ],
+      "auto": true
+    },
+    "bred_for": {
+      "value": "Watchdog (standard and intermediate sizes) and companion (miniature size)",
+      "src": [
+        "fci"
+      ]
+    },
+    "height_cm": {
+      "value": [25, 60],
+      "src": [
+        "fci"
+      ]
+    },
+    "temperament": {
+      "value": "Quiet, calm, cheerful and alert; wary of strangers",
+      "src": [
+        "fci"
+      ]
+    },
+    "coat": {
+      "value": "Hairless variety: bare, smooth skin with a few coarse hairs; coated variety: short, flat hair without undercoat",
+      "src": [
+        "fci"
+      ]
+    },
+    "lifespan_years": {
+      "value": [13, 18],
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "barking": {
+      "value": "moderate",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "grooming": {
+      "value": "low",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "energy": {
+      "value": "high",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "shedding": {
+      "value": "low",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "trainability": {
+      "value": "high",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    }
+  },
+  "health": [],
+  "fun_facts": [
+    {
+      "text": "Its name comes from the god Xolotl, and the dog was believed to guide the souls of the dead.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "In pre-Hispanic Mexico it was eaten at ritual ceremonies, which made it scarce and nearly extinct.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "The Mexican Kennel Club rescued the breed and has featured it on its logo since 1940.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "The hairless gene is dominant, yet some puppies are still born with a coat.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "Hairlessness is genetically linked to missing teeth, so hairless Xolos often have incomplete dentition.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "Its bare skin feels warm, but its body temperature is the same as any other dog's.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "It sweats through its paw pads and between its toes, so it rarely pants unless it is very hot.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "The hairless type is also called 'perro pelón mexicano'; the coated type was known to natives as 'itzcuintle'.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "Clay and ceramic figures of Xolos more than 3,000 years old have been found in Toltec, Mayan, Zapotec and Colima tombs.",
+      "src": [
+        "ckc"
+      ]
+    },
+    {
+      "text": "Pronounced roughly 'show-low-eets-queent-lee', the Xolo is now Mexico's official dog.",
+      "src": [
+        "ckc"
+      ]
+    }
+  ],
+  "_extracted": {
+    "fci": {
+      "brief historical summary": "Their origin dates far back in history. The meat of the Xoloitzcuintle or Xoloitzcuintli in Nahuatl language, Xoloitzcuintle in Spanish was considered a delicacy in pre Hispanic Mexico, eaten by the indigenous Mexicans in special ceremonies as a ritual to their beliefs and was regarded as a representative of the god \"Xolotl\", from which its name obviously originates. Its task was to guide the souls of the dead to their eternal destination. Therefore, the dog became scarce, reaching a point of near extinction. The Federación Canófila Mexicana (Mexican Kennel Club) rescued this native breed and has used the Xoloitzcuintle on its logo since 1940. The hairless variety of the breed is also known by the name “perro pelón mexicano\" (Mexican Hairless Dog). The coated variety was known by the natives as \"itzcuintle\".",
+      "temperament": "The Xoloitzcuintle is a silent and c alm dog, cheerful, alert and intelligent, he might be suspicious toward strangers, he is a good watchdog and an excellent companion. He is never aggressive. The coated variety should be equal in every aspect.",
+      "general appearance": "The Xoloitzcuintle is an ancient natural primitive dog, modelled by evolution, going by the general conformation, it is a very attractive slim and elegant dog, moderate in all aspects, that express speed, harmony and strength without appearing coarse, possess a clean cut outline , it has a well-proportioned body, chest is ample, ribs well sprung, limbs and tail are long. There are two varieties in the breed, hairless and coated, both identical in conformation except for coat and dentition. Hairless variety: The most important characteristic is the complete or almost complete lack of any hair in the body, with a smooth and soft skin. The particular feature is that the dentition is nearly always incomplete, associated to the congenital hairless gene. Coated variety: A very attractive, completely short coated dog. Coat should be tight, flat and smooth with no undercoat. The coated variety should have the same harmonious proportions as the hairless variety in conformation, the dentition must be complete (42 teeth) normally developed and in a normal position.",
+      "size and weight": "There are three sizes for males as well as females. Standard variety: From 46 to 60 centimetres, tolerance of +2 cm in top quality dogs. Intermediate variety: From 36 to 45 centimetres. Miniature variety: From 25 to 35 centimetres."
+    },
+    "ckc_text": {
+      "Summary": "One of the world’s oldest and rarest breeds, the Xoloitzcuintli (pronounced show-low-eets-queent-lee) can be called the first dog of the Americas.",
+      "Origin": "One of the world’s oldest and rarest breeds, the Xoloitzcuintli (pronounced show-low-eets-queent-lee) can be called the first dog of the Americas. Clay and ceramic effigies of Xolo’s date back over 3000 years and have been discovered in the tombs of the Toltec, Mayan, Zapoteca and Colima Indians. The Miniature and Standard Xolos were first registered in Mexico in 1955. Before then, the breed was kept alive by secluded Indian tribes in remote parts of Mexico and South America. The Countess Lascelle De Premio Real was primarily responsible for the re-establishment of this almost extinct native breed, which is now designated as the official dog of Mexico.",
+      "Temperament": "The Xolo is a calm, cheerful dog, which can be aloof towards strangers.",
+      "Activity Level": "The large Xolos are typical working dogs, requiring daily exercise and regular walks.",
+      "Coat": "The hairless variety may sport a tuft of short coarse, and not very dense, hair on the head and nape. In the coated variety, the hair is short, dense and lies flat on the body, completely covering all areas of the dog.",
+      "Colour": "Black, Black & Tan Points, Black & White Markings, Bronze, Brown, Golden Yellow, Grey, Liver, Red",
+      "Grooming": "The coated and the hairless variety of Xolo are very easy to groom. To avoid stripping natural oils, bathing and the application of lotions should be limited to once or twice a month, or as required. Sunscreen in the summer and sweaters in the colder winter months are a must."
+    },
+    "akc_text": {
+      "Summary": "The 3,000-year-old Xoloitzcuintli (pronounced “show-low-eats-QUEENT-lee”), the ancient Aztec dog of the gods, is today a loving companion and vigilant watchdog. The alert and loyal Xolo comes in three sizes, and in either hairless or coated varieties.",
+      "General Appearance": "The Xolo is an ancient, natural breed, molded by evolution rather than selective breeding. A Xolo is moderate in all aspects of type and conformation, never extreme or overdone. Today the breed serves as a guard and companion. The Xolo possesses a clean, graceful outline, equally combining elegance and strength. There are two varieties, hairless and coated, identical except for coat and dentition. In the hairless variety, the principal characteristic is the total or almost total absence of hair. The coated variety is covered by a short, flat coat. In conformation, all three sizes are lean, sturdy, well muscled with a spacious rib-cage, and moderate bone. The Xolo outline is rectangular, and the distance from the elbow to ground is equal to, or slightly greater than, the distance from the withers to the elbow. Typical Xolo temperament is calm, tranquil, aloof and attentive.",
+      "Coat": "The principal characteristic of the hairless variety is the absence of hair, however a small amount of short, coarse hair is permitted on the top of the head, the feet, and the last third of the tail to the tip. The absence of hair in those areas is not to be penalized. Hair on any other areas is a serious fault. Hair may be any color. The skin is tough, protective, smooth and close fitting. Moderate head wrinkles are permitted but loose or wrinkled skin on the body is a fault. The coated variety is completely covered with a short, smooth, close fitting coat. Long, soft or wavy hair is a serious fault in either variety."
+    }
+  },
+  "_review_notes": "Thin sources: FCI No. 234 only (no RKC page cached). Height 25-60 cm spans all three FCI sizes (miniature 25-35, intermediate 36-45, standard 46-60); decide whether the app should show one size. No weight given. Bare skin needs sun protection (FCI); no lifespan or health source yet. 2026-12-21 CKC: CKC credits Countess Lascelle De Premio Real with re-establishing the breed (first registered in Mexico 1955); FCI fun fact credits the Mexican Kennel Club. CKC Origin page is Standard/Miniature-based; facts used apply to the whole breed.",
+  "_provisional": true
+}

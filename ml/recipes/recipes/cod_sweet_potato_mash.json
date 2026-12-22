@@ -1,0 +1,69 @@
+{
+  "id": "cod_sweet_potato_mash",
+  "status": "draft",
+  "title": "Cod & sweet potato mash",
+  "summary": "Flaked cod folded into soft mashed sweet potato, a gentle and easy-to-eat topper.",
+  "kind": "topper",
+  "ingredients": [
+    {
+      "ingredient": "cod",
+      "grams": 120,
+      "note": "cooked, boneless, skinless"
+    },
+    {
+      "ingredient": "sweet_potato",
+      "grams": 150,
+      "note": "peeled, cubed"
+    },
+    {
+      "ingredient": "water",
+      "grams": 500
+    }
+  ],
+  "steps": [
+    "Simmer the sweet potato cubes in the water for 12 minutes; add the cod and poach 6–8 minutes more until it flakes easily (63 °C / 145 °F).",
+    "Lift out the fish, check carefully for bones and flake it.",
+    "Drain the sweet potato, mash it and fold in the cod. Cool before serving."
+  ],
+  "active_minutes": 10,
+  "passive_minutes": 20,
+  "yield": {
+    "count": 16,
+    "unit": "tablespoon"
+  },
+  "life_stages": [
+    "puppy",
+    "adult",
+    "senior"
+  ],
+  "tags": [
+    "stovetop",
+    "soft"
+  ],
+  "storage": "Refrigerate in a sealed container and use within 3 days, or freeze in portions for up to 1 month.",
+  "sources": {
+    "akc_fish": {
+      "title": "AKC: Can Dogs Eat Fish?",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-fish/"
+    },
+    "akc_sweet_potato": {
+      "title": "AKC: Can Dogs Eat Sweet Potatoes?",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-sweet-potatoes/"
+    }
+  },
+  "safety_notes": [
+    {
+      "text": "Cook fish through with no oil or seasoning and remove every bone.",
+      "src": [
+        "akc_fish"
+      ]
+    },
+    {
+      "text": "Serve sweet potato cooked, peeled and plain, never raw, and keep the amount small.",
+      "src": [
+        "akc_sweet_potato"
+      ]
+    }
+  ],
+  "image_prompt": "Orange sweet potato mash with white flakes of cod folded in, in a small bowl."
+}

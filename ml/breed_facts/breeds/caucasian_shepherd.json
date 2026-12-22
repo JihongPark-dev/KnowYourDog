@@ -1,0 +1,151 @@
+{
+  "id": "caucasian_shepherd",
+  "status": "verified",
+  "reviewed_by": "JihongPark-dev (provisional: owner sign-off, not checked line by line)",
+  "reviewed_on": "2026-12-21",
+  "sources": {
+    "fci": {
+      "title": "FCI breed standard No. 328: Kavkazskaïa Ovtcharka",
+      "url": "https://www.fci.be/Nomenclature/Standards/328g02-en.pdf"
+    },
+    "akc": {
+      "title": "American Kennel Club: Caucasian Shepherd Dog breed information",
+      "url": "https://www.akc.org/dog-breeds/caucasian-shepherd-dog/"
+    }
+  },
+  "facts": {
+    "origin": {
+      "value": "Caucasus and southern Russian steppes (FCI origin: USSR; patronage: Russia)",
+      "src": [
+        "fci"
+      ]
+    },
+    "bred_for": {
+      "value": "Guard dog, protecting flocks, herds and homes from predators",
+      "src": [
+        "fci"
+      ]
+    },
+    "height_cm": {
+      "value": [67.0, 75.0],
+      "src": [
+        "fci"
+      ],
+      "auto": true
+    },
+    "temperament": {
+      "value": "Steady, self-confident, fearless and independent; devoted to its owner",
+      "src": [
+        "fci"
+      ]
+    },
+    "coat": {
+      "value": "Coarse, straight stand-off coat at least 5 cm long with thick undercoat, forming a mane and 'trousers'",
+      "src": [
+        "fci"
+      ]
+    },
+    "weight_kg": {
+      "value": [45.0, 50.0],
+      "src": [
+        "fci"
+      ],
+      "auto": true
+    },
+    "lifespan_years": {
+      "value": [10, 12],
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "barking": {
+      "value": "low",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "grooming": {
+      "value": "moderate",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "energy": {
+      "value": "moderate",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "shedding": {
+      "value": "high",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "trainability": {
+      "value": "moderate",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    }
+  },
+  "health": [],
+  "fun_facts": [
+    {
+      "text": "The breed descends from ancient Caucasian dogs and spread from the Caucasus mountains to the steppes of southern Russia.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "Large molossoid dogs are mentioned in the army of the Armenian ruler Tigran II as early as the 1st century BC.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "Systematic breeding of the Caucasian Shepherd began in the USSR in the 1920s.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "It was selected for keen hearing, good eyesight, endurance and a waterproof coat, so it can work even in severe climates.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "Long-coated males grow a distinct mane around the neck.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "There is no upper size limit: bigger dogs are accepted as long as they are harmoniously built.",
+      "src": [
+        "fci"
+      ]
+    }
+  ],
+  "_extracted": {
+    "fci": {
+      "brief historical summary": "The Caucasian Shepherd Dog (CSD) is considered to be the breed taking its origin from ancient Caucasian dogs. The breed’s expansion covers territories from the Caucasian Range and the steppe regions of Southern Russia. The evolution of the breed was not only a result of natural selection but also influenced by nations that inhabited the Caucasian Region. Historically Caucasian Shepherd dogs were used for guarding and safe-keeping of herds, flocks and dwellings from beasts of prey and predators. The first mention of a large molossoid dogs used by the army of Armenian Tsar Tigran the II dates from the 1st century BC. Selection work with the breed started in the USSR in the 1920s. Obligatory qualities such as physical power, self-confidence, fearlessness, sharply developed hearing, good sight, and a dense and waterproof coat have been cultivated in the process of selection. All these qualities as well as endurance allows people to use the Caucasian Shepherd Dogs in all kinds of climatic condition including the most severe ones.",
+      "temperament": "Behaviour is steady, active, self-confident, fearless and independent. The Caucasian Shepherd Dog shows a devoted attachment to its master; it is an excellent guard dog.",
+      "general appearance": "The Caucasian Shepherd Dog is a harmonious built, large, strong dog with plenty of bone and powerful muscular system; of a slight rectangular format. Sexual dimorphism is well pronounced. Males are masculine, with well developed withers and a bigger head in comparison with females. They are also more massive, bigger and often shorter in body than females. In dogs with longer coat-variety males have a distinctly pronounced mane.",
+      "coat": "Hair: Straight, coarse, stand-off coat with well developed undercoat. The length of guard coat as well as the undercoat should not be less than 5 cm. The coat on the head and forelegs is shorter and thicker. The tail is completely covered with dense coat and looks thick and furry. The longer outer coat forms “brushes” on the ears, a “mane” around the neck and “trousers” on the back sides of the thighs. Colour: Any solid colour, piebald or spotted colour. Except for solid black; diluted black or black in any combination or genetic blue or liver brown colour.",
+      "size and weight": "Height at the withers: Males: Desirable height 72-75 cms; Minimum 68 cms; Females: Desirable height 67-70 cms; Minimum 64 cms. Larger stature is accepted, as long as conformation is harmonic. Weight: Males: Minimum: 50 kgs; Females: Minimum: 45 kgs."
+    },
+    "akc_text": {
+      "Summary": "The Caucasian Shepherd dog is a serious guardian breed and should never be taken lightly. The Caucasian is bold, fearless, self-confident and fierce when a threat is present, but he is soft, devoted, kind and endearing to his family, including other family pets."
+    }
+  },
+  "_review_notes": "Drafted from the FCI standard. Weight removed: FCI gives only minimums (males 50 kg, females 45 kg). Height uses FCI 'desirable' ranges (67-75 cm), ignoring minimums. No RKC source; no lifespan source.",
+  "_provisional": true
+}

@@ -1,0 +1,239 @@
+{
+  "id": "english_bulldog",
+  "status": "verified",
+  "reviewed_by": "JihongPark-dev (provisional: owner sign-off, not checked line by line)",
+  "reviewed_on": "2026-12-20",
+  "sources": {
+    "fci": {
+      "title": "FCI breed standard No. 149: Bulldog",
+      "url": "https://www.fci.be/Nomenclature/Standards/149g02-en.pdf"
+    },
+    "rkc": {
+      "title": "The Royal Kennel Club: English Bulldog breed information",
+      "url": "https://www.royalkennelclub.com/search/breeds-a-to-z/breeds/utility/bulldog/"
+    },
+    "ckc": {
+      "title": "Canadian Kennel Club: English Bulldog breed information",
+      "url": "https://www.ckc.ca/en/breed/bulldog/"
+    },
+    "akc": {
+      "title": "American Kennel Club: English Bulldog breed information",
+      "url": "https://www.akc.org/dog-breeds/bulldog/"
+    }
+  },
+  "facts": {
+    "weight_kg": {
+      "value": [23.0, 25.0],
+      "src": [
+        "fci"
+      ],
+      "auto": true
+    },
+    "origin": {
+      "value": "Great Britain",
+      "src": [
+        "fci"
+      ],
+      "auto": true
+    },
+    "bred_for": {
+      "value": "Originally bull-baiting; today a companion",
+      "src": [
+        "fci",
+        "rkc"
+      ]
+    },
+    "energy": {
+      "value": "moderate",
+      "src": [
+        "rkc"
+      ],
+      "auto": true
+    },
+    "grooming": {
+      "value": "low",
+      "src": [
+        "rkc"
+      ],
+      "auto": true
+    },
+    "temperament": {
+      "value": "Bold, loyal and dependable; fierce-looking but affectionate",
+      "src": [
+        "fci"
+      ]
+    },
+    "coat": {
+      "value": "Fine, short, close and smooth; red, fawn, white, brindle or pied, sometimes with a dark mask",
+      "src": [
+        "fci"
+      ]
+    },
+    "lifespan_years": {
+      "value": [8, 10],
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "barking": {
+      "value": "low",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "shedding": {
+      "value": "moderate",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "trainability": {
+      "value": "high",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    }
+  },
+  "health": [
+    {
+      "condition": "Recommended health screening",
+      "note": "Breeding dogs of this breed are recommended to have: Breathing testing (for brachycephalic obstructive airway syndrome (BOAS)) using the KC Respiratory Function Grading scheme.; DNA test for hyperuricosuria (HUU); Elbow testing (for elbow dysplasia) using the BVA/KC Elbow Dysplasia Scheme; Eye testing using the BVA/KC/ISDS Eye Scheme; Hip testing (for hip dysplasia) using the BVA/KC Hip Dysplasia Scheme. Ask the breeder for results.",
+      "src": [
+        "rkc"
+      ],
+      "auto": true
+    }
+  ],
+  "fun_facts": [
+    {
+      "text": "When bull-baiting was banned in 1835 the breed lost its job; dogs kept as pets became the foundation of today's Bulldog.",
+      "src": [
+        "rkc"
+      ]
+    },
+    {
+      "text": "Often called the national dog of Great Britain, it's linked worldwide with British determination and the figure of John Bull.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "Since the 2000s, breeders and the kennel club have worked to reduce exaggerated features to improve the breed's health.",
+      "src": [
+        "rkc"
+      ]
+    },
+    {
+      "text": "It is believed to descend from the Molossian dog, which Phoenician traders brought to Britain in the 6th century BC.",
+      "src": [
+        "ckc"
+      ]
+    },
+    {
+      "text": "Its odd-looking build was no accident: each feature was bred in to help or protect it when tackling a bull.",
+      "src": [
+        "ckc"
+      ]
+    },
+    {
+      "text": "When The Kennel Club was set up in England in 1873, the Bulldog was one of the first breeds it recognised.",
+      "src": [
+        "ckc"
+      ]
+    },
+    {
+      "text": "For a dog that once faced bulls, today's Bulldog is calm, dignified and steady.",
+      "src": [
+        "ckc"
+      ]
+    },
+    {
+      "text": "Bulldogs like it cool; air conditioning is advised in hot, humid weather.",
+      "src": [
+        "ckc"
+      ]
+    },
+    {
+      "text": "Two 15-minute walks a day meet its modest exercise needs, but swimming pools are dangerous for it without supervision.",
+      "src": [
+        "ckc"
+      ]
+    },
+    {
+      "text": "Its wrinkles, paws and tail need to be kept clean and dry to avoid hot spots and irritation.",
+      "src": [
+        "ckc"
+      ]
+    }
+  ],
+  "_review_links": [
+    "https://en.wikipedia.org/wiki/Bulldog"
+  ],
+  "_review_notes": "Weight: FCI gives single target weights (males 25 kg, females 23 kg), not ranges; [23, 25] spans those targets - reviewer to confirm. FCI gives no height. Lifespan omitted: RKC only states 'under 10 years'. RKC flags brachycephalic issues (breathing, skin folds, teeth, eyes) and overheating - consider health notes from a vet source.",
+  "_extracted": {
+    "fci": {
+      "brief historical summary": "The Bulldog was first classified as such in the 1630s though there is earlier mention of similar types referred to as bandogs, a term reserved today for a type of fighting dog. Used originally for bullbaiting, the Bulldog also fought its way through the dog pits but after 1835 began to evolve into the shorter faced, squatter version we now know. It entered the show ring in 1860 and the ensuing years saw a big personality change. A delightfully ugly dog with a pugilistic expression, which belies a loving, affectionate nature to family and friends. One of the oldest indigenous breeds, known as the national dog of Great Britain, and associated throughout the world with British determination and the legendary John Bull.",
+      "temperament": "Conveys impression of determination, strength, and activity. Alert, bold, loyal, dependable, courageous, fierce in appearance, but possessed of affectionate nature. HEAD Viewed from side, head appears very high and moderately short from back to point of nose. Forehead flat with skin on and about head, slightly loose and finely wrinkled without excess, neither prominent nor overhanging face. Face from front of cheek bone to nose, relatively short, skin may be slightly wrinkled. Distance from inner corner of eye (or from centre of stop between eyes) to extreme tip of nose should not be less than the distance from tip of the nose to edge of the underlip. CRANIAL REGION: Skull: Skull relatively large in circumference. Viewed from front appears high from corner of lower jaw to apex of skull; also broad and square. From stop, a furrow, extending to middle of skull being traceable to apex. Stop: Defined. FACIAL REGION: Viewed from front, the various properties of the face must be equally balanced on either side of an imaginary line down centre. Nose: Nose and nostrils large, broad and black, under no circumstances liver colour, red or brown. Nostrils large wide and open, with well-defined vertical straight line between. Muzzle: Muzzle short, broad, turned upwards and deep from corner of eye to corner of mouth. Over nose wrinkle, if present, whole, or broken, must never adversely affect or obscure eyes or nose. Pinched nostrils and heavy over nose roll are unacceptable and should be ",
+      "general appearance": "Smooth-coated, fairly thick set, rather low in stature, broad, powerful and compact. Head fairly large in proportion to size, but no point so much in excess of others as to destroy the general symmetry, or make the dog appear deformed, or interfere with its powers of motion. Face relatively short, muzzle broad, blunt, and inclined slightly upwards, although not excessively so. Dogs showing respiratory distress or making excessive respiratory noise is unacceptable. Body fairly short, well knit, limbs stout, well muscled and in hard condition with no tendency towards obesity. Hindquarters high and strong. Females not so grand or well- developed as males.",
+      "coat": "Hair: Fine texture, short, close and smooth (hard only from shortness and closeness, not wiry). Colour: Whole or smut, (i.e. whole colour with black mask or muzzle). Whole colours are red, fawn, white. Red or fawn may have white markings i.e. red and white, fawn and white. Brindle – solid background colour marked with darker stripes: red brindle, fawn brindle. Brindles may have white markings, i.e. red brindle and white, fawn brindle and white. Pied – white background with markings of any of the above listed colours. Colours should be brilliant. Any of the colours listed may have dark tips or ticking. Any other colour or combination of colours unacceptable.",
+      "size and weight": "Males: 25 kgs. Females: 23 kgs."
+    },
+    "rkc": {
+      "Size": "Medium",
+      "Exercise": "Up to 1 hour per day",
+      "Grooming": "Once a week",
+      "Coat length": "Short",
+      "Sheds": "Yes",
+      "Lifespan": "Under 10 years",
+      "Town or country": "Either"
+    },
+    "rkc_text": [
+      "Bull baiting was introduced to Britain by the Normans in the 12th Century when they used mastiff-type dogs to torment bulls. By the 16th Century bull baiting was a popular ‘entertainment’ for all classes. The leggier mastiff types were replaced by smaller, thick-set dogs with strong heads and powerful jaws, these being the ancestors of the modern Bulldog.",
+      "In 1835 bull baiting was made illegal and the future of the breed, now without a function, was threatened. Those kept as companions provided the nucleus for the regeneration of the breed when dog showing became fashionable. The Royal Kennel Club recognised the bulldog in 1873 and he remains the iconic British breed, thought to symbolise the spirit of the country.",
+      "Since the start of the 21st Century dedicated breeders have worked hard to improve the health of the breed by reducing exaggeration in the physical features. Changes to The Royal Kennel Club Standard have militated against exaggeration with a strong focus on health and welfare. The Bulldog remains hugely popular as a family companion for his great character and loyalty.",
+      "The Bulldog is a calm, affectionate breed that thrives on human company. Despite an imposing appearance, the temperament is typically gentle and good natured, and Bulldogs are well known for forming close bonds with their families, including children, when introductions and interactions are properly supervised.",
+      "Bulldogs can be strong willed and are not among the quickest breeds to train. Short, positive training sessions work best, as they can lose interest quickly and are easily distracted. Patience and consistency go a long way, and most Bulldogs respond better to encouragement than to firm correction.",
+      "Exercise needs are low, generally a couple of short, gentle walks a day is sufficient, and Bulldogs are prone to overheating, so activity should always be limited in warm weather. Their low energy levels and adaptability make them well suited to smaller homes, including flats, provided they are not left alone for long periods.",
+      "Many Bulldogs retain a watchful, protective instinct towards their home and family, though this rarely translates into aggression, they are generally sociable with people and other pets when well socialised from an early age.",
+      "Category 4: Breeds with >30% registered NBS colours or more than 1000 NBS registrations per annum",
+      "Non-breed-standard colour means that the colour is not accepted within the breed standard and whilst some dogs within the breed may be this colour, it is advised to only select a dog that fits within the breed standards for all points.",
+      "Colour is only one consideration when picking a breed or individual dog. Health and temperament should always be a priority over colour.",
+      "This breed also has a breed club health scheme, with further information available here",
+      "This breed can be affected by conformational concerns, more information can be found here",
+      "You can also view the inbreeding coefficient calculation for a puppy's parents, or for a dog you're thinking of breeding from.",
+      "You can read more about the breeding for health framework here, and watch this space as we update and progress this framework to apply to your breed",
+      "Dogs with a flat, wide-shaped head, are said to be brachycephalic (brachy, meaning short and cephalic, meaning head). This particular skull shape will often give these dogs a characteristic flattened face and a short muzzle. Although the shape of these dogs’ heads can make them look very cute, dogs with a very flat face and short muzzle have a higher risk of developing certain health issues associated with their features. Some of these issues are outlined below, but for more information on the health and welfare of flat-faced dogs, visit our brachycephalic hub.",
+      "The soft tissue in the nose and throat of some brachycephalic dogs may be excessive for the airways, making it difficult for them to breathe normally (causing heavy panting or noisy breathing). Some dogs may also have narrow nostrils making it even more difficult to breathe.",
+      "Some brachycephalic dogs may have an excess of skin, which creates folds, especially around the front of the face. These folds can make a warm, moist environment which is perfect for bacteria and yeast to grow, possibly leading to infection and severe itching.More information can be found in our article on skin problems in flat-faced dogs.",
+      "Dogs with a shortened skull will often have a shortened jaw, but the number and size of teeth will stay the same. This can mean that the teeth become overcrowded and can cause dental and gum problems.More information can be found on our advice page on how to take care of your dog's teeth.",
+      "Some brachycephalic dogs may have shallow eye sockets, causing their eyes to become more prominent and at a higher risk of trauma, ulcers and increasing the chance of them becoming dry and painful (due to not being able to blink properly).More information can be found in our article on eye problems in flat-faced dogs.",
+      "There are a number of The Royal Kennel Club rules and regulations that may prevent a litter from being registered, find out about our general and breed specific breeding restrictions below.",
+      "The Royal Kennel Club does not accept the registration, including any imported dogs, of any merle Bulldogs.",
+      "Merle patterning - patches of lighter colour appearing in the coat - is the result of the M gene in the dog. There are two alleles of this gene: M (merle) and m (non-merle), with merle (M) being dominant to non-merle (m). In some breeds, the effect of the merle allele (M) is termed ‘dapple’. Unfortunately, the effects of the merle allele (M) are not confined to coat patterning and it is known that there can be an increased risk of impaired hearing and sight associated with it, particularly in dogs that are homozygous for M (dogs that carry two copies of the M allele).",
+      "As the merle colour is not a naturally occurring colour in this breed, and in view of the health concerns relating to the merle gene, The Kennel Club will not accept the registration of any merle Bulldog puppies.",
+      "Looking for a Bulldog? Explore our list of puppies and rescue dogs for sale near you.",
+      "Yes. Bulldogs are typically affectionate, gentle, and loyal, making them popular family companions, though as with any breed, interactions with young children should always be supervised."
+    ],
+    "ckc_text": {
+      "Summary": "The Bulldog is of medium size with a heavy, thick-set, low-swung body, massive short-faced head, wide shoulders and sturdy limbs. The general appearance and attitude suggest great stability, vigour, and strength.",
+      "Origin": "As British as Big Ben, the Bulldog is believed to have evolved from the Molossian dog first brought to Britain by Phoenician traders in the 6th century BC. The breed was exploited in the sport of bull baiting, a practice that existed from Roman times. Though the Bulldog may appear to be oddly made, each point of its structure was bred into the breed to aid or protect it while attempting to overcome a bull. When bull baiting was outlawed early in the 19th century, the future looked bleak for the Bulldog until a handful of breeders set to preserving this breed that had become a symbol of British courage and tenacity. When The Kennel Club (England) was organized in 1873, the Bulldog was among the first of the breeds to be recognized.",
+      "Temperament": "For a dog that once faced bulls, the Bulldog is calm and dignified with a steady, even disposition. He is resolute and courageous but not vicious or aggressive.",
+      "Activity Level": "The Bulldog has a relatively low activity level and his exercise needs are easily met. The bulldog prefers a cool environment and air conditioning recommended in hot and sultry weather.",
+      "Coat": "The coat is smooth, short, straight and flat, of fine texture and glossy.",
+      "Colour": "Brindle, Brindle & white, Brindle & white, black mask, Fallow, Fallow & white, Fawn, Fawn & white, Fawn & white, black mask, Fawn brindle, Fawn brindle & white, Fawn, black mask, Red, Red & white, Red brindle, Red brindle & white, Red brindle & white, black mask, White, White & brindle, White & fawn, White & red, White, black mask",
+      "Grooming": "The Bulldog coat is wash and wear only to a certain extent, provided it is dried thoroughly. The wrinkles, paws and tail should be kept clean and dry at all times to prevent hot spots, yeast and irritation. The coat must be brushed regularly.",
+      "Training, Socialization & Breed Specific Traits": "Cleaning eyes, ears and teeth once per week, keep nails short and watching weight are all important aspects of care. Basic care; deworming twice a year, daily exercise (two 15 mins walks). Frequent car rides, playdates with other dogs, meeting people and children is great socialization. Swimming pools are dangerous without supervision.",
+      "Health": "Bulldogs have the same health diseases as any other breed. However, they are prone to having skin, ear and eye discomfort due to their facial wrinkles and a lack of proper care by their owners. Mild to severe breathing issues are reported by veterinarians in all brachycephalic breeds. To eliminate diseases in the bulldog, breeders have their dogs tested for Congenital Cardiac, Patellar Luxation, Tracheal Hypoplasia, Thyroid, Elbow-Hip Dysplasia, Hyperuricosuria (bladder stones) and certified normal by the Orthopedic Foundation of America (OFA) before they can be bred. A new test developed by the University of Cambridge, UK, the Respiratory Function Grading Scheme (RFGS) is also OFA certified since 2022."
+    },
+    "akc_text": {
+      "Summary": "Kind but courageous, friendly but dignified, the Bulldog is a thick-set, low-slung, well-muscled bruiser whose “sourmug” face is the universal symbol of courage and tenacity. These docile, loyal companions adapt well to town or country.",
+      "General Appearance": "The perfect Bulldog must be of medium size and smooth coat; with heavy, thick-set, low-swung body, massive short-faced head, wide shoulders and sturdy limbs. The general appearance and attitude should suggest great stability, vigor and strength. The disposition should be equable and kind, resolute and courageous (not vicious or aggressive), and demeanor should be pacific and dignified. These attributes should be countenanced by the expression and behavior.",
+      "Coat": "Coat - The coat should be straight, short, flat, close, of fine texture, smooth and glossy. (No fringe, feather or curl.) Skin - The skin should be soft and loose, especially at the head, neck and shoulders. Wrinkles and Dewlap - The head and face should be covered with heavy wrinkles, and at the throat, from jaw to chest, there should be two loose pendulous folds, forming the dewlap."
+    }
+  },
+  "_provisional": true
+}

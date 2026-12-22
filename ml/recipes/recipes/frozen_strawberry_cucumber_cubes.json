@@ -1,0 +1,66 @@
+{
+  "id": "frozen_strawberry_cucumber_cubes",
+  "status": "draft",
+  "title": "Frozen strawberry & cucumber cubes",
+  "summary": "Blended cucumber with pieces of strawberry, frozen into light pink-green cubes.",
+  "kind": "treat",
+  "ingredients": [
+    {
+      "ingredient": "strawberries",
+      "grams": 100,
+      "note": "washed, hulled, cut small"
+    },
+    {
+      "ingredient": "cucumber",
+      "grams": 150,
+      "note": "washed"
+    }
+  ],
+  "steps": [
+    "Blend the cucumber until smooth.",
+    "Divide the strawberry pieces between 10 ice-cube spaces and pour the cucumber over.",
+    "Freeze for 3 hours. Serve one at a time outdoors or on a mat, and stay nearby while your dog eats it."
+  ],
+  "active_minutes": 10,
+  "passive_minutes": 180,
+  "yield": {
+    "count": 10,
+    "unit": "cube"
+  },
+  "life_stages": [
+    "adult",
+    "senior"
+  ],
+  "tags": [
+    "frozen",
+    "no_cook",
+    "low_calorie",
+    "summer"
+  ],
+  "storage": "Keep frozen in a sealed container or bag and use within a month.",
+  "sources": {
+    "akc_cucumber": {
+      "title": "AKC: Can Dogs Eat Cucumbers?",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-cucumbers/"
+    },
+    "akc_strawberries": {
+      "title": "AKC: Can Dogs Eat Strawberries?",
+      "url": "https://www.akc.org/expert-advice/nutrition/natural-foods/feed-dog-strawberries/"
+    }
+  },
+  "safety_notes": [
+    {
+      "text": "Wash strawberries and cut them into small pieces.",
+      "src": [
+        "akc_strawberries"
+      ]
+    },
+    {
+      "text": "Cucumber is very low in calories and mostly water.",
+      "src": [
+        "akc_cucumber"
+      ]
+    }
+  ],
+  "image_prompt": "Pale green cucumber ice cubes with red strawberry pieces frozen inside, in a glass bowl."
+}

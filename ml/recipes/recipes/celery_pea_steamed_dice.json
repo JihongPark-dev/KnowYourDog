@@ -1,0 +1,69 @@
+{
+  "id": "celery_pea_steamed_dice",
+  "status": "draft",
+  "title": "Steamed celery & pea dice",
+  "summary": "Soft steamed celery dice with green peas, an easy low-calorie spoonful to stir into dinner.",
+  "kind": "topper",
+  "ingredients": [
+    {
+      "ingredient": "celery",
+      "grams": 120,
+      "note": "washed, strings removed, diced small"
+    },
+    {
+      "ingredient": "peas",
+      "grams": 60,
+      "note": "frozen (not canned)"
+    },
+    {
+      "ingredient": "water",
+      "grams": 300
+    }
+  ],
+  "steps": [
+    "Wash the celery, pull off any stringy fibers and dice it into small pieces.",
+    "Bring the water to a boil, add the celery and peas and simmer for about 5 minutes until tender.",
+    "Drain, let cool completely and spoon a little over your dog's food."
+  ],
+  "active_minutes": 8,
+  "passive_minutes": 10,
+  "yield": {
+    "count": 12,
+    "unit": "tablespoon"
+  },
+  "life_stages": [
+    "adult",
+    "senior"
+  ],
+  "tags": [
+    "stovetop",
+    "low_calorie",
+    "soft"
+  ],
+  "storage": "Refrigerate in a sealed container and use within 3 days, or freeze in portions for up to 1 month.",
+  "sources": {
+    "akc_celery": {
+      "title": "AKC: Can Dogs Eat Celery? Benefits, Risks, and Serving Tips",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-celery/"
+    },
+    "akc_peas": {
+      "title": "AKC: Can Dogs Eat Peas?",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-peas/"
+    }
+  },
+  "safety_notes": [
+    {
+      "text": "Wash celery and cut it into small pieces so it cannot cause choking.",
+      "src": [
+        "akc_celery"
+      ]
+    },
+    {
+      "text": "Use fresh or frozen peas, never canned ones, which are too salty.",
+      "src": [
+        "akc_peas"
+      ]
+    }
+  ],
+  "image_prompt": "Small cubes of soft pale green celery mixed with bright green peas in a little ceramic bowl."
+}

@@ -1,0 +1,69 @@
+{
+  "id": "zucchini_ribbon_salad_topper",
+  "status": "draft",
+  "title": "Zucchini & carrot ribbon salad",
+  "summary": "Thin raw ribbons of zucchini, carrot and cucumber, chopped short and spooned over a meal.",
+  "kind": "topper",
+  "ingredients": [
+    {
+      "ingredient": "zucchini",
+      "grams": 100,
+      "note": "washed"
+    },
+    {
+      "ingredient": "carrot",
+      "grams": 50,
+      "note": "peeled"
+    },
+    {
+      "ingredient": "cucumber",
+      "grams": 60
+    }
+  ],
+  "steps": [
+    "Use a vegetable peeler to shave thin ribbons from the zucchini, carrot and cucumber.",
+    "Chop the ribbons into short lengths so they are easy to eat.",
+    "Toss together and add a small spoonful to your dog's food."
+  ],
+  "active_minutes": 10,
+  "passive_minutes": 0,
+  "yield": {
+    "count": 6,
+    "unit": "portion"
+  },
+  "life_stages": [
+    "adult",
+    "senior"
+  ],
+  "tags": [
+    "no_cook",
+    "low_calorie",
+    "summer"
+  ],
+  "storage": "Best served fresh; cover and refrigerate leftovers for up to 2 days.",
+  "sources": {
+    "akc_zucchini": {
+      "title": "AKC: Can Dogs Eat Zucchini?",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-zucchini/"
+    },
+    "akc_carrot": {
+      "title": "AKC: Can Dogs Eat Carrots? Are Carrots Good for Dogs? Can Dogs Have Carrots?",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-carrots/"
+    }
+  },
+  "safety_notes": [
+    {
+      "text": "Zucchini can be served raw, plain and chopped small.",
+      "src": [
+        "akc_zucchini"
+      ]
+    },
+    {
+      "text": "Carrots are a low-calorie, crunchy snack.",
+      "src": [
+        "akc_carrot"
+      ]
+    }
+  ],
+  "image_prompt": "A small heap of thin green zucchini, orange carrot and pale cucumber ribbons, cut short."
+}

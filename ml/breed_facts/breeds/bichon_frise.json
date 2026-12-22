@@ -1,0 +1,206 @@
+{
+  "id": "bichon_frise",
+  "status": "verified",
+  "reviewed_by": "JihongPark-dev (provisional: owner sign-off, not checked line by line)",
+  "reviewed_on": "2026-12-20",
+  "sources": {
+    "fci": {
+      "title": "FCI breed standard No. 215: Bichon A Poil Frise",
+      "url": "https://www.fci.be/Nomenclature/Standards/215g09-en.pdf"
+    },
+    "rkc": {
+      "title": "The Royal Kennel Club: Bichon Frise breed information",
+      "url": "https://www.royalkennelclub.com/search/breeds-a-to-z/breeds/toy/bichon-frise/"
+    },
+    "ckc": {
+      "title": "Canadian Kennel Club: Bichon Frise breed information",
+      "url": "https://www.ckc.ca/en/breed/bichon-frise/"
+    },
+    "akc": {
+      "title": "American Kennel Club: Bichon Frise breed information",
+      "url": "https://www.akc.org/dog-breeds/bichon-frise/"
+    }
+  },
+  "facts": {
+    "origin": {
+      "value": "France and Belgium",
+      "src": [
+        "fci"
+      ]
+    },
+    "bred_for": {
+      "value": "Companion dog",
+      "src": [
+        "fci"
+      ]
+    },
+    "height_cm": {
+      "value": [25, 29],
+      "src": [
+        "fci"
+      ]
+    },
+    "coat": {
+      "value": "Pure white, loose corkscrew curls over a soft, dense undercoat",
+      "src": [
+        "fci"
+      ]
+    },
+    "temperament": {
+      "value": "Cheerful, adaptable and very sociable with people and dogs, even strangers; very attached to its owners",
+      "src": [
+        "fci"
+      ]
+    },
+    "barking": {
+      "value": "low",
+      "src": [
+        "fci"
+      ]
+    },
+    "energy": {
+      "value": "low",
+      "src": [
+        "rkc"
+      ]
+    },
+    "shedding": {
+      "value": "low",
+      "src": [
+        "rkc"
+      ]
+    },
+    "grooming": {
+      "value": "high",
+      "src": [
+        "rkc"
+      ]
+    },
+    "lifespan_years": {
+      "value": [14, 15],
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "trainability": {
+      "value": "high",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    }
+  },
+  "health": [
+    {
+      "condition": "Inherited eye conditions",
+      "note": "Eye screening of breeding dogs (BVA/KC/ISDS Eye Scheme) is recommended for this breed. Ask the breeder for results and your vet about eye checks.",
+      "src": [
+        "rkc"
+      ]
+    }
+  ],
+  "fun_facts": [
+    {
+      "text": "'Bichon' is short for 'barbichon', meaning a little Barbet, the water dog it resembled.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "Under Napoleon III it was known as the 'Ténériffe', and the breed is thought to have lived on Tenerife as early as the 14th century.",
+      "src": [
+        "fci",
+        "rkc"
+      ]
+    },
+    {
+      "text": "The Bichon Frise is one of four breeds that make up the bichon family.",
+      "src": [
+        "ckc"
+      ]
+    },
+    {
+      "text": "When pampered lapdogs went out of fashion with aristocrats, it carried on as a street dog and a pet of ordinary people.",
+      "src": [
+        "ckc"
+      ]
+    },
+    {
+      "text": "Its talent for learning tricks turned many Bichons into circus dogs.",
+      "src": [
+        "ckc"
+      ]
+    },
+    {
+      "text": "In the early 1930s four French breeders wrote its standard and renamed it 'Bichon à poil frisé', the curly-coated Bichon.",
+      "src": [
+        "ckc"
+      ]
+    },
+    {
+      "text": "Bichons love company and may develop separation anxiety or get into mischief if left alone for long.",
+      "src": [
+        "ckc"
+      ]
+    },
+    {
+      "text": "Its show trim takes real skill with scissors, so many owners book a professional groom every 4 to 6 weeks.",
+      "src": [
+        "ckc"
+      ]
+    }
+  ],
+  "_review_notes": "Drafted from the FCI standard and Royal Kennel Club page. Lifespan omitted: RKC only states 'over 12 years' (not a range); add from a vet source (e.g. VetCompass) if available. Weight omitted: FCI says only 'approximately 5 kg' (not a range). 2026-12-21 CKC: Fun facts added from the CKC page.",
+  "_extracted": {
+    "fci": {
+      "brief historical summary": "The Bichon Frisé was brought to France from Italy during the Renaissance. As it looked like a very small Barbet, it was given the name of “barbichon” which was then shortened to “bichon”. In the 17th and 18th centuries, many renowned painters depicted these little dogs which accompanied kings, nobles and other noteworthy persons. The breed came back into fashion under Napoléon III, and it was known at that time as the “Ténériffe”. It was then popularized, becoming well-liked in both Belgium and France. It almost disappeared after the two world wars. It is thanks to the passion of a few French and Belgian breeders that a population was able to be reconstituted. The first dog, registered in Belgium, was Pitou, born on 23rd March 1924 and was registered in the Belgian studbook (LOSH) in 1932. N° 1 in the French studbook (LOF) was attributed to Ida, a female Bichon Frisé on 18th October 1934. The current French name – Bichon à poil frisé – was given in 1978 and was recognized as a Franco-Belgian breed.",
+      "temperament": "It is a true companion dog which can be taken anywhere without trouble. It is neither nervous nor does it often bark, it is very sociable towards both people and dogs, even if it does not know them. It has a great capacity to adapt and is very attached to its masters.",
+      "general appearance": "A cheerful little dog, with a lively gait and very loose, white corkscrew-curled hair. Head carried proud; the eyes are dark, lively and expressive. The tail is carried gracefully curved over the back.",
+      "coat": "Hair: Profuse coat. The hair of the outer coat forms loose spiral curls (this is the curly structure). The soft and dense undercoat must be present. The coat is neither flat nor corded, neither woolly, nor matted. Colour: Pure white. However, before 12 months of age, the coat can have the tendency to be slightly beige (champagne), but this tinge must not cover more than 10% of the dog.",
+      "size and weight": "Height at the withers: 25 to 29 cm. A tolerance of 1 cm taller is accepted for males, A tolerance of 2 cm lower is accepted for females, provided that the proportions remain balanced and that the sexual dimorphism is well marked. Weight: Approximately 5 kg, in proportion with the size."
+    },
+    "rkc": {
+      "Size": "Small",
+      "Exercise": "Up to 30 minutes per day",
+      "Grooming": "Every day",
+      "Coat length": "Medium",
+      "Sheds": "No",
+      "Lifespan": "Over 12 years",
+      "Town or country": "Either"
+    },
+    "rkc_text": [
+      "The Bichon family is a group of white breeds found originally in the Mediterranean Countries. The word Bichon means white dog and the Bichon breeds are predominately white with the exception of the Havanese which can be found in a wide variety of colours. The word ‘frise’ describes the soft corkscrew curls of the coat. Although the Standard suggests that the coat on feet and muzzle may be tidied up, the presentation of the Bichon for the show ring has become much more stylised.",
+      "Although France was the country of development for the breed, the Bichon Frise is thought to have existed on the island of Tenerife as far back as the 14th century and was taken to mainland Europe by traders where he gained popularity, especially in the Royal Courts and in the homes of nobility, where he was often pampered and carried around in an ornamental basket.",
+      "The Toy breeds are small companion or lap dogs. Many of the Toy breeds were bred for this capacity although some have been placed into this category simply due to their size. They should have friendly personalities and love attention. They do not need a large amount of exercise and some can be finicky eaters.",
+      "Category 0: Breeds with no NBS colour registration options. Read more about Colour Watch.",
+      "Non-breed-standard colour means that the colour is not accepted within the breed standard and whilst some dogs within the breed may be this colour it is advised to only select a dog that fits within the breed standards for all points.",
+      "Colour is only one consideration when picking a breed or individual dog, health and temperament should always be a priority over colour.",
+      "You can also view the inbreeding coefficient calculation for a puppy's parents, or for a dog you're thinking of breeding from.",
+      "You can read more about the breeding for health framework here, and watch this space as we update and progress this framework to apply to your breed",
+      "Currently no points of concern specific to this breed have been identified for special attention by judges, other than those covered routinely by The Kennel Club's breed standard.",
+      "There are not currently any additional breed specific restrictions in place for this breed.",
+      "Looking for a Bichon Frise? Explore our list of puppies and rescue dogs for sale near you.",
+      "Use our Find a Club service to locate a breed club who can offer support and advice for the breed you're interested in.",
+      "The Royal Kennel Club's Find a Puppy service connects you with breeders who have puppies available. Search our register, and let's help you find your new best friend.",
+      "At Royal Kennel Club Pet Insurance, we want you to focus on getting the best possible treatment for your dog without worrying about the cost."
+    ],
+    "ckc_text": {
+      "Summary": "Known originally as the Bichon Teneriffe, this animated powder puff was brought to the European continent from the Canary Islands during the 14th century.",
+      "Origin": "One of four members of the bichon family, this breed was first known as the Bichon Teneriffe. The Bichon’s cheerful disposition won him friends among the aristocracy until fashions in pampered lapdogs changed. But the Bichon continued to flourish as a dog of the streets and a pet of the common people. His talent for performing tricks turned many a Bichon into a circus dog. In the early 1930s, four French breeders set up a controlled breeding program, drew up a breed standard and changed the name to ‘Bichon a poil frise’ or ‘Bichon of the curly coat.’ Since then the breed has gained friends and fame worldwide.",
+      "Temperament": "An ideal city companion, the Bichon Frise is stable, outgoing and alert with a delightfully entertaining personality.",
+      "Activity Level": "A small, lively dog, the Bichon likes activity but, with its short legs, its exercise requirements are easily met.",
+      "Coat": "The outer coat is soft, silky and loosely curled. The Bichon has a soft undercoat as well. Non Shedding Plush/Velvety to the touch",
+      "Colour": "White, White & apricot, White & buff, White & cream",
+      "Grooming": "A certain amount of talent with grooming shears is needed to maintain this breed in the distinctive trim seen in the show ring. Professional grooming (4-6 weeks) may be necessary if owners aren’t up to the art. Regardless of the trim, frequent bathing and brushing is a must for this breed. Including nails trimming.",
+      "Training, Socialization & Breed Specific Traits": "Bichons love to be around people. If left alone for long periods of time they could develop separation anxiety issues and/or engage in naughty behaviour in the house.",
+      "Health": "Highly recommended: Hip scoring, Patella, Eyes (CERF) Recommended: Heart, Legg-Caleb- Perthes **The latter (L-C-P) has not been a problem for our club members as far as we know. Dental Care: As with most small breeds regular home dental care (brushing of teeth recommended, and professional dental cleanings usually every 1-2 years."
+    },
+    "akc_text": {
+      "Summary": "The small but sturdy and resilient Bichon Frise stands among the world’s great “personality dogs.” Since antiquity, these irresistible canine comedians have relied on charm, beauty, and intelligence to weather history’s ups and downs.",
+      "General Appearance": "The Bichon Frise is a small, sturdy, white powder puff of a dog whose merry temperament is evidenced by his plumed tail carried jauntily over the back and his dark-eyed inquisitive expression. This is a breed that has no gross or incapacitating exaggerations and therefore there is no inherent reason for lack of balance or unsound movement. Any deviation from the ideal described in the standard should be penalized to the extent of the deviation. Structural faults common to all breeds are as undesirable in the Bichon Frise as in any other breed, even though such faults may not be specifically mentioned in the standard.",
+      "Coat": "The texture of the coat is of utmost importance. The undercoat is soft and dense, the outercoat of a coarser and curlier texture. The combination of the two gives a soft but substantial feel to the touch which is similar to plush or velvet and when patted springs back. When bathed and brushed, it stands off the body, creating an overall powder puff appearance. A wiry coat is not desirable. A limp, silky coat, a coat that lies down, or a lack of undercoat are very serious faults."
+    }
+  },
+  "_provisional": true
+}

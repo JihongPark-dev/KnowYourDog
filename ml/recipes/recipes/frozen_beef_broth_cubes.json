@@ -1,0 +1,71 @@
+{
+  "id": "frozen_beef_broth_cubes",
+  "status": "draft",
+  "title": "Frozen beef broth cubes",
+  "summary": "A plain beef and green bean broth, made with no salt or onion, frozen into savoury ice cubes.",
+  "kind": "treat",
+  "ingredients": [
+    {
+      "ingredient": "lean_beef",
+      "grams": 100,
+      "note": "lean ground beef, unseasoned (cooked weight)"
+    },
+    {
+      "ingredient": "green_beans",
+      "grams": 50,
+      "note": "plain, trimmed, chopped small"
+    },
+    {
+      "ingredient": "water",
+      "grams": 700
+    }
+  ],
+  "steps": [
+    "Crumble the beef into the water, bring to a simmer and cook about 20 minutes, until no pink remains.",
+    "Add the green beans for the last 5 minutes.",
+    "Cool, then chill the pot and lift off any fat that sets on top.",
+    "Spoon the beef and beans into ice-cube trays, pour the broth over and freeze for at least 4 hours."
+  ],
+  "active_minutes": 15,
+  "passive_minutes": 300,
+  "yield": {
+    "count": 20,
+    "unit": "cube"
+  },
+  "life_stages": [
+    "adult",
+    "senior"
+  ],
+  "tags": [
+    "frozen",
+    "stovetop",
+    "summer",
+    "make_ahead"
+  ],
+  "storage": "Keep frozen in a sealed container; use within a month.",
+  "sources": {
+    "akc_beef": {
+      "title": "AKC: Can Dogs Eat Hamburgers?",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-hamburger/"
+    },
+    "akc_green_beans": {
+      "title": "AKC: Can Dogs Eat Green Beans?",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-have-green-beans/"
+    }
+  },
+  "safety_notes": [
+    {
+      "text": "Use plain cooked beef only, with no onion, garlic, salt or seasoning.",
+      "src": [
+        "akc_beef"
+      ]
+    },
+    {
+      "text": "Green beans should be plain and unsalted.",
+      "src": [
+        "akc_green_beans"
+      ]
+    }
+  ],
+  "image_prompt": "Amber frozen broth cubes with small crumbles of beef and green bean pieces, piled in a shallow dish."
+}

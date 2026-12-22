@@ -1,0 +1,198 @@
+{
+  "id": "english_setter",
+  "status": "verified",
+  "reviewed_by": "JihongPark-dev (provisional: owner sign-off, not checked line by line)",
+  "reviewed_on": "2026-12-21",
+  "sources": {
+    "fci": {
+      "title": "FCI breed standard No. 2: English Setter",
+      "url": "https://www.fci.be/Nomenclature/Standards/002g07-en.pdf"
+    },
+    "rkc": {
+      "title": "The Royal Kennel Club: English Setter breed information",
+      "url": "https://www.royalkennelclub.com/search/breeds-a-to-z/breeds/gundog/english-setter/"
+    },
+    "ckc": {
+      "title": "Canadian Kennel Club: English Setter breed information",
+      "url": "https://www.ckc.ca/en/breed/english-setter/"
+    },
+    "akc": {
+      "title": "American Kennel Club: English Setter breed information",
+      "url": "https://www.akc.org/dog-breeds/english-setter/"
+    }
+  },
+  "facts": {
+    "origin": {
+      "value": "Great Britain",
+      "src": [
+        "fci"
+      ],
+      "auto": true
+    },
+    "bred_for": {
+      "value": "Pointing gundog (setter) bred to find game birds",
+      "src": [
+        "fci",
+        "rkc"
+      ]
+    },
+    "height_cm": {
+      "value": [61.0, 68.0],
+      "src": [
+        "fci"
+      ],
+      "auto": true
+    },
+    "energy": {
+      "value": "high",
+      "src": [
+        "rkc"
+      ],
+      "auto": true
+    },
+    "grooming": {
+      "value": "moderate",
+      "src": [
+        "rkc"
+      ],
+      "auto": true
+    },
+    "temperament": {
+      "value": "Energetic, game-keen, exceptionally friendly and good-natured",
+      "src": [
+        "fci"
+      ]
+    },
+    "coat": {
+      "value": "Long, silky, slightly wavy coat with feathering; white flecked ('belton') with blue, orange, lemon or liver, or tricolour",
+      "src": [
+        "fci"
+      ]
+    },
+    "barking": {
+      "value": "moderate",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "shedding": {
+      "value": "moderate",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "trainability": {
+      "value": "high",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    }
+  },
+  "health": [
+    {
+      "condition": "Recommended health screening",
+      "note": "Breeding dogs of this breed are recommended to have: Elbow testing (for elbow dysplasia) using the BVA/RKC Elbow Dysplasia Scheme; Hearing testing (for deafness) using the RKC BAER Scheme (including litter screening); Hip testing (for hip dysplasia) using the BVA/RKC Hip Dysplasia Scheme. Ask the breeder for results.",
+      "src": [
+        "rkc"
+      ],
+      "auto": true
+    }
+  ],
+  "fun_facts": [
+    {
+      "text": "'Belton', the name for the English Setter's flecked coat pattern, comes from a village in Northumberland.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "The word 'belton' spread thanks to a book on the breed by Edward Laverack, the breeder who did most to shape how the modern English Setter looks.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "The modern breed goes back to two blue belton Setters Laverack bought in 1825, from an estate that had bred them with care for about 35 years.",
+      "src": [
+        "rkc"
+      ]
+    },
+    {
+      "text": "To widen the gene pool, Laverack's contemporary Richard Purcell Llewellin crossed in Gordons, Red and White Setters and the extinct Welsh (Llanidloes) Setter.",
+      "src": [
+        "rkc"
+      ]
+    },
+    {
+      "text": "Its ancestors were Spanish land spaniels that would 'set' (crouch) at game birds so hunters could throw their nets.",
+      "src": [
+        "ckc"
+      ]
+    },
+    {
+      "text": "The English Setter's line has been valued in Britain for its working skill since the 1300s.",
+      "src": [
+        "ckc"
+      ]
+    },
+    {
+      "text": "Though it needs plenty of exercise, its mellow nature lets it settle calmly indoors.",
+      "src": [
+        "ckc"
+      ]
+    }
+  ],
+  "_extracted": {
+    "fci": {
+      "temperament": "Very active with a keen game sense. Intensely friendly and good natured.",
+      "general appearance": "Of medium height, clean in outline, elegant in appearance and movement.",
+      "size and weight": "Males: 65-68 cm Females: 61-65 cm."
+    },
+    "rkc": {
+      "Size": "Large",
+      "Exercise": "More than 2 hours per day",
+      "Grooming": "More than once a week",
+      "Coat length": "Medium",
+      "Sheds": "Yes",
+      "Lifespan": "Over 10 years",
+      "Town or country": "Either"
+    },
+    "rkc_text": [
+      "Edward Laverack is credited with the foundation stock of the modern English Setter. In 1825, he bought his first two Setters, both of them blue belton in colour, from an estate where they had been carefully bred for about 35 years. From these two, Laverack set about establishing type by a programme of selective breeding.",
+      "A contemporary of Laverack, Richard Purcell Llewellin used Gordon Setters, Red and White Setters and the now extinct Welsh or Llanidloes Setter to widen the gene pool and added the mix to Laverack blood. From these two breeders came the stock for the modern breed.",
+      "Dogs that were originally trained to find live game and/or to retrieve game that had been shot and wounded. This group is divided into four categories - Retrievers, Spaniels, Hunt/Point/Retrieve, Pointers and Setters - although many of the breeds are capable of doing the same work as the other sub-groups. They make good companions, their temperament making them ideal all-round family dogs.",
+      "Category 0: Breeds with no NBS colour registration options. Read more about Colour Watch.",
+      "Non-breed-standard colour means that the colour is not accepted within the breed standard and whilst some dogs within the breed may be this colour it is advised to only select a dog that fits within the breed standards for all points.",
+      "Colour is only one consideration when picking a breed or individual dog, health and temperament should always be a priority over colour.",
+      "You can also view the inbreeding coefficient calculation for a puppy's parents, or for a dog you're thinking of breeding from.",
+      "You can read more about the breeding for health framework here, and watch this space as we update and progress this framework to apply to your breed",
+      "Currently no points of concern specific to this breed have been identified for special attention by judges, other than those covered routinely by The Royal Kennel Club's breed standard.",
+      "There are a number of The Royal Kennel Club's rules and regulations that may prevent a litter from being registered, find out about our general and breed specific breeding restrictions below.",
+      "There are not currently any additional breed specific restrictions in place for this breed.",
+      "Looking for an English Setter? Explore our list of puppies and rescue dogs for sale near you.",
+      "Use our Find a Club service to locate a breed club who can offer support and advice for the breed you're interested in.",
+      "The Royal Kennel Club's Find a Puppy service connects you with breeders who have puppies available. Search our register, and let's help you find your new best friend.",
+      "At Royal Kennel Club Pet Insurance, we want you to focus on getting the best possible treatment for your dog without worrying about the cost."
+    ],
+    "ckc_text": {
+      "Summary": "An elegant and stylish gun dog that suggests the ideal blend of strength, stamina, grace and style. A true gentleman by nature with an affectionate, happy and friendly attitude, he has a loveable, mild disposition without fear or viciousness.",
+      "Origin": "Descending from Spanish land spaniels that “set” game birds for the sportsmen’s nets, the English Setter has been known in Britain since the 14th century where they were valued for their working ability. In 1825, Edward Laverack began a selective breeding program to develop a uniform appearance in the breed. Succeeding him was Purcell Llewellin who, using Laverack’s strains, concentrated on the breed’s working ability. These two breeders are credited with developing the elegant and symmetrical gun dog that became known as the English Setter and was well established in Britain and overseas before 1900.",
+      "Temperament": "With his lovable, mild disposition and affectionate, friendly attitude, the English Setter is a true gentleman by nature. Wonderful family companions, they are happiest with their people",
+      "Activity Level": "As an active sporting dog, the English Setter prefers country or suburban living. He’s an outdoor type that should have lots of exercise but their mellow nature allows them to settle quietly in the home.",
+      "Coat": "A soft and silky coat with longer feathering on the chest, belly, underside of thighs, back of legs, tail and ears",
+      "Colour": "Black & White, Black White & Tan, Blue Belton, Lemon & White, Lemon Belton, Liver & White, Liver Belton, Orange & White, Orange Belton, Tricolour belton, White, White Black & Ticked, White, Black, Tan & Ticked",
+      "Grooming": "The coat needs regular brushing and some trimming to shape the feathering and neaten the outline.",
+      "Health": "English Setters are a generally healthy breed but owners should be aware that they are somewhat prone to ear infections and thyroid disorders. Breeding stock should be screened for hip and elbow dysplasia, thyroid disorders and congenital deafness."
+    },
+    "akc_text": {
+      "Summary": "The English Setter is a medium-sized sporting dog of sweet temper and show-stopping good looks. It is one of the AKC’s four British setters created to work on the distinctly different terrains of England, Ireland, and Scotland.",
+      "General Appearance": "An elegant, substantial and symmetrical gun dog suggesting the ideal blend of strength, stamina, grace, and style. Flat-coated with feathering of good length. Gaiting freely and smoothly with long forward reach, strong rear drive and firm topline. Males decidedly masculine without coarseness. Females decidedly feminine without over-refinement. Overall appearance, balance, gait, and purpose to be given more emphasis than any component part. Above all, extremes of anything distort type and must be faulted.",
+      "Coat": "Flat without curl or wooliness. Feathering on ears, chest, abdomen, underside of thighs, back of all legs and on the tail of good length but not so excessive as to hide true lines and movement or to affect the dog's appearance or function as a sporting dog."
+    }
+  },
+  "_review_notes": "Drafted from the FCI standard and Royal Kennel Club page. Weight omitted: FCI gives no weight. Lifespan omitted: RKC only states 'Over 10 years'.",
+  "_provisional": true
+}

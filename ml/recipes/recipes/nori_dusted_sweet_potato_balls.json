@@ -1,0 +1,64 @@
+{
+  "id": "nori_dusted_sweet_potato_balls",
+  "status": "draft",
+  "title": "Nori-dusted sweet potato balls",
+  "summary": "Soft balls of plain mashed sweet potato rolled in a light dusting of crumbled nori.",
+  "kind": "treat",
+  "ingredients": [
+    {
+      "ingredient": "sweet_potato",
+      "grams": 200,
+      "note": "cooked, peeled, mashed, cooled"
+    },
+    {
+      "ingredient": "nori",
+      "grams": 2,
+      "note": "plain unseasoned sheet"
+    }
+  ],
+  "steps": [
+    "Use leftover plain cooked sweet potato; mash it smooth.",
+    "Crumble the nori into very fine flakes with your fingers.",
+    "Roll the mash into small balls and roll each one in the nori flakes."
+  ],
+  "active_minutes": 10,
+  "passive_minutes": 0,
+  "yield": {
+    "count": 15,
+    "unit": "bite"
+  },
+  "life_stages": [
+    "adult",
+    "senior"
+  ],
+  "tags": [
+    "no_cook",
+    "soft"
+  ],
+  "storage": "Keep covered in the fridge and use within 3 days.",
+  "sources": {
+    "akc_sweet_potato": {
+      "title": "AKC: Can Dogs Eat Sweet Potatoes?",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-sweet-potatoes/"
+    },
+    "akc_seaweed": {
+      "title": "AKC: Can Dogs Eat Seaweed?",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-seaweed/"
+    }
+  },
+  "safety_notes": [
+    {
+      "text": "Sweet potato should be cooked, peeled and plain, never raw, and kept a small treat.",
+      "src": [
+        "akc_sweet_potato"
+      ]
+    },
+    {
+      "text": "Use only plain, unseasoned nori in small amounts: no soy sauce, salt or garlic.",
+      "src": [
+        "akc_seaweed"
+      ]
+    }
+  ],
+  "image_prompt": "Small orange sweet potato balls speckled with dark green flakes of nori, on a light plate."
+}

@@ -1,0 +1,71 @@
+{
+  "id": "puppy_chicken_quinoa_mash",
+  "status": "draft",
+  "title": "Puppy chicken & quinoa mash",
+  "summary": "Soft-cooked quinoa and shredded chicken mashed into a fluffy, mild topper.",
+  "kind": "topper",
+  "ingredients": [
+    {
+      "ingredient": "chicken_breast",
+      "grams": 120,
+      "note": "boneless, skinless, no seasoning"
+    },
+    {
+      "ingredient": "quinoa",
+      "grams": 100,
+      "note": "rinsed, cooked soft in plain water"
+    },
+    {
+      "ingredient": "water",
+      "grams": 600
+    }
+  ],
+  "steps": [
+    "Simmer the chicken in the water for about 20 minutes, until cooked through.",
+    "Cool and shred the chicken very finely.",
+    "Mix with the soft cooked quinoa and a splash of the cooking water.",
+    "Start with a small spoonful the first time."
+  ],
+  "active_minutes": 12,
+  "passive_minutes": 25,
+  "yield": {
+    "count": 14,
+    "unit": "tablespoon"
+  },
+  "life_stages": [
+    "puppy",
+    "adult",
+    "senior"
+  ],
+  "tags": [
+    "stovetop",
+    "soft",
+    "high_protein"
+  ],
+  "storage": "Refrigerate in a sealed container and use within 3 days, or freeze portions for up to a month.",
+  "sources": {
+    "akc_chicken": {
+      "title": "AKC: Can Dogs Eat Chicken?",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-chicken/"
+    },
+    "akc_quinoa": {
+      "title": "AKC: Can Dogs Eat Quinoa?",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-quinoa/"
+    }
+  },
+  "safety_notes": [
+    {
+      "text": "Use boneless chicken with no seasoning; plain chicken is a classic bland-diet food.",
+      "src": [
+        "akc_chicken"
+      ]
+    },
+    {
+      "text": "Rinse quinoa and cook it in plain water; start with a small amount and stop if it upsets the stomach.",
+      "src": [
+        "akc_quinoa"
+      ]
+    }
+  ],
+  "image_prompt": "Fluffy quinoa mixed with fine chicken shreds in a small speckled bowl."
+}

@@ -1,0 +1,67 @@
+{
+  "id": "frozen_pear_cucumber_cubes",
+  "status": "draft",
+  "title": "Frozen pear & cucumber cubes",
+  "summary": "Cool, light cubes of blended pear and cucumber, a low-calorie treat for warm days.",
+  "kind": "treat",
+  "ingredients": [
+    {
+      "ingredient": "pear",
+      "grams": 150,
+      "note": "fresh, core and seeds removed"
+    },
+    {
+      "ingredient": "cucumber",
+      "grams": 200,
+      "note": "washed"
+    }
+  ],
+  "steps": [
+    "Core the pear, remove the seeds and chop it with the cucumber.",
+    "Blend until smooth.",
+    "Pour into an ice-cube tray and freeze until solid, about 4 hours."
+  ],
+  "active_minutes": 10,
+  "passive_minutes": 240,
+  "yield": {
+    "count": 24,
+    "unit": "cube"
+  },
+  "life_stages": [
+    "adult",
+    "senior"
+  ],
+  "tags": [
+    "frozen",
+    "no_cook",
+    "low_calorie",
+    "summer",
+    "make_ahead"
+  ],
+  "storage": "Keep frozen in a sealed container; use within a month.",
+  "sources": {
+    "akc_cucumber": {
+      "title": "AKC: Can Dogs Eat Cucumbers?",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-cucumbers/"
+    },
+    "akc_pear": {
+      "title": "AKC: Can Dogs Eat Pears?",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-pears/"
+    }
+  },
+  "safety_notes": [
+    {
+      "text": "Use fresh pear with the core and seeds removed; canned pears are too sugary.",
+      "src": [
+        "akc_pear"
+      ]
+    },
+    {
+      "text": "Cucumber is very low in calories and full of water.",
+      "src": [
+        "akc_cucumber"
+      ]
+    }
+  ],
+  "image_prompt": "Pale green frozen cubes of blended pear and cucumber in an ice tray, with cucumber slices nearby."
+}

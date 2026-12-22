@@ -1,0 +1,222 @@
+{
+  "id": "shar_pei",
+  "status": "verified",
+  "reviewed_by": "JihongPark-dev (provisional: owner sign-off, not checked line by line)",
+  "reviewed_on": "2026-12-21",
+  "sources": {
+    "fci": {
+      "title": "FCI breed standard No. 309: Shar Pei",
+      "url": "https://www.fci.be/Nomenclature/Standards/309g02-en.pdf"
+    },
+    "rkc": {
+      "title": "The Royal Kennel Club: Shar Pei breed information",
+      "url": "https://www.royalkennelclub.com/search/breeds-a-to-z/breeds/utility/shar-pei/"
+    },
+    "ckc": {
+      "title": "Canadian Kennel Club: Shar Pei breed information",
+      "url": "https://www.ckc.ca/en/breed/chinese-shar-pei/"
+    },
+    "akc": {
+      "title": "American Kennel Club: Shar Pei breed information",
+      "url": "https://www.akc.org/dog-breeds/chinese-shar-pei/"
+    }
+  },
+  "facts": {
+    "origin": {
+      "value": "China (breed patronage: FCI)",
+      "src": [
+        "fci"
+      ]
+    },
+    "bred_for": {
+      "value": "Hunting and watch dog; historically also used for fighting",
+      "src": [
+        "fci",
+        "rkc"
+      ]
+    },
+    "height_cm": {
+      "value": [44.0, 51.0],
+      "src": [
+        "fci"
+      ],
+      "auto": true
+    },
+    "energy": {
+      "value": "moderate",
+      "src": [
+        "rkc"
+      ],
+      "auto": true
+    },
+    "grooming": {
+      "value": "low",
+      "src": [
+        "rkc"
+      ],
+      "auto": true
+    },
+    "temperament": {
+      "value": "Calm, independent, loyal and affectionate to family",
+      "src": [
+        "fci"
+      ]
+    },
+    "coat": {
+      "value": "Very short (1–2.5 cm), harsh, bristly coat with no undercoat; any solid colour except white",
+      "src": [
+        "fci"
+      ]
+    },
+    "lifespan_years": {
+      "value": [8, 12],
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "barking": {
+      "value": "moderate",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "shedding": {
+      "value": "moderate",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "trainability": {
+      "value": "moderate",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    }
+  },
+  "health": [
+    {
+      "condition": "Recommended health screening",
+      "note": "Breeding dogs of this breed are recommended to have: DNA test for primary open angle glaucoma/ primary lens luxation (POAG/PLL); Elbow testing (for elbow dysplasia) using the BVA/KC Elbow Dysplasia Scheme; Eye testing using the BVA/KC/ISDS Eye Scheme; Hip testing (for hip dysplasia) using the BVA/KC Hip Dysplasia Sheme. Ask the breeder for results.",
+      "src": [
+        "rkc"
+      ],
+      "auto": true
+    }
+  ],
+  "fun_facts": [
+    {
+      "text": "Shar-Pei is translated as 'harsh sandy coat' or 'sandpaper skin', after its bristly coat.",
+      "src": [
+        "rkc"
+      ]
+    },
+    {
+      "text": "A bluish-black tongue is preferred; dogs with dilute coat colours have a lavender tongue.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "Its broad, padded muzzle is officially described as a 'hippopotamus' muzzle.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "Its loose, wrinkled skin made it hard for a rival dog to get a firm grip.",
+      "src": [
+        "rkc"
+      ]
+    },
+    {
+      "text": "It probably originated in the town of Dialak, in a province bordering the South China Sea.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "Its roots may overlap with the Chow Chow's: both are thought to trace back to the Han Dog, which guarded homes in China around 2,000 years ago.",
+      "src": [
+        "rkc"
+      ]
+    },
+    {
+      "text": "The breed nearly died out in the 20th century; modern breeders have worked to reduce excessive wrinkles and eye problems.",
+      "src": [
+        "rkc"
+      ]
+    },
+    {
+      "text": "Once called the world's rarest breed, it was nearly extinct in the early 1970s until a Hong Kong fancier asked Americans for help.",
+      "src": [
+        "ckc"
+      ]
+    },
+    {
+      "text": "Puppies are far more wrinkled than adults, who usually grow into their skin.",
+      "src": [
+        "ckc"
+      ]
+    },
+    {
+      "text": "Coat length ranges from the very short 'horse coat' to the 'brush coat', up to about 2.5 cm long.",
+      "src": [
+        "ckc"
+      ]
+    }
+  ],
+  "_extracted": {
+    "fci": {
+      "brief historical summary": "This Chinese breed has existed for hundreds of years in the provinces bordering the South China Sea. The town of Dialak in the province of Kwun Tung is probably the place of origin.",
+      "temperament": "Calm, independent, loyal, affectionate to his family. HEAD Rather large in proportion to body. Wrinkles on forehead and cheeks continuing to form dewlap. CRANIAL REGION: Skull: Flat, broad. Stop: Moderate. FACIAL REGION: Nose: Large and wide, preferably black, but any colour conforming to general coat colour permissible. Wide opened nostrils. Muzzle: A distinctive feature of the breed. Broad from root to tip of nose with no suggestion of tapering. Lips and top of muzzle well padded. Bulge at the base of the nose permissible. Mouth: Tongue, roof of mouth, gums and flews : bluish black is preferred. Pink spotted tongue permissible. Solid pink tongue highly undesirable. In dilute-coloured dogs the tongue is solid lavender. Jaws/Teeth: Jaws strong with a perfect scissor bite, i.e. the upper teeth closely overlapping the lower teeth and set square to the jaws. Padding of lower lip should not be so excessive as to interfere with the bite. EYES: Dark, almond-shaped with a scowling expression. Lighter colour permissible in dilute-coloured dogs. Function of eyeball or lid in no way disturbed by surrounding skin, folds or hair. Any sign of irritation of eyeball, conjunctiva or eyelids highly undesirable. Free from entropion. EARS: Very small, rather thick, equilaterally triangular in shape, slightly rounded at tip and set high on the skull with tips pointing towards eyes; set well forward over eyes, wide apart and close to skull. Pricked ears highly undesirable.",
+      "general appearance": "Active, compact, short coupled and squarely built dog of medium size. Wrinkles over skull and withers, small ears and « hippopotamus » muzzle impart to the Shar Pei a unique look. Dogs larger and more powerful than bitches.",
+      "size and weight": "Height: 44 - 51 cm at withers (17,5 - 20 ins)."
+    },
+    "rkc": {
+      "Size": "Medium",
+      "Exercise": "Up to 1 hour per day",
+      "Grooming": "Once a week",
+      "Coat length": "Short",
+      "Sheds": "Yes",
+      "Lifespan": "Over 10 years",
+      "Town or country": "Either"
+    },
+    "rkc_text": [
+      "This Chinese breed probably shares some of the ancestry of the Chow Chow, descending from the ancient Han Dog, a guard dog in China 2000 years ago. The Shar-Pei was developed as a fighting dog and as a hunter.",
+      "The loose wrinkled skin was useful for a fighting dog as it prevented a rival from obtaining a strong grip and the characteristic bristly coat was uncomfortable to the mouth (Shar-Pei translates as 'harsh sandy coat' or 'sand paper skin'). The 20th Century saw the breed almost wiped out when the communist regime destroyed thousands of domestic dogs but there has been a revival and modern breeders have addressed the problem of excessive wrinkle and eye problems in the breed.",
+      "Category 3: Breeds with >10% to 30% registered NBS colours or between 500 and 1000 NBS registrations per annum",
+      "Non-breed-standard colour means that the colour is not accepted within the breed standard and whilst some dogs within the breed may be this colour, it is advised to only select a dog that fits within the breed standards for all points.",
+      "Colour is only one consideration when picking a breed or individual dog. Health and temperament should always be a priority over colour.",
+      "This breed can be affected by conformational concerns, more information can be found here",
+      "You can also view the inbreeding coefficient calculation for a puppy's parents, or for a dog you're thinking of breeding from.",
+      "You can read more about the breeding for health framework here, and watch this space as we update and progress this framework to apply to your breed",
+      "There are not currently any additional breed specific restrictions in place for this breed.",
+      "Looking for a Shar Pei? Explore our list of puppies and rescue dogs for sale near you.",
+      "Use our Find a Club service to locate a breed club who can offer support and advice for the breed you're interested in.",
+      "The Royal Kennel Club's Find a Puppy service connects you with breeders who have puppies available. Search our register, and let's help you find your new best friend.",
+      "At Royal Kennel Club Pet Insurance, we want you to focus on getting the best possible treatment for your dog without worrying about the cost."
+    ],
+    "ckc_text": {
+      "Summary": "Once known as the rarest breed in the world, the ancient Chinese Shar-Pei was virtually on the brink of extinction back in the early 1970s when a Hong Kong fancier appealed to Americans for help in saving the breed.",
+      "Origin": "Once known as the rarest breed in the world, the ancient Chinese Shar-Pei teetered on the brink of extinction in the early 1970s when a Hong Kong fancier appealed to Americans for help in saving the breed. North Americans responded, attracted by the unusual appearance and charm of the breed. A few were imported, breeding programs were set up and the breed’s popularity fairly mushroomed. Pups start out with heavily wrinkled coats but usually manage to fill them out fairly well as adults. Like the Chow Chow, Shar-Pei have blue-black tongues.",
+      "Temperament": "Though intensely loyal to their owners, Shar-Pei are usually somewhat aloof with strangers and have a natural instinct to guard home and family. They may be alert but they retain a dignified, lordly scowl along with an independent nature.",
+      "Activity Level": "The Shar-Pei is not a high-energy dog and maintains a fairly calm demeanor. A daily walk satisfies its exercise requirements nicely.",
+      "Coat": "One of the distinguishing features of the breed is its extremely harsh coat that is absolutely straight and stands off from the body though it may lie flatter on the limbs. Coat lengths may range from the very short ‘horse coat’ up to the ‘brush coat,’ which may be up to 1 in (2.5 cm) long.",
+      "Colour": "Apricot, Black, Blue, Brown, Chocolate, Cream, Cream sable, Dark brown, Dark fawn, Dark red, Fawn, Fawn sable, Isabella, Light brown, Light fawn, Light red, Lilac, Mahogany, Red, Red fawn, Sable, Smoke",
+      "Grooming": "The harsh coat requires little grooming; however, care must be taken on the wrinkled dogs to ensure that skin problems do not develop in the folds of the skin.",
+      "Training, Socialization & Breed Specific Traits": "Puppies should be socialized from the time they get their vaccination forward.",
+      "Health": "The CSPCC recommends that the following test be done before breeding. At the age of 24 months or older; Hips, Elbows and patellas X-Rayed and sent to OFA to be graded. OFA Grading Dysplastic or Fair, Good or Excellent. Dysplastic results is recommended not using in a breeding program. DNA testing as follows: – SPAID (Shar-Pei Autoinflammatory Disease, MTBP) which will grade your dog 10 thru to 0 in how prone your dog is to be affected by Shar-Pei Autoinflammatory disease 10 being the highest. The goal would be to breed a 10 to a 6 or 2 or 0. – Primary Open-Angle Glaucoma Primary Lena Luxation (POAG-PLL) Sha-Pei. The SPAID and POAG-PLL are done with cheek swabs. Results you receive will be Clear, Carrier or Affected. The CSPCC recommends that you not breed an affected but can breed a Carrier to a Clear and test all puppies in your litters and try to keep only clear to breed."
+    },
+    "akc_text": {
+      "Summary": "This fascinating but challenging breed of ancient pedigree is steadfastly loyal to family, but standoffish with strangers. The Chinese Shar-Pei has physical characteristics that make him a one-of-a-kind companion and guardian dog.",
+      "General Appearance": "An alert, compact dog of medium size and substance; square in profile, close coupled; the well-proportioned head slightly but not overly large for the body. The short, harsh coat, the loose skin covering the head and body, the small ears, the \"hippopotamus\" muzzle shape and the high set tail impart to the Shar-Pei a unique look peculiar to him alone. The loose skin and wrinkles covering the head, neck and body are superabundant in puppies but these features may be limited to the head, neck and withers in the adult.",
+      "Coat": "The extremely harsh coat is one of the distinguishing features of the breed. The coat is absolutely straight and off standing on the main trunk of the body but generally lies somewhat flatter on the limbs. The coat appears healthy without being shiny or lustrous. Acceptable coat lengths may range from extremely short \"horse coat\" up to the \"brush coat,\" not to exceed 1 inch in length at the withers. A soft coat, a wavy coat, a coat in excess of one inch at the withers or a coat that has been trimmed is a major fault. The Shar-Pei is shown in its natural state."
+    }
+  },
+  "_review_notes": "No weight given. RKC lifespan 'Over 10 years' is not a range.",
+  "_provisional": true
+}

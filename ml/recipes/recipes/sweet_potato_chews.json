@@ -1,0 +1,54 @@
+{
+  "id": "sweet_potato_chews",
+  "status": "draft",
+  "title": "Baked sweet potato chews",
+  "summary": "Thin slices of cooked sweet potato baked low and slow into chewy strips.",
+  "kind": "treat",
+  "ingredients": [
+    {
+      "ingredient": "sweet_potato",
+      "grams": 300,
+      "note": "peeled"
+    },
+    {
+      "ingredient": "water",
+      "grams": 1000
+    }
+  ],
+  "steps": [
+    "Peel the sweet potato and cut into slices about 5 mm thick.",
+    "Boil the slices for 5 minutes so they are cooked, then drain.",
+    "Bake on a lined tray at 120 °C for about 2.5 hours, turning once, until dry and chewy."
+  ],
+  "active_minutes": 15,
+  "passive_minutes": 150,
+  "yield": {
+    "count": 24,
+    "unit": "chew"
+  },
+  "life_stages": [
+    "adult",
+    "senior"
+  ],
+  "tags": [
+    "baked",
+    "chewy",
+    "make_ahead"
+  ],
+  "storage": "Store in an airtight container in the fridge for up to a week.",
+  "sources": {
+    "akc_sweet_potato": {
+      "title": "AKC: Can Dogs Eat Sweet Potatoes?",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-sweet-potatoes/"
+    }
+  },
+  "safety_notes": [
+    {
+      "text": "Always cook and peel sweet potato; never give it raw.",
+      "src": [
+        "akc_sweet_potato"
+      ]
+    }
+  ],
+  "image_prompt": "Dried, chewy orange sweet potato strips stacked on parchment paper, rustic wooden board, soft daylight."
+}

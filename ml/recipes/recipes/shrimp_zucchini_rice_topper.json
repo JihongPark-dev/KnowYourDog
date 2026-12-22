@@ -1,0 +1,74 @@
+{
+  "id": "shrimp_zucchini_rice_topper",
+  "status": "draft",
+  "title": "Shrimp, zucchini & rice topper",
+  "summary": "Finely chopped shrimp tossed with soft zucchini and rice; one shrimp per serving.",
+  "kind": "topper",
+  "ingredients": [
+    {
+      "ingredient": "shrimp",
+      "grams": 36,
+      "note": "6 shrimp, cooked, fully peeled and deveined"
+    },
+    {
+      "ingredient": "zucchini",
+      "grams": 120,
+      "note": "finely diced"
+    },
+    {
+      "ingredient": "white_rice",
+      "grams": 150,
+      "note": "cooked"
+    },
+    {
+      "ingredient": "water",
+      "grams": 200
+    }
+  ],
+  "steps": [
+    "Simmer the zucchini in the water for 6 minutes until soft, then drain.",
+    "Chop the cooked, shelled shrimp into small pieces.",
+    "Mix shrimp, zucchini and rice, and cool to lukewarm.",
+    "Divide into 6 servings and spoon one over a meal."
+  ],
+  "active_minutes": 12,
+  "passive_minutes": 10,
+  "yield": {
+    "count": 6,
+    "unit": "portion"
+  },
+  "life_stages": [
+    "adult",
+    "senior"
+  ],
+  "tags": [
+    "stovetop",
+    "low_calorie"
+  ],
+  "storage": "Refrigerate in a sealed container and use within 3 days, or freeze for up to a month.",
+  "sources": {
+    "akc_shrimp": {
+      "title": "AKC: Can Dogs Eat Shrimp?",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-shrimp/"
+    },
+    "akc_zucchini": {
+      "title": "AKC: Can Dogs Eat Zucchini?",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-zucchini/"
+    }
+  },
+  "safety_notes": [
+    {
+      "text": "Shrimp must be cooked and fully shelled, never raw, fried or breaded; one or two per serving is plenty.",
+      "src": [
+        "akc_shrimp"
+      ]
+    },
+    {
+      "text": "Use plain zucchini chopped small; skip zucchini bread and seasoned dishes.",
+      "src": [
+        "akc_zucchini"
+      ]
+    }
+  ],
+  "image_prompt": "Small pink shrimp pieces mixed with white rice and green zucchini dice in a little blue bowl."
+}

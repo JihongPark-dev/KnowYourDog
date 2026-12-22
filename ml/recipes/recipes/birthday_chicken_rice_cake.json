@@ -1,0 +1,92 @@
+{
+  "id": "birthday_chicken_rice_cake",
+  "status": "draft",
+  "title": "Birthday chicken & rice cake",
+  "summary": "A small savory celebration cake of chicken and rice, topped with a sweet potato frosting.",
+  "kind": "special_meal",
+  "ingredients": [
+    {
+      "ingredient": "chicken_breast",
+      "grams": 200,
+      "note": "cooked, boneless, skinless, finely minced"
+    },
+    {
+      "ingredient": "white_rice",
+      "grams": 160,
+      "note": "cooked plain"
+    },
+    {
+      "ingredient": "egg_for_baking",
+      "grams": 100,
+      "note": "2 eggs"
+    },
+    {
+      "ingredient": "carrot",
+      "grams": 60,
+      "note": "peeled, finely grated"
+    },
+    {
+      "ingredient": "sweet_potato",
+      "grams": 150,
+      "note": "cooked, peeled, mashed smooth, for the frosting"
+    }
+  ],
+  "steps": [
+    "Heat the oven to 180 °C (350 °F) and line a 15 cm (6 in) round pan with baking paper.",
+    "Mix the chicken, rice, eggs and carrot and press into the pan.",
+    "Bake 30–35 minutes until firm and fully cooked in the centre; cool completely.",
+    "Turn out and spread the mashed sweet potato over the top as frosting.",
+    "Cut into 8 wedges and serve one as part of the day's food."
+  ],
+  "active_minutes": 20,
+  "passive_minutes": 35,
+  "yield": {
+    "count": 8,
+    "unit": "portion"
+  },
+  "life_stages": [
+    "adult",
+    "senior"
+  ],
+  "tags": [
+    "baked",
+    "birthday",
+    "high_protein"
+  ],
+  "storage": "Refrigerate in a sealed container and use within 3 days, or freeze for up to a month.",
+  "sources": {
+    "akc_chicken": {
+      "title": "AKC: Can Dogs Eat Chicken?",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-chicken/"
+    },
+    "akc_rice": {
+      "title": "AKC: Can Dogs Eat Rice?",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-rice/"
+    },
+    "akc_sweet_potato": {
+      "title": "AKC: Can Dogs Eat Sweet Potatoes?",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-sweet-potatoes/"
+    }
+  },
+  "safety_notes": [
+    {
+      "text": "Use boneless chicken cooked with no seasoning.",
+      "src": [
+        "akc_chicken"
+      ]
+    },
+    {
+      "text": "Cook the white rice plain, with nothing added.",
+      "src": [
+        "akc_rice"
+      ]
+    },
+    {
+      "text": "Sweet potato goes in cooked, peeled and plain, never raw.",
+      "src": [
+        "akc_sweet_potato"
+      ]
+    }
+  ],
+  "image_prompt": "A small round savory dog cake with smooth orange sweet potato frosting, one wedge cut out, on a cake stand."
+}

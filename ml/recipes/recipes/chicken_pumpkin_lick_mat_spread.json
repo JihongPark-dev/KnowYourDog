@@ -1,0 +1,81 @@
+{
+  "id": "chicken_pumpkin_lick_mat_spread",
+  "status": "draft",
+  "title": "Chicken & pumpkin lick-mat spread",
+  "summary": "Finely blended chicken and plain pumpkin, smooth enough to spread on a lick mat or swirl over food.",
+  "kind": "topper",
+  "ingredients": [
+    {
+      "ingredient": "chicken_breast",
+      "grams": 100,
+      "note": "cooked, boneless, skinless"
+    },
+    {
+      "ingredient": "pumpkin_puree",
+      "grams": 150,
+      "note": "plain, not pie filling"
+    },
+    {
+      "ingredient": "water",
+      "grams": 500
+    }
+  ],
+  "steps": [
+    "Simmer the chicken in plain water until cooked through (74 °C / 165 °F inside); keep a little of the water.",
+    "Cool, then blend the chicken with the pumpkin and a few spoonfuls of the cooking water until smooth.",
+    "Spread thinly on a lick mat or swirl a spoonful over your dog's food."
+  ],
+  "active_minutes": 10,
+  "passive_minutes": 20,
+  "yield": {
+    "count": 16,
+    "unit": "tablespoon"
+  },
+  "life_stages": [
+    "puppy",
+    "adult",
+    "senior"
+  ],
+  "tags": [
+    "stovetop",
+    "soft",
+    "sensitive_stomach",
+    "make_ahead"
+  ],
+  "storage": "Refrigerate in a sealed container and use within 3 days, or freeze in portions for up to 1 month.",
+  "sources": {
+    "akc_chicken": {
+      "title": "AKC: Can Dogs Eat Chicken?",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-chicken/"
+    },
+    "akc_pumpkin": {
+      "title": "AKC: Can Pumpkin Help Dogs With Diarrhea? Benefits, Dosage, & Tips",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-pumpkin-help-with-dog-diarrhea/"
+    },
+    "akc_upset_stomach": {
+      "title": "AKC: Best Foods to Soothe Your Dog's Upset Stomach",
+      "url": "https://www.akc.org/expert-advice/nutrition/food-for-dogs-stomach-upset/"
+    }
+  },
+  "safety_notes": [
+    {
+      "text": "Plain cooked chicken and plain pumpkin are both on the AKC list of foods for an upset stomach.",
+      "src": [
+        "akc_upset_stomach"
+      ]
+    },
+    {
+      "text": "Use boneless, unseasoned cooked chicken.",
+      "src": [
+        "akc_chicken"
+      ]
+    },
+    {
+      "text": "Use plain pumpkin only, never pumpkin pie filling.",
+      "src": [
+        "akc_pumpkin"
+      ]
+    }
+  ],
+  "image_prompt": "A lick mat coated in a smooth, pale orange chicken and pumpkin spread."
+}

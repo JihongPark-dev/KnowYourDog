@@ -1,0 +1,67 @@
+{
+  "id": "egg_pumpkin_soft_bites",
+  "status": "draft",
+  "title": "Soft egg & pumpkin bites",
+  "summary": "Very soft, plain baked bites of egg and pumpkin, easy to break into tiny pieces.",
+  "kind": "treat",
+  "ingredients": [
+    {
+      "ingredient": "egg_for_baking",
+      "grams": 150,
+      "note": "3 eggs"
+    },
+    {
+      "ingredient": "pumpkin_puree",
+      "grams": 80,
+      "note": "plain, not pie filling"
+    }
+  ],
+  "steps": [
+    "Heat the oven to 180 °C (350 °F) and line mini muffin tins with paper cases.",
+    "Whisk the eggs and pumpkin until smooth.",
+    "Pour into the cases about half full and bake 12–15 minutes until fully set.",
+    "Cool completely and break into small pieces for puppies."
+  ],
+  "active_minutes": 10,
+  "passive_minutes": 15,
+  "yield": {
+    "count": 24,
+    "unit": "bite"
+  },
+  "life_stages": [
+    "puppy",
+    "adult",
+    "senior"
+  ],
+  "tags": [
+    "baked",
+    "soft",
+    "make_ahead"
+  ],
+  "storage": "Refrigerate in a sealed container and use within 3 days, or freeze for up to a month.",
+  "sources": {
+    "akc_eggs": {
+      "title": "AKC: Can Dogs Eat Eggs? Benefits, Risks, and How to Feed Them",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-eggs/"
+    },
+    "akc_pumpkin": {
+      "title": "AKC: Can Pumpkin Help Dogs With Diarrhea? Benefits, Dosage, & Tips",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-pumpkin-help-with-dog-diarrhea/"
+    }
+  },
+  "safety_notes": [
+    {
+      "text": "Bake until the egg is cooked all the way through; add no seasoning.",
+      "src": [
+        "akc_eggs"
+      ]
+    },
+    {
+      "text": "Use plain pumpkin purée only, never pumpkin pie filling.",
+      "src": [
+        "akc_pumpkin"
+      ]
+    }
+  ],
+  "image_prompt": "Small soft orange-yellow egg bites in paper cases, one broken in half to show a tender inside."
+}

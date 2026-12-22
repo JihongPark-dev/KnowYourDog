@@ -1,0 +1,86 @@
+{
+  "id": "winter_chicken_squash_stew",
+  "status": "draft",
+  "title": "Winter chicken & squash stew",
+  "summary": "A thick, gentle stew of chicken, butternut squash and peas simmered in plain water.",
+  "kind": "topper",
+  "ingredients": [
+    {
+      "ingredient": "chicken_breast",
+      "grams": 150,
+      "note": "boneless, skinless"
+    },
+    {
+      "ingredient": "butternut_squash",
+      "grams": 150,
+      "note": "peeled, seeds removed"
+    },
+    {
+      "ingredient": "peas",
+      "grams": 60,
+      "note": "frozen (not canned)"
+    },
+    {
+      "ingredient": "water",
+      "grams": 500
+    }
+  ],
+  "steps": [
+    "Peel and seed the squash and cut it into small cubes.",
+    "Simmer the chicken and squash in the water until the chicken is cooked through and the squash is soft, about 20 minutes.",
+    "Add the peas for the last 3 minutes.",
+    "Shred the chicken, mash some of the squash to thicken, and cool before serving."
+  ],
+  "active_minutes": 15,
+  "passive_minutes": 20,
+  "yield": {
+    "count": 20,
+    "unit": "tablespoon"
+  },
+  "life_stages": [
+    "adult",
+    "senior"
+  ],
+  "tags": [
+    "stovetop",
+    "soft",
+    "winter",
+    "high_protein"
+  ],
+  "storage": "Refrigerate in a sealed container and use within 3 days.",
+  "sources": {
+    "akc_chicken": {
+      "title": "AKC: Can Dogs Eat Chicken?",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-chicken/"
+    },
+    "akc_squash": {
+      "title": "AKC: Can Dogs Eat Squash?",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-squash/"
+    },
+    "akc_peas": {
+      "title": "AKC: Can Dogs Eat Peas?",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-peas/"
+    }
+  },
+  "safety_notes": [
+    {
+      "text": "Chicken must be boneless and unseasoned.",
+      "src": [
+        "akc_chicken"
+      ]
+    },
+    {
+      "text": "Take the seeds and skin off the squash and serve it cooked and plain.",
+      "src": [
+        "akc_squash"
+      ]
+    },
+    {
+      "text": "Use fresh or frozen peas, never canned ones, which carry too much salt.",
+      "src": [
+        "akc_peas"
+      ]
+    }
+  ],
+  "image_prompt": "A thick golden stew of shredded chicken, soft butternut squash and green peas in a small bowl, cozy winter light."
+}

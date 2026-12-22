@@ -1,0 +1,228 @@
+{
+  "id": "alaskan_malamute",
+  "status": "verified",
+  "reviewed_by": "JihongPark-dev (provisional: owner sign-off, not checked line by line)",
+  "reviewed_on": "2026-12-21",
+  "sources": {
+    "fci": {
+      "title": "FCI breed standard No. 243: Alaskan Malamute",
+      "url": "https://www.fci.be/Nomenclature/Standards/243g05-en.pdf"
+    },
+    "rkc": {
+      "title": "The Royal Kennel Club: Alaskan Malamute breed information",
+      "url": "https://www.royalkennelclub.com/search/breeds-a-to-z/breeds/working/alaskan-malamute/"
+    },
+    "ckc": {
+      "title": "Canadian Kennel Club: Alaskan Malamute breed information",
+      "url": "https://www.ckc.ca/en/breed/alaskan-malamute/"
+    },
+    "akc": {
+      "title": "American Kennel Club: Alaskan Malamute breed information",
+      "url": "https://www.akc.org/dog-breeds/alaskan-malamute/"
+    }
+  },
+  "facts": {
+    "bred_for": {
+      "value": "Sledge dog for hauling heavy freight in the Arctic",
+      "src": [
+        "fci",
+        "rkc"
+      ]
+    },
+    "energy": {
+      "value": "high",
+      "src": [
+        "rkc"
+      ],
+      "auto": true
+    },
+    "grooming": {
+      "value": "high",
+      "src": [
+        "rkc"
+      ],
+      "auto": true
+    },
+    "origin": {
+      "value": "USA",
+      "src": [
+        "fci"
+      ]
+    },
+    "height_cm": {
+      "value": [58.5, 63.5],
+      "src": [
+        "fci"
+      ]
+    },
+    "weight_kg": {
+      "value": [34, 38],
+      "src": [
+        "fci"
+      ]
+    },
+    "temperament": {
+      "value": "Affectionate, friendly, loyal and playful; not a one-man dog",
+      "src": [
+        "fci"
+      ]
+    },
+    "coat": {
+      "value": "Thick, coarse guard coat over a dense, oily, woolly undercoat; grey to black, sable, red or all-white",
+      "src": [
+        "fci"
+      ]
+    },
+    "lifespan_years": {
+      "value": [10, 14],
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "barking": {
+      "value": "moderate",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "shedding": {
+      "value": "moderate",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "trainability": {
+      "value": "high",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    }
+  },
+  "health": [
+    {
+      "condition": "Recommended health screening",
+      "note": "Breeding dogs of this breed are recommended to have: DNA test for Alaskan Malamute polyneuropathy (AMPN); DNA test for cone degeneration (CD); Elbow testing (for elbow dysplasia) using the BVA/KC Elbow Dysplasia Scheme; Eye testing using the BVA/KC/ISDS Eye Scheme; Hip testing (for hip dysplasia) using the BVA/KC Hip Dysplasia Scheme. Ask the breeder for results.",
+      "src": [
+        "rkc"
+      ],
+      "auto": true
+    }
+  ],
+  "fun_facts": [
+    {
+      "text": "Its name comes from the Mahlemut, nomadic Inuit people who used these dogs to haul heavy loads over long distances.",
+      "src": [
+        "rkc",
+        "ckc"
+      ]
+    },
+    {
+      "text": "Considered the strongest of the sled dogs, the Malamute is built for power and endurance, not for racing.",
+      "src": [
+        "fci",
+        "rkc"
+      ]
+    },
+    {
+      "text": "It is one of the oldest Arctic sledge dogs.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "Built for extreme cold, Malamutes often sleep outdoors in all weathers, and even the inner ear has fur.",
+      "src": [
+        "rkc"
+      ]
+    },
+    {
+      "text": "Its woolly, oily undercoat can be one to two inches deep, and the coat is usually thinner and shorter in summer.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "The well-furred tail is carried over the back like a waving plume, a hallmark of the breed.",
+      "src": [
+        "fci",
+        "rkc"
+      ]
+    },
+    {
+      "text": "Face markings are a signature feature: a cap over the head, plus an all-white face or one with a bar or mask.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "Many polar explorers picked the Malamute as their freighting dog.",
+      "src": [
+        "ckc"
+      ]
+    },
+    {
+      "text": "For a large breed it is energy-efficient, needing less food than most other big dogs.",
+      "src": [
+        "ckc"
+      ]
+    },
+    {
+      "text": "Each spring it blows its winter coat, which means weeks of heavy brushing, and a second seasonal shed can follow.",
+      "src": [
+        "ckc"
+      ]
+    }
+  ],
+  "_extracted": {
+    "fci": {
+      "temperament": "The Alaskan Malamute is an affectionate, friendly dog, not a « one-man » dog. He is a loyal, devoted companion, playful in invitation, but generally impressive by his dignity after maturity.",
+      "general appearance": "The Alaskan Malamute, one of the oldest Arctic sledge dogs, is a powerful and substantially built dog with deep chest and strong, well-muscled body. The Malamute stands well over the pads, and this stance gives the appearance of much activity and a proud carriage, with head erect and eyes alert showing interest and curiosity. The head is broad. Ears are triangular and erect when alerted. The muzzle is bulky, only slight diminishing in width from root to nose. The muzzle is not pointed or long, yet not stubby. The coat is thick with a coarse guard coat of sufficient length to protect a woolly undercoat. Malamutes are of various colours. Face markings are a distinguishing feature. These consist of a cap over the head, the face either all white or marked with a bar and/or a mask. The tail is well furred, carried over the back, and has the appearance of a waving plume. The Malamute must be a heavy boned dog with sound legs, good feet, deep chest and powerful shoulders, and have all of the other physical attributes necessary for the efficient performance of his job. The gait must be steady, balanced, tireless and totally efficient. He is not intended as a racing sledge dog designed to compete in speed trials. The Malamute is structured for strength and endurance, and any characteristic of the individual specimen, including temperament, which interferes with the accomplishment of this purpose, is to be considered the most serious of faults."
+    },
+    "rkc": {
+      "Size": "Large",
+      "Exercise": "More than 2 hours per day",
+      "Grooming": "Every day",
+      "Coat length": "Medium",
+      "Sheds": "Yes",
+      "Lifespan": "Over 10 years",
+      "Town or country": "Country"
+    },
+    "rkc_text": [
+      "The breed takes its name from the Mahlemut tribe of nomadic Inuits who had developed and used the breed for pulling heavy loads over long distances and is the strongest of the sled dogs. Spitz-like in their features, the Malamute is built to survive their environment, where they will often sleep outside in all weathers, their double coat protecting them against the extreme cold. Even the insides of their ears are furred. The tail, carried like a waving plume, is a hallmark of breed type.",
+      "Over the centuries these dogs were selectively bred to become guards and search and rescue dogs. Arguably, the working group consists of some of the most heroic canines in the world, aiding humans in many walks of life, including the Boxer, Great Dane and St. Bernard. This group consists of the real specialists in their field who excel in their line of work.",
+      "Category 0: Breeds with no NBS colour registration options. Read more about Colour Watch.",
+      "Non-breed-standard colour means that the colour is not accepted within the breed standard and whilst some dogs within the breed may be this colour it is advised to only select a dog that fits within the breed standards for all points.",
+      "Colour is only one consideration when picking a breed or individual dog, health and temperament should always be a priority over colour.",
+      "You can also view the inbreeding coefficient calculation for a puppy's parents, or for a dog you're thinking of breeding from.",
+      "You can read more about the breeding for health framework here, and watch this space as we update and progress this framework to apply to your breed",
+      "There are not currently any additional breed specific restrictions in place for this breed.",
+      "Currently no points of concern specific to this breed have been identified for special attention by judges, other than those covered routinely by The Kennel Club's breed standard.",
+      "Looking for an Alaskan Malamute? Explore our list of puppies and rescue dogs for sale near you.",
+      "Use our Find a Club service to locate a breed club who can offer support and advice for the breed you're interested in.",
+      "The Royal Kennel Club's Find a Puppy service connects you with breeders who have puppies available. Search our register, and let's help you find your new best friend.",
+      "At Royal Kennel Club Pet Insurance, we want you to focus on getting the best possible treatment for your dog without worrying about the cost."
+    ],
+    "ckc_text": {
+      "Summary": "This breed had its beginnings with an Inuit tribe known as the Mahlemuts. A powerful freighting dog, the Alaskan Malamute was the choice of many polar explorers.",
+      "Origin": "This breed had its beginnings with an Inuit tribe known as the Mahlemuts. A powerful freighting dog, the Mal was the choice of many polar explorers.",
+      "Temperament": "Affectionate and friendly with people, but definitely strong-willed, the Malamute is patient with children but should be supervised when playing with young children due to his size and strength. The Malamute is prone to same-sex-aggression and will often become dog selective upon maturity.",
+      "Activity Level": "The Malamute is an outdoor dog that was born to pull (preferably sleds). He requires lots of exercise and is truly in his element when the temperatures dip low, making him an ideal companion for the winter-sports enthusiast.",
+      "Coat": "The undercoat is dense, from one to two inches in depth, oily and woolly. The coarse guard coat varies in length, as does the undercoat.",
+      "Colour": "Black & white, Dark grey & white, Grey & white, Light grey, white markings, Red & white, Sable & white, Seal & white, Silver & white, White, Wolf sable & white, Wolfgrey & white, Agouti",
+      "Grooming": "The Malamute requires frequent brushing. During the spring the Malamute sheds his winter coat and requires extensive brushing for several weeks. A second seasonal shed can also occur so owners should be prepared for lots of hair and frequent grooming.",
+      "Training, Socialization & Breed Specific Traits": "The Alaskan Malamute is an energy-efficient breed that requires less food compared to most other large breeds. Maintaining a healthy weight is crucial for their structural health and quality of life. The Malamute is a breed with high prey-drive and should be supervised around small animals and livestock. Training an Alaskan Malamute has always been about partnership. Historically, these dogs worked alongside the Indigenous communities who developed the breed, particularly the Mahlemiut people of Alaska. Their relationship was built on trust, cooperation, and mutual respect. The dogs provided strength, endurance, and transportation, while their people provided guidance, care, and leadership. They depended on one another to get the job done. That same partnership carries into modern society, even as the role of our dogs has evolved. Whether it’s weight pull, sledding, skijoring, bikejoring, or simply navigating everyday life, success comes from working with your Malamute, not simply expecting them to obey. Positive reinforcement, patience, and clear communication help build confidence and strengthen that bond. By respecting their intelligence, independence, and working instincts, we can create a relationship rooted in teamwork and mutual respect. The work may look different today, but the partnership remains the same.",
+      "Health": "While Alaskan Malamutes are a generally healthy breed, they can be susceptible to certain health issues found in large breeds; such as Hip and/or Elbow dysplasia (HD / ED) as well as Polyneuropathy (PN), Primary Ciliary Dyskinesia (PCD) and Chondrodysplasia (CHD). Other health concerns may also include eye diseases (such as Juvenile Cataracts and Cone Degeneration) and Thyroiditis. These health concerns are often minimized and improved upon by responsible breeders through diligent health screening; however, maintaining a healthy weight, appropriate diet and an active and enriching lifestyle is equally important for ensuring your Malamute’s quality of life."
+    },
+    "akc_text": {
+      "Summary": "An immensely strong, heavy-duty worker of spitz type, the Alaskan Malamute is an affectionate, loyal, and playful but dignified dog recognizable by his well-furred plumed tail carried over the back, erect ears, and substantial bone.",
+      "Coat": "The Malamute has a thick, coarse guard coat, never long and soft. The undercoat is dense, from one to two inches in depth, oily and woolly. The coarse guard coat varies in length as does the undercoat. The coat is relatively short to medium along the sides of the body, with the length of the coat increasing around the shoulders and neck, down the back, over the rump, and in the breeching and plume. Malamutes usually have a shorter and less dense coat during the summer months. The Malamute is shown naturally. Trimming is not acceptable except to provide a clean cut appearance of feet.",
+      "General Appearance": "The Alaskan Malamute, one of the oldest Arctic sled dogs, is a powerful and substantially built dog with a deep chest and strong, well-muscled body. The Malamute stands well over the pads, and this stance gives the appearance of much activity and a proud carriage, with head erect and eyes alert showing interest and curiosity. The head is broad. Ears are triangular and erect when alerted. The muzzle is bulky, only slight diminishing in width from root to nose. The muzzle is not pointed or long, yet not stubby. The coat is thick with a coarse guard coat of sufficient length to protect a woolly undercoat. Malamutes are of various colors. Face markings are a distinguishing feature. These consist of a cap over the head, the face either all white or marked with a bar and/or mask. The tail is well furred, carried over the back, and has the appearance of a waving plume."
+    }
+  },
+  "_review_notes": "FCI gives 'desirable freighting sizes' (males 63.5 cm / 38 kg, females 58.5 cm / 34 kg) and says there is a natural size range; ranges here span those two ideals. Origin per FCI is USA (Alaska not named). Lifespan omitted: RKC only states 'Over 10 years'.",
+  "_provisional": true
+}

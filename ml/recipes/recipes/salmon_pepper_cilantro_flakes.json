@@ -1,0 +1,80 @@
+{
+  "id": "salmon_pepper_cilantro_flakes",
+  "status": "draft",
+  "title": "Salmon, pepper & cilantro flakes",
+  "summary": "Flaked salmon with finely diced red bell pepper and a few cilantro leaves, a colorful topper.",
+  "kind": "topper",
+  "ingredients": [
+    {
+      "ingredient": "salmon",
+      "grams": 120,
+      "note": "cooked, boneless, skin removed"
+    },
+    {
+      "ingredient": "bell_pepper",
+      "grams": 30,
+      "note": "seeds and stem removed"
+    },
+    {
+      "ingredient": "cilantro",
+      "grams": 2,
+      "note": "a few leaves, no stems"
+    }
+  ],
+  "steps": [
+    "Poach the salmon in simmering water for 8–10 minutes until it flakes easily; cool.",
+    "Remove the skin and every bone, then flake.",
+    "Dice the bell pepper very small and chop a few cilantro leaves.",
+    "Toss together and spoon a little over food."
+  ],
+  "active_minutes": 10,
+  "passive_minutes": 10,
+  "yield": {
+    "count": 10,
+    "unit": "tablespoon"
+  },
+  "life_stages": [
+    "adult",
+    "senior"
+  ],
+  "tags": [
+    "stovetop",
+    "high_protein"
+  ],
+  "storage": "Refrigerate in a sealed container and use within 3 days, or freeze in portions for up to 1 month.",
+  "sources": {
+    "akc_bell_peppers": {
+      "title": "AKC: Can Dogs Eat Bell Peppers? Benefits, Risks, and Serving Tips",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-bell-peppers/"
+    },
+    "akc_cilantro": {
+      "title": "AKC: Can Dogs Eat Cilantro?",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-cilantro/"
+    },
+    "akc_salmon": {
+      "title": "AKC: Can Dogs Eat Salmon?",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-salmon/"
+    }
+  },
+  "safety_notes": [
+    {
+      "text": "Salmon must be fully cooked and boneless; never serve it raw.",
+      "src": [
+        "akc_salmon"
+      ]
+    },
+    {
+      "text": "Remove the seeds and stem from bell pepper and keep the share small, since too much can upset the stomach; never use spicy peppers.",
+      "src": [
+        "akc_bell_peppers"
+      ]
+    },
+    {
+      "text": "Use only a few cilantro leaves and no stems; too much can upset the stomach.",
+      "src": [
+        "akc_cilantro"
+      ]
+    }
+  ],
+  "image_prompt": "Pink salmon flakes tossed with tiny red pepper dice and green cilantro leaves."
+}

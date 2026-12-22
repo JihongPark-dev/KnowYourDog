@@ -1,0 +1,86 @@
+{
+  "id": "chicken_quinoa_stuffed_squash",
+  "status": "draft",
+  "title": "Chicken, quinoa & apple stuffed squash",
+  "summary": "Halved butternut squash filled with chicken, quinoa and apple bits, a cozy autumn dish to serve occasionally as part of a meal.",
+  "kind": "special_meal",
+  "ingredients": [
+    {
+      "ingredient": "butternut_squash",
+      "grams": 300,
+      "note": "seeds and skin removed after baking"
+    },
+    {
+      "ingredient": "chicken_breast",
+      "grams": 150,
+      "note": "cooked, boneless, shredded"
+    },
+    {
+      "ingredient": "quinoa",
+      "grams": 100,
+      "note": "rinsed, cooked in plain water"
+    },
+    {
+      "ingredient": "apple",
+      "grams": 40,
+      "note": "no core or seeds, diced small"
+    }
+  ],
+  "steps": [
+    "Halve a small butternut squash, scoop out every seed and bake cut side down at 200 °C (400 °F) for 40 minutes until soft.",
+    "Mix the shredded chicken, quinoa and diced apple.",
+    "Scoop the soft flesh out of the skin, combine it with the chicken mixture and spoon it back into the shell for serving.",
+    "Cool, then spoon portions into the bowl; never give your dog the skin.",
+    "Serve it now and then in place of part of a regular meal; it is not a complete diet."
+  ],
+  "active_minutes": 15,
+  "passive_minutes": 40,
+  "yield": {
+    "count": 5,
+    "unit": "portion"
+  },
+  "life_stages": [
+    "adult",
+    "senior"
+  ],
+  "tags": [
+    "baked",
+    "winter"
+  ],
+  "storage": "Refrigerate in a sealed container and use within 3 days.",
+  "sources": {
+    "akc_chicken": {
+      "title": "AKC: Can Dogs Eat Chicken?",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-chicken/"
+    },
+    "akc_squash": {
+      "title": "AKC: Can Dogs Eat Squash?",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-squash/"
+    },
+    "akc_apples": {
+      "title": "AKC: Can Dogs Eat Apples? How to Safely Feed Apples to Dogs",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-apples/"
+    }
+  },
+  "safety_notes": [
+    {
+      "text": "Use plain cooked chicken with no bones and no seasoning.",
+      "src": [
+        "akc_chicken"
+      ]
+    },
+    {
+      "text": "Remove the squash seeds and skin and cook it plain.",
+      "src": [
+        "akc_squash"
+      ]
+    },
+    {
+      "text": "Remove the apple core and seeds first.",
+      "src": [
+        "akc_apples"
+      ]
+    }
+  ],
+  "image_prompt": "A roasted butternut squash half filled with shredded chicken, fluffy quinoa and small apple pieces, on a wooden board in autumn light."
+}

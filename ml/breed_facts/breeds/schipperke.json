@@ -1,0 +1,228 @@
+{
+  "id": "schipperke",
+  "status": "verified",
+  "reviewed_by": "JihongPark-dev (provisional: owner sign-off, not checked line by line)",
+  "reviewed_on": "2026-12-21",
+  "sources": {
+    "fci": {
+      "title": "FCI breed standard No. 83: Schipperke",
+      "url": "https://www.fci.be/Nomenclature/Standards/083g01-en.pdf"
+    },
+    "rkc": {
+      "title": "The Royal Kennel Club: Schipperke breed information",
+      "url": "https://www.royalkennelclub.com/search/breeds-a-to-z/breeds/utility/schipperke/"
+    },
+    "ckc": {
+      "title": "Canadian Kennel Club: Schipperke breed information",
+      "url": "https://www.ckc.ca/en/breed/schipperke/"
+    },
+    "akc": {
+      "title": "American Kennel Club: Schipperke breed information",
+      "url": "https://www.akc.org/dog-breeds/schipperke/"
+    }
+  },
+  "facts": {
+    "origin": {
+      "value": "Belgium",
+      "src": [
+        "fci"
+      ],
+      "auto": true
+    },
+    "bred_for": {
+      "value": "Small watchdog, vermin catcher and companion",
+      "src": [
+        "fci",
+        "rkc"
+      ]
+    },
+    "weight_kg": {
+      "value": [3.0, 9.0],
+      "src": [
+        "fci"
+      ],
+      "auto": true
+    },
+    "energy": {
+      "value": "moderate",
+      "src": [
+        "rkc"
+      ],
+      "auto": true
+    },
+    "grooming": {
+      "value": "moderate",
+      "src": [
+        "rkc"
+      ],
+      "auto": true
+    },
+    "temperament": {
+      "value": "Lively, curious, tireless, aloof with strangers, gentle with children",
+      "src": [
+        "fci"
+      ]
+    },
+    "coat": {
+      "value": "All-black, harsh, straight coat forming a ruff, mane and frill at the neck and 'culottes' on the thighs",
+      "src": [
+        "fci"
+      ]
+    },
+    "lifespan_years": {
+      "value": [12, 16],
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "barking": {
+      "value": "high",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "shedding": {
+      "value": "moderate",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "trainability": {
+      "value": "high",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    }
+  },
+  "health": [
+    {
+      "condition": "Recommended health screening",
+      "note": "Breeding dogs of this breed are recommended to have: DNA test for Mucopolysaccharidosis (MPSIIIB); DNA test for T-box (bob tail). Ask the breeder for results.",
+      "src": [
+        "rkc"
+      ],
+      "auto": true
+    }
+  ],
+  "fun_facts": [
+    {
+      "text": "Sources differ on the name: the FCI says it is Flemish for 'little shepherd', while the Royal Kennel Club gives 'little skipper' or 'little boatman'.",
+      "src": [
+        "fci",
+        "rkc"
+      ]
+    },
+    {
+      "text": "Around 1690, Brussels workers and cobblers held contests to show off their dogs' ornate brass collars.",
+      "src": [
+        "fci",
+        "rkc",
+        "ckc"
+      ]
+    },
+    {
+      "text": "It kept rats and other vermin down on Belgian canal barges and doubled as a watchdog.",
+      "src": [
+        "rkc"
+      ]
+    },
+    {
+      "text": "It became fashionable after Queen Marie-Henriette of Belgium kept one as a pet.",
+      "src": [
+        "fci",
+        "rkc"
+      ]
+    },
+    {
+      "text": "Some Schipperkes are born with no tail at all, or only a stumpy one.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "Its breed club, founded in 1888, is the oldest breed club in Belgium.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "Its standard notes it always wants to know what is behind a closed door.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "The first Schipperkes reached Britain in 1887.",
+      "src": [
+        "fci",
+        "rkc"
+      ]
+    },
+    {
+      "text": "The name is pronounced 'Skipper-key'.",
+      "src": [
+        "ckc"
+      ]
+    },
+    {
+      "text": "Known in Belgium for over 400 years, it was traditionally the dog of ordinary working people.",
+      "src": [
+        "ckc"
+      ]
+    }
+  ],
+  "_extracted": {
+    "fci": {
+      "brief historical summary": "In the Flemish dialect, Schipperke means « little shepherd ». The common ancestor of the Belgian Shepherds and the Schipperke was probably a sheepdog called Leuvenaar, an early breed, usual1y rather small and black. The Schipperke's origins go back to the 17th century. About 1690, the Schipperke was the favourite dog of working people and cobblers from the St.Gery quarter of Brussels, who used to organise competitions to show off the intricately worked brass collars with which they adorned their dogs. Its tail was completely docked, a fashion which seems to have existed since the 15th century. It was renowned as a catcher of mice, rats, moles and other vermin. The Schipperke was shown for the first time in 1882 in the town of Spa. It became fashionable thanks to Queen Marie-Henriette of Belgium. It was introduced into Great Britain and the U.S.A. in 1887. The first standard was drawn up in 1888 by the breed club, founded that year, which is the oldest breed club in Belgium. Over the years great efforts have had to be made to unify the type. Indeed at that time there was discussion about the different varieties coming from Anvers, Louvain and Brussels.",
+      "temperament": "An excellent small guard dog, an exceptional alarm, bubbling with vitality, aloof with strangers. Active and busy, agile, tireless, perpetual1y interested in what is going on around it, inclined to snap if anyone approaches objects it has been given to guard, very gentle with children, always curious to know what is going on behind a closed door or behind an object which is being moved, showing its reaction by its high-pitched bark, its raised mane and hackles. It is an inquisitive dog which will hunt rats, moles and other vermin.",
+      "general appearance": "Lupoid. The Schipperke is a sheepdog of small dimensions but very solidly built. Its head is wedge-shaped with a quite well-developed skull, and a relatively short muzzle. Its body is well-balanced, short, quite broad and stocky but its limbs are fine-boned. Its coat is very characteristic, well-furnished and with straight hair, forming a ruff, a mane, a frill and culottes which give it its truly unique outline. The difference between the sexes is evident. Its straightforward morphology, allied to its sheepdog characteristics and temperament, and added to its small size, explains its great popularity which extends well beyond the Belgian borders.",
+      "size and weight": "Weight: Between 3 and 9 kg. An average weight of 4 to 7 kg is sought after."
+    },
+    "rkc": {
+      "Size": "Small",
+      "Exercise": "Up to 1 hour per day",
+      "Grooming": "More than once a week",
+      "Coat length": "Medium",
+      "Sheds": "Yes",
+      "Lifespan": "Over 12 years",
+      "Town or country": "Either"
+    },
+    "rkc_text": [
+      "The breed was developed to keep down vermin on Belgian barges, and he was also adept as a watchdog. The word 'Schipperke' translates as 'little skipper' or 'little boatman' which credits his importance on the barges. In the 17th Century the Flemish held Sunday beauty contests for dogs and the Schipperkes competed in these wearing ornamental brass collars. Traditionally a working man's dog, the breed soared in popularity in 1885 after Queen Marie Henriette had a Schipperke as a pet and soon the breed became the most popular in Belgium.",
+      "The first Schipperkes arrived in England in 1887 and the first breed club formed in 1890.",
+      "Category 0: Breeds with no NBS colour registration options. Read more about Colour Watch.",
+      "Non-breed-standard colour means that the colour is not accepted within the breed standard and whilst some dogs within the breed may be this colour it is advised to only select a dog that fits within the breed standards for all points.",
+      "Colour is only one consideration when picking a breed or individual dog, health and temperament should always be a priority over colour.",
+      "You can also view the inbreeding coefficient calculation for a puppy's parents, or for a dog you're thinking of breeding from.",
+      "You can read more about the breeding for health framework here, and watch this space as we update and progress this framework to apply to your breed",
+      "Currently no points of concern specific to this breed have been identified for special attention by judges, other than those covered routinely by The Kennel Club breed standard.",
+      "In October 2008, our Board agreed to record puppies that are born with naturally bobbed tails on registration certificates. The decision was made in order to help breeders identify which dogs or lines carry the tailless gene. The word bobtail is the only description of the tail which is accepted. The description of any other tail length or tails which are not naturally bobbed, such as full tail or legally docked will not be recorded. Confirmation of the tail status of puppies must be accompanied by veterinary certification (on practice headed paper) and sent with the litter registration form. As veterinary certification is required to record the status, this service is not available online.",
+      "Looking for a Schipperke? Explore our list of puppies and rescue dogs for sale near you.",
+      "Use our Find a Club service to locate a breed club who can offer support and advice for the breed you're interested in.",
+      "The Royal Kennel Club's Find a Puppy service connects you with breeders who have puppies available. Search our register, and let's help you find your new best friend.",
+      "At Royal Kennel Club Pet Insurance, we want you to focus on getting the best possible treatment for your dog without worrying about the cost."
+    ],
+    "ckc_text": {
+      "Summary": "A small black Spitz-like solidly built and inquisitive dog with a very distinct coat pattern and silhouette. It can be docked or with tail.",
+      "Origin": "The Schipperke has been known for over 400 years in Belgium. The Schipperke pronounced ‘Skipper-key’ was a dog kept by the common people. Traditionally companions and house dogs the Schip was first exhibited in 1690. Having history as Sheep dogs and Barge dogs it is also believed that they have common background with the Spitz breeds.",
+      "Temperament": "Bright, active, inquisitive, fond of children, a fine family pet, excellent watchdog, quiet unless alarmed. Schips have an independent streak but are intelligent, highly trainable and excel in obedience, agility, tracking, scent work. A big dog in a small package.",
+      "Activity Level": "Playful and hardy, the Schip requires moderate outdoor exercise and is well suited to most accommodation. He is athletic and strong, capable of hiking long distances, within reason.",
+      "Coat": "The coat is shiny, slightly harsh and double with a dense undercoat. Though short on the ears, the front of the legs and hocks, the coat is longer around the neck past the shoulder down the chest, forming a distinctive ruff & cape and hind leg culottes.",
+      "Colour": "Black, Cream, Gold",
+      "Grooming": "Schipperkes are seasonal shedders. The breed needs regular brushing but no special grooming. The coat is easily cared for, naturally clean and odour free, and does not knot. It is not trimmed in any way.",
+      "Training, Socialization & Breed Specific Traits": "The Schip is a challenging but rewarding breed. They require stimulation and activity. The Schip is an alerting breed and some can be can be very vocal.",
+      "Health": "Epilepsy, Hypothyroidism, Mucopolysaccharidosis type IIIB (MPS IIIB), Progressive retinal atrophy (PRA) are health conditions some Schipperkes are affected by. Responsible breeders perform the necessary testing to ensure they are not breeding dogs that could be affected by these conditions."
+    },
+    "akc_text": {
+      "Summary": "The Schipperke, Belgium’s “little captain,” is the traditional barge dog of the Low Countries. Curious, lively, and intense but mischievous, this little black dog is a robust, long-lived companion for whom there is never a dull moment.",
+      "General Appearance": "The Schipperke is an agile, active watchdog and hunter of vermin. In appearance he is a small, thickset, cobby, black, tailless dog, with a fox-like face. The dog is square in profile and possesses a distinctive coat, which includes a stand-out ruff, cape and culottes. All of these create a unique silhouette, appearing to slope from shoulders to croup. Males are decidedly masculine without coarseness. Bitches are decidedly feminine without over-refinement. Any deviation from the ideal described in the standard should be penalized to the extent of the deviation. Faults common to all breeds are as undesirable in the Schipperke as in any other breed, even though such faults may not be specifically mentioned in the standard.",
+      "Coat": "Coat: Pattern¿- The adult coat is highly characteristic and must include several distinct lengths growing naturally in a specific pattern. The coat is short on the face, ears, front of the forelegs and on the hocks; it is medium length on the body, and longer in the ruff, cape, jabot and culottes. The ruff begins in back of the ears and extends completely around the neck; the cape forms an additional distinct layer extending beyond the ruff; the jabot extends across the chest and down between the front legs. The hair down the middle of the back, starting just behind the cape and continuing over the rump, lies flat. It is slightly shorter than the cape but longer than the hair on the sides of the body and sides of the legs. The coat on the rear of the thighs forms culottes, which should be as long as the ruff. Lack of differentiation in coat lengths should be heavily penalized, as it is an essential breed characteristic."
+    }
+  },
+  "_review_notes": "Name meaning conflicts: FCI 'little shepherd' vs RKC 'little skipper/boatman' (fun fact states both). No height given. RKC lifespan 'Over 12 years' is not a range.",
+  "_provisional": true
+}

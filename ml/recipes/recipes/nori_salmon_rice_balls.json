@@ -1,0 +1,75 @@
+{
+  "id": "nori_salmon_rice_balls",
+  "status": "draft",
+  "title": "Nori salmon rice balls",
+  "summary": "Tiny balls of plain rice and cooked salmon, each wrapped in a small strip of unseasoned nori.",
+  "kind": "treat",
+  "ingredients": [
+    {
+      "ingredient": "salmon",
+      "grams": 60,
+      "note": "cooked, boneless"
+    },
+    {
+      "ingredient": "white_rice",
+      "grams": 120,
+      "note": "cooked plain, slightly sticky"
+    },
+    {
+      "ingredient": "nori",
+      "grams": 3,
+      "note": "plain unseasoned sheet"
+    }
+  ],
+  "steps": [
+    "Use leftover cooked salmon and plain rice; flake the salmon and check for bones.",
+    "Mix the salmon into the rice and roll into small balls with wet hands.",
+    "Cut the nori into thin strips with scissors and wrap one around each ball."
+  ],
+  "active_minutes": 15,
+  "passive_minutes": 0,
+  "yield": {
+    "count": 20,
+    "unit": "bite"
+  },
+  "life_stages": [
+    "adult",
+    "senior"
+  ],
+  "tags": [
+    "no_cook",
+    "high_protein"
+  ],
+  "storage": "Keep covered in the fridge and use within 3 days.",
+  "sources": {
+    "akc_salmon": {
+      "title": "AKC: Can Dogs Eat Salmon?",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-salmon/"
+    },
+    "akc_seaweed": {
+      "title": "AKC: Can Dogs Eat Seaweed?",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-seaweed/"
+    }
+  },
+  "safety_notes": [
+    {
+      "text": "Salmon must be fully cooked and boneless; never feed it raw.",
+      "src": [
+        "akc_salmon"
+      ]
+    },
+    {
+      "text": "Use only plain, unseasoned nori in small amounts: no soy sauce, salt or garlic.",
+      "src": [
+        "akc_seaweed"
+      ]
+    },
+    {
+      "text": "Never share sushi made with raw fish; too much seaweed can upset the stomach.",
+      "src": [
+        "akc_seaweed"
+      ]
+    }
+  ],
+  "image_prompt": "Small white rice balls flecked with pink salmon, each wrapped with a thin dark green nori strip."
+}

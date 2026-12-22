@@ -1,0 +1,85 @@
+{
+  "id": "chicken_brussels_squash_hash",
+  "status": "draft",
+  "title": "Chicken, Brussels sprout & squash hash",
+  "summary": "Diced chicken with soft butternut squash and a little shredded sprout, cooked in water.",
+  "kind": "topper",
+  "ingredients": [
+    {
+      "ingredient": "chicken_breast",
+      "grams": 150,
+      "note": "cooked, boneless, skinless, diced small"
+    },
+    {
+      "ingredient": "butternut_squash",
+      "grams": 150,
+      "note": "peeled, seeded, small cubes"
+    },
+    {
+      "ingredient": "brussels_sprouts",
+      "grams": 60,
+      "note": "stems trimmed, finely shredded"
+    },
+    {
+      "ingredient": "water",
+      "grams": 250
+    }
+  ],
+  "steps": [
+    "Simmer the squash cubes in the water for 10 minutes.",
+    "Add the shredded sprouts and simmer 5 minutes more, until everything is tender.",
+    "Drain, then stir in the cooked diced chicken.",
+    "Cool to lukewarm and spoon a little over your dog's food."
+  ],
+  "active_minutes": 15,
+  "passive_minutes": 20,
+  "yield": {
+    "count": 12,
+    "unit": "tablespoon"
+  },
+  "life_stages": [
+    "adult",
+    "senior"
+  ],
+  "tags": [
+    "stovetop",
+    "high_protein",
+    "winter"
+  ],
+  "storage": "Refrigerate in a sealed container and use within 3 days, or freeze for up to a month.",
+  "sources": {
+    "akc_chicken": {
+      "title": "AKC: Can Dogs Eat Chicken?",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-chicken/"
+    },
+    "akc_squash": {
+      "title": "AKC: Can Dogs Eat Squash?",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-squash/"
+    },
+    "akc_brussels_sprouts": {
+      "title": "AKC: Can Dogs Eat Brussels Sprouts?",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-brussels-sprouts/"
+    }
+  },
+  "safety_notes": [
+    {
+      "text": "Use boneless, skinless chicken with no seasoning, cooked all the way through.",
+      "src": [
+        "akc_chicken"
+      ]
+    },
+    {
+      "text": "Cook the squash plain and remove the seeds and skin first.",
+      "src": [
+        "akc_squash"
+      ]
+    },
+    {
+      "text": "Boil or steam Brussels sprouts plain and trim off the stem; too many cause gas and diarrhea.",
+      "src": [
+        "akc_brussels_sprouts"
+      ]
+    }
+  ],
+  "image_prompt": "A rustic hash of white chicken cubes, orange squash and shredded green sprouts in a small cast-iron pan."
+}

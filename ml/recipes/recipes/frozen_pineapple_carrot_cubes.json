@@ -1,0 +1,71 @@
+{
+  "id": "frozen_pineapple_carrot_cubes",
+  "status": "draft",
+  "title": "Frozen pineapple & carrot cubes",
+  "summary": "Fresh pineapple and finely grated carrot frozen in water into bright little summer cubes.",
+  "kind": "treat",
+  "ingredients": [
+    {
+      "ingredient": "pineapple",
+      "grams": 150,
+      "note": "fresh, skin and core removed"
+    },
+    {
+      "ingredient": "carrot",
+      "grams": 80,
+      "note": "peeled, finely grated"
+    },
+    {
+      "ingredient": "water",
+      "grams": 100
+    }
+  ],
+  "steps": [
+    "Cut away the pineapple skin and tough core and dice the flesh very small.",
+    "Divide the pineapple and grated carrot between ice-cube tray wells.",
+    "Top up with water and freeze until solid, about 4 hours."
+  ],
+  "active_minutes": 12,
+  "passive_minutes": 240,
+  "yield": {
+    "count": 20,
+    "unit": "cube"
+  },
+  "life_stages": [
+    "adult",
+    "senior"
+  ],
+  "tags": [
+    "frozen",
+    "no_cook",
+    "summer",
+    "low_calorie",
+    "make_ahead"
+  ],
+  "storage": "Keep frozen in a sealed container; use within a month.",
+  "sources": {
+    "akc_carrot": {
+      "title": "AKC: Can Dogs Eat Carrots? Are Carrots Good for Dogs? Can Dogs Have Carrots?",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-carrots/"
+    },
+    "akc_pineapple": {
+      "title": "AKC: Can Dogs Eat Pineapple?",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-pineapple/"
+    }
+  },
+  "safety_notes": [
+    {
+      "text": "Use fresh pineapple without skin or core, never canned in syrup; too much can upset the stomach.",
+      "src": [
+        "akc_pineapple"
+      ]
+    },
+    {
+      "text": "Carrots are a low-calorie vegetable for dogs.",
+      "src": [
+        "akc_carrot"
+      ]
+    }
+  ],
+  "image_prompt": "Clear ice cubes packed with tiny yellow pineapple pieces and orange carrot shreds, in a blue ice tray."
+}

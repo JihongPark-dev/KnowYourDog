@@ -1,0 +1,61 @@
+{
+  "id": "dried_mango_strips",
+  "status": "draft",
+  "title": "Oven-dried mango strips",
+  "summary": "Thin slices of ripe mango slowly dried in the oven into small chewy strips, with nothing added.",
+  "kind": "treat",
+  "ingredients": [
+    {
+      "ingredient": "mango",
+      "grams": 400,
+      "note": "peeled, pit removed, thinly sliced"
+    }
+  ],
+  "steps": [
+    "Heat the oven to 90 °C (195 °F) and line a baking tray with parchment.",
+    "Peel the mango, cut the flesh away from the pit and throw the pit away; slice the flesh about 5 mm thick.",
+    "Lay the slices on the tray without overlapping and dry 3–4 hours, turning once, until leathery.",
+    "Cool completely, then cut into small strips about the size of a fingertip."
+  ],
+  "active_minutes": 15,
+  "passive_minutes": 210,
+  "yield": {
+    "count": 24,
+    "unit": "chew"
+  },
+  "life_stages": [
+    "adult"
+  ],
+  "tags": [
+    "chewy",
+    "make_ahead"
+  ],
+  "storage": "Keep in an airtight container in the fridge for up to a week, or freeze for up to a month.",
+  "sources": {
+    "akc_mango": {
+      "title": "AKC: Can Dogs Eat Mango?",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-mango/"
+    }
+  },
+  "safety_notes": [
+    {
+      "text": "Peel the mango and throw away the pit; the pit can choke or block the gut.",
+      "src": [
+        "akc_mango"
+      ]
+    },
+    {
+      "text": "Cut the strips small to prevent choking.",
+      "src": [
+        "akc_mango"
+      ]
+    },
+    {
+      "text": "Too much mango can upset the stomach, so give only a few strips.",
+      "src": [
+        "akc_mango"
+      ]
+    }
+  ],
+  "image_prompt": "Small amber-orange chewy mango strips piled on parchment paper, with a fresh mango half beside them."
+}

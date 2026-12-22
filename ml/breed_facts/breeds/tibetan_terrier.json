@@ -1,0 +1,228 @@
+{
+  "id": "tibetan_terrier",
+  "status": "verified",
+  "reviewed_by": "JihongPark-dev (provisional: owner sign-off, not checked line by line)",
+  "reviewed_on": "2026-12-21",
+  "sources": {
+    "fci": {
+      "title": "FCI breed standard No. 209: Tibetan Terrier",
+      "url": "https://www.fci.be/Nomenclature/Standards/209g09-en.pdf"
+    },
+    "rkc": {
+      "title": "The Royal Kennel Club: Tibetan Terrier breed information",
+      "url": "https://www.royalkennelclub.com/search/breeds-a-to-z/breeds/utility/tibetan-terrier/"
+    },
+    "ckc": {
+      "title": "Canadian Kennel Club: Tibetan Terrier breed information",
+      "url": "https://www.ckc.ca/en/breed/tibetan-terrier/"
+    },
+    "akc": {
+      "title": "American Kennel Club: Tibetan Terrier breed information",
+      "url": "https://www.akc.org/dog-breeds/tibetan-terrier/"
+    }
+  },
+  "facts": {
+    "origin": {
+      "value": "Tibet (China)",
+      "src": [
+        "fci"
+      ]
+    },
+    "bred_for": {
+      "value": "Herding dog and guard for traders; today a companion dog",
+      "src": [
+        "fci",
+        "rkc"
+      ]
+    },
+    "height_cm": {
+      "value": [36.0, 41.0],
+      "src": [
+        "fci"
+      ],
+      "auto": true
+    },
+    "energy": {
+      "value": "moderate",
+      "src": [
+        "rkc"
+      ],
+      "auto": true
+    },
+    "grooming": {
+      "value": "high",
+      "src": [
+        "rkc"
+      ],
+      "auto": true
+    },
+    "shedding": {
+      "value": "low",
+      "src": [
+        "rkc"
+      ],
+      "auto": true
+    },
+    "temperament": {
+      "value": "Lively, good-natured and loyal; reserved with strangers",
+      "src": [
+        "fci"
+      ]
+    },
+    "coat": {
+      "value": "Long double coat: fine woolly undercoat and profuse straight or wavy top coat; most colours except chocolate, liver or merle",
+      "src": [
+        "fci"
+      ]
+    },
+    "lifespan_years": {
+      "value": [15, 16],
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "barking": {
+      "value": "moderate",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "trainability": {
+      "value": "moderate",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    }
+  },
+  "health": [
+    {
+      "condition": "Recommended health screening",
+      "note": "Breeding dogs of this breed are recommended to have: DNA test for Neuronal ceroid lipofuscinosis (NCL12); DNA test for Pituitary dwarfism (DP-LXH3); DNA test for Primary lens luxation (PLL); DNA test for Progressive retinal atrophy (PRA (rcd4)); DNA test for Progressive retinal atrophy (PRA3); Eye testing using the BVA/RKC/ISDS Eye Scheme; Hip testing (for hip dysplasia) using the BVA/KC Hip Dysplasia Scheme. Ask the breeder for results.",
+      "src": [
+        "rkc"
+      ],
+      "auto": true
+    }
+  ],
+  "fun_facts": [
+    {
+      "text": "Despite its name it is not a terrier at all: it was used as a herding dog.",
+      "src": [
+        "fci",
+        "rkc",
+        "ckc"
+      ]
+    },
+    {
+      "text": "It guarded traders travelling to and from China, relying on the awe it inspired more than on its size.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "It is thought to have been Tibet's original 'Holy Dog'.",
+      "src": [
+        "fci",
+        "ckc"
+      ]
+    },
+    {
+      "text": "At early UK dog shows it was grouped with the Lhasa Apso under the name 'Lhasa Terrier'.",
+      "src": [
+        "rkc"
+      ]
+    },
+    {
+      "text": "An English surgeon, Dr Greig, met the breed while working near the Indian-Tibetan border and brought her dogs to England in the 1930s.",
+      "src": [
+        "rkc"
+      ]
+    },
+    {
+      "text": "Dr Greig's 'Lamleh' line helped establish the breed in both the UK and the USA.",
+      "src": [
+        "rkc"
+      ]
+    },
+    {
+      "text": "The Kennel Club recognised the breed in 1937.",
+      "src": [
+        "rkc"
+      ]
+    },
+    {
+      "text": "It is said to be livelier than the other Tibetan breeds, rather like a small Old English Sheepdog.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "Its large, round feet are flat rather than arched and well furnished with hair, even between the pads.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "The Dalai Lama himself gave Dr Greig puppies because of her interest in the breed.",
+      "src": [
+        "ckc"
+      ]
+    }
+  ],
+  "_extracted": {
+    "fci": {
+      "brief historical summary": "In spite of the name, the Tibetan Terrier is not a terrier but a herding dog, doubling as a guard for traders as they journeyed to and from China. It succeeded in his job not so much by size but through the awe in which he was held. This is believed to be the original Holy Dog of Tibet. It is said to be even livelier than the other Tibetan breeds in Group 9, his energy and enthusiasm balancing his ability as a miniature guard dog along the lines of a small Old English Sheepdog.",
+      "temperament": "Lively, good-natured. Loyal companion dog with many engaging ways. Outgoing, alert, intelligent and game; neither fierce nor pugnacious. Sparing of affection to strangers.",
+      "general appearance": "Sturdy, medium-sized, long-haired, generally square outline.",
+      "coat": "Hair: Double coat. Undercoat fine and woolly. Top coat profuse, fine but neither silky nor woolly; long; either straight or waved but not curled. Colour: White, golden, cream, grey or smoke, black, parti-colour and tricolours; in fact any colour permissible except chocolate, liver or merle which are unacceptable.",
+      "size and weight": "Height at the withers: Males: 36 - 41 cm; females slightly smaller."
+    },
+    "rkc": {
+      "Size": "Medium",
+      "Exercise": "Up to 1 hour per day",
+      "Grooming": "Every day",
+      "Coat length": "Long",
+      "Sheds": "No",
+      "Lifespan": "Over 12 years",
+      "Town or country": "Either"
+    },
+    "rkc_text": [
+      "Closely related to the Lhasa Apso, the Tibetan Terrier was classified with that breed at early dog shows in the UK as a Lhasa Terrier. The breed is not a terrier but has been used as a herding dog for sheep.",
+      "The breed first came out of Tibet thanks to an English surgeon, Dr Greig who was working in a hospital on the Indian/Tibetan border in the early 1920s. When she returned to England in the 1930s she brought her dogs with her and her Lamleh strain was instrumental in establishing the breed both in the UK and in the USA. The breed was recognised by The Kennel Club in 1937.",
+      "Squarely built and rustic in appearance, the Tibetan Terrier has gained great popularity as a show dog in recent years.",
+      "Category 0: Breeds with no NBS colour registration options. Read more about Colour Watch.",
+      "Non-breed-standard colour means that the colour is not accepted within the breed standard and whilst some dogs within the breed may be this colour it is advised to only select a dog that fits within the breed standards for all points.",
+      "Colour is only one consideration when picking a breed or individual dog, health and temperament should always be a priority over colour.",
+      "You can also view the inbreeding coefficient calculation for a puppy's parents, or for a dog you're thinking of breeding from.",
+      "You can read more about the breeding for health framework here, and watch this space as we update and progress this framework to apply to your breed",
+      "Currently no points of concern specific to this breed have been identified for special attention by judges, other than those covered routinely by The Royal Kennel Club's breed standard.",
+      "There are a number of The Royal Kennel Club rules and regulations that may prevent a litter from being registered, find out about our general and breed specific breeding restrictions below.",
+      "There are not currently any additional breed specific restrictions in place for this breed.",
+      "Looking for a Tibetan Terrier? Explore our list of puppies and rescue dogs for sale near you.",
+      "Use our Find a Club service to locate a breed club who can offer support and advice for the breed you're interested in.",
+      "At Royal Kennel Club Pet Insurance, we want you to focus on getting the best possible treatment for your dog without worrying about the cost.",
+      "The Royal Kennel Club's Find a Puppy service connects you with breeders who have puppies available. Search our register, and let's help you find your new best friend."
+    ],
+    "ckc_text": {
+      "Summary": "Said to have originated in the Lost Valley of Tibet, this breed was regarded as a holy dog by the lamas and a symbol of good luck.",
+      "Origin": "The Tibetan Terrier is not really a terrier at all. It was not used to ‘go to ground’ after burrowing animals nor was it meant to dispatch vermin. And it’s believed the only reason the term was applied to the Tibetan’s name was because it was similar in size to the average terrier. In fact, the breed may have been used to herd sheep and just might be one of the progenitors of the Hungarian Puli. This breed originated in the Lost Valley of Tibet and was regarded as a holy dog and a bringer of good luck. The Tibetans were never sold but only presented as gifts of appreciation. That’s how Dr. A.R.H. Grieg of England acquired her first Tibetan. She was a practising physician in India in the 1920s and was given a dog by a grateful Tibetan in appreciation for the treatment she had given his sick spouse. The Dalai Lama also presented her with pups for her interest in the breed. When she returned to England, she established the breed there.",
+      "Temperament": "Though the breed may be slightly cautious and reserved, the Tibetan Terrier is an intelligent and sensitive dog that is affectionate and devoted to its family.",
+      "Activity Level": "A dog capable of great agility as well as endurance, the Tibetan Terrier is particularly well suited for winter since its large, round feet produce a snowshoe effect. Sturdy and compact, the Tibetan is suitable for town or country living and does well with a daily walk to meet its exercise requirements.",
+      "Coat": "The long outer coat is profuse and fine but never silky nor woolly. It may be straight or slightly wavy. There is a soft and woolly undercoat.",
+      "Colour": "Black, Black & tan, Black & white, Black white & golden, Chocolate, Chocolate & white, Cream, Gold & white, Golden, Golden brindle, Golden brindle & white, Grey, Sable, Sable & white, Silver, Silver & white, White, White & black, White & brindle, White & gold, White & sable, White black & tan",
+      "Grooming": "Regular brushing is essential to keep the coat free of tangles.",
+      "Training, Socialization & Breed Specific Traits": "A very adaptable breed fitting into house or apartment alike requiring moderate exercise. Their coats are on the higher end of maintenance requiring weekly brushing, unless clipped short for ease of care. Very smart & agile breed excelling in performance sports. Rules & boundaries should be set which they easily accept with training.",
+      "Health": "All breeding dogs should be tested for the following: Pituitary Dwarfism, Degenerative Myelopathy (DM) are recommended health tests. Neuronal Ceroid Lipofuscinosis (NCL), Primary Lens Luxation (PLL), Progressive Retinal Atrophy (PRA3), Progressive Retinal Atrophy, Rod-Cone Dysplasia / Rod-Cone Dysplasia 4 (PRA-rcd4) are required health tests. OFA/CERF eye and OFA (or equivalent) hips."
+    },
+    "akc_text": {
+      "Summary": "The Tibetan Terrier, “Holy Dog of Tibet,” is an ancient watchdog and companion long associated with Buddhist monasteries. A profusely coated, small-to-medium-sized dog with “snowshoe” feet, this breed is affectionate, sensitive, and clever.",
+      "General Appearance": "The Tibetan Terrier is a medium-sized dog, profusely coated, of powerful build, and square in proportion. A fall of hair covers the eyes and foreface. The well-feathered tail curls up and falls forward over the back. The feet are large, flat, and round in shape producing a snowshoe effect that provides traction. The Tibetan Terrier is well balanced and capable of both strong and efficient movement. The Tibetan Terrier is shown as naturally as possible.",
+      "Coat": "Double coat. Undercoat is soft and woolly. Outer coat is profuse and fine but never silky or woolly. May be wavy or straight. Coat is long but should not hang to the ground. When standing on a hard surface an area of light should be seen under the dog. The coat of puppies is shorter, single and often has a softer texture than that of adults. A natural part is often present over the neck and back. Fault - Lack of double coat in adults. Sculpturing, scissoring, stripping or shaving are totally contrary to breed type and are serious faults."
+    }
+  },
+  "_review_notes": "Drafted from FCI No. 209 and the Royal Kennel Club page. Height 36-41 cm is the FCI male range; females are 'slightly smaller' with no figure, so the true minimum may be lower. No weight given. Lifespan omitted: RKC only says 'Over 12 years'. 2026-12-21 CKC: CKC spells the doctor 'Grieg' and says she practised in India in the 1920s and was given her first dog by a grateful Tibetan; RKC says 'Greig' and 1930s (bringing dogs to England). Kept 'Greig' to match existing facts; check spelling.",
+  "_provisional": true
+}

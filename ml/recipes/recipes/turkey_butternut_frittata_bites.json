@@ -1,0 +1,83 @@
+{
+  "id": "turkey_butternut_frittata_bites",
+  "status": "draft",
+  "title": "Turkey & butternut frittata bites",
+  "summary": "Egg bites baked with minced turkey and soft butternut squash cubes.",
+  "kind": "treat",
+  "ingredients": [
+    {
+      "ingredient": "egg_for_baking",
+      "grams": 200,
+      "note": "4 eggs"
+    },
+    {
+      "ingredient": "turkey_breast",
+      "grams": 60,
+      "note": "cooked, boneless, skinless, finely minced"
+    },
+    {
+      "ingredient": "butternut_squash",
+      "grams": 60,
+      "note": "cooked, seeds and skin removed, diced small"
+    }
+  ],
+  "steps": [
+    "Heat the oven to 180 °C (350 °F) and line mini muffin tins with paper cases.",
+    "Whisk the eggs, then divide the turkey and squash between the cases.",
+    "Pour the egg over and bake 15–18 minutes until fully set.",
+    "Cool completely before serving."
+  ],
+  "active_minutes": 10,
+  "passive_minutes": 18,
+  "yield": {
+    "count": 24,
+    "unit": "bite"
+  },
+  "life_stages": [
+    "adult",
+    "senior"
+  ],
+  "tags": [
+    "baked",
+    "soft",
+    "high_protein",
+    "make_ahead",
+    "winter"
+  ],
+  "storage": "Refrigerate in a sealed container and use within 3 days, or freeze for up to a month.",
+  "sources": {
+    "akc_eggs": {
+      "title": "AKC: Can Dogs Eat Eggs? Benefits, Risks, and How to Feed Them",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-eggs/"
+    },
+    "akc_squash": {
+      "title": "AKC: Can Dogs Eat Squash?",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-squash/"
+    },
+    "akc_turkey": {
+      "title": "AKC: Can Dogs Eat Turkey? Benefits, Risks, and Safety Tips",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-turkey/"
+    }
+  },
+  "safety_notes": [
+    {
+      "text": "Bake until the egg is cooked all the way through; add no seasoning.",
+      "src": [
+        "akc_eggs"
+      ]
+    },
+    {
+      "text": "Take off the turkey skin, fat and bones first.",
+      "src": [
+        "akc_turkey"
+      ]
+    },
+    {
+      "text": "Remove the squash seeds and skin and cook it plain.",
+      "src": [
+        "akc_squash"
+      ]
+    }
+  ],
+  "image_prompt": "Mini egg bites with orange squash cubes and turkey pieces, in brown paper cases."
+}

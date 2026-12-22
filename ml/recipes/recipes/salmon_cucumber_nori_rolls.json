@@ -1,0 +1,75 @@
+{
+  "id": "salmon_cucumber_nori_rolls",
+  "status": "draft",
+  "title": "Salmon & cucumber nori rolls",
+  "summary": "Rice-free mini rolls of flaked salmon and cucumber sticks in plain nori, sliced small.",
+  "kind": "treat",
+  "ingredients": [
+    {
+      "ingredient": "salmon",
+      "grams": 60,
+      "note": "cooked, boneless"
+    },
+    {
+      "ingredient": "cucumber",
+      "grams": 80,
+      "note": "cut into thin sticks"
+    },
+    {
+      "ingredient": "nori",
+      "grams": 3,
+      "note": "plain unseasoned sheet"
+    }
+  ],
+  "steps": [
+    "Flake leftover cooked salmon and check carefully for bones.",
+    "Cut the nori into strips about 5 cm (2 in) wide.",
+    "Lay salmon and a cucumber stick on each strip, roll up, dampen the edge to seal, and slice into small rounds."
+  ],
+  "active_minutes": 15,
+  "passive_minutes": 0,
+  "yield": {
+    "count": 16,
+    "unit": "bite"
+  },
+  "life_stages": [
+    "adult",
+    "senior"
+  ],
+  "tags": [
+    "no_cook",
+    "high_protein"
+  ],
+  "storage": "Best served the same day; refrigerate leftovers and use within 1 day.",
+  "sources": {
+    "akc_salmon": {
+      "title": "AKC: Can Dogs Eat Salmon?",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-salmon/"
+    },
+    "akc_seaweed": {
+      "title": "AKC: Can Dogs Eat Seaweed?",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-seaweed/"
+    }
+  },
+  "safety_notes": [
+    {
+      "text": "Salmon must be fully cooked and boneless; never feed it raw.",
+      "src": [
+        "akc_salmon"
+      ]
+    },
+    {
+      "text": "Use only plain, unseasoned nori in small amounts: no soy sauce, salt or garlic.",
+      "src": [
+        "akc_seaweed"
+      ]
+    },
+    {
+      "text": "Never share sushi made with raw fish; too much seaweed can upset the stomach.",
+      "src": [
+        "akc_seaweed"
+      ]
+    }
+  ],
+  "image_prompt": "Small dark green nori rounds with pink salmon and a pale green cucumber center, arranged on a board."
+}

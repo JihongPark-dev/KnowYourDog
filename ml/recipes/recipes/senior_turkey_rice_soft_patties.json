@@ -1,0 +1,87 @@
+{
+  "id": "senior_turkey_rice_soft_patties",
+  "status": "draft",
+  "title": "Soft turkey & rice patties",
+  "summary": "Small baked patties of minced turkey, rice and carrot that stay tender inside.",
+  "kind": "treat",
+  "ingredients": [
+    {
+      "ingredient": "turkey_breast",
+      "grams": 150,
+      "note": "cooked, boneless, skinless, finely minced"
+    },
+    {
+      "ingredient": "white_rice",
+      "grams": 100,
+      "note": "cooked"
+    },
+    {
+      "ingredient": "egg_for_baking",
+      "grams": 50,
+      "note": "1 egg"
+    },
+    {
+      "ingredient": "carrot",
+      "grams": 40,
+      "note": "peeled, finely grated"
+    }
+  ],
+  "steps": [
+    "Heat the oven to 180 °C (350 °F) and line a tray with parchment.",
+    "Mix the turkey, rice, egg and grated carrot until the mixture holds together.",
+    "Shape into 24 small flat patties and bake 15 minutes, until set and the egg is fully cooked.",
+    "Cool completely before serving."
+  ],
+  "active_minutes": 15,
+  "passive_minutes": 20,
+  "yield": {
+    "count": 24,
+    "unit": "piece"
+  },
+  "life_stages": [
+    "adult",
+    "senior"
+  ],
+  "tags": [
+    "baked",
+    "soft",
+    "high_protein",
+    "make_ahead"
+  ],
+  "storage": "Refrigerate in a sealed container and use within 3 days, or freeze for up to a month.",
+  "sources": {
+    "akc_turkey": {
+      "title": "AKC: Can Dogs Eat Turkey? Benefits, Risks, and Safety Tips",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-turkey/"
+    },
+    "akc_eggs": {
+      "title": "AKC: Can Dogs Eat Eggs? Benefits, Risks, and How to Feed Them",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-eggs/"
+    },
+    "akc_carrots": {
+      "title": "AKC: Can Dogs Eat Carrots? Are Carrots Good for Dogs? Can Dogs Have Carrots?",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-carrots/"
+    }
+  },
+  "safety_notes": [
+    {
+      "text": "Use plain turkey breast with the skin, fat and bones removed.",
+      "src": [
+        "akc_turkey"
+      ]
+    },
+    {
+      "text": "Cook the egg fully and add no seasoning.",
+      "src": [
+        "akc_eggs"
+      ]
+    },
+    {
+      "text": "Carrots are a low-calorie snack; cut them small for small dogs.",
+      "src": [
+        "akc_carrots"
+      ]
+    }
+  ],
+  "image_prompt": "Two dozen small round turkey and rice patties with orange carrot flecks cooling on parchment paper."
+}

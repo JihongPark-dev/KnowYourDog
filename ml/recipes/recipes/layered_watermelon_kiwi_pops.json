@@ -1,0 +1,66 @@
+{
+  "id": "layered_watermelon_kiwi_pops",
+  "status": "draft",
+  "title": "Layered watermelon & kiwi pops",
+  "summary": "Two-tone paper-cup pops: a pink watermelon layer topped with a green kiwi layer.",
+  "kind": "treat",
+  "ingredients": [
+    {
+      "ingredient": "watermelon",
+      "grams": 200,
+      "note": "seedless, no rind"
+    },
+    {
+      "ingredient": "kiwi",
+      "grams": 60,
+      "note": "peeled"
+    }
+  ],
+  "steps": [
+    "Blend the watermelon and pour it into 8 small paper cups (no sticks); freeze for 1 hour.",
+    "Blend the kiwi, spoon a thin layer over each cup and freeze for 3 more hours.",
+    "Peel off the paper before serving. Serve one at a time outdoors or on a mat, and stay nearby while your dog eats it."
+  ],
+  "active_minutes": 10,
+  "passive_minutes": 240,
+  "yield": {
+    "count": 8,
+    "unit": "piece"
+  },
+  "life_stages": [
+    "adult",
+    "senior"
+  ],
+  "tags": [
+    "frozen",
+    "no_cook",
+    "low_calorie",
+    "summer"
+  ],
+  "storage": "Keep frozen in a sealed container or bag and use within a month.",
+  "sources": {
+    "akc_kiwi": {
+      "title": "AKC: Can Dogs Eat Kiwi?",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-kiwi/"
+    },
+    "akc_watermelon": {
+      "title": "AKC: Can Dogs Eat Watermelon? Benefits, Risks, and Safe Serving Tips",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-watermelon/"
+    }
+  },
+  "safety_notes": [
+    {
+      "text": "Remove all seeds and the rind before using watermelon.",
+      "src": [
+        "akc_watermelon"
+      ]
+    },
+    {
+      "text": "Peel kiwi and cut it small; too much fibre can cause loose stools.",
+      "src": [
+        "akc_kiwi"
+      ]
+    }
+  ],
+  "image_prompt": "Small two-layer frozen pops, pink watermelon below and green kiwi on top, paper cups peeled back."
+}

@@ -106,3 +106,250 @@ the main diet long-term can harm dogs.
   (also usable in marketing as "vet-reviewed").
 **Consequences:** Needs recipe data + photos, an ingredient → food-safety mapping, and a vet reviewer before
 release. Lives in the Food Guide tab. Scheduled after the health log in the v1.5 roadmap.
+
+## D-011: Breed facts = bundled static data from trusted sources only (2026-12-20)
+**Context:** The new model knows ~392 breeds, but only the 118 ImageNet breeds have (thin) hand-written info in
+`lib/breed/breeds.ts`. Owners want to know their breed's characteristics; D-009 premium (care plan, health
+watchlist, fun facts) depends on it. Breed content must be accurate: wrong health or temperament claims hurt
+trust and can mislead owners.
+**Decision:**
+- **Storage:** a static JSON file bundled with the app (`assets/data/breed_facts.json`, loaded by
+  `lib/breed/facts.ts`). No database or runtime API: the data is small (< 1 MB), read-only, identical for every
+  user and works offline (D-002). Corrections ship via EAS Update (OTA). A hosted JSON on a CDN is the next step
+  only if content changes often; a real database only for per-user/shared data (deferred, D-009).
+- **Trusted sources only:**
+  - Size, weight, height, coat, origin, original purpose: official breed standards (FCI, AKC, The Kennel Club UK,
+    UKC, CKC).
+  - Lifespan and health: veterinary sources (peer-reviewed studies e.g. RVC VetCompass, OFA, breed-club health
+    statements, Merck Veterinary Manual, university vet schools).
+  - Temperament/traits: breed standards and breed-club descriptions, rewritten in our own words.
+  - Designer mixes: no official standard; described from their parent breeds, and the app says so.
+- **Not sources on their own:** Wikidata/Wikipedia (allowed only to pre-fill values that are then verified
+  against a trusted source), AI-drafted text (wording only; every fact needs a source), blogs, breeder sites,
+  forums, unverified scraped datasets.
+- **Enforcement:** every fact stores its source (name + URL) in the JSON; a unit test fails on a fact without a
+  source. Facts only, never copied text or third-party trait-rating scores (copyright). Health content is worded
+  "commonly reported" with "ask your vet" and gets human/vet review before launch.
+- **Mixes:** traits are combined by scan share, with honest wording (looks don't guarantee temperament).
+**Consequences:** Needs a fact schema, a pipeline in `ml/` (Wikidata pre-fill → verification → JSON), and a
+content review pass per breed. Unblocks v1.5 fun facts, care plan and health watchlist.
+**Addendum (2026-12-20):** The Kennel Club is now The Royal Kennel Club (`royalkennelclub.com`; the old domain
+redirects), added to the trusted list. Automated fetching is limited to sites whose robots.txt allows it: FCI (no
+robots.txt) and royalkennelclub.com (allow all). UKC's robots.txt reserves AI use, so UKC is only cited by hand.
+Auto-filled values are limited to short facts (origin, purpose, sizes, exercise/grooming/shedding levels,
+recommended health tests); longer descriptions and fun facts are written in our own words from the excerpts.
+**Addendum 2 (2026-12-20, session 6): value rules used for batch 1.**
+- Sizes are `[min, max]` over both sexes from the standard's stated values, **without tolerances**. Per-sex single
+  values ("Dogs 67 cm, bitches 61 cm") become a range. A lone open bound ("up to 3.2 kg", "not more than 27 cm",
+  "over 30 kg") or a single "approximately X" with no female value is **left out** rather than shown as `[x, x]`.
+- Multi-variety standards (Poodle No. 172): each of our ids takes only its own variety. Dachshund (sized by chest
+  girth) has no height.
+- **Lifespan is left out** until a vet source gives a range: RKC only states "over N years" and Wikidata is not a
+  source.
+- Fun facts must be stated in the cited source's text (no model memory), paraphrased; a check flags any 10+ word
+  run shared with the source excerpts. Where FCI and RKC disagree (Poodle origin, Coton recognition year), the
+  draft uses FCI and the conflict is listed in `_review_notes` for the human reviewer.
+
+**Addendum 3 (2026-12-21): Canadian Kennel Club is fetched automatically.** ckc.ca was already a trusted
+domain; its robots.txt allows all crawling, so `fact_sources` now fetches CKC breed pages (2 s between requests,
+cached) like FCI/RKC. CKC text goes to `_extracted.ckc_text` (never shipped); writers cite `"ckc"`. When CKC
+contradicts FCI/RKC, the CKC claim is left out and logged in `_review_notes`. A lifespan range stated by CKC may be
+used (cite `ckc`), pending a vet source.
+
+**Addendum 4 (2026-12-21): American Kennel Club is fetched automatically; AKC fills gaps.** akc.org robots.txt
+allows `/dog-breeds/` (blocks only admin, tags, puppy listings). Each breed page gives life expectancy, per-sex
+height/weight (converted from inches/pounds) and 1–5 trait scores, mapped 1–2 → low, 3 → moderate, 4–5 → high
+for energy, shedding, grooming, trainability, barking. AKC values never replace an FCI/RKC value and never add
+sizes to a verified file. **Lifespan now ships from the AKC range** (supersedes "lifespan left out until a vet
+source" in addendum 2); a vet source (VetCompass) can still refine it later. AKC breed history is loaded by
+JavaScript and not available; the summary + standard excerpts go to `_extracted.akc_text`.
+
+## D-012: Batch 1 breed facts ship as provisionally verified (2026-12-20)
+**Context:** D-011 requires a human review of every breed file before it ships. The 58 batch-1 drafts were written
+from FCI / Royal Kennel Club sources (session 6) and machine-checked (validator, copy check, grounding spot-checks),
+but not reviewed line by line.
+**Decision:** The owner chose to treat them as verified for now and fix issues as they're found. 57 files are
+`status: "verified"` with `reviewed_by: "JihongPark-dev (provisional: …)"` and `"_provisional": true`.
+American Pit Bull Terrier stays a draft (no trusted source, no content).
+**Consequences:** Facts show in the app now (scan + profile). Before a public launch, each provisional file still
+needs the D-011 review: find them with `grep -l '"_provisional": true' ml/breed_facts/breeds/*.json`, check against
+sources and `_review_notes` (open conflicts: Poodle origin, Coton recognition year, Lhasa arrival, German Shepherd
+club year, Husky origin wording), then remove `_provisional` and put the reviewer's name. Health text is still
+"commonly reported" with "ask your vet". Corrections ship via `build` + EAS Update.
+**Addendum (2026-12-21):** The same rule applies to batch 2: the 91 drafts with FCI/RKC source text passed the
+validator, the 8-gram copy check and a grounding check of every fun fact (numbers and names must appear in the
+cited source), and ship as provisional (`reviewed_on: 2026-12-21`). Files without a trusted source stay drafts.
+Open conflicts to settle in the real review are in each file's `_review_notes` (notably Dalmatian, Bloodhound,
+Borzoi, Saint Bernard, Schipperke, Japanese Chin, Chow Chow, Leonberger, Scottish Terrier, Tibetan Mastiff).
+
+## D-013: Breed facts coverage must match the model's breeds (2026-12-20)
+**Context:** The model will grow from the batch-1 breeds to ~392 classes after retraining. A scan result for a
+breed with no facts is a dead end, and many empty cards would undercut the "oh, I didn't know that!" goal.
+**Decision:** After every model training/install, the number of breeds with facts should match the number of breeds
+the model can predict. A few rare breeds may lack info (no trusted source), but gaps must stay small:
+- Target: ≥ 90% of model classes have shipped facts (designer crosses count when a parent has facts).
+- Shipped breeds shouldn't be thin: at least 4 facts and 1 fun fact each.
+**Enforcement:** `python -m kyd_ml.breed_facts check|build` prints a "model coverage" line (⚠ BELOW TARGET) with
+the missing and thin breeds; `install_model` prints the same right after installing a model
+(`MODEL_COVERAGE_TARGET`, `THIN_MIN_FACTS` in `ml/kyd_ml/breed_facts.py`). Filling facts is part of finishing a
+model release, not a later task.
+**Consequences:** Batch 0b (all classes) is required before shipping a new large model. Rare breeds without a
+trusted source show the existing short blurb only.
+
+## D-014: Premium "Try this meal" suggestions, which need a larger recipe dataset (2026-12-20)
+**Context:** The owner wants a premium feature that suggests a meal to try, with its recipe, instead of only a
+recipe library to browse. D-010 planned about 10–15 recipes, which is enough to browse but too few for regular
+suggestions: the same few would repeat within weeks.
+**Decision:**
+- **Premium "Try this meal" card** (Today tab and Food Guide): a suggested recipe for *this* dog with the
+  personalized portion (D-010: treats ≤ 10% of daily calories), prep time, and the full recipe. It's still a
+  treat, topper or occasional special meal, never a complete diet (D-010 safety rules unchanged).
+- **Picked on-device** (D-002) by simple rules from the dog profile: size and calorie estimate, life stage
+  (puppy / adult / senior, `lib/dog.ts`), tags (sensitive stomach, low-calorie, frozen), optional breed-mix hints,
+  season. No repeats until the pool is used up; "not for us" hides a recipe for this dog.
+- **More recipe data is needed:** aim for **~60 recipes before this launches** (about 2 months of weekly
+  suggestions without repeats, with enough per tag and life stage) and grow to 100+. Each recipe has structured
+  fields for matching: ingredients (mapped to `lib/data/foods.ts`), kcal per serving, serving size,
+  life-stage suitability, tags, season, prep/storage, photo, and source/reviewer.
+- **Free vs premium (D-009):** free users keep the ~5 starter recipes plus a "recipe of the week" and all safety
+  notes; personalized suggestions and the full library are premium.
+**Consequences:** Recipe content becomes the main work item for this feature: writing, photos, kcal per serving,
+and vet review before launch (D-010). The ingredient safety test (every ingredient checked against the
+food-safety list) has to cover the whole dataset. Build after the D-010 recipe data model exists.
+
+## D-015: Recipes and food safety cite trusted web sources, like breed facts (2026-12-20)
+**Context:** D-010/D-014 plan a recipe library (~60 → 100+). The owner wants recipe content backed by trusted
+websites, the same standard as breed facts (D-011). The food safety list (`lib/data/foods.ts`), which every recipe
+ingredient is checked against, currently names ASPCA only in a code comment, with no source per item.
+**Decision:**
+- **Every recipe cites trusted sources** for (a) each ingredient's safety for dogs, (b) the portion/treat rule
+  (≤ 10% of daily calories) and calorie figures, and (c) the recipe itself when it is adapted from a published one.
+  Recipe text is written in our own words (ingredient lists are facts; wording is not copied).
+- **Every food-safety item** in `lib/data/foods.ts` gets its own source (name + URL), so the safety check that
+  recipes rely on is itself sourced.
+- **Initial trusted sites for food/recipes** (a separate list from breed facts; adding a site is a reviewed change):
+  ASPCA Animal Poison Control (aspca.org), Pet Poison Helpline (petpoisonhelpline.com), Merck Veterinary Manual
+  (merckvetmanual.com), FDA pet food / animal health (fda.gov), WSAVA nutrition guidelines (wsava.org), American
+  College of Veterinary Nutrition (acvn.org), vet schools (tufts.edu incl. Petfoodology, cornell.edu, ucdavis.edu),
+  AKC (akc.org), peer-reviewed papers (ncbi.nlm.nih.gov, doi.org). USDA FoodData Central (fdc.nal.usda.gov) for
+  ingredient calories.
+- **Not sources on their own:** recipe blogs, pet-food brand sites, social media, AI-drafted text (wording only).
+- **Enforcement:** recipe data stores sources per recipe/ingredient like breed facts; a unit test fails when a
+  recipe or a food-safety item lacks a source on the trusted list, or uses an ingredient that is toxic/caution.
+  Vet review before launch still applies (D-010).
+**Consequences:** Recipe writing includes finding a trusted source per ingredient and calorie figure. Retrofit
+sources onto the existing 42 food-safety items first (also strengthens the free safety guide). The recipe data
+model (D-010/D-014) needs `sources` + per-ingredient `src` fields from the start.
+
+## D-016: Daily "Try this meal today": 400+ recipes, each with a sourced image (2026-12-20)
+**Context:** The owner wants a daily recommendation ("Try this meal today!") rather than a weekly one. A year of
+daily suggestions without obvious repeats needs far more than D-014's ~60 recipes. Each recipe also needs an image,
+and images need a clear source and license for a paid app.
+**Decision (updates D-014's targets):**
+- **Target 400+ recipes** (more than a year of daily suggestions with no repeat), built up in batches;
+  "Try this meal today" can launch once there are enough per life stage and tag to avoid repeats for a few months
+  (~100), with new batches shipped as content updates.
+- **Still a topper, treat or occasional special meal (D-010):** a daily suggestion must not read as "replace the
+  dog's food". The card states the portion within the ≤ 10% treat budget (or the topper amount) and keeps
+  "ask your vet" for full homemade diets. Copy says "try this today", not "today's diet".
+- **Every recipe has an image with a recorded source:** image URL or file, author/owner, license, and
+  link to the license, stored with the recipe (same idea as the training-image manifest, D-008). Allowed: our
+  own photos, images under licenses that allow commercial use in an app (e.g. Unsplash/Pexels licenses, CC0,
+  CC BY with attribution shown), or AI-generated images that we label as illustrations. Not allowed: images
+  copied from recipe sites or social media without a license. A unit test fails on a recipe without image
+  source + license.
+- **Variety at scale:** recipes can share a base with documented variations (e.g. swap pumpkin for sweet potato),
+  each variation checked against the food-safety list and with its own kcal figure. Ingredient and calorie
+  sources still follow D-015.
+**Consequences:**
+- **App size:** 400+ photos can't all be bundled (≈ 40 MB+ even at ~100 KB each). Bundle small thumbnails (or
+  the first batch) and load full images from a static CDN, cached on the phone; recipe text stays bundled and
+  works offline. A static CDN is not a backend (no per-user data), so D-002 still holds.
+- **Content pipeline:** recipes need a structured source format + validator like `ml/breed_facts` (status,
+  sources, image license, kcal, tags), likely `ml/recipes/` → generated app JSON. Vet review of 400+ recipes is
+  a real cost: review base recipes first, then variations as a batch.
+- Free tier unchanged (starter recipes + recipe of the week); daily personalized suggestions are premium.
+
+**Addendum (2026-12-21): image route TBD, leaning to AI illustrations.** The owner hasn't decided how recipe
+images are made, but currently leans toward AI-generated illustrations (allowed above when labelled; the app
+shows "Illustration (AI-generated)" via `imageCredit`). Recipe drafts are written now without images and carry an
+optional `image_prompt` (a description of the dish) so illustrations can be generated in one batch later.
+Images still block `verified` until the route is chosen.
+
+## D-017: Plan: fetch recipe content from static file hosting, no database (2026-12-20, planned)
+**Context:** 400+ recipes with images (D-016) would make the app heavy if all were bundled. The owner asked whether
+to fetch content from a database instead. Status: **plan**, to confirm when the recipe feature is built.
+**Plan:**
+- Host the recipe JSON + images as **static files** (e.g. Cloudflare R2, Amazon S3 + CDN, Firebase Hosting; pick
+  when building). The app downloads them, caches them on the phone, and checks for a newer version occasionally.
+- **Bundle a starter set** (~20–30 recipes + thumbnails) so recipes work on first launch and offline.
+- New recipe batches ship by uploading files, with no app store release. Breed facts can move to the same host later
+  (D-011 already named this as the next step).
+- **No database/backend yet:** this content is the same for every user and read-only. A real backend
+  (e.g. Supabase/Firebase) only when per-user features need it (accounts, cloud sync, family sharing), which D-009
+  defers until there is revenue. D-002 (no backend, on-device) still holds: a static file host stores no user data.
+**Open:** which host; cache/update rules; whether the content files need a signature or checksum.
+
+## D-018: Backend plan: Supabase preferred; notifications via Expo; Firebase optional (2026-12-21, planned)
+**Context:** Follow-up to D-017. The owner asked whether to use Supabase or Firebase (or both) as the app grows,
+and wants push notifications eventually. What actually makes the app heavy is recipe images (D-016); the model
+(~4 MB now, ~12 MB fine-tuned) and data (breed facts 88 KB) stay small, and training data never ships.
+Status: **plan**, confirm when each piece is built.
+**Plan:**
+- **Stays in the app:** breed model(s) (on-device scan, offline, photos never leave the phone), breed facts, a
+  starter set of recipes.
+- **Supabase (preferred):** Storage public bucket for recipe JSON + images now (D-017: fetched by URL, cached on
+  the phone, no SDK or login needed). Later, when per-user features arrive (accounts, sync, family sharing,
+  D-009 deferred until revenue): Supabase Postgres with row-level security, and Edge Functions to send pushes.
+- **Notifications via `expo-notifications`:**
+  - **Local first (no server):** daily "Try this meal today", vaccine / flea-tick / heartworm / check-up
+    reminders, checklist nudges. Works offline, keeps D-002.
+  - **Remote push later:** Expo Push Service (APNs on iOS via EAS credentials; FCM on Android), sent from a
+    Supabase Edge Function with push tokens in a Supabase table. Only for server-side events (new recipe batch,
+    family-sharing activity, announcements).
+- **Firebase is optional:** only a Firebase *project* is needed, as Android's FCM credential for remote push
+  (no Firebase SDK, database or code). Use more of Firebase (Crashlytics, Analytics) only if wanted later;
+  alternatives that sit beside Supabase exist (e.g. Sentry for crashes).
+- **Cost fallback:** if image downloads get expensive, Cloudflare R2 (no egress fees) for the image files.
+**Open:** check current free-tier limits at setup; whether to add analytics/crash reporting and with what.
+
+## D-019: Recipe data format + validator (2026-12-21)
+**Context:** D-014/D-015/D-016 need a structured recipe pipeline before writing 400+ recipes.
+**Decision:**
+- Source files in `ml/recipes/recipes/<id>.json` + shared `ml/recipes/ingredients.json`; `python -m kyd_ml.recipes
+  check|build|stats`; build writes `assets/data/recipes.json` (verified only), read by `lib/recipes/`.
+- **Safety has one source of truth:** each ingredient maps to an item in `lib/data/foods.ts`, which the Python
+  validator reads directly; only `safe` items are allowed (caution items such as plain yogurt or peanut butter
+  are out). The app test re-checks the built JSON against `FOODS`. New ingredients need a sourced `foods.ts`
+  entry first, which also grows the free safety guide.
+- **Calories are computed** from per-ingredient USDA FoodData Central values (`kcal_per_100g` + `fdc_id`), never
+  typed per recipe. Portion = whole units within 10% of the dog's daily calories (`treatPortion`).
+- **Easy rule clarified:** 1–5 ingredients (water not counted), not D-010's "3–5": D-010's own example (sweet
+  potato chews) has one. Active prep ≤ 20 min; baking/freezing is `passive_minutes`.
+- Image license enum (own, labelled AI illustration, CC0, CC BY, CC BY-SA, Unsplash, Pexels) with author /
+  source / license URL where the license needs attribution; the app shows the credit (`imageCredit`).
+- Drafts may be incomplete; `check` lists blockers (missing calories, image, storage). Verified = reviewed;
+  as with breed facts the owner may sign off provisionally for development, but **vet review before launch**
+  (D-010) stays.
+**Consequences:** Recipe batches are blocked on (1) USDA FoodData Central access for calories, (2) more safe
+ingredients in `foods.ts` (16 today), (3) an image source/workflow.
+
+## D-020: Daily dog facts: evidence-checked, one per day (2026-12-21)
+**Context:** The retention plan (D-013 content plan) calls for ~365 general dog facts for daily rotation, next to
+breed facts and recipes. The owner wants a large volume, but every item from a trusted source.
+**Decision:**
+- Pipeline like recipes/breed facts: reading list `ml/dog_facts/pages.txt` → `python -m kyd_ml.dog_facts fetch`
+  (cached extracted article text in `ml/data/dog_facts/`, 2 s between requests) → facts in
+  `ml/dog_facts/facts/*.json` → `check` / `build` / `stats` → `assets/data/dog_facts.json` → `lib/facts/`.
+- Sources: the union of the breed-facts trusted list and the food trusted list. First pass: ~140 AKC
+  "expert advice" articles on senses, body, behavior, communication, cognition, puppies, history, health.
+- **Every fact carries an `evidence` quote copied word for word from its page; `check` finds it in the cached page
+  text** (quote/space normalization only). The fact text is in our own words: no 8-word run shared with the page.
+  This automated grounding check is the verification step (`status: verified`), as with the food guide's
+  evidence audit (D-015); facts whose page isn't cached can't be verified. Evidence is not shipped.
+- Near-duplicates (≥ 45% word overlap of the fact text, stop words removed) across all files are errors.
+- Facts, not advice; health facts state only what the page states; hedges are kept ("one study found…").
+- The app shows `factForDay(facts, date, offset)`: one fact per local day, walking a list the build interleaves
+  by topic; an optional per-install offset so users don't all see the same fact. Source link shown with it.
+**Consequences:** The daily fact is free content (no paywall needed; it's a reason to open the app). More
+sources (vet schools, Merck, peer-reviewed papers) can be added to `pages.txt` later; fetch caches them.

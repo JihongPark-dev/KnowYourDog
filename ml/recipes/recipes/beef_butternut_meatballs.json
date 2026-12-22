@@ -1,0 +1,87 @@
+{
+  "id": "beef_butternut_meatballs",
+  "status": "draft",
+  "title": "Beef & butternut squash meatballs",
+  "summary": "Mini baked meatballs of lean beef and mashed butternut squash.",
+  "kind": "treat",
+  "ingredients": [
+    {
+      "ingredient": "lean_beef",
+      "grams": 200,
+      "note": "cooked, unseasoned, fat drained, finely crumbled"
+    },
+    {
+      "ingredient": "butternut_squash",
+      "grams": 80,
+      "note": "cooked, seeds and skin removed, mashed"
+    },
+    {
+      "ingredient": "oats_dry",
+      "grams": 50,
+      "note": "blended into oat flour"
+    },
+    {
+      "ingredient": "egg_for_baking",
+      "grams": 50,
+      "note": "1 egg"
+    }
+  ],
+  "steps": [
+    "Heat the oven to 180 °C (350 °F) and line a baking tray with baking paper.",
+    "Mix the beef, squash, oat flour and egg until it holds together.",
+    "Roll into grape-sized balls and place on the tray.",
+    "Bake 18–20 minutes until firm and the egg is cooked through; cool completely."
+  ],
+  "active_minutes": 20,
+  "passive_minutes": 20,
+  "yield": {
+    "count": 40,
+    "unit": "bite"
+  },
+  "life_stages": [
+    "adult",
+    "senior"
+  ],
+  "tags": [
+    "baked",
+    "high_protein",
+    "make_ahead",
+    "winter"
+  ],
+  "storage": "Refrigerate in a sealed container and use within 3 days, or freeze for up to a month.",
+  "sources": {
+    "akc_eggs": {
+      "title": "AKC: Can Dogs Eat Eggs? Benefits, Risks, and How to Feed Them",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-eggs/"
+    },
+    "akc_hamburger": {
+      "title": "AKC: Can Dogs Eat Hamburgers?",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-hamburger/"
+    },
+    "akc_squash": {
+      "title": "AKC: Can Dogs Eat Squash?",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-squash/"
+    }
+  },
+  "safety_notes": [
+    {
+      "text": "Use plain cooked ground beef: no onion, garlic, salt or other seasoning.",
+      "src": [
+        "akc_hamburger"
+      ]
+    },
+    {
+      "text": "Remove the squash seeds and skin and cook it plain.",
+      "src": [
+        "akc_squash"
+      ]
+    },
+    {
+      "text": "Bake until the egg is cooked all the way through; add no seasoning.",
+      "src": [
+        "akc_eggs"
+      ]
+    }
+  ],
+  "image_prompt": "Small brown meatballs with orange squash flecks, piled in a rustic ceramic bowl."
+}

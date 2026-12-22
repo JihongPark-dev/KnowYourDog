@@ -1,0 +1,82 @@
+{
+  "id": "salmon_green_bean_frittata_bites",
+  "status": "draft",
+  "title": "Salmon & green bean frittata bites",
+  "summary": "Soft mini frittatas with flaked salmon and finely chopped green beans.",
+  "kind": "treat",
+  "ingredients": [
+    {
+      "ingredient": "egg_for_baking",
+      "grams": 200,
+      "note": "4 eggs"
+    },
+    {
+      "ingredient": "salmon",
+      "grams": 60,
+      "note": "cooked, boneless, flaked"
+    },
+    {
+      "ingredient": "green_beans",
+      "grams": 50,
+      "note": "cooked plain, chopped small"
+    }
+  ],
+  "steps": [
+    "Heat the oven to 180 °C (350 °F) and line mini muffin tins with paper cases.",
+    "Whisk the eggs and stir in the salmon and green beans.",
+    "Spoon into the cases and bake 15–18 minutes until fully set.",
+    "Cool completely before serving."
+  ],
+  "active_minutes": 10,
+  "passive_minutes": 18,
+  "yield": {
+    "count": 24,
+    "unit": "bite"
+  },
+  "life_stages": [
+    "adult",
+    "senior"
+  ],
+  "tags": [
+    "baked",
+    "soft",
+    "high_protein",
+    "make_ahead"
+  ],
+  "storage": "Refrigerate in a sealed container and use within 3 days, or freeze for up to a month.",
+  "sources": {
+    "akc_eggs": {
+      "title": "AKC: Can Dogs Eat Eggs? Benefits, Risks, and How to Feed Them",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-eggs/"
+    },
+    "akc_green_beans": {
+      "title": "AKC: Can Dogs Eat Green Beans?",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-have-green-beans/"
+    },
+    "akc_salmon": {
+      "title": "AKC: Can Dogs Eat Salmon?",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-salmon/"
+    }
+  },
+  "safety_notes": [
+    {
+      "text": "Bake until the egg is cooked all the way through; add no seasoning.",
+      "src": [
+        "akc_eggs"
+      ]
+    },
+    {
+      "text": "Salmon must be fully cooked and boneless; never use it raw.",
+      "src": [
+        "akc_salmon"
+      ]
+    },
+    {
+      "text": "Use plain, unsalted green beans.",
+      "src": [
+        "akc_green_beans"
+      ]
+    }
+  ],
+  "image_prompt": "Mini egg bites with pink salmon flakes and small green bean pieces on a white plate."
+}

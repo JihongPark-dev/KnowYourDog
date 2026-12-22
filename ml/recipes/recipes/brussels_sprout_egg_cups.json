@@ -1,0 +1,82 @@
+{
+  "id": "brussels_sprout_egg_cups",
+  "status": "draft",
+  "title": "Mini Brussels sprout & pepper egg cups",
+  "summary": "Tiny baked egg cups with finely chopped sprouts and red pepper.",
+  "kind": "treat",
+  "ingredients": [
+    {
+      "ingredient": "egg_for_baking",
+      "grams": 200,
+      "note": "4 eggs"
+    },
+    {
+      "ingredient": "brussels_sprouts",
+      "grams": 80,
+      "note": "steamed, stems trimmed, finely chopped"
+    },
+    {
+      "ingredient": "bell_pepper",
+      "grams": 40,
+      "note": "red, seeds and stem removed, finely diced"
+    }
+  ],
+  "steps": [
+    "Heat the oven to 180 °C (350 °F) and line a 24-cup mini muffin tin with silicone cups.",
+    "Beat the eggs and stir in the chopped sprouts and pepper.",
+    "Fill each cup about two-thirds full.",
+    "Bake 12–15 minutes until fully set with no runny egg; cool before serving."
+  ],
+  "active_minutes": 15,
+  "passive_minutes": 15,
+  "yield": {
+    "count": 24,
+    "unit": "bite"
+  },
+  "life_stages": [
+    "adult",
+    "senior"
+  ],
+  "tags": [
+    "baked",
+    "soft",
+    "high_protein",
+    "make_ahead"
+  ],
+  "storage": "Refrigerate in a sealed container and use within 3 days, or freeze for up to a month.",
+  "sources": {
+    "akc_brussels_sprouts": {
+      "title": "AKC: Can Dogs Eat Brussels Sprouts?",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-brussels-sprouts/"
+    },
+    "akc_eggs": {
+      "title": "AKC: Can Dogs Eat Eggs? Benefits, Risks, and How to Feed Them",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-eggs/"
+    },
+    "akc_bell_peppers": {
+      "title": "AKC: Can Dogs Eat Bell Peppers? Benefits, Risks, and Serving Tips",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-bell-peppers/"
+    }
+  },
+  "safety_notes": [
+    {
+      "text": "Boil or steam Brussels sprouts plain and trim off the stem; too many cause gas and diarrhea.",
+      "src": [
+        "akc_brussels_sprouts"
+      ]
+    },
+    {
+      "text": "Cook the egg fully and add no seasoning.",
+      "src": [
+        "akc_eggs"
+      ]
+    },
+    {
+      "text": "Remove the pepper seeds and stem and use only a little; never use spicy peppers.",
+      "src": [
+        "akc_bell_peppers"
+      ]
+    }
+  ],
+  "image_prompt": "Two dozen tiny golden egg cups dotted with green sprout and red pepper bits, cooling in a mini muffin tin."
+}

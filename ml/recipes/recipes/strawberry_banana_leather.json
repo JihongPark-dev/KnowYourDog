@@ -1,0 +1,66 @@
+{
+  "id": "strawberry_banana_leather",
+  "status": "draft",
+  "title": "Strawberry & banana leather bites",
+  "summary": "Strawberries and banana blended and dried into a chewy sheet, then cut into tiny pieces.",
+  "kind": "treat",
+  "ingredients": [
+    {
+      "ingredient": "strawberries",
+      "grams": 200,
+      "note": "washed, hulled"
+    },
+    {
+      "ingredient": "banana",
+      "grams": 100,
+      "note": "peeled, ripe"
+    }
+  ],
+  "steps": [
+    "Heat the oven to 90 °C (195 °F) and line a tray with parchment.",
+    "Blend the strawberries and banana until smooth and spread 3 mm thin.",
+    "Dry 4–5 hours until no longer sticky in the middle.",
+    "Cool, peel off the parchment and cut into 30 small squares."
+  ],
+  "active_minutes": 10,
+  "passive_minutes": 300,
+  "yield": {
+    "count": 30,
+    "unit": "chew"
+  },
+  "life_stages": [
+    "adult"
+  ],
+  "tags": [
+    "baked",
+    "chewy",
+    "make_ahead",
+    "summer"
+  ],
+  "storage": "Store in an airtight container in the fridge and use within a week.",
+  "sources": {
+    "akc_strawberries": {
+      "title": "AKC: Can Dogs Eat Strawberries?",
+      "url": "https://www.akc.org/expert-advice/nutrition/natural-foods/feed-dog-strawberries/"
+    },
+    "akc_bananas": {
+      "title": "AKC: Can Dogs Eat Bananas? Benefits, Risks, and Safe Serving Tips",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-bananas/"
+    }
+  },
+  "safety_notes": [
+    {
+      "text": "Wash strawberries and cut them into small pieces; feed in moderation.",
+      "src": [
+        "akc_strawberries"
+      ]
+    },
+    {
+      "text": "Bananas are high in sugar, so keep them an occasional treat.",
+      "src": [
+        "akc_bananas"
+      ]
+    }
+  ],
+  "image_prompt": "Small pinkish-red squares of fruit leather scattered beside a few fresh strawberries on a white plate."
+}

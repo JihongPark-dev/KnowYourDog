@@ -1,0 +1,73 @@
+{
+  "id": "frozen_mango_peach_bites",
+  "status": "draft",
+  "title": "Frozen mango & peach bites",
+  "summary": "Ripe mango and fresh peach blended into a sunny purée and frozen into small summer bites.",
+  "kind": "treat",
+  "ingredients": [
+    {
+      "ingredient": "mango",
+      "grams": 200,
+      "note": "peeled, pit removed"
+    },
+    {
+      "ingredient": "peach",
+      "grams": 150,
+      "note": "fresh, pit and stem removed"
+    }
+  ],
+  "steps": [
+    "Peel the mango and cut the flesh away from the pit; throw the pit away.",
+    "Halve the peach, remove the pit and stem, and cut the flesh into chunks.",
+    "Blend the mango and peach until smooth.",
+    "Spoon into a small silicone mould or ice-cube tray and freeze until solid, at least 3 hours."
+  ],
+  "active_minutes": 15,
+  "passive_minutes": 180,
+  "yield": {
+    "count": 20,
+    "unit": "bite"
+  },
+  "life_stages": [
+    "adult",
+    "senior"
+  ],
+  "tags": [
+    "frozen",
+    "no_cook",
+    "summer",
+    "make_ahead"
+  ],
+  "storage": "Keep frozen in a sealed container; use within a month.",
+  "sources": {
+    "akc_mango": {
+      "title": "AKC: Can Dogs Eat Mango?",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-mango/"
+    },
+    "akc_peach": {
+      "title": "AKC: Can Dogs Eat Peaches?",
+      "url": "https://www.akc.org/expert-advice/advice/can-dogs-eat-peaches/"
+    }
+  },
+  "safety_notes": [
+    {
+      "text": "Peel the mango and throw away the pit; the pit is a choking and blockage risk.",
+      "src": [
+        "akc_mango"
+      ]
+    },
+    {
+      "text": "Use fresh peach only, never canned, and discard the pit and stem.",
+      "src": [
+        "akc_peach"
+      ]
+    },
+    {
+      "text": "Both fruits are sugary, so keep these an occasional treat.",
+      "src": [
+        "akc_peach"
+      ]
+    }
+  ],
+  "image_prompt": "Small golden-orange frozen fruit bites in a silicone mould, a few fresh mango and peach slices beside them, warm natural light."
+}

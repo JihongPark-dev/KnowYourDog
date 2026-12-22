@@ -1,0 +1,67 @@
+{
+  "id": "frozen_pear_blackberry_bites",
+  "status": "draft",
+  "title": "Frozen pear & blackberry bites",
+  "summary": "Fresh pear and blackberries blended into a purple purée and frozen into small bites.",
+  "kind": "treat",
+  "ingredients": [
+    {
+      "ingredient": "pear",
+      "grams": 200,
+      "note": "fresh, core and seeds removed"
+    },
+    {
+      "ingredient": "blackberries",
+      "grams": 100,
+      "note": "fresh or unsweetened frozen"
+    }
+  ],
+  "steps": [
+    "Core the pear, removing every seed, and cut it into chunks.",
+    "Rinse the blackberries.",
+    "Blend the pear and blackberries until smooth.",
+    "Spoon into a small silicone mould or ice-cube tray and freeze until solid, at least 3 hours."
+  ],
+  "active_minutes": 10,
+  "passive_minutes": 180,
+  "yield": {
+    "count": 20,
+    "unit": "bite"
+  },
+  "life_stages": [
+    "adult",
+    "senior"
+  ],
+  "tags": [
+    "frozen",
+    "no_cook",
+    "summer",
+    "make_ahead"
+  ],
+  "storage": "Keep frozen in a sealed container; use within a month.",
+  "sources": {
+    "akc_blackberries": {
+      "title": "AKC: Can Dogs Eat Blackberries?",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-blackberries/"
+    },
+    "akc_pear": {
+      "title": "AKC: Can Dogs Eat Pears?",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-pears/"
+    }
+  },
+  "safety_notes": [
+    {
+      "text": "Use fresh pear with the seeds and core removed; skip canned pears, which are too sugary.",
+      "src": [
+        "akc_pear"
+      ]
+    },
+    {
+      "text": "Choose fresh blackberries, not sweetened frozen ones.",
+      "src": [
+        "akc_blackberries"
+      ]
+    }
+  ],
+  "image_prompt": "Deep purple frozen fruit bites on a slate board, with a sliced pear and a few blackberries beside them, soft daylight."
+}

@@ -1,0 +1,225 @@
+{
+  "id": "brussels_griffon",
+  "status": "verified",
+  "reviewed_by": "JihongPark-dev (provisional: owner sign-off, not checked line by line)",
+  "reviewed_on": "2026-12-21",
+  "sources": {
+    "fci": {
+      "title": "FCI breed standard No. 80: Griffon Bruxellois",
+      "url": "https://www.fci.be/Nomenclature/Standards/080g09-en.pdf"
+    },
+    "rkc": {
+      "title": "The Royal Kennel Club: Brussels Griffon breed information",
+      "url": "https://www.royalkennelclub.com/search/breeds-a-to-z/breeds/toy/griffon-bruxellois/"
+    },
+    "ckc": {
+      "title": "Canadian Kennel Club: Brussels Griffon breed information",
+      "url": "https://www.ckc.ca/en/breed/brussels-griffon/"
+    },
+    "akc": {
+      "title": "American Kennel Club: Brussels Griffon breed information",
+      "url": "https://www.akc.org/dog-breeds/brussels-griffon/"
+    }
+  },
+  "facts": {
+    "origin": {
+      "value": "Belgium",
+      "src": [
+        "fci"
+      ],
+      "auto": true
+    },
+    "bred_for": {
+      "value": "Small watchdog and companion; once guarded carriages and kept stables free of rodents",
+      "src": [
+        "fci",
+        "rkc"
+      ]
+    },
+    "weight_kg": {
+      "value": [3.5, 6.0],
+      "src": [
+        "fci"
+      ],
+      "auto": true
+    },
+    "energy": {
+      "value": "low",
+      "src": [
+        "rkc"
+      ],
+      "auto": true
+    },
+    "grooming": {
+      "value": "moderate",
+      "src": [
+        "rkc"
+      ],
+      "auto": true
+    },
+    "temperament": {
+      "value": "Alert, proud, watchful and very attached to its owner",
+      "src": [
+        "fci"
+      ]
+    },
+    "coat": {
+      "value": "Harsh, slightly wavy rough coat with undercoat, beard and moustache; red or reddish",
+      "src": [
+        "fci"
+      ]
+    },
+    "lifespan_years": {
+      "value": [12, 15],
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "barking": {
+      "value": "high",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "shedding": {
+      "value": "moderate",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "trainability": {
+      "value": "high",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    }
+  },
+  "health": [
+    {
+      "condition": "Recommended health screening",
+      "note": "Breeding dogs of this breed are recommended to have: Breathing testing (for brachycephalic obstructive airway syndrome (BOAS)) using the KC Respiratory Function Grading scheme.; Eye testing using the BVA/KC/ISDS Eye Scheme. Ask the breeder for results.",
+      "src": [
+        "rkc"
+      ],
+      "auto": true
+    }
+  ],
+  "fun_facts": [
+    {
+      "text": "It shares an ancestor with the Griffon Belge and Petit Brabançon: the 'Smousje', a scruffy little dog found around Brussels for centuries.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "In the 19th century, breeders added Ruby King Charles Spaniel and Pug blood, which helped fix today's look.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "The first two Griffons Bruxellois entered in the Belgian stud book, in 1883, were called Topsy and Foxine.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "Royal interest from Queen Marie-Henriette of Belgium made the breed popular around 1900.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "Its breed standard says it catches the eye with an almost human expression.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "Dogs of Griffon type can be seen in 15th-century paintings by the Old Masters.",
+      "src": [
+        "rkc"
+      ]
+    },
+    {
+      "text": "Its head resembles the Affenpinscher's, and the two breeds are thought to share some ancestry.",
+      "src": [
+        "rkc"
+      ]
+    },
+    {
+      "text": "Its flat face, with a short nose set between big dark eyes, is often described as a 'monkey face'.",
+      "src": [
+        "ckc"
+      ]
+    },
+    {
+      "text": "Among its forebears was a stable dog known as the Griffon d'Ecurie.",
+      "src": [
+        "ckc"
+      ]
+    },
+    {
+      "text": "As a flat-faced (brachycephalic) breed, it needs extra care in very hot or cold weather.",
+      "src": [
+        "ckc"
+      ]
+    }
+  ],
+  "_extracted": {
+    "fci": {
+      "brief historical summary": "The three breeds (Griffon Bruxellois, Griffon Belge and Petit Brabançon) all descend from a small rough-coated dog called a “Smousje”, which for centuries has been found in the Brussels area. In the 19th century, bringing in blood-lines from the Ruby King Charles Spaniel and the Pug produced the short black coat and fixed the current breed type. These little dogs are very alert and were bred to guard carriages and keep stables free from rodents. In 1883 the first Griffon Bruxellois were registered at L.O.S.H. (The St.Hubert stud book). They were Topsy (L.O.S.H. nr.163) and Foxine (L.O.S.H. nr.164). By about 1900 they had become very popular, together with other breeds, thanks to the royal interest shown in them by Queen Marie-Henriette of Belgium. Many specimens were exported abroad and helped the spread and popularity of the breed.",
+      "temperament": "Well-balanced little dog, alert, proud, very attached to its owner, very watchful. Neither timid nor aggressive.",
+      "general appearance": "Small companion dog; intelligent, well- balanced, alert, proud, robust, practically square; with good bone but at the same time elegant in its movement and construction; attracting attention by its almost human expression. The two Griffons are rough-coated and are distinguished to each other by colour, whereas the Petit Brabançon is short-coated. IMPORTANT PORPORTIONS: Length of body, from point of shoulder to point of buttock should be as equal as possible to height at withers.",
+      "size and weight": "Varies from 3,5 to 6 kg."
+    },
+    "rkc": {
+      "Size": "Small",
+      "Exercise": "Up to 30 minutes per day",
+      "Grooming": "More than once a week",
+      "Coat length": "Medium",
+      "Sheds": "Yes",
+      "Lifespan": "Over 12 years",
+      "Town or country": "Either"
+    },
+    "rkc_text": [
+      "The Griffon hails from Belgium and is seen in two varieties – the rough coated and the less frequently seen smooth coat. Portraits of the Old Masters from the 15th century feature dogs of Griffon type and one of his early roles was as watchdog in stables where he could also keep down rodents. There are some similarities in head type with the Affenpinscher and it is thought that the two breeds share some common ancestry.",
+      "The Toy breeds are small companion or lap dogs. Many of the Toy breeds were bred for this capacity although some have been placed into this category simply due to their size. They should have friendly personalities and love attention. They do not need a large amount of exercise and some can be finicky eaters.",
+      "Category 0: Breeds with no NBS colour registration options. Read more about Colour Watch.",
+      "Non-breed-standard colour means that the colour is not accepted within the breed standard and whilst some dogs within the breed may be this colour it is advised to only select a dog that fits within the breed standards for all points.",
+      "Colour is only one consideration when picking a breed or individual dog, health and temperament should always be a priority over colour.",
+      "This breed can be affected by conformational concerns, more information can be found here",
+      "You can read more about the breeding for health framework here, and watch this space as we update and progress this framework to apply to your breed",
+      "Dogs with a flat, wide shaped head, are said to be brachycephalic (brachy, meaning short and cephalic, meaning head). This particular skull shape will often give these dogs a characteristic flattened face and a short muzzle. Although the shape of these dogs’ heads can make them look very cute, dogs with a very flat face and short muzzle have a higher risk of developing certain health issues associated with their features. Some of these issues are outlined below, but for more information on the health and welfare of flat-faced dogs, visit our brachycephalic hub.",
+      "The soft tissue in the nose and throat of some brachycephalic dogs may be excessive for the airways, making it difficult for them to breathe normally (causing heavy panting or noisy breathing). Some dogs may also have narrow nostrils making it even more difficult to breathe.",
+      "Dogs with a shortened skull will often have a shortened jaw, but the number and size of teeth will stay the same. This can mean that the teeth become overcrowded and can cause dental and gum problems.More information can be found on our advice page on how to take care of your dogs teeth.",
+      "There are two coat types known for this breed - rough and smooth. The option to select smooth is provided when registering a litter online. For any paper applications, a note should be made next to the relevant puppy or in the form of an accompanying letter. If registered as such, the wording smooth will appear after the breed name on the registration certificate and noted in the Breed Records Supplement, otherwise the dog is considered to be of the rough-coated variety.",
+      "Looking for a Griffon Bruxellois? Explore our list of puppies and rescue dogs for sale near you.",
+      "Use our Find a Club service to locate a breed club who can offer support and advice for the breed you're interested in.",
+      "The Royal Kennel Club's Find a Puppy service connects you with breeders who have puppies available. Search our register, and let's help you find your new best friend.",
+      "At Royal Kennel Club Pet Insurance, we want you to focus on getting the best possible treatment for your dog without worrying about the cost."
+    ],
+    "ckc_text": {
+      "Summary": "A cobby, well balanced,square little dog, with a terrier like personality. This breed has a very unique face with a short laid back nose in the middle of their eyes with upsweep jaw and large dark eyes , often described as monkey face.",
+      "Origin": "The Brussels Griffon is not an ancient breed, having been known in its present form somewhere between 1870 and 1880. Though accepted as a purebred dog now, the Brussels Griffon started out as a combination of various breeds, Affenpinscher, the Ruby Toy Spaniel, and the black Pug were the basic breeds which were crossed and re-crossed with the stable dog called the Griffon d’Ecurie to produce the breed of today.",
+      "Temperament": "The breed is delightfully curious and remarkably intelligent with a disposition of a terrier.",
+      "Activity Level": "The breed requires little space and will do well with daily short walks and exercise in an enclosed backyard space.",
+      "Coat": "There are two coat types in the breed – the rough coat is harsh and wiry, the other smooth and tight.",
+      "Colour": "Belge, Black, Black & reddish brown, Black, reddish brown markings, Black, tan markings, Red, Reddish brown",
+      "Grooming": "The rough-coated variety needs hand-stripping to maintain a neat appearance for showing or can be clipped as a pet. The smooth coat takes minimal grooming care with a good brushing weekly to remove dead hair.",
+      "Training, Socialization & Breed Specific Traits": "Being a Brachycephalic breed, special care in hot or cold weather is necessary.",
+      "Health": "Health issues that can be addressed by testing are Patella, Eye, Hip, Heart and Brachycephalic Obstructive Airway Syndrome."
+    },
+    "akc_text": {
+      "Summary": "Tipping the scales at no more than 12 pounds, this human-like toy of complex character has enough personality for 10 ordinary dogs. A sensitive companion for discerning grownups, the Brussels Griffon is smart, devoted, and comically self-important.",
+      "General Appearance": "A toy dog, intelligent, alert, sturdy, with a thickset, short body, a smart carriage and set-up, attracting attention by an almost human expression. There are two distinct types of coat: rough or smooth. Except for coat, there is no difference between the two.",
+      "Coat": "The rough coat is wiry and dense, the harder and more wiry the better. On no account should the dog look or feel woolly, and there should be no silky hair anywhere. The coat should not be so long as to give a shaggy appearance, but should be distinctly different all over from the smooth coat. The head should be covered with wiry hair, slightly longer around the eyes, nose, cheeks, and chin, thus forming a fringe. The rough coat is hand-stripped and should never appear unkempt. Body coat of sufficient length to determine texture. The coat may be tidied for neatness of appearance, but coats prepared with scissors and/or clippers should be severely penalized.The smooth coat is straight, short, tight and glossy, with no trace of wiry hair."
+    }
+  },
+  "_review_notes": "Drafted from the FCI standard and Royal Kennel Club page. FCI splits this family into three breeds by colour/coat (No. 80 Griffon Bruxellois = red, rough); the RKC 'Brussels Griffon' is one breed with rough and smooth coats in several colours. Coat text follows FCI No. 80. FCI gives no height. Lifespan omitted: RKC 'Over 12 years' is not a range.",
+  "_provisional": true
+}

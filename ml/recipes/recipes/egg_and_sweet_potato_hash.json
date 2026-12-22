@@ -1,0 +1,83 @@
+{
+  "id": "egg_and_sweet_potato_hash",
+  "status": "draft",
+  "title": "Egg & sweet potato hash",
+  "summary": "Soft sweet potato cubes and scrambled egg with a little red pepper, cooked in a dry pan for a breakfast-style topper.",
+  "kind": "topper",
+  "ingredients": [
+    {
+      "ingredient": "egg",
+      "grams": 100,
+      "note": "2 eggs, scrambled fully"
+    },
+    {
+      "ingredient": "sweet_potato",
+      "grams": 150,
+      "note": "cooked, peeled, cubed small"
+    },
+    {
+      "ingredient": "bell_pepper",
+      "grams": 30,
+      "note": "seeds and stem removed, finely diced"
+    },
+    {
+      "ingredient": "water",
+      "grams": 30
+    }
+  ],
+  "steps": [
+    "Warm the cooked sweet potato cubes and diced bell pepper in a dry nonstick pan with the water until the pepper softens.",
+    "Push them aside, add the beaten eggs and stir until fully set with no runny parts.",
+    "Mix together, cool and serve a spoonful on the usual meal."
+  ],
+  "active_minutes": 15,
+  "passive_minutes": 0,
+  "yield": {
+    "count": 12,
+    "unit": "tablespoon"
+  },
+  "life_stages": [
+    "adult",
+    "senior"
+  ],
+  "tags": [
+    "stovetop",
+    "soft"
+  ],
+  "storage": "Refrigerate in a sealed container and use within 3 days, or freeze for up to a month.",
+  "sources": {
+    "akc_bell_pepper": {
+      "title": "AKC: Can Dogs Eat Bell Peppers? Benefits, Risks, and Serving Tips",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-bell-peppers/"
+    },
+    "akc_eggs": {
+      "title": "AKC: Can Dogs Eat Eggs? Benefits, Risks, and How to Feed Them",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-eggs/"
+    },
+    "akc_sweet_potato": {
+      "title": "AKC: Can Dogs Eat Sweet Potatoes?",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-sweet-potatoes/"
+    }
+  },
+  "safety_notes": [
+    {
+      "text": "Cook eggs all the way through and add no seasoning.",
+      "src": [
+        "akc_eggs"
+      ]
+    },
+    {
+      "text": "Sweet potato should be cooked, peeled and plain, never raw.",
+      "src": [
+        "akc_sweet_potato"
+      ]
+    },
+    {
+      "text": "Remove bell pepper seeds and stem; too much can upset the stomach.",
+      "src": [
+        "akc_bell_pepper"
+      ]
+    }
+  ],
+  "image_prompt": "Small orange sweet potato cubes with fluffy yellow scrambled egg and flecks of red pepper in a small pan."
+}

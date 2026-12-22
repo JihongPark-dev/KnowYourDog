@@ -1,0 +1,86 @@
+{
+  "id": "sweet_potato_blueberry_bites",
+  "status": "draft",
+  "title": "Sweet potato & blueberry bites",
+  "summary": "Soft baked bites of mashed sweet potato and oats with a blueberry tucked into each one.",
+  "kind": "treat",
+  "ingredients": [
+    {
+      "ingredient": "sweet_potato",
+      "grams": 200,
+      "note": "cooked, peeled, mashed"
+    },
+    {
+      "ingredient": "oats_dry",
+      "grams": 100,
+      "note": "blended into oat flour"
+    },
+    {
+      "ingredient": "egg_for_baking",
+      "grams": 50,
+      "note": "1 egg"
+    },
+    {
+      "ingredient": "blueberries",
+      "grams": 60,
+      "note": "washed"
+    }
+  ],
+  "steps": [
+    "Heat the oven to 180 °C (350 °F) and line a baking tray with parchment.",
+    "Mix the mashed sweet potato, oat flour and egg into a soft dough.",
+    "Roll into small balls, set them on the tray and press one blueberry into each.",
+    "Bake about 20 minutes until firm; cool completely."
+  ],
+  "active_minutes": 15,
+  "passive_minutes": 20,
+  "yield": {
+    "count": 35,
+    "unit": "bite"
+  },
+  "life_stages": [
+    "adult",
+    "senior"
+  ],
+  "tags": [
+    "baked",
+    "soft",
+    "make_ahead"
+  ],
+  "storage": "Keep in an airtight container in the fridge for up to a week, or freeze for up to a month.",
+  "sources": {
+    "akc_blueberries": {
+      "title": "AKC: Can Dogs Eat Blueberries? Benefits, Risks, and Feeding Tips",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-blueberries/"
+    },
+    "akc_eggs": {
+      "title": "AKC: Can Dogs Eat Eggs? Benefits, Risks, and How to Feed Them",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-eggs/"
+    },
+    "akc_sweet_potato": {
+      "title": "AKC: Can Dogs Eat Sweet Potatoes?",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-sweet-potatoes/"
+    }
+  },
+  "safety_notes": [
+    {
+      "text": "Sweet potato should be cooked, peeled and plain, never raw.",
+      "src": [
+        "akc_sweet_potato"
+      ]
+    },
+    {
+      "text": "Blueberries are a bite-sized treat; wash them first.",
+      "src": [
+        "akc_blueberries"
+      ]
+    },
+    {
+      "text": "Bake until the egg is fully cooked.",
+      "src": [
+        "akc_eggs"
+      ]
+    }
+  ],
+  "image_prompt": "Small round orange bites each topped with a single blueberry, on a parchment-lined tray."
+}

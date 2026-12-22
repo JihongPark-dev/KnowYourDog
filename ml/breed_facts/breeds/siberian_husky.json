@@ -1,0 +1,234 @@
+{
+  "id": "siberian_husky",
+  "status": "verified",
+  "reviewed_by": "JihongPark-dev (provisional: owner sign-off, not checked line by line)",
+  "reviewed_on": "2026-12-20",
+  "sources": {
+    "fci": {
+      "title": "FCI breed standard No. 270: Siberian Husky",
+      "url": "https://www.fci.be/Nomenclature/Standards/270g05-en.pdf"
+    },
+    "rkc": {
+      "title": "The Royal Kennel Club: Siberian Husky breed information",
+      "url": "https://www.royalkennelclub.com/search/breeds-a-to-z/breeds/working/siberian-husky/"
+    },
+    "ckc": {
+      "title": "Canadian Kennel Club: Siberian Husky breed information",
+      "url": "https://www.ckc.ca/en/breed/siberian-husky/"
+    },
+    "akc": {
+      "title": "American Kennel Club: Siberian Husky breed information",
+      "url": "https://www.akc.org/dog-breeds/siberian-husky/"
+    }
+  },
+  "facts": {
+    "weight_kg": {
+      "value": [15.5, 28.0],
+      "src": [
+        "fci"
+      ],
+      "auto": true
+    },
+    "height_cm": {
+      "value": [50.5, 60.0],
+      "src": [
+        "fci"
+      ],
+      "auto": true
+    },
+    "origin": {
+      "value": "Northeast Siberia (FCI breed country: U.S.A.)",
+      "src": [
+        "fci",
+        "rkc"
+      ]
+    },
+    "bred_for": {
+      "value": "Sled dog: pulling light loads at moderate speed over long distances",
+      "src": [
+        "fci",
+        "rkc"
+      ]
+    },
+    "energy": {
+      "value": "high",
+      "src": [
+        "rkc"
+      ],
+      "auto": true
+    },
+    "grooming": {
+      "value": "moderate",
+      "src": [
+        "rkc"
+      ],
+      "auto": true
+    },
+    "temperament": {
+      "value": "Friendly, gentle, alert and outgoing; not a guard dog",
+      "src": [
+        "fci"
+      ]
+    },
+    "coat": {
+      "value": "Medium-length double coat: soft dense undercoat under straight guard hairs; many colours and markings",
+      "src": [
+        "fci"
+      ]
+    },
+    "lifespan_years": {
+      "value": [12, 14],
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "barking": {
+      "value": "high",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "shedding": {
+      "value": "high",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "trainability": {
+      "value": "moderate",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    }
+  },
+  "health": [
+    {
+      "condition": "Recommended health screening",
+      "note": "Breeding dogs of this breed are recommended to have: Eye testing (and gonioscopy for PLA) using the BVA/RKC/ISDS Eye Scheme; Hip testing (for hip dysplasia) using the BVA/RKC Hip Dysplasia Scheme. Ask the breeder for results.",
+      "src": [
+        "rkc"
+      ],
+      "auto": true
+    }
+  ],
+  "fun_facts": [
+    {
+      "text": "It was once called the Chukchi sled dog, after the Siberian people who used it to haul sleds over long distances.",
+      "src": [
+        "rkc",
+        "ckc"
+      ]
+    },
+    {
+      "text": "In 1925 relays of Husky teams carried diphtheria serum hundreds of miles to Nome, Alaska; a statue honouring the dogs stands in New York's Central Park.",
+      "src": [
+        "rkc"
+      ]
+    },
+    {
+      "text": "Blue eyes, brown eyes, one of each, or even two-coloured eyes are all accepted in the breed standard.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "With no other dogs around to mix with, the Chukchi bred their best dogs together and kept the type true for over 3,000 years.",
+      "src": [
+        "ckc"
+      ]
+    },
+    {
+      "text": "The Chukchi also used these dogs to herd reindeer.",
+      "src": [
+        "ckc"
+      ]
+    },
+    {
+      "text": "Fur trader and explorer Olaf Swenson brought the first Siberians to the US in the early 1900s.",
+      "src": [
+        "ckc"
+      ]
+    },
+    {
+      "text": "A Siberian team driven by Norwegian Leonhard Seppala won the All-Alaska Sweepstakes in 1915, 1916 and 1917.",
+      "src": [
+        "ckc"
+      ]
+    },
+    {
+      "text": "After the 1925 serum run, a tour by Seppala and his team won the breed fans across America.",
+      "src": [
+        "ckc"
+      ]
+    },
+    {
+      "text": "A Husky should never be shaved or clipped, except for medical reasons.",
+      "src": [
+        "ckc"
+      ]
+    },
+    {
+      "text": "Left alone, Huskies tend to invent their own fun, not always to their owners' liking.",
+      "src": [
+        "ckc"
+      ]
+    }
+  ],
+  "_review_links": [
+    "https://en.wikipedia.org/wiki/Siberian_Husky"
+  ],
+  "_review_notes": "Drafted from the FCI standard and Royal Kennel Club page. FCI lists the U.S.A. as breed country while RKC places the breed's origin in Northeast Siberia; origin wording combines both, reviewer to confirm. Lifespan omitted: RKC only states 'over 10 years' (not a range); add from a vet source (e.g. VetCompass) if available.",
+  "_extracted": {
+    "fci": {
+      "temperament": "The characteristic temperament of the Siberian Husky is friendly and gentle, but also alert and outgoing. He does not display the possessive qualities of the guard dog, nor is he overly suspicious of strangers or aggressive with other dogs. Some measure of reserve and dignity may be expected in the mature dog. His intelligence, tractability, and eager disposition make him an agreeable companion and willing worker.",
+      "general appearance": "The Siberian Husky is a medium-sized working dog, quick and light on his feet and free and graceful in action. His moderately compact and well furred body, erect ears and brush tail suggest his Northern heritage. His characteristic gait is smooth and seemingly effortless. He performs his original function in harness most capably, carrying a light load at a moderate speed over great distances. His body proportions and form reflect this basic balance of power, speed and endurance. The males of the Siberian Husky breed are masculine but never coarse; the bitches are feminine but without weakness of structure. In proper condition, with muscle firm and well developed, the Siberian Husky does not carry excess weight.",
+      "size and weight": "Height at withers: Dogs: 53,5 - 60 cm. Females: 50,5 - 56 cm. Weight: Dogs: 20,5 - 28 kg. Females: 15,5 - 23 kg. Weight is in proportion to height. The measurements mentioned above represent the extreme height and weight limits with no preference given to either extreme. Any appearance of excessive bone or weight should be penalized. SUMMARY : The most important breed characteristics of the Siberian Husky are medium size, moderate bone, well balanced proportions, ease and freedom of movement, proper coat, pleasing head and ears, correct tail, and good disposition. Any appearance of excessive bone or weight, constricted or clumsy gait, or long, rough coat should be penalized. The Siberian Husky never appears so heavy or coarse as to suggest a freighting animal; nor is he so light and fragile as to suggest a sprint-racing animal. In both sexes the Siberian Husky gives the appearance of being capable of great endurance. In addition to the faults already noted, the obvious structural faults common to all breeds are as undesirable in the Siberian Husky as in any other breed, even though they are not specifically mentioned herein."
+    },
+    "rkc": {
+      "Size": "Medium-Large",
+      "Exercise": "More than 2 hours per day",
+      "Grooming": "More than once a week",
+      "Coat length": "Short",
+      "Sheds": "Yes",
+      "Lifespan": "Over 10 years",
+      "Town or country": "Country"
+    },
+    "rkc_text": [
+      "The lightest and fastest of the sled dogs, the Siberian Husky originates in the Northeast of Siberia and was known also as the Chukchi sled dog after the tribe of Eskimos who used the breed for long distance sled hauling. The extreme and remote location meant that breeding was kept undiluted for centuries as the Chukchi castrated all but the best ‘lead dogs’ and since the dogs lived alongside the families, they were bred selectively for working abilities and temperament.",
+      "By the early 20th century the Siberian Husky had established itself as supreme in the world of sled racing and they have been part of many famous expeditions. In 1925 a team of Siberians came to the rescue of Nome, a town in Alaska that was suffering a major diphtheria epidemic. A relay of Husky teams transported the life-saving serum hundreds of miles. A statue commemorating the achievement of the dogs is located in Central Park, New York.",
+      "Over the centuries these dogs were selectively bred to become guards and search and rescue dogs. Arguably, the working group consists of some of the most heroic canines in the world, aiding humans in many walks of life, including the Boxer, Great Dane and St. Bernard. This group consists of the real specialists in their field who excel in their line of work.",
+      "Category 0: Breeds with no NBS colour registration options. Read more about Colour Watch.",
+      "Colour is only one consideration when picking a breed or individual dog, health and temperament should always be a priority over colour.",
+      "This breed can be affected by conformational concerns, more information can be found here",
+      "You can also view the inbreeding coefficient calculation for a puppy's parents, or for a dog you're thinking of breeding from.",
+      "You can read more about the breeding for health framework here, and watch this space as we update and progress this framework to apply to your breed",
+      "There are not currently any additional breed specific restrictions in place for this breed.",
+      "There are a number of The Royal Kennel Club's rules and regulations that may prevent a litter from being registered, find out about our general and breed specific breeding restrictions below.",
+      "Looking for a Siberian Husky? Explore our list of puppies and rescue dogs for sale near you.",
+      "Use our Find a Club service to locate a breed club who can offer support and advice for the breed you're interested in.",
+      "The Royal Kennel Club's Find a Puppy service connects you with breeders who have puppies available. Search our register, and let's help you find your new best friend.",
+      "At Royal Kennel Club Pet Insurance, we want you to focus on getting the best possible treatment for your dog without worrying about the cost."
+    ],
+    "ckc_text": {
+      "Summary": "Descended from the great coastal Chukchi of North Eastern Siberia, the Siberian Husky is a medium-sized working dog, quick and light on his feet and able to carry a light load at a moderate speed over great distances.",
+      "Origin": "The nomadic Chukchi people of northeastern Siberia used a medium-sized working dog to pull their sleds and herd reindeer. In their isolated region, with no other dogs to crossbreed, the Chukchis mated the best of their dogs to each other and the type bred pure and true for over 3,000 years. Noted for its ability to pull light loads over great distances at moderate speeds, the breed caught the attention of a fur trader and explorer by the name of Olaf Swenson, who brought the first of the breed to the U.S. shortly after the turn of the last century, Siberians raced in the All-Alaska Sweepstakes for the first time. A team of Siberians driven by a Norwegian, Leonhard Seppala, won the big Alaska race in 1915, ’16 and ’17. In the winter of 1925, Seppala drove one of several teams, which, running in relay, gained international prominence as the heroes that delivered serum to avert a diphtheria epidemic in Nome, Alaska. The serum run served to bring the breed to the attention of the public and a personal-appearance tour by Seppala and his team made friends for the breed from coast to coast.",
+      "Temperament": "The typical Siberian Husky is both friendly and gentle, with an outgoing personality and an eager, happy disposition.",
+      "Activity Level": "The Siberian is an active breed that prefers the outdoors and needs lots of regular exercise.",
+      "Coat": "The breed sports a thick double coat consisting of a soft and downy undercoat and a medium-length outer coat of soft, smooth texture.",
+      "Colour": "Agouti, Black, Black & white, Black grey & white, Black tan & white, Brown & white, Buff & grey, Chocolate, Copper, Copper & white, Gold & white, Grey, Grey & black, Grey & wheaten, Grey & white, Grey, biscuit & white, Grey, biscuit & white, Isabella & silver, Red & white, Sable, Sable & white, Silver, Silver & white, Silver grey, Silver grey & white, White, White & black, White & grey, White & red, Wolfgrey, Wolfgrey & white",
+      "Grooming": "Thorough, regular brushing is required.",
+      "Training, Socialization & Breed Specific Traits": "Siberians are an on-leash breed that require a lot of exercise and access to a fenced yard. Left unattended they tend to find things to do that may not be appreciated by their humans. This arctic breed loves the outdoors and are well suited to enjoying the winter environment. This breed should never be shaved or clippered except for medical reasons",
+      "Health": "They are a relatively healthy breed though cancer seems to be on the rise."
+    },
+    "akc_text": {
+      "Summary": "The Siberian Husky, a thickly coated, compact sled dog of medium size and great endurance, was developed to work in packs, pulling light loads at moderate speeds over vast frozen expanses. This northern breed is friendly, fastidious, and dignified.",
+      "General Appearance": "The Siberian Husky is a medium-sized working dog, quick and light on his feet and free and graceful in action. His moderately compact and well furred body, erect ears and brush tail suggest his Northern heritage. His characteristic gait is smooth and seemingly effortless. He performs his original function in harness most capably, carrying a light load at a moderate speed over great distances. His body proportions and form reflect this basic balance of power, speed and endurance.",
+      "Coat": "The coat of the Siberian Husky is double and medium in length, giving a well furred appearance, but is never so long as to obscure the clean-cut outline of the dog. The undercoat is soft and dense and of sufficient length to support the outer coat. The guard hairs of the outer coat are straight and somewhat smooth lying, never harsh nor standing straight off from the body. It should be noted that the absence of the undercoat during the shedding season is normal. Trimming of whiskers and fur between the toes and around the feet to present a neater appearance is permissible."
+    }
+  },
+  "_provisional": true
+}

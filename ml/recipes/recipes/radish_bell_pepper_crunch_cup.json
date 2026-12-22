@@ -1,0 +1,81 @@
+{
+  "id": "radish_bell_pepper_crunch_cup",
+  "status": "draft",
+  "title": "Radish, pepper & zucchini crunch cup",
+  "summary": "A low-calorie cup of finely diced radish, sweet bell pepper and raw zucchini.",
+  "kind": "treat",
+  "ingredients": [
+    {
+      "ingredient": "radish",
+      "grams": 30,
+      "note": "peeled, greens removed"
+    },
+    {
+      "ingredient": "bell_pepper",
+      "grams": 60,
+      "note": "red or yellow, seeds and stem removed"
+    },
+    {
+      "ingredient": "zucchini",
+      "grams": 80,
+      "note": "washed"
+    }
+  ],
+  "steps": [
+    "Peel the radish and remove the greens; wash the pepper and zucchini.",
+    "Dice everything small for your dog's size.",
+    "Mix in a cup and offer a few pieces at a time."
+  ],
+  "active_minutes": 10,
+  "passive_minutes": 0,
+  "yield": {
+    "count": 6,
+    "unit": "portion"
+  },
+  "life_stages": [
+    "adult",
+    "senior"
+  ],
+  "tags": [
+    "no_cook",
+    "low_calorie",
+    "crunchy",
+    "summer"
+  ],
+  "storage": "Best served fresh; cover and refrigerate leftovers for up to 2 days.",
+  "sources": {
+    "akc_radish": {
+      "title": "AKC: Can Dogs Eat Radishes?",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-radishes/"
+    },
+    "akc_bell_pepper": {
+      "title": "AKC: Can Dogs Eat Bell Peppers? Benefits, Risks, and Serving Tips",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-bell-peppers/"
+    },
+    "akc_zucchini": {
+      "title": "AKC: Can Dogs Eat Zucchini?",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-zucchini/"
+    }
+  },
+  "safety_notes": [
+    {
+      "text": "Peel radishes and chop them small; never feed the greens, horseradish or wild radish.",
+      "src": [
+        "akc_radish"
+      ]
+    },
+    {
+      "text": "Remove the bell pepper seeds and stem; too much can upset the stomach. Never use spicy peppers.",
+      "src": [
+        "akc_bell_pepper"
+      ]
+    },
+    {
+      "text": "Zucchini can be served raw, plain and chopped small.",
+      "src": [
+        "akc_zucchini"
+      ]
+    }
+  ],
+  "image_prompt": "A small cup of tiny white radish cubes, red pepper pieces and green zucchini dice."
+}

@@ -1,0 +1,219 @@
+{
+  "id": "pekingese",
+  "status": "verified",
+  "reviewed_by": "JihongPark-dev (provisional: owner sign-off, not checked line by line)",
+  "reviewed_on": "2026-12-21",
+  "sources": {
+    "fci": {
+      "title": "FCI breed standard No. 207: Pekingese",
+      "url": "https://www.fci.be/Nomenclature/Standards/207g09-en.pdf"
+    },
+    "rkc": {
+      "title": "The Royal Kennel Club: Pekingese breed information",
+      "url": "https://www.royalkennelclub.com/search/breeds-a-to-z/breeds/toy/pekingese/"
+    },
+    "ckc": {
+      "title": "Canadian Kennel Club: Pekingese breed information",
+      "url": "https://www.ckc.ca/en/breed/pekingese/"
+    },
+    "akc": {
+      "title": "American Kennel Club: Pekingese breed information",
+      "url": "https://www.akc.org/dog-breeds/pekingese/"
+    }
+  },
+  "facts": {
+    "origin": {
+      "value": "China (breed patronage: Great Britain)",
+      "src": [
+        "fci"
+      ],
+      "auto": true
+    },
+    "bred_for": {
+      "value": "Companion Dog",
+      "src": [
+        "fci"
+      ],
+      "auto": true
+    },
+    "energy": {
+      "value": "low",
+      "src": [
+        "rkc"
+      ],
+      "auto": true
+    },
+    "grooming": {
+      "value": "high",
+      "src": [
+        "rkc"
+      ],
+      "auto": true
+    },
+    "temperament": {
+      "value": "Fearless, loyal and aloof, but not timid or aggressive",
+      "src": [
+        "fci"
+      ]
+    },
+    "coat": {
+      "value": "Moderately long, straight, coarse top coat with thick undercoat and a mane forming a cape; any colour",
+      "src": [
+        "fci"
+      ]
+    },
+    "lifespan_years": {
+      "value": [12, 14],
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "barking": {
+      "value": "low",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "shedding": {
+      "value": "moderate",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "trainability": {
+      "value": "moderate",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    }
+  },
+  "health": [
+    {
+      "condition": "Recommended health screening",
+      "note": "Breeding dogs of this breed are recommended to have: Breathing testing (for brachycephalic obstructive airway syndrome (BOAS)) using the KC Respiratory Function Grading scheme.; Eye testing using the BVA/KC/ISDS Eye Scheme. Ask the breeder for results.",
+      "src": [
+        "rkc"
+      ],
+      "auto": true
+    }
+  ],
+  "fun_facts": [
+    {
+      "text": "Short-legged, short-faced dogs of Peke type have been traced back to China's Tang dynasty, as early as the 8th century.",
+      "src": [
+        "rkc",
+        "ckc"
+      ]
+    },
+    {
+      "text": "Pekes were imperial palace favourites in Peking, which gave the breed its name; ordinary people were forbidden to keep one.",
+      "src": [
+        "rkc",
+        "ckc"
+      ]
+    },
+    {
+      "text": "Four of these dogs were brought to Britain in 1860, after British forces ransacked Peking, and became fashionable in high society.",
+      "src": [
+        "rkc"
+      ]
+    },
+    {
+      "text": "The Kennel Club accepted the breed for registration in 1910.",
+      "src": [
+        "rkc"
+      ]
+    },
+    {
+      "text": "A Peke should look small but feel surprisingly heavy when you pick it up.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "Its standard describes a lion-like look and a slow, dignified rolling gait.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "One of the Pekes taken from Peking in 1860 was given to Queen Victoria, who named her Looty.",
+      "src": [
+        "ckc"
+      ]
+    },
+    {
+      "text": "Pekes may be small versions of China's ancient 'Foo Dogs', lion figures meant to scare away evil spirits.",
+      "src": [
+        "ckc"
+      ]
+    },
+    {
+      "text": "A 2004 study published by National Geographic placed the Pekingese among 14 breeds most closely related to wolves.",
+      "src": [
+        "ckc"
+      ]
+    },
+    {
+      "text": "The Peke is famous for great dignity mixed with a truly exasperating stubborn streak.",
+      "src": [
+        "ckc"
+      ]
+    }
+  ],
+  "_extracted": {
+    "fci": {
+      "temperament": "Fearless, loyal, aloof, not timid or aggressive.",
+      "general appearance": "Leonine in appearance with alert and intelligent expression. Small, well balanced, moderately thick-set with great dignity and quality. Any signs of respiratory distress for any reason or inability to move soundly are unacceptable. Not excessively coated."
+    },
+    "rkc": {
+      "Size": "Small",
+      "Exercise": "Up to 30 minutes per day",
+      "Grooming": "Every day",
+      "Coat length": "Long",
+      "Sheds": "Yes",
+      "Lifespan": "Over 12 years",
+      "Town or country": "Either"
+    },
+    "rkc_text": [
+      "This aristocratic dog can be traced back to the Tang dynasty in China, where short-legged, short-faced dogs of 'Peke' type have been traced back as far as the 8th Century. The breed was a favourite in the Imperial palace in Peking hence its name. He was a pet for the high castes and commoners were not allowed to own one. Perhaps the dignified bearing and carriage of the Peke fitted him for elite Society. When the British ransacked Peking in 1860, four dogs were brought back to Britain and they soon became sought after in elite society. The breed became very popular in Victorian times. They were accepted for Kennel Club registration in 1910 and soon there were large entries of the breed at dog shows. Sadly their popularity has declined in recent years perhaps due to the demands of coat care, a great pity as the Peke has great character and determination and is capable of living life to the full.",
+      "The Toy breeds are small companion or lap dogs. Many of the Toy breeds were bred for this capacity although some have been placed into this category simply due to their size. They should have friendly personalities and love attention. They do not need a large amount of exercise and some can be finicky eaters.",
+      "Category 0: Breeds with no NBS colour registration options. Read more about Colour Watch.",
+      "Non-breed-standard colour means that the colour is not accepted within the breed standard and whilst some dogs within the breed may be this colour it is advised to only select a dog that fits within the breed standards for all points.",
+      "Colour is only one consideration when picking a breed or individual dog, health and temperament should always be a priority over colour.",
+      "This breed can be affected by conformational concerns, more information can be found here.",
+      "You can also view the inbreeding coefficient calculation for a puppy's parents, or for a dog you're thinking of breeding from.",
+      "You can read more about the breeding for health framework here, and watch this space as we update and progress this framework to apply to your breed",
+      "Dogs with a flat, wide shaped head, are said to be brachycephalic (brachy, meaning short and cephalic, meaning head). This particular skull shape will often give these dogs a characteristic flattened face and a short muzzle. Although the shape of these dogs’ heads can make them look very cute, dogs with a very flat face and short muzzle have a higher risk of developing certain health issues associated with their features. Some of these issues are outlined below, but for more information on the health and welfare of flat-faced dogs, visit our brachycephalic hub.",
+      "The soft tissue in the nose and throat of some brachycephalic dogs may be excessive for the airways, making it difficult for them to breathe normally (causing heavy panting or noisy breathing). Some dogs may also have narrow nostrils making it even more difficult to breathe.",
+      "Some brachycephalic dogs may have an excess of skin, which creates folds, especially around the front of the face. These folds can make a warm, moist environment which is perfect for bacteria and yeast to grow, possibly leading to infection and severe itching.More information can be found in our article on skin problems in flat-faced dogs.",
+      "Some brachycephalic dogs may have shallow eye sockets, causing their eyes to become more prominent and at a higher risk of trauma, ulcers and increasing the chance of them becoming dry and painful (due to not being able to blink properly).More information can be found in our article on eye problems in flat-faced dogs.",
+      "There are not currently any additional breed specific restrictions in place for this breed.",
+      "Looking for a Pekingese? Explore our list of puppies and rescue dogs for sale near you.",
+      "Use our Find a Club service to locate a breed club who can offer support and advice for the breed you're interested in.",
+      "The Royal Kennel Club's Find a Puppy service connects you with breeders who have puppies available. Search our register, and let's help you find your new best friend.",
+      "At Royal Kennel Club Pet Insurance, we want you to focus on getting the best possible treatment for your dog without worrying about the cost."
+    ],
+    "ckc_text": {
+      "Summary": "For centuries, ownership of the Pekingese was restricted to members of the Chinese Imperial Court and were not seen outside their country of origin until after 1860.",
+      "Origin": "As stated in the published National Geographic study in 2004 the Pekingese is one of the 14 breeds of dog that are most closely related to wolves and their ancestors. The other breeds include additional Oriental breeds including the Pekingese ‘cousin’, the Shih Tzu. Both developed in China around 800BC, the Pekingese may be a miniature edition of the ancient ‘Foo Dogs’ of China that were used to ward off evil spirits with their lion-like appearances. Earliest references to the breed date back to the 8th century. Ownership of the Pekingese was restricted to members of the Chinese Imperial Court and the pampered little lion dogs were not seen outside of China until 1860. In that year, British troops stormed the Summer Palace at Peking. Most of the palace dogs had been killed to prevent the British from taking them. But five ‘sleeve’ Pekes were found guarding the body of an imperial princess who had taken her own life. These five were taken back to Britain and one was presented to Queen Victoria who named her ‘Looty.’ This quintet, plus a few imported later, formed the basis of the modern Pekingese breed.",
+      "Temperament": "The Pekingese displays great dignity and exasperating stubbornness. The calm and good-tempered Peke is both independent and regal. Although not aggressive, he fears nothing.",
+      "Activity Level": "Though it may appear to be beneath his station, the Peke still enjoys an occasional romp with his family. Dignified in demeanour, his exercise needs are minimal and easily satisfied. He fits well into any size accommodation.",
+      "Coat": "The Peke appears to be almost all coat, wearing a glorious mantle of long, straight, coarse-textured hair. The coat forms a mane on the neck and shoulders.",
+      "Colour": "Biscuit, Black, Black & tan, Black & tan, white markings, Black & white, Black & white parti, Cream & white parti, Fawn, Fawn & white, Grey, Grey & white, Particolour white & sable, Red, Red & white, Red & white parti, Sable, Sable & white, White, White & fawn sable particolour",
+      "Grooming": "The richly coated Peke needs daily brushing.",
+      "Health": "There are no health issues identified by genetic testing. Eyes, back problems and breathing should be considered by breeders when selecting potential breeding pairs."
+    },
+    "akc_text": {
+      "Summary": "The Pekingese, a compact toy companion of regal bearing and a distinctive rolling gait, is one of several breeds created for the ruling classes of ancient China. These are sophisticated dogs of undying loyalty and many subtle delights.",
+      "General Appearance": "The Pekingese is a well-balanced, compact dog of Chinese origin with a heavy front and lighter hindquarters. Its temperament is one of directness, independence and individuality. Its image is lionlike, implying courage, dignity, boldness and self-esteem rather than daintiness or delicacy.",
+      "Coat": "It is a long, coarse-textured, straight, stand-off outer coat, with thick, soft undercoat. The coat forms a noticeable mane on the neck and shoulder area with the coat on the remainder of the body somewhat shorter in length. A long and profuse coat is desirable providing it does not obscure the shape of the body. Long feathering is found on toes, backs of the thighs and forelegs, with longer fringing on the ears and tail."
+    }
+  },
+  "_review_notes": "Weight left out: FCI gives only upper limits (not exceeding 5 kg males, 5.4 kg females). No height given. RKC lifespan 'Over 12 years' is not a range. Brachycephalic health notes on the RKC page not added (not vet source). 2026-12-21 CKC: Count conflict: RKC fun fact says four dogs reached Britain in 1860; CKC says five 'sleeve' Pekes were taken. Count not added from CKC.",
+  "_provisional": true
+}

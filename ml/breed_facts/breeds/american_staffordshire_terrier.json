@@ -1,0 +1,160 @@
+{
+  "id": "american_staffordshire_terrier",
+  "status": "verified",
+  "reviewed_by": "JihongPark-dev (provisional: owner sign-off, not checked line by line)",
+  "reviewed_on": "2026-12-20",
+  "sources": {
+    "fci": {
+      "title": "FCI breed standard No. 286: American Staffordshire Terrier",
+      "url": "https://www.fci.be/Nomenclature/Standards/286g03-en.pdf"
+    },
+    "ckc": {
+      "title": "Canadian Kennel Club: American Staffordshire Terrier breed information",
+      "url": "https://www.ckc.ca/en/breed/american-staffordshire-terrier/"
+    },
+    "akc": {
+      "title": "American Kennel Club: American Staffordshire Terrier breed information",
+      "url": "https://www.akc.org/dog-breeds/american-staffordshire-terrier/"
+    }
+  },
+  "facts": {
+    "height_cm": {
+      "value": [43.0, 48.0],
+      "src": [
+        "fci"
+      ],
+      "auto": true
+    },
+    "origin": {
+      "value": "United States",
+      "src": [
+        "fci"
+      ]
+    },
+    "temperament": {
+      "value": "Courageous, agile and keenly alert",
+      "src": [
+        "fci"
+      ]
+    },
+    "coat": {
+      "value": "Short, close, stiff and glossy coat; solid, parti-colour or patched colours allowed",
+      "src": [
+        "fci"
+      ]
+    },
+    "lifespan_years": {
+      "value": [12, 16],
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "barking": {
+      "value": "moderate",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "grooming": {
+      "value": "low",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "energy": {
+      "value": "moderate",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "shedding": {
+      "value": "low",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "trainability": {
+      "value": "moderate",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    }
+  },
+  "health": [],
+  "fun_facts": [
+    {
+      "text": "The AmStaff descends from the bull-and-terrier fighting crosses of the 1800s, which breeders refined into a more peaceable dog.",
+      "src": [
+        "ckc"
+      ]
+    },
+    {
+      "text": "In its early years it went by names such as Yankee Terrier, Half-and-Half and American Bull Terrier.",
+      "src": [
+        "ckc"
+      ]
+    },
+    {
+      "text": "The American Kennel Club recognised it in 1936 as the Staffordshire Terrier; 'American' was added in 1972 to avoid mix-ups with the smaller Staffordshire Bull Terrier.",
+      "src": [
+        "ckc"
+      ]
+    },
+    {
+      "text": "Bright and curious, it is happiest when it has a job to do.",
+      "src": [
+        "ckc"
+      ]
+    },
+    {
+      "text": "Its working-terrier grit means early socialisation matters, as some can be scrappy with other dogs.",
+      "src": [
+        "ckc"
+      ]
+    },
+    {
+      "text": "Expect heavier shedding in spring and autumn; a quick daily once-over with a brush helps.",
+      "src": [
+        "ckc"
+      ]
+    },
+    {
+      "text": "Some places have laws that restrict owning the breed.",
+      "src": [
+        "ckc"
+      ]
+    }
+  ],
+  "_review_links": [
+    "https://en.wikipedia.org/wiki/American_Staffordshire_Terrier"
+  ],
+  "_review_notes": "FCI standard only (no RKC page; breed not recognised by the RKC). FCI has no history or temperament section, so temperament is from 'general appearance' and no fun facts were added: needs a manual source. Weight omitted: FCI says only 'in proportion to height'. Lifespan and bred_for need a source. 2026-12-21 CKC: Fun facts added from the CKC page.",
+  "_extracted": {
+    "fci": {
+      "general appearance": "The Staffordshire Terrier should give the impression of great strength for his size; a well put together dog, muscular, but agile and graceful, keenly alive to his surroundings. He should be stocky, not long-legged or racy in outline. His courage is proverbial.",
+      "size and weight": "Height and weight should be in proportion. A height of about eighteen to nineteen inches (46 - 48 cm) at the shoulder for the male and seventeen to eighteen inches (43 - 46 cm) for the female to be considered preferable."
+    },
+    "ckc_text": {
+      "Summary": "The American Staffordshire Terrier's roots date back to the 1800s, when dog fighting was a popular spectator sport in the United States It was from the fighting Bulldog-and-terrier crosses that dedicated breeders produced a more peaceable animal.",
+      "Origin": "The fighting bull-and-terrier breeds of the 1800s spawned the more peaceable AmStaff. In its formative years, the breed was known as the Yankee Terrier, the Half-and-Half or the American Bull Terrier. It was recognized by the American Kennel Club in 1936 as the Staffordshire Terrier but the name was changed to American Staffordshire Terrier in 1972 to avoid confusing it with the smaller Staffordshire Bull Terrier.",
+      "Temperament": "Bright, alert and courageous, the AmStaff is a great family pet, but, because of his terrier nature, early socialization and obedience training is recommended.",
+      "Activity Level": "No couch potato, the AmStaff needs regular outdoor exercise to maintain its solid, athletic condition.",
+      "Coat": "The coat is short, stiff and glossy in appearance.",
+      "Colour": "Black, Black & white, Black brindle, Black brindle & white, Black tan & white, Blue, Blue & white, Blue fawn, Blue fawn & white, Blue fawn brindle, Blue fawn brindle & white, Blue tan & white, Brindle, Brindle & white, Bronze, Bronze & white, Bronze brindle, Bronze brindle & white, Brown brindle, Buckskin, Buckskin & white, Fawn, Fawn & white, Fawn brindle, Fawn brindle & white, Fawn sable, Fawn sable & white, Liver, Liver & white, Liver brindle, Liver brindle & white, Mahogany brindle, Mahogany brindle & white, Red, Red & white, Red brindle, Red brindle & white, Sable, Sable & white, Seal, Seal & white, Smut and sable, White",
+      "Grooming": "The short, stiff coat of the Am Staff is easy to maintain. Use a soft-bristle brush weekly to remove any loose fur and debris and to distribute oils. You can expect heavier shedding in the spring and fall as the weather changes; this can be mitigated by a quick daily ‘go-over’ which will help remove dead hair and stimulate the skin.",
+      "Training, Socialization & Breed Specific Traits": "An intelligent, curious, breed that enjoys being given any job to do. Can be a friend to all, but his background as a working terrier has bestowed him with tenacity & grit. Early socialization & consistent training a must. They can be pugnacious with other dogs & leery of those they deem a possible threat. Ownership is restricted in some areas.",
+      "Health": "This breed is generally healthy throughout its life. But some hereditary health problems can occur in the American Staffordshire terrier. Responsible breeders should perform the appropriate health testing for, and consider, the following in breeding decisions: – Hip dysplasia, an abnormal formation of the hip socket – Skin problems ** – Cardiac disease – Hypothyroidism – Cerebellar ataxia"
+    },
+    "akc_text": {
+      "Summary": "The American Staffordshire Terrier, known to their fans as AmStaffs, are smart, confident, good-natured companions. Their courage is proverbial. A responsibly bred, well-socialized AmStaff is a loyal, trustworthy friend to the end.",
+      "Coat": "Short, close, stiff to the touch, and glossy."
+    }
+  },
+  "_provisional": true
+}

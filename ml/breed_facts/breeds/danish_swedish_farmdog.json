@@ -1,0 +1,133 @@
+{
+  "id": "danish_swedish_farmdog",
+  "status": "verified",
+  "reviewed_by": "JihongPark-dev (provisional: owner sign-off, not checked line by line)",
+  "reviewed_on": "2026-12-21",
+  "sources": {
+    "fci": {
+      "title": "FCI breed standard No. 356: Dansk-Svensk Gårdshund",
+      "url": "https://www.fci.be/Nomenclature/Standards/356g02-en.pdf"
+    },
+    "akc": {
+      "title": "American Kennel Club: Danish-Swedish Farmdog breed information",
+      "url": "https://www.akc.org/dog-breeds/danish-swedish-farmdog/"
+    }
+  },
+  "facts": {
+    "origin": {
+      "value": "Denmark and Sweden",
+      "src": [
+        "fci"
+      ],
+      "auto": true
+    },
+    "bred_for": {
+      "value": "Farm dog: watchdog, ratter and companion",
+      "src": [
+        "fci"
+      ]
+    },
+    "height_cm": {
+      "value": [32.0, 37.0],
+      "src": [
+        "fci"
+      ],
+      "auto": true
+    },
+    "temperament": {
+      "value": "Alert, attentive and lively",
+      "src": [
+        "fci"
+      ]
+    },
+    "coat": {
+      "value": "Short, smooth coat, harsh on the body; mostly white with coloured patches",
+      "src": [
+        "fci"
+      ]
+    },
+    "lifespan_years": {
+      "value": [11, 13],
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "barking": {
+      "value": "moderate",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "grooming": {
+      "value": "low",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "energy": {
+      "value": "high",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "shedding": {
+      "value": "low",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "trainability": {
+      "value": "high",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    }
+  },
+  "health": [],
+  "fun_facts": [
+    {
+      "text": "The breed was officially recognised in Denmark and Sweden in 1987, though it had lived on farms there for a long time.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "On the farm it traditionally earned its keep as a watchdog and ratter.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "It is known to be a late developer that takes time to mature.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "The FCI classifies it with the pinscher-type breeds.",
+      "src": [
+        "fci"
+      ]
+    }
+  ],
+  "_extracted": {
+    "fci": {
+      "brief historical summary": "Recognized in Denmark and Sweden in 1987 under the breed name Danish-Swedish farmdog. The breed has been known for a long time on farms in Denmark and Sweden. The farmdog is used as a watchdog, ratter and companion.",
+      "temperament": "Alert, attentive and lively.",
+      "general appearance": "A small, compact and slightly rectangular dog. Known to mature late.",
+      "coat": "Hair: Short and smooth. Harsh on body. Colour: White dominating. Patches of different colours, sizes and combinations permissible, (black, tan, yellow, brown, badger and all shades of fawn). Patches also on head, with or without tan markings. Flecking permissible.",
+      "size and weight": "Height at the withers: Males: 34–37 cm. Females: 32–35 cm. Tolerance +/- 2 cm."
+    },
+    "akc_text": {
+      "Summary": "Known as the Little Big Dog, the Danish-Swedish Farmdog is a companion dog that loves to work and enjoys a challenge. They are a small, compact and slightly rectangular dog, known to mature late."
+    }
+  },
+  "_review_notes": "Drafted from the FCI standard. No RKC source; FCI gives no weight; no lifespan source.",
+  "_provisional": true
+}

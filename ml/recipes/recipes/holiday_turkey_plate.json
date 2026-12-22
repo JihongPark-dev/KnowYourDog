@@ -1,0 +1,81 @@
+{
+  "id": "holiday_turkey_plate",
+  "status": "draft",
+  "title": "Holiday turkey plate",
+  "summary": "A small festive plate of plain turkey, mashed sweet potato and green beans, for sharing the occasion safely.",
+  "kind": "special_meal",
+  "ingredients": [
+    {
+      "ingredient": "turkey_breast",
+      "grams": 150,
+      "note": "cooked plain, skinless, boneless"
+    },
+    {
+      "ingredient": "sweet_potato",
+      "grams": 120,
+      "note": "peeled, cooked"
+    },
+    {
+      "ingredient": "green_beans",
+      "grams": 80,
+      "note": "plain, cooked"
+    }
+  ],
+  "steps": [
+    "Set aside plain turkey breast before any seasoning, gravy or stuffing touches it; remove skin, fat and bones.",
+    "Boil the peeled sweet potato until soft and mash it with no butter or salt.",
+    "Boil the green beans until tender and cut into short pieces.",
+    "Dice the turkey small, arrange with the mash and beans, and cool before serving."
+  ],
+  "active_minutes": 20,
+  "passive_minutes": 15,
+  "yield": {
+    "count": 4,
+    "unit": "portion"
+  },
+  "life_stages": [
+    "adult",
+    "senior"
+  ],
+  "tags": [
+    "stovetop",
+    "high_protein",
+    "winter"
+  ],
+  "storage": "Refrigerate in a sealed container and use within 3 days.",
+  "sources": {
+    "akc_turkey": {
+      "title": "AKC: Can Dogs Eat Turkey? Benefits, Risks, and Safety Tips",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-turkey/"
+    },
+    "akc_green_beans": {
+      "title": "AKC: Can Dogs Eat Green Beans?",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-have-green-beans/"
+    },
+    "akc_sweet_potato": {
+      "title": "AKC: Can Dogs Eat Sweet Potatoes?",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-sweet-potatoes/"
+    }
+  },
+  "safety_notes": [
+    {
+      "text": "Take off the turkey skin and fat and check there are no bones.",
+      "src": [
+        "akc_turkey"
+      ]
+    },
+    {
+      "text": "Serve green beans plain and unsalted.",
+      "src": [
+        "akc_green_beans"
+      ]
+    },
+    {
+      "text": "Sweet potato must be cooked, peeled and plain, never raw.",
+      "src": [
+        "akc_sweet_potato"
+      ]
+    }
+  ],
+  "image_prompt": "A small plate with diced white turkey, a scoop of orange mashed sweet potato and short green beans, festive table setting, warm light."
+}

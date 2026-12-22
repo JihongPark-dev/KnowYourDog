@@ -1,0 +1,70 @@
+{
+  "id": "nori_chicken_jerky_rolls",
+  "status": "draft",
+  "title": "Nori-wrapped chicken jerky rolls",
+  "summary": "Thin strips of cooked chicken wrapped in a sliver of plain nori and dried until chewy.",
+  "kind": "treat",
+  "ingredients": [
+    {
+      "ingredient": "chicken_breast",
+      "grams": 250,
+      "note": "cooked, boneless, skinless"
+    },
+    {
+      "ingredient": "nori",
+      "grams": 3,
+      "note": "1 plain unseasoned sheet"
+    },
+    {
+      "ingredient": "water",
+      "grams": 1000
+    }
+  ],
+  "steps": [
+    "Simmer the chicken in the water until cooked through with no pink inside; cool it.",
+    "Slice the chicken along the grain into thin strips; cut the nori into thin ribbons.",
+    "Wrap a nori ribbon around the middle of each strip, dampening the nori so it sticks.",
+    "Dry on a lined tray at 110 °C (230 °F) for about 2 hours, turning once, until chewy; cool completely."
+  ],
+  "active_minutes": 20,
+  "passive_minutes": 140,
+  "yield": {
+    "count": 25,
+    "unit": "chew"
+  },
+  "life_stages": [
+    "adult"
+  ],
+  "tags": [
+    "baked",
+    "chewy",
+    "high_protein",
+    "make_ahead"
+  ],
+  "storage": "Store in an airtight container in the fridge and use within a week.",
+  "sources": {
+    "akc_chicken": {
+      "title": "AKC: Can Dogs Eat Chicken?",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-chicken/"
+    },
+    "akc_seaweed": {
+      "title": "AKC: Can Dogs Eat Seaweed?",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-seaweed/"
+    }
+  },
+  "safety_notes": [
+    {
+      "text": "Use boneless, skinless chicken with no seasoning, cooked all the way through.",
+      "src": [
+        "akc_chicken"
+      ]
+    },
+    {
+      "text": "Use a small amount of plain, unseasoned nori, never seasoned snack sheets.",
+      "src": [
+        "akc_seaweed"
+      ]
+    }
+  ],
+  "image_prompt": "Golden chicken jerky strips each banded with a thin dark green seaweed ribbon, arranged on a slate board."
+}

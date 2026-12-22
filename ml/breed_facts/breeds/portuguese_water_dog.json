@@ -1,0 +1,231 @@
+{
+  "id": "portuguese_water_dog",
+  "status": "verified",
+  "reviewed_by": "JihongPark-dev (provisional: owner sign-off, not checked line by line)",
+  "reviewed_on": "2026-12-21",
+  "sources": {
+    "fci": {
+      "title": "FCI breed standard No. 37: Cão De Água Português",
+      "url": "https://www.fci.be/Nomenclature/Standards/037g08-en.pdf"
+    },
+    "rkc": {
+      "title": "The Royal Kennel Club: Portuguese Water Dog breed information",
+      "url": "https://www.royalkennelclub.com/search/breeds-a-to-z/breeds/working/portuguese-water-dog/"
+    },
+    "ckc": {
+      "title": "Canadian Kennel Club: Portuguese Water Dog breed information",
+      "url": "https://www.ckc.ca/en/breed/portuguese-water-dog/"
+    },
+    "akc": {
+      "title": "American Kennel Club: Portuguese Water Dog breed information",
+      "url": "https://www.akc.org/dog-breeds/portuguese-water-dog/"
+    }
+  },
+  "facts": {
+    "origin": {
+      "value": "Portugal",
+      "src": [
+        "fci"
+      ],
+      "auto": true
+    },
+    "bred_for": {
+      "value": "Fisherman's helper: retrieving, carrying messages and guarding the boat; also a companion",
+      "src": [
+        "fci",
+        "rkc"
+      ]
+    },
+    "energy": {
+      "value": "moderate",
+      "src": [
+        "rkc"
+      ],
+      "auto": true
+    },
+    "grooming": {
+      "value": "high",
+      "src": [
+        "rkc"
+      ],
+      "auto": true
+    },
+    "shedding": {
+      "value": "low",
+      "src": [
+        "rkc"
+      ],
+      "auto": true
+    },
+    "temperament": {
+      "value": "Highly intelligent, willing, spirited and tireless",
+      "src": [
+        "fci"
+      ]
+    },
+    "coat": {
+      "value": "Single coat with no undercoat, either long and wavy or short and curly; black, brown or white",
+      "src": [
+        "fci"
+      ]
+    },
+    "height_cm": {
+      "value": [43.0, 57.0],
+      "src": [
+        "fci"
+      ]
+    },
+    "weight_kg": {
+      "value": [16.0, 25.0],
+      "src": [
+        "fci"
+      ]
+    },
+    "lifespan_years": {
+      "value": [11, 13],
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "barking": {
+      "value": "moderate",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "trainability": {
+      "value": "high",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    }
+  },
+  "health": [
+    {
+      "condition": "Recommended health screening",
+      "note": "Breeding dogs of this breed are recommended to have: DNA test for Gangliosidosis (GM1); DNA test for Progressive -  retinal atrophy (EOPRA); DNA test for progressive retinal atrophy (prcd-PRA); Elbow testing (for elbow dysplasia) using the BVA/KC Elbow Dysplasia Scheme; Hip testing (for hip dysplasia) using the BVA/KC Hip Dysplasia Scheme. Ask the breeder for results.",
+      "src": [
+        "rkc"
+      ],
+      "auto": true
+    }
+  ],
+  "fun_facts": [
+    {
+      "text": "It may be the only dog ever described as a herder of fish: it drove shoals into the fishermen's nets.",
+      "src": [
+        "rkc"
+      ]
+    },
+    {
+      "text": "In thick fog its loud bark reportedly worked like a foghorn, letting other boats know where its boat was.",
+      "src": [
+        "rkc"
+      ]
+    },
+    {
+      "text": "It would leap into the sea to catch escaped fish or recover a broken net, diving if needed.",
+      "src": [
+        "fci",
+        "rkc"
+      ]
+    },
+    {
+      "text": "It carried messages between boats, and between boat and shore, sometimes over long distances.",
+      "src": [
+        "fci",
+        "rkc",
+        "ckc"
+      ]
+    },
+    {
+      "text": "The traditional lion trim, with a mane in front and clipped hindquarters, is said to help it swim.",
+      "src": [
+        "rkc"
+      ]
+    },
+    {
+      "text": "Its toes are webbed along their whole length, and the webbing is covered in long hair.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "When fishing boats modernised, numbers fell sharply in the 1950s and 1960s; the breed was revived as a family dog.",
+      "src": [
+        "rkc"
+      ]
+    },
+    {
+      "text": "In Portugal it is known as the Cão de Água, meaning 'dog of water'.",
+      "src": [
+        "ckc"
+      ]
+    },
+    {
+      "text": "A rich Portuguese shipping magnate took on the job of saving the breed in the 1930s, and a standard was written.",
+      "src": [
+        "ckc"
+      ]
+    },
+    {
+      "text": "Its coat doesn't shed, and many dog-allergy sufferers find they can tolerate it.",
+      "src": [
+        "ckc"
+      ]
+    }
+  ],
+  "_extracted": {
+    "fci": {
+      "brief historical summary": "In ancient times, the Portuguese Water Dog could be found throughout the entire Portuguese coast. Thereafter, due to continuous changes in fishing methods, the breed was located mainly in the Algarve region which is now considered as its original birthplace. Its presence on the Portuguese coast is probably very remote and thus the Portuguese Water Dog should be considered as an autochthonous Portuguese breed.",
+      "temperament": "Exceptionally intelligent, it understands and obeys easily and happily any order given by its owner. An animal with impetuous disposition, wilful, courageous, sober and resistant to fatigue. It has a severe, penetrating and attentive expression, as well as remarkable visual and scent faculties. An excellent and resistant swimmer and diver, it is the inseparable companion of the fisherman for whom it performs a multitude of tasks, both in fishing and in guarding and protecting its boat and property. While fishing, it will willingly jump to sea to retrieve escaped fish, diving if necessary and likewise if a net breaks or a cable becomes loose. It is also used as a liaison between boats and shore or vice-versa, even at great distances.",
+      "general appearance": "A dog of medium proportions, bracoïd tending to rectilinear to slight convex. Harmonious in shape, balanced, strong and well muscled. Considerable development of the muscles due to constant swimming."
+    },
+    "rkc": {
+      "Size": "Medium",
+      "Exercise": "Up to 1 hour per day",
+      "Grooming": "Every day",
+      "Coat length": "Medium",
+      "Sheds": "No",
+      "Lifespan": "Over 10 years",
+      "Town or country": "Either"
+    },
+    "rkc_text": [
+      "The water dogs of the Mediterranean countries probably provided the foundation of the breed as the Moors of North Africa, trading with Portugal, may well have brought dogs of this type to the Algarve region. Here is another versatile dog, perhaps the only one to be described as a herder of fish! Amongst his roles he was used for driving shoals of fish into the nets. He was also used as a messenger dog between boats at sea, as a retriever of lost nets. He is said to have acted also as a foghorn when his resonant bark would alert other boats to the whereabouts of his boat in thick fog and thus help avoid collisions.",
+      "Modern technology in fishing vessels threatened the breed's existence and in the 1950s and 1960s the population fell drastically. However, as one of the national breeds of Portugal, the PWD was regenerated as a family companion, a role that he fulfils happily.",
+      "The traditional clip of the Portuguese Water Dog, the lion trim, with a mane of hair over the forequarters and clipped hindquarters, is said to aid his propulsion through water.",
+      "Over the centuries these dogs were selectively bred to become guards and search and rescue dogs. Arguably, the working group consists of some of the most heroic canines in the world, aiding humans in many walks of life, including the Boxer, Great Dane and St. Bernard. This group consists of the real specialists in their field who excel in their line of work.",
+      "Category 0: Breeds with no NBS colour registration options. Read more about Colour Watch.",
+      "Colour is only one consideration when picking a breed or individual dog, health and temperament should always be a priority over colour.",
+      "You can also view the inbreeding coefficient calculation for a puppy's parents, or for a dog you're thinking of breeding from.",
+      "You can read more about the breeding for health framework here, and watch this space as we update and progress this framework to apply to your breed",
+      "There are not currently any additional breed specific restrictions in place for this breed.",
+      "Currently no points of concern specific to this breed have been identified for special attention by judges, other than those covered routinely by The Kennel Club breed standard.",
+      "Looking for a Portuguese Water Dog? Explore our list of puppies and rescue dogs for sale near you.",
+      "Use our Find a Club service to locate a breed club who can offer support and advice for the breed you're interested in.",
+      "The Royal Kennel Club's Find a Puppy service connects you with breeders who have puppies available. Search our register, and let's help you find your new best friend.",
+      "At Royal Kennel Club Pet Insurance, we want you to focus on getting the best possible treatment for your dog without worrying about the cost."
+    ],
+    "ckc_text": {
+      "Summary": "The Portuguese water dog is a working dog bred for strength, stamina, spirit & intelligence. They are an active, sturdy & athletic breed excelling in all disciplines. They are of medium size, with a muscular body, impressive head, powerful tail &",
+      "Origin": "A strong swimmer and diver, the Portuguese Water Dog once was numerous all along Portugal’s coast where it worked with fishermen to get the fish into the nets, retrieve gear from the water and carry messages from boat to boat or boat to shore. It is known in Portugal as the Cao de Agua or “dog of water.” The breed was utilized in Portugal for several centuries but in the early 1900s when fishermen vanished from the coastline, the breed quickly declined in numbers. In the 1930s, a wealthy Portuguese shipping magnate and dog fancier took it upon himself to save the breed. The breed club was reorganized, a standard was written and the breed was classified by the kennel club of that country. In time, the breed was exported to other countries and first made its appearance in rare breed shows in the U.S. in the early 1970s.",
+      "Temperament": "Exceptionally intelligent and a loyal companion, the PWD possesses a spirited disposition and is both brave and self-willed. It has considerable stamina. They are companion dogs that enjoy a close relationship with their people. They can be aloof with strangers.",
+      "Activity Level": "Robust and tireless, the PWD is ready to do a full day’s work in or out of the water. Always alert, this ruggedly built dog is an ideal choice for the water-sports enthusiast but they have excelled in every discipline. They require structure, training and exercise and mental stimulation",
+      "Coat": "The non-shedding coat may be either wavy or curly. The thick and profuse coat covers the whole body evenly. Many people who are allergic to dogs can tolerate the Portuguese Water Dog .",
+      "Colour": "Black, Black & brown, white markings, Black & white, Black, white markings, Brown, Brown & white, Brown, white markings, White",
+      "Grooming": "Most companion dogs are kept in the ‘retriever’ or ‘working’ clip with a short blanket of hair covering the whole dog. The traditional Lion Trim features a clipped face and hind quarters with the characteristic flowing flag tail. The forequarters are left longer.",
+      "Training, Socialization & Breed Specific Traits": "A good foundation of training is required, particularly in the first 6 months of their lives.",
+      "Health": "While they are subject to the usual canine diseases, such as cancer, owners are advised to look for signs of Addison’s disease. They can live a normal life with medication if caught early."
+    },
+    "akc_text": {
+      "Summary": "The bright and biddable Portuguese Water Dog was bred to be an all-around fisherman’s helper. The robust, medium-sized body is covered by a coat of tight, low-shedding curls. They are eager and athletic companions built for water work.",
+      "General Appearance": "This highly intelligent utilitarian breed is distinguished by two coat types, either curly or wavy; an impressive head of considerable breadth and well proportioned mass; a ruggedly built, well-knit body; and a powerful, thickly based tail, carried gallantly or used purposefully as a rudder. The Portuguese Water Dog provides an indelible impression of strength, spirit, and soundness.",
+      "Coat": "A profuse, thickly planted coat of strong, healthy hair, covering the whole body evenly, except where the forearm meets the brisket and in the groin area, where it is thinner. No undercoat, mane or ruff. There are two varieties of coat: Curly - Compact, cylindrical curls, somewhat lusterless. The hair on the ears is sometimes wavy. Wavy - Falling gently in waves, not curls, and with a slight sheen."
+    }
+  },
+  "_review_notes": "RKC lifespan 'Over 10 years' is not a range. 2026-12-21 CKC: CKC dates the breed's decline to the early 1900s (saved in the 1930s), whereas RKC says numbers fell sharply in the 1950s-60s; both kept, reviewer to check.",
+  "_provisional": true
+}

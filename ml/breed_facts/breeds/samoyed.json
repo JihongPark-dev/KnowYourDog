@@ -1,0 +1,220 @@
+{
+  "id": "samoyed",
+  "status": "verified",
+  "reviewed_by": "JihongPark-dev (provisional: owner sign-off, not checked line by line)",
+  "reviewed_on": "2026-12-20",
+  "sources": {
+    "fci": {
+      "title": "FCI breed standard No. 212: Samoiedskaïa Sabaka",
+      "url": "https://www.fci.be/Nomenclature/Standards/212g05-en.pdf"
+    },
+    "rkc": {
+      "title": "The Royal Kennel Club: Samoyed breed information",
+      "url": "https://www.royalkennelclub.com/search/breeds-a-to-z/breeds/pastoral/samoyed/"
+    },
+    "ckc": {
+      "title": "Canadian Kennel Club: Samoyed breed information",
+      "url": "https://www.ckc.ca/en/breed/samoyed/"
+    },
+    "akc": {
+      "title": "American Kennel Club: Samoyed breed information",
+      "url": "https://www.akc.org/dog-breeds/samoyed/"
+    }
+  },
+  "facts": {
+    "height_cm": {
+      "value": [53, 57],
+      "src": [
+        "fci"
+      ]
+    },
+    "origin": {
+      "value": "Northern Russia and Siberia",
+      "src": [
+        "fci"
+      ]
+    },
+    "bred_for": {
+      "value": "Herding reindeer, hunting and pulling sledges; now a companion",
+      "src": [
+        "fci",
+        "rkc"
+      ]
+    },
+    "energy": {
+      "value": "high",
+      "src": [
+        "rkc"
+      ],
+      "auto": true
+    },
+    "grooming": {
+      "value": "high",
+      "src": [
+        "rkc"
+      ],
+      "auto": true
+    },
+    "temperament": {
+      "value": "Friendly, open, alert, lively and very social",
+      "src": [
+        "fci"
+      ]
+    },
+    "coat": {
+      "value": "Thick white double coat: soft dense undercoat, harsher straight outer coat and a ruff around the neck",
+      "src": [
+        "fci"
+      ]
+    },
+    "lifespan_years": {
+      "value": [12, 14],
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "barking": {
+      "value": "high",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "shedding": {
+      "value": "moderate",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "trainability": {
+      "value": "high",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    }
+  },
+  "health": [
+    {
+      "condition": "Recommended health screening",
+      "note": "Breeding dogs of this breed are recommended to have: DNA test for X-linked hereditary nephritis (XLHN); DNA test for X-linked progressive retinal atrophy (XL-PRA); Elbow testing (for elbow dysplasia) using the BVA/KC Elbow Dysplasia Scheme; Eye testing using the BVA/KC/ISDS Eye Scheme; Hip testing (for hip dysplasia) using the BVA/KC Hip Dysplasia Scheme. Ask the breeder for results.",
+      "src": [
+        "rkc"
+      ],
+      "auto": true
+    }
+  ],
+  "fun_facts": [
+    {
+      "text": "Samoyeds slept inside their owners' shelters and were used to keep people warm.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "The breed's famous 'Samoyed smile' comes from its eye shape and the slightly upturned corners of its mouth.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "Their flat, snowshoe-like feet have thick hair between the pads, which stops snowballs building up.",
+      "src": [
+        "rkc"
+      ]
+    },
+    {
+      "text": "It was developed by the nomadic Samoyede peoples of north-east Siberia, above the Arctic Circle.",
+      "src": [
+        "ckc"
+      ]
+    },
+    {
+      "text": "Because the Samoyede peoples depended on their dogs to survive, the dogs were treated as family members.",
+      "src": [
+        "ckc"
+      ]
+    },
+    {
+      "text": "Unknown outside its homeland until the late 1800s, the Samoyed arrived in Britain in 1889.",
+      "src": [
+        "ckc"
+      ]
+    },
+    {
+      "text": "A Samoyed was the first dog ever to stand at the South Pole, leading Roald Amundsen's sled team in 1911.",
+      "src": [
+        "ckc"
+      ]
+    },
+    {
+      "text": "Samoyeds get bored with repetitive training drills.",
+      "src": [
+        "ckc"
+      ]
+    },
+    {
+      "text": "They need to be part of family life and shouldn't be left alone outside for long stretches.",
+      "src": [
+        "ckc"
+      ]
+    }
+  ],
+  "_review_links": [
+    "https://en.wikipedia.org/wiki/Samoyed_dog"
+  ],
+  "_review_notes": "Drafted from the FCI standard and/or Royal Kennel Club page. Height = FCI ideal heights (females 53, males 57; tolerance ignored). FCI gives no weight. Lifespan: RKC says 'over 10 years'.",
+  "_extracted": {
+    "fci": {
+      "brief historical summary": "The name Samoyed derives from the Samoyed Tribes in Northern Russia and Siberia. In Southern parts of the area they used white, black and brown parti- coloured dogs as reindeer herders; in the northern parts the dogs were pure white, had a mild temperament and were used as hunting- and sledge dogs. The Samoyed dogs lived close to their owners, they even slept within the shelters and were used as heaters. The British zoologist Ernest Kilburn Scott spent three months among Samoyed Tribes in 1889. Returning to England he brought with him a brown male puppy called « Sabarka ». Later he imported a cream coloured bitch called « Whitey Petchora » from the western side of the Urals and a snow white male called « Musti » from Siberia. These few dogs and those brought by the explorers are the base for the western Samoyed. The first standard was written in England in 1909.",
+      "temperament": "Friendly, open, alert and lively. The hunting instinct is very slight. Never shy nor aggressive. Very social and cannot be used as guard dog.",
+      "general appearance": "Medium in size, elegant, a white Arctic Spitz. In appearance gives the impression of power, endurance, charm, suppleness, dignity and self-confidence. The expression, the so called « Samoyed Smile », is made up of a combination of eye shape and position, and the slightly curved up corners of the mouth. The sex should be clearly stamped.",
+      "size and weight": "Height at withers: Ideal height: male 57 cm with a tolerance of  3 cm and females 53 cm with a tolerance of  3 cm."
+    },
+    "rkc": {
+      "Size": "Medium",
+      "Exercise": "More than 2 hours per day",
+      "Grooming": "Every day",
+      "Coat length": "Medium",
+      "Sheds": "Yes",
+      "Lifespan": "Over 10 years",
+      "Town or country": "Country"
+    },
+    "rkc_text": [
+      "Originating from the Arctic regions of North Eastern Siberia, the Samoyed was a breed developed to help his owners – nomadic tribes of the Samoyede and the Nentsy. They had to be versatile, herding and guarding reindeer, pulling loads and even hunting. Sometimes the dogs were slaughtered and their pelts used for clothing. The early dogs were sometimes parti-coloured, black and white or brown and white. Parti-coloured dogs were used on the first Polar Expedition but now the white, sometimes with cream or biscuit shadings, is the recognised colour of the breed. His double coat provided insulation against the climate and his flat feet, sometimes likened to snow shoes, with thick hair between the pads, prevented the build-up of snowballs on the feet.",
+      "One of the dogs used to establish the breed in the UK, Antarctic Buck, was a survivor of Carsten Borchgrevink's expedition and had been discovered in Sydney Zoo and brought to the UK by Mr Kilburn-Scott.",
+      "The Pastoral Group consists of herding dogs that are associated with working cattle, sheep, reindeer and other cloven footed animals.",
+      "Usually this type of dog has a weatherproof double coat to protect it from the elements when working in severe conditions. Breeds such as the Collie family, Old English Sheepdogs and Samoyeds who have been herding reindeer for centuries are but a few included in this group.",
+      "Category 0: Breeds with no NBS colour registration options. Read more about Colour Watch.",
+      "Non-breed-standard colour means that the colour is not accepted within the breed standard and whilst some dogs within the breed may be this colour it is advised to only select a dog that fits within the breed standards for all points.",
+      "Colour is only one consideration when picking a breed or individual dog, health and temperament should always be a priority over colour.",
+      "You can also view the inbreeding coefficient calculation for a puppy's parents, or for a dog you're thinking of breeding from.",
+      "You can read more about the breeding for health framework here, and watch this space as we update and progress this framework to apply to your breed",
+      "Currently no points of concern specific to this breed have been identified for special attention by judges, other than those covered routinely by The Kennel Club breed standard.",
+      "There are not currently any additional breed specific restrictions in place for this breed.",
+      "Looking for a Samoyed? Explore our list of puppies and rescue dogs for sale near you.",
+      "Use our Find a Club service to locate a breed club who can offer support and advice for the breed you're interested in.",
+      "The Royal Kennel Club's Find a Puppy service connects you with breeders who have puppies available. Search our register, and let's help you find your new best friend.",
+      "At Royal Kennel Club Pet Insurance, we want you to focus on getting the best possible treatment for your dog without worrying about the cost."
+    ],
+    "ckc_text": {
+      "Summary": "The Samoyed is a medium-sized Spitz breed with a joyful smile.",
+      "Origin": "The Samoyed was bred and developed by the nomadic Samoyede peoples in northeast Siberia, north of the Arctic Circle. Samoyeds were valued for their versatility as sled, herding, guard, and companion dogs. Their importance to the Samoyede peoples, who depended largely upon their dogs for survival, meant they were regarded as members of the family, which contributed to the unique Samoyed disposition today. Unknown outside its homeland until the latter part of the 19th century, the breed was first introduced to Britain in 1889. Samoyeds have a place in history as the sled dogs often used by polar explorers. The first dog to set paw on the South Pole was a Samoyed, the lead dog of Roald Amundsen’s team, in 1911.",
+      "Temperament": "Intelligent, gentle, loyal, adaptable, alert, full of action, eager to serve, friendly but conservative, not distrustful, or shy.",
+      "Activity Level": "The strong and upstanding Samoyed is a sturdy, muscular dog who appreciates lots of supervised outdoor exercise.",
+      "Coat": "The glistening, stand-off coat has a harsh, straight outer coat growing through a thick, close, soft, short undercoat.",
+      "Colour": "Biscuit, Cream, White, White & biscuit, White & cream",
+      "Grooming": "The coat quality should make for easy maintenance and the Samoyed requires regular brushing, nail trimming and teeth brushing.",
+      "Training, Socialization & Breed Specific Traits": "Samoyeds need companionship and to be part of the family and not left alone outside for long periods. Samoyeds do not respond well to repetition when training.",
+      "Health": "Samoyeds are a generally healthy breed, but some may have inherited health issues with eyes, hips, teeth, bloat, and heart."
+    },
+    "akc_text": {
+      "Summary": "The Samoyed is a substantial but graceful dog standing anywhere from 19 to a bit over 23 inches at the shoulder. Powerful, tireless, with a thick all-white coat impervious to cold—Sammies are perfectly beautiful but highly functional. Even their most delightful feature, a perpetual smile, has a practical function: The upturned corners of the mouth […]",
+      "General Appearance": "The Samoyed, being essentially a working dog, should present a picture of beauty, alertness and strength, with agility, dignity and grace. As his work lies in cold climates, his coat should be heavy and weather-resistant, well groomed, and of good quality rather than quantity. Males should be masculine in appearance and deportment without unwarranted aggressiveness; bitches should be feminine without weakness of structure or apparent softness of temperament. Bitches may be slightly longer in back than males. They should both give the appearance of being capable of great endurance but be free from coarseness. Because of the depth of chest required, the legs should be moderately long. General appearance should include movement and general conformation, indicating balance and good substance.",
+      "Coat": "The Samoyed is a doublecoated dog. The body should be well covered with an undercoat of soft, short, thick, close wool with longer and harsh hair growing through it to form the outer coat, which stands straight out from the body and should be free from curl. The coat should form a ruff around the neck and shoulders, framing the head (more on males than on females). Quality of coat should be weather resistant and considered more than quantity. A droopy coat is undesirable. The coat should glisten with a silver sheen. The female does not usually carry as long a coat as most males and it is softer in texture."
+    }
+  },
+  "_provisional": true
+}

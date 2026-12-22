@@ -1,0 +1,214 @@
+{
+  "id": "boxer",
+  "status": "verified",
+  "reviewed_by": "JihongPark-dev (provisional: owner sign-off, not checked line by line)",
+  "reviewed_on": "2026-12-20",
+  "sources": {
+    "fci": {
+      "title": "FCI breed standard No. 144: Deutscher Boxer",
+      "url": "https://www.fci.be/Nomenclature/Standards/144g02-en.pdf"
+    },
+    "rkc": {
+      "title": "The Royal Kennel Club: Boxer breed information",
+      "url": "https://www.royalkennelclub.com/search/breeds-a-to-z/breeds/working/boxer/"
+    },
+    "ckc": {
+      "title": "Canadian Kennel Club: Boxer breed information",
+      "url": "https://www.ckc.ca/en/breed/boxer/"
+    },
+    "akc": {
+      "title": "American Kennel Club: Boxer breed information",
+      "url": "https://www.akc.org/dog-breeds/boxer/"
+    }
+  },
+  "facts": {
+    "height_cm": {
+      "value": [53.0, 63.0],
+      "src": [
+        "fci"
+      ],
+      "auto": true
+    },
+    "origin": {
+      "value": "Germany",
+      "src": [
+        "fci"
+      ],
+      "auto": true
+    },
+    "bred_for": {
+      "value": "Companion, guard and working dog",
+      "src": [
+        "fci"
+      ]
+    },
+    "energy": {
+      "value": "high",
+      "src": [
+        "rkc"
+      ],
+      "auto": true
+    },
+    "grooming": {
+      "value": "low",
+      "src": [
+        "rkc"
+      ],
+      "auto": true
+    },
+    "temperament": {
+      "value": "Fearless, calm and loyal; playful at home, wary of strangers",
+      "src": [
+        "fci"
+      ]
+    },
+    "coat": {
+      "value": "Short, hard, glossy coat; fawn or brindle with a black mask",
+      "src": [
+        "fci"
+      ]
+    },
+    "lifespan_years": {
+      "value": [10, 12],
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "barking": {
+      "value": "moderate",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "shedding": {
+      "value": "low",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "trainability": {
+      "value": "high",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    }
+  },
+  "health": [
+    {
+      "condition": "Recommended health screening",
+      "note": "Breeding dogs of this breed are recommended to have: Elbow testing (for elbow dysplasia) using the BVA/KC Elbow Dysplasia Scheme; Eye testing using the BVA/KC/ISDS Eye Scheme; Hip testing (for hip dysplasia) using the BVA/KC Hip Dysplasia Scheme. Ask the breeder for results.",
+      "src": [
+        "rkc"
+      ],
+      "auto": true
+    }
+  ],
+  "fun_facts": [
+    {
+      "text": "Its ancestor, the Bullenbeisser ('bull biter'), helped hunters by seizing game and holding on until the huntsman arrived.",
+      "src": [
+        "fci",
+        "rkc"
+      ]
+    },
+    {
+      "text": "Boxers have served in the armed forces as messengers and pack carriers.",
+      "src": [
+        "rkc"
+      ]
+    },
+    {
+      "text": "The wide muzzle and upturned nose come from breeding for a firm, holding grip.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "Boxers were created in Munich in the late 1800s by crossing the Bulldog with the mastiff-type Bullenbeisser.",
+      "src": [
+        "ckc"
+      ]
+    },
+    {
+      "text": "Breeders were aiming for a medium-sized security dog.",
+      "src": [
+        "ckc"
+      ]
+    },
+    {
+      "text": "First registered in Germany in 1904, the breed got little attention until soldiers brought some to North America after World War I.",
+      "src": [
+        "ckc"
+      ]
+    },
+    {
+      "text": "Boxers are said to have a real sense of humour and love a good romp, yet can calm down when needed.",
+      "src": [
+        "ckc"
+      ]
+    }
+  ],
+  "_review_links": [
+    "https://en.wikipedia.org/wiki/Boxer_(dog_breed)"
+  ],
+  "_review_notes": "Drafted from the FCI standard and Royal Kennel Club page. Weight removed: FCI gives only guide figures (dogs over 30 kg at ca. 60 cm, bitches about 25 kg at ca. 56 cm), not a range; the auto [25, 30] understated males. Lifespan omitted: RKC only states 'Over 10 years' (not a range); add from a vet source (e.g. VetCompass).",
+  "_extracted": {
+    "fci": {
+      "brief historical summary": "The small, so called Brabant Bullenbeisser is regarded as the immediate ancestor of the Boxer. In the past, the breeding of these Bullenbeissers was in the hands of the huntsmen, whom they assisted during the hunt. Their task was to seize the game put up by the hounds and hold it firmly until the huntsman arrived and put an end to the prey. For this job the dog had to have jaws as wide as possible with widely spaced teeth, in order to bite firmly and hold on tightly. A Bullenbeisser which had these characteristics was best suited to this job and was used for breeding. Previously, only the ability to work and utilization were considered. Selective breeding was carried out which produced a dog with a wide muzzle and an upturned nose.",
+      "temperament": "The Boxer should be fearless self-confident, calm and equable. Temperament is of the utmost importance and requires careful attention. Devotion and loyalty towards his master and his entire household, his watchfulness and self-assured courage as a defender are famous. He is harmless with his family but distrustful of strangers. Happy and friendly in play, yet fearless in a serious situation. Easy to train on account of his willingness to obey, his pluck and courage, natural keenness, and scent capability. Undemanding and clean, he is just as agreeable and appreciated in the family circle as he is as a guard, companion and working dog. His character is trustworthy, with no guile or cunning, even in old age.",
+      "general appearance": "The Boxer is a medium sized, smooth coated, sturdy dog of compact, square build and strong bone. His muscles are taut, strongly developed and moulded in appearance. His movement is lively, powerful with noble bearing. The Boxer must be neither cumbersome nor heavy, nor light or lacking in body substance.",
+      "size and weight": "Height at the withers: Dogs: 57-63 cm. Females: 53-59 cm. Weight: Dogs: over 30 kg when height at withers is ca 60 cm. Bitches: about 25 kg when height at withers is ca 56 cm."
+    },
+    "rkc": {
+      "Size": "Large",
+      "Exercise": "More than 2 hours per day",
+      "Grooming": "Once a week",
+      "Coat length": "Short",
+      "Sheds": "Yes",
+      "Lifespan": "Over 10 years",
+      "Town or country": "Either"
+    },
+    "rkc_text": [
+      "The Boxer is a descendant of the Bullenbeisser (meaning bull biter), a German breed which was used to hunt bear, boar and deer in the 19th century. It is thought that this breed was crossed with the Bulldog and this provided the basis for the present day Boxer.",
+      "The Boxer, much loved as a family companion for his intelligence and character, is an excellent guard dog and has proved his worth as a tracking dog and worked in the armed forces as a messenger and as a pack carrier. His clean outline, glossy coat and the nobility of his beautiful head and expression have brought the breed many admirers.",
+      "Over the centuries these dogs were selectively bred to become guards and search and rescue dogs. Arguably, the working group consists of some of the most heroic canines in the world, aiding humans in many walks of life, including the Boxer, Great Dane and St. Bernard. This group consists of the real specialists in their field who excel in their line of work.",
+      "Category 0: Breeds with no NBS colour registration options. Read more about Colour Watch.",
+      "Non-breed-standard colour means that the colour is not accepted within the breed standard and whilst some dogs within the breed may be this colour it is advised to only select a dog that fits within the breed standards for all points.",
+      "Colour is only one consideration when picking a breed or individual dog, health and temperament should always be a priority over colour.",
+      "This breed can be affected by conformational concerns, more information can be found here.",
+      "This breed also has a breed club health scheme, with further information available here",
+      "You can also view the inbreeding coefficient calculation for a puppy's parents, or for a dog you're thinking of breeding from.",
+      "You can read more about the breeding for health framework here, and watch this space as we update and progress this framework to apply to your breed",
+      "Dogs with a flat, wide shaped head, are said to be brachycephalic (brachy, meaning short and cephalic, meaning head). This particular skull shape will often give these dogs a characteristic flattened face and a short muzzle. Although the shape of these dogs’ heads can make them look very cute, dogs with a very flat face and short muzzle have a higher risk of developing certain health issues associated with their features. Some of these issues are outlined below, but for more information on the health and welfare of flat-faced dogs, visit our brachycephalic hub.",
+      "The soft tissue in the nose and throat of some brachycephalic dogs may be excessive for the airways, making it difficult for them to breathe normally (causing heavy panting or noisy breathing). Some dogs may also have narrow nostrils making it even more difficult to breathe.",
+      "Some brachycephalic dogs may have an excess of skin, which creates folds, especially around the front of the face. These folds can make a warm, moist environment which is perfect for bacteria and yeast to grow, possibly leading to infection and severe itching.More information can be found in our article on skin problems in flat-faced dogs.",
+      "Dogs with a shortened skull will often have a shortened jaw, but the number and size of teeth will stay the same. This can mean that the teeth become overcrowded and can cause dental and gum problems.More information can be found on our advice page on how to take care of your dogs teeth.",
+      "Some brachycephalic dogs may have shallow eye sockets, causing their eyes to become more prominent and at a higher risk of trauma, ulcers and increasing the chance of them becoming dry and painful (due to not being able to blink properly).More information can be found in our article on eye problems in flat-faced dogs.",
+      "In October 2008, our Board agreed to record puppies that are born with naturally bobbed tails on registration certificates. The decision was made in order to help breeders identify which dogs or lines carry the tailless gene. The word bobtail is the only description of the tail which is accepted. The description of any other tail length or tails which are not naturally bobbed, such as full tail or legally docked will not be recorded. Confirmation of the tail status of puppies must be accompanied by veterinary certification (on practice headed paper) and sent with the litter registration form. As veterinary certification is required to record the status, this service is not available online.",
+      "Looking for a Boxer? Explore our list of puppies and rescue dogs for sale near you.",
+      "Use our Find a Club service to locate a breed club who can offer support and advice for the breed you're interested in.",
+      "The Royal Kennel Club's Find a Puppy service connects you with breeders who have puppies available. Search our register, and let's help you find your new best friend.",
+      "At Royal Kennel Club Pet Insurance, we want you to focus on getting the best possible treatment for your dog without worrying about the cost."
+    ],
+    "ckc_text": {
+      "Summary": "Developed in Germany as a medium-sized security dog, the Boxer combines the blood of a mastiff-type breed, which was used for hunting, herding and protection, with the British Bulldog.",
+      "Origin": "The Boxer was developed in Munich, Germany, toward the end of the 19th century. Aiming to produce a medium-sized security dog, breeders combined the Bulldog with the mastiff-type Bullenbeisser. The breed was first registered in Germany in 1904 but attracted little notice until the end of World War I when returning soldiers brought several of the handsome dogs back to this continent.",
+      "Temperament": "The character of the Boxer is of utmost importance. The dog should be alert and fearless, willing to make friends but not effusive. He is fundamentally playful with family and friends, yet patient with children. His intelligence and loyal affection make him a fine companion.",
+      "Activity Level": "A spirited pet, often with a sense of humour, the Boxer enjoys a good romp, but when necessary, he can display constrained animation. Regular outdoor exercise should be part of his daily regime.",
+      "Coat": "The typical Boxer coat is short, shiny and lies smooth and tight to the body.",
+      "Colour": "Black Brindle & White, Black Brindle & White & Black Mask, Black Brindle & White & Flashy Mask, Brindle & White, Brindle & White & Black Mask, Brindle & White & Flashy Mask, Dark Brindle & White, Dark Brindle & White & Black Mask, Dark Brindle & White & Flashy Mask, Fawn, Fawn & White, Fawn & White & Black Mask, Fawn & White & Flashy Mask, Golden Brindle & White, Golden Brindle & White & Black Mask, Golden Brindle & White & Flashy Mask, Red Brindle & White & Black Mask, Red Brindle & White & Flashy Mask, Seal Brindle & White, Seal Brindle & White & Black Mask, Seal Brindle & White & Flashy Mask, White, White & Brindle, White & Fawn",
+      "Grooming": "The sleek coat is easily maintained by a weekly rubdown with a rubber curry brush.",
+      "Training, Socialization & Breed Specific Traits": "Temperament is and should be extremely important."
+    },
+    "akc_text": {
+      "Summary": "Loyalty, affection, intelligence, work ethic, and good looks: Boxers are the whole doggy package. Bright and alert, sometimes silly, but always courageous, the Boxer has been among America’s most popular dog breeds for a very long time.",
+      "General Appearance": "The ideal Boxer is a medium-sized, square-built dog of good substance with short back, strong limbs, and short, tight-fitting coat. His well-developed muscles are clean, hard, and appear smooth under taut skin. His movements denote energy. The gait is firm yet elastic, the stride free and ground-covering, the carriage proud. Developed to serve as guard, working, and companion dog, he combines strength and agility with elegance and style. His expression is alert and his temperament steadfast and tractable. The chiseled head imparts to the Boxer a unique individual stamp. It must be in correct proportion to the body. The broad, blunt muzzle is the distinctive feature, and great value is placed upon its being of proper form and balance with the skull.",
+      "Coat": "Short, shiny, lying smooth and tight to the body."
+    }
+  },
+  "_provisional": true
+}

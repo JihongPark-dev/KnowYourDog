@@ -1,0 +1,70 @@
+{
+  "id": "puppy_turkey_pea_mash",
+  "status": "draft",
+  "title": "Puppy turkey & pea mash",
+  "summary": "Sweet green peas and tender turkey mashed into a soft, bright topper.",
+  "kind": "topper",
+  "ingredients": [
+    {
+      "ingredient": "turkey_breast",
+      "grams": 120,
+      "note": "boneless, skinless, no seasoning"
+    },
+    {
+      "ingredient": "peas",
+      "grams": 60,
+      "note": "frozen, not canned"
+    },
+    {
+      "ingredient": "water",
+      "grams": 600
+    }
+  ],
+  "steps": [
+    "Simmer the turkey in the water for about 20 minutes, until cooked through; add the peas for the last 5 minutes.",
+    "Drain and cool; remove any skin or fat.",
+    "Shred the turkey finely and mash it with the peas until no whole peas remain."
+  ],
+  "active_minutes": 12,
+  "passive_minutes": 25,
+  "yield": {
+    "count": 12,
+    "unit": "tablespoon"
+  },
+  "life_stages": [
+    "puppy",
+    "adult",
+    "senior"
+  ],
+  "tags": [
+    "stovetop",
+    "soft",
+    "high_protein"
+  ],
+  "storage": "Refrigerate in a sealed container and use within 3 days, or freeze portions for up to a month.",
+  "sources": {
+    "akc_turkey": {
+      "title": "AKC: Can Dogs Eat Turkey? Benefits, Risks, and Safety Tips",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-turkey/"
+    },
+    "akc_peas": {
+      "title": "AKC: Can Dogs Eat Peas?",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-peas/"
+    }
+  },
+  "safety_notes": [
+    {
+      "text": "Take off all skin, fat and bones before using the turkey.",
+      "src": [
+        "akc_turkey"
+      ]
+    },
+    {
+      "text": "Use fresh or frozen peas, not canned (too salty), in small amounts.",
+      "src": [
+        "akc_peas"
+      ]
+    }
+  ],
+  "image_prompt": "A small bowl of pale turkey mash flecked with bright green mashed peas."
+}

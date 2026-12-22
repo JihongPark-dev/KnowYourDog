@@ -1,0 +1,50 @@
+{
+  "id": "frozen_pineapple_chunks",
+  "status": "draft",
+  "title": "Frozen pineapple chunks",
+  "summary": "Fresh pineapple cut into small chunks and frozen, a simple sweet summer bite.",
+  "kind": "treat",
+  "ingredients": [
+    {
+      "ingredient": "pineapple",
+      "grams": 200,
+      "note": "fresh, peeled, core removed"
+    }
+  ],
+  "steps": [
+    "Cut the pineapple into 15 small chunks, sized for your dog.",
+    "Freeze on a lined tray for 2 hours, then move them to a bag.",
+    "Give a few pieces at a time. Serve one at a time outdoors or on a mat, and stay nearby while your dog eats it."
+  ],
+  "active_minutes": 10,
+  "passive_minutes": 120,
+  "yield": {
+    "count": 15,
+    "unit": "piece"
+  },
+  "life_stages": [
+    "adult",
+    "senior"
+  ],
+  "tags": [
+    "frozen",
+    "no_cook",
+    "summer"
+  ],
+  "storage": "Keep frozen in a sealed container or bag and use within a month.",
+  "sources": {
+    "akc_pineapple": {
+      "title": "AKC: Can Dogs Eat Pineapple?",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-pineapple/"
+    }
+  },
+  "safety_notes": [
+    {
+      "text": "Small frozen pieces of fresh pineapple make a summer treat; skip canned pineapple in syrup.",
+      "src": [
+        "akc_pineapple"
+      ]
+    }
+  ],
+  "image_prompt": "Small golden pineapple chunks with a frosty surface, piled in a small bowl."
+}

@@ -1,0 +1,69 @@
+{
+  "id": "frozen_salmon_pumpkin_lick_mat",
+  "status": "draft",
+  "title": "Frozen salmon & pumpkin lick-mat spread",
+  "summary": "Flaked cooked salmon blended into plain pumpkin, spread thin on a lick mat and frozen for a slow summer treat.",
+  "kind": "treat",
+  "ingredients": [
+    {
+      "ingredient": "salmon",
+      "grams": 60,
+      "note": "cooked, skinless, every bone removed"
+    },
+    {
+      "ingredient": "pumpkin_puree",
+      "grams": 150,
+      "note": "plain, not pie filling"
+    }
+  ],
+  "steps": [
+    "Flake the cooked salmon and check carefully for bones.",
+    "Blend or mash the salmon with the pumpkin until smooth.",
+    "Spread about 1 tablespoon per session thinly into the grooves of a lick mat, and freeze the rest in a lidded tray.",
+    "Freeze the mat flat for at least 2 hours.",
+    "Give the frozen mat for a short supervised session, then wash it well."
+  ],
+  "active_minutes": 10,
+  "passive_minutes": 120,
+  "yield": {
+    "count": 12,
+    "unit": "tablespoon"
+  },
+  "life_stages": [
+    "adult",
+    "senior"
+  ],
+  "tags": [
+    "frozen",
+    "no_cook",
+    "soft",
+    "summer",
+    "make_ahead"
+  ],
+  "storage": "Keep frozen in a sealed container and use within a month; never refreeze thawed pieces.",
+  "sources": {
+    "akc_pumpkin": {
+      "title": "AKC: Can Pumpkin Help Dogs With Diarrhea? Benefits, Dosage, & Tips",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-pumpkin-help-with-dog-diarrhea/"
+    },
+    "akc_salmon": {
+      "title": "AKC: Can Dogs Eat Salmon?",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-salmon/"
+    }
+  },
+  "safety_notes": [
+    {
+      "text": "Serve salmon only fully cooked and boneless; never raw.",
+      "src": [
+        "akc_salmon"
+      ]
+    },
+    {
+      "text": "Use plain cooked or canned pumpkin, never sweetened pumpkin pie filling.",
+      "src": [
+        "akc_pumpkin"
+      ]
+    }
+  ],
+  "image_prompt": "A silicone lick mat with a thin frozen layer of orange pumpkin and pink salmon spread in its grooves, light frost on top."
+}

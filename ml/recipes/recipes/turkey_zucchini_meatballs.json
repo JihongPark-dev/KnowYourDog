@@ -1,0 +1,87 @@
+{
+  "id": "turkey_zucchini_meatballs",
+  "status": "draft",
+  "title": "Turkey & zucchini mini meatballs",
+  "summary": "Tender baked meatballs of minced turkey with grated zucchini.",
+  "kind": "treat",
+  "ingredients": [
+    {
+      "ingredient": "turkey_breast",
+      "grams": 200,
+      "note": "cooked, boneless, skinless, finely minced"
+    },
+    {
+      "ingredient": "zucchini",
+      "grams": 100,
+      "note": "grated, squeezed dry"
+    },
+    {
+      "ingredient": "oats_dry",
+      "grams": 40,
+      "note": "blended into oat flour"
+    },
+    {
+      "ingredient": "egg_for_baking",
+      "grams": 50,
+      "note": "1 egg"
+    }
+  ],
+  "steps": [
+    "Heat the oven to 180 °C (350 °F) and line a baking tray with baking paper.",
+    "Mix the turkey, zucchini, oat flour and egg until it holds together.",
+    "Roll into grape-sized balls and place on the tray.",
+    "Bake 18–20 minutes until firm and the egg is fully cooked; cool completely."
+  ],
+  "active_minutes": 20,
+  "passive_minutes": 20,
+  "yield": {
+    "count": 40,
+    "unit": "bite"
+  },
+  "life_stages": [
+    "adult",
+    "senior"
+  ],
+  "tags": [
+    "baked",
+    "soft",
+    "high_protein",
+    "make_ahead"
+  ],
+  "storage": "Refrigerate in a sealed container and use within 3 days, or freeze for up to a month.",
+  "sources": {
+    "akc_eggs": {
+      "title": "AKC: Can Dogs Eat Eggs? Benefits, Risks, and How to Feed Them",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-eggs/"
+    },
+    "akc_turkey": {
+      "title": "AKC: Can Dogs Eat Turkey? Benefits, Risks, and Safety Tips",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-turkey/"
+    },
+    "akc_zucchini": {
+      "title": "AKC: Can Dogs Eat Zucchini?",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-zucchini/"
+    }
+  },
+  "safety_notes": [
+    {
+      "text": "Take off the turkey skin, fat and bones first.",
+      "src": [
+        "akc_turkey"
+      ]
+    },
+    {
+      "text": "Use plain zucchini only; zucchini bread and seasoned dishes are not suitable.",
+      "src": [
+        "akc_zucchini"
+      ]
+    },
+    {
+      "text": "Bake until the egg is cooked all the way through; add no seasoning.",
+      "src": [
+        "akc_eggs"
+      ]
+    }
+  ],
+  "image_prompt": "Small pale golden meatballs flecked with green zucchini, arranged on a baking tray."
+}

@@ -1,0 +1,86 @@
+{
+  "id": "gotcha_day_sweet_potato_tartlets",
+  "status": "draft",
+  "title": "Gotcha day sweet potato tartlets",
+  "summary": "Mini tartlets with a pressed oat and pumpkin crust and a baked sweet potato and egg filling.",
+  "kind": "treat",
+  "ingredients": [
+    {
+      "ingredient": "oats_dry",
+      "grams": 120,
+      "note": "blended into oat flour"
+    },
+    {
+      "ingredient": "pumpkin_puree",
+      "grams": 60,
+      "note": "plain, not pie filling"
+    },
+    {
+      "ingredient": "sweet_potato",
+      "grams": 200,
+      "note": "cooked, peeled, mashed smooth"
+    },
+    {
+      "ingredient": "egg_for_baking",
+      "grams": 100,
+      "note": "2 eggs"
+    }
+  ],
+  "steps": [
+    "Heat the oven to 180 °C (350 °F) and line mini muffin tins with baking paper squares.",
+    "Mix the oat flour and pumpkin into a crumbly dough and press a thin layer into each cup.",
+    "Whisk the sweet potato and eggs until smooth and spoon into the crusts.",
+    "Bake 18–20 minutes until the filling is fully set; cool completely before removing."
+  ],
+  "active_minutes": 20,
+  "passive_minutes": 20,
+  "yield": {
+    "count": 30,
+    "unit": "piece"
+  },
+  "life_stages": [
+    "adult",
+    "senior"
+  ],
+  "tags": [
+    "baked",
+    "birthday",
+    "soft"
+  ],
+  "storage": "Refrigerate in a sealed container and use within 3 days, or freeze for up to a month.",
+  "sources": {
+    "akc_eggs": {
+      "title": "AKC: Can Dogs Eat Eggs? Benefits, Risks, and How to Feed Them",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-eggs/"
+    },
+    "akc_pumpkin": {
+      "title": "AKC: Can Pumpkin Help Dogs With Diarrhea? Benefits, Dosage, & Tips",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-pumpkin-help-with-dog-diarrhea/"
+    },
+    "akc_sweet_potato": {
+      "title": "AKC: Can Dogs Eat Sweet Potatoes?",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-sweet-potatoes/"
+    }
+  },
+  "safety_notes": [
+    {
+      "text": "Sweet potato goes in cooked, peeled and plain, never raw.",
+      "src": [
+        "akc_sweet_potato"
+      ]
+    },
+    {
+      "text": "Use plain pumpkin purée only, never pumpkin pie filling.",
+      "src": [
+        "akc_pumpkin"
+      ]
+    },
+    {
+      "text": "Bake until the egg is cooked all the way through; add no seasoning.",
+      "src": [
+        "akc_eggs"
+      ]
+    }
+  ],
+  "image_prompt": "Small round tartlets with oat crusts and smooth orange filling, arranged on a celebration platter."
+}

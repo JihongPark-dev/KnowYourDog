@@ -1,0 +1,224 @@
+{
+  "id": "irish_terrier",
+  "status": "verified",
+  "reviewed_by": "JihongPark-dev (provisional: owner sign-off, not checked line by line)",
+  "reviewed_on": "2026-12-21",
+  "sources": {
+    "fci": {
+      "title": "FCI breed standard No. 139: Irish Terrier",
+      "url": "https://www.fci.be/Nomenclature/Standards/139g03-en.pdf"
+    },
+    "rkc": {
+      "title": "The Royal Kennel Club: Irish Terrier breed information",
+      "url": "https://www.royalkennelclub.com/search/breeds-a-to-z/breeds/terrier/irish-terrier/"
+    },
+    "ckc": {
+      "title": "Canadian Kennel Club: Irish Terrier breed information",
+      "url": "https://www.ckc.ca/en/breed/irish-terrier/"
+    },
+    "akc": {
+      "title": "American Kennel Club: Irish Terrier breed information",
+      "url": "https://www.akc.org/dog-breeds/irish-terrier/"
+    }
+  },
+  "facts": {
+    "bred_for": {
+      "value": "All-round farm dog, guard, hunter and family pet",
+      "src": [
+        "fci"
+      ]
+    },
+    "weight_kg": {
+      "value": [11.4, 12.25],
+      "src": [
+        "fci"
+      ],
+      "auto": true
+    },
+    "energy": {
+      "value": "moderate",
+      "src": [
+        "rkc"
+      ],
+      "auto": true
+    },
+    "grooming": {
+      "value": "moderate",
+      "src": [
+        "rkc"
+      ],
+      "auto": true
+    },
+    "origin": {
+      "value": "Ireland",
+      "src": [
+        "fci"
+      ]
+    },
+    "temperament": {
+      "value": "Loyal, affectionate and brave; easy to train",
+      "src": [
+        "fci"
+      ]
+    },
+    "coat": {
+      "value": "Dense, wiry, flat-lying coat in whole red, red-wheaten or yellow-red",
+      "src": [
+        "fci"
+      ]
+    },
+    "lifespan_years": {
+      "value": [13, 15],
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "barking": {
+      "value": "moderate",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "shedding": {
+      "value": "low",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "trainability": {
+      "value": "moderate",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    }
+  },
+  "health": [
+    {
+      "condition": "Recommended health screening",
+      "note": "Breeding dogs of this breed are recommended to have: DNA test for hereditary footpad hyperkeratosis (HFH). Ask the breeder for results.",
+      "src": [
+        "rkc"
+      ],
+      "auto": true
+    }
+  ],
+  "fun_facts": [
+    {
+      "text": "Irish Terriers served as messenger dogs in the noise and chaos of World War I trenches.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "Early show dogs came in black and tan, black, grey and brindle; the all-red coat was fixed by breeding around 1900.",
+      "src": [
+        "fci",
+        "rkc"
+      ]
+    },
+    {
+      "text": "A bright red bitch called Poppy, whose puppies were all red, had a major influence on the breed's colour.",
+      "src": [
+        "rkc"
+      ]
+    },
+    {
+      "text": "It was the first native Irish terrier recognised by The Kennel Club; its first breed club formed in Dublin in 1879.",
+      "src": [
+        "fci",
+        "rkc"
+      ]
+    },
+    {
+      "text": "An early description called it 'the farmer's friend' and 'the poor man's sentinel'.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "It may be the oldest of Ireland's four terrier breeds, though records are too scarce to prove it.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "Its red coat came with a reputation for a fiery, daredevil spirit.",
+      "src": [
+        "rkc"
+      ]
+    },
+    {
+      "text": "It is the only terrier that is red all over.",
+      "src": [
+        "ckc"
+      ]
+    },
+    {
+      "text": "It was once called the Irish Sporting Terrier, working as ratter, guard dog and gentle-mouthed retriever of game.",
+      "src": [
+        "ckc"
+      ]
+    },
+    {
+      "text": "At its 1875 public debut in Dublin, more than 50 terriers of all sorts were entered; fanciers then set up a club and a standard.",
+      "src": [
+        "ckc"
+      ]
+    }
+  ],
+  "_extracted": {
+    "fci": {
+      "brief historical summary": "Ireland has produced four Terrier breeds, all of which are markedly different from terriers on the continent and in England. The dog now officially called Irish Terrier is possibly the oldest of the Irish terrier breeds but records are so scarce that it would be difficult to prove this conclusively. Before the 1880s the colour of the Irish Terrier had not been settled. Apart from red they were sometimes black and tan and sometimes brindle. At the end of the 19th century efforts were made to breed out the black and tan and the brindles so that by the 20th century all Irish Terriers showed the red coat. The red coated Irish Terrier soon made its appearance on show benches in England and in the United States where it was enthusiastically received. The Irish Terrier’s reputation was enhanced during the First World War when they were used as messenger dogs in the terrifying noise and confusion of trench warfare, thus proving both their intelligence and their fearlessness. The first breed club was set up in Dublin on March 31st 1879 and the Irish Terrier was the first member of the terrier group to be recognised by the English Kennel Club in the late 19th century as a native Irish Breed. St-FCI n°139/02.04.2001",
+      "temperament": "The Irish Terrier, while being game and capable of holding his own with other dogs, is remarkably loyal, good tempered and affectionate with mankind, but once he is attacked, he has the courage of a lion and will fight to the bitter end. The dog’s reputation for getting into scraps with others, sometimes even in the showring, is undeserved. Though the terrier may be fierce when the circumstances call for it, the Irish Terrier is easily trained and a gentle pet, living up to his early description as “the poor man’s sentinel, the farmer’s friend and the gentleman’s favourite”.",
+      "general appearance": "The dog must present an active, lively, lithe and wiry appearance; lots of substance, at the same time free of clumsiness, as speed and endurance as well as power is very essential. The Irish Terrier must be neither “cloddy nor cobby” but should be framed on the “lines of speed” showing a graceful racy outline.",
+      "size and weight": "Height at the withers: Approximately 18 inches (45.5cm). Weight: Dogs 27lbs (12.25kg). Bitches 25lbs (11.4kg)."
+    },
+    "rkc": {
+      "Size": "Small",
+      "Exercise": "Up to 1 hour per day",
+      "Grooming": "More than once a week",
+      "Coat length": "Medium",
+      "Sheds": "Yes",
+      "Lifespan": "Over 12 years",
+      "Town or country": "Either"
+    },
+    "rkc_text": [
+      "Although the Irish Terrier is known for its bright red coat, the early specimens in the show ring – it was first shown in 1870 – were of mixed colours, predominately black and tan, black, grey and brindle.",
+      "However, a bitch called Poppy, the product of two champions, and as her name suggests, bright red in colour, became a major influence in the breed as all of her progeny were the same attractive colour. Selective breeding was used to make this colour the identifying features of the breed. With the colour came the reputation of a fiery spirit and a daredevil nature. It is racier and streamlined, in its build then many of the terrier breeds. It was recognised as a pedigree breed in 1879, the first of the native Irish Terriers to receive recognition from The Kennel Club.",
+      "Dogs originally bred and used for hunting vermin. 'Terrier' comes from the Latin word Terra, meaning earth. This hardy collection of dogs were selectively bred to be extremely brave and tough, and to pursue fox, badger, rat and otter (to name but a few) above and below ground. Dogs of terrier type have been known here since ancient times, and as early as the Middle Ages, these game breeds were portrayed by writers and painters.",
+      "Category 0: Breeds with no NBS colour registration options. Read more about Colour Watch.",
+      "Non-breed-standard colour means that the colour is not accepted within the breed standard and whilst some dogs within the breed may be this colour it is advised to only select a dog that fits within the breed standards for all points.",
+      "Colour is only one consideration when picking a breed or individual dog, health and temperament should always be a priority over colour.",
+      "This breed can be affected by conformational concerns, more information can be found here.",
+      "You can also view the inbreeding coefficient calculation for a puppy's parents, or for a dog you're thinking of breeding from.",
+      "You can read more about the breeding for health framework here, and watch this space as we update and progress this framework to apply to your breed",
+      "There are not currently any additional breed specific restrictions in place for this breed.",
+      "Looking for an Irish Terrier? Explore our list of puppies and rescue dogs for sale near you.",
+      "Use our Find a Club service to locate a breed club who can offer support and advice for the breed you're interested in.",
+      "The Royal Kennel Club's Find a Puppy service connects you with breeders who have puppies available. Search our register, and let's help you find your new best friend.",
+      "At Royal Kennel Club Pet Insurance, we want you to focus on getting the best possible treatment for your dog without worrying about the cost."
+    ],
+    "ckc_text": {
+      "Summary": "Once called the Irish Sporting Terrier, this breed was used as ratter and guard dog as well as to flush game and retrieve it.",
+      "Origin": "The Irish Terrier has the distinction of being the only all-red terrier. Originating in Ireland as its name suggests, the breed was used as a ratter and guard dog as well as a soft-mouthed retriever of game and was once known as the Irish Sporting Terrier. Historians are uncertain of the breed’s ancestry but tend to think it may have descended from a type of wire-haired black and tan terrier. The Irish Terrier debuted to the public at a show in Dublin in 1875 and over 50 terriers of various descriptions were entered. Breed fanciers viewed the mixed lot and immediately set about starting a club and drafting a breed standard. After that, type became more uniform.",
+      "Temperament": "A game dog, the Irish Terrier is affectionate, loyal and good-tempered. Gentle and easygoing with those he loves, this stout-hearted dog will guard family and possessions with courage.",
+      "Activity Level": "Active, lithe and wiry in movement, the Irish Terrier lives life with great animation. Regular exercise is a must.",
+      "Coat": "The coat is dense, wiry, lies close to the body and has a broken appearance. At the base of the wiry coat is a growth of finer and softer hair.",
+      "Colour": "Red, Red golden, Red wheaten, Wheaten, Yellow red",
+      "Grooming": "The wiry coat should be hand-stripped to maintain correct texture but this is less of a chore on the Irish than on most terriers since the beard and leg furnishings aren’t profuse and are harsh enough to resist matting. It’s possible to maintain a coat by raking weekly with a stripping knife to remove loose, dead hair.",
+      "Training, Socialization & Breed Specific Traits": "Irish Terriers are instinctive hunters and need a fenced area when unsupervised. They are good with people but often dislike other dogs.",
+      "Health": "In general, Irish terriers are healthy dogs that usually remain active to 12 or more years. The only disease of concern is Cystinuria (causing bladder stones) which is androgen dependent in Irish Terriers and only affects intact, adult males. A high liquid diet supresses symptoms and neutering eliminates them. Until a genetic test for cystinuria is developed, there are no recommended tests for Irish Terriers."
+    },
+    "akc_text": {
+      "Summary": "The Irish Terrier, “Daredevil” of the Emerald Isle, is a bold, dashing, and courageous terrier of medium size. Known for his fiery red coat and a temperament to match, the Irish Terrier is stouthearted at work and tenderhearted at home.",
+      "General Appearance": "The over-all appearance of the Irish Terrier is important. In conformation he must be more than a sum of his parts. He must be all-of-a piece, a balanced vital picture of symmetry, proportion and harmony. Furthermore, he must convey character. This terrier must be active, lithe and wiry in movement, with great animation; sturdy and strong in substance and bone structure, but at the same time free from clumsiness, for speed, power and endurance are most essential. The Irish Terrier must be neither \"cobby\" nor \"cloddy,\" but should be built on lines of speed with a graceful, racing outline.",
+      "Coat": "Should be dense and wiry in texture, rich in quality, having a broken appearance, but still lying fairly close to the body, the hairs growing so closely and strongly together that when parted with the fingers the skin is hardly visible; free of softness or silkiness, and not so long as to alter the outline of the body, particularly in the hindquarters. On the sides of the body the coat is never as harsh as on the back and quarters, but it should be plentiful and of good texture. At the base of the stiff outer coat there should be a growth of finer and softer hair, lighter in color, termed the undercoat. Single coats, which are without any undercoat, and wavy coats are undesirable; the curly and the kinky coats are most objectionable."
+    }
+  },
+  "_review_notes": "Drafted from the FCI standard and Royal Kennel Club page. Height removed: FCI gives only 'approximately 45.5 cm'. Weight range spans FCI single values (bitches 11.4 kg, dogs 12.25 kg). Lifespan omitted: RKC only states 'Over 12 years'. 2026-12-21: removed single-value height_cm 45.5 (D-011 addendum 2: one value is not a range).",
+  "_provisional": true
+}

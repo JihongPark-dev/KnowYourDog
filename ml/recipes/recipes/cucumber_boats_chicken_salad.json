@@ -1,0 +1,69 @@
+{
+  "id": "cucumber_boats_chicken_salad",
+  "status": "draft",
+  "title": "Cucumber boats with chicken",
+  "summary": "Short cucumber halves with the seeds scooped out and filled with finely chopped chicken and carrot.",
+  "kind": "treat",
+  "ingredients": [
+    {
+      "ingredient": "cucumber",
+      "grams": 150
+    },
+    {
+      "ingredient": "chicken_breast",
+      "grams": 60,
+      "note": "cooked, boneless, skinless, unseasoned"
+    },
+    {
+      "ingredient": "carrot",
+      "grams": 20,
+      "note": "peeled, finely grated"
+    }
+  ],
+  "steps": [
+    "Cut the cucumber in half lengthways and scoop out the seeds with a teaspoon.",
+    "Chop leftover plain chicken very finely and mix it with the grated carrot.",
+    "Fill the cucumber halves, then slice across into small boats."
+  ],
+  "active_minutes": 12,
+  "passive_minutes": 0,
+  "yield": {
+    "count": 10,
+    "unit": "piece"
+  },
+  "life_stages": [
+    "adult",
+    "senior"
+  ],
+  "tags": [
+    "no_cook",
+    "high_protein",
+    "summer"
+  ],
+  "storage": "Keep covered in the fridge and use within 3 days.",
+  "sources": {
+    "akc_chicken": {
+      "title": "AKC: Can Dogs Eat Chicken?",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-chicken/"
+    },
+    "akc_cucumber": {
+      "title": "AKC: Can Dogs Eat Cucumbers?",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-cucumbers/"
+    }
+  },
+  "safety_notes": [
+    {
+      "text": "Use plain cooked chicken: boneless, skinless and unseasoned.",
+      "src": [
+        "akc_chicken"
+      ]
+    },
+    {
+      "text": "Cucumber is very low in calories and mostly water.",
+      "src": [
+        "akc_cucumber"
+      ]
+    }
+  ],
+  "image_prompt": "Small cucumber boats filled with finely chopped white chicken and orange carrot, lined up on a board."
+}

@@ -1,0 +1,227 @@
+{
+  "id": "saluki",
+  "status": "verified",
+  "reviewed_by": "JihongPark-dev (provisional: owner sign-off, not checked line by line)",
+  "reviewed_on": "2026-12-21",
+  "sources": {
+    "fci": {
+      "title": "FCI breed standard No. 269: Saluki",
+      "url": "https://www.fci.be/Nomenclature/Standards/269g10-en.pdf"
+    },
+    "rkc": {
+      "title": "The Royal Kennel Club: Saluki breed information",
+      "url": "https://www.royalkennelclub.com/search/breeds-a-to-z/breeds/hound/saluki/"
+    },
+    "ckc": {
+      "title": "Canadian Kennel Club: Saluki breed information",
+      "url": "https://www.ckc.ca/en/breed/saluki/"
+    },
+    "akc": {
+      "title": "American Kennel Club: Saluki breed information",
+      "url": "https://www.akc.org/dog-breeds/saluki/"
+    }
+  },
+  "facts": {
+    "origin": {
+      "value": "Middle East",
+      "src": [
+        "fci"
+      ]
+    },
+    "bred_for": {
+      "value": "Sighthound for hunting and coursing hare, fox and gazelle",
+      "src": [
+        "fci",
+        "rkc"
+      ]
+    },
+    "height_cm": {
+      "value": [58.0, 71.0],
+      "src": [
+        "fci"
+      ],
+      "auto": true
+    },
+    "energy": {
+      "value": "high",
+      "src": [
+        "rkc"
+      ],
+      "auto": true
+    },
+    "grooming": {
+      "value": "low",
+      "src": [
+        "rkc"
+      ],
+      "auto": true
+    },
+    "temperament": {
+      "value": "Dignified, intelligent, independent, reserved with strangers",
+      "src": [
+        "fci"
+      ]
+    },
+    "coat": {
+      "value": "Smooth, soft, silky coat with feathering on legs and thighs (none in the smooth variety); any colour",
+      "src": [
+        "fci"
+      ]
+    },
+    "lifespan_years": {
+      "value": [10, 17],
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "barking": {
+      "value": "moderate",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "shedding": {
+      "value": "low",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "trainability": {
+      "value": "moderate",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    }
+  },
+  "health": [
+    {
+      "condition": "Recommended health screening",
+      "note": "Breeding dogs of this breed are recommended to have: DNA test for neuronal ceroid lipofuscinosis (Sal-NCL). Ask the breeder for results.",
+      "src": [
+        "rkc"
+      ],
+      "auto": true
+    }
+  ],
+  "fun_facts": [
+    {
+      "text": "By Middle Eastern tradition Salukis were not bought or sold but given as marks of honour.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "Bedouin prized their Salukis alongside their Arabian horses and hunted on horseback with the hounds and hooded falcons.",
+      "src": [
+        "rkc"
+      ]
+    },
+    {
+      "text": "Its name is thought to come from either Saluk, an ancient Arabian city, or Seleucia in Syria.",
+      "src": [
+        "rkc"
+      ]
+    },
+    {
+      "text": "Variation in type is intended: each tribe bred hounds for its own terrain and game, giving desert and mountain types.",
+      "src": [
+        "fci",
+        "rkc"
+      ]
+    },
+    {
+      "text": "The British standard of 1923 was the first official European standard for the breed.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "Sheikhs kept careful records of their hounds' breeding and hunting skill.",
+      "src": [
+        "rkc"
+      ]
+    },
+    {
+      "text": "Archaeology shows Saluki ancestors in ancient Mesopotamia and elsewhere in the Middle East by about 5000 BC.",
+      "src": [
+        "ckc"
+      ]
+    },
+    {
+      "text": "Their traditional quarry was gazelle, fox and hare.",
+      "src": [
+        "ckc"
+      ]
+    },
+    {
+      "text": "In Arabic it is called El Hor, meaning 'The Noble One'.",
+      "src": [
+        "ckc"
+      ]
+    },
+    {
+      "text": "Though known in Britain by the 1800s, it only caught breeders' attention after the First World War.",
+      "src": [
+        "ckc"
+      ]
+    }
+  ],
+  "_extracted": {
+    "fci": {
+      "brief historical summary": "Salukis vary in type and the variation is desired and typical for the breed. The reason for the variation is the special place held by the Saluki in the Arab tradition and the immense size of the Middle East area where the Saluki has been used as a hound of the chase for thousands of years. Originally each tribe had Salukis best suited for hunting the particular game in its own area, but by Middle East tradition, Salukis are not bought or sold but presented as marks of honour. It follows that those presented as such to Europeans and brought to Europe came from a wide variation of terrain and climate and vary accordingly. The British 1923 standard was the first official European breed standard for the Saluki and was drawn up to cover all these original types of Saluki.",
+      "general appearance": "The whole appearance of this breed should give an impression of grace and symmetry and of great speed and endurance coupled with strength and activity. Smooth variety: the points should be the same with the exception of the coat which has no feathering.",
+      "coat": "Hair: Smooth and of a soft, silky texture, feathering on the legs and at the back of thighs, feathering may be present on the throat in adults, puppies may have slight woolly feather on thighs and shoulders. The smooth variety has no feathering. Colour: Any colour or combination of colours is permissible. Brindles are undesirable.",
+      "size and weight": "Height at withers: Average between 58 - 71 cm (23-28 inches) bitches proportionally smaller."
+    },
+    "rkc": {
+      "Size": "Large",
+      "Exercise": "More than 2 hours per day",
+      "Grooming": "Once a week",
+      "Coat length": "Short",
+      "Sheds": "Yes",
+      "Lifespan": "Over 12 years",
+      "Town or country": "Country"
+    },
+    "rkc_text": [
+      "Much prized by the Bedouins along with their Arabian horses, the Saluki is an elegant and light footed hound of the Middle East. The Sheikhs kept careful breeding records and recorded the hunting prowess of their hounds. Their quarry was hare, fox and gazelle and hunting often took place on horseback, the riders using hooded falcons in combination with the hounds. Because of the different terrains in which he could be used for hunting there is a variation of type within the breed, the desert type and the mountain type differing in size and substance. It is thought that the name of the breed was based on the ancient Arabian city of Saluk or the Syrian town of Seleucia. Certainly the breed is imbued with an exotic history and remains much admired for its elegance, gentle temperament and light lifting movement.",
+      "Breeds originally used for hunting either by scent or by sight. The scent hounds include the Beagle and Bloodhound and the sight hounds such breeds as the Whippet and Greyhound. Many of them enjoy a significant amount of exercise and can be described as dignified, aloof but trustworthy companions.",
+      "Category 0: Breeds with no NBS colour registration options. Read more about Colour Watch.",
+      "Non-breed-standard colour means that the colour is not accepted within the breed standard and whilst some dogs within the breed may be this colour it is advised to only select a dog that fits within the breed standards for all points.",
+      "Colour is only one consideration when picking a breed or individual dog, health and temperament should always be a priority over colour.",
+      "You can also view the inbreeding coefficient calculation for a puppy's parents, or for a dog you're thinking of breeding from.",
+      "You can read more about the breeding for health framework here, and watch this space as we update and progress this framework to apply to your breed",
+      "Currently no points of concern specific to this breed have been identified for special attention by judges, other than those covered routinely by The Kennel Club breed standard.",
+      "With effect from 6 January 2025, imported Salukis and litters from overseas sires will only be eligible for Kennel Club registration if they are proven to be clear or carriers of neuronal ceroid lipofuscinosis (NCL), or if they have hereditary clear status.",
+      "Identified carriers may be used for breeding, provided they are only mated to a Saluki that is either hereditarily clear or DNA-tested clear of NCL.",
+      "For litters with overseas sires, the sire must be proven to be either clear or a carrier of the condition.",
+      "This scheme has been introduced at the request of the Breed Club(s) to safeguard the UK Saluki population from the introduction of this condition.",
+      "There are two coat types known for this breed - feathered and smooth. The option to select smooth-coat is available when registering a litter online. For any paper applications, a note should be made next to the relevant puppy or in the form of an accompanying letter. If registered as such, the wording smooth-coat will appear after the breed name on the registration certificate and noted in the Breed Records Supplement, otherwise the dog is considered to be of the feathered variety.",
+      "Looking for a Saluki? Explore our list of puppies and rescue dogs for sale near you.",
+      "Use our Find a Club service to locate a breed club who can offer support and advice for the breed you're interested in.",
+      "The Royal Kennel Club's Find a Puppy service connects you with breeders who have puppies available. Search our register, and let's help you find your new best friend.",
+      "At Royal Kennel Club Pet Insurance, we want you to focus on getting the best possible treatment for your dog without worrying about the cost."
+    ],
+    "ckc_text": {
+      "Summary": "The Saluki is one of the world’s oldest breeds. Salukis are swift and agile runners who love to chase - the farther the better. The archetypal sighthound, they are slim and leggy, but strong and perfectly balanced, as befits an athlete. Their large, oval-",
+      "Origin": "The precise origins of this long-limbed sighthound are lost in antiquity, but archaeological evidence shows the existence of ancestral salukis in ancient Mesopotamia and elsewhere across the Middle East as early as 5000 BC. Over millennia, Salukis have coursed gazelle, fox, and hare, often in conjunction with falcons. This desert hound was often presented as a gift of tribute and it was perhaps in this manner that the breed reached Europe. Salukis have been depicted over the centuries in works of art from across Europe and Asia. They were known in Britain in the 19th century or earlier but did not generate particular interest from dog fanciers until after World War I.",
+      "Temperament": "Dignified, gentle, and independent, the Saluki is called El Hor in Arabic. It means ‘The Noble One’ and well describes the Saluki demeanour.",
+      "Activity Level": "Energetic and athletic in the field, the breed is capable of great speed and endurance, coupled with a deceptive strength. In the home, the Saluki is typically relaxed.",
+      "Coat": "There are two varieties: smooth and feathered, the latter having silky feathering on the ears, thighs and tail.",
+      "Colour": "Black & silver, Black & tan, Black & white irish, Black & white parti, Black tan & silver, Black tan & white, Chocolate, Cream, Cream & white irish, Cream & white parti, Cream sable, Cream, grizzle markings, Fawn, Fawn grizzle, Fawn grizzle & white, Gold, Golden, Golden grizzle, Grey, Grizzle & tan, Red, Red & white irish, Red & white parti, Red grizzle, Red sable, Silver grizzle, Tricolour, White",
+      "Grooming": "Grooming needs are moderate.",
+      "Training, Socialization & Breed Specific Traits": "The Saluki loves to run, and like all large sighthounds requires regular, safe, supervised exercise, and access to running space. On cold winter days, a warm coat may provide comfort outdoors.",
+      "Health": "Salukis are generally free from serious genetic diseases. As with all breeds, cancer and heart problems may occur and autoimmune conditions have been reported but usually Salukis enjoy a healthy, active life from birth to old age."
+    },
+    "akc_text": {
+      "Summary": "Among the world’s oldest breeds, the slim but rugged Saluki was the hunting hound of kings for thousands of years. Salukis are swift and agile sprinters who love a good chase. They make gentle, dignified, and independent but loyal pets.",
+      "General Appearance": "The whole appearance of this breed should give an impression of grace and symmetry and of great speed and endurance coupled with strength and activity to enable it to kill gazelle or other quarry over deep sand or rocky mountains. The expression should be dignified and gentle with deep, faithful, far-seeing eyes. Dogs should average in height from 23 to 28 inches and bitches may be considerably smaller, this being very typical of the breed.",
+      "Coat": "Smooth and of a soft silky texture, slight feather on the legs, feather at the back of the thighs and sometimes with slight woolly feather on the thigh and shoulder."
+    }
+  },
+  "_review_notes": "FCI height is an 'average between 58–71 cm' with bitches proportionally smaller; [58, 71] kept, confirm. No weight given. RKC lifespan 'Over 12 years' is not a range.",
+  "_provisional": true
+}

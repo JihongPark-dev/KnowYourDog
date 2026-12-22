@@ -1,0 +1,219 @@
+{
+  "id": "finnish_lapphund",
+  "status": "verified",
+  "reviewed_by": "JihongPark-dev (provisional: owner sign-off, not checked line by line)",
+  "reviewed_on": "2026-12-21",
+  "sources": {
+    "fci": {
+      "title": "FCI breed standard No. 189: Suomenlapinkoira",
+      "url": "https://www.fci.be/Nomenclature/Standards/189g05-en.pdf"
+    },
+    "rkc": {
+      "title": "The Royal Kennel Club: Finnish Lapphund breed information",
+      "url": "https://www.royalkennelclub.com/search/breeds-a-to-z/breeds/pastoral/finnish-lapphund/"
+    },
+    "ckc": {
+      "title": "Canadian Kennel Club: Finnish Lapphund breed information",
+      "url": "https://www.ckc.ca/en/breed/finnish-lapphund/"
+    },
+    "akc": {
+      "title": "American Kennel Club: Finnish Lapphund breed information",
+      "url": "https://www.akc.org/dog-breeds/finnish-lapphund/"
+    }
+  },
+  "facts": {
+    "origin": {
+      "value": "Finland",
+      "src": [
+        "fci"
+      ],
+      "auto": true
+    },
+    "bred_for": {
+      "value": "Reindeer herder and watchdog; today mostly a companion dog",
+      "src": [
+        "fci",
+        "rkc"
+      ]
+    },
+    "energy": {
+      "value": "moderate",
+      "src": [
+        "rkc"
+      ],
+      "auto": true
+    },
+    "grooming": {
+      "value": "low",
+      "src": [
+        "rkc"
+      ],
+      "auto": true
+    },
+    "height_cm": {
+      "value": [44, 49],
+      "src": [
+        "fci"
+      ]
+    },
+    "temperament": {
+      "value": "Smart, brave, calm, friendly and loyal",
+      "src": [
+        "fci"
+      ]
+    },
+    "coat": {
+      "value": "Long, harsh outer coat over a soft, dense undercoat; males carry a full mane; all colours allowed",
+      "src": [
+        "fci"
+      ]
+    },
+    "lifespan_years": {
+      "value": [12, 15],
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "barking": {
+      "value": "high",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "shedding": {
+      "value": "high",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "trainability": {
+      "value": "high",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    }
+  },
+  "health": [
+    {
+      "condition": "Recommended health screening",
+      "note": "Breeding dogs of this breed are recommended to have: DNA test for glycogen storage disease (GSDII); DNA test for progressive retinal atrophy (prcd-PRA); Elbow testing (for elbow dysplasia) using the BVA/KC Elbow Dysplasia Scheme; Eye testing using the BVA/KC/ISDS Eye Scheme; Hip testing (for hip dysplasia) using the BVA/KC Hip Dysplasia Scheme. Ask the breeder for results.",
+      "src": [
+        "rkc"
+      ],
+      "auto": true
+    }
+  ],
+  "fun_facts": [
+    {
+      "text": "For centuries the Sami people have used dogs of this type to herd and guard reindeer.",
+      "src": [
+        "fci",
+        "rkc"
+      ]
+    },
+    {
+      "text": "Its name has changed three times: Lapponian Herder (1945), Lapponian Dog (1967) and Finnish Lapponian Dog (1993).",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "It is very popular across Finland as a companion and utility dog.",
+      "src": [
+        "fci",
+        "rkc"
+      ]
+    },
+    {
+      "text": "Having one ear upright and the other semi-erect is perfectly acceptable in the breed.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "It is one of Finland's national breeds and is also called Lapinkoira, 'Lapland dog'.",
+      "src": [
+        "ckc"
+      ]
+    },
+    {
+      "text": "The Sámi first used its ancestors for hunting; herding came later.",
+      "src": [
+        "ckc"
+      ]
+    },
+    {
+      "text": "Many reindeer herders still work with it, and it has also been used to herd cattle, sheep and even ducks.",
+      "src": [
+        "ckc"
+      ]
+    },
+    {
+      "text": "It has a strong startle reflex, and excited barking is typical of the breed.",
+      "src": [
+        "ckc"
+      ]
+    },
+    {
+      "text": "It can herd reindeer all day, yet it has an 'off button' and can be calm indoors.",
+      "src": [
+        "ckc"
+      ]
+    }
+  ],
+  "_extracted": {
+    "fci": {
+      "brief historical summary": "For hundreds of years the Sami people have used dogs of the same type as Finnish Lapponian Dog as reindeer herders and watchdogs in the northern parts of Fennoscandia and Russia. The first standard of the Lapponian Herder was established by the Finnish Kennel Club in 1945. The breed´s name was changed into Lapponian Dog in 1967. In the 1970:s the type and the characteristics of the breed became stabilized, the standard has been revised several times. The breed name was again changed into Finnish Lapponian Dog in 1993. The breed type has become homogeneous in a short time and today the breed is very popular mainly as a companion and utility dog in the whole of Finland.",
+      "temperament": "Intelligent, courageous, calm and docile. Friendly and faithful.",
+      "general appearance": "Smaller than medium sized. Strongly built for his size, slightly longer than the height at the withers. The coat is long and dense.",
+      "size and weight": "Height at the withers: Ideal height: males 49 cm and females 44 cm with a tolerance of 3 cm. The type is more important than the size."
+    },
+    "rkc": {
+      "Size": "Medium",
+      "Exercise": "Up to 1 hour per day",
+      "Grooming": "Once a week",
+      "Coat length": "Medium",
+      "Sheds": "Yes",
+      "Lifespan": "Over 12 years",
+      "Town or country": "Either"
+    },
+    "rkc_text": [
+      "For centuries the Sami of Northern Finland used dogs of this type to guard and herd reindeer. In 1945 the Finnish Kennel Club recognised the breed as the Lappish Herder but in 1993 the breed gained its present title. The breed is now popular through his native country as a companion dog.",
+      "The Pastoral Group consists of herding dogs that are associated with working cattle, sheep, reindeer and other cloven footed animals.",
+      "Usually this type of dog has a weatherproof double coat to protect it from the elements when working in severe conditions. Breeds such as the Collie family, Old English Sheepdogs and Samoyeds who have been herding reindeer for centuries are but a few included in this group.",
+      "Category 0: Breeds with no NBS colour registration options. Read more about Colour Watch.",
+      "Non-breed-standard colour means that the colour is not accepted within the breed standard and whilst some dogs within the breed may be this colour it is advised to only select a dog that fits within the breed standards for all points.",
+      "Colour is only one consideration when picking a breed or individual dog, health and temperament should always be a priority over colour.",
+      "You can also view the inbreeding coefficient calculation for a puppy's parents, or for a dog you're thinking of breeding from",
+      "You can read more about the breeding for health framework here, and watch this space as we update and progress this framework to apply to your breed",
+      "Currently no points of concern specific to this breed have been identified for special attention by judges, other than those covered routinely by The Kennel Club's breed standard.",
+      "There are not currently any additional breed specific restrictions in place for this breed.",
+      "Looking for a Finnish Lapphund? Explore our list of puppies and rescue dogs for sale near you.",
+      "Use our Find a Club service to locate a breed club who can offer support and advice for the breed you're interested in.",
+      "The Royal Kennel Club's Find a Puppy service connects you with breeders who have puppies available. Search our register, and let's help you find your new best friend.",
+      "At Royal Kennel Club Pet Insurance, we want you to focus on getting the best possible treatment for your dog without worrying about the cost."
+    ],
+    "ckc_text": {
+      "Summary": "Also known as Lapinkoira (Lapland dog), the Finnish Lapphund traces back to the historic hunting, and later herding dog of the Sami people who lived in regions of Norway, Sweden, Finland and Russia above the Arctic Circle.",
+      "Origin": "The Finnish Lapphund is known as suomenlapinkoira, lapinkoira, and Finnish Lapponian Dog is one of the national breeds of Finland. The Finnish Lapphund traces back to the historic hunting, and later herding dogs of the Sámi people of present day arctic Finland, Norway, Sweden, and Russia. The breed is a natural reindeer herder, and is still used by many reindeer herders today. They are also more recently employed in herding cattle, sheep, and ducks.",
+      "Temperament": "Intelligent, willing & faithful, the Finnish Lapphund has an innate tendency to herd. The breed has a strong startle reflex as well as very agile and alert. Although excited barking is typical, excessive sharpness not acceptable in males or female",
+      "Activity Level": "This working dog is capable of herding reindeer all day. Plan to spend at least an hour per day exercising but they do have an off button and be calm in the house.",
+      "Coat": "The profuse double coat is dense and insulating. There’s an abundance of hair around the hindquarters and on the backs of the forelegs, and the ears are well-covered with thick fur.",
+      "Colour": "Black, Black sable, Black wolfsable, Black, brown & tan, Black/tan, Blue, Brown, Brown & tan, Brown sable, Brown wolfsable, Cream, Domino, Lilac, Wolf sable",
+      "Grooming": "The thick double coat requires a thorough weekly brushing. They shed seasonally.",
+      "Training, Socialization & Breed Specific Traits": "Most Finnish Lapphunds require jobs to be happy. Daily exercise and regular socialization activities create happy Lappies.",
+      "Health": "While there are no specific health concerns, we recommend OFA hips, elbows and patellas, CERF, and DNA testing for Degenerative Myelopathy, Multifocal Retinopathy, Pompe Disease and Progressive Retinal Atrophy."
+    },
+    "akc_text": {
+      "Summary": "The weatherproof Finnish Lapphund is a tough and substantial reindeer herder from north of the Arctic Circle. This remarkably empathetic breed is among the friendliest of all dogs—once he’s satisfied that you aren’t a reindeer rustler.",
+      "General Appearance": "The Finnish Lapphund is a medium sized breed that combines the look of the northern type dog with the temperament of the herding dog. They are intelligent, alert, agile, friendly and eager to learn. Developed to live and work outside, north of the Arctic Circle, the breed is strongly built and thickly coated. These dogs were never intended as guardians, and are particularly submissive towards people. Despite its strength, the Finnish Lapphund conveys a certain softness, particularly in expression. Males are recognizably masculine and females feminine.",
+      "Coat": "Double coat. Outer coat-straight, harsh, flat-lying. Outer coat of medium length on body, shorter on front part of the legs and head; longer on ruff, tail, top of withers and back of thigh. Ruff more pronounced on males. Thick brush tail tapering to a pointed tip. Undercoat - soft and short with density varying with climate. Excessively long outer coat that masks the clean outline of the dog is undesirable as is any trimming that alters the natural appearance of the dog."
+    }
+  },
+  "_review_notes": "Drafted from the FCI standard and Royal Kennel Club page. Height = FCI ideal heights (males 49 cm, females 44 cm; tolerance of 3 cm ignored). Weight omitted: FCI gives no weight. Lifespan omitted: RKC only states 'Over 12 years'. 2026-12-21 CKC: Fun facts added from the CKC page.",
+  "_provisional": true
+}

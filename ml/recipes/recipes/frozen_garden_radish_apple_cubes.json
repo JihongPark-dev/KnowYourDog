@@ -1,0 +1,85 @@
+{
+  "id": "frozen_garden_radish_apple_cubes",
+  "status": "draft",
+  "title": "Frozen radish, cucumber & apple cubes",
+  "summary": "Crisp garden ice cubes of peeled radish, cucumber and apple.",
+  "kind": "treat",
+  "ingredients": [
+    {
+      "ingredient": "radish",
+      "grams": 40,
+      "note": "peeled, chopped small, no greens"
+    },
+    {
+      "ingredient": "cucumber",
+      "grams": 150,
+      "note": "washed, diced small"
+    },
+    {
+      "ingredient": "apple",
+      "grams": 80,
+      "note": "cored, no seeds, diced small"
+    },
+    {
+      "ingredient": "water",
+      "grams": 150
+    }
+  ],
+  "steps": [
+    "Dice the radish, cucumber and apple very small.",
+    "Divide between 12 ice-cube spaces, top up with water and freeze for 3 hours.",
+    "Serve one at a time outdoors or on a mat, and stay nearby while your dog eats it."
+  ],
+  "active_minutes": 15,
+  "passive_minutes": 180,
+  "yield": {
+    "count": 12,
+    "unit": "cube"
+  },
+  "life_stages": [
+    "adult",
+    "senior"
+  ],
+  "tags": [
+    "frozen",
+    "no_cook",
+    "low_calorie",
+    "summer"
+  ],
+  "storage": "Keep frozen in a sealed container or bag and use within a month.",
+  "sources": {
+    "akc_apple": {
+      "title": "AKC: Can Dogs Eat Apples? How to Safely Feed Apples to Dogs",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-apples/"
+    },
+    "akc_cucumber": {
+      "title": "AKC: Can Dogs Eat Cucumbers?",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-cucumbers/"
+    },
+    "akc_radish": {
+      "title": "AKC: Can Dogs Eat Radishes?",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-radishes/"
+    }
+  },
+  "safety_notes": [
+    {
+      "text": "Peel radishes and chop them small; leave out the greens.",
+      "src": [
+        "akc_radish"
+      ]
+    },
+    {
+      "text": "Cut out the apple core and every seed before using it.",
+      "src": [
+        "akc_apple"
+      ]
+    },
+    {
+      "text": "Cucumber is very low in calories and mostly water.",
+      "src": [
+        "akc_cucumber"
+      ]
+    }
+  ],
+  "image_prompt": "Clear ice cubes with tiny white-and-pink radish, green cucumber and apple pieces inside."
+}

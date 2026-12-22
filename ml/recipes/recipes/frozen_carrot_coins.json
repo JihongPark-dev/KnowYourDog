@@ -1,0 +1,53 @@
+{
+  "id": "frozen_carrot_coins",
+  "status": "draft",
+  "title": "Frozen carrot coins",
+  "summary": "Thin slices of plain carrot, frozen for a cold, crunchy snack on warm days.",
+  "kind": "treat",
+  "ingredients": [
+    {
+      "ingredient": "carrot",
+      "grams": 200,
+      "note": "washed and peeled"
+    }
+  ],
+  "steps": [
+    "Slice the carrot into thin coins about 5 mm thick; cut them in half for small dogs.",
+    "Spread on a lined tray so they do not stick together.",
+    "Freeze for at least 2 hours.",
+    "Give one at a time and watch your dog while it eats."
+  ],
+  "active_minutes": 10,
+  "passive_minutes": 120,
+  "yield": {
+    "count": 30,
+    "unit": "piece"
+  },
+  "life_stages": [
+    "adult",
+    "senior"
+  ],
+  "tags": [
+    "frozen",
+    "no_cook",
+    "crunchy",
+    "low_calorie",
+    "summer"
+  ],
+  "storage": "Keep frozen in a sealed bag and use within a month.",
+  "sources": {
+    "akc_carrot": {
+      "title": "AKC: Can Dogs Eat Carrots? Are Carrots Good for Dogs? Can Dogs Have Carrots?",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-carrots/"
+    }
+  },
+  "safety_notes": [
+    {
+      "text": "Carrots are a low-calorie, crunchy snack; plain carrot only.",
+      "src": [
+        "akc_carrot"
+      ]
+    }
+  ],
+  "image_prompt": "Thin bright orange carrot coins with a light frost, spread on a parchment-lined tray."
+}

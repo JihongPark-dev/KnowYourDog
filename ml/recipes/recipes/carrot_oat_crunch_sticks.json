@@ -1,0 +1,84 @@
+{
+  "id": "carrot_oat_crunch_sticks",
+  "status": "draft",
+  "title": "Carrot & oat crunch sticks",
+  "summary": "Thin oat sticks with finely grated carrot, baked twice over low heat for a dry, snappable chew.",
+  "kind": "treat",
+  "ingredients": [
+    {
+      "ingredient": "carrot",
+      "grams": 150,
+      "note": "peeled, finely grated"
+    },
+    {
+      "ingredient": "oats_dry",
+      "grams": 160,
+      "note": "blended into oat flour"
+    },
+    {
+      "ingredient": "egg_for_baking",
+      "grams": 50,
+      "note": "1 egg"
+    },
+    {
+      "ingredient": "water",
+      "grams": 20
+    }
+  ],
+  "steps": [
+    "Heat the oven to 160 °C (325 °F) and line a baking tray.",
+    "Mix the carrot, oat flour, egg and water into a firm dough and roll it about 5 mm thick.",
+    "Cut into thin sticks about 6 cm long and bake 30 minutes.",
+    "Turn the oven off and leave the sticks inside 30 minutes more to dry out; cool completely."
+  ],
+  "active_minutes": 15,
+  "passive_minutes": 60,
+  "yield": {
+    "count": 40,
+    "unit": "piece"
+  },
+  "life_stages": [
+    "adult"
+  ],
+  "tags": [
+    "baked",
+    "crunchy",
+    "make_ahead"
+  ],
+  "storage": "Keep in an airtight container in the fridge for up to a week, or freeze for up to a month.",
+  "sources": {
+    "akc_carrot": {
+      "title": "AKC: Can Dogs Eat Carrots? Are Carrots Good for Dogs? Can Dogs Have Carrots?",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-carrots/"
+    },
+    "akc_eggs": {
+      "title": "AKC: Can Dogs Eat Eggs? Benefits, Risks, and How to Feed Them",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-eggs/"
+    },
+    "akc_oatmeal": {
+      "title": "AKC: Can Dogs Eat Oatmeal? Is Oatmeal Good for Dogs?",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-oatmeal/"
+    }
+  },
+  "safety_notes": [
+    {
+      "text": "Carrots are a low-calorie, crunchy vegetable for dogs.",
+      "src": [
+        "akc_carrot"
+      ]
+    },
+    {
+      "text": "Use plain oats with no sugar or flavorings.",
+      "src": [
+        "akc_oatmeal"
+      ]
+    },
+    {
+      "text": "Bake until the egg is fully cooked.",
+      "src": [
+        "akc_eggs"
+      ]
+    }
+  ],
+  "image_prompt": "Thin golden-orange oat sticks arranged in a neat row on parchment, with a whole carrot beside them."
+}

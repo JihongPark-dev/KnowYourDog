@@ -1,0 +1,71 @@
+{
+  "id": "frozen_strawberry_banana_pops",
+  "status": "draft",
+  "title": "Frozen strawberry & banana pops",
+  "summary": "A pink, smoothie-style frozen treat made from just strawberries, banana and a splash of water.",
+  "kind": "treat",
+  "ingredients": [
+    {
+      "ingredient": "strawberries",
+      "grams": 150,
+      "note": "washed, green tops removed"
+    },
+    {
+      "ingredient": "banana",
+      "grams": 120,
+      "note": "peeled"
+    },
+    {
+      "ingredient": "water",
+      "grams": 60
+    }
+  ],
+  "steps": [
+    "Wash the strawberries and cut off the green tops.",
+    "Blend the strawberries, banana and water until smooth.",
+    "Pour into a small silicone mould or ice-cube tray.",
+    "Freeze until solid, at least 3 hours."
+  ],
+  "active_minutes": 10,
+  "passive_minutes": 180,
+  "yield": {
+    "count": 20,
+    "unit": "bite"
+  },
+  "life_stages": [
+    "adult",
+    "senior"
+  ],
+  "tags": [
+    "frozen",
+    "no_cook",
+    "summer",
+    "make_ahead"
+  ],
+  "storage": "Keep frozen in a sealed container; use within a month.",
+  "sources": {
+    "akc_banana": {
+      "title": "AKC: Can Dogs Eat Bananas? Benefits, Risks, and Safe Serving Tips",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-bananas/"
+    },
+    "akc_strawberries": {
+      "title": "AKC: Can Dogs Eat Strawberries?",
+      "url": "https://www.akc.org/expert-advice/nutrition/natural-foods/feed-dog-strawberries/"
+    }
+  },
+  "safety_notes": [
+    {
+      "text": "Wash strawberries well before using them.",
+      "src": [
+        "akc_strawberries"
+      ]
+    },
+    {
+      "text": "Bananas carry a lot of sugar, so keep these an occasional treat.",
+      "src": [
+        "akc_banana"
+      ]
+    }
+  ],
+  "image_prompt": "Small pink frozen treats shaped like rounded drops on a white plate, with a halved strawberry and banana slices beside them, bright clean background."
+}

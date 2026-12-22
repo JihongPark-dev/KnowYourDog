@@ -1,0 +1,240 @@
+{
+  "id": "cocker_spaniel",
+  "status": "verified",
+  "reviewed_by": "JihongPark-dev (provisional: owner sign-off, not checked line by line)",
+  "reviewed_on": "2026-12-20",
+  "sources": {
+    "fci": {
+      "title": "FCI breed standard No. 167: American Cocker Spaniel",
+      "url": "https://www.fci.be/Nomenclature/Standards/167g08-en.pdf"
+    },
+    "rkc": {
+      "title": "The Royal Kennel Club: Cocker Spaniel breed information",
+      "url": "https://www.royalkennelclub.com/search/breeds-a-to-z/breeds/gundog/spaniel-american-cocker/"
+    },
+    "ckc": {
+      "title": "Canadian Kennel Club: Cocker Spaniel breed information",
+      "url": "https://www.ckc.ca/en/breed/american-cocker-spaniel/"
+    },
+    "akc": {
+      "title": "American Kennel Club: Cocker Spaniel breed information",
+      "url": "https://www.akc.org/dog-breeds/cocker-spaniel/"
+    }
+  },
+  "facts": {
+    "origin": {
+      "value": "United States",
+      "src": [
+        "fci"
+      ]
+    },
+    "bred_for": {
+      "value": "Flushing gundog and companion",
+      "src": [
+        "fci"
+      ]
+    },
+    "height_cm": {
+      "value": [34, 39],
+      "src": [
+        "fci"
+      ]
+    },
+    "temperament": {
+      "value": "Even-tempered, merry and never timid",
+      "src": [
+        "fci"
+      ]
+    },
+    "coat": {
+      "value": "Silky, flat or slightly wavy medium-length coat; feathered ears, chest, belly and legs; black, solid colours or parti-colour",
+      "src": [
+        "fci"
+      ]
+    },
+    "energy": {
+      "value": "high",
+      "src": [
+        "rkc"
+      ],
+      "auto": true
+    },
+    "grooming": {
+      "value": "high",
+      "src": [
+        "rkc"
+      ],
+      "auto": true
+    },
+    "weight_kg": {
+      "value": [9, 13],
+      "src": [
+        "rkc"
+      ]
+    },
+    "lifespan_years": {
+      "value": [10, 14],
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "barking": {
+      "value": "moderate",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "shedding": {
+      "value": "moderate",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "trainability": {
+      "value": "high",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    }
+  },
+  "health": [
+    {
+      "condition": "Recommended health screening",
+      "note": "Breeding dogs of this breed are recommended to have: DNA test for progressive retinal atrophy (prcd-PRA); Eye testing (and gonioscopy for PLA) using the BVA/KC/ISDS Eye Scheme; Hip testing (for hip dysplasia) using the BVA/KC Hip Dysplasia Scheme. Ask the breeder for results.",
+      "src": [
+        "rkc"
+      ],
+      "auto": true
+    }
+  ],
+  "fun_facts": [
+    {
+      "text": "The American Cocker Spaniel is the smallest dog in the Sporting (gundog) Group.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "Small as it is, the standard describes it as capable of real speed combined with great endurance, with a keen urge to work.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "It shares its roots with the English Cocker through a famous black dog, Obo; his son Obo II, born in Canada in the late 1800s, sired many puppies.",
+      "src": [
+        "rkc"
+      ]
+    },
+    {
+      "text": "By the 1920s some American breeders were favouring more domed heads, shorter muzzles and fuller coats, and the type drifted away from the English Cocker.",
+      "src": [
+        "rkc"
+      ]
+    },
+    {
+      "text": "The American Kennel Club split the American and English Cockers into two separate breeds in 1945.",
+      "src": [
+        "rkc"
+      ]
+    },
+    {
+      "text": "Unlike the English Cocker, it has been bred almost entirely for the show ring and home life rather than fieldwork.",
+      "src": [
+        "rkc"
+      ]
+    },
+    {
+      "text": "Cocker Spaniels were first imported to North America in the 1880s.",
+      "src": [
+        "ckc"
+      ]
+    },
+    {
+      "text": "In Canada, the name American Cocker Spaniel has been used since 1947.",
+      "src": [
+        "ckc"
+      ]
+    },
+    {
+      "text": "Very people-oriented, American Cockers dislike being left on their own for long stretches.",
+      "src": [
+        "ckc"
+      ]
+    },
+    {
+      "text": "Its personality is summed up as merry and happy, but not yappy.",
+      "src": [
+        "ckc"
+      ]
+    }
+  ],
+  "_review_links": [
+    "https://en.wikipedia.org/wiki/Cocker_Spaniel"
+  ],
+  "_review_notes": "American Cocker Spaniel. Drafted from the FCI standard (no RKC page cached; no history section in the FCI text). Height converted from inches: ideal 15 in (males) / 14 in (females), +/- 0.5 in, i.e. 13.5-15.5 in = 34-39 cm; reviewer may prefer the ideal-only range. FCI gives no weight. Lifespan, energy, shedding, grooming and health need a trusted source. 2026-12-21: weight 9-13 kg added from the RKC page (FCI gives none). 2026-12-21 CKC: CKC dates the 'American Cocker Spaniel' name to 1947 (Canada); the RKC fact says the AKC split the breeds in 1945. Different bodies, probably both true; fact added with 'In Canada' wording.",
+  "_extracted": {
+    "fci": {
+      "temperament": "Equable in temperament with no suggestion of timidity.",
+      "general appearance": "The American Cocker Spaniel is the smallest member of the Sporting Group. He has a sturdy, compact body and a cleanly chiselled and refined head, with the overall dog in complete balance and of ideal size. He stands well up at the shoulder on straight forelegs with a topline sloping slightly toward strong, moderately bent, muscular quarters. He is a dog capable of considerable speed, combined with great endurance. Above all, he must be free and merry, sound, well balanced throughout and in action show a keen inclination to work. A dog well balanced in all parts is more desirable than a dog with strongly contrasting good points and faults.",
+      "size and weight": "The ideal height at the withers for an adult dog is 15 inches and for an adult bitch, 14 inches. Height may vary one half inch above or below this ideal. A dog whose height exceeds 15 1/2 inches or a bitch whose height exceeds 14 1/2 inches shall be disqualified. An adult dog whose height is less than 14 1/2 inches and an adult bitch whose height is less than 13 1/2 inches shall be penalized. Height is determined by a line perpendicular to the ground from the top of the shoulder blades, the dog standing naturally with its forelegs and lower hind legs parallel to the line of measurement."
+    },
+    "rkc": {
+      "Size": "Small",
+      "Exercise": "More than 2 hours per day",
+      "Grooming": "Every day",
+      "Coat length": "Long",
+      "Sheds": "Yes",
+      "Lifespan": "Over 10 years",
+      "Town or country": "Either"
+    },
+    "rkc_text": [
+      "The breed traces back to the same roots as the Cocker Spaniel in the blood of the famous black dog Obo, when his son Obo II was born in Canada in the late 19th century and became a prolific sire. Although the breed started in the USA as a continuation of English type, by the 1920’s there was a marked divergence with some American breeders selecting more domed heads, shorter muzzles and a more profuse coat. In 1936, the American Kennel Club provided classes for English type Cockers as a separate variety and in 1945 the AKC gave separate breed status to the two breeds – the Cocker Spaniel – as it is known in USA and the English Cocker Spaniel, the original basis of the breed before separation.",
+      "The Spaniel (American Cocker) is one of two Cocker Spaniel breeds recognised by the Kennel Club, alongside the English Cocker Spaniel, and is best known today for its striking coat, expressive eyes and affectionate, biddable nature.",
+      "This is a cheerful, people orientated breed that thrives on companionship. Developed largely as a show and companion dog rather than for fieldwork, the Spaniel (American Cocker) is typically gentle, eager to please, and well suited to family life, getting along well with children and other pets when properly socialised from an early age.",
+      "Their friendly, biddable temperament makes them relatively straightforward to train, particularly with consistent, reward based methods started early, though like many spaniels they can be sensitive to harsh handling.",
+      "Grooming is a significant part of daily life with this breed. Their long, silky coat comes in a wide range of colours, from solid black or white cocker spaniel coats through to buff, chocolate and various particolour combinations, and requires daily brushing to prevent matting, along with regular professional grooming to keep it in good condition.",
+      "With exercise needs of more than two hours a day, the Spaniel (American Cocker) is a genuinely active companion that benefits from a mix of walks and mental stimulation, so this isn't a breed suited to owners looking for a low maintenance pet.",
+      "Dogs that were originally trained to find live game and/or to retrieve game that had been shot and wounded. This group is divided into four categories - Retrievers, Spaniels, Hunt/Point/Retrieve, Pointers and Setters - although many of the breeds are capable of doing the same work as the other sub-groups. They make good companions, their temperament making them ideal all-round family dogs.",
+      "Category 0: Breeds with no NBS colour registration options. Read more about Colour Watch.",
+      "Non-breed-standard colour means that the colour is not accepted within the breed standard and whilst some dogs within the breed may be this colour it is advised to only select a dog that fits within the breed standards for all points.",
+      "Colour is only one consideration when picking a breed or individual dog, health and temperament should always be a priority over colour.",
+      "This breed can be affected by conformational concerns, more information can be found here.",
+      "You can also view the inbreeding coefficient calculation for a puppy's parents, or for a dog you're thinking of breeding from.",
+      "You can read more about the breeding for health framework here, and watch this space as we update and progress this framework to apply to your breed",
+      "There are a number of The Royal Kennel Club's rules and regulations that may prevent a litter from being registered, find out about our general and breed specific breeding restrictions below.",
+      "There are not currently any additional breed specific restrictions in place for this breed.",
+      "Looking for a Spaniel (American Cocker)? Explore our list of puppies and rescue dogs for sale near you.",
+      "Yes. Cocker Spaniel dogs, including the Spaniel (American Cocker), are typically affectionate, gentle and good with children, making them popular family companions when properly socialised.",
+      "No. Unlike the English Cocker Spaniel, which has established working lines still used for fieldwork, the Spaniel (American Cocker) has been developed almost entirely as a show and companion breed. Anyone specifically looking for a working cocker spaniel bred for fieldwork is better suited to a working strain of the English Cocker Spaniel instead.",
+      "The Spaniel (American Cocker) comes in a wide range of breed standard cocker spaniel colours, including black, a black and white cocker spaniel dog combination, chocolate, buff, red, sable, particolour and tricolour. A chocolate cocker spaniel dog is one of the more sought after colourings, though colour should always be a secondary consideration to health and temperament. A full list of recognised colours for this breed is available in the Colour Watch section of this page.",
+      "Yes. Black cocker spaniel puppies and brown cocker spaniel puppies (known as chocolate under the breed standard) are both recognised colours for the Spaniel (American Cocker), along with a range of other colours and particolour combinations. Visit our Find a Puppy service to search for available puppies by colour and location.",
+      "Cocker spaniel weight for the Spaniel (American Cocker) typically falls between 9kg and 13kg, with males generally at the higher end of the range and females slightly lighter. The cocker spaniel average weight is lower than that of the English Cocker Spaniel, reflecting the American variety's more compact build.",
+      "Yes. Cocker spaniels show regularly at events across the UK, and the Spaniel (American Cocker) is a popular show type cocker spaniel thanks to its glamorous coat and elegant outline. Anyone considering cocker spaniel show puppies should look for a breeder who prioritises health screening alongside conformation.",
+      "Use our Find a Club service to locate a breed club who can offer support and advice for the breed you're interested in.",
+      "The Royal Kennel Club's Find a Puppy service connects you with breeders who have puppies available. Search our register, and let's help you find your new best friend.",
+      "At Royal Kennel Club Pet Insurance, we want you to focus on getting the best possible treatment for your dog without worrying about the cost."
+    ],
+    "ckc_text": {
+      "Summary": "The American Cocker is a happy, sturdy sporting spaniel, small to medium in size. Faithful and easy to train, they win hearts with their soft, beautiful expression. They are versatile and enjoy work in the field, show, performance and obedience rings.",
+      "Origin": "When Cocker Spaniels were imported to North America in the 1880s, the breed gradually changed to become a smaller dog, higher on leg, shorter in back with a sloping topline, shorter muzzle, domed skull, heavier coat and profuse leg furnishings. In 1947 the breed was named the American Cocker Spaniel, which it is how it is now known as in Canada.",
+      "Temperament": "Merry, outgoing, friendly and happy but not yappy are all apt descriptions of the American Cocker’s personality.",
+      "Activity Level": "The American Cocker shows speed and endurance and is keen to work and learn. Some cockers continue to work in the field, while others participate in various performance activities. All enjoy life as loved home pets.",
+      "Coat": "The silky coat is flat or slightly wavy and of medium length on the body. The ears, chest, abdomen and legs are well feathered. The hair on the head is short and fine.",
+      "Colour": "Black, Black & tan, Black & white, Black white & tan, Blue roan, Blue roan & tan, Brown, Brown & tan, Brown & white, Brown roan, Brown white & tan, Buff, Buff & white, Chocolate, Gold, Gold & white, Liver roan & tan, Mahogany, Mahogany & white, Red, Red & white, Red roan, Sable, Sable & white, Silver",
+      "Grooming": "The silky coat needs frequent brushing. Some trimming is done on the head, throat and around the feet. Eyes and ears should be checked regularly and cleaned as necessary.",
+      "Training, Socialization & Breed Specific Traits": "American cockers are very much people-oriented dogs. They need to be properly socialized from a young age. They thrive on attention and have a life-long desire to be with their chosen people/families. They do not like being left alone for long, extended periods.",
+      "Health": "It is recommended that American Cockers undergo an annual veterinary exam with special attention to eye and ear care. Cockers used for breeding should undergo annual eye exams by a veterinary ophthalmologist. They should also be x-rayed and screened for hips, patellas and elbows. Thyroid and Von Willebrand tests are also recommended. Cockers younger than two years should not be used for breeding."
+    },
+    "akc_text": {
+      "Summary": "The merry and frolicsome Cocker Spaniel, with his big, dreamy eyes and impish personality, is one of the world’s best-loved breeds. They were developed as hunting dogs, but Cockers gained their wide popularity as all-around companions.",
+      "General Appearance": "The Cocker Spaniel is the smallest member of the Sporting Group. He has a sturdy, compact body and a cleanly chiseled and refined head, with the overall dog in complete balance and of ideal size. He stands well up at the shoulder on straight forelegs with a topline sloping slightly toward strong, moderately bent, muscular quarters. He is a dog capable of considerable speed, combined with great endurance. Above all, he must be free and merry, sound, well balanced throughout and in action show a keen inclination to work. A dog well balanced in all parts is more desirable than a dog with strongly contrasting good points and faults.",
+      "Coat": "On the head, short and fine; on the body, medium length, with enough undercoating to give protection. The ears, chest, abdomen and legs are well feathered, but not so excessively as to hide the Cocker Spaniel's true lines and movement or affect his appearance and function as a moderately coated sporting dog. The texture is most important. The coat is silky, flat or slightly wavy and of a texture which permits easy care. Excessive coat or curly or cottony textured coat shall be severely penalized. Use of electric clippers on the back coat is not desirable. Trimming to enhance the dog's true lines should be done to appear as natural as possible."
+    }
+  },
+  "_provisional": true
+}

@@ -1,0 +1,87 @@
+{
+  "id": "pineapple_carrot_oat_cookies",
+  "status": "draft",
+  "title": "Pineapple & carrot oat cookies",
+  "summary": "Chewy oat cookies with a little finely chopped fresh pineapple and grated carrot.",
+  "kind": "treat",
+  "ingredients": [
+    {
+      "ingredient": "pineapple",
+      "grams": 80,
+      "note": "fresh, skin and core removed, finely chopped"
+    },
+    {
+      "ingredient": "carrot",
+      "grams": 80,
+      "note": "peeled, finely grated"
+    },
+    {
+      "ingredient": "oats_dry",
+      "grams": 170,
+      "note": "blended into oat flour"
+    },
+    {
+      "ingredient": "egg_for_baking",
+      "grams": 50,
+      "note": "1 egg"
+    }
+  ],
+  "steps": [
+    "Heat the oven to 180 °C (350 °F) and line a baking tray with baking paper.",
+    "Mix the pineapple, carrot, oat flour and egg into a soft dough.",
+    "Drop small spoonfuls onto the tray and flatten slightly.",
+    "Bake 18–20 minutes until golden and set; cool completely."
+  ],
+  "active_minutes": 15,
+  "passive_minutes": 20,
+  "yield": {
+    "count": 36,
+    "unit": "cookie"
+  },
+  "life_stages": [
+    "adult",
+    "senior"
+  ],
+  "tags": [
+    "baked",
+    "chewy",
+    "summer",
+    "make_ahead"
+  ],
+  "storage": "Keep in an airtight container in the fridge for up to a week, or freeze for up to a month.",
+  "sources": {
+    "akc_eggs": {
+      "title": "AKC: Can Dogs Eat Eggs? Benefits, Risks, and How to Feed Them",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-eggs/"
+    },
+    "akc_oatmeal": {
+      "title": "AKC: Can Dogs Eat Oatmeal? Is Oatmeal Good for Dogs?",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-oatmeal/"
+    },
+    "akc_pineapple": {
+      "title": "AKC: Can Dogs Eat Pineapple?",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-pineapple/"
+    }
+  },
+  "safety_notes": [
+    {
+      "text": "Use fresh pineapple with skin and core removed, never canned in syrup; a large amount can upset the stomach.",
+      "src": [
+        "akc_pineapple"
+      ]
+    },
+    {
+      "text": "Pick plain oats with no added sugar.",
+      "src": [
+        "akc_oatmeal"
+      ]
+    },
+    {
+      "text": "Bake until the egg is cooked all the way through; add no seasoning.",
+      "src": [
+        "akc_eggs"
+      ]
+    }
+  ],
+  "image_prompt": "Small chewy oat cookies with yellow pineapple bits and orange carrot shreds, on a cooling rack."
+}

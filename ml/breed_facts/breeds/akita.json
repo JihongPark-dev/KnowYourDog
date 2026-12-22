@@ -1,0 +1,219 @@
+{
+  "id": "akita",
+  "status": "verified",
+  "reviewed_by": "JihongPark-dev (provisional: owner sign-off, not checked line by line)",
+  "reviewed_on": "2026-12-20",
+  "sources": {
+    "fci": {
+      "title": "FCI breed standard No. 255: Akita",
+      "url": "https://www.fci.be/Nomenclature/Standards/255g05-en.pdf"
+    },
+    "rkc": {
+      "title": "The Royal Kennel Club: Akita breed information",
+      "url": "https://www.royalkennelclub.com/search/breeds-a-to-z/breeds/utility/japanese-akita-inu/"
+    },
+    "ckc": {
+      "title": "Canadian Kennel Club: Akita breed information",
+      "url": "https://www.ckc.ca/en/breed/japanese-akita/"
+    },
+    "akc": {
+      "title": "American Kennel Club: Akita breed information",
+      "url": "https://www.akc.org/dog-breeds/japanese-akitainu/"
+    }
+  },
+  "facts": {
+    "height_cm": {
+      "value": [61.0, 67.0],
+      "src": [
+        "fci"
+      ],
+      "auto": true
+    },
+    "origin": {
+      "value": "Japan",
+      "src": [
+        "fci"
+      ],
+      "auto": true
+    },
+    "bred_for": {
+      "value": "Companion dog; descends from bear-hunting Akita Matagi dogs of northern Japan",
+      "src": [
+        "fci"
+      ]
+    },
+    "temperament": {
+      "value": "Composed, faithful, docile and receptive",
+      "src": [
+        "fci"
+      ]
+    },
+    "coat": {
+      "value": "Harsh, straight outer coat over a soft, dense undercoat; colours carry whitish 'urajiro' shading underneath",
+      "src": [
+        "fci"
+      ]
+    },
+    "energy": {
+      "value": "high",
+      "src": [
+        "rkc"
+      ],
+      "auto": true
+    },
+    "grooming": {
+      "value": "moderate",
+      "src": [
+        "rkc"
+      ],
+      "auto": true
+    },
+    "lifespan_years": {
+      "value": [10, 12],
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "barking": {
+      "value": "moderate",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "shedding": {
+      "value": "high",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "trainability": {
+      "value": "low",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    }
+  },
+  "health": [
+    {
+      "condition": "Recommended health screening",
+      "note": "Breeding dogs of this breed are recommended to have: DNA test for amelogenesis imperfecta/ familial enamel hypoplasia (AI/FEH); Elbow testing (for elbow dysplasia) using the BVA/KC Elbow Dysplasia Scheme; Hip testing (for hip dysplasia) using the BVA/KC Hip Dysplasia Scheme. Ask the breeder for results.",
+      "src": [
+        "rkc"
+      ],
+      "auto": true
+    }
+  ],
+  "fun_facts": [
+    {
+      "text": "In 1931, nine outstanding Akitas were officially named 'Natural Monuments' in Japan.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "During World War II police seized most dogs except German Shepherds, so some owners crossed their Akitas with German Shepherds to save them.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "Japan originally had only small and medium-sized dogs; there were no large native breeds.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "From 1868 Akita Matagi dogs were crossed with Tosas and Mastiffs: they grew larger but lost some of their spitz look.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "Dog fighting was banned in Japan in 1908, yet the Akita was kept and developed as a large Japanese breed.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "After the war Akitas existed as three types (Matagi, fighting and Shepherd); breeders crossed back to Matagi Akitas to restore the original dog.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "In the show ring, a black mask on the face disqualifies a Japanese Akita.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "The Royal Kennel Club describes the Akita Inu as the original Japanese Akita, a dog that has changed very little over the centuries.",
+      "src": [
+        "rkc"
+      ]
+    },
+    {
+      "text": "It probably descends from spitz-type dogs that reached Japan's northern mountains about 300 years ago; its wedge head, small pricked ears and curled tail are spitz traits.",
+      "src": [
+        "rkc"
+      ]
+    },
+    {
+      "text": "Its ancestors were regional hunting dogs used on bear, boar and deer in Japan's Akita region.",
+      "src": [
+        "ckc"
+      ]
+    }
+  ],
+  "_review_links": [
+    "https://en.wikipedia.org/wiki/Akita_(dog_breed)"
+  ],
+  "_review_notes": "Drafted from the FCI standard and Royal Kennel Club page. Weight omitted: FCI gives no weight. Lifespan omitted: RKC only states 'Over 10 years' (not a range); add from a vet source (e.g. VetCompass). 2026-12-21: removed RKC values: the RKC 'Akita' page is the American type (now american_akita); re-filled from 'Japanese Akita Inu'. 2026-12-21: (superseded by the later note) the RKC cache briefly held the American-type page; RKC fun facts were added only after the Japanese Akita Inu page was cached. 2026-12-21 (later): stale cache cleared; the Japanese Akita Inu RKC page is now fetched (energy/grooming/health re-filled from it). Its text can supply more fun facts. 2026-12-21: RKC says the Akita Inu has changed little for centuries, while FCI describes Mastiff/Tosa crosses from 1868 and a post-war restoration; both kept as stated, check wording.",
+  "_extracted": {
+    "fci": {
+      "brief historical summary": "Originally Japanese dogs were small to medium in size and no large breeds existed. Since 1603 in the Akita region, Akita Matagis (medium-sized bear-hunting dogs) were used as fighting dogs. From 1868 Akita Matagis were crossed with Tosas and Mastiffs. Consequently, the size of this breed increased but characteristics associated with Spitz type were lost. In 1908 dog fighting was prohibited, but this breed was nevertheless preserved and improved as a large Japanese breed. As a result, nine superior examples of this breed were designated as « Natural Monuments » in 1931. During World War II (1939-1945), it was common to use dogs as a source of fur for military garments. The police ordered the capture and confiscation of all dogs other than German Shepherd Dogs used for military purposes. Some fanciers tried to circumvent the order by crossbreeding their dogs with German Shepherd Dogs. When World War II ended, Akitas had been drastically reduced in number and existed as three distinct types; 1) Matagi Akitas, 2) fighting Akitas, and 3) Shepherd Akitas. This created a very confusing situation in the breed. During the restoration process of the pure breed after the war., Kongo-go, a dog of the Dewa line, which exhibited characteristics of the Mastiff and German Shepherd. However, sensible learned fanciers did not approve of this type as a proper Japanese breed, so they made efforts to eliminate the strain old foreign breeds by crossbreeding with Matagi Akitas for the purpose of re",
+      "temperament": "The temperament is composed, faithful, docile and receptive.",
+      "general appearance": "Large-sized dog, sturdily built, well balanced and with much substance; secondary sex characteristics strongly marked, with high nobility and dignity in modesty; constitution tough.",
+      "size and weight": "Height at the withers: Dogs : 67 cm, bitches : 61 cm. There is a tolerance of 3 cm more or less."
+    },
+    "rkc": {
+      "Size": "Large",
+      "Exercise": "More than 2 hours per day",
+      "Grooming": "More than once a week",
+      "Coat length": "Short",
+      "Sheds": "Yes",
+      "Lifespan": "Over 10 years",
+      "Town or country": "Either"
+    },
+    "rkc_text": [
+      "The Akita Inu is the original Akita as found in Japan and has remained remarkably unchanged for centuries. It is thought that the Akita Inu was founded on spitz type dogs which found their way to the Northern mountainous regions of Japan around three centuries ago. The wedge-shaped head, small erect ears, protective coat and curled tail are all spitz features.",
+      "Category 0: Breeds with no NBS colour registration options. Read more about Colour Watch.",
+      "Non-breed-standard colour means that the colour is not accepted within the breed standard and whilst some dogs within the breed may be this colour it is advised to only select a dog that fits within the breed standards for all points.",
+      "Colour is only one consideration when picking a breed or individual dog, health and temperament should always be a priority over colour.",
+      "You can also view the inbreeding coefficient calculation for a puppy's parents, or for a dog you're thinking of breeding from.",
+      "You can read more about the breeding for health framework here, and watch this space as we update and progress this framework to apply to your breed",
+      "Currently no points of concern specific to this breed have been identified for special attention by judges, other than those covered routinely by The Kennel Club's breed standard.",
+      "There are not currently any additional breed specific restrictions in place for this breed.",
+      "Looking for a Japanese Akita Inu? Explore our list of puppies and rescue dogs for sale near you.",
+      "Use our Find a Club service to locate a breed club who can offer support and advice for the breed you're interested in.",
+      "The Royal Kennel Club's Find a Puppy service connects you with breeders who have puppies available. Search our register, and let's help you find your new best friend.",
+      "At Royal Kennel Club Pet Insurance, we want you to focus on getting the best possible treatment for your dog without worrying about the cost."
+    ],
+    "ckc_text": {
+      "Origin": "Descending from regional bear, boar and deer hunting dogs of the Akita region of Japan, the Japanese Akita was restored by fanciers following World War II. They succeeded in stabilizing the pure strain of the breed as known today.",
+      "Temperament": "The Japanese Akita is composed, faithful, docile and receptive.",
+      "Activity Level": "Active and agile, this breed enjoys lots of outdoor exercise. The Japanese Akita makes a wonderful on leash hiking companion.",
+      "Coat": "The Japanese Akita has a double coat with an outer coat is harsh and straight and an undercoat that is soft and dense.",
+      "Colour": "Brindle, Red Fawn, Sesame & white markings, White",
+      "Grooming": "Regular nail trims and weekly brushing will keep the Japanese Akita looking and feeling good. Expect heavy shedding twice a year."
+    },
+    "akc_text": {
+      "Summary": "The AKC is the recognized and trusted expert in breed, health and training information for dogs."
+    }
+  },
+  "_provisional": true
+}

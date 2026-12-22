@@ -1,0 +1,70 @@
+{
+  "id": "senior_turkey_zucchini_mince",
+  "status": "draft",
+  "title": "Soft turkey & zucchini mince",
+  "summary": "Finely minced turkey simmered with zucchini until everything is soft and spoonable.",
+  "kind": "topper",
+  "ingredients": [
+    {
+      "ingredient": "turkey_breast",
+      "grams": 150,
+      "note": "cooked, boneless, skinless"
+    },
+    {
+      "ingredient": "zucchini",
+      "grams": 150,
+      "note": "washed, finely diced"
+    },
+    {
+      "ingredient": "water",
+      "grams": 300
+    }
+  ],
+  "steps": [
+    "Simmer the turkey breast in the water until cooked through with no pink inside, then lift it out.",
+    "Simmer the diced zucchini in the same water for about 8 minutes, until very soft.",
+    "Mince the turkey finely and stir it into the zucchini with a few spoonfuls of the cooking water.",
+    "Mash lightly with a fork and cool to lukewarm before serving."
+  ],
+  "active_minutes": 15,
+  "passive_minutes": 25,
+  "yield": {
+    "count": 12,
+    "unit": "tablespoon"
+  },
+  "life_stages": [
+    "adult",
+    "senior"
+  ],
+  "tags": [
+    "stovetop",
+    "soft",
+    "high_protein"
+  ],
+  "storage": "Refrigerate in a sealed container and use within 3 days, or freeze for up to a month.",
+  "sources": {
+    "akc_turkey": {
+      "title": "AKC: Can Dogs Eat Turkey? Benefits, Risks, and Safety Tips",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-turkey/"
+    },
+    "akc_zucchini": {
+      "title": "AKC: Can Dogs Eat Zucchini?",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-zucchini/"
+    }
+  },
+  "safety_notes": [
+    {
+      "text": "Use plain turkey breast with the skin, fat and bones removed.",
+      "src": [
+        "akc_turkey"
+      ]
+    },
+    {
+      "text": "Use plain zucchini chopped small; skip zucchini bread and seasoned dishes.",
+      "src": [
+        "akc_zucchini"
+      ]
+    }
+  ],
+  "image_prompt": "A small bowl of finely minced turkey mixed with soft green zucchini pieces, moist and spoonable, on a light wooden table."
+}

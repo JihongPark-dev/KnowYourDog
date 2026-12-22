@@ -1,0 +1,235 @@
+{
+  "id": "border_terrier",
+  "status": "verified",
+  "reviewed_by": "JihongPark-dev (provisional: owner sign-off, not checked line by line)",
+  "reviewed_on": "2026-12-21",
+  "sources": {
+    "fci": {
+      "title": "FCI breed standard No. 10: Border Terrier",
+      "url": "https://www.fci.be/Nomenclature/Standards/010g03-en.pdf"
+    },
+    "rkc": {
+      "title": "The Royal Kennel Club: Border Terrier breed information",
+      "url": "https://www.royalkennelclub.com/search/breeds-a-to-z/breeds/terrier/border-terrier/"
+    },
+    "ckc": {
+      "title": "Canadian Kennel Club: Border Terrier breed information",
+      "url": "https://www.ckc.ca/en/breed/border-terrier/"
+    },
+    "akc": {
+      "title": "American Kennel Club: Border Terrier breed information",
+      "url": "https://www.akc.org/dog-breeds/border-terrier/"
+    }
+  },
+  "facts": {
+    "origin": {
+      "value": "Great Britain (Scottish–English border)",
+      "src": [
+        "fci",
+        "rkc"
+      ]
+    },
+    "bred_for": {
+      "value": "Working terrier; earth dog with the Border Foxhounds",
+      "src": [
+        "fci",
+        "rkc"
+      ]
+    },
+    "weight_kg": {
+      "value": [5.1, 7.1],
+      "src": [
+        "fci"
+      ],
+      "auto": true
+    },
+    "energy": {
+      "value": "moderate",
+      "src": [
+        "rkc"
+      ],
+      "auto": true
+    },
+    "grooming": {
+      "value": "moderate",
+      "src": [
+        "rkc"
+      ],
+      "auto": true
+    },
+    "temperament": {
+      "value": "Active and game; adapts well to family life",
+      "src": [
+        "fci",
+        "rkc"
+      ]
+    },
+    "coat": {
+      "value": "Harsh, dense coat with a close undercoat; red, wheaten, blue and tan, or grizzle and tan",
+      "src": [
+        "fci"
+      ]
+    },
+    "lifespan_years": {
+      "value": [12, 15],
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "barking": {
+      "value": "moderate",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "shedding": {
+      "value": "low",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "trainability": {
+      "value": "high",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    }
+  },
+  "health": [
+    {
+      "condition": "Recommended health screening",
+      "note": "Breeding dogs of this breed are recommended to have: DNA test for spongiform leucoencephalomyelopathy (SLEM).. Ask the breeder for results.",
+      "src": [
+        "rkc"
+      ],
+      "auto": true
+    }
+  ],
+  "fun_facts": [
+    {
+      "text": "Though small enough to go to ground, the Border Terrier is expected to be able to keep up with a horse.",
+      "src": [
+        "fci",
+        "ckc"
+      ]
+    },
+    {
+      "text": "Around 1880 the breed took its name from the Northumberland–Scotland borders, where it worked with the Border Foxhounds.",
+      "src": [
+        "rkc"
+      ]
+    },
+    {
+      "text": "Locally it was also known as the Reedwater Terrier and the Coquetdale Terrier.",
+      "src": [
+        "rkc"
+      ]
+    },
+    {
+      "text": "Still a working terrier at heart, it is popular in the countryside but also adapts to town and city life.",
+      "src": [
+        "rkc"
+      ]
+    },
+    {
+      "text": "Its birthplace is believed to be Coquetdale, a valley in Northumberland.",
+      "src": [
+        "ckc"
+      ]
+    },
+    {
+      "text": "Before the mid-1800s, northern England's working terriers were so mixed that no single breed can be traced further back.",
+      "src": [
+        "ckc"
+      ]
+    },
+    {
+      "text": "Its job was to tackle the hill foxes that preyed on farmers' livestock.",
+      "src": [
+        "ckc"
+      ]
+    },
+    {
+      "text": "Its head is traditionally described as otter-like, after the British river otter.",
+      "src": [
+        "ckc"
+      ]
+    },
+    {
+      "text": "Rather than being clipped, its coat is usually hand-stripped at least twice a year.",
+      "src": [
+        "ckc"
+      ]
+    },
+    {
+      "text": "It's described as obedient and easy to train, by terrier standards at least.",
+      "src": [
+        "ckc"
+      ]
+    }
+  ],
+  "_extracted": {
+    "fci": {
+      "temperament": "Combining activity with gameness.",
+      "general appearance": "Essentially a working terrier. Capable of following a horse.",
+      "size and weight": "Males: 5,9-7,1 kg; females 5,1-6,4 kg."
+    },
+    "rkc": {
+      "Size": "Small",
+      "Exercise": "Up to 1 hour per day",
+      "Grooming": "More than once a week",
+      "Coat length": "Short",
+      "Sheds": "Yes",
+      "Lifespan": "Over 12 years",
+      "Town or country": "Either"
+    },
+    "rkc_text": [
+      "\"Essentially a working terrier\" says the standard and the breed remains so, hugely popular in the country for his gameness, but adapting also to family life in the town and city. The borders of Northumberland and Scotland gave the breed its name around 1880 after he was used as the earth dog with the Border Foxhounds. He had also earned the local names of the Reedwater Terrier and the Coquetdale Terrier.",
+      "Border Terriers are intelligent, affectionate and good natured dogs, prized as much for their friendly family temperament today as for their working history as fox terriers. Bred to run alongside foxhounds, they tend to be less dog aggressive than many other terrier breeds and generally get along well with other dogs when properly socialised.",
+      "They retain a strong prey drive and a natural instinct to dig and chase, so recall training and secure fencing are essential. Smaller pets such as rats or rabbits may be seen as prey unless introductions are made carefully from puppyhood.",
+      "Despite this independent streak, Border Terriers are eager to please and are considered one of the easier terrier breeds to train, particularly with consistent, reward based methods started early. They thrive on being part of family life and do not do well left alone for long periods or kept purely as an outdoor dog.",
+      "Exercise needs are moderate to high for their size, generally at least one hour a day, and they benefit from both physical exercise and mental stimulation to prevent boredom related behaviours such as digging or chewing. Anyone researching the Border Terrier as a potential family pet should be prepared for a lively, engaged companion rather than a low maintenance lap dog.",
+      "Dogs originally bred and used for hunting vermin. 'Terrier' comes from the Latin word Terra, meaning earth. This hardy collection of dogs were selectively bred to be extremely brave and tough, and to pursue fox, badger, rat and otter (to name but a few) above and below ground. Dogs of terrier type have been known here since ancient times, and as early as the Middle Ages, these game breeds were portrayed by writers and painters.",
+      "Category 0: Breeds with no NBS colour registration options. Read more about Colour Watch.",
+      "Non-breed-standard colour means that the colour is not accepted within the breed standard and whilst some dogs within the breed may be this colour it is advised to only select a dog that fits within the breed standards for all points.",
+      "Colour is only one consideration when picking a breed or individual dog, health and temperament should always be a priority over colour.",
+      "You can also view the inbreeding coefficient calculation for a puppy's parents, or for a dog you're thinking of breeding from.",
+      "You can read more about the breeding for health framework here, and watch this space as we update and progress this framework to apply to your breed",
+      "Currently no points of concern specific to this breed have been identified for special attention by judges, other than those covered routinely by The Kennel Club's breed standard.",
+      "There are a number of The Royal Kennel Club's rules and regulations that may prevent a litter from being registered, find out about our general and breed specific breeding restrictions below.",
+      "The Border Terrier is one of the few breeds where the working line and show line remain closely aligned, but there are some meaningful differences worth understanding before choosing a puppy.",
+      "Working line Border Terriers are bred primarily for functional ability, running with foxhound packs and going to ground after fox. They tend to be leaner, harder in coat and often slightly smaller, prioritising stamina, agility and prey drive over close conformation to the breed standard.",
+      "Show line Border Terriers are bred to the Kennel Club breed standard, with more emphasis on conformation, coat colour and ring presentation. They generally have a calmer temperament suited to family life and showing, though the standard itself still describes the Border Terrier as ‘essentially a working terrier’, so even show bred dogs typically retain strong instincts and stamina.",
+      "Prospective owners should ask breeders about the working or show background of a puppy's parents, as this can give a useful indication of temperament, energy levels and prey drive. Working bred puppies are often more independent and driven, while show bred puppies can be somewhat calmer and easier to manage in a family setting.",
+      "There are not currently any additional breed specific restrictions in place for this breed.",
+      "Looking for a Border Terrier? Explore our list of puppies and rescue dogs for sale near you.",
+      "Yes. Border Terriers are affectionate, loyal and good with children, and their adaptable nature makes them well suited to both town and country life.",
+      "A Border Terrier needs at least one hour of exercise a day. As an active working breed, they benefit from a mix of walks, play and mental stimulation to stay content.",
+      "Yes, Border Terriers are generally easy to train and eager to please, though their strong prey drive means recall work should start early and continue consistently throughout their life.",
+      "Border Terriers are most commonly seen in red, wheaten, and grizzle shades, as well as blue and tan, all of which are recognised under the Kennel Club breed standard. Black Border Terriers are sometimes advertised, but black is not a recognised breed standard colour for this breed, so prospective buyers are advised to check with a reputable breeder, or the Kennel Club, before assuming this is a standard variation.",
+      "The Royal Kennel Club's Find a Puppy service lists registered breeders with a Border Terrier litter currently available, as well as rescue dogs looking for a new home, helping you find Border Terrier puppies for sale near you from breeders who carry out recommended health screening.",
+      "Working Border Terriers are bred for stamina and prey drive to support fox hunting, while show Border Terriers are bred to the Kennel Club standard with a greater focus on conformation and temperament suited to family and show life. See the Working vs Show section above for more detail."
+    ],
+    "ckc_text": {
+      "Summary": "Developed in the north of England, the Border Terrier takes his name from the Border counties of England and Scotland where he was used to hunt the fox that preyed on farmers’ livestock.",
+      "Origin": "Before the mid-19th century, the working terriers in the north of England were so intermingled that it is impossible to trace a particular breed further back. The birthplace of the Border Terrier is believed to be the Northumberland valley of Coquetdale and at one time the breed was known as the Coquetdale Terrier. Farmers and shepherds needed a game terrier with sufficient leg to follow a horse in the rugged hill country but small enough to be able to go to ground after marauding hill foxes. Courageous enough to kill his quarry in the den or bolt him from his lair, yet able to fit in comfortably at home when work was done. Selective breeding for the necessary qualities led to the development of the Border Terrier. and enabled him to do his job with the least amount of injury to himself and with the greatest amount of efficiency possible. With his characteristic otter* head, implacable determination, boundless courage and overall good temper, the Border Terrier is a neat unspoiled breed that is equally at home in the field or the home. *British river otter",
+      "Temperament": "The Border Terrier is good-tempered, affectionate, obedient and easily trained (for a terrier). He is equally at home with his family or in the field where he’s game as they come, hard as nails and driving in attack on vermin.",
+      "Activity Level": "The breed is noted for being active and agile. His body posture is ‘at the alert’ and he displays determination and fearlessness. While the Border Terrier can adapt well to city or country living, he needs a daily walk to keep him physically and mentally strong.",
+      "Coat": "The breed sports a very wiry and somewhat broken outer coat that lies close to the body. Beneath that is a short and dense undercoat.",
+      "Colour": "Blue & tan, Grizzle & tan, Red, Wheaten",
+      "Grooming": "Although it is sometimes possible to keep a Border Terrier’s coat tidy with frequent raking and combing, it is far more common for them to be stripped (not clipped) at least twice a year and new owners should be prepared for this.",
+      "Training, Socialization & Breed Specific Traits": "Border Terriers are expected to be aggressive but only when facing aggressive quarry. Owners need to be mindful of this characteristic and ensure appropriate socialization from a young age to prevent undesirable behaviour around other dogs."
+    },
+    "akc_text": {
+      "Summary": "Admirers of the upbeat and agile Border Terrier cherish their breed’s reputation as a tough, no-frills working terrier. These plucky, happy, and affectionate dogs are popular pets in town and country. The wiry coat is an easy keeper.",
+      "Coat": "A short and dense undercoat covered with a very wiry and somewhat broken topcoat which should lie closely, but it must not show any tendency to curl or wave. With such a coat a Border should be able to be exhibited almost in his natural state, nothing more in the way of trimming being needed than a tidying up of the head, neck and feet. Hide very thick and loose fitting.",
+      "General Appearance": "He is an active terrier of medium bone, strongly put together, suggesting endurance and agility, but rather narrow in shoulder, body and quarter. The body is covered with a somewhat broken though close-fitting and intensely wiry jacket. The characteristic \"otter\" head with its keen eye, combined with a body poise which is \"at the alert,\" gives a look of fearless and implacable determination characteristic of the breed. Since the Border Terrier is a working terrier of a size to go to ground and able, within reason, to follow a horse, his conformation should be such that he be ideally built to do his job. No deviations from this ideal conformation should be permitted, which would impair his usefulness in running his quarry to earth and in bolting it therefrom. For this work he must be alert, active and agile, and capable of squeezing through narrow apertures and rapidly traversing any kind of terrain. His head, \"like that of an otter,\" is distinctive, and his temperament ideally exemplifies that of a terrier."
+    }
+  },
+  "_review_notes": "FCI standard is very brief (no history, no height). Lifespan omitted: RKC only states 'Over 12 years'.",
+  "_provisional": true
+}

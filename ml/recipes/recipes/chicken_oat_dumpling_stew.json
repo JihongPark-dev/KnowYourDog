@@ -1,0 +1,96 @@
+{
+  "id": "chicken_oat_dumpling_stew",
+  "status": "draft",
+  "title": "Chicken stew with oat dumplings",
+  "summary": "Chicken, celery and pea stew topped with little oat-and-egg dumplings, a winter warmer to share occasionally as part of a meal.",
+  "kind": "special_meal",
+  "ingredients": [
+    {
+      "ingredient": "chicken_breast",
+      "grams": 180,
+      "note": "cooked, boneless, diced"
+    },
+    {
+      "ingredient": "celery",
+      "grams": 50,
+      "note": "chopped small"
+    },
+    {
+      "ingredient": "peas",
+      "grams": 60,
+      "note": "frozen"
+    },
+    {
+      "ingredient": "oats_dry",
+      "grams": 60,
+      "note": "blended into oat flour"
+    },
+    {
+      "ingredient": "egg_for_baking",
+      "grams": 50,
+      "note": "1 egg, beaten"
+    },
+    {
+      "ingredient": "water",
+      "grams": 500
+    }
+  ],
+  "steps": [
+    "Simmer the celery and peas in the water for 10 minutes, then add the diced cooked chicken.",
+    "Mix the oat flour and beaten egg into a soft dough and roll it into marble-sized balls.",
+    "Drop the dumplings into the simmering stew, cover and cook for 10 minutes until firm and cooked through.",
+    "Cool to lukewarm and cut dumplings in half for small dogs.",
+    "Serve it now and then in place of part of a regular meal; it is not a complete diet."
+  ],
+  "active_minutes": 20,
+  "passive_minutes": 25,
+  "yield": {
+    "count": 5,
+    "unit": "portion"
+  },
+  "life_stages": [
+    "adult",
+    "senior"
+  ],
+  "tags": [
+    "stovetop",
+    "high_protein",
+    "winter"
+  ],
+  "storage": "Refrigerate in a sealed container and use within 3 days.",
+  "sources": {
+    "akc_chicken": {
+      "title": "AKC: Can Dogs Eat Chicken?",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-chicken/"
+    },
+    "akc_eggs": {
+      "title": "AKC: Can Dogs Eat Eggs? Benefits, Risks, and How to Feed Them",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-eggs/"
+    },
+    "akc_peas": {
+      "title": "AKC: Can Dogs Eat Peas?",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-peas/"
+    }
+  },
+  "safety_notes": [
+    {
+      "text": "Use plain cooked chicken with no bones and no seasoning.",
+      "src": [
+        "akc_chicken"
+      ]
+    },
+    {
+      "text": "The egg is baked all the way through; add no seasoning.",
+      "src": [
+        "akc_eggs"
+      ]
+    },
+    {
+      "text": "Use fresh or frozen peas, not canned ones, which are too salty.",
+      "src": [
+        "akc_peas"
+      ]
+    }
+  ],
+  "image_prompt": "A rustic bowl of chicken stew with celery and green peas, topped with small round oat dumplings."
+}

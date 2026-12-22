@@ -1,0 +1,66 @@
+{
+  "id": "frozen_cantaloupe_banana_pops",
+  "status": "draft",
+  "title": "Frozen cantaloupe & banana pops",
+  "summary": "Ripe cantaloupe blended with banana and frozen into small pastel pops for hot afternoons.",
+  "kind": "treat",
+  "ingredients": [
+    {
+      "ingredient": "cantaloupe",
+      "grams": 200,
+      "note": "rind and seeds removed"
+    },
+    {
+      "ingredient": "banana",
+      "grams": 120,
+      "note": "1 medium, peeled"
+    }
+  ],
+  "steps": [
+    "Cut the rind off the cantaloupe, scoop out all the seeds and chop the flesh.",
+    "Blend the melon and banana until smooth.",
+    "Pour into a small silicone mould or ice-cube tray and freeze until solid, about 4 hours."
+  ],
+  "active_minutes": 10,
+  "passive_minutes": 240,
+  "yield": {
+    "count": 20,
+    "unit": "bite"
+  },
+  "life_stages": [
+    "adult",
+    "senior"
+  ],
+  "tags": [
+    "frozen",
+    "no_cook",
+    "summer",
+    "make_ahead"
+  ],
+  "storage": "Keep frozen in a sealed container; use within a month.",
+  "sources": {
+    "akc_banana": {
+      "title": "AKC: Can Dogs Eat Bananas? Benefits, Risks, and Safe Serving Tips",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-bananas/"
+    },
+    "akc_cantaloupe": {
+      "title": "AKC: Can Dogs Eat Cantaloupe?",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-cantaloupe/"
+    }
+  },
+  "safety_notes": [
+    {
+      "text": "Remove the rind and seeds; cantaloupe is sugary, so keep portions small and ask your vet first if your dog is diabetic.",
+      "src": [
+        "akc_cantaloupe"
+      ]
+    },
+    {
+      "text": "Bananas are high in sugar, so keep them an occasional treat.",
+      "src": [
+        "akc_banana"
+      ]
+    }
+  ],
+  "image_prompt": "Small pale-orange frozen melon and banana pops in a silicone mould, with a cantaloupe wedge beside them on a summer table."
+}

@@ -1,0 +1,217 @@
+{
+  "id": "doberman",
+  "status": "verified",
+  "reviewed_by": "JihongPark-dev (provisional: owner sign-off, not checked line by line)",
+  "reviewed_on": "2026-12-20",
+  "sources": {
+    "fci": {
+      "title": "FCI breed standard No. 143: Dobermann",
+      "url": "https://www.fci.be/Nomenclature/Standards/143g02-en.pdf"
+    },
+    "rkc": {
+      "title": "The Royal Kennel Club: Doberman Pinscher breed information",
+      "url": "https://www.royalkennelclub.com/search/breeds-a-to-z/breeds/working/dobermann/"
+    },
+    "ckc": {
+      "title": "Canadian Kennel Club: Doberman Pinscher breed information",
+      "url": "https://www.ckc.ca/en/breed/doberman-pinscher/"
+    },
+    "akc": {
+      "title": "American Kennel Club: Doberman Pinscher breed information",
+      "url": "https://www.akc.org/dog-breeds/doberman-pinscher/"
+    }
+  },
+  "facts": {
+    "weight_kg": {
+      "value": [32.0, 45.0],
+      "src": [
+        "fci"
+      ],
+      "auto": true
+    },
+    "height_cm": {
+      "value": [63.0, 72.0],
+      "src": [
+        "fci"
+      ],
+      "auto": true
+    },
+    "origin": {
+      "value": "Germany",
+      "src": [
+        "fci"
+      ],
+      "auto": true
+    },
+    "bred_for": {
+      "value": "Protection and working dog (guard and police work), and companion",
+      "src": [
+        "fci"
+      ]
+    },
+    "energy": {
+      "value": "high",
+      "src": [
+        "rkc"
+      ],
+      "auto": true
+    },
+    "grooming": {
+      "value": "low",
+      "src": [
+        "rkc"
+      ],
+      "auto": true
+    },
+    "temperament": {
+      "value": "Friendly, calm, devoted to family and easy to train",
+      "src": [
+        "fci"
+      ]
+    },
+    "coat": {
+      "value": "Short, hard, dense and tight-lying with no undercoat; black or brown with rust-red markings",
+      "src": [
+        "fci"
+      ]
+    },
+    "lifespan_years": {
+      "value": [10, 12],
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "barking": {
+      "value": "moderate",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "shedding": {
+      "value": "high",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "trainability": {
+      "value": "high",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    }
+  },
+  "health": [
+    {
+      "condition": "Recommended health screening",
+      "note": "Breeding dogs of this breed are recommended to have: DNA test for DINGS2; DNA test for von Willebrand disease (vWD1); Hip testing (for hip dysplasia) using the BVA/KC Hip Dysplasia Scheme. Ask the breeder for results.",
+      "src": [
+        "rkc"
+      ],
+      "auto": true
+    }
+  ],
+  "fun_facts": [
+    {
+      "text": "It's the only German breed named after its original breeder, Friedrich Louis Dobermann, who was said to be a tax collector and part-time dog catcher.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "Because police used the breed so widely, it picked up the nickname 'Gendarme dog'.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "Its mix reportedly included Rottweiler, Pinscher, Greyhound, Weimaraner, German Shepherd and Manchester Terrier blood.",
+      "src": [
+        "rkc"
+      ]
+    },
+    {
+      "text": "Being a tax collector didn't make Louis Dobermann popular, so he wanted a protective, alert and agile dog by his side.",
+      "src": [
+        "ckc"
+      ]
+    },
+    {
+      "text": "The German Kennel Club accepted the breed for registration in 1900.",
+      "src": [
+        "ckc"
+      ]
+    },
+    {
+      "text": "The breed earned a name for bravery under fire during World War II.",
+      "src": [
+        "ckc"
+      ]
+    },
+    {
+      "text": "It isn't recommended for most first-time owners, and aggression toward dogs of the same sex can be a concern.",
+      "src": [
+        "ckc"
+      ]
+    }
+  ],
+  "_review_links": [
+    "https://en.wikipedia.org/wiki/Dobermann"
+  ],
+  "_review_notes": "Weight from FCI is 'about' 32-45 kg. Lifespan omitted: RKC only states 'over 10 years' (not a range); add from a vet source.",
+  "_extracted": {
+    "fci": {
+      "brief historical summary": "The Dobermann is the only German breed which bears the name of its original breeder, Friedrich Louis Dobermann (02.01.1834 – 09.06.1894). He was believed to be a tax collector, offal abattoir manager (knacker) and a part time dog catcher, legally able to catch all stray dogs. He bred with animals from this reservoir that were particularly sharp. The so called “butcher’s dogs” which were already considered a relatively pure breed at that time, played a most important role in the origination of the Dobermann breed. These dogs were an early type of Rottweiler, mixed with a type of shepherd dog that existed in “Thüringen” as a black dog with rust red markings. Mr Dobermann bred with this mixture of dogs in the Eighteen Seventies. Thus he obtained “his breed”: not only alert, but highly protective working and housedogs. They were often used as guard and police dogs. Their extensive use in police work led to the nickname “Gendarme dog”. They were used in hunting to control large vermin. In these circumstances it was a matter of course that the Dobermann was recognized officially as a Police Dog by the beginning of the 20th century. The Dobermann breed requires a medium sized, powerful, muscular dog. Despite his substance he shall be elegant and noble, which will be evident in his bodyline. He must be exceptionally suitable as a companion, protection and working dog and also as a family dog.",
+      "temperament": "The disposition of the Dobermann is friendly and calm; very devoted to the family. Medium temperament and medium sharpness (alertness) is desired. A medium threshold of irritation is required with a good contact to the owner. Easy to train, the Dobermann enjoys working, and shall have good working ability, courage, and hardness. The particular values of self-confidence and intrepidness are required, and also adaptability and attention to fit the social environment.",
+      "general appearance": "The Dobermann is of medium size, strong and muscularly built. Through the elegant lines of its body, its proud stature, and its expression of determination, it conforms to the ideal picture of dog.",
+      "size and weight": "Height at the withers: Males: 68 – 72 cm. Females: 63 – 68 cm. Medium size desirable. Weight: Males: about 40 – 45 kg. Females: about 32 – 35 kg."
+    },
+    "rkc": {
+      "Size": "Large",
+      "Exercise": "More than 2 hours per day",
+      "Grooming": "Once a week",
+      "Coat length": "Short",
+      "Sheds": "Yes",
+      "Lifespan": "Over 10 years",
+      "Town or country": "Either"
+    },
+    "rkc_text": [
+      "The largest of the Pinschers, the breed takes its name from the man who developed it: Louis Dobermann, a tax collector in Apolda, Germany. He wanted a fierce looking dog to protect him in his work, to act as a deterrent to any would be robbers, and with courage enough to defend and attack when required.",
+      "To a foundation of Pinscher blood was added Weimaraner, Greyhound, Manchester Terrier, Rottweiler and German Shepherd blood to get a combination of intelligence, speed and toughness of character.",
+      "By the late 19th century Dobermann had established the type he wanted in his dogs: the squarely built, clean outline with a wedge shaped head and keen expression. The breed was recognised by the German Kennel Club in 1899.",
+      "The Dobermann’s intelligence and trainability have been harnessed by the armed forces and the police and he has been used as a guard dog, a tracking dog and in various other roles. However, his loyal and obedient nature equips him to be an excellent family dog, a role in which he is equally comfortable.",
+      "Over the centuries these dogs were selectively bred to become guards and search and rescue dogs. Arguably, the working group consists of some of the most heroic canines in the world, aiding humans in many walks of life, including the Boxer, Great Dane and St. Bernard. This group consists of the real specialists in their field who excel in their line of work.",
+      "Category 1: Breeds with 0 to 2% registered NBS coloursRead more about Colour Watch.",
+      "Non-breed-standard colour means that the colour is not accepted within the breed standard and whilst some dogs within the breed may be this colour it is advised to only select a dog that fits within the breed standards for all points.",
+      "Colour is only one consideration when picking a breed or individual dog, health and temperament should always be a priority over colour.",
+      "You can also view the inbreeding coefficient calculation for a puppy's parents, or for a dog you're thinking of breeding from.",
+      "You can read more about the breeding for health framework here, and watch this space as we update and progress this framework to apply to your breed",
+      "Currently no points of concern specific to this breed have been identified for special attention by judges, other than those covered routinely by The Kennel Club breed standard.",
+      "If there is any white ancestry in a Dobermann's pedigree, any progeny will be registered with (WHITE ANCESTRY) at the end of the selected colour.",
+      "Looking for a Dobermann? Explore our list of puppies and rescue dogs for sale near you.",
+      "Use our Find a Club service to locate a breed club who can offer support and advice for the breed you're interested in.",
+      "The Royal Kennel Club's Find a Puppy service connects you with breeders who have puppies available. Search our register, and let's help you find your new best friend.",
+      "At Royal Kennel Club Pet Insurance, we want you to focus on getting the best possible treatment for your dog without worrying about the cost."
+    ],
+    "ckc_text": {
+      "Summary": "This medium-sized German working breed is named for Louis Dobermann, its creator.",
+      "Origin": "The Doberman Pinscher takes its name from its creator, Louis Dobermann, who was a tax collector and dog warden in Germany. Not being engaged in the most popular of occupations, Dobermann wanted a dog that would be protective, alert and agile so he blended several breeds to achieve his ideal. Though the exact breeds used will never be known, it is believed the German Pinscher, Rottweiler, Manchester Terrier and Greyhound went into the makeup of the Dobe. The breed was accepted for registration by the German Kennel Club in 1900. Internationally known as a security dog, the breed made a name for itself during World War II for its bravery under fire.",
+      "Temperament": "The well-bred Doberman is affectionate, obedient and loyal to its owner. Its qualities of intelligence and trainability coupled with courage have made it popular for police work as well as companionship.",
+      "Activity Level": "This energetic breed needs regular exercise to maintain its sleek, muscular build.",
+      "Coat": "The Dobe wears a smooth, hard, thick, close-lying coat.",
+      "Colour": "Black & rust, Black & tan, Blue & rust, Blue & tan, Fawn & rust, Fawn & tan, Red & rust, Red & tan",
+      "Grooming": "Minimal grooming is required.",
+      "Training, Socialization & Breed Specific Traits": "Early socialization alongside continued structured training and clearly established rules and boundaries are a must. Same sex aggression is a major concern. An indoor dog that bonds well to their family. Naturally protective, loyal, and intelligent requiring daily mental and physical exercise. Not suggested for the average, first-time dog owner.",
+      "Health": "Major Health Concerns – DIlated Cardio Myopathy (DCM), Cancer Other Health Concerns – Cervical Vertebral Instability (includes Wobblers, Spondylosis)"
+    },
+    "akc_text": {
+      "Summary": "Sleek and powerful, possessing both a magnificent physique and keen intelligence, the Doberman Pinscher is one of dogkind’s noblemen. This incomparably fearless and vigilant breed stands proudly among the world’s finest protection dogs.",
+      "General Appearance": "The appearance is that of a dog of medium size, with a body that is square. Compactly built, muscular and powerful, for great endurance and speed. Elegant in appearance, of proud carriage, reflecting great nobility and temperament. Energetic, watchful, determined, alert, fearless, loyal and obedient.",
+      "Coat": "Smooth-haired, short, hard, thick and close lying. Invisible gray undercoat on neck permissible."
+    }
+  },
+  "_provisional": true
+}

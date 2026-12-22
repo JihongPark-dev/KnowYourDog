@@ -1,0 +1,91 @@
+{
+  "id": "chicken_pot_pie_oat_crumble",
+  "status": "draft",
+  "title": "Chicken pot pie with oat crumble",
+  "summary": "A crustless pot pie of chicken, carrot and peas under a crisp oat-and-water crumble, an occasional cozy swap for part of a meal.",
+  "kind": "special_meal",
+  "ingredients": [
+    {
+      "ingredient": "chicken_breast",
+      "grams": 200,
+      "note": "cooked, boneless, skinless, diced"
+    },
+    {
+      "ingredient": "carrot",
+      "grams": 70,
+      "note": "peeled, diced small"
+    },
+    {
+      "ingredient": "peas",
+      "grams": 60,
+      "note": "frozen, cooked"
+    },
+    {
+      "ingredient": "oats_dry",
+      "grams": 50,
+      "note": "plain rolled oats"
+    },
+    {
+      "ingredient": "water",
+      "grams": 150
+    }
+  ],
+  "steps": [
+    "Simmer the carrot and peas in 100 ml of the water until soft; stir in the diced cooked chicken.",
+    "Spoon the mixture into a small baking dish.",
+    "Moisten the oats with the remaining 50 ml of water and scatter them over the top.",
+    "Bake at 180 °C (350 °F) for 20 minutes until the oats are lightly golden, then cool before serving.",
+    "Serve it now and then in place of part of a regular meal; it is not a complete diet."
+  ],
+  "active_minutes": 15,
+  "passive_minutes": 25,
+  "yield": {
+    "count": 5,
+    "unit": "portion"
+  },
+  "life_stages": [
+    "adult",
+    "senior"
+  ],
+  "tags": [
+    "baked",
+    "high_protein",
+    "winter"
+  ],
+  "storage": "Refrigerate in a sealed container and use within 3 days.",
+  "sources": {
+    "akc_chicken": {
+      "title": "AKC: Can Dogs Eat Chicken?",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-chicken/"
+    },
+    "akc_peas": {
+      "title": "AKC: Can Dogs Eat Peas?",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-peas/"
+    },
+    "akc_oatmeal": {
+      "title": "AKC: Can Dogs Eat Oatmeal? Is Oatmeal Good for Dogs?",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-oatmeal/"
+    }
+  },
+  "safety_notes": [
+    {
+      "text": "Use plain cooked chicken with no bones and no seasoning.",
+      "src": [
+        "akc_chicken"
+      ]
+    },
+    {
+      "text": "Use fresh or frozen peas, not canned ones, which are too salty.",
+      "src": [
+        "akc_peas"
+      ]
+    },
+    {
+      "text": "Use plain oats with no sugar; they are cooked through in the recipe.",
+      "src": [
+        "akc_oatmeal"
+      ]
+    }
+  ],
+  "image_prompt": "A small round dish of chicken, carrot and pea filling under a golden crumbly oat topping, steam rising, homey kitchen light."
+}

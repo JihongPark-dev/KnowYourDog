@@ -1,0 +1,69 @@
+{
+  "id": "steamed_green_bean_carrot_dice",
+  "status": "draft",
+  "title": "Green bean & carrot dice",
+  "summary": "Tender steamed green beans and carrot cut into tiny dice, a colorful low-calorie mix-in.",
+  "kind": "topper",
+  "ingredients": [
+    {
+      "ingredient": "green_beans",
+      "grams": 120,
+      "note": "fresh or frozen, plain, ends trimmed"
+    },
+    {
+      "ingredient": "carrot",
+      "grams": 80,
+      "note": "peeled"
+    },
+    {
+      "ingredient": "water",
+      "grams": 300
+    }
+  ],
+  "steps": [
+    "Trim the green beans and peel the carrot, then cut both into small dice.",
+    "Steam or simmer in the water for 6–8 minutes until soft.",
+    "Drain and cool before stirring a spoonful into your dog's meal."
+  ],
+  "active_minutes": 10,
+  "passive_minutes": 10,
+  "yield": {
+    "count": 13,
+    "unit": "tablespoon"
+  },
+  "life_stages": [
+    "adult",
+    "senior"
+  ],
+  "tags": [
+    "stovetop",
+    "low_calorie",
+    "make_ahead"
+  ],
+  "storage": "Refrigerate in a sealed container and use within 3 days, or freeze in portions for up to 1 month.",
+  "sources": {
+    "akc_carrots": {
+      "title": "AKC: Can Dogs Eat Carrots? Are Carrots Good for Dogs? Can Dogs Have Carrots?",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-carrots/"
+    },
+    "akc_green_beans": {
+      "title": "AKC: Can Dogs Eat Green Beans?",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-have-green-beans/"
+    }
+  },
+  "safety_notes": [
+    {
+      "text": "Keep green beans plain and unsalted; they make a low-calorie filler.",
+      "src": [
+        "akc_green_beans"
+      ]
+    },
+    {
+      "text": "Carrots are a low-calorie vegetable that dogs can enjoy plain.",
+      "src": [
+        "akc_carrots"
+      ]
+    }
+  ],
+  "image_prompt": "Tiny cubes of green beans and orange carrot, steamed and glossy, piled in a small bowl."
+}

@@ -1,0 +1,225 @@
+{
+  "id": "newfoundland",
+  "status": "verified",
+  "reviewed_by": "JihongPark-dev (provisional: owner sign-off, not checked line by line)",
+  "reviewed_on": "2026-12-20",
+  "sources": {
+    "fci": {
+      "title": "FCI breed standard No. 50: Newfoundland",
+      "url": "https://www.fci.be/Nomenclature/Standards/050g02-en.pdf"
+    },
+    "rkc": {
+      "title": "The Royal Kennel Club: Newfoundland breed information",
+      "url": "https://www.royalkennelclub.com/search/breeds-a-to-z/breeds/working/newfoundland/"
+    },
+    "ckc": {
+      "title": "Canadian Kennel Club: Newfoundland breed information",
+      "url": "https://www.ckc.ca/en/breed/newfoundland/"
+    },
+    "akc": {
+      "title": "American Kennel Club: Newfoundland breed information",
+      "url": "https://www.akc.org/dog-breeds/newfoundland/"
+    }
+  },
+  "facts": {
+    "weight_kg": {
+      "value": [54.0, 68.0],
+      "src": [
+        "fci"
+      ],
+      "auto": true
+    },
+    "height_cm": {
+      "value": [66.0, 71.0],
+      "src": [
+        "fci"
+      ],
+      "auto": true
+    },
+    "origin": {
+      "value": "Canada (island of Newfoundland)",
+      "src": [
+        "fci",
+        "rkc"
+      ]
+    },
+    "bred_for": {
+      "value": "Hauling heavy loads and water rescue work",
+      "src": [
+        "fci",
+        "rkc"
+      ]
+    },
+    "energy": {
+      "value": "moderate",
+      "src": [
+        "rkc"
+      ],
+      "auto": true
+    },
+    "grooming": {
+      "value": "high",
+      "src": [
+        "rkc"
+      ],
+      "auto": true
+    },
+    "temperament": {
+      "value": "Gentle, serene, dignified and joyful",
+      "src": [
+        "fci"
+      ]
+    },
+    "coat": {
+      "value": "Water-resistant double coat: moderately long straight outer coat over a soft, dense undercoat",
+      "src": [
+        "fci"
+      ]
+    },
+    "lifespan_years": {
+      "value": [9, 10],
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "barking": {
+      "value": "low",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "shedding": {
+      "value": "moderate",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "trainability": {
+      "value": "moderate",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    }
+  },
+  "health": [
+    {
+      "condition": "Recommended health screening",
+      "note": "Breeding dogs of this breed are recommended to have: DNA test for cystinuria (CU); Elbow testing (for elbow dysplasia) using the BVA/KC Elbow Dysplasia Scheme; Eye testing using the BVA/KC/ISDS Eye Scheme; Hip testing (for hip dysplasia) using the BVA/KC Hip Dysplasia Scheme. Ask the breeder for results.",
+      "src": [
+        "rkc"
+      ],
+      "auto": true
+    }
+  ],
+  "fun_facts": [
+    {
+      "text": "Newfoundlands were bred with webbed feet and an oily, waterproof coat to help with their work in the water.",
+      "src": [
+        "rkc"
+      ]
+    },
+    {
+      "text": "They've hauled fishing nets, pulled logs and carts, and in modern times even jumped from helicopters to rescue swimmers.",
+      "src": [
+        "rkc"
+      ]
+    },
+    {
+      "text": "Their ancestors are thought to include local dogs and a big black 'bear dog' brought to Newfoundland by the Vikings after 1100.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "Folklore links its origins to Tibetan Mastiffs that may have made their way to Newfoundland.",
+      "src": [
+        "ckc"
+      ]
+    },
+    {
+      "text": "In the 1800s Newfies became a European status symbol and were at one time Britain's most popular imported dog.",
+      "src": [
+        "ckc"
+      ]
+    },
+    {
+      "text": "Newfoundlands helped rebuild the St Bernard Hospice's Alpine rescue dogs after distemper wiped many of them out.",
+      "src": [
+        "ckc"
+      ]
+    },
+    {
+      "text": "Black-and-white Newfs are called 'Landseers', after the artist who painted one in 'A Distinguished Member of the Humane Society'.",
+      "src": [
+        "ckc"
+      ]
+    },
+    {
+      "text": "Hundreds of water rescues by Newfoundlands have been documented.",
+      "src": [
+        "ckc"
+      ]
+    },
+    {
+      "text": "It's a fast-growing breed, so training should start young.",
+      "src": [
+        "ckc"
+      ]
+    }
+  ],
+  "_review_links": [
+    "https://en.wikipedia.org/wiki/Newfoundland_dog"
+  ],
+  "_review_notes": "Drafted from the FCI standard and/or Royal Kennel Club page. Sizes are FCI averages (males 71 cm/68 kg, females 66 cm/54 kg), not ranges; reviewer to confirm presenting them as a range. RKC lifespan 'under 10 years' (no range). 2026-12-21 CKC: Viking theory dates differ: FCI fact says the bear dog came 'after 1100'; CKC says Leif Ericsson arrived in AD 1001. Not added; human to decide.",
+  "_extracted": {
+    "fci": {
+      "temperament": "The Newfoundland’s expression reflects benevolence and softness. Dignified, joyful and creative, he is known for his sterling gentleness and serenity.",
+      "general appearance": "The Newfoundland is massive, with powerful body, well muscled and well coordinated in his movements.",
+      "size and weight": "The average height at the withers is : For adult males 71cm (28 inches), for adult bitches 66cm (26 inches). The average weight is approximately 68kg for males, approximately 54kg for bitches. Large size is desirable, but is not to be favoured over symmetry, general soundness, power of the structure and correct gait."
+    },
+    "rkc": {
+      "Size": "Large",
+      "Exercise": "Up to 1 hour per day",
+      "Grooming": "Every day",
+      "Coat length": "Medium",
+      "Sheds": "Yes",
+      "Lifespan": "Under 10 years",
+      "Town or country": "Country"
+    },
+    "rkc_text": [
+      "This large dog takes his name from Northeast Canada where he was developed. If any dog deserves the working dog label it is the Newfoundland. His versatility has served man well: towing fishermen's carts; pulling logs from the forest for lumberjacks; hauling in fishermen's nets; jumping from boats to retrieve lost equipment; and in more recent times, jumping out of low flying planes and helicopters to rescue swimmers in distress.",
+      "It is thought that the breed was not indigenous to Newfoundland but the ancestors of the breed arrived there with fishermen from Europe. They were selectively bred for their well-sprung ribs, oily waterproof coat and webbed feet to aid them in their water work. Nowadays the Newfoundland is very popular as a gentle, patient and loyal family companion.",
+      "Over the centuries these dogs were selectively bred to become guards and search and rescue dogs. Arguably, the working group consists of some of the most heroic canines in the world, aiding humans in many walks of life, including the Boxer, Great Dane and St. Bernard. This group consists of the real specialists in their field who excel in their line of work.",
+      "Category 0: Breeds with no NBS colour registration options. Read more about Colour Watch.",
+      "Colour is only one consideration when picking a breed or individual dog, health and temperament should always be a priority over colour.",
+      "This breed also has a breed club health scheme, with further information available here",
+      "This breed can be affected by conformational concerns, more information can be found here",
+      "You can read more about the breeding for health framework here, and watch this space as we update and progress this framework to apply to your breed",
+      "There are not currently any additional breed specific restrictions in place for this breed.",
+      "Looking for a Newfoundland? Explore our list of puppies and rescue dogs for sale near you.",
+      "Use our Find a Club service to locate a breed club who can offer support and advice for the breed you're interested in.",
+      "The Royal Kennel Club's Find a Puppy service connects you with breeders who have puppies available. Search our register, and let's help you find your new best friend.",
+      "At Royal Kennel Club Pet Insurance, we want you to focus on getting the best possible treatment for your dog without worrying about the cost."
+    ],
+    "ckc_text": {
+      "Summary": "Folklore claims that the Newfoundland descends from Tibetan Mastiffs that had migrated to and become established in the island province.",
+      "Origin": "There are differing opinions on how the Newfoundland breed came about. Some believe the breed’s progenitor was the Tibetan Mastiff, which may have migrated to both Newfoundland and Scandinavia. There are those who theorize Leif Ericsson brought the Viking ‘bear dogs’ with him when he arrived in Newfoundland in AD 1001 and they mated with the dogs of the Maritime Indians. There, the giant black dogs evolved in comparative isolation. During the 19th century, the breed became a European status symbol and at one time, Newfies were the most popular import to Great Britain. The breed was used to re-establish the Alpine rescue dogs at the Hospice of St. Bernard after their numbers were decimated by a distemper epidemic. In Britain, the black and white variety became known as the “Landseer” after the famous artist who featured the breed in his painting, ‘A Distinguished Member of the Humane Society.’",
+      "Temperament": "The Newfoundland’s temperament is reflected in their soft expression. The breed is benevolent, intelligent & dignified but capable of fun. They are known for their gentleness and serenity. Most Newfs are excellent with children",
+      "Activity Level": "The Newfoundland is an excellent swimmer with a strong life-saving instinct. There are hundreds of documented water rescues performed by this breed. The Newf has also been used as a draught dog and fisherman’s helper. This easygoing dog loves the outdoors and country living, especially if he has access to water.",
+      "Coat": "The Newf’s coat was designed to aid him in water work. It is flat, dense and water-resistant, being somewhat oily. The outer coat is moderately long and straight. It may have a slight wave but no curl. The hair on the head, muzzle and ears is short and fine. There is a soft, dense undercoat.",
+      "Colour": "Black, Black & white, Black, white markings, White & black",
+      "Grooming": "The thick coat needs regular raking and brushing, especially during times of seasonal shedding. A weekly groom is a must.",
+      "Training, Socialization & Breed Specific Traits": "This is a fast growing breed, and should start training young."
+    },
+    "akc_text": {
+      "Summary": "The massive Newfoundland is a strikingly large, powerful working dog of heavy bone and dignified bearing. The sweet-tempered Newfie is a famously good companion and has earned a reputation as a patient and watchful “nanny dog” for kids.",
+      "General Appearance": "The Newfoundland is a sweet-dispositioned dog that acts neither dull nor ill-tempered. He is a devoted companion. The Newfoundland is a large, heavily coated, well balanced dog that is deep-bodied, heavily boned, muscular, and strong. A good specimen of the breed has dignity and proud head carriage.",
+      "Coat": "The adult Newfoundland has a flat, water-resistant, double coat that tends to fall back into place when rubbed against the nap. The outer coat is coarse, moderately long, and full, either straight or with a wave. The undercoat is soft and dense, although it is often less dense during the summer months or in warmer climates. Hair on the face and muzzle is short and fine. The backs of the legs are feathered all the way down. The tail is covered with long dense hair. Excess hair may be trimmed for neatness. Whiskers need not be trimmed."
+    }
+  },
+  "_provisional": true
+}

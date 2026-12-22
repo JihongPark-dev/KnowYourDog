@@ -1,0 +1,221 @@
+{
+  "id": "irish_water_spaniel",
+  "status": "verified",
+  "reviewed_by": "JihongPark-dev (provisional: owner sign-off, not checked line by line)",
+  "reviewed_on": "2026-12-21",
+  "sources": {
+    "fci": {
+      "title": "FCI breed standard No. 124: Irish Water Spaniel",
+      "url": "https://www.fci.be/Nomenclature/Standards/124g08-en.pdf"
+    },
+    "rkc": {
+      "title": "The Royal Kennel Club: Irish Water Spaniel breed information",
+      "url": "https://www.royalkennelclub.com/search/breeds-a-to-z/breeds/gundog/spaniel-irish-water/"
+    },
+    "ckc": {
+      "title": "Canadian Kennel Club: Irish Water Spaniel breed information",
+      "url": "https://www.ckc.ca/en/breed/irish-water-spaniel/"
+    },
+    "akc": {
+      "title": "American Kennel Club: Irish Water Spaniel breed information",
+      "url": "https://www.akc.org/dog-breeds/irish-water-spaniel/"
+    }
+  },
+  "facts": {
+    "bred_for": {
+      "value": "Wildfowling gundog that hunts, points and retrieves from heavy cover",
+      "src": [
+        "fci"
+      ]
+    },
+    "origin": {
+      "value": "Ireland",
+      "src": [
+        "fci"
+      ]
+    },
+    "height_cm": {
+      "value": [51, 59],
+      "src": [
+        "fci"
+      ]
+    },
+    "temperament": {
+      "value": "Proud, bold, clever and loyal, with a sense of humour",
+      "src": [
+        "fci"
+      ]
+    },
+    "coat": {
+      "value": "Dense, crisp, tight ringlets with a natural oiliness; smooth face and tail; rich puce liver",
+      "src": [
+        "fci"
+      ]
+    },
+    "energy": {
+      "value": "high",
+      "src": [
+        "rkc"
+      ],
+      "auto": true
+    },
+    "grooming": {
+      "value": "moderate",
+      "src": [
+        "rkc"
+      ],
+      "auto": true
+    },
+    "shedding": {
+      "value": "low",
+      "src": [
+        "rkc"
+      ],
+      "auto": true
+    },
+    "lifespan_years": {
+      "value": [10, 12],
+      "src": [
+        "ckc"
+      ]
+    },
+    "barking": {
+      "value": "low",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "trainability": {
+      "value": "high",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    }
+  },
+  "health": [
+    {
+      "condition": "Recommended health screening",
+      "note": "Breeding dogs of this breed are recommended to have: Elbow testing (for elbow dysplasia) using the BVA/KC Elbow Dysplasia Scheme; Eye testing using the BVA/KC/ISDS Eye Scheme; Hip testing (for hip dysplasia) using the BVA/KC Hip Dysplasia Scheme. Ask the breeder for results.",
+      "src": [
+        "rkc"
+      ],
+      "auto": true
+    }
+  ],
+  "fun_facts": [
+    {
+      "text": "Its smooth 'rat tail' (or 'whip tail') is found in no similar dog, which suggests a native Irish ancestor.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "Irish records mention water dogs chasing waterfowl as early as 1600, before shooting with guns was common.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "Water spaniels are thought to descend from dogs from Persia that reached Ireland via Spain.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "A topknot of long, loose curls grows into a peak between its eyes.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "It won great success on show benches in the late 1800s, and its breed club was founded in 1890.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "Although it is classed as a spaniel, it works as a retriever, especially from water, and runs in retriever trials in the UK.",
+      "src": [
+        "rkc"
+      ]
+    },
+    {
+      "text": "Boatswain, born in 1834 and bred by Justin McCarthy, was hugely influential, and his bloodline is found around the world.",
+      "src": [
+        "rkc"
+      ]
+    },
+    {
+      "text": "Suggested ancestors include the French Barbet, the extinct English Water Spaniel and the Poodle, once a water retriever itself.",
+      "src": [
+        "rkc"
+      ]
+    },
+    {
+      "text": "In the late 1100s dogs in southern Ireland were known as Rat-tail, Whip-tail or Shannon Spaniels.",
+      "src": [
+        "ckc"
+      ]
+    },
+    {
+      "text": "Nicknamed the spaniels' clown, it can be a handful when it has a plan of its own.",
+      "src": [
+        "ckc"
+      ]
+    }
+  ],
+  "_extracted": {
+    "fci": {
+      "brief historical summary": "The exact origins of the breed remain obscure. Generally it is thought that Water Spaniels evolved from dogs that originated in Persia and came to Ireland via Spain. The first Irish reference to “ water dogs that pursue water fowl” dates from 1600, so we know that dogs with waterproof coats were used in Ireland even before the advent of the fowling piece. There is no real evidence of the ancestry of the Irish Water Spaniel except in its most peculiar feature-the rat tail. This feature appears in no similar dog and makes it very likely that the modern breed had an indigenous Irish ancestor. The tail has given rise to the names “ Whip Tail” and “ Rat Tail”. In any event the descendants of these dogs were accepted and achieved great success on show benches in the second half of the 19th century. In 1890 the Irish Water Spaniel Club was formed to promote the interests of the breed.",
+      "temperament": "Proud, combining great intelligence and endurance with a bold and dashing eagerness of temperament, immense stamina and loyalty. A good family dog with a sense of humour but discerning with strangers.",
+      "general appearance": "Smart, upstanding, strongly built, compact or cobby.",
+      "size and weight": "Dogs 21/23 inches (53/59cm) Bitches 20/22 inches (51/56cm)"
+    },
+    "rkc": {
+      "Size": "Medium",
+      "Exercise": "More than 2 hours per day",
+      "Grooming": "More than once a week",
+      "Coat length": "Medium",
+      "Sheds": "No",
+      "Lifespan": "Under 10 years",
+      "Town or country": "Country"
+    },
+    "rkc_text": [
+      "The Irish breed club was founded in 1890 although liver coloured water dogs with curly coats, top knots and rat tails had been known for centuries before that date. One of the most influential dogs in Ireland, Boatswain, was born in 1834 and his bloodline can be found throughout the world. His breeder Mr Justin McCarthy was a pillar of the breed.",
+      "Although the breed is classified as a 'spaniel' he works as a retriever, particularly in retrieving from water. In the UK he runs in retriever trials.",
+      "Theories on the ancestry of the breed include the French Barbet, the English Water Spaniel (now extinct) and the Poodle, which was originally used as a water retrieving breed.",
+      "Dogs that were originally trained to find live game and/or to retrieve game that had been shot and wounded. This group is divided into four categories - Retrievers, Spaniels, Hunt/Point/Retrieve, Pointers and Setters - although many of the breeds are capable of doing the same work as the other sub-groups. They make good companions, their temperament making them ideal all-round family dogs.",
+      "Category 0: Breeds with no NBS colour registration options. Read more about Colour Watch.",
+      "Non-breed-standard colour means that the colour is not accepted within the breed standard and whilst some dogs within the breed may be this colour it is advised to only select a dog that fits within the breed standards for all points.",
+      "Colour is only one consideration when picking a breed or individual dog, health and temperament should always be a priority over colour.",
+      "You can also view the inbreeding coefficient calculation for a puppy's parents, or for a dog you're thinking of breeding from.",
+      "You can read more about the breeding for health framework here, and watch this space as we update and progress this framework to apply to your breed",
+      "Currently no points of concern specific to this breed have been identified for special attention by judges, other than those covered routinely by The Kennel Club breed standard.",
+      "There are not currently any additional breed specific restrictions in place for this breed.",
+      "Looking for a Spaniel (Irish Water)? Explore our list of puppies and rescue dogs for sale near you.",
+      "Use our Find a Club service to locate a breed club who can offer support and advice for the breed you're interested in.",
+      "The Royal Kennel Club's Find a Puppy service connects you with breeders who have puppies available. Search our register, and let's help you find your new best friend.",
+      "At Royal Kennel Club Pet Insurance, we want you to focus on getting the best possible treatment for your dog without worrying about the cost."
+    ],
+    "ckc_text": {
+      "Summary": "A member of the ancient family of water dogs found in many parts of Europe.",
+      "Origin": "Research tends to bear out the belief that the Irish Water Spaniel is of ancient lineage. In the late 1100s, dogs found in southern Ireland were referred to as Rat-tail Spaniels, Whip-tail Spaniels, Shannon Spaniels or Irish Water Spaniels. In 1607, a book author wrote of the ‘Water Spagnel’ with his rough, curled hair and somewhat bare tail. The Irish Water Spaniel and the Poodle may share the same ancestors since they have so many traits in common. Though it would appear the breed was well established, there may have been two or more varieties. It remained for a gentleman named Justin McCarthy to combine these and develop the modern Irish Water Spaniel. His best-known dog was Boatswain (1834-1852), who left a strong impression of clear type on the breed.",
+      "Temperament": "Alert and inquisitive, the Irish Water Spaniel is often called the clown of the spaniel family and can be somewhat frustrating when his mind is on some task of his own. Despite his size, the IWS is a gentle dog with those he regards as friends. However, he can also be protective of owner and property.",
+      "Activity Level": "The IWS is a natural retriever and an efficient swimmer. He is an energetic canine that requires regular, moderate exercise. A fenced yard is a must for the IWS.",
+      "Coat": "The dog’s neck, back and sides are covered with tight, crisp ringlets. The legs are covered in abundant hair falling in curls or waves. A topknot of long, loose curls is characteristic of the breed. The ‘rat tail’ is covered with short curls at the base and extending for a few inches. Then the hair is short and smooth and looks as if it has been clipped.",
+      "Colour": "Liver",
+      "Grooming": "Because the curls have a tendency to mat, they require a thorough combing to separate them and remove dead undercoat. The coat needs a little trimming as it is customary to cut off the bleached ends of the curls.",
+      "Training, Socialization & Breed Specific Traits": "Needs extensive positive socialization to fulfill their full potential. Creative thinkers that require lots of mental stimulation.",
+      "Health": "Cancer is the most common cause of death, expected lifespan 10-12 years."
+    },
+    "akc_text": {
+      "Summary": "The tallest of the AKC’s spaniels, the Irish Water Spaniel is instantly recognizable by its crisply curled coat and tapering “rat tail.” Among the champion swimmers of dogdom, the alert and inquisitive IWS is hardworking and brave in the field, and playfully affectionate at home.",
+      "General Appearance": "That of a smart, upstanding, strongly built moderate gundog bred for all types of shooting, especially for water-fowling. Great intelligence is combined with rugged endurance and a bold, dashing eagerness of temperament. Distinguishing characteristics are a topknot of long, loose curls and a body covered with a dense, crisply curled liver colored coat contrasted by a smooth face and a smooth \"rat\" tail.",
+      "Coat": "Proper coat is of vital importance to protect the dog while working. The coat on the face is short and smooth framed by the distinctive topknot and ears of long, loose curls. The coat on the throat is smooth forming a V-shaped patch from the back of the lower jaw behind the beard to the breastbone. The remainder of the neck, body and base of the tail are covered with dense, tight, crisp curls. The remainder of the coat on the tail is short and smooth coated. Forelegs are covered down to the feet with curls or waves all around. The hind legs are also abundantly covered with curls or waves except that the hair is short and smooth on the front of the legs below the hocks. Feet are well clothed with hair. Dogs may be shown in natural coat or trimmed. However, no dog should be groomed or trimmed so excessively as to obscure the curl or texture of the coat."
+    }
+  },
+  "_review_notes": "Drafted from the FCI standard. Only the FCI standard is cited (no RKC page cached). Weight omitted: FCI gives no weight. No lifespan source. 2026-12-21 CKC: Lifespan 10-12 years added from the CKC Health section ('expected lifespan 10-12 years'); a vet source would be better. CKC dates Irish water-dog names to the late 1100s, FCI's earliest record is around 1600 (not a direct conflict).",
+  "_provisional": true
+}

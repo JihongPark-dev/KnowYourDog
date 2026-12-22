@@ -1,0 +1,219 @@
+{
+  "id": "shetland_sheepdog",
+  "status": "verified",
+  "reviewed_by": "JihongPark-dev (provisional: owner sign-off, not checked line by line)",
+  "reviewed_on": "2026-12-20",
+  "sources": {
+    "fci": {
+      "title": "FCI breed standard No. 88: Shetland Sheepdog",
+      "url": "https://www.fci.be/Nomenclature/Standards/088g01-en.pdf"
+    },
+    "rkc": {
+      "title": "The Royal Kennel Club: Shetland Sheepdog breed information",
+      "url": "https://www.royalkennelclub.com/search/breeds-a-to-z/breeds/pastoral/shetland-sheepdog/"
+    },
+    "ckc": {
+      "title": "Canadian Kennel Club: Shetland Sheepdog breed information",
+      "url": "https://www.ckc.ca/en/breed/shetland-sheepdog/"
+    },
+    "akc": {
+      "title": "American Kennel Club: Shetland Sheepdog breed information",
+      "url": "https://www.akc.org/dog-breeds/shetland-sheepdog/"
+    }
+  },
+  "facts": {
+    "height_cm": {
+      "value": [35.5, 37],
+      "src": [
+        "fci"
+      ]
+    },
+    "origin": {
+      "value": "Shetland Isles, Scotland (Great Britain)",
+      "src": [
+        "fci",
+        "rkc"
+      ]
+    },
+    "bred_for": {
+      "value": "Sheepdog and companion",
+      "src": [
+        "fci"
+      ]
+    },
+    "energy": {
+      "value": "moderate",
+      "src": [
+        "rkc"
+      ],
+      "auto": true
+    },
+    "grooming": {
+      "value": "high",
+      "src": [
+        "rkc"
+      ],
+      "auto": true
+    },
+    "temperament": {
+      "value": "Gentle, alert, intelligent and affectionate; reserved with strangers",
+      "src": [
+        "fci"
+      ]
+    },
+    "coat": {
+      "value": "Long, harsh, straight outer coat over a soft, short undercoat, with a very full mane and frill",
+      "src": [
+        "fci"
+      ]
+    },
+    "lifespan_years": {
+      "value": [12, 14],
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "barking": {
+      "value": "high",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "shedding": {
+      "value": "moderate",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "trainability": {
+      "value": "high",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    }
+  },
+  "health": [
+    {
+      "condition": "Recommended health screening",
+      "note": "Breeding dogs of this breed are recommended to have: DNA test for Collie eye anomaly/ choroidal hypoplasia (CEA/CH); DNA test for Multi-drug resistance (MDR1); DNA test for Progressive retinal atrophy (BBS2-PRA); DNA test for Progressive retinal atrophy (CNGA1-PRA); DNA test for von Willebrand disease (vWD3-2); Elbow testing (for elbow dysplasia) using the BVA/KC Elbow Dysplasia Scheme; Eye testing using the BVA/KC/ISDS Eye Scheme (including litter screening); Hip testing (for hip dysplasia) using the BVA/ KC Hip Dysplasia Scheme. Ask the breeder for results.",
+      "src": [
+        "rkc"
+      ],
+      "auto": true
+    }
+  ],
+  "fun_facts": [
+    {
+      "text": "The Shetland Isles bred small animals to suit their small farms: both the Sheltie and the Shetland pony come from the islands.",
+      "src": [
+        "rkc"
+      ]
+    },
+    {
+      "text": "At its Crufts debut in 1906, the Sheltie was entered as a miniature Collie.",
+      "src": [
+        "rkc"
+      ]
+    },
+    {
+      "text": "It was later renamed the Shetland Sheepdog to make clear it was a breed in its own right, not a Collie.",
+      "src": [
+        "ckc"
+      ]
+    },
+    {
+      "text": "It traces back to Scottish working collies taken to Shetland and crossed with small, clever long-haired dogs, shrinking them to miniature size.",
+      "src": [
+        "ckc"
+      ]
+    },
+    {
+      "text": "Early Shelties looked plain; on the mainland they were crossed with toy breeds and small Collies to give a consistent look.",
+      "src": [
+        "ckc"
+      ]
+    },
+    {
+      "text": "Shelties love to bark and can be reserved with strangers, which makes them excellent watchdogs.",
+      "src": [
+        "ckc"
+      ]
+    },
+    {
+      "text": "Quick learners eager to please, Shelties are among the leading breeds in canine sports and competitions.",
+      "src": [
+        "ckc"
+      ]
+    },
+    {
+      "text": "A daily walk meets its exercise needs, and it adapts to homes of almost any size.",
+      "src": [
+        "ckc"
+      ]
+    },
+    {
+      "text": "Shelties enjoy learning, so varied training in changing places keeps them balanced.",
+      "src": [
+        "ckc"
+      ]
+    }
+  ],
+  "_review_links": [
+    "https://en.wikipedia.org/wiki/Shetland_Sheepdog"
+  ],
+  "_review_notes": "Drafted from the FCI standard and/or Royal Kennel Club page. Height = FCI ideal heights (females 35.5, males 37 cm). FCI gives no weight. Lifespan: RKC says 'over 10 years'. 2026-12-21 CKC: CKC says it was first shown at Crufts in 1906 as the 'Shetland Collie'; existing RKC fact says entered as a miniature Collie - not changed.",
+  "_extracted": {
+    "fci": {
+      "temperament": "Alert, gentle, intelligent, strong and active. Affectionate and responsive to his owner, reserved towards strangers, never nervous.",
+      "general appearance": "Small, long-haired working dog of great beauty, free from cloddiness and coarseness, action lithe and graceful. Outline symmetrical so that no part appears out of proportion to whole. Abundant coat, mane and frill, shapeliness of head and sweetness of expression combine to present the ideal.",
+      "size and weight": "Ideal height at withers: Males 37 cm Females 35,5 cm More than 2 1/2 cm above or below these heights highly undesirable."
+    },
+    "rkc": {
+      "Size": "Small",
+      "Exercise": "Up to 1 hour per day",
+      "Grooming": "Every day",
+      "Coat length": "Medium",
+      "Sheds": "Yes",
+      "Lifespan": "Over 10 years",
+      "Town or country": "Either"
+    },
+    "rkc_text": [
+      "The small Isles of Shetland, off the Northeast Coast of Scotland, have produced animals suitable for the small acreage: the Shetland Sheepdog and the Shetland pony are two examples. It is thought that the Scottish Sheepdogs, the rootstock of the Collie, Border Collie and Bearded Collie, also played a part in Shetland Sheepdog ancestry.",
+      "When the breed was first entered at Crufts in 1906 it was shown as a miniature Collie: but a detailed look at the two Standards will reveal subtle differences. In modern times the Shetland Sheepdog has been successful not only in the show ring but in obedience and agility and its sweet temperament has won it a firm place as one of the most popular family companions.",
+      "The Pastoral Group consists of herding dogs that are associated with working cattle, sheep, reindeer and other cloven footed animals.",
+      "Usually this type of dog has a weatherproof double coat to protect it from the elements when working in severe conditions. Breeds such as the Collie family, Old English Sheepdogs and Samoyeds who have been herding reindeer for centuries are but a few included in this group.",
+      "Category 0: Breeds with no NBS colour registration options. Read more about Colour Watch.",
+      "Non-breed-standard colour means that the colour is not accepted within the breed standard and whilst some dogs within the breed may be this colour it is advised to only select a dog that fits within the breed standards for all points.",
+      "Colour is only one consideration when picking a breed or individual dog, health and temperament should always be a priority over colour.",
+      "This breed can be affected by conformational concerns, more information can be found here.",
+      "You can also view the inbreeding coefficient calculation for a puppy's parents, or for a dog you're thinking of breeding from.",
+      "You can read more about the breeding for health framework here, and watch this space as we update and progress this framework to apply to your breed",
+      "With effect from 6 July 2010, The Kennel Club will not register puppies whelped from a merle to merle mating on or after this date. This is due to associated health risks of impaired vision and hearing associated with the merle gene in this breed.",
+      "Looking for a Shetland Sheepdog? Explore our list of puppies and rescue dogs for sale near you.",
+      "Use our Find a Club service to locate a breed club who can offer support and advice for the breed you're interested in.",
+      "The Royal Kennel Club's Find a Puppy service connects you with breeders who have puppies available. Search our register, and let's help you find your new best friend.",
+      "At Royal Kennel Club Pet Insurance, we want you to focus on getting the best possible treatment for your dog without worrying about the cost."
+    ],
+    "ckc_text": {
+      "Summary": "Shelties are the extremely intelligent, obedient farm dog that worked the rough terrain of the Shetland Islands. They are loyal and loving to their people. Shelties like to bark and can be reserved toward strangers making for an excellent watchdog.",
+      "Origin": "The Shetland Sheepdog originated in the rugged and sparsely vegetated Shetland Islands off the northeast coast of Scotland. There, the harsh environment favoured smaller livestock and it followed that smaller dogs would be able to control them. The Shetland Sheepdog, like the Collie, traces to the Border Collie of Scotland which, transported to the Shetland Islands and crossed with small, intelligent, long-haired breeds, was reduced to miniature proportions. Early Shelties were unremarkable in appearance but when some were taken to the mainland and caught the eye of dog enthusiasts, they were crossbred to Toy breeds and small Collies. These crosses helped to develop a consistent look in the breed and in 1906 they were first exhibited at Crufts Dog Show in London under the name Shetland Collie. The breed was renamed the Shetland Sheepdog to provide distinction from Collies ensuring the Sheltie was recognized as an individual breed.",
+      "Temperament": "Intensely loyal, affectionate, and responsive, Shelties rank high in its strong desire to please. With their intelligence and understanding, as quick learners they have become one of the foremost breeds to train and compete across all canine events.",
+      "Activity Level": "Alert, agile and sturdy, the Sheltie is a busy, active dog that enjoys a challenge. Their small size makes them adaptable to almost any size living quarters and their exercise needs are easily met with a daily walk.",
+      "Coat": "The outer coat is made up of long, straight, harsh hair. The undercoat is furry and so dense it gives the entire coat a ‘stand-off’ quality. On the face, tips of ears and feet, the coat is short and smooth.",
+      "Colour": "Black & tan, Black & white, Black white & tan, Blue merle & white, Blue merle white & tan, Sable & white, Sable merle & white, White & black, White & blue merle, White & sable, White & sable merle, White black & tan, White, blue merle & tan",
+      "Grooming": "Regular, thorough brushing is needed to keep the coat free of mats.",
+      "Training, Socialization & Breed Specific Traits": "Shelties like to learn so keep them engaged with a variety of exercise activities and training in changing environments. This will help balance energy levels and provide much needed socialization. Frequent, thorough brushing is necessary to help maintain their coat and help reduce shedding. Many owners plan regular visits to professional groomers.",
+      "Health": "Shelties generally live a long, healthy life. Many breeders screen for conditions such as hip dysplasia, eye diseases, dermatomyositis, Canine von Willebrand Disease (vWD) & Multidrug Resistance1 (MDR1), even though these conditions are not common."
+    },
+    "akc_text": {
+      "Summary": "The Shetland Sheepdog, also known as the Sheltie, is an extremely intelligent, quick, and obedient herder from Scotland’s remote and rugged Shetland Islands. Shelties bear a strong family resemblance to their bigger cousin, the Collie.",
+      "General Appearance": "The Shetland Sheepdog is a small, alert, rough-coated, longhaired working dog. He must be sound, agile and sturdy. The outline should be so symmetrical that no part appears out of proportion to the whole. Dogs should appear masculine; bitches feminine.",
+      "Coat": "The coat should be double, the outer coat consisting of long, straight, harsh hair; the undercoat short, furry, and so dense as to give the entire coat its \"standoff\" quality. The hair on face, tips of ears and feet should be smooth. Mane and frill should be abundant, and particularly impressive in males. The forelegs well feathered, the hind legs heavily so, but smooth below the hock joint. Hair on tail profuse."
+    }
+  },
+  "_provisional": true
+}

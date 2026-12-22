@@ -1,0 +1,71 @@
+{
+  "id": "frozen_turkey_apple_cubes",
+  "status": "draft",
+  "title": "Frozen turkey & apple cubes",
+  "summary": "Finely chopped turkey and crisp apple frozen into small savoury-sweet ice cubes.",
+  "kind": "treat",
+  "ingredients": [
+    {
+      "ingredient": "turkey_breast",
+      "grams": 80,
+      "note": "cooked, skinless, boneless"
+    },
+    {
+      "ingredient": "apple",
+      "grams": 80,
+      "note": "cored, no seeds"
+    },
+    {
+      "ingredient": "water",
+      "grams": 250
+    }
+  ],
+  "steps": [
+    "Cook the turkey plain until no pink remains (74 °C / 165 °F), then cool.",
+    "Chop the turkey and apple into small pieces.",
+    "Divide between 18 ice-cube spaces, top up with water and freeze for at least 4 hours.",
+    "Serve one at a time outdoors or on a mat, and stay nearby while your dog eats it."
+  ],
+  "active_minutes": 15,
+  "passive_minutes": 240,
+  "yield": {
+    "count": 18,
+    "unit": "cube"
+  },
+  "life_stages": [
+    "adult",
+    "senior"
+  ],
+  "tags": [
+    "frozen",
+    "stovetop",
+    "high_protein",
+    "summer"
+  ],
+  "storage": "Keep frozen in a sealed container and use within a month; never refreeze thawed pieces.",
+  "sources": {
+    "akc_apple": {
+      "title": "AKC: Can Dogs Eat Apples? How to Safely Feed Apples to Dogs",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-apples/"
+    },
+    "akc_turkey": {
+      "title": "AKC: Can Dogs Eat Turkey? Benefits, Risks, and Safety Tips",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-turkey/"
+    }
+  },
+  "safety_notes": [
+    {
+      "text": "Remove the skin, fat and any bones before using turkey.",
+      "src": [
+        "akc_turkey"
+      ]
+    },
+    {
+      "text": "Cut out the apple core and every seed before using it.",
+      "src": [
+        "akc_apple"
+      ]
+    }
+  ],
+  "image_prompt": "Frozen cubes with small pieces of pale turkey and crisp apple inside, in a white bowl."
+}

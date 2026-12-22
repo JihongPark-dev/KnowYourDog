@@ -1,0 +1,70 @@
+{
+  "id": "frozen_water_bowl_ice_ring",
+  "status": "draft",
+  "title": "Frozen water-bowl ice ring",
+  "summary": "A ring of ice with green beans and blueberries inside that floats in the water bowl on hot days.",
+  "kind": "treat",
+  "ingredients": [
+    {
+      "ingredient": "green_beans",
+      "grams": 60,
+      "note": "plain, trimmed, cut into short pieces"
+    },
+    {
+      "ingredient": "blueberries",
+      "grams": 20,
+      "note": "washed"
+    },
+    {
+      "ingredient": "water",
+      "grams": 600
+    }
+  ],
+  "steps": [
+    "Split the green beans and blueberries between two small ring moulds or round plastic tubs.",
+    "Fill with water and freeze overnight.",
+    "Float one ring in your dog's water bowl on a hot day and pick out any pieces that fall loose and are left over."
+  ],
+  "active_minutes": 5,
+  "passive_minutes": 480,
+  "yield": {
+    "count": 2,
+    "unit": "piece"
+  },
+  "life_stages": [
+    "adult",
+    "senior"
+  ],
+  "tags": [
+    "frozen",
+    "no_cook",
+    "low_calorie",
+    "summer"
+  ],
+  "storage": "Keep frozen in a sealed container or bag and use within a month.",
+  "sources": {
+    "akc_blueberries": {
+      "title": "AKC: Can Dogs Eat Blueberries? Benefits, Risks, and Feeding Tips",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-blueberries/"
+    },
+    "akc_green_beans": {
+      "title": "AKC: Can Dogs Eat Green Beans?",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-have-green-beans/"
+    }
+  },
+  "safety_notes": [
+    {
+      "text": "Use plain, unsalted green beans; they add bulk with few calories.",
+      "src": [
+        "akc_green_beans"
+      ]
+    },
+    {
+      "text": "Blueberries are a small, bite-sized fruit that dogs can eat.",
+      "src": [
+        "akc_blueberries"
+      ]
+    }
+  ],
+  "image_prompt": "A round ice ring with green bean pieces and blueberries frozen inside, floating in a stainless-steel water bowl."
+}

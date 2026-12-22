@@ -1,0 +1,229 @@
+{
+  "id": "old_english_sheepdog",
+  "status": "verified",
+  "reviewed_by": "JihongPark-dev (provisional: owner sign-off, not checked line by line)",
+  "reviewed_on": "2026-12-21",
+  "sources": {
+    "fci": {
+      "title": "FCI breed standard No. 16: Old English Sheepdog",
+      "url": "https://www.fci.be/Nomenclature/Standards/016g01-en.pdf"
+    },
+    "rkc": {
+      "title": "The Royal Kennel Club: Old English Sheepdog breed information",
+      "url": "https://www.royalkennelclub.com/search/breeds-a-to-z/breeds/pastoral/old-english-sheepdog/"
+    },
+    "ckc": {
+      "title": "Canadian Kennel Club: Old English Sheepdog breed information",
+      "url": "https://www.ckc.ca/en/breed/old-english-sheepdog/"
+    },
+    "akc": {
+      "title": "American Kennel Club: Old English Sheepdog breed information",
+      "url": "https://www.akc.org/dog-breeds/old-english-sheepdog/"
+    }
+  },
+  "facts": {
+    "origin": {
+      "value": "Great Britain",
+      "src": [
+        "fci"
+      ],
+      "auto": true
+    },
+    "bred_for": {
+      "value": "Sheepdog; historically also a drover's dog for cattle",
+      "src": [
+        "fci",
+        "rkc"
+      ]
+    },
+    "energy": {
+      "value": "high",
+      "src": [
+        "rkc"
+      ],
+      "auto": true
+    },
+    "grooming": {
+      "value": "high",
+      "src": [
+        "rkc"
+      ],
+      "auto": true
+    },
+    "temperament": {
+      "value": "Biddable, even-tempered, bold and faithful",
+      "src": [
+        "fci"
+      ]
+    },
+    "coat": {
+      "value": "Profuse, shaggy, harsh coat with a waterproof undercoat; grey, grizzle or blue with white",
+      "src": [
+        "fci"
+      ]
+    },
+    "height_cm": {
+      "value": [56.0, 61.0],
+      "src": [
+        "fci"
+      ],
+      "auto": true
+    },
+    "lifespan_years": {
+      "value": [10, 12],
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "barking": {
+      "value": "moderate",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "shedding": {
+      "value": "moderate",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "trainability": {
+      "value": "high",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    }
+  },
+  "health": [
+    {
+      "condition": "Recommended health screening",
+      "note": "Breeding dogs of this breed are recommended to have: DNA test for primary ciliary dyskinesia (PCD); Elbow testing (for elbow dysplasia) using the BVA/KC Elbow Dysplasia Scheme; Eye testing using the BVA/KC/ISDS Eye Scheme; Hip testing (for hip dysplasia) using the BVA/KC Hip Dysplasia Scheme. Ask the breeder for results.",
+      "src": [
+        "rkc"
+      ],
+      "auto": true
+    }
+  ],
+  "fun_facts": [
+    {
+      "text": "It has long been nicknamed the 'Bobtail' after its traditionally docked tail, a name that fits less now that docking is no longer allowed.",
+      "src": [
+        "fci",
+        "rkc"
+      ]
+    },
+    {
+      "text": "Why the tails were docked is debated: some say for hygiene, as with sheep; others say docked drovers' dogs were exempt from tax.",
+      "src": [
+        "rkc"
+      ]
+    },
+    {
+      "text": "Some puppies are born with naturally bobbed tails, and since 2008 the Kennel Club has recorded this on registration papers with a vet's certificate.",
+      "src": [
+        "rkc"
+      ]
+    },
+    {
+      "text": "Its ancestry is thought to include European shepherd dogs such as the Owtcharka and Bergamasco crossed with British sheepdogs.",
+      "src": [
+        "fci",
+        "rkc"
+      ]
+    },
+    {
+      "text": "It has an unusually resonant bark, loud enough to scare off intruders.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "It moves with a typical rolling gait when ambling or walking, and looks pear-shaped from above.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "Known in Britain for over 200 years, it was developed by West Country sheep farmers to drive their flocks to market.",
+      "src": [
+        "ckc"
+      ]
+    },
+    {
+      "text": "Keeping a full show coat free of mats can take 3 to 5 hours of brushing down to the skin each week.",
+      "src": [
+        "ckc"
+      ]
+    },
+    {
+      "text": "Playful and sometimes a clown, it is very fond of children and seen as a dependable family protector.",
+      "src": [
+        "ckc"
+      ]
+    },
+    {
+      "text": "True to its herding roots, it often shows herding moves when it plays.",
+      "src": [
+        "ckc"
+      ]
+    }
+  ],
+  "_extracted": {
+    "fci": {
+      "brief historical summary": "Though the Old English Sheepdogs registry is listed as Britain its actual ancestry is thought to be from the European Shepherd Dogs of the Owtcharka and Bergamasco types bred to sheepdogs of Britain. It is now regarded as a native British breed, often called the Bob-Tail. Strong, compact and profusely coated; his coat is a distinctive feature and is weather- resistant. Basically a country dog, intelligent and friendly; he has a particularly resonant bark sufficient to frighten off any intruder.",
+      "temperament": "A biddable dog of even disposition. Bold, faithful and trustworthy, with no suggestion of nervousness or unprovoked aggression.",
+      "general appearance": "Strong, square-looking dog of great symmetry and overall soundness. Absolutely free from legginess, profusely coated all over. A thick-set muscular, able-bodied dog with a most intelligent expression. The natural outline should not be artificially changed by scissoring or clipping. Of great stamina, exhibiting a gently rising topline, and a pear-shaped body when viewed from above. The gait has a typical roll when ambling or walking. Bark has a distinctive toned quality.",
+      "size and weight": "Height at the withers: Males 61 cm and upwards Females 56 cm and upwards Type and symmetry of greatest importance, and on no account to be sacrified to size alone."
+    },
+    "rkc": {
+      "Size": "Large",
+      "Exercise": "More than 2 hours per day",
+      "Grooming": "Every day",
+      "Coat length": "Long",
+      "Sheds": "Yes",
+      "Lifespan": "Over 10 years",
+      "Town or country": "Either"
+    },
+    "rkc_text": [
+      "Traditional theory suggests that the Scottish Collie or Bearded Collie played some part in the development of the breed and some breed historians suggests that the sheepdogs of Europe including the Ovtcharka might have played their part. The Old English is the most substantial of sheepdogs, and underneath the glamour of a crisp blue and white coat, there should be a dog still fit for working with the flocks. The Old English Sheepdog was until recent years customarily docked, but since tail docking is no longer allowed the traditional epithet ‘The Bobtail’ is no longer appropriate.",
+      "Indeed, the traditional docking of the tail in this breed is debated, one party saying that the Old English was docked for hygienic purposes as in the same way that sheep are docked. Another party suggests that the practice was started as a ruse to avoid tax as at one time drover’s dogs were exempt from tax and a mark of this was the docked tail. Note that it was seen as a drover’s dog for driving cattle, hence calling into question the title of the breed as sheepdogs, which were not docked because they needed their tail to act as rudders and balance in their quick athletic turns and movement. The slower moving cattle dogs did not require the tail. An interesting debate.",
+      "So too is the name of the breed – Old English – and theories exist to suggest that Scottish Bearded Collies were crossed with European sheepdogs including the Ovtcharka to produce the breed.",
+      "So here in the debated history of the name and origins of the Old English Sheepdog is illustrated the fact that very little is certain in the origins and development of any breed, except perhaps in the more recent ones where breeding programmes have been recorded in detail. There is a lot of supposition and the theories are fascinating.",
+      "The Pastoral Group consists of herding dogs that are associated with working cattle, sheep, reindeer and other cloven footed animals.",
+      "Usually this type of dog has a weatherproof double coat to protect it from the elements when working in severe conditions. Breeds such as the Collie family, Old English Sheepdogs and Samoyeds who have been herding reindeer for centuries are but a few included in this group.",
+      "Category 0: Breeds with no NBS colour registration options. Read more about Colour Watch.",
+      "Non-breed-standard colour means that the colour is not accepted within the breed standard and whilst some dogs within the breed may be this colour it is advised to only select a dog that fits within the breed standards for all points.",
+      "Colour is only one consideration when picking a breed or individual dog, health and temperament should always be a priority over colour.",
+      "This breed can be affected by conformational concerns, more information can be found here.",
+      "You can also view the inbreeding coefficient calculation for a puppy's parents, or for a dog you're thinking of breeding from.",
+      "You can read more about the breeding for health framework here, and watch this space as we update and progress this framework to apply to your breed",
+      "In October 2008, our board agreed to record puppies that are born with naturally bobbed tails on registration certificates. The decision was made in order to help breeders identify which dogs or lines carry the tailless gene. The word bobtail is the only description of the tail which is accepted. The description of any other tail length or tails which are not naturally bobbed, such as full tail or legally docked will not be recorded. Confirmation of the tail status of puppies must be accompanied by veterinary certification (on practice headed paper) and sent with the litter registration form. As veterinary certification is required to record the status, this service is not available online.",
+      "Looking for an Old English Sheepdog? Explore our list of puppies and rescue dogs for sale near you.",
+      "Use our Find a Club service to locate a breed club who can offer support and advice for the breed you're interested in.",
+      "The Royal Kennel Club's Find a Puppy service connects you with breeders who have puppies available. Search our register, and let's help you find your new best friend.",
+      "At Royal Kennel Club Pet Insurance, we want you to focus on getting the best possible treatment for your dog without worrying about the cost."
+    ],
+    "ckc_text": {
+      "Summary": "Known in its native Britain for over 200 years, the ‘bobtail’ is thought to descend from a variety of European herding breeds and was developed by sheep farmers in the English West country to herd and drive sheep to market.",
+      "Origin": "A strong, compact-looking dog of great symmetry, practically the same in measurement from shoulder to stern as in height, absolutely free from legginess or weaselness, very elastic in his gallop, but in walking or trotting he has a characteristic ambling or pacing movement, and his bark should be loud, with a peculiar “pot-casse” ring in it. Taking him all round, he is a profusely, but not excessively coated, thick-set, muscular, able-bodied dog with a most intelligent expression, free from all Poodle or Deerhound character. Soundness should be considered of greatest importance.",
+      "Temperament": "This is a playful, agile breed that sometimes plays the clown. They are extremely fond of children and are regarded as dependable family protectors. They are a herding breed and often display herding characteristics when in play. They do well at Rally, Obedience, Agility and Herding.",
+      "Activity Level": "The Old English Sheepdog is an animal that enjoys fun, games and “their” people. The breed should have plenty of outdoor running. Outdoor time and defined activities that makes them think.",
+      "Coat": "The squarely built dog is covered from head to bobtail with a profuse coat of a fairly coarse texture but not so excessive as to give the impression of the dog being over fat. The coat is not straight, but shaggy and free from curl. Quality and texture of coat to be considered above profuseness. The undercoat should be a waterproof pile.",
+      "Colour": "Blue, Blue & white, Grey, Grey & white, Grizzle, Grizzle & white, White & blue, White & grey",
+      "Grooming": "The coat needs weekly, right-down-to-the-skin brushing and combing to keep it free of mats. On a fully coated OES this can take 3 – 5 hours. A grooming table is recommended as is trimming around the back end. Pet coats are often given puppy cuts ( 4 inches) scissored down for convenience about every 4 – 6 weeks. See picture.",
+      "Training, Socialization & Breed Specific Traits": "The OES is double coated breed that requires weekly brushing if being kept in a full coat. Pin Brush, Comb & Scissors are recommended. Ears need to be clean, dry and clear of hair. A Groomer familiar with OES can be scheduled 6 weeks apart for a bath & blow dry, ears & nails trimmed. When out walking check for “ticks” around the head and ears.",
+      "Health": "Always ask the breeder for proof of the following Health Clearances for the sire and dam. Hip Dysplasia and Thyroid certified clear by OFA or Penn Hip, Eye clear of cataracts and the following genetic testing for CA, Cerebellum Atrophy, MDR1 gene for drug resistance, EIC, Exercise Induced Collapse and PCD Primary ciliary dyskinesia."
+    },
+    "akc_text": {
+      "Summary": "The Old English Sheepdog is the archetypical shaggy dog, famous for his profuse coat and peak-a-boo hairdo, a distinctive bear-like gait, and a mellow, agreeable nature. The OES is a big, agile dog who enjoys exploring and a good romp.",
+      "General Appearance": "A strong, compact, square, balanced dog. Taking him all around, he is profusely, but not excessively coated, thickset, muscular and able-bodied. These qualities, combined with his agility, fit him for the demanding tasks required of a shepherd's or drover's dog. Therefore, soundness is of the greatest importance. His bark is loud with a distinctive \"pot-casse\" ring in it.",
+      "Coat": "Profuse, but not so excessive as to give the impression of the dog being overly fat, and of a good hard texture; not straight, but shaggy and free from curl. Quality and texture of coat to be considered above mere profuseness. Softness or flatness of coat to be considered a fault. The undercoat is a waterproof pile when not removed by grooming or season. Ears coated moderately. The whole skull well covered with hair. The neck well coated with hair. The forelegs well coated all around. The hams densely coated with a thick, long jacket in excess of any other part. Neither the natural outline nor the natural texture of the coat may be changed by any artificial means except that the feet and rear may be trimmed for cleanliness."
+    }
+  },
+  "_review_notes": "Height removed: FCI gives only lower bounds (males 61 cm and upwards, females 56 cm and upwards); no weight given. RKC lifespan 'Over 10 years' is not a range.",
+  "_provisional": true
+}

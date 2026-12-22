@@ -1,0 +1,91 @@
+{
+  "id": "birthday_strawberry_banana_cake",
+  "status": "draft",
+  "title": "Birthday strawberry banana cake squares",
+  "summary": "A soft oat sheet cake with banana and strawberries, frosted with sweet potato and cut into small squares.",
+  "kind": "treat",
+  "ingredients": [
+    {
+      "ingredient": "oats_dry",
+      "grams": 150,
+      "note": "blended into oat flour"
+    },
+    {
+      "ingredient": "banana",
+      "grams": 240,
+      "note": "2 ripe medium bananas, mashed"
+    },
+    {
+      "ingredient": "egg_for_baking",
+      "grams": 100,
+      "note": "2 eggs"
+    },
+    {
+      "ingredient": "strawberries",
+      "grams": 100,
+      "note": "washed, hulled, chopped small"
+    },
+    {
+      "ingredient": "sweet_potato",
+      "grams": 150,
+      "note": "cooked, peeled, mashed smooth, for the frosting"
+    }
+  ],
+  "steps": [
+    "Heat the oven to 180 °C (350 °F) and line a 20 cm (8 in) square pan with baking paper.",
+    "Mix the oat flour, banana and eggs, then fold in the strawberries and spread in the pan.",
+    "Bake 25–30 minutes until a toothpick comes out clean; cool completely.",
+    "Spread the sweet potato thinly over the top and cut into 36 small squares."
+  ],
+  "active_minutes": 20,
+  "passive_minutes": 30,
+  "yield": {
+    "count": 36,
+    "unit": "piece"
+  },
+  "life_stages": [
+    "adult",
+    "senior"
+  ],
+  "tags": [
+    "baked",
+    "birthday",
+    "soft"
+  ],
+  "storage": "Refrigerate in a sealed container and use within 3 days, or freeze for up to a month.",
+  "sources": {
+    "akc_banana": {
+      "title": "AKC: Can Dogs Eat Bananas? Benefits, Risks, and Safe Serving Tips",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-bananas/"
+    },
+    "akc_strawberries": {
+      "title": "AKC: Can Dogs Eat Strawberries?",
+      "url": "https://www.akc.org/expert-advice/nutrition/natural-foods/feed-dog-strawberries/"
+    },
+    "akc_sweet_potato": {
+      "title": "AKC: Can Dogs Eat Sweet Potatoes?",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-sweet-potatoes/"
+    }
+  },
+  "safety_notes": [
+    {
+      "text": "Wash the strawberries and cut them into small pieces.",
+      "src": [
+        "akc_strawberries"
+      ]
+    },
+    {
+      "text": "Bananas are sugary, so keep these an occasional treat.",
+      "src": [
+        "akc_banana"
+      ]
+    },
+    {
+      "text": "Sweet potato goes in cooked, peeled and plain, never raw.",
+      "src": [
+        "akc_sweet_potato"
+      ]
+    }
+  ],
+  "image_prompt": "Small frosted cake squares with orange topping and pink strawberry bits, arranged on a party plate."
+}

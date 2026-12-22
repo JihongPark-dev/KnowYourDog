@@ -1,0 +1,69 @@
+{
+  "id": "puppy_chicken_sweet_potato_mash",
+  "status": "draft",
+  "title": "Puppy chicken & sweet potato mash",
+  "summary": "A soft, plain mash of chicken and sweet potato, as a small topper for a puppy's own food.",
+  "kind": "topper",
+  "ingredients": [
+    {
+      "ingredient": "chicken_breast",
+      "grams": 100,
+      "note": "boneless, skinless, no seasoning"
+    },
+    {
+      "ingredient": "sweet_potato",
+      "grams": 150,
+      "note": "peeled, cut into chunks"
+    },
+    {
+      "ingredient": "water",
+      "grams": 750
+    }
+  ],
+  "steps": [
+    "Simmer the chicken and sweet potato in the water for about 20 minutes, until the chicken is cooked through and the sweet potato is very soft.",
+    "Lift both out and let them cool.",
+    "Chop the chicken very finely and mash it into the sweet potato, adding a little cooking water for a smooth texture."
+  ],
+  "active_minutes": 15,
+  "passive_minutes": 20,
+  "yield": {
+    "count": 14,
+    "unit": "tablespoon"
+  },
+  "life_stages": [
+    "puppy",
+    "adult",
+    "senior"
+  ],
+  "tags": [
+    "stovetop",
+    "soft"
+  ],
+  "storage": "Refrigerate in a sealed container and use within 3 days.",
+  "sources": {
+    "akc_chicken": {
+      "title": "AKC: Can Dogs Eat Chicken?",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-chicken/"
+    },
+    "akc_sweet_potato": {
+      "title": "AKC: Can Dogs Eat Sweet Potatoes?",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-sweet-potatoes/"
+    }
+  },
+  "safety_notes": [
+    {
+      "text": "Use boneless chicken with no seasoning; plain chicken is a classic bland-diet food.",
+      "src": [
+        "akc_chicken"
+      ]
+    },
+    {
+      "text": "Sweet potato should be cooked, peeled and plain, never raw, and kept to small amounts.",
+      "src": [
+        "akc_sweet_potato"
+      ]
+    }
+  ],
+  "image_prompt": "A small bowl of orange sweet potato mash with fine flecks of white chicken, soft and smooth, gentle light."
+}

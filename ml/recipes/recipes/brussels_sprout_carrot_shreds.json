@@ -1,0 +1,70 @@
+{
+  "id": "brussels_sprout_carrot_shreds",
+  "status": "draft",
+  "title": "Brussels sprout & carrot shreds",
+  "summary": "Thinly shredded Brussels sprouts and carrot, steamed soft, for a small leafy topping.",
+  "kind": "topper",
+  "ingredients": [
+    {
+      "ingredient": "brussels_sprouts",
+      "grams": 100,
+      "note": "stems trimmed"
+    },
+    {
+      "ingredient": "carrot",
+      "grams": 80,
+      "note": "peeled"
+    },
+    {
+      "ingredient": "water",
+      "grams": 300
+    }
+  ],
+  "steps": [
+    "Trim the stem end off each sprout and slice them as thinly as you can.",
+    "Grate the carrot.",
+    "Steam or simmer the sprouts and carrot for 5–6 minutes until soft, then drain and cool.",
+    "Start with just a small spoonful over food."
+  ],
+  "active_minutes": 10,
+  "passive_minutes": 8,
+  "yield": {
+    "count": 12,
+    "unit": "tablespoon"
+  },
+  "life_stages": [
+    "adult",
+    "senior"
+  ],
+  "tags": [
+    "stovetop",
+    "low_calorie",
+    "winter"
+  ],
+  "storage": "Refrigerate in a sealed container and use within 3 days, or freeze in portions for up to 1 month.",
+  "sources": {
+    "akc_brussels_sprouts": {
+      "title": "AKC: Can Dogs Eat Brussels Sprouts?",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-brussels-sprouts/"
+    },
+    "akc_carrots": {
+      "title": "AKC: Can Dogs Eat Carrots? Are Carrots Good for Dogs? Can Dogs Have Carrots?",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-carrots/"
+    }
+  },
+  "safety_notes": [
+    {
+      "text": "Cook Brussels sprouts plain and trim the stems; too many can cause gas and diarrhea.",
+      "src": [
+        "akc_brussels_sprouts"
+      ]
+    },
+    {
+      "text": "Carrots are a low-calorie vegetable that dogs can enjoy plain.",
+      "src": [
+        "akc_carrots"
+      ]
+    }
+  ],
+  "image_prompt": "Soft shredded green Brussels sprouts mixed with orange carrot shreds in a small bowl."
+}

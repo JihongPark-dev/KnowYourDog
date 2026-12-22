@@ -1,0 +1,66 @@
+{
+  "id": "frozen_watermelon_blackberry_cubes",
+  "status": "draft",
+  "title": "Frozen watermelon & blackberry cubes",
+  "summary": "Watermelon cubes with a whole fresh blackberry frozen in the middle.",
+  "kind": "treat",
+  "ingredients": [
+    {
+      "ingredient": "watermelon",
+      "grams": 200,
+      "note": "seedless, no rind"
+    },
+    {
+      "ingredient": "blackberries",
+      "grams": 50,
+      "note": "fresh, washed"
+    }
+  ],
+  "steps": [
+    "Blend the watermelon.",
+    "Place a blackberry (halved for small dogs) in each of 10 ice-cube spaces and pour the watermelon over.",
+    "Freeze for 3 hours. Serve one at a time outdoors or on a mat, and stay nearby while your dog eats it."
+  ],
+  "active_minutes": 5,
+  "passive_minutes": 180,
+  "yield": {
+    "count": 10,
+    "unit": "cube"
+  },
+  "life_stages": [
+    "adult",
+    "senior"
+  ],
+  "tags": [
+    "frozen",
+    "no_cook",
+    "low_calorie",
+    "summer"
+  ],
+  "storage": "Keep frozen in a sealed container or bag and use within a month.",
+  "sources": {
+    "akc_blackberries": {
+      "title": "AKC: Can Dogs Eat Blackberries?",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-blackberries/"
+    },
+    "akc_watermelon": {
+      "title": "AKC: Can Dogs Eat Watermelon? Benefits, Risks, and Safe Serving Tips",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-watermelon/"
+    }
+  },
+  "safety_notes": [
+    {
+      "text": "Freeze fresh blackberries yourself; ready-frozen berries often contain added sugar or xylitol.",
+      "src": [
+        "akc_blackberries"
+      ]
+    },
+    {
+      "text": "Remove all seeds and the rind before using watermelon.",
+      "src": [
+        "akc_watermelon"
+      ]
+    }
+  ],
+  "image_prompt": "Pink watermelon ice cubes, each with a dark blackberry frozen in the centre."
+}

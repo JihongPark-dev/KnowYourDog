@@ -1,0 +1,216 @@
+{
+  "id": "leonberger",
+  "status": "verified",
+  "reviewed_by": "JihongPark-dev (provisional: owner sign-off, not checked line by line)",
+  "reviewed_on": "2026-12-21",
+  "sources": {
+    "fci": {
+      "title": "FCI breed standard No. 145: Leonberger",
+      "url": "https://www.fci.be/Nomenclature/Standards/145g02-en.pdf"
+    },
+    "rkc": {
+      "title": "The Royal Kennel Club: Leonberger breed information",
+      "url": "https://www.royalkennelclub.com/search/breeds-a-to-z/breeds/working/leonberger/"
+    },
+    "ckc": {
+      "title": "Canadian Kennel Club: Leonberger breed information",
+      "url": "https://www.ckc.ca/en/breed/leonberger/"
+    },
+    "akc": {
+      "title": "American Kennel Club: Leonberger breed information",
+      "url": "https://www.akc.org/dog-breeds/leonberger/"
+    }
+  },
+  "facts": {
+    "origin": {
+      "value": "Germany",
+      "src": [
+        "fci"
+      ],
+      "auto": true
+    },
+    "bred_for": {
+      "value": "Watchdog and farm draught dog; today a family companion",
+      "src": [
+        "fci"
+      ]
+    },
+    "height_cm": {
+      "value": [65.0, 80.0],
+      "src": [
+        "fci"
+      ],
+      "auto": true
+    },
+    "energy": {
+      "value": "high",
+      "src": [
+        "rkc"
+      ],
+      "auto": true
+    },
+    "grooming": {
+      "value": "low",
+      "src": [
+        "rkc"
+      ],
+      "auto": true
+    },
+    "temperament": {
+      "value": "Calm, confident, friendly with children and playful",
+      "src": [
+        "fci"
+      ]
+    },
+    "coat": {
+      "value": "Long, thick coat with a mane; lion yellow, red, red-brown or sandy, always with a black mask",
+      "src": [
+        "fci"
+      ]
+    },
+    "barking": {
+      "value": "moderate",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "shedding": {
+      "value": "high",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "trainability": {
+      "value": "high",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    }
+  },
+  "health": [
+    {
+      "condition": "Recommended health screening",
+      "note": "Breeding dogs of this breed are recommended to have: Elbow testing (for elbow dysplasia) using the BVA/KC Elbow Dysplasia Scheme; Eye testing (and gonioscopy for PLA) using the BVA/KC/ISDS Eye Scheme; Hip testing (for hip dysplasia) using the BVA/KC Hip Dysplasia Scheme. Ask the breeder for results.",
+      "src": [
+        "rkc"
+      ],
+      "auto": true
+    }
+  ],
+  "fun_facts": [
+    {
+      "text": "Heinrich Essig, a councillor in Leonberg near Stuttgart, set out to create a dog that looked like the lion on his town's coat of arms.",
+      "src": [
+        "fci",
+        "rkc",
+        "ckc"
+      ]
+    },
+    {
+      "text": "It began with a Newfoundland bitch crossed with a 'Barry' male from the Great St Bernard hospice; a Pyrenean Mountain Dog was added later.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "The first dogs actually called Leonbergers were born in 1846.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "Soon after, many Leonbergers were sold all over the world as status symbols.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "By the end of the 19th century it was the favourite farm dog of Baden-Württemberg, praised as a watchdog and for pulling loads.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "Breeding numbers fell dramatically during both World Wars and the hard years that followed.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "Its standard asks for a dog that is not bothered by noise.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "Leonbergers love to swim, which is great exercise for them.",
+      "src": [
+        "ckc"
+      ]
+    },
+    {
+      "text": "Its thick undercoat sheds heavily in the warmer months, yet the coat stays naturally clean.",
+      "src": [
+        "ckc"
+      ]
+    },
+    {
+      "text": "As a very large breed, Leonberger puppies need slow, steady growth to protect their joints.",
+      "src": [
+        "ckc"
+      ]
+    }
+  ],
+  "_review_notes": "Minor history detail differs: RKC says the breed was created in 1840 with help from the St Bernard monks; FCI says late 1830s/early 1840s and first 'Leonbergers' born 1846. Fun facts follow FCI. No weight in FCI. Lifespan omitted: RKC only says 'Under 10 years'. 2026-12-21 CKC: Date conflict: CKC says Essig started in 1855 by crossing a Newfoundland with a St Bernard; FCI says late 1830s/early 1840s with first Leonbergers born 1846 (RKC: 1840). CKC dates not added.",
+  "_extracted": {
+    "fci": {
+      "brief historical summary": "At the end of the thirties, beginning of the forties of the 19th century, Heinrich Essig, town Councillor in Leonberg near Stuttgart, crossed a black and white Newfoundland bitch with a so-called “Barry” male from the monastery hospice Grand St.Bernhard. Later a Pyrenean Mountain Dog was added. This resulted in very large dogs with predominantly long, white coats. Essig’s aim was for a lion-like dog. The lion is the heraldic animal of the city of Leonberg. The first dogs really called “Leonbergers” were born in 1846. They combined the excellent qualities of the breeds from which they stemmed. Only a short time later, many of these dogs were sold as status symbols from Leonberg all over the world. At the end of the 19th century, the Leonberger was kept in Baden-Württemberg as the preferred farm dog. His watch and draft abilities were much praised. In both World Wars and the needy post war times, the numbers of breeding stock reduced dramatically. Today the Leonberger is an excellent family dog which fulfills all the demands of modern life.",
+      "temperament": "As a family dog, the Leonberger is an agreeable partner for present day dwelling and living conditions, who can be taken anywhere without difficulty and is distinguished by his marked friendliness towards children. He is neither shy, nor aggressive. As a companion, he is agreeable, obedient, and fearless in all situations of life. The following are particular requirements of steady temperament: • Self-assurance and superior composure. • Medium temperament (including playfulness). • Willing to be submissive. • Good capacity for learning and remembering. • Insensitive to noise.",
+      "general appearance": "According to his original purpose, the Leonberger is a large, strong, muscular yet elegant dog. He is distinguished by his balanced build and confident calmness, yet with quite lively temperament. Males, in particular,are powerful and strong.",
+      "size and weight": "Height at the withers: Dogs 72 to 80 cm (recommended average 76 cm). Bitches 65 to 75 cm (recommended average 70 cm)."
+    },
+    "rkc": {
+      "Size": "Large",
+      "Exercise": "More than 2 hours per day",
+      "Grooming": "Once a week",
+      "Coat length": "Medium",
+      "Sheds": "Yes",
+      "Lifespan": "Under 10 years",
+      "Town or country": "Country"
+    },
+    "rkc_text": [
+      "The town of Leonberg in Southwest Germany has on its crest the dog that was created there in 1840 by the mayor, Heinrich Essig. He was helped by the monks of St Bernard who had crossed their St Bernards with Newfoundlands and this cross was the basis of the new breed. It is thought that there was also an infusion of Pyrenean Mountain Dog blood. Essig wanted to create a dog of leonine appearance to match the lions on the town's heraldic crest. Selectively bred for the red and fawn coats, the breed does have a leonine quality about it. The Leonberger was originally used as a guard dog but has now gathered legions of devotees because of its gentle and affectionate temperament.",
+      "Over the centuries these dogs were selectively bred to become guards and search and rescue dogs. Arguably, the working group consists of some of the most heroic canines in the world, aiding humans in many walks of life, including the Boxer, Great Dane and St. Bernard. This group consists of the real specialists in their field who excel in their line of work.",
+      "Category 0: Breeds with no NBS colour registration options. Read more about Colour Watch.",
+      "Colour is only one consideration when picking a breed or individual dog, health and temperament should always be a priority over colour.",
+      "This breed can be affected by conformational concerns, more information can be found here",
+      "You can also view the inbreeding coefficient calculation for a puppy's parents, or for a dog you're thinking of breeding from.",
+      "You can read more about the breeding for health framework here, and watch this space as we update and progress this framework to apply to your breed",
+      "There are not currently any additional breed specific restrictions in place for this breed.",
+      "Looking for a Leonberger? Explore our list of puppies and rescue dogs for sale near you.",
+      "Use our Find a Club service to locate a breed club who can offer support and advice for the breed you're interested in.",
+      "The Royal Kennel Club's Find a Puppy service connects you with breeders who have puppies available. Search our register, and let's help you find your new best friend.",
+      "At Royal Kennel Club Pet Insurance, we want you to focus on getting the best possible treatment for your dog without worrying about the cost."
+    ],
+    "ckc_text": {
+      "Summary": "Herr Essig of Leonberg, Germany, set out in 1855 to create a large and powerful breed to use as a draught dog and as a guardian of livestock. The Leonberger makes an excellent family dog which fulfills all the demands of a modern busy life.",
+      "Origin": "In 1855, Heinrich Essig, a town councillor in Leonberg, Germany, crossed a Newfoundland with a St. Bernard. In his aim to create a large and powerful dog to use for draught work or a flock guardian, he then added other giant breeds including the Great Pyrenees. The breed was stabilized by the end of the 19th century and recognized in several European countries. Essig’s desire was to produce a lion-like giant dog as the lion is the animal pictured in the Leonberg coat of arms. The modern Leonberger continues to exhibit the essence of the original breed with refined working dog capacity and family companion.",
+      "Temperament": "The Leonberger is an agreeable family dog. As a companion, he is well behaved, pleasant-natured and fearless in all situations. The Leonberger is watchful, self­-assured with a lively temperament.",
+      "Activity Level": "The Leonberger has a lively nature. He requires regular outdoor exercise which includes long walks and regular enrichment. The Leonberger loves to swim which is an excellent form of exercise. The Leonberger is an active dog.",
+      "Coat": "The long coat is medium soft to coarse in texture. It may be straight or have a slight wave. It is especially thick, forming a mane on the neck and chest. There is a thick undercoat. Leonbergers have distinct feathering which needs regular brushing.",
+      "Colour": "Golden yellow, black mask, Light brown, black mask, Light yellowish brown, black mask, Lion, black mask, Orange, black mask, Reddish brown, black mask, Sand, black mask, Yellow, black mask, Yellowish brown, black mask",
+      "Grooming": "The dense coat requires regular brushing. The thick undercoat needs regular grooming and sheds profusely in the warmer months. The longer fur on legs and britches needs to be combed and detangled regularly. The coat stays naturally clean.",
+      "Training, Socialization & Breed Specific Traits": "The Leonberger being a very large dog needs careful upbringing as a puppy to ensure orthopedic health. Slow and steady growth is essential for a healthy outcome.",
+      "Health": "The Leonberger needs to stay lean and fit and to receive regular exercise. The breed is susceptible to different cancers."
+    },
+    "akc_text": {
+      "Summary": "The Leonberger is a lush-coated giant of German origin. They have a gentle nature and serene patience and they relish the companionship of the whole family.",
+      "General Appearance": "Don't let his size and lion-like looks fool you; the Leonberger is a big bundle of love. Bred as farm dogs and family companions, Leonbergers are eager to please and, with their love of children, are wonderful family dogs. Because they respond so well to training, they also make excellent therapy dogs. Leonberger puppies grow up to be surprisingly graceful adult dogs, who will appreciate moderate exercise and some regular training. They are shedders, so you'll want to brush that double coat regularly.",
+      "Coat": "Leonbergers have a medium to long, water resistant, double coat on the body and short fine hair on the muzzle and front of limbs. Outer coat is medium-soft to coarse and lies flat. It is straight, with some generalized wave permitted. Mature males carry a mane, which extends over neck and chest. The undercoat is soft and dense, although it may be less so in summer months or warmer climates. In spite of the double coat, the outline of the body is always recognizable. Leonbergers have distinct feathering on backside of forelegs and ample feathering on breeches and some ear feathering. Tail is very well furnished. Females are less likely to carry a coat as long as males and this disparity must not be a consideration when judged against the male. Natural appearance of the coat is essential to breed type."
+    }
+  },
+  "_provisional": true
+}

@@ -1,0 +1,83 @@
+{
+  "id": "nori_egg_carrot_rice_rolls",
+  "status": "draft",
+  "title": "Egg & carrot nori rice rolls",
+  "summary": "Mini rolls of rice, chopped hard-boiled egg and grated carrot in plain nori, sliced into rounds.",
+  "kind": "treat",
+  "ingredients": [
+    {
+      "ingredient": "egg",
+      "grams": 100,
+      "note": "hard-boiled, peeled"
+    },
+    {
+      "ingredient": "white_rice",
+      "grams": 100,
+      "note": "cooked plain"
+    },
+    {
+      "ingredient": "carrot",
+      "grams": 40,
+      "note": "peeled, finely grated"
+    },
+    {
+      "ingredient": "nori",
+      "grams": 3,
+      "note": "plain unseasoned sheet"
+    }
+  ],
+  "steps": [
+    "Chop the hard-boiled egg finely and mix it with the rice and grated carrot.",
+    "Cut the nori sheet in half and spread the mix thinly over each half.",
+    "Roll up tightly, dampen the edge to seal, and slice into thin rounds."
+  ],
+  "active_minutes": 15,
+  "passive_minutes": 0,
+  "yield": {
+    "count": 18,
+    "unit": "bite"
+  },
+  "life_stages": [
+    "adult",
+    "senior"
+  ],
+  "tags": [
+    "no_cook"
+  ],
+  "storage": "Keep covered in the fridge and use within 3 days.",
+  "sources": {
+    "akc_eggs": {
+      "title": "AKC: Can Dogs Eat Eggs? Benefits, Risks, and How to Feed Them",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-eggs/"
+    },
+    "akc_seaweed": {
+      "title": "AKC: Can Dogs Eat Seaweed?",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-seaweed/"
+    },
+    "akc_carrot": {
+      "title": "AKC: Can Dogs Eat Carrots? Are Carrots Good for Dogs? Can Dogs Have Carrots?",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-carrots/"
+    }
+  },
+  "safety_notes": [
+    {
+      "text": "Eggs must be cooked and served with no seasoning.",
+      "src": [
+        "akc_eggs"
+      ]
+    },
+    {
+      "text": "Use only plain, unseasoned nori in small amounts: no soy sauce, salt or garlic.",
+      "src": [
+        "akc_seaweed"
+      ]
+    },
+    {
+      "text": "Carrots are a low-calorie, crunchy snack.",
+      "src": [
+        "akc_carrot"
+      ]
+    }
+  ],
+  "image_prompt": "Thin round slices of a small nori roll showing white rice, yellow egg and orange carrot inside."
+}

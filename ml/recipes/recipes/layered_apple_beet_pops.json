@@ -1,0 +1,69 @@
+{
+  "id": "layered_apple_beet_pops",
+  "status": "draft",
+  "title": "Layered apple & beet pops",
+  "summary": "Apple purée pops with a thin ruby layer of beet on top, frozen in small paper cups.",
+  "kind": "treat",
+  "ingredients": [
+    {
+      "ingredient": "apple",
+      "grams": 200,
+      "note": "cored, no seeds, peeled"
+    },
+    {
+      "ingredient": "beets",
+      "grams": 40,
+      "note": "cooked, peeled"
+    },
+    {
+      "ingredient": "water",
+      "grams": 60
+    }
+  ],
+  "steps": [
+    "Blend the apple with the water until smooth; fill 10 small paper cups (no sticks) three-quarters full and freeze 1 hour.",
+    "Blend the beet with a spoonful of the apple purée, spread a thin layer on top and freeze 3 more hours.",
+    "Peel off the paper before serving. Serve one at a time outdoors or on a mat, and stay nearby while your dog eats it."
+  ],
+  "active_minutes": 15,
+  "passive_minutes": 240,
+  "yield": {
+    "count": 10,
+    "unit": "piece"
+  },
+  "life_stages": [
+    "adult",
+    "senior"
+  ],
+  "tags": [
+    "frozen",
+    "no_cook",
+    "summer"
+  ],
+  "storage": "Keep frozen in a sealed container or bag and use within a month.",
+  "sources": {
+    "akc_apple": {
+      "title": "AKC: Can Dogs Eat Apples? How to Safely Feed Apples to Dogs",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-apples/"
+    },
+    "akc_beets": {
+      "title": "AKC: Can Dogs Eat Beets?",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-beets/"
+    }
+  },
+  "safety_notes": [
+    {
+      "text": "Peel the beet and keep pieces small; reddish urine for a day afterwards is harmless.",
+      "src": [
+        "akc_beets"
+      ]
+    },
+    {
+      "text": "Cut out the apple core and every seed before using it.",
+      "src": [
+        "akc_apple"
+      ]
+    }
+  ],
+  "image_prompt": "Frozen pops with a pale apple base and a thin deep-red beet layer on top, paper cups peeled back."
+}

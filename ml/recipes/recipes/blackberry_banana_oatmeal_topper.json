@@ -1,0 +1,81 @@
+{
+  "id": "blackberry_banana_oatmeal_topper",
+  "status": "draft",
+  "title": "Blackberry & banana oatmeal topper",
+  "summary": "Warm plain oatmeal swirled with mashed banana and a few chopped blackberries.",
+  "kind": "topper",
+  "ingredients": [
+    {
+      "ingredient": "oats",
+      "grams": 200,
+      "note": "rolled oats cooked in water"
+    },
+    {
+      "ingredient": "banana",
+      "grams": 60,
+      "note": "half a small banana"
+    },
+    {
+      "ingredient": "blackberries",
+      "grams": 50,
+      "note": "fresh, chopped"
+    }
+  ],
+  "steps": [
+    "Cook the oats in plain water until soft and thick, then let them cool to lukewarm.",
+    "Mash the banana and stir it through the oatmeal.",
+    "Fold in the chopped blackberries.",
+    "Spoon a tablespoon or two over your dog's meal."
+  ],
+  "active_minutes": 10,
+  "passive_minutes": 10,
+  "yield": {
+    "count": 14,
+    "unit": "tablespoon"
+  },
+  "life_stages": [
+    "adult",
+    "senior"
+  ],
+  "tags": [
+    "stovetop",
+    "soft",
+    "winter"
+  ],
+  "storage": "Refrigerate in a sealed container and use within 3 days.",
+  "sources": {
+    "akc_oatmeal": {
+      "title": "AKC: Can Dogs Eat Oatmeal? Is Oatmeal Good for Dogs?",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-oatmeal/"
+    },
+    "akc_blackberries": {
+      "title": "AKC: Can Dogs Eat Blackberries?",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-blackberries/"
+    },
+    "akc_bananas": {
+      "title": "AKC: Can Dogs Eat Bananas? Benefits, Risks, and Safe Serving Tips",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-bananas/"
+    }
+  },
+  "safety_notes": [
+    {
+      "text": "Cook oats in plain water with no sugar.",
+      "src": [
+        "akc_oatmeal"
+      ]
+    },
+    {
+      "text": "Use a few fresh blackberries rather than sweetened frozen ones.",
+      "src": [
+        "akc_blackberries"
+      ]
+    },
+    {
+      "text": "Bananas are high in sugar, so keep them an occasional treat.",
+      "src": [
+        "akc_bananas"
+      ]
+    }
+  ],
+  "image_prompt": "Creamy oatmeal in a small ceramic bowl marbled with purple blackberry streaks and banana, warm morning light."
+}

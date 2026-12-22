@@ -1,0 +1,76 @@
+{
+  "id": "beef_birthday_mini_loaves",
+  "status": "draft",
+  "title": "Beef birthday mini loaves",
+  "summary": "Little baked beef and carrot loaves, a savoury way to celebrate a birthday.",
+  "kind": "special_meal",
+  "ingredients": [
+    {
+      "ingredient": "lean_beef",
+      "grams": 200,
+      "note": "cooked weight; lean, unseasoned"
+    },
+    {
+      "ingredient": "carrot",
+      "grams": 80,
+      "note": "finely grated"
+    },
+    {
+      "ingredient": "egg_for_baking",
+      "grams": 50,
+      "note": "1 egg"
+    },
+    {
+      "ingredient": "oats_dry",
+      "grams": 60,
+      "note": "rolled oats"
+    }
+  ],
+  "steps": [
+    "Heat the oven to 180 °C (350 °F) and line a muffin tin.",
+    "Brown the beef in a dry pan until no pink remains; drain the fat and let it cool a little.",
+    "Mix the beef, carrot, egg and oats, then press firmly into 8 muffin cups.",
+    "Bake 20 minutes until firm and cooked through, then cool completely before serving."
+  ],
+  "active_minutes": 20,
+  "passive_minutes": 20,
+  "yield": {
+    "count": 8,
+    "unit": "piece"
+  },
+  "life_stages": [
+    "adult",
+    "senior"
+  ],
+  "tags": [
+    "baked",
+    "birthday",
+    "high_protein"
+  ],
+  "storage": "Refrigerate in a sealed container and use within 3 days.",
+  "sources": {
+    "akc_beef": {
+      "title": "AKC: Can Dogs Eat Hamburgers?",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-hamburger/"
+    },
+    "akc_egg": {
+      "title": "AKC: Can Dogs Eat Eggs? Benefits, Risks, and How to Feed Them",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-eggs/"
+    }
+  },
+  "safety_notes": [
+    {
+      "text": "Use plain cooked beef with no onion, garlic, salt or toppings, and trim or drain the fat.",
+      "src": [
+        "akc_beef"
+      ]
+    },
+    {
+      "text": "The egg is fully baked in; serve eggs cooked, never raw.",
+      "src": [
+        "akc_egg"
+      ]
+    }
+  ],
+  "image_prompt": "Small round browned beef loaves flecked with carrot, on a plate with a little paper party flag, warm celebratory light."
+}

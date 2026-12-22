@@ -1,0 +1,73 @@
+{
+  "id": "chicken_and_rice_topper",
+  "status": "draft",
+  "title": "Plain chicken & rice topper",
+  "summary": "The classic bland combination of plain chicken and white rice, as a small topper on the usual food.",
+  "kind": "topper",
+  "ingredients": [
+    {
+      "ingredient": "chicken_breast",
+      "grams": 150,
+      "note": "boneless, skinless, no seasoning"
+    },
+    {
+      "ingredient": "white_rice",
+      "grams": 150
+    },
+    {
+      "ingredient": "water",
+      "grams": 500
+    }
+  ],
+  "steps": [
+    "Simmer the chicken in the water until cooked through, about 15 minutes.",
+    "Let it cool, then shred it finely.",
+    "Mix the shredded chicken with the cooked rice."
+  ],
+  "active_minutes": 20,
+  "passive_minutes": 15,
+  "yield": {
+    "count": 12,
+    "unit": "tablespoon"
+  },
+  "life_stages": [
+    "puppy",
+    "adult",
+    "senior"
+  ],
+  "tags": [
+    "stovetop",
+    "sensitive_stomach",
+    "high_protein"
+  ],
+  "storage": "Refrigerate in a sealed container and use within 3 days.",
+  "sources": {
+    "akc_chicken": {
+      "title": "AKC: Can Dogs Eat Chicken?",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-chicken/"
+    },
+    "akc_rice": {
+      "title": "AKC: Can Dogs Eat Rice?",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-rice/"
+    },
+    "akc_upset": {
+      "title": "AKC: Best Foods to Soothe Your Dog's Upset Stomach",
+      "url": "https://www.akc.org/expert-advice/nutrition/food-for-dogs-stomach-upset/"
+    }
+  },
+  "safety_notes": [
+    {
+      "text": "Chicken must be boneless and unseasoned.",
+      "src": [
+        "akc_chicken"
+      ]
+    },
+    {
+      "text": "For an ongoing upset stomach, ask your vet rather than relying on home food.",
+      "src": [
+        "akc_upset"
+      ]
+    }
+  ],
+  "image_prompt": "A small bowl of shredded plain chicken mixed with white rice, served on top of dog kibble, warm kitchen light, simple background."
+}

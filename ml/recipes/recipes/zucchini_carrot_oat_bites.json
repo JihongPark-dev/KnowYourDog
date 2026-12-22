@@ -1,0 +1,75 @@
+{
+  "id": "zucchini_carrot_oat_bites",
+  "status": "draft",
+  "title": "Zucchini & carrot oat bites",
+  "summary": "Little baked oat bites flecked with grated zucchini and carrot.",
+  "kind": "treat",
+  "ingredients": [
+    {
+      "ingredient": "zucchini",
+      "grams": 100,
+      "note": "grated, excess water squeezed out"
+    },
+    {
+      "ingredient": "carrot",
+      "grams": 80,
+      "note": "peeled, finely grated"
+    },
+    {
+      "ingredient": "oats_dry",
+      "grams": 120,
+      "note": "blended into oat flour"
+    },
+    {
+      "ingredient": "egg_for_baking",
+      "grams": 50,
+      "note": "1 egg"
+    }
+  ],
+  "steps": [
+    "Heat the oven to 180 °C (350 °F) and line a baking tray.",
+    "Squeeze the grated zucchini in a clean towel, then mix with the carrot and egg.",
+    "Stir in the oat flour and roll the dough into small balls; flatten them slightly on the tray.",
+    "Bake about 20 minutes until firm; cool completely."
+  ],
+  "active_minutes": 15,
+  "passive_minutes": 20,
+  "yield": {
+    "count": 30,
+    "unit": "bite"
+  },
+  "life_stages": [
+    "adult",
+    "senior"
+  ],
+  "tags": [
+    "baked",
+    "make_ahead"
+  ],
+  "storage": "Once fully cooled, keep in an airtight container in the fridge for up to a week, or freeze for up to a month.",
+  "sources": {
+    "akc_eggs": {
+      "title": "AKC: Can Dogs Eat Eggs? Benefits, Risks, and How to Feed Them",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-eggs/"
+    },
+    "akc_zucchini": {
+      "title": "AKC: Can Dogs Eat Zucchini?",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-zucchini/"
+    }
+  },
+  "safety_notes": [
+    {
+      "text": "Plain zucchini is safe; skip zucchini bread and seasoned dishes.",
+      "src": [
+        "akc_zucchini"
+      ]
+    },
+    {
+      "text": "Bake the egg all the way through and add no seasoning.",
+      "src": [
+        "akc_eggs"
+      ]
+    }
+  ],
+  "image_prompt": "Small round oat bites speckled with green and orange shreds, cooling on parchment beside a zucchini and a carrot."
+}

@@ -1,0 +1,204 @@
+{
+  "id": "australian_shepherd",
+  "status": "verified",
+  "reviewed_by": "JihongPark-dev (provisional: owner sign-off, not checked line by line)",
+  "reviewed_on": "2026-12-20",
+  "sources": {
+    "fci": {
+      "title": "FCI breed standard No. 342: Australian Shepherd",
+      "url": "https://www.fci.be/Nomenclature/Standards/342g01-en.pdf"
+    },
+    "rkc": {
+      "title": "The Royal Kennel Club: Australian Shepherd breed information",
+      "url": "https://www.royalkennelclub.com/search/breeds-a-to-z/breeds/pastoral/australian-shepherd/"
+    },
+    "ckc": {
+      "title": "Canadian Kennel Club: Australian Shepherd breed information",
+      "url": "https://www.ckc.ca/en/breed/australian-shepherd/"
+    },
+    "akc": {
+      "title": "American Kennel Club: Australian Shepherd breed information",
+      "url": "https://www.akc.org/dog-breeds/australian-shepherd/"
+    }
+  },
+  "facts": {
+    "height_cm": {
+      "value": [46.0, 58.0],
+      "src": [
+        "fci"
+      ],
+      "auto": true
+    },
+    "origin": {
+      "value": "United States",
+      "src": [
+        "fci"
+      ]
+    },
+    "bred_for": {
+      "value": "Farm and ranch shepherd dog",
+      "src": [
+        "fci"
+      ]
+    },
+    "energy": {
+      "value": "high",
+      "src": [
+        "rkc"
+      ],
+      "auto": true
+    },
+    "grooming": {
+      "value": "moderate",
+      "src": [
+        "rkc"
+      ],
+      "auto": true
+    },
+    "temperament": {
+      "value": "Intelligent, loyal and good-natured; may be reserved at first",
+      "src": [
+        "fci"
+      ]
+    },
+    "coat": {
+      "value": "Medium-length, straight to wavy, weather-resistant coat; blue or red merle, black or red, often with white and tan",
+      "src": [
+        "fci"
+      ]
+    },
+    "lifespan_years": {
+      "value": [12, 15],
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "barking": {
+      "value": "moderate",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "shedding": {
+      "value": "moderate",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "trainability": {
+      "value": "high",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    }
+  },
+  "health": [
+    {
+      "condition": "Recommended health screening",
+      "note": "Breeding dogs of this breed are recommended to have: DNA test for Collie eye anomaly/ choroidal hypoplasia (CEA/CH); DNA test for Hereditary cataracts (HC-HSF4); DNA test for Multi-drug resistance (MDR1); DNA test for Progressive retinal atrophy (prcd-PRA); Elbow testing (for elbow dysplasia) using the BVA/KC Elbow Dysplasia Scheme; Eye testing using the BVA/KC/ISDS Eye Scheme; Hip testing (for hip dysplasia) using the BVA/KC Hip Dysplasia Scheme. Ask the breeder for results.",
+      "src": [
+        "rkc"
+      ],
+      "auto": true
+    }
+  ],
+  "fun_facts": [
+    {
+      "text": "Despite its name, the breed was developed entirely in the United States; the name comes from Basque shepherds who arrived there from Australia in the 1800s.",
+      "src": [
+        "fci",
+        "ckc"
+      ]
+    },
+    {
+      "text": "Its popularity took off after World War II with the boom in western riding, seen at rodeos and in films and TV shows.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "Merle-coloured Aussies typically get darker as they grow older.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "American stockmen kept refining the breed on farms and ranches, valuing how versatile and trainable it was.",
+      "src": [
+        "ckc"
+      ]
+    },
+    {
+      "text": "A high-energy worker bred to keep going all day, the Aussie is happiest when it has a job to do.",
+      "src": [
+        "ckc"
+      ]
+    },
+    {
+      "text": "Plenty of Aussies are friendly with everyone, but the breed tends to be cautious around people it doesn't know.",
+      "src": [
+        "ckc"
+      ]
+    }
+  ],
+  "_review_links": [
+    "https://en.wikipedia.org/wiki/Australian_Shepherd"
+  ],
+  "_review_notes": "Drafted from the FCI standard and Royal Kennel Club page. Weight omitted: FCI gives no weight. Lifespan omitted: RKC only states 'Over 10 years' (not a range); add from a vet source (e.g. VetCompass).",
+  "_extracted": {
+    "fci": {
+      "brief historical summary": "While there are many theories as to the origin of the Australian Shepherd, the breed as we know it today developed exclusively in the United States. The Australian Shepherd was given its name because of the association with Basque Sheepherders who came to the United States from Australia in the 1800’s. The Australian Shepherd’s popularity rose steadily with the boom of western horseback riding after World War II, which became known to the general public via rodeos, horse shows, movies, and television shows. Their inherent versatile and trainable personality made them assets to American farms and ranches. The American stockman continued the development of the breed, maintaining its versatility, keen intelligence, strong herding instincts, and eye-catching appearance that originally won their admiration. Although each individual is unique in colour and markings, all Australian Shepherds show an unsurpassed devotion to their families. Their many attributes have guaranteed the Australian Shepherd’s continued popularity.",
+      "temperament": "The Australian Shepherd is an intelligent working dog of strong herding and guarding instincts. He is a loyal companion and has the stamina to work all day. With an even disposition, he is good natured, seldom quarrelsome. He may be somewhat reserved in initial meetings.",
+      "general appearance": "The Australian Shepherd is well balanced, slightly longer than tall, of medium size and bone, with colouring that offers variety and individuality. St-FCI n°342/05.06.2009 He is attentive and animated, lithe and agile, solid and muscular without cloddiness. He has a coat of moderate length and coarseness. He has a docked or natural tail.",
+      "coat": "Hair: Of medium texture, straight to wavy, weather resistant and of medium length. The undercoat varies in quantity with variations in climate. Hair is short and smooth on the head, ears, front of forelegs and below the hocks. Backs of forelegs and breeches are moderately feathered. There is a moderate mane and frill, more pronounced in dogs than in bitches. Colour: Blue merle, black, red merle, red – all with or without white markings and/or tan markings, with no order of preference. St-FCI n°342/05.06.2009 The hairline of a white collar does not exceed the point of the withers at the skin. White is acceptable on the neck (either in part or as a full collar), chest, legs, muzzle underparts, blaze on head and white extension from underpart up to four inches (10 cm), measuring from a horizontal line at the elbow. White on the head should not predominate, and the eyes must be fully surrounded by colour and pigment. Merles characteristically become darker with increasing age.",
+      "size and weight": "Height at the withers: The preferred height for males is 20-23 inches (51-58 cm), females 18-21 inches (46-53 cm). Quality is not to be sacrificed in favour of size."
+    },
+    "rkc": {
+      "Size": "Medium",
+      "Exercise": "More than 2 hours per day",
+      "Grooming": "More than once a week",
+      "Coat length": "Medium",
+      "Sheds": "Yes",
+      "Lifespan": "Over 10 years",
+      "Town or country": "Country"
+    },
+    "rkc_text": [
+      "Belying his name, the Australian Shepherd is a breed developed in America as a sheepdog to work on the ranches. He has as his roots the Spanish Sheepdogs taken to America by Basque shepherds when they emigrated to America in the 19th century. Although blue dogs were originally most frequently seen, the breed is seen now in a variety of Merle patterns and tricolours. With the innate instinct to work still very much present the breed can still be seen in its original role. However, they have grown very popular in all canine disciplines, and their attractive colours and athletic movements have made them very successful in the show ring.",
+      "The Pastoral Group consists of herding dogs that are associated with working cattle, sheep, reindeer and other cloven footed animals.",
+      "Usually this type of dog has a weatherproof double coat to protect it from the elements when working in severe conditions. Breeds such as the Collie family, Old English Sheepdogs and Samoyeds who have been herding reindeer for centuries are but a few included in this group.",
+      "Category 0: Breeds with no NBS colour registration options. Read more about Colour Watch.",
+      "Non-breed-standard colour means that the colour is not accepted within the breed standard and whilst some dogs within the breed may be this colour it is advised to only select a dog that fits within the breed standards for all points.",
+      "Colour is only one consideration when picking a breed or individual dog, health and temperament should always be a priority over colour.",
+      "You can also view the inbreeding coefficient calculation for a puppy's parents, or for a dog you're thinking of breeding from.",
+      "You can read more about the breeding for health framework here, and watch this space as we update and progress this framework to apply to your breed",
+      "Currently no points of concern specific to this breed have been identified for special attention by judges, other than those covered routinely by The Kennel Club's breed standard.",
+      "In October 2008, our board agreed to record puppies that are born with naturally bobbed tails on registration certificates. The decision was made in order to help breeders identify which dogs or lines carry the tailless gene. The word bobtail is the only description of the tail which is accepted. The description of any other tail length or tails which are not naturally bobbed, such as full tail or legally docked will not be recorded. Confirmation of the tail status of puppies must be accompanied by veterinary certification (on practice headed paper) and sent with the litter registration form. As veterinary certification is required to record the status, this service is not available online.",
+      "With effect from 1st January 2013, The Kennel Club will not register puppies whelped from a merle to merle mating born on or after this date. This is due to associated health risks of impaired vision and hearing associated with the merle gene in this breed.",
+      "Looking for an Australian Shepherd? Explore our list of puppies and rescue dogs for sale near you.",
+      "Use our Find a Club service to locate a breed club who can offer support and advice for the breed you're interested in.",
+      "The Royal Kennel Club's Find a Puppy service connects you with breeders who have puppies available. Search our register, and let's help you find your new best friend.",
+      "At Royal Kennel Club Pet Insurance, we want you to focus on getting the best possible treatment for your dog without worrying about the cost."
+    ],
+    "ckc_text": {
+      "Summary": "An intelligent working dog of strong herding and guarding instincts. A loyal companion and has the stamina to work all day. He is well balanced, slightly longer than tall, of medium size and bone, with coloring that offers variety and individuality.",
+      "Origin": "While there are many theories as to the origin of the Australian Shepherd, the breed as we know it today developed exclusively in the United States. The Australian Shepherd was given its name because of their association with the Basque sheepherders who came to the United States from Australia in the 1800’s. Their inherent versatility and trainability made them useful on American farms and ranches. The American stockmen continued the development of the breed, maintaining the versatility, keen intelligence, strong herding instinct and eye-catching appearance.",
+      "Temperament": "Intelligent, primarily a working dog of strong herding and guardian instincts. An exceptional companion. Versatile, easily trained, performing assigned tasks with great style and enthusiasm. Reserved with strangers but does not exhibit shyness.",
+      "Activity Level": "As might be imagined from a working background, this breed thrives on activity and needs regular outdoor exercise, as well as challenging tasks. High energy dogs who need a purpose in their lives-a job. Bred to work hard all day.",
+      "Coat": "The coat is of medium length and texture, straight to slightly wavy, and weather resistant. The undercoat varies in quantity with climate. Hair is short and smooth on the head, outside of ears, front of forelegs, and below the hocks.",
+      "Colour": "Black, Black, tan points, Black, white markings, Black, white markings, tan points, Blue merle, Blue merle, tan points, Blue merle, white markings, Blue merle, white markings, tan points, Red, Red merle, Red merle, tan points, Red merle, white markings, Red merle, white markings, tan points, Red, tan points, Red, white markings, Red, white markings, tan points",
+      "Grooming": "They are moderate to heavy shedders daily or weekly brushing keeping the dead, shedding coat removed for a properly brushed coat. A good slicker brush and a long tooth undercoat rake. Brush first, in direction of the coat, then undercoat rake.",
+      "Training, Socialization & Breed Specific Traits": "Many Aussies are friendly with everyone, the breed tends to be somewhat reserved & cautious around strangers. Socialization is the most important thing. Owners should encourage their puppy to meet people and see many things as possible. Aussies learn very quickly, be certain you are willing to keep your Aussie occupied with walks, play, & training",
+      "Health": "Responsible breeders test for elbow and hips dysplasia, eyes for any cataract problem, and for Multidrug Resistance Mutation (MDR1)"
+    },
+    "akc_text": {
+      "Summary": "The Australian Shepherd, a lean, tough ranch dog, is one of those “only in America” stories: a European breed perfected in California by way of Australia. Fixtures on the rodeo circuit, they are closely associated with the cowboy life.",
+      "General Appearance": "The Australian Shepherd is an intelligent working dog of strong herding and guarding instincts. He is a loyal companion and has the stamina to work all day. He is well balanced, slightly longer than tall, of medium size and bone, with coloring that offers variety and individuality. He is attentive and animated, lithe and agile, solid and muscular without cloddiness. He has a coat of moderate length and coarseness. He has a docked or natural bobbed tail.",
+      "Coat": "Hair is of medium texture, straight to wavy, weather resistant and of medium length. The undercoat varies in quantity with variations in climate. Hair is short and smooth on the head, ears, front of forelegs and below the hocks. Backs of forelegs and britches are moderately feathered. There is a moderate mane and frill, more pronounced in dogs than in bitches. Non-typical coats are severe faults."
+    }
+  },
+  "_provisional": true
+}

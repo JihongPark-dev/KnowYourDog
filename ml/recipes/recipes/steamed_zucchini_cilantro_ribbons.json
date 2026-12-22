@@ -1,0 +1,71 @@
+{
+  "id": "steamed_zucchini_cilantro_ribbons",
+  "status": "draft",
+  "title": "Zucchini ribbons with cilantro",
+  "summary": "Thin steamed zucchini ribbons, chopped short, with a little cilantro on top for a fresh-looking garnish.",
+  "kind": "topper",
+  "ingredients": [
+    {
+      "ingredient": "zucchini",
+      "grams": 200,
+      "note": "washed, ends trimmed"
+    },
+    {
+      "ingredient": "cilantro",
+      "grams": 2,
+      "note": "a few leaves, no stems"
+    },
+    {
+      "ingredient": "water",
+      "grams": 200
+    }
+  ],
+  "steps": [
+    "Shave the zucchini into thin ribbons with a vegetable peeler, then cut the ribbons into short pieces.",
+    "Steam over simmering water for 2–3 minutes until just soft.",
+    "Cool, then top with a few chopped cilantro leaves.",
+    "Add a spoonful to your dog's usual food."
+  ],
+  "active_minutes": 10,
+  "passive_minutes": 5,
+  "yield": {
+    "count": 12,
+    "unit": "tablespoon"
+  },
+  "life_stages": [
+    "adult",
+    "senior"
+  ],
+  "tags": [
+    "stovetop",
+    "low_calorie",
+    "soft",
+    "summer"
+  ],
+  "storage": "Refrigerate in a sealed container and use within 3 days, or freeze in portions for up to 1 month.",
+  "sources": {
+    "akc_cilantro": {
+      "title": "AKC: Can Dogs Eat Cilantro?",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-cilantro/"
+    },
+    "akc_zucchini": {
+      "title": "AKC: Can Dogs Eat Zucchini?",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-zucchini/"
+    }
+  },
+  "safety_notes": [
+    {
+      "text": "Serve zucchini plain and chopped small, never in seasoned dishes or zucchini bread.",
+      "src": [
+        "akc_zucchini"
+      ]
+    },
+    {
+      "text": "Use only a few cilantro leaves and no stems; too much can upset the stomach.",
+      "src": [
+        "akc_cilantro"
+      ]
+    }
+  ],
+  "image_prompt": "Short, soft ribbons of steamed green zucchini with a few chopped cilantro leaves on top, in a small white bowl."
+}

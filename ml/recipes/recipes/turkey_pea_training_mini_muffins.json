@@ -1,0 +1,92 @@
+{
+  "id": "turkey_pea_training_mini_muffins",
+  "status": "draft",
+  "title": "Turkey & pea training mini muffins",
+  "summary": "Bite-sized turkey and pea muffins baked in the smallest silicone mold for easy, soft rewards.",
+  "kind": "treat",
+  "ingredients": [
+    {
+      "ingredient": "turkey_breast",
+      "grams": 120,
+      "note": "boneless, skinless, no seasoning"
+    },
+    {
+      "ingredient": "peas",
+      "grams": 60,
+      "note": "frozen, not canned"
+    },
+    {
+      "ingredient": "egg_for_baking",
+      "grams": 50,
+      "note": "1 large egg ≈ 50 g"
+    },
+    {
+      "ingredient": "oats_dry",
+      "grams": 40,
+      "note": "plain rolled oats"
+    },
+    {
+      "ingredient": "water",
+      "grams": 600
+    }
+  ],
+  "steps": [
+    "Simmer the turkey in the water for about 20 minutes, adding the peas for the last 5; drain and cool. Heat the oven to 175 °C (350 °F).",
+    "Blend the oats into flour, then blend in the turkey, peas and egg.",
+    "Fill a tiny-cup silicone mold (about 1.5 cm cups).",
+    "Bake about 12 minutes, until set; cool completely."
+  ],
+  "active_minutes": 18,
+  "passive_minutes": 45,
+  "yield": {
+    "count": 80,
+    "unit": "bite"
+  },
+  "life_stages": [
+    "adult",
+    "senior"
+  ],
+  "tags": [
+    "baked",
+    "soft",
+    "high_protein",
+    "training_treat",
+    "make_ahead"
+  ],
+  "storage": "Refrigerate in a sealed container and use within 3 days, or freeze for up to a month.",
+  "sources": {
+    "akc_turkey": {
+      "title": "AKC: Can Dogs Eat Turkey? Benefits, Risks, and Safety Tips",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-turkey/"
+    },
+    "akc_peas": {
+      "title": "AKC: Can Dogs Eat Peas?",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-peas/"
+    },
+    "akc_eggs": {
+      "title": "AKC: Can Dogs Eat Eggs? Benefits, Risks, and How to Feed Them",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-eggs/"
+    }
+  },
+  "safety_notes": [
+    {
+      "text": "Take off all skin, fat and bones before using the turkey.",
+      "src": [
+        "akc_turkey"
+      ]
+    },
+    {
+      "text": "Use fresh or frozen peas, not canned (too salty), in small amounts.",
+      "src": [
+        "akc_peas"
+      ]
+    },
+    {
+      "text": "Bake until the egg is fully set; serve eggs cooked and unseasoned, never raw.",
+      "src": [
+        "akc_eggs"
+      ]
+    }
+  ],
+  "image_prompt": "Dozens of tiny round muffins with green specks popping out of a silicone mold."
+}

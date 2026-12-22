@@ -1,0 +1,79 @@
+{
+  "id": "egg_rice_nori_sprinkle",
+  "status": "draft",
+  "title": "Egg, rice & nori sprinkle",
+  "summary": "Fine chopped egg mixed into white rice with a few crumbs of plain nori, a little like a rice-bowl topping.",
+  "kind": "topper",
+  "ingredients": [
+    {
+      "ingredient": "egg",
+      "grams": 50,
+      "note": "1 egg, hard-boiled, peeled"
+    },
+    {
+      "ingredient": "white_rice",
+      "grams": 100,
+      "note": "cooked"
+    },
+    {
+      "ingredient": "nori",
+      "grams": 2,
+      "note": "plain, unseasoned sheet"
+    }
+  ],
+  "steps": [
+    "Hard-boil the egg for 10–12 minutes until fully firm; cool, peel and chop finely.",
+    "Fluff the cooked rice and mix in the egg.",
+    "Snip a small piece of plain nori into tiny flakes and scatter on top.",
+    "Serve a spoonful over your dog's food."
+  ],
+  "active_minutes": 10,
+  "passive_minutes": 12,
+  "yield": {
+    "count": 10,
+    "unit": "tablespoon"
+  },
+  "life_stages": [
+    "adult",
+    "senior"
+  ],
+  "tags": [
+    "stovetop"
+  ],
+  "storage": "Refrigerate in a sealed container and use within 3 days.",
+  "sources": {
+    "akc_eggs": {
+      "title": "AKC: Can Dogs Eat Eggs? Benefits, Risks, and How to Feed Them",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-eggs/"
+    },
+    "akc_rice": {
+      "title": "AKC: Can Dogs Eat Rice?",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-rice/"
+    },
+    "akc_seaweed": {
+      "title": "AKC: Can Dogs Eat Seaweed?",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-seaweed/"
+    }
+  },
+  "safety_notes": [
+    {
+      "text": "Cook eggs all the way through and add no seasoning.",
+      "src": [
+        "akc_eggs"
+      ]
+    },
+    {
+      "text": "Plain cooked white rice is easy on the stomach.",
+      "src": [
+        "akc_rice"
+      ]
+    },
+    {
+      "text": "Use only a little plain, unseasoned nori with no soy sauce or salt.",
+      "src": [
+        "akc_seaweed"
+      ]
+    }
+  ],
+  "image_prompt": "White rice mixed with finely chopped yellow and white egg, topped with tiny dark nori flakes."
+}

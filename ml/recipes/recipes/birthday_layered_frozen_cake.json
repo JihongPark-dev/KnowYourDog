@@ -1,0 +1,82 @@
+{
+  "id": "birthday_layered_frozen_cake",
+  "status": "draft",
+  "title": "Birthday layered frozen cake",
+  "summary": "A small three-layer frozen cake of pumpkin, banana and blueberry, sliced into party pieces.",
+  "kind": "treat",
+  "ingredients": [
+    {
+      "ingredient": "pumpkin_puree",
+      "grams": 200,
+      "note": "plain, not pie filling"
+    },
+    {
+      "ingredient": "banana",
+      "grams": 120,
+      "note": "1 medium, peeled, mashed"
+    },
+    {
+      "ingredient": "blueberries",
+      "grams": 80,
+      "note": "washed, mashed"
+    }
+  ],
+  "steps": [
+    "Line a small loaf tin or container with parchment and spread the pumpkin in an even layer; freeze 1 hour.",
+    "Spread the mashed banana on top and freeze another hour.",
+    "Finish with the mashed blueberries and freeze until solid, at least 3 hours.",
+    "Lift out, rest 5 minutes and cut into 12 small pieces to serve."
+  ],
+  "active_minutes": 15,
+  "passive_minutes": 300,
+  "yield": {
+    "count": 12,
+    "unit": "piece"
+  },
+  "life_stages": [
+    "adult",
+    "senior"
+  ],
+  "tags": [
+    "birthday",
+    "frozen",
+    "no_cook",
+    "make_ahead"
+  ],
+  "storage": "Keep frozen in a sealed container; use within a month.",
+  "sources": {
+    "akc_banana": {
+      "title": "AKC: Can Dogs Eat Bananas? Benefits, Risks, and Safe Serving Tips",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-bananas/"
+    },
+    "akc_blueberries": {
+      "title": "AKC: Can Dogs Eat Blueberries? Benefits, Risks, and Feeding Tips",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-blueberries/"
+    },
+    "akc_pumpkin": {
+      "title": "AKC: Can Pumpkin Help Dogs With Diarrhea? Benefits, Dosage, & Tips",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-pumpkin-help-with-dog-diarrhea/"
+    }
+  },
+  "safety_notes": [
+    {
+      "text": "Use plain pumpkin only, never pumpkin pie filling.",
+      "src": [
+        "akc_pumpkin"
+      ]
+    },
+    {
+      "text": "Bananas are high in sugar, so keep them an occasional treat.",
+      "src": [
+        "akc_banana"
+      ]
+    },
+    {
+      "text": "Blueberries are a bite-sized fruit dogs can eat; wash them first.",
+      "src": [
+        "akc_blueberries"
+      ]
+    }
+  ],
+  "image_prompt": "A small frozen loaf cake with distinct orange, cream and purple layers, one slice cut out, on a party plate."
+}

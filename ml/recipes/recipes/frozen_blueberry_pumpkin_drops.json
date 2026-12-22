@@ -1,0 +1,66 @@
+{
+  "id": "frozen_blueberry_pumpkin_drops",
+  "status": "draft",
+  "title": "Frozen blueberry & pumpkin drops",
+  "summary": "Plain pumpkin dotted with blueberries and frozen in little drops, an easy two-ingredient cool snack.",
+  "kind": "treat",
+  "ingredients": [
+    {
+      "ingredient": "pumpkin_puree",
+      "grams": 200,
+      "note": "plain, not pie filling"
+    },
+    {
+      "ingredient": "blueberries",
+      "grams": 100
+    }
+  ],
+  "steps": [
+    "Lightly crush the blueberries with a fork.",
+    "Stir them into the pumpkin purée.",
+    "Spoon small drops onto a lined tray or into a silicone mould.",
+    "Freeze until solid, at least 3 hours, then move to a sealed container."
+  ],
+  "active_minutes": 10,
+  "passive_minutes": 180,
+  "yield": {
+    "count": 20,
+    "unit": "bite"
+  },
+  "life_stages": [
+    "adult",
+    "senior"
+  ],
+  "tags": [
+    "frozen",
+    "no_cook",
+    "make_ahead",
+    "low_calorie"
+  ],
+  "storage": "Keep frozen in a sealed container; use within a month.",
+  "sources": {
+    "akc_blueberries": {
+      "title": "AKC: Can Dogs Eat Blueberries? Benefits, Risks, and Feeding Tips",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-blueberries/"
+    },
+    "akc_pumpkin": {
+      "title": "AKC: Can Pumpkin Help Dogs With Diarrhea? Benefits, Dosage, & Tips",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-pumpkin-help-with-dog-diarrhea/"
+    }
+  },
+  "safety_notes": [
+    {
+      "text": "Use plain pumpkin only, never pumpkin pie filling.",
+      "src": [
+        "akc_pumpkin"
+      ]
+    },
+    {
+      "text": "Blueberries are a bite-sized, antioxidant-rich fruit for dogs.",
+      "src": [
+        "akc_blueberries"
+      ]
+    }
+  ],
+  "image_prompt": "Small orange frozen drops speckled with purple blueberry pieces on parchment paper, a few whole blueberries scattered nearby, soft daylight."
+}

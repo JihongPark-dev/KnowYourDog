@@ -1,0 +1,65 @@
+{
+  "id": "green_bean_turkey_topper",
+  "status": "draft",
+  "title": "Green bean & turkey topper",
+  "summary": "Chopped green beans mixed with lean diced turkey make a light, crunchy-soft spoonful for the bowl.",
+  "kind": "topper",
+  "ingredients": [
+    {
+      "ingredient": "green_beans",
+      "grams": 150,
+      "note": "plain, ends trimmed"
+    },
+    {
+      "ingredient": "turkey_breast",
+      "grams": 120,
+      "note": "cooked, skinless, boneless"
+    }
+  ],
+  "steps": [
+    "Cook the turkey breast plainly until no pink remains, remove any skin and fat, then dice it small.",
+    "Steam or boil the green beans in plain water for about 6 minutes, then chop them into short pieces.",
+    "Mix the beans and turkey and cool before serving."
+  ],
+  "active_minutes": 15,
+  "passive_minutes": 10,
+  "yield": {
+    "count": 12,
+    "unit": "tablespoon"
+  },
+  "life_stages": [
+    "adult",
+    "senior"
+  ],
+  "tags": [
+    "low_calorie",
+    "stovetop",
+    "high_protein"
+  ],
+  "storage": "Refrigerate in a sealed container and use within 3 days, or freeze for up to a month.",
+  "sources": {
+    "akc_green_beans": {
+      "title": "AKC: Can Dogs Eat Green Beans?",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-have-green-beans/"
+    },
+    "akc_turkey": {
+      "title": "AKC: Can Dogs Eat Turkey? Benefits, Risks, and Safety Tips",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-turkey/"
+    }
+  },
+  "safety_notes": [
+    {
+      "text": "Green beans should be plain and unsalted; they are a low-calorie filler.",
+      "src": [
+        "akc_green_beans"
+      ]
+    },
+    {
+      "text": "Remove turkey skin, fat and bones.",
+      "src": [
+        "akc_turkey"
+      ]
+    }
+  ],
+  "image_prompt": "Short bright green bean pieces mixed with small white turkey cubes in a simple bowl."
+}

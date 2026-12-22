@@ -1,0 +1,82 @@
+{
+  "id": "gotcha_day_beef_sweet_potato_stack",
+  "status": "draft",
+  "title": "Gotcha-day beef & sweet potato stack",
+  "summary": "Little stacks of plain beef patty, sweet potato rounds and green beans to celebrate a gotcha day, as an occasional swap for part of a meal.",
+  "kind": "special_meal",
+  "ingredients": [
+    {
+      "ingredient": "lean_beef",
+      "grams": 200,
+      "note": "unseasoned, shaped into 4 small patties"
+    },
+    {
+      "ingredient": "sweet_potato",
+      "grams": 150,
+      "note": "peeled, sliced into rounds, cooked"
+    },
+    {
+      "ingredient": "green_beans",
+      "grams": 60,
+      "note": "cooked, cut short"
+    }
+  ],
+  "steps": [
+    "Cook the beef patties in a dry nonstick pan for 4–5 minutes per side until no pink remains inside.",
+    "Boil the sweet potato rounds for 10 minutes until soft.",
+    "Stack a sweet potato round, a patty and another round, with green beans on the side.",
+    "Cool and cut into small pieces before serving.",
+    "Serve it now and then in place of part of a regular meal; it is not a complete diet."
+  ],
+  "active_minutes": 20,
+  "passive_minutes": 10,
+  "yield": {
+    "count": 4,
+    "unit": "portion"
+  },
+  "life_stages": [
+    "adult",
+    "senior"
+  ],
+  "tags": [
+    "stovetop",
+    "high_protein",
+    "birthday"
+  ],
+  "storage": "Refrigerate in a sealed container and use within 3 days.",
+  "sources": {
+    "akc_hamburger": {
+      "title": "AKC: Can Dogs Eat Hamburgers?",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-hamburger/"
+    },
+    "akc_sweet_potatoes": {
+      "title": "AKC: Can Dogs Eat Sweet Potatoes?",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-sweet-potatoes/"
+    },
+    "akc_green_beans": {
+      "title": "AKC: Can Dogs Eat Green Beans?",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-have-green-beans/"
+    }
+  },
+  "safety_notes": [
+    {
+      "text": "Use plain cooked beef only: no onion, garlic, salt, toppings or bones, and cut it small.",
+      "src": [
+        "akc_hamburger"
+      ]
+    },
+    {
+      "text": "Sweet potato must be cooked, peeled and plain, never raw.",
+      "src": [
+        "akc_sweet_potatoes"
+      ]
+    },
+    {
+      "text": "Serve green beans plain and unsalted.",
+      "src": [
+        "akc_green_beans"
+      ]
+    }
+  ],
+  "image_prompt": "Small stacks of orange sweet potato rounds and a plain browned beef patty, with short green beans on a celebration plate."
+}

@@ -1,0 +1,224 @@
+{
+  "id": "kuvasz",
+  "status": "verified",
+  "reviewed_by": "JihongPark-dev (provisional: owner sign-off, not checked line by line)",
+  "reviewed_on": "2026-12-21",
+  "sources": {
+    "fci": {
+      "title": "FCI breed standard No. 54: Kuvasz",
+      "url": "https://www.fci.be/Nomenclature/Standards/054g01-en.pdf"
+    },
+    "rkc": {
+      "title": "The Royal Kennel Club: Kuvasz breed information",
+      "url": "https://www.royalkennelclub.com/search/breeds-a-to-z/breeds/pastoral/hungarian-kuvasz-imp/"
+    },
+    "ckc": {
+      "title": "Canadian Kennel Club: Kuvasz breed information",
+      "url": "https://www.ckc.ca/en/breed/kuvasz/"
+    },
+    "akc": {
+      "title": "American Kennel Club: Kuvasz breed information",
+      "url": "https://www.akc.org/dog-breeds/kuvasz/"
+    }
+  },
+  "facts": {
+    "origin": {
+      "value": "Hungary",
+      "src": [
+        "fci"
+      ],
+      "auto": true
+    },
+    "bred_for": {
+      "value": "Guard dog for homes, property and people; once a flock guardian and hunting dog",
+      "src": [
+        "fci"
+      ]
+    },
+    "height_cm": {
+      "value": [66.0, 76.0],
+      "src": [
+        "fci"
+      ],
+      "auto": true
+    },
+    "weight_kg": {
+      "value": [37, 62],
+      "src": [
+        "fci"
+      ]
+    },
+    "temperament": {
+      "value": "Brave, fearless, faithful and protective",
+      "src": [
+        "fci"
+      ]
+    },
+    "coat": {
+      "value": "Moderately harsh, wavy white coat over a downy undercoat, with a ruff and mane at the neck",
+      "src": [
+        "fci"
+      ]
+    },
+    "energy": {
+      "value": "moderate",
+      "src": [
+        "rkc"
+      ],
+      "auto": true
+    },
+    "grooming": {
+      "value": "moderate",
+      "src": [
+        "rkc"
+      ],
+      "auto": true
+    },
+    "lifespan_years": {
+      "value": [10, 12],
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "barking": {
+      "value": "moderate",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "shedding": {
+      "value": "moderate",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "trainability": {
+      "value": "high",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    }
+  },
+  "health": [],
+  "fun_facts": [
+    {
+      "text": "Its ancestors arrived in the Carpathian basin with the Magyars, guarding their flocks against predators and thieves.",
+      "src": [
+        "fci",
+        "ckc"
+      ]
+    },
+    {
+      "text": "Thanks to its hunting instinct, it was the favoured hunting dog in the time of King Matthias Corvinus.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "As stock-herding declined, the Kuvasz moved from the pastures into villages and later even towns.",
+      "src": [
+        "fci",
+        "ckc"
+      ]
+    },
+    {
+      "text": "Its standard says it copes with very severe weather and is easy to care for.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "Under that pure white coat the skin is slate grey and well pigmented, and the nose, lips and eye rims are black.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "Its standard says it will protect its people and their belongings even at the risk of its own life.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "The wavy body coat forms crests, ridges and tassels, yet it is not prone to matting.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "Some sources trace the Kuvasz roughly 7,000 years into the past, to the ancient lands of Sumeria and Scythia.",
+      "src": [
+        "ckc"
+      ]
+    },
+    {
+      "text": "King Matthias Corvinus reportedly trusted his Kuvasz dogs above his own advisors and guardsmen.",
+      "src": [
+        "ckc"
+      ]
+    },
+    {
+      "text": "In Canada's vast wildlands, the Kuvasz is once again working as a livestock guardian against predators.",
+      "src": [
+        "ckc"
+      ]
+    }
+  ],
+  "_review_notes": "FCI only (no RKC page). Weight added from FCI (males 48–62, females 37–50 kg). No lifespan source.",
+  "_extracted": {
+    "fci": {
+      "brief historical summary": "The Kuvasz is a long established, ancient Hungarian Shepherd Dog. His ancestors came into the Carpathian basin at the time of occupation by the Magyars. These dogs were needed to watch and guard their flocks against beasts of prey and thieves. Because of his hunting instinct, the Kuvasz was the preferred hunting dog at the time of King Matthias Corvinus. Since the decline in stock-herding, he has much less been used for his original duties and he has settled in villages and later even in towns.",
+      "temperament": "The Kuvasz is brave and fearless. He defends the people entrusted to his care and his protection and their property, even with his life. He is self-confident and may become aggressive if ill-treated. He is faithful, dependable and loves his master and his surroundings. He needs plenty of exercise and must be kept busy. He is undemanding. His care is easy and he can stand very severe weather conditions. He appreciates any love and solicitude given to him.",
+      "general appearance": "The dogs of this breed are strong and large and carry a dense, wavy, white coat. Their pleasing appearance radiates nobility and strength. The individual body parts fit together harmoniously, the limbs being neither too short nor too long. The bone structure is strong but not coarse. The strong muscles are lean, the joints show clear outlines. Seen from the side, the body forms a prone rectangle, almost a square. Well muscled he shows a strong build, a lively temperament and great agility. St-FCI n°54/13.09.2000 His appearance embodies a tireless working ability.",
+      "coat": "Hair: Moderately harsh, wavy, slightly stiff, not tending to mat. Under the coarser topcoat, there is a finer downy undercoat. The head, ears and feet are covered by short (1-2 cm long), dense, smooth hair. The front and sides of the front legs as well as the hind legs below the stifles are covered by equally short (1-2 cm long) straight hair. There are featherings of 5-8 cm in length on the back of the legs; on the hind legs, they reach to the hocks. The neck has a ruff which extends to a mane reaching to the chest. This is particularly pronounced in male dogs. On body, upper thigh and upper arm, the coat is of medium length (4-12 cm long), abundantly wavy and it forms crests, ridges and tassels. The tail is covered, along its entire length, by dense, wavy coat which can even reach a length of 10-15 cm at the hip of the tail. Colour: White, ivory colour is permitted. Noseleather, rim of eyelids and lips are black. Pads are black or slate grey. A dark colour is desired for roof of mouth but pink patches are permissible.",
+      "size and weight": "HEIGHT AT WITHERS Dogs: 71 – 76 cm Bitches: 66 – 70 cm"
+    },
+    "rkc": {
+      "Size": "Large",
+      "Exercise": "Up to 1 hour per day",
+      "Grooming": "More than once a week",
+      "Coat length": "Medium",
+      "Sheds": "Yes",
+      "Lifespan": "Over 10 years",
+      "Town or country": "Country"
+    },
+    "rkc_text": [
+      "The Kuvasz comes from the Carpathian plains of Hungary, their ancestors taken there by the Magyars as guard dogs to protect their stock from predators and rustlers. In the past they have also been used as hunting dogs: they are brave and confident.",
+      "As flocks and traditional herding have diminished, the Kuvasz has been used more frequently in its native country as guard dogs.",
+      "The Pastoral Group consists of herding dogs that are associated with working cattle, sheep, reindeer and other cloven footed animals.",
+      "Usually this type of dog has a weatherproof double coat to protect it from the elements when working in severe conditions. Breeds such as the Collie family, Old English Sheepdogs and Samoyeds who have been herding reindeer for centuries are but a few included in this group.",
+      "Category 0: Breeds with no NBS colour registration options. Read more about Colour Watch.",
+      "Non-breed-standard colour means that the colour is not accepted within the breed standard and whilst some dogs within the breed may be this colour it is advised to only select a dog that fits within the breed standards for all points.",
+      "Colour is only one consideration when picking a breed or individual dog, health and temperament should always be a priority over colour.",
+      "You can also view the inbreeding coefficient calculation for a puppy's parents, or for a dog you're thinking of breeding from.",
+      "You can read more about the breeding for health framework here, and watch this space as we update and progress this framework to apply to your breed",
+      "Currently no points of concern specific to this breed have been identified for special attention by judges, other than those covered routinely by The Kennel Club's breed standard.",
+      "There are not currently any additional breed specific restrictions in place for this breed.",
+      "Looking for a Hungarian Kuvasz? Explore our list of puppies and rescue dogs for sale near you.",
+      "Use our Find a Club service to locate a breed club who can offer support and advice for the breed you're interested in.",
+      "The Royal Kennel Club's Find a Puppy service connects you with breeders who have puppies available. Search our register, and let's help you find your new best friend.",
+      "At Royal Kennel Club Pet Insurance, we want you to focus on getting the best possible treatment for your dog without worrying about the cost."
+    ],
+    "ckc_text": {
+      "Summary": "An ancient Hungarian breed, which according to some sources has a history dating back 7,000 years and is considered one of the oldest breeds in the world.",
+      "Origin": "The Kuvasz is an ancient Hungarian breed of Livestock Guardian Dog, which can be traced back 7,000 years to ancient Sumeria and Scythia. When the Magyars (Hungarians) left Scythia and conquered the Carpathian Basin (circa 895-907 AD), it is believed that Kuvaszok accompanied them and guarded their horses, livestock, families, encampments, and valuables. During the reign of King Matthias Corvinus Kuvaszok became the favourite guard dogs of nobility and the King was said to trust his dogs more than any of his advisors or guardsmen. After the death of King Matthias, the Kuvasz returned to the flock, but as the grey cattle trade ended, the Kuvasz was less utilized as a livestock guardian dog and has settled onto farms and into villages as a reliable guard dog. Fortunately, Canada still encompasses vast wildlands and predators and Kuvaszok are once again actively utilized as livestock guardian dogs, demonstrating that this ancient breed can still function in a modern world.",
+      "Temperament": "Since the Kuvasz have been used for centuries as flock guardians, they are fearless and self-assured, with strong protective instincts. They are intelligent dogs with lots of independent spirit and a highly developed sense of situational awareness, often able to make critical decisions on their own. Kuvasz are loyal and loving with their family, but wary of strangers.",
+      "Activity Level": "A strong and well-muscled working dog, the Kuvasz benefits from lots of outdoor exercise. They are best suited for country living.",
+      "Coat": "The Kuvasz has a coarse outer guard coat and a thick, woolly undercoat. The texture of the guard coat is moderately harsh, so it readily sheds dirt and displays no tendency to mat. On the body and thighs, the coat is medium in length and wavy. The coat is short and straight on head, ears, front of forelegs and feet.",
+      "Colour": "Ivory, White",
+      "Grooming": "The self-cleaning coat makes it easy to keep the Kuvasz looking good, but regular brushing is still recommended to remove dead hair.",
+      "Training, Socialization & Breed Specific Traits": "They are easily trained, benefit from early socialization and are said to have great stamina.",
+      "Health": "Although the Kuvasz is a very healthy, hardy and long-lives breed, especially compared to similar-sized dogs, hip dysplasia can occur. However, ethical breeders test their breeding stock and ensure they only breed certified hip dysplasia free dogs."
+    },
+    "akc_text": {
+      "Summary": "The Kuvasz is Hungary’s majestic guardian breed and hunting companion of kings. A working dog of larger size, the imposing, white, thickly-coated Kuvasz is beautiful, intelligent, independent and profoundly loyal.",
+      "General Appearance": "A working dog of larger size, sturdily built, well balanced, neither lanky nor cobby. White in color with no markings. Medium boned, well muscled, without the slightest hint of bulkiness or lethargy. Impresses the eye with strength and activity combined with light-footedness, moves freely on strong legs.",
+      "Coat": "The Kuvasz has a double coat, formed by guard hair and fine undercoat. The texture of the coat is medium coarse. The coat ranges from quite wavy to straight. Distribution follows a definite pattern over the body regardless of coat type. The head, muzzle, ears and paws are covered with short, smooth hair. The neck has a mane that extends to and covers the chest. Coat on the front of the forelegs up to the elbows and the hind legs below the thighs is short and smooth. The backs of the forelegs are feathered to the pastern with hair 2 to 3 inches long. The body and sides of the thighs are covered with a medium length coat. The back of the thighs and the entire tail are covered with hair 4 to 6 inches long. It is natural for the Kuvasz to lose most of the long coat during hot weather. Full luxuriant coat comes in seasonally, depending on climate."
+    }
+  },
+  "_provisional": true
+}

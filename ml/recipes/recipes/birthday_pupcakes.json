@@ -1,0 +1,86 @@
+{
+  "id": "birthday_pupcakes",
+  "status": "draft",
+  "title": "Banana oat birthday pupcakes",
+  "summary": "Mini banana and oat cakes topped with a swirl of plain pumpkin for a dog's birthday.",
+  "kind": "special_meal",
+  "ingredients": [
+    {
+      "ingredient": "banana",
+      "grams": 120,
+      "note": "1 ripe banana"
+    },
+    {
+      "ingredient": "oats_dry",
+      "grams": 100,
+      "note": "blended into oat flour"
+    },
+    {
+      "ingredient": "egg_for_baking",
+      "grams": 50,
+      "note": "1 egg"
+    },
+    {
+      "ingredient": "pumpkin_puree",
+      "grams": 120,
+      "note": "plain, not pie filling"
+    }
+  ],
+  "steps": [
+    "Heat the oven to 180 °C (350 °F) and line a mini muffin tin.",
+    "Mash the banana, then mix in the egg, the oat flour and 40 g of the pumpkin.",
+    "Fill the cups about two-thirds full and bake 15–18 minutes, until a toothpick comes out clean.",
+    "Cool completely, then spread or pipe the remaining pumpkin on top as frosting."
+  ],
+  "active_minutes": 15,
+  "passive_minutes": 18,
+  "yield": {
+    "count": 12,
+    "unit": "piece"
+  },
+  "life_stages": [
+    "adult",
+    "senior"
+  ],
+  "tags": [
+    "baked",
+    "birthday",
+    "soft"
+  ],
+  "storage": "Refrigerate frosted pupcakes in a sealed container for up to 3 days, or freeze unfrosted for up to a month.",
+  "sources": {
+    "akc_banana": {
+      "title": "AKC: Can Dogs Eat Bananas? Benefits, Risks, and Safe Serving Tips",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-bananas/"
+    },
+    "akc_pumpkin": {
+      "title": "AKC: Can Pumpkin Help Dogs With Diarrhea? Benefits, Dosage, & Tips",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-pumpkin-help-with-dog-diarrhea/"
+    },
+    "akc_egg": {
+      "title": "AKC: Can Dogs Eat Eggs? Benefits, Risks, and How to Feed Them",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-eggs/"
+    }
+  },
+  "safety_notes": [
+    {
+      "text": "Bananas are high in sugar, so this is an occasional celebration treat.",
+      "src": [
+        "akc_banana"
+      ]
+    },
+    {
+      "text": "Use plain pumpkin only, never pumpkin pie filling.",
+      "src": [
+        "akc_pumpkin"
+      ]
+    },
+    {
+      "text": "The egg is fully baked in; serve eggs cooked, never raw.",
+      "src": [
+        "akc_egg"
+      ]
+    }
+  ],
+  "image_prompt": "Mini golden oat cupcakes topped with swirls of orange pumpkin, on a small plate with a single unlit candle, festive soft light."
+}

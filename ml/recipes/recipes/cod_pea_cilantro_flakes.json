@@ -1,0 +1,84 @@
+{
+  "id": "cod_pea_cilantro_flakes",
+  "status": "draft",
+  "title": "Cod flakes with peas & cilantro",
+  "summary": "Mild white cod flakes with soft green peas and a few cilantro leaves.",
+  "kind": "topper",
+  "ingredients": [
+    {
+      "ingredient": "cod",
+      "grams": 150,
+      "note": "cooked, boneless, skinless"
+    },
+    {
+      "ingredient": "peas",
+      "grams": 60,
+      "note": "frozen (not canned)"
+    },
+    {
+      "ingredient": "cilantro",
+      "grams": 2,
+      "note": "a few leaves, no stems"
+    },
+    {
+      "ingredient": "water",
+      "grams": 500
+    }
+  ],
+  "steps": [
+    "Poach the cod in plain simmering water for 6–8 minutes until it flakes easily (63 °C / 145 °F); add the peas for the last 3 minutes.",
+    "Lift out, cool and flake the fish, checking for every bone.",
+    "Mix in the peas and a few chopped cilantro leaves before serving a spoonful."
+  ],
+  "active_minutes": 10,
+  "passive_minutes": 10,
+  "yield": {
+    "count": 14,
+    "unit": "tablespoon"
+  },
+  "life_stages": [
+    "adult",
+    "senior"
+  ],
+  "tags": [
+    "stovetop",
+    "high_protein",
+    "low_calorie"
+  ],
+  "storage": "Refrigerate in a sealed container and use within 3 days, or freeze in portions for up to 1 month.",
+  "sources": {
+    "akc_cilantro": {
+      "title": "AKC: Can Dogs Eat Cilantro?",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-cilantro/"
+    },
+    "akc_fish": {
+      "title": "AKC: Can Dogs Eat Fish?",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-fish/"
+    },
+    "akc_peas": {
+      "title": "AKC: Can Dogs Eat Peas?",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-peas/"
+    }
+  },
+  "safety_notes": [
+    {
+      "text": "Cook fish through with no oil or seasoning and remove every bone.",
+      "src": [
+        "akc_fish"
+      ]
+    },
+    {
+      "text": "Use fresh or frozen peas, never canned ones, which are too salty.",
+      "src": [
+        "akc_peas"
+      ]
+    },
+    {
+      "text": "Use only a few cilantro leaves and no stems; too much can upset the stomach.",
+      "src": [
+        "akc_cilantro"
+      ]
+    }
+  ],
+  "image_prompt": "Flaky white cod with bright green peas and a few cilantro leaves in a small dish."
+}

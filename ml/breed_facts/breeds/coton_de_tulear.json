@@ -1,0 +1,180 @@
+{
+  "id": "coton_de_tulear",
+  "status": "verified",
+  "reviewed_by": "JihongPark-dev (provisional: owner sign-off, not checked line by line)",
+  "reviewed_on": "2026-12-20",
+  "sources": {
+    "fci": {
+      "title": "FCI breed standard No. 283: Coton De Tulear",
+      "url": "https://www.fci.be/Nomenclature/Standards/283g09-en.pdf"
+    },
+    "rkc": {
+      "title": "The Royal Kennel Club: Coton de Tulear breed information",
+      "url": "https://www.royalkennelclub.com/search/breeds-a-to-z/breeds/toy/coton-de-tulear/"
+    },
+    "akc": {
+      "title": "American Kennel Club: Coton de Tulear breed information",
+      "url": "https://www.akc.org/dog-breeds/coton-de-tulear/"
+    }
+  },
+  "facts": {
+    "origin": {
+      "value": "Madagascar (breed patronage: France)",
+      "src": [
+        "fci"
+      ]
+    },
+    "bred_for": {
+      "value": "Companion dog",
+      "src": [
+        "fci"
+      ]
+    },
+    "height_cm": {
+      "value": [23, 28],
+      "src": [
+        "fci"
+      ]
+    },
+    "weight_kg": {
+      "value": [3.5, 6],
+      "src": [
+        "fci"
+      ]
+    },
+    "coat": {
+      "value": "Soft, supple white coat with the texture of cotton; dense and can be very slightly wavy",
+      "src": [
+        "fci"
+      ]
+    },
+    "temperament": {
+      "value": "Happy, stable and very sociable with people and other dogs; adapts to any lifestyle",
+      "src": [
+        "fci"
+      ]
+    },
+    "energy": {
+      "value": "low",
+      "src": [
+        "rkc"
+      ]
+    },
+    "shedding": {
+      "value": "low",
+      "src": [
+        "rkc"
+      ]
+    },
+    "grooming": {
+      "value": "high",
+      "src": [
+        "rkc"
+      ]
+    },
+    "lifespan_years": {
+      "value": [15, 19],
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "barking": {
+      "value": "low",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "trainability": {
+      "value": "high",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    }
+  },
+  "health": [
+    {
+      "condition": "Inherited eye conditions",
+      "note": "Eye screening of breeding dogs (BVA/KC/ISDS Eye Scheme) is recommended for this breed. Ask the breeder for results and your vet about eye checks.",
+      "src": [
+        "rkc"
+      ]
+    }
+  ],
+  "fun_facts": [
+    {
+      "text": "The breed is named for its coat: 'coton' means cotton, and the cotton-like texture is one of its defining traits.",
+      "src": [
+        "fci",
+        "rkc"
+      ]
+    },
+    {
+      "text": "Nicknamed the 'Royal dog of Madagascar', it had plenty of French fans well before it was officially recognised in 1970.",
+      "src": [
+        "fci",
+        "rkc"
+      ]
+    },
+    {
+      "text": "When it relaxes, its tail drops but curls up at the very end, giving the breed its signature outline.",
+      "src": [
+        "akc"
+      ]
+    },
+    {
+      "text": "Breed standards even mention its expressive 'joie de vivre' smile.",
+      "src": [
+        "akc"
+      ]
+    },
+    {
+      "text": "Coton puppies have an even softer coat than adults.",
+      "src": [
+        "akc"
+      ]
+    }
+  ],
+  "_review_notes": "Drafted from the FCI standard and Royal Kennel Club page. Lifespan omitted: RKC only states 'over 12 years' (not a range); add from a vet source (e.g. VetCompass) if available. Sources disagree on recognition year: FCI says official recognition in 1970, RKC says 1990 (fun fact uses the FCI date).",
+  "_extracted": {
+    "fci": {
+      "brief historical summary": "Introduced to France long before its official recognition in 1970, this newcomer from Madagascar quickly acquired a prominent position amongst the companion dogs of this country; today it is widespread all over the world.",
+      "temperament": "Of a happy temperament, stable, very sociable with humans and with other dogs; it adapts perfectly to all ways of life. The temperament of the Coton de Tuléar is one of the main characteristics of the breed.",
+      "general appearance": "Small, long-haired, companion dog with a white cotton textured coat, with round, dark eyes and a lively, intelligent expression.",
+      "size and weight": "Height at withers: Males: 26-28 cm, tolerance of 2 cm above and 1 cm below. Females: 23-25 cm, tolerance of 2 cm above and 1 cm below. Weight: Males: From 4 kg to a maximum of 6 kg. Females: From 3,5 kg to a maximum of 5 kg."
+    },
+    "rkc": {
+      "Size": "Small",
+      "Exercise": "Up to 30 minutes per day",
+      "Grooming": "Every day",
+      "Coat length": "Long",
+      "Sheds": "No",
+      "Lifespan": "Over 12 years",
+      "Town or country": "Either"
+    },
+    "rkc_text": [
+      "Although this, the 'Royal dog of Madagascar' was officially recognised as recently as 1990, the breed had been seen on the island of Tula for several centuries. The Coton in his title describes the texture of his single coat, which is a hallmark of the breed along with his arched loin giving him a distinctive outline.",
+      "The Toy breeds are small companion or lap dogs. Many of the Toy breeds were bred for this capacity although some have been placed into this category simply due to their size. They should have friendly personalities and love attention. They do not need a large amount of exercise and some can be finicky eaters.",
+      "Category 0: Breeds with no NBS colour registration options. Read more about Colour Watch.",
+      "Non-breed-standard colour means that the colour is not accepted within the breed standard and whilst some dogs within the breed may be this colour it is advised to only select a dog that fits within the breed standards for all points.",
+      "Colour is only one consideration when picking a breed or individual dog, health and temperament should always be a priority over colour.",
+      "This breed also has a breed club health scheme, with further information available here.",
+      "You can also view the inbreeding coefficient calculation for a puppy's parents, or for a dog you're thinking of breeding from.",
+      "You can read more about the breeding for health framework here, and watch this space as we update and progress this framework to apply to your breed",
+      "Currently no points of concern specific to this breed have been identified for special attention by judges, other than those covered routinely by The Kennel Club's breed standard.",
+      "There are not currently any additional breed specific restrictions in place for this breed.",
+      "Looking for a Coton De Tulear? Explore our list of puppies and rescue dogs for sale near you.",
+      "Use our Find a Club service to locate a breed club who can offer support and advice for the breed you're interested in.",
+      "The Royal Kennel Club's Find a Puppy service connects you with breeders who have puppies available. Search our register, and let's help you find your new best friend.",
+      "At Royal Kennel Club Pet Insurance, we want you to focus on getting the best possible treatment for your dog without worrying about the cost."
+    ],
+    "akc_text": {
+      "Summary": "The Coton de Tulear, “Royal Dog of Madagascar,” is a bright, happy-go-lucky companion dog whose favorite activities include clowning, cavorting, and following their special human around the house. The Coton is small but robustly sturdy.",
+      "General Appearance": "The Coton de Tulear, also known as the \"Royal Dog of Madagascar\", is a hardy, sturdy small white companion dog. The Coton de Tulear is characterized by a natural long, white, dry, profuse, cotton-like coat, rounded lively dark eyes, black on white joie de vivre expressive smile and witty personality. The breed is somewhat longer than tall. The topline is very slightly arched over the loin with a happily carried tail curved over the back on the move. At rest, the tail is down with an upward hook at the tip revealing the distinguishing outline of the Coton de Tulear.",
+      "Coat": "This is one of the main characteristics of the breed from which its very name derives. The coat is very soft and supple, with the texture of cotton. It is never hard or rough. The coat is dense, profuse and can be very slightly wavy. A puppy coat is much softer in texture than an adult coat. Severe Fault -Atypical hair or hair that is tightly curled, wooly or silky. Skin - The skin is fine and stretched tight all over the body. Although of pink color, it can be pigmented."
+    }
+  },
+  "_provisional": true
+}

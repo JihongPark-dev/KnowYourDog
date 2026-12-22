@@ -1,0 +1,205 @@
+{
+  "id": "whippet",
+  "status": "verified",
+  "reviewed_by": "JihongPark-dev (provisional: owner sign-off, not checked line by line)",
+  "reviewed_on": "2026-12-20",
+  "sources": {
+    "fci": {
+      "title": "FCI breed standard No. 162: Whippet",
+      "url": "https://www.fci.be/Nomenclature/Standards/162g10-en.pdf"
+    },
+    "rkc": {
+      "title": "The Royal Kennel Club: Whippet breed information",
+      "url": "https://www.royalkennelclub.com/search/breeds-a-to-z/breeds/hound/whippet/"
+    },
+    "ckc": {
+      "title": "Canadian Kennel Club: Whippet breed information",
+      "url": "https://www.ckc.ca/en/breed/whippet/"
+    },
+    "akc": {
+      "title": "American Kennel Club: Whippet breed information",
+      "url": "https://www.akc.org/dog-breeds/whippet/"
+    }
+  },
+  "facts": {
+    "height_cm": {
+      "value": [44.0, 51.0],
+      "src": [
+        "fci"
+      ],
+      "auto": true
+    },
+    "origin": {
+      "value": "Great Britain",
+      "src": [
+        "fci"
+      ],
+      "auto": true
+    },
+    "bred_for": {
+      "value": "Sighthound; historically hunted small game and vermin, later raced",
+      "src": [
+        "fci",
+        "rkc"
+      ]
+    },
+    "energy": {
+      "value": "moderate",
+      "src": [
+        "rkc"
+      ],
+      "auto": true
+    },
+    "grooming": {
+      "value": "low",
+      "src": [
+        "rkc"
+      ],
+      "auto": true
+    },
+    "temperament": {
+      "value": "Gentle, affectionate, even-tempered and adaptable companion",
+      "src": [
+        "fci"
+      ]
+    },
+    "coat": {
+      "value": "Fine, short, close coat in any colour or mix of colours except merle",
+      "src": [
+        "fci"
+      ]
+    },
+    "lifespan_years": {
+      "value": [12, 15],
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "barking": {
+      "value": "low",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "shedding": {
+      "value": "low",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "trainability": {
+      "value": "moderate",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    }
+  },
+  "health": [],
+  "fun_facts": [
+    {
+      "text": "Whippet racing was once popular in the mining areas of northern England and Wales, as well as in London and the Midlands.",
+      "src": [
+        "rkc",
+        "ckc"
+      ]
+    },
+    {
+      "text": "Early standards described both the Whippet and the Italian Greyhound as 'a Greyhound in miniature'.",
+      "src": [
+        "rkc"
+      ]
+    },
+    {
+      "text": "In Britain the Whippet was nicknamed 'the poor man's racehorse'.",
+      "src": [
+        "ckc"
+      ]
+    },
+    {
+      "text": "Early Whippets were used to poach rabbits on large estates.",
+      "src": [
+        "ckc"
+      ]
+    },
+    {
+      "text": "Lancashire textile workers who moved to New England mills brought the first Whippets to North America.",
+      "src": [
+        "ckc"
+      ]
+    },
+    {
+      "text": "It descends from hounds brought to Britain around the time of the Roman invasion and is believed to be a Greyhound and terrier cross.",
+      "src": [
+        "ckc"
+      ]
+    },
+    {
+      "text": "Whippets are couch potatoes indoors but ready for action outside.",
+      "src": [
+        "ckc"
+      ]
+    },
+    {
+      "text": "Because of their strong prey drive, Whippets should only run off-lead in a safe, enclosed area.",
+      "src": [
+        "ckc"
+      ]
+    }
+  ],
+  "_review_links": [
+    "https://en.wikipedia.org/wiki/Whippet"
+  ],
+  "_review_notes": "Drafted from the FCI standard and Royal Kennel Club page. FCI gives only 'desirable' heights and no weight. Lifespan omitted: RKC only states 'over 12 years' (not a range); add from a vet source (e.g. VetCompass) if available.",
+  "_extracted": {
+    "fci": {
+      "temperament": "An ideal companion. Highly adaptable in domestic and sporting surroundings. Gentle, affectionate, even disposition.",
+      "general appearance": "Balanced combination of muscular power and strength with elegance and grace of outline. Built for speed and work. All forms of exaggeration should be avoided.",
+      "size and weight": "Desirable Height at the withers: Dogs 47-51 cm. Bitches 44-47 cm."
+    },
+    "rkc": {
+      "Size": "Small",
+      "Exercise": "Up to 1 hour per day",
+      "Grooming": "Once a week",
+      "Coat length": "Short",
+      "Sheds": "Yes",
+      "Lifespan": "Over 12 years",
+      "Town or country": "Either"
+    },
+    "rkc_text": [
+      "Dogs of a Whippet type were common in the Middle Ages and genetic studies in the 21st century have determined that it originated from the Greyhound, a Celtic breed known to the Romans as Vertragus. By the 19th century, the Whippet was a recognisable breed, used for hunting small game and the extermination of vermin which the Victorians developed into a gambling sport. Whippet racing later became popular in the mining areas of the North and Wales but also in London and the Midlands. Early breed standards of both the Whippet and the Italian Greyhound refer to “a Greyhound in miniature” but the conformation of all three has developed along different paths. Although Whippet racing continues on a very minor scale, the breed is now hugely popular in the show ring where its elegant lines and smooth daisy cutting action has won many admirers. As a family companion, the Whippet is gentle and affectionate and enjoys the comforts of domestic life.",
+      "Breeds originally used for hunting either by scent or by sight. The scent hounds include the Beagle and Bloodhound and the sight hounds such breeds as the Whippet and Greyhound. Many of them enjoy a significant amount of exercise and can be described as dignified, aloof but trustworthy companions.",
+      "Category 0: Breeds with no NBS colour registration options. Read more about Colour Watch.",
+      "Non-breed-standard colour means that the colour is not accepted within the breed standard and whilst some dogs within the breed may be this colour it is advised to only select a dog that fits within the breed standards for all points.",
+      "Colour is only one consideration when picking a breed or individual dog, health and temperament should always be a priority over colour.",
+      "This breed also has a breed club health scheme, with further information available here",
+      "You can also view the inbreeding coefficient calculation for a puppy's parents, or for a dog you're thinking of breeding from.",
+      "You can read more about the breeding for health framework here, and watch this space as we update and progress this framework to apply to your breed",
+      "Currently no points of concern specific to this breed have been identified for special attention by judges, other than those covered routinely by The Kennel Club's breed standard.",
+      "There are not currently any additional breed specific restrictions in place for this breed.",
+      "Looking for a Whippet? Explore our list of puppies and rescue dogs for sale near you.",
+      "Use our Find a Club service to locate a breed club who can offer support and advice for the breed you're interested in.",
+      "The Royal Kennel Club's Find a Puppy service connects you with breeders who have puppies available. Search our register, and let's help you find your new best friend.",
+      "At Royal Kennel Club Pet Insurance, we want you to focus on getting the best possible treatment for your dog without worrying about the cost."
+    ],
+    "ckc_text": {
+      "Summary": "A descendant of hounds brought to Britain at the time of the Roman invasion, the Whippet is a member of the ancient Greyhound family. Believed to be a cross between Greyhounds and terriers.",
+      "Origin": "The Whippet and the Greyhound stem from common stock. However, it is generally conceded that the Whippet was bred to his present form in Britain, where he was known as “the poor man’s racehorse.” At first, Whippets were used to poach rabbits on the large estates and Whippet racing became a popular sport with the working class in the north of England. Whippets were first brought to this continent by Lancashire textile workers who came to work in New England mills.",
+      "Temperament": "Capable of great intensity, speed and keenness, with a high prey drive when in a sporting mode, the Whippet is calm, gentle, friendly and quiet in the home. He prefers to be with his people as much as possible.",
+      "Activity Level": "The breed should have regular outdoor exercise which includes a good run in a safe environment.",
+      "Coat": "The coat is short and smooth.",
+      "Colour": "Black, Black & white, Black brindle & white, Blue, Blue & white, Blue brindle, Blue brindle & white, Blue fawn, Blue fawn & white, Cream & white, Fawn, Fawn & white, Fawn brindle, Fawn brindle & white, Red, Red & white, Red brindle, Red brindle & white, White, White & black, White & blue, White & blue brindle, White & fawn, White & fawn brindle, White & red, White & red brindle",
+      "Grooming": "Gentle brushing with weekly nail trims is all the grooming required.",
+      "Training, Socialization & Breed Specific Traits": "Whippets are couch potatoes in the house but ready for action outdoors. Due to their high prey drive, they need to be exercised in a safe environment if off leash.",
+      "Health": "Health testing for Cardiac disease (echocardiogram performed by Board Certified Cardiologist), eye disorders, and potential hearing problems (BAER test – only needs to be done once) are recommended before breeding."
+    },
+    "akc_text": {
+      "Summary": "The sleek, sweet-faced Whippet, the “Poor Man’s Racehorse,” is lightning quick. He is an amiable, dignified, and gentle soul, but give him something to chase and he’s all business. The name Whippet is synonymous with streamlined grace.",
+      "Coat": "Short, close, smooth and firm in texture. Any other coat shall be a disqualification. Old scars and injuries, the result of work or accident, should not be allowed to prejudice the dog's chance in the show ring."
+    }
+  },
+  "_provisional": true
+}

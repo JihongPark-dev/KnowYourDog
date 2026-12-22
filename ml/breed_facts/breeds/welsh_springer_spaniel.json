@@ -1,0 +1,222 @@
+{
+  "id": "welsh_springer_spaniel",
+  "status": "verified",
+  "reviewed_by": "JihongPark-dev (provisional: owner sign-off, not checked line by line)",
+  "reviewed_on": "2026-12-21",
+  "sources": {
+    "fci": {
+      "title": "FCI breed standard No. 126: Welsh Springer Spaniel",
+      "url": "https://www.fci.be/Nomenclature/Standards/126g08-en.pdf"
+    },
+    "rkc": {
+      "title": "The Royal Kennel Club: Welsh Springer Spaniel breed information",
+      "url": "https://www.royalkennelclub.com/search/breeds-a-to-z/breeds/gundog/spaniel-welsh-springer/"
+    },
+    "ckc": {
+      "title": "Canadian Kennel Club: Welsh Springer Spaniel breed information",
+      "url": "https://www.ckc.ca/en/breed/welsh-springer-spaniel/"
+    },
+    "akc": {
+      "title": "American Kennel Club: Welsh Springer Spaniel breed information",
+      "url": "https://www.akc.org/dog-breeds/welsh-springer-spaniel/"
+    }
+  },
+  "facts": {
+    "origin": {
+      "value": "Great Britain",
+      "src": [
+        "fci"
+      ],
+      "auto": true
+    },
+    "bred_for": {
+      "value": "Flushing dog: a spaniel that finds and flushes game",
+      "src": [
+        "fci"
+      ]
+    },
+    "height_cm": {
+      "value": [46.0, 48.0],
+      "src": [
+        "fci"
+      ],
+      "auto": true
+    },
+    "temperament": {
+      "value": "Strong, merry, very active and kind",
+      "src": [
+        "fci"
+      ]
+    },
+    "coat": {
+      "value": "Straight or flat, silky, dense coat with light feathering; rich red and white only",
+      "src": [
+        "fci"
+      ]
+    },
+    "energy": {
+      "value": "high",
+      "src": [
+        "rkc"
+      ],
+      "auto": true
+    },
+    "grooming": {
+      "value": "moderate",
+      "src": [
+        "rkc"
+      ],
+      "auto": true
+    },
+    "lifespan_years": {
+      "value": [12, 15],
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "barking": {
+      "value": "moderate",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "shedding": {
+      "value": "moderate",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "trainability": {
+      "value": "high",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    }
+  },
+  "health": [
+    {
+      "condition": "Recommended health screening",
+      "note": "Breeding dogs of this breed are recommended to have: Eye testing (and gonioscopy for PLA) using the BVA/KC/ISDS Eye Scheme; Hip testing (for hip dysplasia) using the BVA/KC Hip Dysplasia Scheme. Ask the breeder for results.",
+      "src": [
+        "rkc"
+      ],
+      "auto": true
+    }
+  ],
+  "fun_facts": [
+    {
+      "text": "The standard describes it as a very ancient, distinct breed of pure origin.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "Rich red and white is the only colour allowed.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "Its fairly small ears narrow towards the tip and are shaped somewhat like a vine leaf.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "It is plainly built for stamina and hard work, moving quickly with plenty of drive.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "Red and white Welsh hunting dogs appear in Welsh writings from the Middle Ages and are thought to be this breed's ancestors.",
+      "src": [
+        "rkc"
+      ]
+    },
+    {
+      "text": "It was once known simply as the Welsh Spaniel.",
+      "src": [
+        "rkc"
+      ]
+    },
+    {
+      "text": "A red and white Welsh spaniel is credited with helping to create the parti-coloured Cocker Spaniel.",
+      "src": [
+        "rkc"
+      ]
+    },
+    {
+      "text": "The Kennel Club in Britain recognised the breed in 1902.",
+      "src": [
+        "rkc",
+        "ckc"
+      ]
+    },
+    {
+      "text": "It was first called the Welsh Cocker and was renamed the Welsh Springer Spaniel in 1902.",
+      "src": [
+        "ckc"
+      ]
+    },
+    {
+      "text": "Of all spaniels, it most closely keeps the look of the red and white spaniels shown in paintings and tapestries since the Renaissance.",
+      "src": [
+        "ckc"
+      ]
+    }
+  ],
+  "_extracted": {
+    "fci": {
+      "temperament": "Very ancient and distinct breed of pure origin. Strong, merry and very active. Kindly disposition. Never nervous. Showing aggression unacceptable.",
+      "general appearance": "Symmetrical, compact, not leggy, obviously built for endurance and hard work. Quick and active mover, displaying plenty of push and drive.",
+      "size and weight": "Approximate height: Males 48 cm at withers Females 46 cm at withers"
+    },
+    "rkc": {
+      "Size": "Medium",
+      "Exercise": "More than 2 hours per day",
+      "Grooming": "More than once a week",
+      "Coat length": "Medium",
+      "Sheds": "Yes",
+      "Lifespan": "Over 10 years",
+      "Town or country": "Either"
+    },
+    "rkc_text": [
+      "The red and white Welsh hunting dog was chronicled in Welsh literature in the Middles Ages and it is thought that these provided the ancestry for the Welsh Springer Spaniel. The breed comes only in this colour. At one time the breed was simply called a Welsh Spaniel and certainly one of these red and white spaniels played a part in establishing the parti-coloured cocker spaniel. The breed was recognised by The Kennel Club in 1902.",
+      "Dogs that were originally trained to find live game and/or to retrieve game that had been shot and wounded. This group is divided into four categories - Retrievers, Spaniels, Hunt/Point/Retrieve, Pointers and Setters - although many of the breeds are capable of doing the same work as the other sub-groups. They make good companions, their temperament making them ideal all-round family dogs.",
+      "Category 0: Breeds with no NBS colour registration options. Read more about Colour Watch.",
+      "Non-breed-standard colour means that the colour is not accepted within the breed standard and whilst some dogs within the breed may be this colour it is advised to only select a dog that fits within the breed standards for all points.",
+      "Colour is only one consideration when picking a breed or individual dog, health and temperament should always be a priority over colour.",
+      "You can also view the inbreeding coefficient calculation for a puppy's parents, or for a dog you're thinking of breeding from.",
+      "You can read more about the breeding for health framework here, and watch this space as we update and progress this framework to apply to your breed",
+      "Currently no points of concern specific to this breed have been identified for special attention by judges, other than those covered routinely by The Kennel Club's breed standard.",
+      "There are not currently any additional breed specific restrictions in place for this breed.",
+      "Looking for a Spaniel (Welsh Springer)? Explore our list of puppies and rescue dogs for sale near you.",
+      "Use our Find a Club service to locate a breed club who can offer support and advice for the breed you're interested in.",
+      "The Royal Kennel Club's Find a Puppy service connects you with breeders who have puppies available. Search our register, and let's help you find your new best friend.",
+      "At Royal Kennel Club Pet Insurance, we want you to focus on getting the best possible treatment for your dog without worrying about the cost."
+    ],
+    "ckc_text": {
+      "Summary": "Welsh Springer Spaniels (WSS or Welsh) are happy, active and loyal dogs, forming strong bonds with their people. Originally bred as working hunting dogs in Wales, WSS were recognized by The Kennel Club in the UK in 1902.",
+      "Origin": "Known principally in Wales and the west of England for hundreds of years, Welsh spaniels didn’t come into prominence until the end of the 19th century, when they started to appear at field trials and shows. Initially called the Welsh Cocker, the breed was renamed Welsh Springer Spaniel in 1902. Spaniels were described in Wales as early as the 10th century AD. While the entire spaniel tribe probably derived from the common stock of land spaniels, the Welsh Springer is the type that has most closely retained the appearance of the red-and-white spaniels depicted in paintings and tapestries since the Renaissance.",
+      "Temperament": "Welsh Springer Spaniels have a sweet nature and form strong bonds with their owners. They are intelligent, gentle and typically biddable, thriving while playing or working with their owners. Early training to prevent separation anxiety is important due to how strongly WSS bond with their owners.",
+      "Activity Level": "As part of the Sporting Group, Welsh Springer Spaniels require daily exercise to maintain a healthy body weight and condition. An intelligent breed, providing a balance of physical and mental stimulation is important.",
+      "Coat": "The silky coat is straight, thick and medium-length. The legs, chest and underside of the body are moderately feathered. Ears and tail are lightly feathered.",
+      "Colour": "Red & white",
+      "Grooming": "Welsh owners should commit to grooming their dog regularly. They should be brushed several times per week at a minimum, bathed as required, claws trimmed as necessary and ears trimmed and kept clean.",
+      "Training, Socialization & Breed Specific Traits": "As the Welsh Springer Spaniel can tend to be reserved with strangers, early socialization is essential and they respond well to the introduction of different disciplines such as obedience, agility and field work.",
+      "Health": "The Welsh Springer Spaniel is generally a healthy breed. Responsible breeders screen their breeding dogs for hip and elbow dysplasia, inherited eye disorders as well as thyroid disease. These health screenings are conducted by and/or evaluated by veterinary specialists. Ears should be cleaned regularly to avoid infection."
+    },
+    "akc_text": {
+      "Summary": "The Welsh Springer Spaniel is a vigorous, medium-sized bird dog of happy disposition, known for versatility in the field, companionability at home, and dashing good looks anywhere. The Welshie is among Britain’s oldest sporting breeds.",
+      "General Appearance": "The Welsh Springer Spaniel is an attractive dog of handy size, exhibiting substance without coarseness. He is compact, not leggy, obviously built for hard work and endurance. The Welsh Springer Spaniel gives the impression of length due to obliquely angled forequarters and well developed hindquarters. Being a hunting dog, he should be shown in hard muscled working condition. His coat should not be so excessive as to hinder his work as an active flushing spaniel, but should be thick enough to protect him from heavy cover and weather.",
+      "Coat": "The coat is naturally straight flat and soft to the touch, never wiry or wavy. It is sufficiently dense to be waterproof, thornproof, and weatherproof. The back of the forelegs, the hind legs above the hocks, chest and underside of the body are moderately feathered. The ears and tail are lightly feathered. Coat so excessive as to be a hindrance in the field is to be discouraged. Obvious barbering is to be avoided as well."
+    }
+  },
+  "_review_notes": "Thin sources: FCI No. 126 only (no RKC page cached). Height 46-48 cm from FCI's approximate heights (females 46, males 48). No weight given. No lifespan or health source yet. 2026-12-21: RKC page now cached; RKC fun facts added (earlier note about no RKC page is outdated). 2026-12-21 CKC: Naming: RKC fun fact says once known as the Welsh Spaniel; CKC says first called the Welsh Cocker (both may be true).",
+  "_provisional": true
+}

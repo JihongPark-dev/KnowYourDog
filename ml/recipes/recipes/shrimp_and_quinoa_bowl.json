@@ -1,0 +1,83 @@
+{
+  "id": "shrimp_and_quinoa_bowl",
+  "status": "draft",
+  "title": "Shrimp & quinoa bowl",
+  "summary": "Fluffy quinoa with peas, carrot and one finely chopped shrimp per portion, an occasional seaside-style dish.",
+  "kind": "special_meal",
+  "ingredients": [
+    {
+      "ingredient": "shrimp",
+      "grams": 15,
+      "note": "2 medium shrimp, cooked, fully shelled, tails off"
+    },
+    {
+      "ingredient": "quinoa",
+      "grams": 120,
+      "note": "rinsed, cooked in plain water"
+    },
+    {
+      "ingredient": "peas",
+      "grams": 40,
+      "note": "frozen, cooked"
+    },
+    {
+      "ingredient": "carrot",
+      "grams": 50,
+      "note": "peeled, finely diced"
+    }
+  ],
+  "steps": [
+    "Rinse the quinoa well and cook it in plain water until fluffy; let it cool.",
+    "Steam or boil the shrimp until opaque, then remove the whole shell, tail and dark vein and chop very finely.",
+    "Cook the peas and diced carrot in plain water until soft, about 6 minutes, and drain.",
+    "Mix everything and split into 2 portions, so each holds no more than one shrimp; cool before serving."
+  ],
+  "active_minutes": 20,
+  "passive_minutes": 15,
+  "yield": {
+    "count": 2,
+    "unit": "portion"
+  },
+  "life_stages": [
+    "adult"
+  ],
+  "tags": [
+    "stovetop"
+  ],
+  "storage": "Refrigerate in a sealed container and use within 2 days.",
+  "sources": {
+    "akc_peas": {
+      "title": "AKC: Can Dogs Eat Peas?",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-peas/"
+    },
+    "akc_quinoa": {
+      "title": "AKC: Can Dogs Eat Quinoa?",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-quinoa/"
+    },
+    "akc_shrimp": {
+      "title": "AKC: Can Dogs Eat Shrimp?",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-shrimp/"
+    }
+  },
+  "safety_notes": [
+    {
+      "text": "Shrimp must be cooked and fully shelled, tails off; one or two is plenty. Never raw, fried or breaded.",
+      "src": [
+        "akc_shrimp"
+      ]
+    },
+    {
+      "text": "Rinse quinoa and cook it in plain water; start with a small amount.",
+      "src": [
+        "akc_quinoa"
+      ]
+    },
+    {
+      "text": "Use fresh or frozen peas, not canned.",
+      "src": [
+        "akc_peas"
+      ]
+    }
+  ],
+  "image_prompt": "A small bowl of fluffy quinoa dotted with green peas, orange carrot and a few tiny pink shrimp pieces."
+}

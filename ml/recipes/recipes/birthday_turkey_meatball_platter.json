@@ -1,0 +1,91 @@
+{
+  "id": "birthday_turkey_meatball_platter",
+  "status": "draft",
+  "title": "Birthday turkey meatball platter",
+  "summary": "Little baked turkey and oat meatballs served on a bed of mashed sweet potato, with a few blueberries on top for a party plate.",
+  "kind": "special_meal",
+  "ingredients": [
+    {
+      "ingredient": "turkey_breast",
+      "grams": 250,
+      "note": "cooked, skinless, boneless, finely minced"
+    },
+    {
+      "ingredient": "egg_for_baking",
+      "grams": 50,
+      "note": "1 egg"
+    },
+    {
+      "ingredient": "oats_dry",
+      "grams": 30,
+      "note": "blended into oat flour"
+    },
+    {
+      "ingredient": "sweet_potato",
+      "grams": 150,
+      "note": "cooked, peeled, mashed"
+    },
+    {
+      "ingredient": "blueberries",
+      "grams": 30,
+      "note": "washed"
+    }
+  ],
+  "steps": [
+    "Heat the oven to 180 °C (350 °F) and line a baking tray.",
+    "Mix the minced cooked turkey with the egg and oat flour, then roll into small balls about the size of a grape.",
+    "Bake 15–18 minutes until firm and the egg is fully cooked; let them cool.",
+    "Spread the mashed sweet potato on a plate, arrange the meatballs on top and scatter the blueberries over."
+  ],
+  "active_minutes": 20,
+  "passive_minutes": 20,
+  "yield": {
+    "count": 4,
+    "unit": "portion"
+  },
+  "life_stages": [
+    "adult",
+    "senior"
+  ],
+  "tags": [
+    "birthday",
+    "baked",
+    "high_protein"
+  ],
+  "storage": "Keep in a sealed container in the fridge for up to 3 days, or freeze in portions for up to a month.",
+  "sources": {
+    "akc_eggs": {
+      "title": "AKC: Can Dogs Eat Eggs? Benefits, Risks, and How to Feed Them",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-eggs/"
+    },
+    "akc_sweet_potato": {
+      "title": "AKC: Can Dogs Eat Sweet Potatoes?",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-sweet-potatoes/"
+    },
+    "akc_turkey": {
+      "title": "AKC: Can Dogs Eat Turkey? Benefits, Risks, and Safety Tips",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-turkey/"
+    }
+  },
+  "safety_notes": [
+    {
+      "text": "Use turkey meat only, with the skin, fat and bones removed.",
+      "src": [
+        "akc_turkey"
+      ]
+    },
+    {
+      "text": "Serve sweet potato cooked, peeled and plain, and keep it a small part of the meal.",
+      "src": [
+        "akc_sweet_potato"
+      ]
+    },
+    {
+      "text": "Bake the egg all the way through and add no seasoning.",
+      "src": [
+        "akc_eggs"
+      ]
+    }
+  ],
+  "image_prompt": "A party plate of small golden turkey meatballs on a swirl of orange mashed sweet potato, dotted with fresh blueberries."
+}

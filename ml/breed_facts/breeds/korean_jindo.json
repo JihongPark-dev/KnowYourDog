@@ -1,0 +1,181 @@
+{
+  "id": "korean_jindo",
+  "status": "verified",
+  "reviewed_by": "JihongPark-dev (provisional: owner sign-off, not checked line by line)",
+  "reviewed_on": "2026-12-21",
+  "sources": {
+    "fci": {
+      "title": "FCI breed standard No. 334: Korea Jindo Dog",
+      "url": "https://www.fci.be/Nomenclature/Standards/334g05-en.pdf"
+    },
+    "rkc": {
+      "title": "The Royal Kennel Club: Korean Jindo breed information",
+      "url": "https://www.royalkennelclub.com/search/breeds-a-to-z/breeds/utility/korean-jindo-imp/"
+    },
+    "akc": {
+      "title": "American Kennel Club: Korean Jindo breed information",
+      "url": "https://www.akc.org/dog-breeds/korean-jindo-dog/"
+    }
+  },
+  "facts": {
+    "origin": {
+      "value": "Korea (Jindo Island)",
+      "src": [
+        "fci",
+        "rkc"
+      ]
+    },
+    "bred_for": {
+      "value": "Hunting and guard dog",
+      "src": [
+        "fci",
+        "rkc"
+      ]
+    },
+    "weight_kg": {
+      "value": [15.0, 23.0],
+      "src": [
+        "fci"
+      ],
+      "auto": true
+    },
+    "energy": {
+      "value": "moderate",
+      "src": [
+        "rkc"
+      ],
+      "auto": true
+    },
+    "grooming": {
+      "value": "moderate",
+      "src": [
+        "rkc"
+      ],
+      "auto": true
+    },
+    "height_cm": {
+      "value": [45, 55],
+      "src": [
+        "fci"
+      ]
+    },
+    "temperament": {
+      "value": "Bold, alert and very loyal; a one-person dog, wary of other animals",
+      "src": [
+        "fci"
+      ]
+    },
+    "coat": {
+      "value": "Double coat with a stiff stand-off outer coat; red fawn, white, black, black and tan, wolf grey or brindle",
+      "src": [
+        "fci"
+      ]
+    },
+    "lifespan_years": {
+      "value": [14, 15],
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "barking": {
+      "value": "moderate",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "shedding": {
+      "value": "moderate",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "trainability": {
+      "value": "moderate",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    }
+  },
+  "health": [],
+  "fun_facts": [
+    {
+      "text": "It is named after Jindo Island at the south-west tip of the Korean peninsula, where it is thought to have lived for thousands of years.",
+      "src": [
+        "fci",
+        "rkc"
+      ]
+    },
+    {
+      "text": "The island was cut off from the mainland until 1984, and that isolation helped the breed survive.",
+      "src": [
+        "rkc"
+      ]
+    },
+    {
+      "text": "The Jindo is Korea's National Breed and was declared a National Treasure in 1938.",
+      "src": [
+        "rkc"
+      ]
+    },
+    {
+      "text": "In Korea it is called Jindo-kae or Jindo-kyon; both 'kae' and 'kyon' are Korean words for dog.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "A Jindo will accept a new owner, yet it never forgets the person who raised it as a puppy.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "Its standard notes a good sense of direction, and says it keeps itself clean and eats sparingly.",
+      "src": [
+        "fci"
+      ]
+    }
+  ],
+  "_review_notes": "Height added from FCI (males 50–55, females 45–50 cm). Lifespan omitted: RKC only says 'Over 10 years'.",
+  "_extracted": {
+    "fci": {
+      "brief historical summary": "There is no written record about the origin of the Korea Jindo Dog, but many authorities agree that this breed has existed for several thousands of years in the Island of Jindo, which is located at the South-West end of the Korean peninsula. About the ancient origin, however, among different theories, the main accepted is, that the Jindo Dog is indigenous to Korea; the breed has been well preserved in this island due to the transportation difficulties in those days. In Korea, Korea Jindo Dogs are called Jindo-kae or Jindo-kyon. Kae or Kyon are Korean words for dog.",
+      "temperament": "The Korea Jindo Dog has a very strong instinct for hunting and is bold, brave, alert and careful, not tempted easily and impetuous. But most of all he is extremely faithful to his master. On the whole he is not fond of other animals, especially males. He also has a good sense of direction. A one-man dog, he readily accepts a new master, but never forgets his attachment towards the former master who raised him from puppyhood. He keeps himself clean and eats sparingly.",
+      "general appearance": "The Korea Jindo Dog is a well- proportioned medium-sized dog used for hunting and guarding. With erect ears and a rolled or sickle-shaped tail it should be a vivid expression of agility, strength, alertness and dignity.",
+      "size and weight": "Height at withers: Males : 50-55cm, ideal 53-54 cm. Bitches: 45-50 cm, ideal 48-49 cm. Weight: Males: 18 - 23 kg. Bitches: 15 - 19 kg."
+    },
+    "rkc": {
+      "Size": "Medium",
+      "Exercise": "Up to 1 hour per day",
+      "Grooming": "More than once a week",
+      "Coat length": "Medium",
+      "Sheds": "Yes",
+      "Lifespan": "Over 10 years",
+      "Town or country": "Either"
+    },
+    "rkc_text": [
+      "The Jindo is the National Breed of Korea and takes its name from the Korean Island of Jindo. This island was, until 1984, separated from mainland Korea and this geographical remoteness aided the survival of this breed. The Jindo is spitz-like in its features and was used as a hunting dog, and as a guard dog. They have been used in the past for dog fights and they do retain their dominance towards other dogs.",
+      "In 1938 the Jindo was declared to be a National Treasure and they were spared in the massacre of dogs by the Japanese in World War II.",
+      "It is only in recent years that Jindos have been exported from Korea and then in small numbers. Some have appeared at dog shows in the UK and Europe but this is a breed which needs a specialist owner.",
+      "Category 0: Breeds with no NBS colour registration options. Read more about Colour Watch.",
+      "Non-breed-standard colour means that the colour is not accepted within the breed standard and whilst some dogs within the breed may be this colour it is advised to only select a dog that fits within the breed standards for all points.",
+      "Colour is only one consideration when picking a breed or individual dog, health and temperament should always be a priority over colour.",
+      "You can also view the inbreeding coefficient calculation for a puppy's parents, or for a dog you're thinking of breeding from.",
+      "You can read more about the breeding for health framework here, and watch this space as we update and progress this framework to apply to your breed",
+      "Currently no points of concern specific to this breed have been identified for special attention by judges, other than those covered routinely by The Kennel Club's breed standard.",
+      "There are not currently any additional breed specific restrictions in place for this breed.",
+      "Looking for a Korean Jindo (Imp)? Explore our list of puppies and rescue dogs for sale near you.",
+      "Use our Find a Club service to locate a breed club who can offer support and advice for the breed you're interested in.",
+      "The Royal Kennel Club's Find a Puppy service connects you with breeders who have puppies available. Search our register, and let's help you find your new best friend.",
+      "At Royal Kennel Club Pet Insurance, we want you to focus on getting the best possible treatment for your dog without worrying about the cost."
+    ],
+    "akc_text": {
+      "Summary": "Loyal, watchful, and intelligent, the Jindo developed as a breed on an island off the coast of South Korea. Medium-sized and natural in appearance, they are valued as independent hunters, discerning guardians, and loyal companions."
+    }
+  },
+  "_provisional": true
+}

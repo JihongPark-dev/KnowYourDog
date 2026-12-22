@@ -1,0 +1,80 @@
+{
+  "id": "salmon_pumpkin_oat_mash",
+  "status": "draft",
+  "title": "Salmon, pumpkin & oat mash",
+  "summary": "Salmon flaked into plain pumpkin and soft oats for a smooth, warming spoonful.",
+  "kind": "topper",
+  "ingredients": [
+    {
+      "ingredient": "salmon",
+      "grams": 100,
+      "note": "cooked, boneless, skin removed"
+    },
+    {
+      "ingredient": "pumpkin_puree",
+      "grams": 120,
+      "note": "plain, not pie filling"
+    },
+    {
+      "ingredient": "oats",
+      "grams": 120,
+      "note": "rolled oats cooked in water"
+    }
+  ],
+  "steps": [
+    "Poach the salmon until it flakes easily; remove the skin and all bones.",
+    "Cook the oats in plain water until soft.",
+    "Mash the salmon, pumpkin and oats together and cool before serving."
+  ],
+  "active_minutes": 12,
+  "passive_minutes": 15,
+  "yield": {
+    "count": 22,
+    "unit": "tablespoon"
+  },
+  "life_stages": [
+    "adult",
+    "senior"
+  ],
+  "tags": [
+    "stovetop",
+    "soft",
+    "winter"
+  ],
+  "storage": "Refrigerate in a sealed container and use within 3 days, or freeze in portions for up to 1 month.",
+  "sources": {
+    "akc_oatmeal": {
+      "title": "AKC: Can Dogs Eat Oatmeal? Is Oatmeal Good for Dogs?",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-oatmeal/"
+    },
+    "akc_pumpkin": {
+      "title": "AKC: Can Pumpkin Help Dogs With Diarrhea? Benefits, Dosage, & Tips",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-pumpkin-help-with-dog-diarrhea/"
+    },
+    "akc_salmon": {
+      "title": "AKC: Can Dogs Eat Salmon?",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-salmon/"
+    }
+  },
+  "safety_notes": [
+    {
+      "text": "Salmon must be fully cooked and boneless; never serve it raw.",
+      "src": [
+        "akc_salmon"
+      ]
+    },
+    {
+      "text": "Use plain pumpkin only, never pumpkin pie filling.",
+      "src": [
+        "akc_pumpkin"
+      ]
+    },
+    {
+      "text": "Cook the oats in plain water with no sugar.",
+      "src": [
+        "akc_oatmeal"
+      ]
+    }
+  ],
+  "image_prompt": "A soft orange mash of pumpkin and oats with pink salmon flakes, in a ceramic bowl."
+}

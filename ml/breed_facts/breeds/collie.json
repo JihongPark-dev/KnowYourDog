@@ -1,0 +1,214 @@
+{
+  "id": "collie",
+  "status": "verified",
+  "reviewed_by": "JihongPark-dev (provisional: owner sign-off, not checked line by line)",
+  "reviewed_on": "2026-12-20",
+  "sources": {
+    "fci": {
+      "title": "FCI breed standard No. 156: Collie Rough",
+      "url": "https://www.fci.be/Nomenclature/Standards/156g01-en.pdf"
+    },
+    "rkc": {
+      "title": "The Royal Kennel Club: Collie breed information",
+      "url": "https://www.royalkennelclub.com/search/breeds-a-to-z/breeds/pastoral/collie-rough/"
+    },
+    "ckc": {
+      "title": "Canadian Kennel Club: Collie breed information",
+      "url": "https://www.ckc.ca/en/breed/rough-collie/"
+    },
+    "akc": {
+      "title": "American Kennel Club: Collie breed information",
+      "url": "https://www.akc.org/dog-breeds/collie/"
+    }
+  },
+  "facts": {
+    "height_cm": {
+      "value": [51.0, 61.0],
+      "src": [
+        "fci"
+      ],
+      "auto": true
+    },
+    "origin": {
+      "value": "Great Britain",
+      "src": [
+        "fci"
+      ],
+      "auto": true
+    },
+    "bred_for": {
+      "value": "Sheepdog; a refined version of the Scottish shepherd's working collie",
+      "src": [
+        "fci"
+      ]
+    },
+    "energy": {
+      "value": "moderate",
+      "src": [
+        "rkc"
+      ],
+      "auto": true
+    },
+    "grooming": {
+      "value": "high",
+      "src": [
+        "rkc"
+      ],
+      "auto": true
+    },
+    "temperament": {
+      "value": "Cheerful, friendly and lively; gets on well with children and other dogs",
+      "src": [
+        "fci"
+      ]
+    },
+    "coat": {
+      "value": "Very dense double coat: harsh straight outer coat, soft undercoat, abundant mane; sable, tricolour or blue merle",
+      "src": [
+        "fci"
+      ]
+    },
+    "lifespan_years": {
+      "value": [12, 14],
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "barking": {
+      "value": "high",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "shedding": {
+      "value": "moderate",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "trainability": {
+      "value": "high",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    }
+  },
+  "health": [
+    {
+      "condition": "Recommended health screening",
+      "note": "Breeding dogs of this breed are recommended to have: DNA test for Collie eye anomaly/ choroidal hypoplasia (CEA/CH); DNA test for Degenerative myelopathy (DM); DNA test for Multi-drug resistance (MDR1); DNA test for Progressive retinal atrophy (PRA-rcd2); Eye testing using the BVA/KC/ISDS Eye Scheme (including litter screening); Hip testing (for hip dysplasia) using the BVA/KC Hip Dysplasia Scheme. Ask the breeder for results.",
+      "src": [
+        "rkc"
+      ],
+      "auto": true
+    }
+  ],
+  "fun_facts": [
+    {
+      "text": "The breed is thought to descend from dogs the Romans brought to Scotland, crossed with local dogs.",
+      "src": [
+        "fci",
+        "ckc"
+      ]
+    },
+    {
+      "text": "Early Collies were mostly black and white or tricolour. Old Cockie, the first sable Collie, was born in 1868 and caused quite a stir.",
+      "src": [
+        "rkc"
+      ]
+    },
+    {
+      "text": "Queen Victoria took Rough Collies home from Balmoral and kept them at Windsor Castle and her other estates.",
+      "src": [
+        "rkc",
+        "ckc"
+      ]
+    },
+    {
+      "text": "Known as the 'Lassie' dog, it won North American hearts through the Lassie films and TV series and Albert Payson Terhune's books.",
+      "src": [
+        "ckc"
+      ]
+    },
+    {
+      "text": "Collies are mentioned in writings going back to the 14th century.",
+      "src": [
+        "ckc"
+      ]
+    },
+    {
+      "text": "A cross with the Borzoi is thought to have given the Collie its long, elegant head.",
+      "src": [
+        "ckc"
+      ]
+    },
+    {
+      "text": "Collies learn easily but respond best to a gentle hand and clear, consistent house rules.",
+      "src": [
+        "ckc"
+      ]
+    }
+  ],
+  "_review_links": [
+    "https://en.wikipedia.org/wiki/Collie"
+  ],
+  "_review_notes": "Collie (Rough), FCI No. 156. Weight removed (was Wikidata; FCI gives none). Lifespan omitted: RKC only states 'over 12 years' (not a range); add from a vet source. RKC: merle-to-merle puppies not registered (hearing/vision risk) - consider a health note.",
+  "_extracted": {
+    "fci": {
+      "brief historical summary": "The rough and the smooth Collie is the same with the exception of coat length. The breed is thought to have evolved from dogs brought originally to Scotland by the Romans which then mated with native types. Purists may point to subtle differences which have appeared as individual breeders selected stock for future breeding, but the fact remains that the two breeds derived very recently from the same stock and, in truth, share lines which can be found in common to this day. The Rough Collie is the somewhat refined version of the original working collie of the Scottish shepherd, from which it has been selected over at least a hundred years. Many of the dogs can still perform satisfactorily at work, offered the chance. The basic message is that for all his beauty, the Collie is a worker.",
+      "temperament": "Friendly disposition with no trace of nervousness or aggressiveness. A great companion dog, friendly, happy and active, good with children and other dogs.",
+      "general appearance": "Appears as a dog of great beauty, standing with impassive dignity, with no part out of proportion to whole. Physical structure on lines of strength and activity, free from cloddiness and with no trace of coarseness. Expression most important. In considering relative values it is obtained by perfect balance and combination of skull and foreface, size, shape, colour and placement of eyes, correct position and carriage of ears. St-FCI N° 156 / 06.10.2026",
+      "coat": "Hair: Fits outline of body, very dense. Outer coat straight and harsh to touch, undercoat soft, furry and very close almost hiding the skin; mane and frill very abundant, mask and face smooth, ears smooth at tips, but carrying more hair towards base, front legs well feathered, hind legs above hocks profusely feathered, but smooth below hock joint. Hair on tail very profuse. Colour: Sable, Tricolour and Blue Merle. Sable: any shade of light gold to rich mahogany or shaded sable. Light straw or cream coloured highly undesirable. Tricolour: predominantly black with rich tan markings about legs and head. A rusty tinge in top coat highly undesirable. Blue Merle: predominantly clear, silvery blue, splashed and marbled with black. Rich tan markings preferable , but absence should not be penalised. Large black markings, slate colour, or rusty tinge either of top or undercoat are highly undesirable. All should carry typical white Collie markings to a greater or lesser degree. Following markings are favourable – white collar, full or part, white shirt, legs and feet, white tail tip. A blaze may be carried on muzzle or skull, or both. All white or predominantly white is highly undesirable . Any other colour or combination of colours unacceptable.",
+      "size and weight": "Height at the withers: Males: 56 – 61 cm Females: 51 – 56 cm St-FCI N° 156 / 06.10.2026"
+    },
+    "rkc": {
+      "Size": "Large",
+      "Exercise": "Up to 1 hour per day",
+      "Grooming": "Every day",
+      "Coat length": "Medium",
+      "Sheds": "Yes",
+      "Lifespan": "Over 12 years",
+      "Town or country": "Either"
+    },
+    "rkc_text": [
+      "The Rough Collie shares it origins with the Smooth Collie in the working sheepdogs of Scotland. The earliest Collies were smaller than today's dogs and largely black/white or tricolour or black/tan. The first sable, Old Cockie, born in 1868 caused a sensation and from that time the sable/white become the most popular colour. However, the tricolour and the blue merle are still very much evident in the breed.",
+      "It was not until 1870 that there were separate classes for “Sheepdogs Rough” and “Sheepdogs Smooth”. The founder of The Kennel Club Mr S.E. Shirley promoted the Rough Collie and Queen Victoria brought some from Balmoral to her Royal Estates including Windsor Castle.",
+      "Perhaps it is the “glamour” of the coat which attracted many people to the breed at the expenses of the Smooth Collie and for many years the Smooth was considered the poor relation.",
+      "The Pastoral Group consists of herding dogs that are associated with working cattle, sheep, reindeer and other cloven footed animals.",
+      "Usually this type of dog has a weatherproof double coat to protect it from the elements when working in severe conditions. Breeds such as the Collie family, Old English Sheepdogs and Samoyeds who have been herding reindeer for centuries are but a few included in this group.",
+      "Category 0: Breeds with no NBS colour registration options. Read more about Colour Watch.",
+      "Non-breed-standard colour means that the colour is not accepted within the breed standard and whilst some dogs within the breed may be this colour it is advised to only select a dog that fits within the breed standards for all points.",
+      "Colour is only one consideration when picking a breed or individual dog, health and temperament should always be a priority over colour.",
+      "This breed can be affected by conformational concerns, more information can be found here.",
+      "You can also view the inbreeding coefficient calculation for a puppy's parents, or for a dog you're thinking of breeding from.",
+      "You can read more about the breeding for health framework here, and watch this space as we update and progress this framework to apply to your breed",
+      "With effect from 1 January 2013, The Kennel Club will not register puppies whelped from a merle to merle mating born on or after this date. This is due to associated health risks of impaired vision and hearing associated with the merle gene in this breed.",
+      "Collie (Rough) parents may produce one or more Collie (Smooth) puppies in a litter. The option to register online is not available and must be submitted by post on a litter application form. A note should be made next to the relevant puppy or in the form of an accompanying letter.",
+      "Looking for a Collie (Rough)? Explore our list of puppies and rescue dogs for sale near you.",
+      "Use our Find a Club service to locate a breed club who can offer support and advice for the breed you're interested in.",
+      "The Royal Kennel Club's Find a Puppy service connects you with breeders who have puppies available. Search our register, and let's help you find your new best friend.",
+      "At Royal Kennel Club Pet Insurance, we want you to focus on getting the best possible treatment for your dog without worrying about the cost."
+    ],
+    "ckc_text": {
+      "Summary": "The ‘Lassie’ dog is a native of Scotland believed to have descended from herding dogs brought to Britain at the time of the Roman invasion.",
+      "Origin": "A native of Scotland, the Rough Collie is believed to have descended from herding dogs brought to Britain at the time of the Roman invasion. The breed has been mentioned in writings dating back to the 14th century. It was used primarily as a herding dog. The breed owes its initial popularity to Queen Victoria who brought some of the breed back from Scotland and installed them in the royal kennels at Windsor. Then along came the popular books of Albert Payson Terhune and ‘Lassie’ of movie and TV fame and the breed surged into the hearts of North Americans. It is believed that a cross to the Borzoi gave the breed its long, aristocratic head.",
+      "Temperament": "Kindly, loyal and trainable, gentle, intelligent the Rough Collie is affectionate and makes a fine family companion.",
+      "Activity Level": "A practical choice for the suburbs or country, the Rough Collie needs regular outdoor exercise. Though not an excitable dog, it enjoys attention and activity.",
+      "Coat": "The Rough Collie’s crowning glory is its harsh, straight and abundant outer coat. However, the coat is short and smooth on the head and legs. Underneath the glamorous outer coat, the Rough Collie wears a soft, furry, dense undercoat.",
+      "Colour": "Blue merle & white, Sable & white, Sable merle & white, Tricolour, White, White & sable merle, White, blue merle markings, White, sable markings, White, tri-colour markings",
+      "Grooming": "The coat needs frequent, thorough brushing to remove dead hair and keep the undercoat from matting. The breed needs extra attention at seasonal shedding times.",
+      "Training, Socialization & Breed Specific Traits": "Rough Collies require regular and thorough brushing. Rough Collies are easily trained but require a gentle hand. Collies are easy to live with provided boundaries are well defined (i.e. what is and what is not allowed is consistent).",
+      "Health": "Rough Collies can have Collie Eye Anomaly. Puppies should be eye tested by a certified ophthalmologist. Many Collies carry the Multidrug Resistant Mutation (MDR1) gene. Those that do, are sensitive to some drugs. Testing is simple and avoiding drugs that could harm an MDR1 sensitive dog is relatively easy."
+    },
+    "akc_text": {
+      "Summary": "The majestic Collie, thanks to a hundred years as a pop-culture star, is among the world’s most recognizable and beloved dog breeds. The full-coated “rough” Collie is the more familiar variety, but there is also a sleek “smooth” Collie.",
+      "General Appearance": "The Collie is a lithe, strong, responsive, active dog, carrying no useless timber, standing naturally straight and firm. The deep, moderately wide chest shows strength, the sloping shoulders and well-bent hocks indicate speed and grace, and the face shows high intelligence. The Collie presents an impressive, proud picture of true balance, each part being in harmonious proportion to every other part and to the whole. Except for the technical description that is essential to this Standard and without which no Standard for the guidance of breeders and judges is adequate, it could be stated simply that no part of the Collie ever seems to be out of proportion to any other part. Timidity, frailness, sullenness, viciousness, lack of animation, cumbersome appearance and lack of over-all balance impair the general character.",
+      "Coat": "The well-fitting, proper-textured coat is the crowning glory of the Rough variety of Collie. It is abundant except on the head and legs. The outer coat is straight and harsh to the touch. A soft, open outer coat or a curly outer coat, regardless of quantity, is penalized. The undercoat, however, is soft, furry and so close together that it is difficult to see the skin when the hair is parted. The coat is very abundant on the mane and frill. The face or mask is smooth. The forelegs are smooth and well feathered to the back of the pasterns. The hind legs are smooth below the hock joints. Any feathering below the hocks is removed for the show ring. The hair on the tail is very profuse and on the hips it is long and bushy. The texture, quantity and the extent to which the coat \"fits the dog\" are important points."
+    }
+  },
+  "_provisional": true
+}

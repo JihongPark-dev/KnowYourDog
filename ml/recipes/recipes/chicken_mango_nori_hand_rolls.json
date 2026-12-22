@@ -1,0 +1,91 @@
+{
+  "id": "chicken_mango_nori_hand_rolls",
+  "status": "draft",
+  "title": "Chicken & mango nori hand rolls",
+  "summary": "Little cone-shaped hand rolls of rice, shredded chicken and a bit of mango in plain nori, a sushi-night plate for an occasional meal swap.",
+  "kind": "special_meal",
+  "ingredients": [
+    {
+      "ingredient": "chicken_breast",
+      "grams": 120,
+      "note": "cooked, boneless, shredded"
+    },
+    {
+      "ingredient": "white_rice",
+      "grams": 180,
+      "note": "cooked, cooled"
+    },
+    {
+      "ingredient": "nori",
+      "grams": 6,
+      "note": "1 plain unseasoned sheet, cut into 4 squares"
+    },
+    {
+      "ingredient": "mango",
+      "grams": 40,
+      "note": "peeled, no pit, cut into thin strips"
+    },
+    {
+      "ingredient": "cucumber",
+      "grams": 40,
+      "note": "cut into thin sticks"
+    }
+  ],
+  "steps": [
+    "Lay a nori square on your hand, add a spoon of rice on one side and top with chicken, mango and cucumber.",
+    "Roll it into a cone from the filled corner and seal with a dab of water.",
+    "Cut each cone into small pieces sized for your dog.",
+    "Serve it now and then in place of part of a regular meal; it is not a complete diet."
+  ],
+  "active_minutes": 15,
+  "passive_minutes": 0,
+  "yield": {
+    "count": 4,
+    "unit": "portion"
+  },
+  "life_stages": [
+    "adult",
+    "senior"
+  ],
+  "tags": [
+    "no_cook",
+    "high_protein",
+    "summer"
+  ],
+  "storage": "Refrigerate in a sealed container and use within 3 days.",
+  "sources": {
+    "akc_seaweed": {
+      "title": "AKC: Can Dogs Eat Seaweed?",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-seaweed/"
+    },
+    "akc_chicken": {
+      "title": "AKC: Can Dogs Eat Chicken?",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-chicken/"
+    },
+    "akc_mango": {
+      "title": "AKC: Can Dogs Eat Mango?",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-mango/"
+    }
+  },
+  "safety_notes": [
+    {
+      "text": "Use only small amounts of plain, unseasoned nori with no soy sauce or salt.",
+      "src": [
+        "akc_seaweed"
+      ]
+    },
+    {
+      "text": "Use plain cooked chicken with no bones and no seasoning.",
+      "src": [
+        "akc_chicken"
+      ]
+    },
+    {
+      "text": "Peel the mango, remove the pit and cut it small; the pit can choke or block the gut.",
+      "src": [
+        "akc_mango"
+      ]
+    }
+  ],
+  "image_prompt": "Small cone-shaped nori hand rolls filled with white rice, shredded chicken, orange mango strips and green cucumber sticks."
+}

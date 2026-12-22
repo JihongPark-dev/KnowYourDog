@@ -1,0 +1,216 @@
+{
+  "id": "english_mastiff",
+  "status": "verified",
+  "reviewed_by": "JihongPark-dev (provisional: owner sign-off, not checked line by line)",
+  "reviewed_on": "2026-12-21",
+  "sources": {
+    "fci": {
+      "title": "FCI breed standard No. 264: Mastiff",
+      "url": "https://www.fci.be/Nomenclature/Standards/264g02-en.pdf"
+    },
+    "rkc": {
+      "title": "The Royal Kennel Club: English Mastiff breed information",
+      "url": "https://www.royalkennelclub.com/search/breeds-a-to-z/breeds/working/mastiff/"
+    },
+    "ckc": {
+      "title": "Canadian Kennel Club: English Mastiff breed information",
+      "url": "https://www.ckc.ca/en/breed/mastiff/"
+    },
+    "akc": {
+      "title": "American Kennel Club: English Mastiff breed information",
+      "url": "https://www.akc.org/dog-breeds/mastiff/"
+    }
+  },
+  "facts": {
+    "origin": {
+      "value": "Great Britain",
+      "src": [
+        "fci"
+      ],
+      "auto": true
+    },
+    "bred_for": {
+      "value": "Watch and guard dog",
+      "src": [
+        "fci",
+        "rkc"
+      ]
+    },
+    "energy": {
+      "value": "moderate",
+      "src": [
+        "rkc"
+      ],
+      "auto": true
+    },
+    "grooming": {
+      "value": "low",
+      "src": [
+        "rkc"
+      ],
+      "auto": true
+    },
+    "temperament": {
+      "value": "Calm and courageous; affectionate with family, indifferent to strangers",
+      "src": [
+        "fci"
+      ]
+    },
+    "coat": {
+      "value": "Short, close-lying coat, coarser over neck and shoulders; apricot, fawn or brindle with a black mask",
+      "src": [
+        "fci"
+      ]
+    },
+    "lifespan_years": {
+      "value": [6, 10],
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "barking": {
+      "value": "low",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "shedding": {
+      "value": "moderate",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "trainability": {
+      "value": "moderate",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    }
+  },
+  "health": [
+    {
+      "condition": "Recommended health screening",
+      "note": "Breeding dogs of this breed are recommended to have: Elbow testing (for elbow dysplasia) using the BVA/KC Elbow Dysplasia Scheme; Eye testing using the BVA/KC/ISDS Eye Scheme; Hip testing (for hip dysplasia) using the BVA/KC Hip Dysplasia Scheme. Ask the breeder for results.",
+      "src": [
+        "rkc"
+      ],
+      "auto": true
+    }
+  ],
+  "fun_facts": [
+    {
+      "text": "When the Romans invaded Britain they found mastiff-type dogs there and took some home to fight in Roman arenas.",
+      "src": [
+        "fci",
+        "ckc"
+      ]
+    },
+    {
+      "text": "After the Norman conquest the type was so common in Britain that the French word 'dogue' entered English.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "Mastiffs were already valued as brave guardians in the early 1400s, around the time of the Battle of Agincourt.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "Once called the Old English Mastiff, it worked as a guard, a gamekeeper's dog and a wolf hunter.",
+      "src": [
+        "rkc"
+      ]
+    },
+    {
+      "text": "By the end of World War II only one Mastiff bitch, Nydia of Frithend, was left in Britain.",
+      "src": [
+        "rkc"
+      ]
+    },
+    {
+      "text": "The breed was revived in Britain with dogs bred in North America after the war.",
+      "src": [
+        "rkc",
+        "fci"
+      ]
+    },
+    {
+      "text": "It may stem from huge mastiff-type dogs that Phoenician traders carried to Britain around the 6th century BC.",
+      "src": [
+        "ckc"
+      ]
+    },
+    {
+      "text": "Ancient Britons later pitted these dogs against bears, lions and bulls in baiting contests.",
+      "src": [
+        "ckc"
+      ]
+    },
+    {
+      "text": "After two World Wars hit the breed hard in Britain, there are now more Mastiffs in the US than in its home country.",
+      "src": [
+        "ckc"
+      ]
+    },
+    {
+      "text": "It is said to combine grandeur with good nature, and courage with docility.",
+      "src": [
+        "ckc"
+      ]
+    }
+  ],
+  "_extracted": {
+    "fci": {
+      "brief historical summary": "The Mastiff, perhaps not in exactly the form as we know it today, has been with us for many hundreds of years, and played its part in history since well before the Battle of Agincourt, in the early fifteenth century. Even then the Mastiff was known for his courage and guarding instincts. It is recorded that when the Romans invaded Britain they found a mastiff type dog already here, and were so impressed that they took some back to fight in the arenas of Rome. When the Normans came to Britain the mastiff type was so common that the French word dogue found its way into the English language. The breed almost became extinct in Britain after the Second World War. Stock was then imported, and since that time the numerical strength and quality of the breed have taken an upsurge. Combining grandeur with good nature, he is an extremely large dog in both height and girth, broad and deep in body, full of substance, with large strong bones.",
+      "temperament": "A combination of grandeur and courage. Calm, affectionate to owners, but capable of guarding. Usually indifferent with strangers; timidity is unacceptable.",
+      "general appearance": "Head, in general outline, giving a square appearance when viewed from any point. Breadth desired and in ratio to length of whole head and face as 2 : 3. Body broad, deep, long, powerfully built, on legs wide apart and set. Muscles sharply defined. Size is desirable, but only if combined with quality and if absolute soundness is maintained. Height and substance important if both points are proportionately combined. Large, powerful, well-knit frame."
+    },
+    "rkc": {
+      "Size": "Large",
+      "Exercise": "Up to 1 hour per day",
+      "Grooming": "Once a week",
+      "Coat length": "Short",
+      "Sheds": "Yes",
+      "Lifespan": "Under 10 years",
+      "Town or country": "Country"
+    },
+    "rkc_text": [
+      "Mastiff-type dogs have been present in Britain since ancient times, valued for their great size, strength, and courage. Early accounts describe formidable British dogs that were renowned for their ability to overpower other large fighting dogs.",
+      "The Mastiff, once known as the Old English Mastiff, was later employed as a guard dog, a gamekeeper’s dog, and a hunter of wolves, as well as for bear and bull baiting. The breed was also used in fighting pits until such activities were outlawed in 1835, a ban that placed its future in jeopardy. A number of Mastiffs were exported to North America between the wars, and by the end of the Second World War only a single bitch, Nydia of Frithend, remained in Britain. Mastiffs bred in North America subsequently formed the foundation of dogs sent back to Britain after the war, helping to revive the breed.",
+      "Though still few in number, they have devoted enthusiasts focused on type, substance, and sound movement.",
+      "Over the centuries these dogs were selectively bred to become guards and search and rescue dogs. Arguably, the working group consists of some of the most heroic canines in the world, aiding humans in many walks of life, including the Boxer, Great Dane and St. Bernard. This group consists of the real specialists in their field who excel in their line of work.",
+      "Category 0: Breeds with no NBS colour registration options. Read more about Colour Watch.",
+      "Colour is only one consideration when picking a breed or individual dog, health and temperament should always be a priority over colour.",
+      "This breed can be affected by conformational concerns, more information can be found here",
+      "You can also view the inbreeding coefficient calculation for a puppy's parents, or for a dog you're thinking of breeding from.",
+      "You can read more about the breeding for health framework here, and watch this space as we update and progress this framework to apply to your breed",
+      "There are not currently any additional breed specific restrictions in place for this breed.",
+      "Looking for a Mastiff? Explore our list of puppies and rescue dogs for sale near you.",
+      "Use our Find a Club service to locate a breed club who can offer support and advice for the breed you're interested in.",
+      "The Royal Kennel Club's Find a Puppy service connects you with breeders who have puppies available. Search our register, and let's help you find your new best friend.",
+      "At Royal Kennel Club Pet Insurance, we want you to focus on getting the best possible treatment for your dog without worrying about the cost."
+    ],
+    "ckc_text": {
+      "Summary": "Sometimes known as the Old English Mastiff, this breed is thought to descend from large mastiff-type dogs brought to Britain by the Phoenician traders in the 6th century BC.",
+      "Origin": "The Mastiff, sometimes referred to as the Old English Mastiff, may have descended from giant, mastiff-type dogs brought to Britain by Phoenician traders in the 6th century BC. The Britons crossbred them with local fighting dogs and used the resulting canines to hunt wolves and later as combatants in bear, lion and bull-baiting competitions. When the Romans arrived in Britain, they were so impressed with the mighty dogs that they took them back to their arenas in Rome. Two World Wars dealt harshly with the breed in Britain and there are more Mastiffs in the U.S. than there are in the country of origin.",
+      "Temperament": "The Mastiff is said to be a combination of grandeur and good nature, courage and docility.",
+      "Activity Level": "Dignity rather than gaiety is the Mastiff’s correct demeanour. The Mastiff takes life as it comes. Given its size, the breed needs ample space and a fair amount of leisurely exercise.",
+      "Coat": "The short outer coat is moderately coarse. There’s a dense, short and close-lying undercoat as well.",
+      "Colour": "Apricot, Apricot brindle, Apricot brindle with black mask, Apricot, black mask, Brindle, Brindle, black mask, Fawn, Fawn brindle, Fawn brindle with black mask, Fawn, black mask, Silver fawn, Silver fawn brindle, Silver fawn brindle/black mask, Silver fawn with black mask",
+      "Grooming": "A vigorous brushing is all the grooming necessary."
+    },
+    "akc_text": {
+      "Summary": "The colossal Mastiff belongs to a canine clan as ancient as civilization itself. A massive, heavy-boned dog of courage and prodigious strength, the Mastiff is docile and dignified but also a formidable protector of those they hold dear.",
+      "General Appearance": "The Mastiff is a large, massive, symmetrical dog with a well-knit frame. The impression is one of grandeur and dignity. Dogs are more massive throughout. Bitches should not be faulted for being somewhat smaller in all dimensions while maintaining a proportionally powerful structure. A good evaluation considers positive qualities of type and soundness with equal weight.",
+      "Coat": "Outer coat straight, coarse, and of moderately short length. Undercoat dense, short, and close lying. Coat should not be so long as to produce \"fringe\" on the belly, tail, or hind legs. Fault Long or wavy coat."
+    }
+  },
+  "_review_notes": "Drafted from the FCI standard and Royal Kennel Club page. FCI No. 264 gives no height or weight. Lifespan omitted: RKC only states 'Under 10 years' (not a range).",
+  "_provisional": true
+}

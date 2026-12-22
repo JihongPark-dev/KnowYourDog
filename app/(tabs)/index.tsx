@@ -1,7 +1,9 @@
-import { Pressable, ScrollView, StyleSheet, Text, TextInput, View } from 'react-native';
+import { router } from 'expo-router';
+import { Image, Pressable, ScrollView, StyleSheet, Text, View } from 'react-native';
 
 import { Card, SectionTitle, useColors } from '@/components/ui';
-import { DEFAULT_DOG, DEFAULT_ROUTINE, slotsFor, type DayLog, type DogProfile, type Routine, type TaskKind } from '@/lib/routine';
+import { ageInMonths, breedSummary, DEFAULT_DOG, formatAge, type DogProfile } from '@/lib/dog';
+import { DEFAULT_ROUTINE, slotsFor, type DayLog, type Routine, type TaskKind } from '@/lib/routine';
 import { KEYS, todayIso, usePersistentState } from '@/lib/storage';
 
 const EMOJI: Record<TaskKind, string> = { meal: '🍖', walk: '🦮', play: '🎾' };
@@ -9,7 +11,7 @@ const EMOJI: Record<TaskKind, string> = { meal: '🍖', walk: '🦮', play: '�
 export default function TodayScreen() {
   const c = useColors();
   const today = todayIso();
-  const [dog, setDog] = usePersistentState<DogProfile>(KEYS.dog, DEFAULT_DOG);
+  const [dog] = usePersistentState<DogProfile>(KEYS.dog, DEFAULT_DOG);
   const [routine, setRoutine] = usePersistentState<Routine>(KEYS.routine, DEFAULT_ROUTINE);
   const [log, setLog] = usePersistentState<DayLog>(KEYS.day(today), {});
 
@@ -30,14 +32,29 @@ export default function TodayScreen() {
   return (
     <ScrollView style={{ backgroundColor: c.background }} contentContainerStyle={styles.container}>
       <Card>
-        <Text style={[styles.label, { color: c.muted }]}>Your dog's name</Text>
-        <TextInput
-          value={dog.name}
-          onChangeText={(name) => setDog((d) => ({ ...d, name }))}
-          placeholder="e.g. Mochi"
-          placeholderTextColor={c.muted}
-          style={[styles.nameInput, { color: c.text }]}
-        />
+        <Pressable
+          onPress={() => router.push('/dog')}
+          accessibilityRole="button"
+          accessibilityLabel={dog.name ? `Open ${dog.name}'s profile` : 'Add your dog'}
+          style={styles.dogRow}>
+          {dog.photoUri ? (
+            <Image source={{ uri: dog.photoUri }} style={styles.avatar} />
+          ) : (
+            <View style={[styles.avatar, styles.avatarEmpty, { borderColor: c.border }]}>
+              <Text style={{ fontSize: 28 }}>🐶</Text>
+            </View>
+          )}
+          <View style={{ flex: 1 }}>
+            <Text style={[styles.dogName, { color: c.text }]} numberOfLines={1}>
+              {dog.name || 'Add your dog'}
+            </Text>
+            <Text style={{ color: c.muted, marginTop: 2 }} numberOfLines={2}>
+              {[breedSummary(dog.breed), formatAge(ageInMonths(dog.birthDate))].filter(Boolean).join(' · ') ||
+                'Name, photo, breed and age'}
+            </Text>
+          </View>
+          <Text style={{ color: c.muted, fontSize: 22 }}>›</Text>
+        </Pressable>
         <Text style={[styles.progress, { color: c.text }]}>
           {done === slots.length && slots.length > 0
             ? `All done for today. Good job${dog.name ? `, ${dog.name}` : ''}! 🐾`
@@ -105,8 +122,10 @@ export default function TodayScreen() {
 
 const styles = StyleSheet.create({
   container: { padding: 16, paddingBottom: 40 },
-  label: { fontSize: 13, fontWeight: '500' },
-  nameInput: { fontSize: 24, fontWeight: '700', paddingVertical: 6 },
+  dogRow: { flexDirection: 'row', alignItems: 'center', gap: 12, marginBottom: 4 },
+  avatar: { width: 56, height: 56, borderRadius: 28 },
+  avatarEmpty: { alignItems: 'center', justifyContent: 'center', borderWidth: StyleSheet.hairlineWidth },
+  dogName: { fontSize: 22, fontWeight: '700' },
   progress: { fontSize: 15, marginTop: 8, marginBottom: 8 },
   bar: { height: 8, borderRadius: 4, overflow: 'hidden' },
   barFill: { height: 8, borderRadius: 4 },

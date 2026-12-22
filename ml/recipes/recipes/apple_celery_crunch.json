@@ -1,0 +1,70 @@
+{
+  "id": "apple_celery_crunch",
+  "status": "draft",
+  "title": "Apple, celery & carrot crunch",
+  "summary": "Crisp slices of apple, celery and carrot for a crunchy snack.",
+  "kind": "treat",
+  "ingredients": [
+    {
+      "ingredient": "apple",
+      "grams": 100,
+      "note": "core and seeds removed"
+    },
+    {
+      "ingredient": "celery",
+      "grams": 40,
+      "note": "washed"
+    },
+    {
+      "ingredient": "carrot",
+      "grams": 60,
+      "note": "peeled"
+    }
+  ],
+  "steps": [
+    "Wash the produce and peel the carrot.",
+    "Core the apple and make sure every seed is gone.",
+    "Cut everything into small sticks or bite-size pieces and serve a few at a time."
+  ],
+  "active_minutes": 10,
+  "passive_minutes": 0,
+  "yield": {
+    "count": 25,
+    "unit": "piece"
+  },
+  "life_stages": [
+    "adult",
+    "senior"
+  ],
+  "tags": [
+    "no_cook",
+    "crunchy",
+    "low_calorie"
+  ],
+  "storage": "Best served fresh; cover and refrigerate leftovers for up to 2 days.",
+  "sources": {
+    "akc_apple": {
+      "title": "AKC: Can Dogs Eat Apples? How to Safely Feed Apples to Dogs",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-apples/"
+    },
+    "akc_celery": {
+      "title": "AKC: Can Dogs Eat Celery? Benefits, Risks, and Serving Tips",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-celery/"
+    }
+  },
+  "safety_notes": [
+    {
+      "text": "Remove the apple core and all seeds first.",
+      "src": [
+        "akc_apple"
+      ]
+    },
+    {
+      "text": "Cut celery into bite-size pieces to prevent choking.",
+      "src": [
+        "akc_celery"
+      ]
+    }
+  ],
+  "image_prompt": "Thin crisp apple slices with celery and carrot sticks arranged on a small plate, clean bright background."
+}

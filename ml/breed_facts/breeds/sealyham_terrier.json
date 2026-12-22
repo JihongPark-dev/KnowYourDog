@@ -1,0 +1,222 @@
+{
+  "id": "sealyham_terrier",
+  "status": "verified",
+  "reviewed_by": "JihongPark-dev (provisional: owner sign-off, not checked line by line)",
+  "reviewed_on": "2026-12-21",
+  "sources": {
+    "fci": {
+      "title": "FCI breed standard No. 74: Sealyham Terrier",
+      "url": "https://www.fci.be/Nomenclature/Standards/074g03-en.pdf"
+    },
+    "rkc": {
+      "title": "The Royal Kennel Club: Sealyham Terrier breed information",
+      "url": "https://www.royalkennelclub.com/search/breeds-a-to-z/breeds/terrier/sealyham-terrier/"
+    },
+    "ckc": {
+      "title": "Canadian Kennel Club: Sealyham Terrier breed information",
+      "url": "https://www.ckc.ca/en/breed/sealyham-terrier/"
+    },
+    "akc": {
+      "title": "American Kennel Club: Sealyham Terrier breed information",
+      "url": "https://www.akc.org/dog-breeds/sealyham-terrier/"
+    }
+  },
+  "facts": {
+    "origin": {
+      "value": "Great Britain",
+      "src": [
+        "fci"
+      ],
+      "auto": true
+    },
+    "bred_for": {
+      "value": "Terrier to go to earth after otter, badger and fox, working alongside Otterhounds",
+      "src": [
+        "rkc"
+      ]
+    },
+    "weight_kg": {
+      "value": [8.2, 9.0],
+      "src": [
+        "fci"
+      ],
+      "auto": true
+    },
+    "energy": {
+      "value": "moderate",
+      "src": [
+        "rkc"
+      ],
+      "auto": true
+    },
+    "grooming": {
+      "value": "high",
+      "src": [
+        "rkc"
+      ],
+      "auto": true
+    },
+    "shedding": {
+      "value": "low",
+      "src": [
+        "rkc"
+      ],
+      "auto": true
+    },
+    "temperament": {
+      "value": "Game, alert and fearless, yet friendly",
+      "src": [
+        "fci"
+      ]
+    },
+    "coat": {
+      "value": "Long, hard, wiry topcoat with a weather-resistant undercoat; white, sometimes with markings on head and ears",
+      "src": [
+        "fci"
+      ]
+    },
+    "lifespan_years": {
+      "value": [12, 14],
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "barking": {
+      "value": "high",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "trainability": {
+      "value": "high",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    }
+  },
+  "health": [
+    {
+      "condition": "Recommended health screening",
+      "note": "Breeding dogs of this breed are recommended to have: DNA test for primary lens luxation (PLL); Eye testing using the BVA/KC/ISDS Eye Scheme. Ask the breeder for results.",
+      "src": [
+        "rkc"
+      ],
+      "auto": true
+    }
+  ],
+  "fun_facts": [
+    {
+      "text": "This Welsh breed is named after Sealyham, a village and manor on the river Seal in Pembrokeshire.",
+      "src": [
+        "rkc"
+      ]
+    },
+    {
+      "text": "Captain John Owen Edwardes of Sealyham Manor developed it to work with his Otterhounds.",
+      "src": [
+        "rkc"
+      ]
+    },
+    {
+      "text": "White Jack Russell-type terriers, plus Westies, Dandie Dinmonts and Bull Terriers, went into the breed.",
+      "src": [
+        "rkc"
+      ]
+    },
+    {
+      "text": "The first breed club was founded in 1908, and the Kennel Club recognised the breed in 1911.",
+      "src": [
+        "rkc"
+      ]
+    },
+    {
+      "text": "Sealyhams were very popular in the 1930s and 40s, but numbers have dropped, perhaps because the coat needs trimming.",
+      "src": [
+        "rkc"
+      ]
+    },
+    {
+      "text": "For the breed club's centenary, Sealyhams were shown working in the river Seal with Otterhounds at Sealyham Manor.",
+      "src": [
+        "rkc"
+      ]
+    },
+    {
+      "text": "Its creator kept no breeding records, so experts can only guess; the Corgi and Flanders Basset may also be in the mix.",
+      "src": [
+        "ckc"
+      ]
+    },
+    {
+      "text": "It was bred to be quick enough to run with Otterhounds yet nimble enough to slip down a badger hole.",
+      "src": [
+        "ckc"
+      ]
+    },
+    {
+      "text": "After Captain Edwardes died in 1891, other breeders kept the line going and made it calmer than the original.",
+      "src": [
+        "ckc"
+      ]
+    },
+    {
+      "text": "Small as it is, the Sealyham has a surprisingly big-dog bark.",
+      "src": [
+        "ckc"
+      ]
+    }
+  ],
+  "_extracted": {
+    "fci": {
+      "temperament": "Sturdy, game and workmanlike. Alert and fearless but of friendly disposition.",
+      "general appearance": "Free-moving, active, balanced and of great substance in small compass. General outline oblong, not square.",
+      "size and weight": "Height should not exceed 31 cm at shoulder. Ideal Weight: Males approximately: 9 kg Females approximately: 8,2 kg General conformation, overall balance, type and substance are main criteria."
+    },
+    "rkc": {
+      "Size": "Small",
+      "Exercise": "Up to 1 hour per day",
+      "Grooming": "Every day",
+      "Coat length": "Long",
+      "Sheds": "No",
+      "Lifespan": "Over 10 years",
+      "Town or country": "Either"
+    },
+    "rkc_text": [
+      "This Welsh breed takes its name from the village where it originated, in Pembrokeshire on the river Seal. The village squire Captain John Owen Edwardes who developed the breed lived in Sealyham Manor. Captain Edwardes developed a strain of short legged white terrier using predominately white terriers of Jack Russell type with an infusion of dogs of similar type like the West Highland White and Dandie Dinmont and Bull terriers. Edwardes' aim was to develop a breed to work alongside his Otterhounds and go to earth after otter, and also work on badger, fox and polecats. He was ruthless in his selection of stock: dogs which showed a reluctance to stand their ground or to kill were shot.",
+      "The first breed club was established in 1908 and the breed was recognised by The Kennel Club in 1911. The Sealyham became very popular as show dogs and companions in the 1930's and 40's but has dwindled in population in recent years, perhaps because of the requirement for the maintenance and trimming of the coat.",
+      "The parent club celebrated its centenary with a championship show located, very appropriately in the grounds of Sealyham Manor where visitors were treated to a demonstration of Sealyhams working in the river Seal with Otterhounds – a marvellous spectacle and a piece of history re-enacted.",
+      "Dogs originally bred and used for hunting vermin. 'Terrier' comes from the Latin word Terra, meaning earth. This hardy collection of dogs were selectively bred to be extremely brave and tough, and to pursue fox, badger, rat and otter (to name but a few) above and below ground. Dogs of terrier type have been known here since ancient times, and as early as the Middle Ages, these game breeds were portrayed by writers and painters.",
+      "Category 0: Breeds with no NBS colour registration options. Read more about Colour Watch.",
+      "Non-breed-standard colour means that the colour is not accepted within the breed standard and whilst some dogs within the breed may be this colour it is advised to only select a dog that fits within the breed standards for all points.",
+      "Colour is only one consideration when picking a breed or individual dog, health and temperament should always be a priority over colour.",
+      "You can also view the inbreeding coefficient calculation for a puppy's parents, or for a dog you're thinking of breeding from.",
+      "You can read more about the breeding for health framework here, and watch this space as we update and progress this framework to apply to your breed",
+      "Currently no points of concern specific to this breed have been identified for special attention by judges, other than those covered routinely by The Kennel Club's breed standard.",
+      "There are not currently any additional breed specific restrictions in place for this breed.",
+      "Looking for a Sealyham Terrier? Explore our list of puppies and rescue dogs for sale near you.",
+      "Use our Find a Club service to locate a breed club who can offer support and advice for the breed you're interested in.",
+      "The Royal Kennel Club's Find a Puppy service connects you with breeders who have puppies available. Search our register, and let's help you find your new best friend.",
+      "At Royal Kennel Club Pet Insurance, we want you to focus on getting the best possible treatment for your dog without worrying about the cost."
+    ],
+    "ckc_text": {
+      "Summary": "The Sealyham was bread to be the ultimate working terrier - one that was fearless and tough, fast enough to work with his Otterhounds as a hunt terrier, and agile enough to slip down a badger hole in pursuit of quarry.",
+      "Origin": "The Sealyham was named after the Welsh family estate of its creator, Captain John Edwardes, who set out to develop the ultimate working terrier – one fast and fearless enough to work with his Otterhounds as a hunt terrier as well as tough and agile enough to slip down a badger hole in pursuit. Edwards kept no records but experts assume the breeds that went into the development of the Sealyham included the Corgi, Dandie Dinmont, Flanders Basset plus the West Highland White, Wire Fox, Old English White and Bull Terriers. After Edwardes’ death in 1891, others continued the strain and produced a breed as powerful and determined but more docile than the original.",
+      "Temperament": "The Sealyham is outgoing and friendly, yet a good watchdog with a big-dog bark to discourage intruders. The breed is easily trained but may be inventive.",
+      "Activity Level": "Keen and alert, the Sealyham is a size that fits into most households. He thoroughly enjoys a daily walk.",
+      "Coat": "The hard, wiry outer coat tops a soft, dense undercoat.",
+      "Colour": "White, White & black, White & lemon, White & tan, White with badger markings, White, lemon markings, White, tan markings",
+      "Grooming": "The Sealyham’s non-shedding coat means that dead hair must be stripped or combed out at regular intervals. Considerable grooming is needed to keep the coat in correct trim and condition.",
+      "Training, Socialization & Breed Specific Traits": "Sealyhams can be strong willed, puppies benefit from early training and socialization.",
+      "Health": "Primary Lens Luxation (PLL) should be tested for."
+    },
+    "akc_text": {
+      "Summary": "The Sealyham Terrier is brave and spirited, but not as spiky as smaller terriers. These sturdy, outgoing companions are recognized by their “fall,” the mass of hair covering the forehead. Sealy fans enjoy their dog’s sly sense of humor.",
+      "Coat": "Weather-resisting, comprised of soft, dense undercoat and hard, wiry top coat. Silky or curly coat bad fault."
+    }
+  },
+  "_review_notes": "Height removed: FCI gives only an upper limit (not exceeding 31 cm). Weight [8.2, 9] from FCI 'approximately' ideal weights per sex; confirm. RKC lifespan 'Over 10 years' is not a range. 2026-12-21: removed single-value height_cm 31 (D-011 addendum 2: one value is not a range). 2026-12-21 CKC: CKC's list of founding breeds (Corgi, Dandie Dinmont, Flanders Basset, Westie, Wire Fox, Old English White, Bull Terrier) differs from RKC's (adds Jack Russell-type); both are presented as guesses.",
+  "_provisional": true
+}

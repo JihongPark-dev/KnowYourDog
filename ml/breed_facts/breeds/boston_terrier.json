@@ -1,0 +1,209 @@
+{
+  "id": "boston_terrier",
+  "status": "verified",
+  "reviewed_by": "JihongPark-dev (provisional: owner sign-off, not checked line by line)",
+  "reviewed_on": "2026-12-20",
+  "sources": {
+    "fci": {
+      "title": "FCI breed standard No. 140: Boston Terrier",
+      "url": "https://www.fci.be/Nomenclature/Standards/140g09-en.pdf"
+    },
+    "rkc": {
+      "title": "The Royal Kennel Club: Boston Terrier breed information",
+      "url": "https://www.royalkennelclub.com/search/breeds-a-to-z/breeds/utility/boston-terrier/"
+    },
+    "ckc": {
+      "title": "Canadian Kennel Club: Boston Terrier breed information",
+      "url": "https://www.ckc.ca/en/breed/boston-terrier/"
+    },
+    "akc": {
+      "title": "American Kennel Club: Boston Terrier breed information",
+      "url": "https://www.akc.org/dog-breeds/boston-terrier/"
+    }
+  },
+  "facts": {
+    "origin": {
+      "value": "United States",
+      "src": [
+        "fci"
+      ]
+    },
+    "bred_for": {
+      "value": "Companion",
+      "src": [
+        "fci"
+      ],
+      "auto": true
+    },
+    "energy": {
+      "value": "moderate",
+      "src": [
+        "rkc"
+      ],
+      "auto": true
+    },
+    "grooming": {
+      "value": "low",
+      "src": [
+        "rkc"
+      ],
+      "auto": true
+    },
+    "temperament": {
+      "value": "Friendly, lively and highly intelligent",
+      "src": [
+        "fci"
+      ]
+    },
+    "coat": {
+      "value": "Short, smooth, fine coat; brindle, seal or black with white markings",
+      "src": [
+        "fci"
+      ]
+    },
+    "lifespan_years": {
+      "value": [11, 13],
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "barking": {
+      "value": "low",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "shedding": {
+      "value": "low",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "trainability": {
+      "value": "high",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    }
+  },
+  "health": [
+    {
+      "condition": "Recommended health screening",
+      "note": "Breeding dogs of this breed are recommended to have: Breathing testing (for brachycephalic obstructive airway syndrome (BOAS)) using the KC Respiratory Function Grading scheme.; DNA test for hereditary cataracts (HC-HSF4); Eye testing using the BVA/KC/ISDS Eye Scheme. Ask the breeder for results.",
+      "src": [
+        "rkc"
+      ],
+      "auto": true
+    }
+  ],
+  "fun_facts": [
+    {
+      "text": "It's named after Boston, USA, where the first breed club in the 1890s accepted only Bostonians as members.",
+      "src": [
+        "rkc"
+      ]
+    },
+    {
+      "text": "The breed's founding father is said to be Hooper's Judge, a Bulldog and English White Terrier cross born in Liverpool.",
+      "src": [
+        "rkc"
+      ]
+    },
+    {
+      "text": "By the 1950s no breed in the USA was more popular.",
+      "src": [
+        "rkc"
+      ]
+    },
+    {
+      "text": "Its markings look like a tuxedo, earning it the nicknames 'Tuxedo Dog' and 'the American Gentleman'.",
+      "src": [
+        "ckc"
+      ]
+    },
+    {
+      "text": "The breed made its show debut in 1878, at a Massachusetts Kennel Club event.",
+      "src": [
+        "ckc"
+      ]
+    },
+    {
+      "text": "The breed went through several names before the American Kennel Club recognised it as the Boston Terrier in 1893.",
+      "src": [
+        "ckc"
+      ]
+    },
+    {
+      "text": "Early Bostons were far heavier than today's dogs; the breed got more popular as it got smaller.",
+      "src": [
+        "ckc"
+      ]
+    },
+    {
+      "text": "Bostons dislike both hot summers and bitter Canadian winters, so winter walks often call for a dog jacket.",
+      "src": [
+        "ckc"
+      ]
+    }
+  ],
+  "_review_links": [
+    "https://en.wikipedia.org/wiki/Boston_Terrier"
+  ],
+  "_review_notes": "Drafted from the FCI standard and Royal Kennel Club page. Weight removed: FCI gives weight classes with no lower limit ('under 15 lb' up to 25 lb / 11.35 kg), i.e. only an upper bound. Height omitted: FCI gives none. Lifespan omitted: RKC only states 'Over 10 years' (not a range); add from a vet source (e.g. VetCompass). 2026-12-21 CKC: CKC says the Boston was the most popular US breed 1929-1935; existing RKC fun fact says 'by the 1950s' — not necessarily contradictory, CKC dates not added.",
+  "_extracted": {
+    "fci": {
+      "temperament": "The Boston Terrier is a friendly and lively dog. The breed has an excellent disposition and a high degree of intelligence, which makes the Boston Terrier an incomparable companion.",
+      "general appearance": "The Boston Terrier is a lively, highly intelligent, smooth coated, short-headed, compactly built, short- tailed, well balanced dog, brindle, seal or black in colour and evenly marked with white. The head is in proportion to the size of the dog and the expression indicates a high degree of intelligence. The body is rather short and well knit, the limbs strong and neatly turned, the tail is short and no feature is so prominent that the dog appears badly proportioned. The dog conveys an impression of determination, strength and activity, with style of a high order; carriage easy and graceful. A proportionate combination of « Colour and White Markings » is a particularly distinctive feature of a representative specimen. « Balance, Expression, Colour and White Markings » should be given particular consideration in determining the relative value of general appearance to other points. The clean-cut short backed body of the Boston Terrier coupled with the unique characteristics of his square head and jaw, and his striking markings have resulted in a most dapper and charming American original: The Boston Terrier. In a comparison of specimens of each sex, the only evident difference is a slight refinement in the bitch’s conformation.",
+      "size and weight": "Weight is divided by classes as follows: • under 15 pounds (6,8 kg), • 15 pounds and under 20 pounds (6,8 to 9 kg), • 20 pounds and not to exceed 25 pounds (9 to 11,35 kg). SCALE OF POINTS General Appearance 10 Expression 10 Head (Muzzle, Jaw, Bite, Skull & Stop) 15 Eyes 5 Ears 5 Neck, Topline, Body & Tail 15 Forequarters 10 Hindquarters 10 Feet 5 Colour, Coat & Markings 5 Gait 10 -------- TOTAL 100"
+    },
+    "rkc": {
+      "Size": "Small",
+      "Exercise": "Up to 1 hour per day",
+      "Grooming": "Once a week",
+      "Coat length": "Short",
+      "Sheds": "Yes",
+      "Lifespan": "Over 10 years",
+      "Town or country": "Either"
+    },
+    "rkc_text": [
+      "Like many breeds the Boston Terrier takes his name from the area where he was developed – in this case the New England city of Boston USA. The first club was founded in the 1890s in Boston and membership was confined to Bostonians. However, its fame soon spread throughout America and by the 1950s it was the most popular breed in the USA.",
+      "The Boston is the smallest of the Bull breed i.e. containing Bulldog blood. The founding father of the breed is reputed to be a dog known as Hooper's Judge, born in Liverpool, a cross between a Bulldog and an English White Terrier and exported to America. He inherited the brindle markings from the Bulldog and white markings from the Terrier, with the smart brindle/white being the accepted colour of the breed to this day. The colour pattern of white on legs, chest, collar and head make the Boston a very 'Dandy' dog and the term 'Boston marked' is sometimes applied to other breeds with similar colour patterns e.g. Mantle Great Danes.",
+      "Category 3: Breeds with >10% to 30% registered NBS colours or between 500 and 1000 NBS registrations per annum",
+      "Non-breed-standard colour means that the colour is not accepted within the breed standard and whilst some dogs within the breed may be this colour, it is advised to only select a dog that fits within the breed standards for all points.",
+      "Colour is only one consideration when picking a breed or individual dog. Health and temperament should always be a priority over colour.",
+      "This breed can be affected by conformational concerns, more information can be found here",
+      "You can also view the inbreeding coefficient calculation for a puppy's parents, or for a dog you're thinking of breeding from.",
+      "You can read more about the breeding for health framework here, and watch this space as we update and progress this framework to apply to your breed",
+      "Dogs with a flat, wide-shaped head, are said to be brachycephalic (brachy, meaning short and cephalic, meaning head). This particular skull shape will often give these dogs a characteristic flattened face and a short muzzle. Although the shape of these dogs’ heads can make them look very cute, dogs with a very flat face and short muzzle have a higher risk of developing certain health issues associated with their features. Some of these issues are outlined below, but for more information on the health and welfare of flat-faced dogs, visit our brachycephalic hub.",
+      "The soft tissue in the nose and throat of some brachycephalic dogs may be excessive for the airways, making it difficult for them to breathe normally (causing heavy panting or noisy breathing). Some dogs may also have narrow nostrils making it even more difficult to breathe.",
+      "Some brachycephalic dogs may have an excess of skin, which creates folds, especially around the front of the face. These folds can make a warm, moist environment which is perfect for bacteria and yeast to grow, possibly leading to infection and severe itching.More information can be found in our article on skin problems in flat-faced dogs.",
+      "Dogs with a shortened skull will often have a shortened jaw, but the number and size of teeth will stay the same. This can mean that the teeth become overcrowded and can cause dental and gum problems.More information can be found on our advice page on how to take care of your dog's teeth.",
+      "Some brachycephalic dogs may have shallow eye sockets, causing their eyes to become more prominent and at a higher risk of trauma, ulcers and increasing the chance of them becoming dry and painful (due to not being able to blink properly).More information can be found in our article on eye problems in flat-faced dogs.",
+      "There are not currently any additional breed specific restrictions in place for this breed.",
+      "Looking for a Boston Terrier? Explore our list of puppies and rescue dogs for sale near you.",
+      "Use our Find a Club service to locate a breed club who can offer support and advice for the breed you're interested in.",
+      "The Royal Kennel Club's Find a Puppy service connects you with breeders who have puppies available. Search our register, and let's help you find your new best friend.",
+      "At Royal Kennel Club Pet Insurance, we want you to focus on getting the best possible treatment for your dog without worrying about the cost."
+    ],
+    "ckc_text": {
+      "Summary": "Along with his playful character and his desired markings, the Boston Terrier has been nick named the “Tuxedo Dog”.",
+      "Origin": "Developed in the United States, the Boston Terrier is easily recognized by it’s distinctive color pattern resembling a tuxedo clad gentleman – hence the nickname “the American Gentlemen”. The first of the breed to be exhibited made its debut at the Massachusetts Kennel Club show in 1878. The breed went through several name changes before it was granted recognition by the American Kennel Club in 1893 and became known as the Boston Terrier. Early Bostons were much heavier than the current canines but as the breed pared down in size, it gained in popularity and was the most popular breed in the U.S. between 1929 and 1935.",
+      "Temperament": "Robust, playful and engaged, the Boston is a friendly and lively dog. The Boston is noted for its excellent disposition and high degree of intelligence.",
+      "Activity Level": "Low maintenance and family friendly, the Boston makes an excellent family pet. Though the Boston enjoys activity, he is not a hyper animal and requires minimal exercise. His size makes him suitable for most living accommodations.",
+      "Coat": "The Boston sports a coat that is short, smooth, bright and fine in texture. Little to no grooming required. Just a quick rub with a rubber mit.",
+      "Colour": "Black brindle, white markings, Black, white markings, Brindle & white, Seal & white, Seal brindle, white markings",
+      "Grooming": "Nothing to it. An occasional bath and brushing is all that’s needed.",
+      "Training, Socialization & Breed Specific Traits": "Boston’s enjoy having a buddy to play with. They do not like the extreme summer heat or the very cold Canadian winters. Jackets are a familiar sight on a Boston during winter walks."
+    },
+    "akc_text": {
+      "Summary": "The Boston Terrier is a lively little companion recognized by his tight tuxedo jacket, sporty but compact body, and the friendly glow in his big, round eyes. His impeccable manners have earned him the nickname “The American Gentleman.”",
+      "General Appearance": "The Boston Terrier is a lively, highly intelligent, smooth coated, short-headed, compactly built, short-tailed, well balanced dog, brindle, seal or black in color and evenly marked with white. The head is in proportion to the size of the dog and the expression indicates a high degree of intelligence. The body is rather short and well knit, the limbs strong and neatly turned, the tail is short and no feature is so prominent that the dog appears badly proportioned. The dog conveys an impression of determination, strength and activity, with style of a high order; carriage easy and graceful.",
+      "Coat": "The coat is short, smooth, bright and fine in texture."
+    }
+  },
+  "_provisional": true
+}

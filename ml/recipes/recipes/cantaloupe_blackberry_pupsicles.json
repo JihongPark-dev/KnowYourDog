@@ -1,0 +1,71 @@
+{
+  "id": "cantaloupe_blackberry_pupsicles",
+  "status": "draft",
+  "title": "Cantaloupe & blackberry pupsicles",
+  "summary": "Blended melon poured over a few blackberries and frozen into small fruity pops.",
+  "kind": "treat",
+  "ingredients": [
+    {
+      "ingredient": "cantaloupe",
+      "grams": 200,
+      "note": "rind and seeds removed"
+    },
+    {
+      "ingredient": "blackberries",
+      "grams": 60,
+      "note": "fresh, halved"
+    },
+    {
+      "ingredient": "water",
+      "grams": 100
+    }
+  ],
+  "steps": [
+    "Blend the cantaloupe with the water until smooth.",
+    "Drop a blackberry half into each of 16 small silicone molds.",
+    "Pour the melon purée over the berries and freeze for 4 hours or until firm.",
+    "Unmold and serve one at a time."
+  ],
+  "active_minutes": 10,
+  "passive_minutes": 240,
+  "yield": {
+    "count": 16,
+    "unit": "piece"
+  },
+  "life_stages": [
+    "adult",
+    "senior"
+  ],
+  "tags": [
+    "frozen",
+    "no_cook",
+    "low_calorie",
+    "summer"
+  ],
+  "storage": "Keep frozen in a sealed container and use within a month.",
+  "sources": {
+    "akc_cantaloupe": {
+      "title": "AKC: Can Dogs Eat Cantaloupe?",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-cantaloupe/"
+    },
+    "akc_blackberries": {
+      "title": "AKC: Can Dogs Eat Blackberries?",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-blackberries/"
+    }
+  },
+  "safety_notes": [
+    {
+      "text": "Cut away the cantaloupe rind and seeds; it is sugary, so keep portions small and check with your vet if your dog is diabetic.",
+      "src": [
+        "akc_cantaloupe"
+      ]
+    },
+    {
+      "text": "Use a few fresh blackberries rather than sweetened frozen ones.",
+      "src": [
+        "akc_blackberries"
+      ]
+    }
+  ],
+  "image_prompt": "Pale orange frozen melon pops each showing a dark blackberry half on top, arranged on a chilled slate board."
+}

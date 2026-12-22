@@ -1,0 +1,212 @@
+{
+  "id": "bernese_mountain_dog",
+  "status": "verified",
+  "reviewed_by": "JihongPark-dev (provisional: owner sign-off, not checked line by line)",
+  "reviewed_on": "2026-12-20",
+  "sources": {
+    "fci": {
+      "title": "FCI breed standard No. 45: Berner Sennenhund",
+      "url": "https://www.fci.be/Nomenclature/Standards/045g02-en.pdf"
+    },
+    "rkc": {
+      "title": "The Royal Kennel Club: Bernese Mountain Dog breed information",
+      "url": "https://www.royalkennelclub.com/search/breeds-a-to-z/breeds/working/bernese-mountain-dog/"
+    },
+    "ckc": {
+      "title": "Canadian Kennel Club: Bernese Mountain Dog breed information",
+      "url": "https://www.ckc.ca/en/breed/bernese-mountain-dog/"
+    },
+    "akc": {
+      "title": "American Kennel Club: Bernese Mountain Dog breed information",
+      "url": "https://www.akc.org/dog-breeds/bernese-mountain-dog/"
+    }
+  },
+  "facts": {
+    "height_cm": {
+      "value": [58, 70],
+      "src": [
+        "fci"
+      ]
+    },
+    "origin": {
+      "value": "Switzerland",
+      "src": [
+        "fci"
+      ],
+      "auto": true
+    },
+    "bred_for": {
+      "value": "Farm guard, draught and cattle dog; today a family and working dog",
+      "src": [
+        "fci"
+      ]
+    },
+    "energy": {
+      "value": "moderate",
+      "src": [
+        "rkc"
+      ],
+      "auto": true
+    },
+    "grooming": {
+      "value": "moderate",
+      "src": [
+        "rkc"
+      ],
+      "auto": true
+    },
+    "temperament": {
+      "value": "Good-natured, self-confident and devoted to family; calm with strangers",
+      "src": [
+        "fci"
+      ]
+    },
+    "coat": {
+      "value": "Long, shiny, straight or slightly wavy coat; jet black with rich tan and white markings",
+      "src": [
+        "fci"
+      ]
+    },
+    "lifespan_years": {
+      "value": [7, 10],
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "barking": {
+      "value": "moderate",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "shedding": {
+      "value": "high",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "trainability": {
+      "value": "high",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    }
+  },
+  "health": [
+    {
+      "condition": "Recommended health screening",
+      "note": "Breeding dogs of this breed are recommended to have: Elbow testing (for elbow dysplasia) using the BVA/KC Elbow Dysplasia Scheme; Hip testing (for hip dysplasia) using the BVA/KC Hip Dysplasia Scheme. Ask the breeder for results.",
+      "src": [
+        "rkc"
+      ],
+      "auto": true
+    }
+  ],
+  "fun_facts": [
+    {
+      "text": "It was first called the 'Dürrbächler', after a hamlet and inn near Riggisberg in the Canton of Bern where these dogs were common.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "Bernese pulled carts for local weavers and carried milk and cheese for farmers.",
+      "src": [
+        "rkc"
+      ]
+    },
+    {
+      "text": "In Switzerland, Bernese still join parades pulling light carts, with their owners in Swiss national costume.",
+      "src": [
+        "rkc"
+      ]
+    },
+    {
+      "text": "Its ancestors are thought to be mastiffs that Roman invaders brought into Switzerland over 2,000 years ago.",
+      "src": [
+        "ckc"
+      ]
+    },
+    {
+      "text": "There are four Swiss mountain dog breeds with the same tricolour markings, and the Bernese is the only long-coated one.",
+      "src": [
+        "ckc"
+      ]
+    },
+    {
+      "text": "When farm machines made its jobs obsolete, a breeding colony was set up in 1892 so the breed would not vanish.",
+      "src": [
+        "ckc"
+      ]
+    },
+    {
+      "text": "The Bernese reached North America in the 1930s.",
+      "src": [
+        "ckc"
+      ]
+    },
+    {
+      "text": "A Bernese often looks as if it has every situation calmly under control.",
+      "src": [
+        "ckc"
+      ]
+    }
+  ],
+  "_review_links": [
+    "https://en.wikipedia.org/wiki/Bernese_Mountain_Dog"
+  ],
+  "_review_notes": "Drafted from the FCI standard and Royal Kennel Club page. Weight omitted: FCI gives no weight. Lifespan omitted: RKC only states 'Under 10 years' (not a range); add from a vet source.",
+  "_extracted": {
+    "fci": {
+      "brief historical summary": "The Bernese Mountain Dog is a farm dog of ancestral origin which was used as a guard and draught dog and for driving cattle in the prealpine regions and in the midland areas around Bern. Originally, he was named “Dürrbächler” according to the name of the hamlet and of the inn of Dürrbach, near Riggisberg in the Canton Bern where these long-haired tricoloured farm dogs were especially numerous. In 1902, 1904 and 1907 specimen of this breed had already been exhibited at dog shows, and in 1907 some breeders of the region of Burgdorf decided to promote the pure breeding of these dogs by founding the “Schweizerischer Dürrbach-Klub”, and fixing the characteristic traits of the breed. In 1910, at a show in Burgdorf where many farmers of that region brought their Dürrbächler dogs to, already 107 specimens were shown. From that day onward this dog, renamed “Bernese Mountain Dog” following the example of the other breeds of Swiss Mountain Dogs, became rapidly appreciated all over Switzerland and in the neighbouring parts of Germany. Today the Bernese Mountain Dog is well known and appreciated all over the world as a family dog thanks to its striking tricoloured coat and its great adaptability.",
+      "temperament": "Self-confident, attentive, vigilant, fearless in everyday situations; good-natured and devoted to his own people, self-assured and placid towards strangers; of medium temperament, docile.",
+      "general appearance": "Longhaired, tricoloured, strong and agile working dog, of above medium size, with sturdily built limbs; harmonious and well balanced.",
+      "size and weight": "Height at withers: for dogs: 64-70 cm, ideal size: 66-68 cm. for bitches: 58-66 cm, ideal size: 60-63 cm."
+    },
+    "rkc": {
+      "Size": "Large",
+      "Exercise": "Up to 1 hour per day",
+      "Grooming": "More than once a week",
+      "Coat length": "Medium",
+      "Sheds": "Yes",
+      "Lifespan": "Under 10 years",
+      "Town or country": "Either"
+    },
+    "rkc_text": [
+      "The breed takes its name from the Swiss canton of Berne, where it was developed as a draught dog, pulling carts for the weavers of that area. He was also used as a general farm dog, herding sheep and cattle and also pulling milk and cheese carts. The Bernese is one of the four Swiss mountain dogs which carry the rich black and tan colouring with white markings on the chest which some say represents the cross on the Swiss flag.",
+      "In Switzerland the breed often takes part in parades, pulling a light cart, with its owners wearing Swiss national costumes: a wonderful sight.",
+      "Over the centuries these dogs were selectively bred to become guards and search and rescue dogs. Arguably, the working group consists of some of the most heroic canines in the world, aiding humans in many walks of life, including the Boxer, Great Dane and St. Bernard. This group consists of the real specialists in their field who excel in their line of work.",
+      "Category 0: Breeds with no NBS colour registration options. Read more about Colour Watch.",
+      "Non-breed-standard colour means that the colour is not accepted within the breed standard and whilst some dogs within the breed may be this colour it is advised to only select a dog that fits within the breed standards for all points.",
+      "Colour is only one consideration when picking a breed or individual dog, health and temperament should always be a priority over colour.",
+      "You can also view the inbreeding coefficient calculation for a puppy's parents, or for a dog you're thinking of breeding from.",
+      "You can read more about the breeding for health framework here, and watch this space as we update and progress this framework to apply to your breed",
+      "There are not currently any additional breed specific restrictions in place for this breed.",
+      "Currently no points of concern specific to this breed have been identified for special attention by judges, other than those covered routinely by The Kennel Club's breed standard.",
+      "Looking for a Bernese Mountain Dog? Explore our list of puppies and rescue dogs for sale near you.",
+      "Use our Find a Club service to locate a breed club who can offer support and advice for the breed you're interested in.",
+      "The Royal Kennel Club's Find a Puppy service connects you with breeders who have puppies available. Search our register, and let's help you find your new best friend.",
+      "At Royal Kennel Club Pet Insurance, we want you to focus on getting the best possible treatment for your dog without worrying about the cost."
+    ],
+    "ckc_text": {
+      "Summary": "The Bernese Mountain Dog is one of the four Swiss tri-colour breeds and is the only one with a long coat. Originally an all-purpose farm dog, they developed as a hardy, good-natured working dog and today is known as a faithful family companion.",
+      "Origin": "The ancestors of the Bernese Mountain Dog were Mastiffs that were brought into Switzerland by the Roman invaders more than 2,000 years ago. They interbred with local farm dogs creating somewhat smaller but equally trustworthy canines. The Bernese is one of four varieties of Swiss mountain dogs and, though they all share the same distinctive markings, it is the only one with a long coat. The breed was used to drive livestock and to pull carts to transport produce to market, primarily in the Swiss canton of Berne. When mechanization made their talents obsolete, it was feared these dogs might simply vanish, so a breeding colony was established in 1892. The breed slowly grew in strength and popularity. It was introduced to North America in the 1930s.",
+      "Temperament": "One of the strongest assets of this breed is its wonderful temperament. The Bernese is consistent and dependable and generally appears to be in command of any situation. Though he often is very attached to his owner, the Bernese remains an excellent family companion and protector. The breed has a strong desire to please.",
+      "Activity Level": "Active and alert, the breed requires lots of exercise.",
+      "Coat": "The medium-long coat is soft and silky with a bright, natural sheen. It may have a slight wave. Beneath the longer outer coat, the Bernese carries a short, soft undercoat.",
+      "Colour": "Black brown & white, Black rust & white, Black tan & white",
+      "Grooming": "Vigorous brushing is needed to keep the Bernese looking trim and to keep that gloss in the coat.",
+      "Health": "Hip and elbow dysplasia are a concern to all Berner owners. Purchasing a puppy whose parents have been certified to be free from dysplasia will better your chances of having a strong and capable pup. Cancer is also a serious concern in the breed."
+    },
+    "akc_text": {
+      "Summary": "Big, powerful, and built for hard work, the Bernese Mountain Dog is also strikingly beautiful and blessed with a sweet, affectionate nature. Berners are generally placid but are always up for a romp with the owner, whom they live to please.",
+      "General Appearance": "The Bernese Mountain Dog is a striking. tri-colored, large dog. He is sturdy and balanced. He is intelligent, strong and agile enough to do the draft and droving work for which he was used in the mountainous regions of his origin. Male dogs appear masculine, while bitches are distinctly feminine.",
+      "Coat": "The coat is thick, moderately long and slightly wavy or straight. It has a bright natural sheen. Extremely curly or extremely dull-looking coats are undesirable. The Bernese Mountain Dog is shown in natural coat and undue trimming is to be discouraged."
+    }
+  },
+  "_provisional": true
+}

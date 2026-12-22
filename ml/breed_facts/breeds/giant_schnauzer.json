@@ -1,0 +1,221 @@
+{
+  "id": "giant_schnauzer",
+  "status": "verified",
+  "reviewed_by": "JihongPark-dev (provisional: owner sign-off, not checked line by line)",
+  "reviewed_on": "2026-12-21",
+  "sources": {
+    "fci": {
+      "title": "FCI breed standard No. 181: Riesenschnauzer",
+      "url": "https://www.fci.be/Nomenclature/Standards/181g02-en.pdf"
+    },
+    "rkc": {
+      "title": "The Royal Kennel Club: Giant Schnauzer breed information",
+      "url": "https://www.royalkennelclub.com/search/breeds-a-to-z/breeds/working/giant-schnauzer/"
+    },
+    "ckc": {
+      "title": "Canadian Kennel Club: Giant Schnauzer breed information",
+      "url": "https://www.ckc.ca/en/breed/giant-schnauzer/"
+    },
+    "akc": {
+      "title": "American Kennel Club: Giant Schnauzer breed information",
+      "url": "https://www.akc.org/dog-breeds/giant-schnauzer/"
+    }
+  },
+  "facts": {
+    "origin": {
+      "value": "Germany",
+      "src": [
+        "fci"
+      ],
+      "auto": true
+    },
+    "bred_for": {
+      "value": "Cattle-driving dog, later a guard, police and tracking dog",
+      "src": [
+        "fci",
+        "rkc"
+      ]
+    },
+    "height_cm": {
+      "value": [60.0, 70.0],
+      "src": [
+        "fci"
+      ],
+      "auto": true
+    },
+    "weight_kg": {
+      "value": [35.0, 47.0],
+      "src": [
+        "fci"
+      ],
+      "auto": true
+    },
+    "energy": {
+      "value": "high",
+      "src": [
+        "rkc"
+      ],
+      "auto": true
+    },
+    "grooming": {
+      "value": "high",
+      "src": [
+        "rkc"
+      ],
+      "auto": true
+    },
+    "shedding": {
+      "value": "low",
+      "src": [
+        "rkc"
+      ],
+      "auto": true
+    },
+    "temperament": {
+      "value": "Good-natured, steady and deeply loyal to its owner",
+      "src": [
+        "fci"
+      ]
+    },
+    "coat": {
+      "value": "Wiry, harsh topcoat over a dense undercoat, with a beard and bushy eyebrows; black, pepper and salt, or black/silver",
+      "src": [
+        "fci"
+      ]
+    },
+    "lifespan_years": {
+      "value": [10, 13],
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "barking": {
+      "value": "moderate",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "trainability": {
+      "value": "moderate",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    }
+  },
+  "health": [
+    {
+      "condition": "Recommended health screening",
+      "note": "Breeding dogs of this breed are recommended to have: DNA Test - prcd-PRA; Elbow testing (for elbow dysplasia) using the BVA/RKC Elbow Dysplasia Scheme; Eye testing using the BVA/KC/ISDS Eye Scheme (including litter screening); Hip testing (for hip dysplasia) using the BVA/RKC Hip Dysplasia Scheme. Ask the breeder for results.",
+      "src": [
+        "rkc"
+      ],
+      "auto": true
+    }
+  ],
+  "fun_facts": [
+    {
+      "text": "It was once known as the Munich Schnauzer, after the area where cattle farmers developed it.",
+      "src": [
+        "rkc"
+      ]
+    },
+    {
+      "text": "Farmers built it on the Standard Schnauzer, adding Rottweiler, Great Dane, sheepdogs and perhaps Bouvier.",
+      "src": [
+        "rkc"
+      ]
+    },
+    {
+      "text": "Once cattle began travelling by train, it switched careers to guarding in cities, police work and tracking.",
+      "src": [
+        "rkc"
+      ]
+    },
+    {
+      "text": "It has had a stud book since 1913 and was officially recognised as a working dog in 1925.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "It is the largest of the three Schnauzer breeds.",
+      "src": [
+        "ckc"
+      ]
+    },
+    {
+      "text": "Over the years it has also been called the Münchener Dog and the Riesenschnauzer.",
+      "src": [
+        "ckc"
+      ]
+    },
+    {
+      "text": "From the 15th century these dogs drove cattle; the machine age nearly wiped them out until their name as guardians and a few fans saved them.",
+      "src": [
+        "ckc"
+      ]
+    },
+    {
+      "text": "It served with distinction in both world wars.",
+      "src": [
+        "ckc"
+      ]
+    },
+    {
+      "text": "Clipping a pet instead of hand-stripping slowly turns its harsh coat medium-soft.",
+      "src": [
+        "ckc"
+      ]
+    }
+  ],
+  "_extracted": {
+    "fci": {
+      "brief historical summary": "Originally the Giant Schnauzer was used in the region of Southern Germany to drive cattle. Around the turn of the century, determined breeders realised that he had outstanding working capabilities and particularly valuable traits in character. Since 1913 the breed has been registered in a stud book, and in 1925 already the Giant Schnauzer has officially been recognised as a working dog.",
+      "temperament": "Typical characteristics of this dog are his good natured, even temperament and his incorruptible loyalty towards his master. He has highly developed sense organs, intelligence, trainability, strength, endurance, speed, resistance to weather and diseases. His inborn ability to bear strain and his self- assurance make him best suited for being a companion, sporting, utility and working dog.",
+      "general appearance": "Large, powerful, stocky rather than slim. An enlarged, powerful image of the Schnauzer. An imperturbable dog, prepared for defence, whose appearance fills with respect.",
+      "size and weight": "Height at withers: Dogs and bitches: 60 to 70 cm. Weight: Dogs and bitches: 35 to 47 kg."
+    },
+    "rkc": {
+      "Size": "Large",
+      "Exercise": "More than 2 hours per day",
+      "Grooming": "Every day",
+      "Coat length": "Medium",
+      "Sheds": "No",
+      "Lifespan": "Over 12 years",
+      "Town or country": "Either"
+    },
+    "rkc_text": [
+      "The Giant Schnauzer was once known as the Munich Schnauzer as the breed was developed around Munich by cattle farmers who wanted a strong cattle drover. Using the standard Schnauzer as a foundation, the cattlemen added Rottweiler, Great Dane, sheepdogs and perhaps Bouvier to the mix and the result was the Giant Schnauzer, a breed with the strength, stamina and temperament to deal with wayward cattle. When train transportation for livestock was developed, the Giant Schnauzer turned its talents to guarding work in the cities where it has also been used as a police dog and as a tracking dog.",
+      "Over the centuries these dogs were selectively bred to become guards and search and rescue dogs. Arguably, the working group consists of some of the most heroic canines in the world, aiding humans in many walks of life, including the Boxer, Great Dane and St. Bernard. This group consists of the real specialists in their field who excel in their line of work.",
+      "Colour is only one consideration when picking a breed or individual dog, health and temperament should always be a priority over colour.",
+      "You can also view the inbreeding coefficient calculation for a puppy's parents, or for a dog you're thinking of breeding from.",
+      "You can read more about the breeding for health framework here, and watch this space as we update and progress this framework to apply to your breed",
+      "There are not currently any additional breed specific restrictions in place for this breed.",
+      "Currently no points of concern specific to this breed have been identified for special attention by judges, other than those covered routinely by The Royal Kennel Club breed standard.",
+      "There are a number of Royal Kennel Club rules and regulations that may prevent a litter from being registered, find out about our general and breed specific breeding restrictions below.",
+      "Looking for a Giant Schnauzer? Explore our list of puppies and rescue dogs for sale near you.",
+      "Use our Find a Club service to locate a breed club who can offer support and advice for the breed you're interested in.",
+      "The Royal Kennel Club's Find a Puppy service connects you with breeders who have puppies available. Search our register, and let's help you find your new best friend.",
+      "At Royal Kennel Club Pet Insurance, we want you to focus on getting the best possible treatment for your dog without worrying about the cost."
+    ],
+    "ckc_text": {
+      "Summary": "Believed to have originated in the area around Munich, Germany, the Giant, tallest of the three breeds of Schnauzer, was once called the Munich Schnauzer.",
+      "Origin": "The largest of the three Schnauzer breeds, the Giant Schnauzer is believed to have originated in the area around Munich, Germany. Over the years, it has been known as the Münchener Dog and the Riesenschnauser. From the 15th century, these dogs were used to drive cattle, but almost faced extinction when the Machine Age made their services unnecessary. Thanks to its reputation as a guardian and to the efforts of a few breed fanciers, the Giant was kept alive. The breed was believed to have been composed of a variety of other large breeds, including Great Danes, Bouviers and some shepherd breeds, but when the resultant dog resembled the Standard Schnauzer, that breed was crossed in to reinforce the type and the name changed to Giant Schnauzer. The breed served with valour during two world wars and as security and police dogs.",
+      "Temperament": "The Giant Schnauzer is sound and reliable in temperament. Intelligent and easily trained, the Giant is deeply loyal to its family.",
+      "Activity Level": "Spirited and alert, the Giant is amiable in repose and a commanding figure when aroused. Both playful and watchful, he makes a fine family pet in suburban or country settings where he has ample room to run.",
+      "Coat": "The coat is close, strong, hard and wiry, being short on the ears, skull and throat and slightly longer on the legs and under the chest, with a beard and eyebrows adding to the rectangular look of the head. There is a soft, dense undercoat.",
+      "Colour": "Black, Salt & pepper",
+      "Grooming": "For show purposes, the coat should be hand-stripped to maintain correct pattern and texture. Pets may be clipped for convenience but, in time, this will change coat texture from harsh to medium soft."
+    },
+    "akc_text": {
+      "Summary": "The Giant Schnauzer is a larger and more powerful version of the Standard Schnauzer, and he should, as the breed standard says, be a “bold and valiant figure of a dog.” Great intelligence and loyalty make him a stellar worker and companion.",
+      "Coat": "Hard, wiry, very dense; composed of a soft undercoat and a harsh outer coat which, when seen against the grain, stands slightly up off the back, lying neither smooth nor flat. Coarse hair on top of head; harsh beard and eyebrows, the Schnauzer hallmark.",
+      "General Appearance": "The Giant Schnauzer should resemble, as nearly as possible, in general appearance, a larger and more powerful version of the Standard Schnauzer, on the whole a bold and valiant figure of a dog. Robust, strongly built, nearly square in proportion of body length to height at withers, active, sturdy, and well muscled. Temperament which combines spirit and alertness with intelligence and reliability. Composed, watchful, courageous, easily trained, deeply loyal to family, playful, amiable in repose, and a commanding figure when aroused. The sound, reliable temperament, rugged build, and dense weather-resistant wiry coat make for one of the most useful, powerful, and enduring working breeds."
+    }
+  },
+  "_review_notes": "Drafted from the FCI standard and Royal Kennel Club page. Lifespan omitted: RKC only states 'Over 12 years'. 2026-12-21 CKC: Fun facts added from the CKC page.",
+  "_provisional": true
+}

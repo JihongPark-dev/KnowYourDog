@@ -1,0 +1,225 @@
+{
+  "id": "airedale_terrier",
+  "status": "verified",
+  "reviewed_by": "JihongPark-dev (provisional: owner sign-off, not checked line by line)",
+  "reviewed_on": "2026-12-21",
+  "sources": {
+    "fci": {
+      "title": "FCI breed standard No. 7: Airedale Terrier",
+      "url": "https://www.fci.be/Nomenclature/Standards/007g03-en.pdf"
+    },
+    "rkc": {
+      "title": "The Royal Kennel Club: Airedale Terrier breed information",
+      "url": "https://www.royalkennelclub.com/search/breeds-a-to-z/breeds/terrier/airedale-terrier/"
+    },
+    "ckc": {
+      "title": "Canadian Kennel Club: Airedale Terrier breed information",
+      "url": "https://www.ckc.ca/en/breed/airedale-terrier/"
+    },
+    "akc": {
+      "title": "American Kennel Club: Airedale Terrier breed information",
+      "url": "https://www.akc.org/dog-breeds/airedale-terrier/"
+    }
+  },
+  "facts": {
+    "origin": {
+      "value": "Great Britain (Yorkshire)",
+      "src": [
+        "fci"
+      ]
+    },
+    "bred_for": {
+      "value": "Terrier; worked riverbanks keeping down vermin",
+      "src": [
+        "fci",
+        "rkc"
+      ]
+    },
+    "height_cm": {
+      "value": [56.0, 61.0],
+      "src": [
+        "fci"
+      ],
+      "auto": true
+    },
+    "energy": {
+      "value": "moderate",
+      "src": [
+        "rkc"
+      ],
+      "auto": true
+    },
+    "grooming": {
+      "value": "high",
+      "src": [
+        "rkc"
+      ],
+      "auto": true
+    },
+    "shedding": {
+      "value": "low",
+      "src": [
+        "rkc"
+      ],
+      "auto": true
+    },
+    "temperament": {
+      "value": "Outgoing, confident, friendly, courageous and intelligent",
+      "src": [
+        "fci"
+      ]
+    },
+    "coat": {
+      "value": "Hard, dense, wiry outer coat over a softer undercoat; tan with a black or grizzle saddle",
+      "src": [
+        "fci"
+      ]
+    },
+    "lifespan_years": {
+      "value": [11, 14],
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "barking": {
+      "value": "moderate",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "trainability": {
+      "value": "moderate",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    }
+  },
+  "health": [
+    {
+      "condition": "Recommended health screening",
+      "note": "Breeding dogs of this breed are recommended to have: Elbow testing (for elbow dysplasia) using the BVA/KC Elbow Dysplasia Scheme; Hip testing (for hip dysplasia) using the BVA/KC Hip Dysplasia Scheme. Ask the breeder for results.",
+      "src": [
+        "rkc"
+      ],
+      "auto": true
+    }
+  ],
+  "fun_facts": [
+    {
+      "text": "The largest of all terriers, the Airedale is known as the King of Terriers.",
+      "src": [
+        "fci",
+        "rkc"
+      ]
+    },
+    {
+      "text": "The breed is named after the Airedale Show in Yorkshire, where many terriers from the Wharfe, Calder and Aire valleys were exhibited.",
+      "src": [
+        "fci",
+        "rkc"
+      ]
+    },
+    {
+      "text": "It was once called the Waterside Terrier because it worked along riverbanks to control vermin.",
+      "src": [
+        "fci",
+        "rkc",
+        "ckc"
+      ]
+    },
+    {
+      "text": "With its remarkable nose, the Airedale has been used for tracking in Africa, India and Canada.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "Airedales have aided the Red Cross in wartime and served with the police and with British and Russian armed forces.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "Its story starts in 1853, when working men in Yorkshire bred an Otterhound to a rough-coated black-and-tan terrier.",
+      "src": [
+        "ckc"
+      ]
+    },
+    {
+      "text": "The aim was one dog that could tackle both the river otters and the rats, instead of feeding a whole kennel of specialists.",
+      "src": [
+        "ckc"
+      ]
+    },
+    {
+      "text": "It became a true all-rounder, used for hunting, retrieving, catching vermin, herding and guarding.",
+      "src": [
+        "ckc"
+      ]
+    },
+    {
+      "text": "Despite its terrier roots, it is described as neither hyper nor yappy.",
+      "src": [
+        "ckc"
+      ]
+    },
+    {
+      "text": "Airedales like having a job; left to themselves, they will invent their own entertainment.",
+      "src": [
+        "ckc"
+      ]
+    }
+  ],
+  "_extracted": {
+    "fci": {
+      "brief historical summary": "The Airedale Terrier is a native of Great Britain, from the county of Yorkshire, it is reputed that the Airedale Show gave the breed its name. Many ‘Waterside Terriers’ from the valleys of the rivers Wharfe, Calder and Aire were exhibited at this show, making up a large entry. He is the largest of all the terrier breeds and encompasses all the characteristics of this group of dogs, he is also known as the King of Terriers. The Airedale Terrier has remarkable scenting powers and has been used in Africa, India and Canada for tracking, has aided the Red Cross in times of war and has seen service with police and in the armed forces of both Britain and Russia.",
+      "temperament": "Keen of expression, quick of movement, on the tiptoe of expectation at any movement. Character denoted and shown by expression of eyes, and by carriage of ears and erect tail. Outgoing and confident, friendly, courageous, and intelligent. Alert at all times, not aggressive but fearless.",
+      "general appearance": "Largest of the Terriers, a muscular, active, fairly cobby dog, without suspicion of legginess or undue length of body.",
+      "size and weight": "Height at the withers: About 58 - 61 cm for males. About 56 - 59 cm for females."
+    },
+    "rkc": {
+      "Size": "Large",
+      "Exercise": "Up to 1 hour per day",
+      "Grooming": "Every day",
+      "Coat length": "Medium",
+      "Sheds": "No",
+      "Lifespan": "Over 10 years",
+      "Town or country": "Either"
+    },
+    "rkc_text": [
+      "The King of the Terriers – a name he earns as the largest of the Terrier breeds, originated in Yorkshire, when a group of breed enthusiasts met to 'show' their terriers at Airedale Show – in the area around Ilkley. The breed was often known as the Waterside Terrier because of their working of the riverbanks to keep down vermin.",
+      "The Airedale was used by the armed forces in the World Wars, and his excellent scenting powers brought him to be used as a tracking dog. He also has been used as a messenger dog in the trenches and as a pack dog with the Red Cross.",
+      "Dogs originally bred and used for hunting vermin. 'Terrier' comes from the Latin word Terra, meaning earth. This hardy collection of dogs were selectively bred to be extremely brave and tough, and to pursue fox, badger, rat and otter (to name but a few) above and below ground. Dogs of terrier type have been known here since ancient times, and as early as the Middle Ages, these game breeds were portrayed by writers and painters.",
+      "Category 0: Breeds with no NBS colour registration options. Read more about Colour Watch.",
+      "Non-breed-standard colour means that the colour is not accepted within the breed standard and whilst some dogs within the breed may be this colour it is advised to only select a dog that fits within the breed standards for all points.",
+      "Colour is only one consideration when picking a breed or individual dog, health and temperament should always be a priority over colour.",
+      "You can also view the inbreeding coefficient calculation for a puppy's parents, or for a dog you're thinking of breeding from.",
+      "You can read more about the breeding for health framework here, and watch this space as we update and progress this framework to apply to your breed",
+      "Currently no points of concern specific to this breed have been identified for special attention by judges, other than those covered routinely by The Kennel Club's breed standard.",
+      "There are not currently any additional breed specific restrictions in place for this breed.",
+      "Looking for an Airedale Terrier? Explore our list of puppies and rescue dogs for sale near you.",
+      "Use our Find a Club service to locate a breed club who can offer support and advice for the breed you're interested in.",
+      "The Royal Kennel Club's Find a Puppy service connects you with breeders who have puppies available. Search our register, and let's help you find your new best friend.",
+      "At Royal Kennel Club Pet Insurance, we want you to focus on getting the best possible treatment for your dog without worrying about the cost."
+    ],
+    "ckc_text": {
+      "Summary": "Called the King of Terriers, the Airedale was developed in the county of Yorkshire, England, in the area between the Aire and Wharfe rivers.",
+      "Origin": "The Airedale had its beginnings in 1853 when some working men in Yorkshire, England, mated an Otterhound with a rough-coated Black and Tan Terrier. Otters abounded in the nearby Aire and Wharfe rivers and rats were an everyday problem. Ideally, a sporting dog such as the Otterhound would be used to take on the otters, while a couple of terriers would tend to the rats. Rather than keep and feed a kennel of dogs, the originators of the Airedale elected to combine the two types to come up with one dog that could handle all tasks. Continued crosses over the next dozen years resulted in the Waterside Terrier, which later became known as the Airedale. As the breeders envisioned, the Airedale became a most versatile dog, used to hunt, retrieve, dispatch vermin, herd and guard.",
+      "Temperament": "Dubbed “King of the Terriers,” the Airedale maintains a steady disposition as befits nobility. It is alert and makes an excellent watchdog. They love people.",
+      "Activity Level": "Moderate. Though its terrier heritage is evident in its demeanour, it is neither hyper nor yappy. However, a daily walk or other regular activity is definitely recommended for adults.",
+      "Coat": "The dense coat is composed of a harsh, wiry outer coat and softer undercoat. It may be crinkled or slightly wavy.",
+      "Colour": "Black & brown, Black & tan, Brown & black, Tan & black",
+      "Grooming": "For show purposes, the coat is groomed by plucking the hairs, using your fingers and a special stripping knife. However, for pets, clipping is the easy way to keep the coat looking smart.",
+      "Training, Socialization & Breed Specific Traits": "The Airedale prefers to be a full member of the family, engaged in activities and preferably with a job to do. The Airedale will find its own amusement if left to his own devices. Needs to have a fenced in yard. Obedience training for puppies is advised."
+    },
+    "akc_text": {
+      "Summary": "His size, strength, and unflagging spirit have earned the Airedale Terrier the nickname “The King of Terriers.” The Airedale stands among the world’s most versatile dog breeds and has distinguished himself as hunter, athlete, and companion.",
+      "Coat": "Should be hard, dense and wiry, lying straight and close, covering the dog well over the body and legs. Some of the hardest are crinkling or just slightly waved. At the base of the hard very stiff hair should be a shorter growth of softer hair termed the undercoat."
+    }
+  },
+  "_review_notes": "No weight in FCI. Lifespan omitted: RKC only states 'Over 10 years'.",
+  "_provisional": true
+}

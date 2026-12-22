@@ -1,0 +1,306 @@
+{
+  "_doc": "Recipe ingredients (D-015). 'food' must be the exact name of a SAFE item in lib/data/foods.ts. kcal_per_100g + fdc_id come from USDA FoodData Central (https://fdc.nal.usda.gov/food-details/<fdc_id>/nutrients); never estimate. 'free': true = water (0 kcal, not counted). fdc_description = the exact FDC entry used (SR Legacy preferred), so a reviewer can check the match.",
+  "water": {
+    "name": "Water",
+    "free": true,
+    "kcal_per_100g": 0,
+    "fdc_id": null
+  },
+  "pumpkin_puree": {
+    "name": "Pumpkin purée (plain, canned or cooked)",
+    "food": "Pumpkin (plain, cooked)",
+    "kcal_per_100g": 34,
+    "fdc_id": 168450,
+    "fdc_description": "Pumpkin, canned, without salt (SR Legacy)"
+  },
+  "banana": {
+    "name": "Banana",
+    "food": "Bananas",
+    "kcal_per_100g": 89,
+    "fdc_id": 173944,
+    "fdc_description": "Bananas, raw (SR Legacy)"
+  },
+  "blueberries": {
+    "name": "Blueberries",
+    "food": "Blueberries",
+    "kcal_per_100g": 57,
+    "fdc_id": 171711,
+    "fdc_description": "Blueberries, raw (SR Legacy)"
+  },
+  "strawberries": {
+    "name": "Strawberries",
+    "food": "Strawberries",
+    "kcal_per_100g": 32,
+    "fdc_id": 167762,
+    "fdc_description": "Strawberries, raw (SR Legacy)"
+  },
+  "apple": {
+    "name": "Apple (no core or seeds)",
+    "food": "Apples (no core or seeds)",
+    "kcal_per_100g": 48,
+    "fdc_id": 171689,
+    "fdc_description": "Apples, raw, without skin (SR Legacy)"
+  },
+  "watermelon": {
+    "name": "Watermelon (seedless, no rind)",
+    "food": "Watermelon (seedless, no rind)",
+    "kcal_per_100g": 30,
+    "fdc_id": 167765,
+    "fdc_description": "Watermelon, raw (SR Legacy)"
+  },
+  "carrot": {
+    "name": "Carrot",
+    "food": "Carrots",
+    "kcal_per_100g": 41,
+    "fdc_id": 170393,
+    "fdc_description": "Carrots, raw (SR Legacy)"
+  },
+  "green_beans": {
+    "name": "Green beans (plain)",
+    "food": "Green beans",
+    "kcal_per_100g": 35,
+    "fdc_id": 169141,
+    "fdc_description": "Beans, snap, green, cooked, boiled, drained, without salt (SR Legacy)"
+  },
+  "cucumber": {
+    "name": "Cucumber",
+    "food": "Cucumber",
+    "kcal_per_100g": 15,
+    "fdc_id": 168409,
+    "fdc_description": "Cucumber, with peel, raw (SR Legacy)"
+  },
+  "sweet_potato": {
+    "name": "Sweet potato (cooked, peeled)",
+    "food": "Sweet potato (cooked)",
+    "kcal_per_100g": 76,
+    "fdc_id": 168484,
+    "fdc_description": "Sweet potato, cooked, boiled, without skin (SR Legacy)"
+  },
+  "chicken_breast": {
+    "name": "Chicken breast (cooked, boneless, skinless)",
+    "food": "Plain cooked chicken",
+    "kcal_per_100g": 165,
+    "fdc_id": 171477,
+    "fdc_query": "Chicken, broilers or fryers, breast, meat only, cooked, roasted",
+    "fdc_description": "Chicken, broilers or fryers, breast, meat only, cooked, roasted (SR Legacy)"
+  },
+  "turkey_breast": {
+    "name": "Turkey breast (cooked, boneless, skinless)",
+    "food": "Plain cooked turkey",
+    "kcal_per_100g": null,
+    "fdc_id": null,
+    "fdc_query": "Turkey, breast, meat only, roasted"
+  },
+  "salmon": {
+    "name": "Salmon (cooked, boneless)",
+    "food": "Cooked salmon",
+    "kcal_per_100g": null,
+    "fdc_id": null,
+    "fdc_query": "Fish, salmon, Atlantic, farmed, cooked, dry heat"
+  },
+  "egg": {
+    "name": "Egg (cooked)",
+    "food": "Cooked eggs",
+    "kcal_per_100g": null,
+    "fdc_id": null,
+    "fdc_query": "Egg, whole, cooked, hard-boiled"
+  },
+  "white_rice": {
+    "name": "White rice (cooked)",
+    "food": "White rice (cooked)",
+    "kcal_per_100g": null,
+    "fdc_id": null,
+    "fdc_query": "Rice, white, long-grain, regular, cooked, unenriched, without salt"
+  },
+  "oats": {
+    "name": "Rolled oats (cooked in water)",
+    "food": "Plain oatmeal (cooked)",
+    "kcal_per_100g": null,
+    "fdc_id": null,
+    "fdc_query": "Cereals, oats, regular and quick, not fortified, cooked with water, without salt"
+  },
+  "beets": {
+    "name": "Beets (cooked, peeled)",
+    "food": "Beets (plain, peeled)",
+    "kcal_per_100g": null,
+    "fdc_id": null,
+    "fdc_query": "Beets, cooked, boiled, drained"
+  },
+  "bell_pepper": {
+    "name": "Red bell pepper",
+    "food": "Bell peppers",
+    "kcal_per_100g": null,
+    "fdc_id": null,
+    "fdc_query": "Peppers, sweet, red, raw"
+  },
+  "blackberries": {
+    "name": "Blackberries",
+    "food": "Blackberries",
+    "kcal_per_100g": null,
+    "fdc_id": null,
+    "fdc_query": "Blackberries, raw"
+  },
+  "brussels_sprouts": {
+    "name": "Brussels sprouts (cooked)",
+    "food": "Brussels sprouts (cooked)",
+    "kcal_per_100g": null,
+    "fdc_id": null,
+    "fdc_query": "Brussels sprouts, cooked, boiled, drained, without salt"
+  },
+  "cantaloupe": {
+    "name": "Cantaloupe (no rind or seeds)",
+    "food": "Cantaloupe (no rind or seeds)",
+    "kcal_per_100g": null,
+    "fdc_id": null,
+    "fdc_query": "Melons, cantaloupe, raw"
+  },
+  "celery": {
+    "name": "Celery",
+    "food": "Celery",
+    "kcal_per_100g": null,
+    "fdc_id": null,
+    "fdc_query": "Celery, raw"
+  },
+  "cod": {
+    "name": "Cod (cooked, boneless)",
+    "food": "Fish (cooked, plain, boneless)",
+    "kcal_per_100g": null,
+    "fdc_id": null,
+    "fdc_query": "Fish, cod, Atlantic, cooked, dry heat"
+  },
+  "lean_beef": {
+    "name": "Lean ground beef (cooked, unseasoned)",
+    "food": "Hamburger meat (plain, cooked)",
+    "kcal_per_100g": null,
+    "fdc_id": null,
+    "fdc_query": "Beef, ground, 95% lean meat / 5% fat, crumbles, cooked, pan-browned"
+  },
+  "kiwi": {
+    "name": "Kiwi (peeled)",
+    "food": "Kiwi (peeled, cut up)",
+    "kcal_per_100g": null,
+    "fdc_id": null,
+    "fdc_query": "Kiwifruit, green, raw"
+  },
+  "mango": {
+    "name": "Mango (no skin or pit)",
+    "food": "Mango (no skin or pit)",
+    "kcal_per_100g": null,
+    "fdc_id": null,
+    "fdc_query": "Mangos, raw"
+  },
+  "orange": {
+    "name": "Orange segments (no seeds)",
+    "food": "Oranges (peeled, no seeds)",
+    "kcal_per_100g": null,
+    "fdc_id": null,
+    "fdc_query": "Oranges, raw, all commercial varieties"
+  },
+  "peach": {
+    "name": "Peach (fresh, no pit)",
+    "food": "Peaches (fresh, no pit or stem)",
+    "kcal_per_100g": null,
+    "fdc_id": null,
+    "fdc_query": "Peaches, yellow, raw"
+  },
+  "pear": {
+    "name": "Pear (no core or seeds)",
+    "food": "Pears (no seeds or core)",
+    "kcal_per_100g": null,
+    "fdc_id": null,
+    "fdc_query": "Pears, raw"
+  },
+  "peas": {
+    "name": "Green peas (frozen, cooked)",
+    "food": "Peas (fresh or frozen, not canned)",
+    "kcal_per_100g": null,
+    "fdc_id": null,
+    "fdc_query": "Peas, green, frozen, cooked, boiled, drained, without salt"
+  },
+  "pineapple": {
+    "name": "Pineapple (fresh)",
+    "food": "Pineapple (fresh, no skin or core)",
+    "kcal_per_100g": null,
+    "fdc_id": null,
+    "fdc_query": "Pineapple, raw, all varieties"
+  },
+  "quinoa": {
+    "name": "Quinoa (cooked)",
+    "food": "Quinoa (plain, cooked)",
+    "kcal_per_100g": null,
+    "fdc_id": null,
+    "fdc_query": "Quinoa, cooked"
+  },
+  "shrimp": {
+    "name": "Shrimp (cooked, peeled)",
+    "food": "Shrimp (cooked, peeled)",
+    "kcal_per_100g": null,
+    "fdc_id": null,
+    "fdc_query": "Crustaceans, shrimp, mixed species, cooked, moist heat"
+  },
+  "butternut_squash": {
+    "name": "Butternut squash (cooked)",
+    "food": "Squash (cooked, no seeds or skin)",
+    "kcal_per_100g": null,
+    "fdc_id": null,
+    "fdc_query": "Squash, winter, butternut, cooked, baked, without salt"
+  },
+  "zucchini": {
+    "name": "Zucchini",
+    "food": "Zucchini",
+    "kcal_per_100g": null,
+    "fdc_id": null,
+    "fdc_query": "Squash, summer, zucchini, includes skin, raw"
+  },
+  "eggplant": {
+    "name": "Eggplant (cooked, peeled)",
+    "food": "Eggplant (cooked, peeled)",
+    "kcal_per_100g": null,
+    "fdc_id": null,
+    "fdc_query": "Eggplant, cooked, boiled, drained, without salt"
+  },
+  "oats_dry": {
+    "name": "Rolled oats (dry, or blended into oat flour)",
+    "food": "Plain oatmeal (cooked)",
+    "kcal_per_100g": null,
+    "fdc_id": null,
+    "fdc_query": "Cereals, oats, regular and quick, not fortified, dry",
+    "note": "Baked into the recipe, so it is cooked when served."
+  },
+  "egg_for_baking": {
+    "name": "Egg (raw, baked into the recipe)",
+    "food": "Cooked eggs",
+    "kcal_per_100g": null,
+    "fdc_id": null,
+    "fdc_query": "Egg, whole, raw, fresh",
+    "note": "Always fully baked or cooked in the recipe; never served raw (raw eggs are 'caution')."
+  },
+  "cilantro": {
+    "name": "Cilantro leaves",
+    "food": "Cilantro (leaves only)",
+    "kcal_per_100g": null,
+    "fdc_id": null,
+    "fdc_query": "Coriander (cilantro) leaves, raw"
+  },
+  "lettuce": {
+    "name": "Lettuce",
+    "food": "Lettuce (plain, chopped)",
+    "kcal_per_100g": null,
+    "fdc_id": null,
+    "fdc_query": "Lettuce, cos or romaine, raw"
+  },
+  "radish": {
+    "name": "Radish",
+    "food": "Radishes (no greens, chopped)",
+    "kcal_per_100g": null,
+    "fdc_id": null,
+    "fdc_query": "Radishes, raw"
+  },
+  "nori": {
+    "name": "Plain nori",
+    "food": "Seaweed / nori (plain)",
+    "kcal_per_100g": null,
+    "fdc_id": null,
+    "fdc_query": "Seaweed, laver, raw"
+  }
+}

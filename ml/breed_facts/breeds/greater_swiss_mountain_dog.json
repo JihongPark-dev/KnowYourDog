@@ -1,0 +1,224 @@
+{
+  "id": "greater_swiss_mountain_dog",
+  "status": "verified",
+  "reviewed_by": "JihongPark-dev (provisional: owner sign-off, not checked line by line)",
+  "reviewed_on": "2026-12-21",
+  "sources": {
+    "fci": {
+      "title": "FCI breed standard No. 58: Grosser Schweizer Sennenhund",
+      "url": "https://www.fci.be/Nomenclature/Standards/058g02-en.pdf"
+    },
+    "rkc": {
+      "title": "The Royal Kennel Club: Greater Swiss Mountain Dog breed information",
+      "url": "https://www.royalkennelclub.com/search/breeds-a-to-z/breeds/working/great-swiss-mountain-dog/"
+    },
+    "ckc": {
+      "title": "Canadian Kennel Club: Greater Swiss Mountain Dog breed information",
+      "url": "https://www.ckc.ca/en/breed/greater-swiss-mountain-dog/"
+    },
+    "akc": {
+      "title": "American Kennel Club: Greater Swiss Mountain Dog breed information",
+      "url": "https://www.akc.org/dog-breeds/greater-swiss-mountain-dog/"
+    }
+  },
+  "facts": {
+    "origin": {
+      "value": "Switzerland",
+      "src": [
+        "fci"
+      ],
+      "auto": true
+    },
+    "bred_for": {
+      "value": "Watch, herding and draught dog; now also a family and guard dog",
+      "src": [
+        "fci",
+        "rkc"
+      ]
+    },
+    "height_cm": {
+      "value": [60.0, 72.0],
+      "src": [
+        "fci"
+      ],
+      "auto": true
+    },
+    "energy": {
+      "value": "moderate",
+      "src": [
+        "rkc"
+      ],
+      "auto": true
+    },
+    "grooming": {
+      "value": "low",
+      "src": [
+        "rkc"
+      ],
+      "auto": true
+    },
+    "temperament": {
+      "value": "Confident, alert, fearless, good-natured and calm",
+      "src": [
+        "fci"
+      ]
+    },
+    "coat": {
+      "value": "Thick double coat with a short to medium outer coat and dark undercoat; tricolour black, rust and white",
+      "src": [
+        "fci"
+      ]
+    },
+    "lifespan_years": {
+      "value": [8, 11],
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "barking": {
+      "value": "moderate",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "shedding": {
+      "value": "moderate",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "trainability": {
+      "value": "high",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    }
+  },
+  "health": [
+    {
+      "condition": "Recommended health screening",
+      "note": "Breeding dogs of this breed are recommended to have: Elbow testing (for elbow dysplasia) using the BVA/KC Elbow Dysplasia Scheme; Hip testing (for hip dysplasia) using the BVA/KC Hip Dysplasia Scheme. Ask the breeder for results.",
+      "src": [
+        "rkc"
+      ],
+      "auto": true
+    }
+  ],
+  "fun_facts": [
+    {
+      "text": "It is the largest and heaviest of the Swiss herding breeds.",
+      "src": [
+        "rkc",
+        "ckc"
+      ]
+    },
+    {
+      "text": "Often working in pairs, these dogs pulled milk carts to cheese factories and took the cheeses to market.",
+      "src": [
+        "rkc"
+      ]
+    },
+    {
+      "text": "In 1908 two short-haired 'Bernese' dogs at a Langenthal show were recognised by Prof. Albert Heim as the old, vanishing large mountain or butcher's dog.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "Its butcher's-dog ancestors were once common across Europe as guard, draught and cattle-droving dogs.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "It became a separate breed in 1909, but the FCI didn't publish its standard until 1939.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "Fans call it the 'Swissy'.",
+      "src": [
+        "ckc"
+      ]
+    },
+    {
+      "text": "It may be the most ancient Swiss mountain breed, thought to descend from mastiffs that travelled with Caesar's legions.",
+      "src": [
+        "ckc"
+      ]
+    },
+    {
+      "text": "By the late 1800s the breed was believed to have died out.",
+      "src": [
+        "ckc"
+      ]
+    },
+    {
+      "text": "The American Kennel Club admitted it to its Working Group in 1995.",
+      "src": [
+        "ckc"
+      ]
+    },
+    {
+      "text": "Swissy puppies can take 6-9 months to housetrain because their bladders mature slowly.",
+      "src": [
+        "ckc"
+      ]
+    }
+  ],
+  "_extracted": {
+    "fci": {
+      "brief historical summary": "In 1908, at Langenthal, on the occasion of the jubilee show to mark 25 years of existence of the “Schweizerische Kynologische Gesellschaft” (Swiss Kennel Club) SKG, two short-haired Bernese Mountain Dogs were presented to the great promotor of the Swiss Mountain Dogs, Prof. Albert Heim. He recognized them to be representatives of the old, vanishing, large Mountain Dog or butcher’s dog, whose ancestors had in the past been widely spread across Europe, bred as guard-, draught- or droving-cattle dogs. In 1909 they were recognized by the SKG as a separate breed being registered in volume 12 of the Swiss Stud Book. In 1912, the club for “Grosse Schweizer Sennenhunde” was founded in order to promote this breed and keep it purebred. The first standard was published by the FCI not before February 5th, 1939. Today these dogs are also bred in other European countries, they are especially appreciated as family dogs due to their calm, reliable temperament.",
+      "general appearance": "A tricolour, sturdy, heavy boned and well-muscled dog. In spite of his size and weight, he presents endurance and agility. The difference between the sexes is distinctly obvious.",
+      "size and weight": "Height at withers for males: 65 – 72 cm, Height at withers for bitches: 60 – 68 cm."
+    },
+    "rkc": {
+      "Size": "Large",
+      "Exercise": "Up to 1 hour per day",
+      "Grooming": "Once a week",
+      "Coat length": "Short",
+      "Sheds": "Yes",
+      "Lifespan": "Over 10 years",
+      "Town or country": "Country"
+    },
+    "rkc_text": [
+      "As the name suggests, the Great Swiss Mountain dog is the largest of the Swiss herding breeds and the heaviest in build. He shares the same origins as the Bernese and carries the typical tricolour markings but he has a short dense coat and is perhaps a little heavier in head.",
+      "The breed was used for herding cattle, as a guard dog and as a carting dog. Often working in pairs, the Great Swiss Mountain Dog was used for pulling milk carts to the cheese factories and taking the cheeses to market.",
+      "Over the centuries these dogs were selectively bred to become guards and search and rescue dogs. Arguably, the working group consists of some of the most heroic canines in the world, aiding humans in many walks of life, including the Boxer, Great Dane and St. Bernard. This group consists of the real specialists in their field who excel in their line of work.",
+      "Category 0: Breeds with no NBS colour registration options. Read more about Colour Watch.",
+      "Colour is only one consideration when picking a breed or individual dog, health and temperament should always be a priority over colour.",
+      "You can also view the inbreeding coefficient calculation for a puppy's parents, or for a dog you're thinking of breeding from.",
+      "You can read more about the breeding for health framework here, and watch this space as we update and progress this framework to apply to your breed",
+      "Breed health co-ordinators are individuals working on behalf of breed clubs and councils who are advocates for the health and welfare of their chosen breed. They acts as a spokesperson on matters of health and will collaborate with The Kennel Club on any health concerns the breed may have.To contact your breed health co-ordinator please email",
+      "There are not currently any additional breed specific restrictions in place for this breed.",
+      "Currently no points of concern specific to this breed have been identified for special attention by judges, other than those covered routinely by The Kennel Club breed standard.",
+      "Looking for a Great Swiss Mountain Dog? Explore our list of puppies and rescue dogs for sale near you.",
+      "Use our Find a Club service to locate a breed club who can offer support and advice for the breed you're interested in.",
+      "The Royal Kennel Club's Find a Puppy service connects you with breeders who have puppies available. Search our register, and let's help you find your new best friend.",
+      "At Royal Kennel Club Pet Insurance, we want you to focus on getting the best possible treatment for your dog without worrying about the cost."
+    ],
+    "ckc_text": {
+      "Summary": "Admitted into the American Kennel Club’s Working Group in 1995, this is the largest – and perhaps the oldest – of the four Swiss mountain breeds descended from mastiffs that accompanied Caesar’s invading legions.",
+      "Origin": "The largest – and perhaps the oldest – of the four Swiss mountain breeds, the ‘Swissy’ descended from mastiffs that accompanied Caesar’s invading legions. Like the Bernese Mountain Dog, this breed was used to assist the farmer and butcher by guarding and driving livestock, to pull heavy carts, and as a watchdog and family companion. In the late 19th century, it was assumed the breed had died out but in 1908, famous dog expert Prof. Albert Heim. of Zurich saw a Greater Swiss and urged breeders to find other specimens and save this ancient Alpine dog. The breed was gradually reclaimed in its native land and spread to other countries. The Greater Swiss was admitted to the American Kennel Club’s Working Group in 1995.",
+      "Temperament": "Confident, alert, easygoing and obedient with an even disposition, the breed is said to be both bold and faithful.",
+      "Activity Level": "Alert and vigilant, this powerful breed is of medium energy and eager to work. They generally adapt to their family’s activity level in adulthood, and are happy to do whatever their family is doing. They are not well suited to intense activities such as running long distances, and care must be taken to avoid exercising in high temperatures.",
+      "Coat": "The short, thick, dense coat is weather-resistant. The breed also wears a thick undercoat. Swissies can handle cold and hot weather with no problems. They love snow and water.",
+      "Colour": "Black brown & white, Black rust & white, Black tan & white",
+      "Grooming": "Regular brushing and weekly/ bi-weekly nail trimming is all the grooming needed. Easy to take care off.",
+      "Training, Socialization & Breed Specific Traits": "An extremely strong breed that must be well socialized, they can be stubborn and require consistent training to develop good manners and physical self-control. May be vocal when alerting to things out of the ordinary, and have differing levels of prey drive. Puppies may take up to 6-9 months to housetrain due to physical immaturity of their bladder",
+      "Health": "In general, GSMDs are a large breed with few health concerns when compared to other breeds of the same size. Some health issues to be aware of are Epilepsy, Splenic torsion and enlargement, Gastric Dilation and Volvulus (GDV, or Bloat). Breeding dogs should have OFA tests for Hip and Elbow dysplasia, Shoulder Osteochondritis Dissecans (OCD), and ACVO or CAER Eye Exam."
+    },
+    "akc_text": {
+      "Summary": "The Greater Swiss Mountain Dog is a large, immensely strong worker famous for a dense coat of striking black, red, and white markings. Dependable and faithful Swissies earned their feed as herders, drafters, and all-around pasture dogs.",
+      "General Appearance": "The Greater Swiss Mountain Dog is a Draft and Drover breed and should structurally appear as such. It is a striking, tri-colored, large, powerful, confident dog of sturdy appearance. It is a heavy boned and well muscled dog which, in spite of its size and weight, is agile enough to perform the all-purpose farm duties of the mountainous regions of its origin.",
+      "Coat": "Topcoat is dense, approximately 1-1/4 to 2 inches in length. Undercoat must be present and may be thick and sometimes showing, almost always present at neck but may be present throughout. Color of undercoat ranges from the preferred dark gray to light gray to tawny. Total absence of undercoat is undesirable and should be penalized."
+    }
+  },
+  "_review_notes": "Drafted from the FCI standard and Royal Kennel Club page. Weight omitted: FCI gives no weight. Lifespan omitted: RKC only states 'Over 10 years'.",
+  "_provisional": true
+}

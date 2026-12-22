@@ -1,0 +1,65 @@
+{
+  "id": "radish_carrot_confetti",
+  "status": "draft",
+  "title": "Radish & carrot confetti",
+  "summary": "Grated carrot and peeled radish make a bright, crunchy confetti to sprinkle over a meal.",
+  "kind": "topper",
+  "ingredients": [
+    {
+      "ingredient": "radish",
+      "grams": 50,
+      "note": "greens removed, peeled"
+    },
+    {
+      "ingredient": "carrot",
+      "grams": 100,
+      "note": "peeled"
+    }
+  ],
+  "steps": [
+    "Cut off and discard the radish greens, then wash and peel the radishes.",
+    "Grate the radishes and carrot on the fine side of a box grater.",
+    "Mix together and sprinkle a spoonful over your dog's usual food."
+  ],
+  "active_minutes": 8,
+  "passive_minutes": 0,
+  "yield": {
+    "count": 10,
+    "unit": "tablespoon"
+  },
+  "life_stages": [
+    "adult",
+    "senior"
+  ],
+  "tags": [
+    "no_cook",
+    "low_calorie",
+    "crunchy"
+  ],
+  "storage": "Refrigerate in a sealed container and use within 2 days.",
+  "sources": {
+    "akc_carrots": {
+      "title": "AKC: Can Dogs Eat Carrots? Are Carrots Good for Dogs? Can Dogs Have Carrots?",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-carrots/"
+    },
+    "akc_radishes": {
+      "title": "AKC: Can Dogs Eat Radishes?",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-radishes/"
+    }
+  },
+  "safety_notes": [
+    {
+      "text": "Peel radishes, discard the greens and chop them small to avoid choking.",
+      "src": [
+        "akc_radishes"
+      ]
+    },
+    {
+      "text": "Carrots are a low-calorie vegetable that dogs can enjoy plain.",
+      "src": [
+        "akc_carrots"
+      ]
+    }
+  ],
+  "image_prompt": "A small dish of finely grated orange carrot and white radish shreds, like colorful confetti."
+}

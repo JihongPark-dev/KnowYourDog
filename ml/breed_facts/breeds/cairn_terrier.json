@@ -1,0 +1,232 @@
+{
+  "id": "cairn_terrier",
+  "status": "verified",
+  "reviewed_by": "JihongPark-dev (provisional: owner sign-off, not checked line by line)",
+  "reviewed_on": "2026-12-21",
+  "sources": {
+    "fci": {
+      "title": "FCI breed standard No. 4: Cairn Terrier",
+      "url": "https://www.fci.be/Nomenclature/Standards/004g03-en.pdf"
+    },
+    "rkc": {
+      "title": "The Royal Kennel Club: Cairn Terrier breed information",
+      "url": "https://www.royalkennelclub.com/search/breeds-a-to-z/breeds/terrier/cairn-terrier/"
+    },
+    "ckc": {
+      "title": "Canadian Kennel Club: Cairn Terrier breed information",
+      "url": "https://www.ckc.ca/en/breed/cairn-terrier/"
+    },
+    "akc": {
+      "title": "American Kennel Club: Cairn Terrier breed information",
+      "url": "https://www.akc.org/dog-breeds/cairn-terrier/"
+    }
+  },
+  "facts": {
+    "origin": {
+      "value": "Great Britain (Scotland)",
+      "src": [
+        "fci",
+        "rkc"
+      ]
+    },
+    "bred_for": {
+      "value": "Terrier, used to keep vermin down in the Scottish Highlands",
+      "src": [
+        "fci",
+        "rkc"
+      ]
+    },
+    "height_cm": {
+      "value": [28.0, 31.0],
+      "src": [
+        "fci"
+      ],
+      "auto": true
+    },
+    "weight_kg": {
+      "value": [6.0, 7.5],
+      "src": [
+        "fci"
+      ],
+      "auto": true
+    },
+    "energy": {
+      "value": "moderate",
+      "src": [
+        "rkc"
+      ],
+      "auto": true
+    },
+    "grooming": {
+      "value": "moderate",
+      "src": [
+        "rkc"
+      ],
+      "auto": true
+    },
+    "temperament": {
+      "value": "Active, fearless and cheerful; assertive but not aggressive",
+      "src": [
+        "fci"
+      ]
+    },
+    "coat": {
+      "value": "Weather-resistant double coat: harsh outer coat, soft short undercoat; cream, wheaten, red, grey or brindle",
+      "src": [
+        "fci"
+      ]
+    },
+    "lifespan_years": {
+      "value": [13, 15],
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "barking": {
+      "value": "high",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "shedding": {
+      "value": "low",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "trainability": {
+      "value": "moderate",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    }
+  },
+  "health": [
+    {
+      "condition": "Recommended health screening",
+      "note": "Breeding dogs of this breed are recommended to have: Eye testing using the BVA/KC/ISDS Eye Scheme. Ask the breeder for results.",
+      "src": [
+        "rkc"
+      ],
+      "auto": true
+    }
+  ],
+  "fun_facts": [
+    {
+      "text": "The breed takes its name from cairns, the small piles of stones common on Highland moors.",
+      "src": [
+        "rkc",
+        "ckc"
+      ]
+    },
+    {
+      "text": "From the 17th century, Cairns worked in the Western Highlands and on the Isle of Skye, keeping down vermin that threatened game.",
+      "src": [
+        "rkc"
+      ]
+    },
+    {
+      "text": "Cairns often hunted together in small packs.",
+      "src": [
+        "rkc",
+        "ckc"
+      ]
+    },
+    {
+      "text": "When first exhibited, the Cairn was shown as a 'short-haired Skye Terrier'.",
+      "src": [
+        "rkc"
+      ]
+    },
+    {
+      "text": "It shares ancestry with the Skye, Scottish and West Highland White Terriers.",
+      "src": [
+        "rkc"
+      ]
+    },
+    {
+      "text": "Its appearance has changed remarkably little over the centuries.",
+      "src": [
+        "rkc"
+      ]
+    },
+    {
+      "text": "Fans of the breed call the Cairn 'the best little pal in the world'.",
+      "src": [
+        "ckc"
+      ]
+    },
+    {
+      "text": "A working Cairn had to leap from rock to rock and dig after quarry as tough as foxes, badgers and otters.",
+      "src": [
+        "ckc"
+      ]
+    },
+    {
+      "text": "Cairns love company and do poorly if kept apart from their family for long hours or made to live outside.",
+      "src": [
+        "ckc"
+      ]
+    },
+    {
+      "text": "Frequent baths dry out a Cairn's skin; a good brushing usually removes the dirt instead.",
+      "src": [
+        "ckc"
+      ]
+    }
+  ],
+  "_extracted": {
+    "fci": {
+      "temperament": "Should impress as being active, game and hardy. Fearless and gay disposition; assertive but not aggressive.",
+      "general appearance": "Agile, alert, of workmanlike, natural appearance. Standing well forward on forepaws. Strong quarters. Deep in rib, very free in movement. Weather-resistant coat.",
+      "size and weight": "Approximately 28-31 cm at withers, but in proportion to weight-ideally 6-7,5 kg."
+    },
+    "rkc": {
+      "Size": "Small",
+      "Exercise": "Up to 1 hour per day",
+      "Grooming": "More than once a week",
+      "Coat length": "Medium",
+      "Sheds": "Yes",
+      "Lifespan": "Over 10 years",
+      "Town or country": "Either"
+    },
+    "rkc_text": [
+      "The Cairn is one of the native Scottish Breeds and from the 17th century had been used in the Western Highlands and the Isle of Skye to keep down vermin which were a threat to game. They often worked in small packs and they take their name from the Cairn – small outcrop of stones, common in the highland moors.",
+      "Several of the Scottish Terrier breeds: the Cairn (first exhibited as a short haired Skye Terrier) the Skye itself, the Scottish Terrier and the West Highland White share common ancestry.",
+      "The Cairn is remarkably unchanged in appearance throughout the centuries, lighter in build than the other terrier breeds from Scotland but a game, rugged and harsh coated sporting terrier.",
+      "Dogs originally bred and used for hunting vermin. 'Terrier' comes from the Latin word Terra, meaning earth. This hardy collection of dogs were selectively bred to be extremely brave and tough, and to pursue fox, badger, rat and otter (to name but a few) above and below ground. Dogs of terrier type have been known here since ancient times, and as early as the Middle Ages, these game breeds were portrayed by writers and painters.",
+      "Category 0: Breeds with no NBS colour registration options. Read more about Colour Watch.",
+      "Non-breed-standard colour means that the colour is not accepted within the breed standard and whilst some dogs within the breed may be this colour it is advised to only select a dog that fits within the breed standards for all points.",
+      "Colour is only one consideration when picking a breed or individual dog, health and temperament should always be a priority over colour.",
+      "You can also view the inbreeding coefficient calculation for a puppy's parents, or for a dog you're thinking of breeding from.",
+      "You can read more about the breeding for health framework here, and watch this space as we update and progress this framework to apply to your breed",
+      "Currently no points of concern specific to this breed have been identified for special attention by judges, other than those covered routinely by The Kennel Club's breed standard.",
+      "There are not currently any additional breed specific restrictions in place for this breed.",
+      "Looking for a Cairn Terrier? Explore our list of puppies and rescue dogs for sale near you.",
+      "Use our Find a Club service to locate a breed club who can offer support and advice for the breed you're interested in.",
+      "The Royal Kennel Club's Find a Puppy service connects you with breeders who have puppies available. Search our register, and let's help you find your new best friend.",
+      "At Royal Kennel Club Pet Insurance, we want you to focus on getting the best possible treatment for your dog without worrying about the cost."
+    ],
+    "ckc_text": {
+      "Summary": "A small, active terrier native to the Western Highlands and Islands of Scotland, the Cairn was used in packs to control fur-bearing vermin.",
+      "Origin": "The Cairn Terrier is a Scottish breed from the Isle of Skye. It was bred as a working dog, assisting Scottish farmers of ridding vermin in the cairns (piles of rock) that abounded in that region of Scotland. The Cairn needed to be agile enough to jump from rock to rock, possess a skill for digging and an unswerving determination to go after the quarry whether it be rodent, fox, badger or otter. They were often worked in packs and as a result must show character that can get along well, for the most part, with others of its kind.",
+      "Temperament": "Fanciers call the Cairn “the best little pal in the world.” They are happy, little dogs that adore being with people. They are not a breed that does well segregated from their family for long hours or living a life out doors. Nonetheless, one must not lose sight of the fact these dogs are terriers and as a result are quite the independent little thinkers.",
+      "Activity Level": "The Cairn is an active, game, hardy little Terrier that is loaded with personality Daily exercise is a must for these busy dogs.",
+      "Coat": "The outer coat is profuse, harsh and weather resistant. The undercoat is short, soft and close to the body.",
+      "Colour": "Brindle, Cream, Grey, Grey brindle, Red, Red brindle, Sandy, Wheaten",
+      "Grooming": "Regular weekly brushing will keep shedding to a minimum and remove dead hair. Hand-stripping a few times a year will keep the coat neat, healthy, and in the proper texture. A Cairn should not be bathed very often as it dries out their skin and is unnecessary, as a good brush will remove dirt from the coat.",
+      "Training, Socialization & Breed Specific Traits": "Cairn is definitely very friendly with people but they are selectively social with dogs."
+    },
+    "akc_text": {
+      "Summary": "Cairn Terriers are happy, busy little earthdogs originally bred to fearlessly root out foxes and other small, furred prey in the rocky Scottish countryside. Curious and alert, Cairns like having a place where they can explore and dig.",
+      "General Appearance": "That of an active, game, hardy, small working terrier of the short-legged class; very free in its movements, strongly but not heavily built, standing well forward on its forelegs, deep in the ribs, well coupled with strong hindquarters and presenting a well-proportioned build with a medium length of back, having a hard, weather-resisting coat; head shorter and wider than any other terrier and well furnished with hair giving a general foxy expression.",
+      "Coat": "Hard and weather-resistant. Must be double-coated with profuse harsh outer coat and short, soft, close furry undercoat."
+    }
+  },
+  "_review_notes": "Drafted from the FCI standard and Royal Kennel Club page. FCI sizes are 'approximately' 28-31 cm and 'ideally' 6-7.5 kg (kept as ranges). Lifespan omitted: RKC 'Over 10 years' is not a range.",
+  "_provisional": true
+}

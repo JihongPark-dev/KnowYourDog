@@ -1,0 +1,56 @@
+{
+  "id": "turkey_training_bites",
+  "status": "draft",
+  "title": "Turkey training bites",
+  "summary": "Tiny soft cubes of plain turkey breast, sized for lots of rewards during a training session.",
+  "kind": "treat",
+  "ingredients": [
+    {
+      "ingredient": "turkey_breast",
+      "grams": 150,
+      "note": "boneless, skinless, no seasoning"
+    },
+    {
+      "ingredient": "water",
+      "grams": 750
+    }
+  ],
+  "steps": [
+    "Simmer the turkey in the water for about 20 minutes, until cooked through.",
+    "Cool, remove any skin or fat, and cut into tiny cubes about 1 cm across.",
+    "Pat dry with a paper towel so they are less messy in a pouch."
+  ],
+  "active_minutes": 15,
+  "passive_minutes": 20,
+  "yield": {
+    "count": 40,
+    "unit": "cube"
+  },
+  "life_stages": [
+    "puppy",
+    "adult",
+    "senior"
+  ],
+  "tags": [
+    "stovetop",
+    "soft",
+    "high_protein",
+    "training_treat"
+  ],
+  "storage": "Refrigerate in a sealed container and use within 3 days, or freeze for up to a month.",
+  "sources": {
+    "akc_turkey": {
+      "title": "AKC: Can Dogs Eat Turkey? Benefits, Risks, and Safety Tips",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-turkey/"
+    }
+  },
+  "safety_notes": [
+    {
+      "text": "Take off all skin, fat and bones before using the turkey.",
+      "src": [
+        "akc_turkey"
+      ]
+    }
+  ],
+  "image_prompt": "A pile of tiny pale turkey cubes beside a small fabric treat pouch on a wooden surface."
+}

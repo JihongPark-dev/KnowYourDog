@@ -1,0 +1,86 @@
+{
+  "id": "apple_carrot_oat_bites",
+  "status": "draft",
+  "title": "Apple, carrot & oat bites",
+  "summary": "Grated apple and carrot bound with oats and egg, baked into small chewy-soft bites.",
+  "kind": "treat",
+  "ingredients": [
+    {
+      "ingredient": "apple",
+      "grams": 120,
+      "note": "1 small apple, core and seeds removed"
+    },
+    {
+      "ingredient": "carrot",
+      "grams": 80,
+      "note": "peeled"
+    },
+    {
+      "ingredient": "oats_dry",
+      "grams": 150
+    },
+    {
+      "ingredient": "egg_for_baking",
+      "grams": 50,
+      "note": "1 egg"
+    }
+  ],
+  "steps": [
+    "Heat the oven to 175 °C (350 °F) and line a baking tray.",
+    "Core the apple, removing every seed, then finely grate the apple and the carrot.",
+    "Mix the grated apple and carrot with the oats and egg.",
+    "Roll into small balls, flatten slightly on the tray and bake for about 20 minutes until firm.",
+    "Cool completely before serving."
+  ],
+  "active_minutes": 20,
+  "passive_minutes": 25,
+  "yield": {
+    "count": 35,
+    "unit": "bite"
+  },
+  "life_stages": [
+    "adult",
+    "senior"
+  ],
+  "tags": [
+    "baked",
+    "soft",
+    "make_ahead"
+  ],
+  "storage": "Store in an airtight container in the fridge for up to a week.",
+  "sources": {
+    "akc_apple": {
+      "title": "AKC: Can Dogs Eat Apples? How to Safely Feed Apples to Dogs",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-apples/"
+    },
+    "akc_carrot": {
+      "title": "AKC: Can Dogs Eat Carrots? Are Carrots Good for Dogs? Can Dogs Have Carrots?",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-carrots/"
+    },
+    "akc_eggs": {
+      "title": "AKC: Can Dogs Eat Eggs? Benefits, Risks, and How to Feed Them",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-eggs/"
+    }
+  },
+  "safety_notes": [
+    {
+      "text": "Remove the apple core and seeds before grating.",
+      "src": [
+        "akc_apple"
+      ]
+    },
+    {
+      "text": "Carrots are a low-calorie vegetable for dogs.",
+      "src": [
+        "akc_carrot"
+      ]
+    },
+    {
+      "text": "Bake until the egg is fully cooked; no seasoning.",
+      "src": [
+        "akc_eggs"
+      ]
+    }
+  ],
+  "image_prompt": "Small round oat bites flecked with orange carrot and pale apple, arranged on parchment with a whole apple and carrot beside them, natural light."
+}

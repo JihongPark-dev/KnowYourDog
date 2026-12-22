@@ -1,0 +1,73 @@
+{
+  "id": "frozen_chicken_broth_cubes",
+  "status": "draft",
+  "title": "Frozen chicken broth cubes",
+  "summary": "A plain homemade chicken and carrot broth, with no salt or onion, frozen into savoury ice cubes.",
+  "kind": "treat",
+  "ingredients": [
+    {
+      "ingredient": "chicken_breast",
+      "grams": 100,
+      "note": "boneless, skinless, no seasoning"
+    },
+    {
+      "ingredient": "carrot",
+      "grams": 60,
+      "note": "peeled"
+    },
+    {
+      "ingredient": "water",
+      "grams": 750
+    }
+  ],
+  "steps": [
+    "Simmer the chicken and carrot in the water for about 25 minutes, until the chicken is cooked through.",
+    "Lift out the chicken and carrot and let everything cool.",
+    "Shred the chicken very finely and chop the carrot into tiny pieces.",
+    "Divide the chicken and carrot between ice-cube trays, pour the cooled broth over and freeze for at least 4 hours."
+  ],
+  "active_minutes": 15,
+  "passive_minutes": 265,
+  "yield": {
+    "count": 20,
+    "unit": "cube"
+  },
+  "life_stages": [
+    "puppy",
+    "adult",
+    "senior"
+  ],
+  "tags": [
+    "frozen",
+    "stovetop",
+    "summer",
+    "make_ahead",
+    "low_calorie"
+  ],
+  "storage": "Keep frozen in a sealed container; use within a month.",
+  "sources": {
+    "akc_carrot": {
+      "title": "AKC: Can Dogs Eat Carrots? Are Carrots Good for Dogs? Can Dogs Have Carrots?",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-carrots/"
+    },
+    "akc_chicken": {
+      "title": "AKC: Can Dogs Eat Chicken?",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-chicken/"
+    }
+  },
+  "safety_notes": [
+    {
+      "text": "Use boneless chicken with no seasoning; plain chicken is a classic bland-diet food.",
+      "src": [
+        "akc_chicken"
+      ]
+    },
+    {
+      "text": "Carrots are a low-calorie vegetable for dogs.",
+      "src": [
+        "akc_carrot"
+      ]
+    }
+  ],
+  "image_prompt": "Golden frozen broth cubes with tiny pieces of chicken and orange carrot inside, stacked in a small bowl, clean kitchen background."
+}

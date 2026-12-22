@@ -1,0 +1,68 @@
+{
+  "id": "frozen_mango_pumpkin_lick_mat",
+  "status": "draft",
+  "title": "Frozen mango & pumpkin lick-mat spread",
+  "summary": "Plain pumpkin and ripe mango blended into a golden spread to freeze on a lick mat.",
+  "kind": "treat",
+  "ingredients": [
+    {
+      "ingredient": "pumpkin_puree",
+      "grams": 150,
+      "note": "plain, not pie filling"
+    },
+    {
+      "ingredient": "mango",
+      "grams": 100,
+      "note": "peeled, no pit"
+    }
+  ],
+  "steps": [
+    "Blend the mango and pumpkin until smooth.",
+    "Spread a thin layer into a lick mat and freeze the rest in a lidded tub.",
+    "Freeze for at least 2 hours.",
+    "Give the frozen mat for a short supervised session, then wash it well."
+  ],
+  "active_minutes": 5,
+  "passive_minutes": 120,
+  "yield": {
+    "count": 12,
+    "unit": "tablespoon"
+  },
+  "life_stages": [
+    "adult",
+    "senior"
+  ],
+  "tags": [
+    "frozen",
+    "no_cook",
+    "soft",
+    "summer",
+    "make_ahead"
+  ],
+  "storage": "Keep frozen in a sealed container or bag and use within a month.",
+  "sources": {
+    "akc_mango": {
+      "title": "AKC: Can Dogs Eat Mango?",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-mango/"
+    },
+    "akc_pumpkin": {
+      "title": "AKC: Can Pumpkin Help Dogs With Diarrhea? Benefits, Dosage, & Tips",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-pumpkin-help-with-dog-diarrhea/"
+    }
+  },
+  "safety_notes": [
+    {
+      "text": "Use plain cooked or canned pumpkin, never sweetened pumpkin pie filling.",
+      "src": [
+        "akc_pumpkin"
+      ]
+    },
+    {
+      "text": "Peel the mango and discard the pit, which can choke a dog or block the gut.",
+      "src": [
+        "akc_mango"
+      ]
+    }
+  ],
+  "image_prompt": "A lick mat filled with a glossy golden mango and pumpkin spread, frozen with a light frost."
+}

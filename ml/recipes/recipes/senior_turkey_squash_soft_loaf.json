@@ -1,0 +1,87 @@
+{
+  "id": "senior_turkey_squash_soft_loaf",
+  "status": "draft",
+  "title": "Turkey & squash soft loaf cubes",
+  "summary": "A tender baked mini loaf of turkey and butternut squash, cut into soft little cubes.",
+  "kind": "treat",
+  "ingredients": [
+    {
+      "ingredient": "turkey_breast",
+      "grams": 200,
+      "note": "cooked, boneless, skinless, finely minced"
+    },
+    {
+      "ingredient": "butternut_squash",
+      "grams": 150,
+      "note": "cooked, no seeds or skin, mashed"
+    },
+    {
+      "ingredient": "egg_for_baking",
+      "grams": 50,
+      "note": "1 egg"
+    },
+    {
+      "ingredient": "oats_dry",
+      "grams": 40,
+      "note": "blended into oat flour"
+    }
+  ],
+  "steps": [
+    "Heat the oven to 170 °C (340 °F) and line a small loaf tin with parchment.",
+    "Mix the minced turkey, mashed squash, egg and oat flour into a soft, even mixture.",
+    "Press into the tin and bake about 35 minutes, until firm in the middle and the egg is fully cooked.",
+    "Cool completely, then cut into small soft cubes."
+  ],
+  "active_minutes": 15,
+  "passive_minutes": 50,
+  "yield": {
+    "count": 30,
+    "unit": "cube"
+  },
+  "life_stages": [
+    "adult",
+    "senior"
+  ],
+  "tags": [
+    "baked",
+    "soft",
+    "high_protein",
+    "make_ahead"
+  ],
+  "storage": "Refrigerate in a sealed container and use within 3 days, or freeze for up to a month.",
+  "sources": {
+    "akc_turkey": {
+      "title": "AKC: Can Dogs Eat Turkey? Benefits, Risks, and Safety Tips",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-turkey/"
+    },
+    "akc_squash": {
+      "title": "AKC: Can Dogs Eat Squash?",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-squash/"
+    },
+    "akc_eggs": {
+      "title": "AKC: Can Dogs Eat Eggs? Benefits, Risks, and How to Feed Them",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-eggs/"
+    }
+  },
+  "safety_notes": [
+    {
+      "text": "Use plain turkey breast with the skin, fat and bones removed.",
+      "src": [
+        "akc_turkey"
+      ]
+    },
+    {
+      "text": "Cook the squash plain and remove the seeds and skin first.",
+      "src": [
+        "akc_squash"
+      ]
+    },
+    {
+      "text": "Cook the egg fully and add no seasoning.",
+      "src": [
+        "akc_eggs"
+      ]
+    }
+  ],
+  "image_prompt": "Small soft cubes of a golden turkey and orange squash loaf arranged on a wooden board, a few crumbs around them."
+}

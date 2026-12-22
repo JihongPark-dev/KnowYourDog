@@ -1,0 +1,70 @@
+{
+  "id": "pumpkin_oatmeal_topper",
+  "status": "draft",
+  "title": "Pumpkin oatmeal with blueberries",
+  "summary": "Warm plain oatmeal stirred with pumpkin and a few blueberries, served cool as a topper.",
+  "kind": "topper",
+  "ingredients": [
+    {
+      "ingredient": "oats",
+      "grams": 200,
+      "note": "rolled oats cooked in water"
+    },
+    {
+      "ingredient": "pumpkin_puree",
+      "grams": 100,
+      "note": "plain, not pie filling"
+    },
+    {
+      "ingredient": "blueberries",
+      "grams": 50,
+      "note": "fresh or frozen, unsweetened"
+    }
+  ],
+  "steps": [
+    "Cook rolled oats in plain water until soft, with no sugar or milk.",
+    "Stir in the pumpkin.",
+    "Let it cool, then top with the blueberries (halve them for small dogs)."
+  ],
+  "active_minutes": 10,
+  "passive_minutes": 5,
+  "yield": {
+    "count": 16,
+    "unit": "tablespoon"
+  },
+  "life_stages": [
+    "adult",
+    "senior"
+  ],
+  "tags": [
+    "stovetop",
+    "soft",
+    "winter"
+  ],
+  "storage": "Refrigerate in a sealed container and use within 3 days.",
+  "sources": {
+    "akc_oat": {
+      "title": "AKC: Can Dogs Eat Oatmeal? Is Oatmeal Good for Dogs?",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-oatmeal/"
+    },
+    "akc_pumpkin": {
+      "title": "AKC: Can Pumpkin Help Dogs With Diarrhea? Benefits, Dosage, & Tips",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-pumpkin-help-with-dog-diarrhea/"
+    }
+  },
+  "safety_notes": [
+    {
+      "text": "Cook oatmeal with water only and no sugar.",
+      "src": [
+        "akc_oat"
+      ]
+    },
+    {
+      "text": "Use plain pumpkin, never pumpkin pie filling.",
+      "src": [
+        "akc_pumpkin"
+      ]
+    }
+  ],
+  "image_prompt": "Creamy orange-tinted oatmeal topped with a few fresh blueberries in a small bowl, soft morning light."
+}

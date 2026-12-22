@@ -1,0 +1,226 @@
+{
+  "id": "saint_bernard",
+  "status": "verified",
+  "reviewed_by": "JihongPark-dev (provisional: owner sign-off, not checked line by line)",
+  "reviewed_on": "2026-12-21",
+  "sources": {
+    "fci": {
+      "title": "FCI breed standard No. 61: St.Bernhardshund - Bernhardiner",
+      "url": "https://www.fci.be/Nomenclature/Standards/061g02-en.pdf"
+    },
+    "rkc": {
+      "title": "The Royal Kennel Club: Saint Bernard breed information",
+      "url": "https://www.royalkennelclub.com/search/breeds-a-to-z/breeds/working/st-bernard/"
+    },
+    "ckc": {
+      "title": "Canadian Kennel Club: Saint Bernard breed information",
+      "url": "https://www.ckc.ca/en/breed/saint-bernard/"
+    },
+    "akc": {
+      "title": "American Kennel Club: Saint Bernard breed information",
+      "url": "https://www.akc.org/dog-breeds/st-bernard/"
+    }
+  },
+  "facts": {
+    "origin": {
+      "value": "Switzerland",
+      "src": [
+        "fci"
+      ],
+      "auto": true
+    },
+    "bred_for": {
+      "value": "Companion, watch and farm dog; famous as an Alpine rescue dog",
+      "src": [
+        "fci",
+        "rkc"
+      ]
+    },
+    "height_cm": {
+      "value": [65.0, 90.0],
+      "src": [
+        "fci"
+      ],
+      "auto": true
+    },
+    "energy": {
+      "value": "moderate",
+      "src": [
+        "rkc"
+      ],
+      "auto": true
+    },
+    "grooming": {
+      "value": "moderate",
+      "src": [
+        "rkc"
+      ],
+      "auto": true
+    },
+    "temperament": {
+      "value": "Friendly, calm to lively, watchful",
+      "src": [
+        "fci"
+      ]
+    },
+    "coat": {
+      "value": "Short-haired or long-haired, both with plenty of undercoat; white with red patches or a red mantle",
+      "src": [
+        "fci"
+      ]
+    },
+    "lifespan_years": {
+      "value": [8, 10],
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "barking": {
+      "value": "low",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "shedding": {
+      "value": "moderate",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "trainability": {
+      "value": "moderate",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    }
+  },
+  "health": [
+    {
+      "condition": "Recommended health screening",
+      "note": "Breeding dogs of this breed are recommended to have: Elbow testing (for elbow dysplasia) using the BVA/KC Elbow Dysplasia Scheme; Eye testing using the BVA/KC/ISDS Eye Scheme; Hip testing (for hip dysplasia) using the BVA/KC Hip Dysplasia Scheme. Ask the breeder for results.",
+      "src": [
+        "rkc"
+      ],
+      "auto": true
+    }
+  ],
+  "fun_facts": [
+    {
+      "text": "It is named after St Bernard, whose hospice on the Great St Bernard Pass, 2,469 m up in the Alps, kept large dogs for guarding.",
+      "src": [
+        "fci",
+        "rkc"
+      ]
+    },
+    {
+      "text": "The dogs became famous for finding travellers lost in snow and fog, and soldiers crossing the pass with Napoleon's army in 1800 spread the story.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "A legendary rescue dog named Barry became so famous that the breed was once called the Barry-dog.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "The image of a St Bernard carrying a brandy cask is romantic fiction, popularised by Victorian painter Edwin Landseer.",
+      "src": [
+        "rkc"
+      ]
+    },
+    {
+      "text": "The very first dog entered in the Swiss stud book, in 1884, was a St Bernard called Leon.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "It is regarded as the national dog of Switzerland.",
+      "src": [
+        "fci",
+        "rkc"
+      ]
+    },
+    {
+      "text": "Some monks feared long coats would ice up, so short-coated dogs were kept too; that's why both coat types exist today.",
+      "src": [
+        "rkc"
+      ]
+    },
+    {
+      "text": "Saint Bernards are credited with saving over 2,500 people who got lost in the snow.",
+      "src": [
+        "ckc"
+      ]
+    },
+    {
+      "text": "Until 1830 all Saints were short-haired; crossing in the Newfoundland after a disease outbreak produced the first long-haired ones.",
+      "src": [
+        "ckc"
+      ]
+    },
+    {
+      "text": "Puppies grow fast and can gain about a pound (0.45 kg) a day in their first six months.",
+      "src": [
+        "ckc"
+      ]
+    }
+  ],
+  "_extracted": {
+    "fci": {
+      "brief historical summary": "At the height of the Great St. Bernard Pass, 2469 metres above sea level, a hospice was founded by monks in the 11th century as a place of refuge for travellers and pilgrims. There, large mountain dogs have been kept since the middle of the 17th century for guarding and protection. The existence of such dogs has been documented pictorially since 1695 and in a written document at the hospice in the year 1707. The dogs were soon in use as companion dogs and especially as rescue dogs for travellers lost in snow and fog. The chronicles about the numerous human lives saved by these dogs from the « white death », published in many languages, and the verbal reports of the soldiers who crossed the pass with Bonaparte’s army in 1800, spread the fame of the St. Bernard, called Barry-dog at that time, throughout Europe during the 19th century. The legendary dog « Barry » became the epitome of the rescue dog. The direct ancestors of the St. Bernard were the large farm dogs common in that region. Within a few generations and aiming to a defined ideal type, these dogs were developed to the present day type of breed. Heinrich Schumacher from Holligen near Bern was the first who began to issue genealogical documents for his dogs in 1867. In February 1884 the \"Schweizerisches Hundestammbuch\"(SHSB), the Swiss Dog Stud Book, was started. The very first entry was the St. Bernard \"Leon\", and the following 28 registrations also concerned St. Bernards. On the 15th March 1884, the Swiss St. Bernards",
+      "temperament": "Friendly by nature. Temperament calm to lively; watchful.",
+      "general appearance": "There are two varieties of the St. Bernard: • Short-haired variety (double coat, “Stockhaar”): • Longhaired variety. Both varieties are of considerable size and of impressive general appearance. They have a balanced, powerful, sturdy, muscular body with impressive head and an alert facial expression.",
+      "size and weight": "Height at the withers: For males minimum 70 cm, For females minimum 65 cm. For males maximum 90 cm, For females maximum 80 cm. Dogs which exceed the maximum height will not be penalised, provided their general appearance is balanced and their movement is sound."
+    },
+    "rkc": {
+      "Size": "Extra large",
+      "Exercise": "Up to 1 hour per day",
+      "Grooming": "More than once a week",
+      "Coat length": "Short",
+      "Sheds": "Yes",
+      "Lifespan": "Under 10 years",
+      "Town or country": "Either"
+    },
+    "rkc_text": [
+      "The national dog of Switzerland, the St Bernard is named after the monk who, in the 10th Century, founded a hospice to care for travellers on the perilous routes through the Swiss Alps. The first dogs were Alpine Mastiffs, initially used to guard property, but with the discovery of their rescue abilities their role was changed. These dogs were the ancestors of the modern St Bernard.",
+      "By the 18th Century the role of the dogs had changed and they were being used for rescue work, locating lost and stranded travellers. The monks were using new blood to develop bigger dogs and it is thought that the Newfoundland and the Bloodhound might have contributed to the new type. Certainly the dogs became larger and longer coated. The outcrossing was disputed by some of the monks as they felt that a longer coat would ice up, so some of stock was purposely kept which remained close to the original short-coated type. Hence the breed still has long coated and smooth coated specimens today. The breed retained the name of Alpine Mastiffs well into the 19th Century, and it was not until 1888 that the modern title of St Bernard was adopted.",
+      "The traditional view of the rescuing St Bernard with a cask of brandy attached to his collar is a romantic and fanciful one, created by the famous Victorian artist Edwin Landseer, who painted the first two St Bernard’s to arrive in London.",
+      "Over the centuries these dogs were selectively bred to become guards and search and rescue dogs. Arguably, the working group consists of some of the most heroic canines in the world, aiding humans in many walks of life, including the Boxer, Great Dane and St. Bernard. This group consists of the real specialists in their field who excel in their line of work.",
+      "Category 0: Breeds with no NBS colour registration options. Read more about Colour Watch.",
+      "Colour is only one consideration when picking a breed or individual dog, health and temperament should always be a priority over colour.",
+      "This breed can be affected by conformational concerns, more information can be found here",
+      "You can also view the inbreeding coefficient calculation for a puppy's parents, or for a dog you're thinking of breeding from.",
+      "You can read more about the breeding for health framework here, and watch this space as we update and progress this framework to apply to your breed",
+      "There are not currently any additional breed specific restrictions in place for this breed.",
+      "Looking for a St. Bernard? Explore our list of puppies and rescue dogs for sale near you.",
+      "Use our Find a Club service to locate a breed club who can offer support and advice for the breed you're interested in.",
+      "The Royal Kennel Club's Find a Puppy service connects you with breeders who have puppies available. Search our register, and let's help you find your new best friend.",
+      "At Royal Kennel Club Pet Insurance, we want you to focus on getting the best possible treatment for your dog without worrying about the cost."
+    ],
+    "ckc_text": {
+      "Summary": "Credited with saving more than 2,500 travellers lost in the snow, this breed was named for the Hospice du Grand St. Bernard in Switzerland, where the monks have bred these large dogs since the 17th century.",
+      "Origin": "Credited with saving more than 2,500 travellers lost in the snow, this breed was named for the Hospice du Grand Saint Bernard in Switzerland, where the monks have bred these large dogs since the 17th century. It seems probable that the Saint developed from the heavy mastiffs brought to Switzerland by the Roman armies during the first two centuries AD, which then bred with local dogs. Because of the isolation of the Hospice, the original stock was undoubtedly inbred and produced the distinctive ‘Hospice Dog.’ When the monks took the dogs along with them, they quickly learned the canines’ sense of smell was invaluable in locating lost travelers overcome in the snow. Thus began a working relationship that endured for centuries. Up until 1830, all Saints were short-haired, but when the breed was struck with disaster and distemper, the Newfoundland was crossed with the Hospice Dog to give size and strength to the breed. The cross also produced the first long-haired Saints.",
+      "Temperament": "Good-natured and kindly, the Saint is a relatively easygoing dog with a gentle nature. The breed is especially understanding and lovable with children. Can be stubborn.",
+      "Activity Level": "This giant breed tends to take life easy but it requires lots of room, both indoors and out, plus regular daily exercise.",
+      "Coat": "There are two coat types in this breed. The original is the short-haired, which is dense, smooth and tough. The long-haired or rough variety carries a coat of medium length, which is straight and may be slightly wavy on the back.",
+      "Colour": "Brown & white, Brown & white, black mask, Brown & white, dark mask, Mahogany & white, Mahogany & white, black mask, Mahogany & white, dark mask, Orange & white, Orange & white, black mask, Orange & white, dark mask, Red & white, Red & white, black mask, Red & white, dark mask, Rust & white, Rust & white, black mask, Rust & white, dark mask, White & red, White & red, black mask, White & red, dark mask",
+      "Grooming": "Both coats benefit from regular, thorough brushing. Eyes and ears should be checked regularly and gently cleaned as necessary. Nails should be done every 4 weeks or so.",
+      "Training, Socialization & Breed Specific Traits": "Saints grow very quickly and can add a pound a day in the first 6 months. No excessive exercise while young. Obedience training a must.",
+      "Health": "Most common genetic problems in the breed: hip and elbow dysplasia, eye problems and heart abnormalities."
+    },
+    "akc_text": {
+      "Summary": "The Saint Bernard does not rank very high in AKC registrations, but the genial giant of the Swiss Alps is nonetheless among the world’s most famous and beloved breeds. Saints are famously watchful, patient, and careful with children.",
+      "General Appearance": "Powerful, proportionately tall figure, strong and muscular in every part, with powerful head and most intelligent expression. In dogs with a dark mask the expression appears more stern, but never ill-natured.",
+      "Coat": "Very dense, short-haired (stockhaarig), lying smooth, tough, without however feeling rough to the touch. The thighs are slightly bushy. The tail at the root has longer and denser hair which gradually becomes shorter toward the tip. The tail appears bushy, not forming a flag."
+    }
+  },
+  "_review_notes": "FCI says the hospice was founded in the 11th century; RKC says the 10th (century left out of fun facts). FCI notes dogs above the maximum height are not penalised. No weight given. RKC lifespan 'Under 10 years' is not a range.",
+  "_provisional": true
+}

@@ -1,0 +1,85 @@
+{
+  "id": "spring_egg_green_bean_quinoa_plate",
+  "status": "draft",
+  "title": "Spring egg, green bean & quinoa plate",
+  "summary": "Chopped boiled egg with quinoa, tender green beans and a little lettuce, a spring-holiday plate served now and then in place of part of a meal.",
+  "kind": "special_meal",
+  "ingredients": [
+    {
+      "ingredient": "egg",
+      "grams": 100,
+      "note": "2 eggs, hard-boiled, chopped"
+    },
+    {
+      "ingredient": "quinoa",
+      "grams": 150,
+      "note": "rinsed, cooked in plain water"
+    },
+    {
+      "ingredient": "green_beans",
+      "grams": 80,
+      "note": "plain, cut short"
+    },
+    {
+      "ingredient": "lettuce",
+      "grams": 30,
+      "note": "washed, shredded"
+    }
+  ],
+  "steps": [
+    "Hard-boil the eggs for 10 minutes, cool, peel and chop.",
+    "Simmer the green beans in plain water for 6–8 minutes until tender, then drain and cool.",
+    "Arrange the quinoa, beans and shredded lettuce on plates and top with the chopped egg.",
+    "Serve it now and then in place of part of a regular meal; it is not a complete diet."
+  ],
+  "active_minutes": 15,
+  "passive_minutes": 10,
+  "yield": {
+    "count": 4,
+    "unit": "portion"
+  },
+  "life_stages": [
+    "adult",
+    "senior"
+  ],
+  "tags": [
+    "stovetop",
+    "low_calorie"
+  ],
+  "storage": "Refrigerate in a sealed container and use within 3 days.",
+  "sources": {
+    "akc_eggs": {
+      "title": "AKC: Can Dogs Eat Eggs? Benefits, Risks, and How to Feed Them",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-eggs/"
+    },
+    "akc_lettuce": {
+      "title": "AKC: Can Dogs Eat Lettuce?",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-lettuce/"
+    },
+    "akc_green_beans": {
+      "title": "AKC: Can Dogs Eat Green Beans?",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-have-green-beans/"
+    }
+  },
+  "safety_notes": [
+    {
+      "text": "Cook the egg fully and leave out all seasoning.",
+      "src": [
+        "akc_eggs"
+      ]
+    },
+    {
+      "text": "Wash plain lettuce and chop it; keep the amount modest, as too much may cause diarrhea.",
+      "src": [
+        "akc_lettuce"
+      ]
+    },
+    {
+      "text": "Serve green beans plain and unsalted.",
+      "src": [
+        "akc_green_beans"
+      ]
+    }
+  ],
+  "image_prompt": "A pastel spring plate of fluffy quinoa with chopped boiled egg, short green beans and shredded lettuce."
+}

@@ -1,0 +1,67 @@
+{
+  "id": "frozen_kiwi_strawberry_bites",
+  "status": "draft",
+  "title": "Frozen kiwi & strawberry bites",
+  "summary": "Peeled kiwi and fresh strawberries blended and frozen into small pink-green summer bites.",
+  "kind": "treat",
+  "ingredients": [
+    {
+      "ingredient": "kiwi",
+      "grams": 100,
+      "note": "peeled"
+    },
+    {
+      "ingredient": "strawberries",
+      "grams": 150,
+      "note": "washed, green tops removed"
+    }
+  ],
+  "steps": [
+    "Peel the kiwi completely and cut it into small pieces.",
+    "Wash the strawberries and cut off the green tops.",
+    "Blend both fruits until smooth.",
+    "Spoon into a small silicone mould or ice-cube tray and freeze until solid, at least 3 hours."
+  ],
+  "active_minutes": 10,
+  "passive_minutes": 180,
+  "yield": {
+    "count": 20,
+    "unit": "bite"
+  },
+  "life_stages": [
+    "adult",
+    "senior"
+  ],
+  "tags": [
+    "frozen",
+    "no_cook",
+    "summer",
+    "make_ahead"
+  ],
+  "storage": "Keep frozen in a sealed container; use within a month.",
+  "sources": {
+    "akc_kiwi": {
+      "title": "AKC: Can Dogs Eat Kiwi?",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-kiwi/"
+    },
+    "akc_strawberries": {
+      "title": "AKC: Can Dogs Eat Strawberries?",
+      "url": "https://www.akc.org/expert-advice/nutrition/natural-foods/feed-dog-strawberries/"
+    }
+  },
+  "safety_notes": [
+    {
+      "text": "Always peel kiwi; too much kiwi can cause diarrhea, so keep portions small.",
+      "src": [
+        "akc_kiwi"
+      ]
+    },
+    {
+      "text": "Wash strawberries before use and give them in moderation.",
+      "src": [
+        "akc_strawberries"
+      ]
+    }
+  ],
+  "image_prompt": "Small frozen bites in pink and speckled green, in a silicone mould beside halved strawberries and kiwi slices."
+}

@@ -1,0 +1,49 @@
+{
+  "id": "dried_banana_chips",
+  "status": "draft",
+  "title": "Oven-dried banana chips",
+  "summary": "Thin coins of banana dried in a low oven, with no sugar or oil like shop-bought chips.",
+  "kind": "treat",
+  "ingredients": [
+    {
+      "ingredient": "banana",
+      "grams": 240,
+      "note": "2 medium, peeled, sliced thin"
+    }
+  ],
+  "steps": [
+    "Heat the oven to 100 °C (210 °F) and line a tray with parchment.",
+    "Slice the bananas into coins about 4 mm thick and lay them flat.",
+    "Dry 2½–3 hours, turning once, until leathery or crisp.",
+    "Cool completely; cut any large coins in half."
+  ],
+  "active_minutes": 8,
+  "passive_minutes": 180,
+  "yield": {
+    "count": 24,
+    "unit": "piece"
+  },
+  "life_stages": [
+    "adult"
+  ],
+  "tags": [
+    "chewy",
+    "make_ahead"
+  ],
+  "storage": "Once fully cooled, keep in an airtight container in the fridge for up to a week, or freeze for up to a month.",
+  "sources": {
+    "akc_banana": {
+      "title": "AKC: Can Dogs Eat Bananas? Benefits, Risks, and Safe Serving Tips",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-bananas/"
+    }
+  },
+  "safety_notes": [
+    {
+      "text": "Bananas are high in sugar, and drying concentrates it, so give only a piece or two.",
+      "src": [
+        "akc_banana"
+      ]
+    }
+  ],
+  "image_prompt": "Small golden banana coins, dried and slightly curled, piled on parchment next to a fresh banana."
+}

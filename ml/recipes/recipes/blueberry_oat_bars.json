@@ -1,0 +1,85 @@
+{
+  "id": "blueberry_oat_bars",
+  "status": "draft",
+  "title": "Blueberry oat bars",
+  "summary": "A tray of soft banana-oat bake studded with blueberries, cut into small squares.",
+  "kind": "treat",
+  "ingredients": [
+    {
+      "ingredient": "blueberries",
+      "grams": 100
+    },
+    {
+      "ingredient": "banana",
+      "grams": 120,
+      "note": "1 ripe banana, peeled"
+    },
+    {
+      "ingredient": "oats_dry",
+      "grams": 180
+    },
+    {
+      "ingredient": "egg_for_baking",
+      "grams": 50,
+      "note": "1 egg"
+    }
+  ],
+  "steps": [
+    "Heat the oven to 175 °C (350 °F) and line a 20 cm square tin with baking paper.",
+    "Mash the banana, then mix in the egg and oats.",
+    "Fold in the blueberries and press the mixture evenly into the tin.",
+    "Bake for about 25 minutes until set and golden.",
+    "Cool completely, then cut into 40 small squares."
+  ],
+  "active_minutes": 15,
+  "passive_minutes": 30,
+  "yield": {
+    "count": 40,
+    "unit": "piece"
+  },
+  "life_stages": [
+    "adult",
+    "senior"
+  ],
+  "tags": [
+    "baked",
+    "soft",
+    "make_ahead"
+  ],
+  "storage": "Store in an airtight container in the fridge for up to a week.",
+  "sources": {
+    "akc_banana": {
+      "title": "AKC: Can Dogs Eat Bananas? Benefits, Risks, and Safe Serving Tips",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-bananas/"
+    },
+    "akc_blueberries": {
+      "title": "AKC: Can Dogs Eat Blueberries? Benefits, Risks, and Feeding Tips",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-blueberries/"
+    },
+    "akc_eggs": {
+      "title": "AKC: Can Dogs Eat Eggs? Benefits, Risks, and How to Feed Them",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-eggs/"
+    }
+  },
+  "safety_notes": [
+    {
+      "text": "Blueberries are a bite-sized, antioxidant-rich fruit for dogs.",
+      "src": [
+        "akc_blueberries"
+      ]
+    },
+    {
+      "text": "Bananas are high in sugar, so keep these an occasional treat.",
+      "src": [
+        "akc_banana"
+      ]
+    },
+    {
+      "text": "Bake until the egg is fully cooked; no seasoning.",
+      "src": [
+        "akc_eggs"
+      ]
+    }
+  ],
+  "image_prompt": "Small square oat bars with purple blueberries pressed in, stacked on baking paper, soft morning light."
+}

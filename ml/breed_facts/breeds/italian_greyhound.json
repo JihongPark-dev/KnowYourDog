@@ -1,0 +1,221 @@
+{
+  "id": "italian_greyhound",
+  "status": "verified",
+  "reviewed_by": "JihongPark-dev (provisional: owner sign-off, not checked line by line)",
+  "reviewed_on": "2026-12-20",
+  "sources": {
+    "fci": {
+      "title": "FCI breed standard No. 200: Piccolo Levriero Italiano",
+      "url": "https://www.fci.be/Nomenclature/Standards/200g10-en.pdf"
+    },
+    "rkc": {
+      "title": "The Royal Kennel Club: Italian Greyhound breed information",
+      "url": "https://www.royalkennelclub.com/search/breeds-a-to-z/breeds/toy/italian-greyhound/"
+    },
+    "ckc": {
+      "title": "Canadian Kennel Club: Italian Greyhound breed information",
+      "url": "https://www.ckc.ca/en/breed/italian-greyhound/"
+    },
+    "akc": {
+      "title": "American Kennel Club: Italian Greyhound breed information",
+      "url": "https://www.akc.org/dog-breeds/italian-greyhound/"
+    }
+  },
+  "facts": {
+    "height_cm": {
+      "value": [32.0, 38.0],
+      "src": [
+        "fci"
+      ],
+      "auto": true
+    },
+    "origin": {
+      "value": "Italy",
+      "src": [
+        "fci"
+      ],
+      "auto": true
+    },
+    "bred_for": {
+      "value": "Racing dog; a miniature sighthound",
+      "src": [
+        "fci",
+        "rkc"
+      ]
+    },
+    "energy": {
+      "value": "moderate",
+      "src": [
+        "rkc"
+      ],
+      "auto": true
+    },
+    "grooming": {
+      "value": "low",
+      "src": [
+        "rkc"
+      ],
+      "auto": true
+    },
+    "shedding": {
+      "value": "low",
+      "src": [
+        "rkc"
+      ],
+      "auto": true
+    },
+    "temperament": {
+      "value": "Lively, affectionate and gentle-natured",
+      "src": [
+        "fci"
+      ]
+    },
+    "coat": {
+      "value": "Short, fine, silky coat; black, grey or isabella (pale beige), white only on chest and feet",
+      "src": [
+        "fci"
+      ]
+    },
+    "lifespan_years": {
+      "value": [14, 15],
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "barking": {
+      "value": "moderate",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "trainability": {
+      "value": "high",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    }
+  },
+  "health": [
+    {
+      "condition": "Recommended health screening",
+      "note": "Breeding dogs of this breed are recommended to have: Eye testing using the BVA/KC/ISDS Eye Scheme. Ask the breeder for results.",
+      "src": [
+        "rkc"
+      ],
+      "auto": true
+    }
+  ],
+  "fun_facts": [
+    {
+      "text": "Its small sighthound ancestors lived at the court of the Egyptian pharaohs, and the breed reached Italy around the 5th century BC.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "It flourished in Renaissance noble courts and appears in paintings by great Italian and foreign masters.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "With its fine coat and high-stepping gait, it's often said to have the delicate quality of Dresden china.",
+      "src": [
+        "rkc"
+      ]
+    },
+    {
+      "text": "It is the smallest of all the sighthound breeds.",
+      "src": [
+        "ckc"
+      ]
+    },
+    {
+      "text": "The breed reached Britain during the reign of Charles I.",
+      "src": [
+        "ckc"
+      ]
+    },
+    {
+      "text": "It bonds closely with its people, sometimes to the point of being needy.",
+      "src": [
+        "ckc"
+      ]
+    },
+    {
+      "text": "Despite its short coat it does shed noticeably, though the hairs are tiny.",
+      "src": [
+        "ckc"
+      ]
+    },
+    {
+      "text": "House-training can be tricky, so an indoor potty spot is often helpful.",
+      "src": [
+        "ckc"
+      ]
+    },
+    {
+      "text": "Young ones are very lively but calm down with age, and many live happily in apartments.",
+      "src": [
+        "ckc"
+      ]
+    }
+  ],
+  "_review_links": [
+    "https://en.wikipedia.org/wiki/Italian_Greyhound"
+  ],
+  "_review_notes": "Weight removed (was Wikidata 5 kg): FCI gives only a maximum of 5 kg, not a range. Lifespan omitted: RKC only states 'over 12 years'. 2026-12-21 CKC: CKC says Roman soldiers brought the breed to Italy, FCI says it reached Italy around the 5th century BC; Roman-soldier fact not added.",
+  "_extracted": {
+    "fci": {
+      "brief historical summary": "The little Italian Sighthound descends from small-sized sighthounds that already existed in ancient Egypt at the court of the Pharaohs. Passing through Laconie (Greece), where numerous representations on vases and bowls confirm this, the breed arrived in Italy at the outset of the 5th century BC. Its greatest development occurred during the era of the Renaissance at the court of the nobles. It is not rare to find the Italian Sighthound represented in the paintings of the greatest Italian and foreign masters.",
+      "temperament": "Lively, affectionate, docile.",
+      "general appearance": "Of slender appearance, its body fits into a square. Although of a small size, it fully characterizes a miniature sighthound, the prototype of refinement and elegance. May be considered as a model of grace and distinction.",
+      "coat": "Hair: The hair is short, silky and fine all over the body without the slightest trace of fringes. Colour: Self-coloured in black, grey, and isabella (pale yellowish/beige) in all possible shades. White is tolerated only on the chest and feet.",
+      "size and weight": "Height at the withers: Males and females from 32 to 38 cm. Weight: Males and females: maximum 5 kg."
+    },
+    "rkc": {
+      "Size": "Small",
+      "Exercise": "Up to 1 hour per day",
+      "Grooming": "Once a week",
+      "Coat length": "Short",
+      "Sheds": "No",
+      "Lifespan": "Over 12 years",
+      "Town or country": "Either"
+    },
+    "rkc_text": [
+      "Here is a miniaturised sight hound which dates back to ancient Egypt and the Roman Empire. Dogs of Italian Greyhound type can be seen on tombs from these periods. The Italian Greyhound is fine boned and dainty but carries the elegant curving outline of the hound which played a part in its ancestry. The Italian Greyhound with its fine coat texture and elegant high stepping action has the exquisite quality of Dresden china.",
+      "The Toy breeds are small companion or lap dogs. Many of the Toy breeds were bred for this capacity although some have been placed into this category simply due to their size. They should have friendly personalities and love attention. They do not need a large amount of exercise and some can be finicky eaters.",
+      "Category 0: Breeds with no NBS colour registration options. Read more about Colour Watch.",
+      "Non-breed-standard colour means that the colour is not accepted within the breed standard and whilst some dogs within the breed may be this colour it is advised to only select a dog that fits within the breed standards for all points.",
+      "Colour is only one consideration when picking a breed or individual dog, health and temperament should always be a priority over colour.",
+      "You can also view the inbreeding coefficient calculation for a puppy's parents, or for a dog you're thinking of breeding from.",
+      "You can read more about the breeding for health framework here, and watch this space as we update and progress this framework to apply to your breed",
+      "Currently no points of concern specific to this breed have been identified for special attention by judges, other than those covered routinely by The Kennel Club's breed standard.",
+      "There are not currently any additional breed specific restrictions in place for this breed.",
+      "Looking for an Italian Greyhound? Explore our list of puppies and rescue dogs for sale near you.",
+      "Use our Find a Club service to locate a breed club who can offer support and advice for the breed you're interested in.",
+      "The Royal Kennel Club's Find a Puppy service connects you with breeders who have puppies available. Search our register, and let's help you find your new best friend.",
+      "At Royal Kennel Club Pet Insurance, we want you to focus on getting the best possible treatment for your dog without worrying about the cost."
+    ],
+    "ckc_text": {
+      "Summary": "The smallest of the sighthound breeds, the Italian Greyhound originated in Egypt over 2,000 years ago and is thought to have resulted from matings of small Greyhounds.",
+      "Origin": "Despite its name, the smallest of the Greyhound breeds originated in Egypt over 2,000 years ago and is believed to have resulted from the matings of small Greyhounds. Eventually, the breed was brought to Italy by Roman soldiers where it quickly became the favourite pet of nobility. In fact, the elegant little dog found favour with royalty throughout Europe and its likeness was captured in oil many times by old masters. The breed made its way to Britain during the reign of Charles I and has become firmly entrenched there as one of the more popular Toy breeds.",
+      "Temperament": "Gentle in nature, the Italian Greyhound is highly affectionate, sometimes to the point of neediness. They are a loyal dog and become highly attached to those that they love. They are independent thinkers and can be quite clever.",
+      "Activity Level": "Young Italian Greyhounds are often highly active, but settle as they age. With adequate mental and physical exercise, they can live comfortably in apartments, although they love to run within a fenced yard.",
+      "Coat": "The coat of the Italian Greyhound is short, fine, and silky. Contrary to what some might expect, Italian Greyhounds do noticeably shed, although the hairs are small.",
+      "Colour": "Black, Black, white markings, Blue, Blue fawn, Blue fawn, white markings, Blue, white markings, Bronze, Bronze, white markings, Chocolate, Chocolate, white markings, Cream, Cream, white markings, Fawn, Fawn, white markings, Grey, Grey, white markings, Red, Red fawn, Red fawn, white markings, Red, white markings, Seal, Seal, white markings, White, White, black markings, White, blue fawn markings, White, blue markings, White, bronze markings, White, chocolate markings, White, cream markings, White, fawn markings, White, grey markings, White, red fawn markings, White, red markings, White, seal markings",
+      "Grooming": "With their short coat, Italian Greyhounds do not generally require bathing unless they are visibly dirty. Regular nail clipping and tooth brushing are necessary to maintain their health and appearance.",
+      "Training, Socialization & Breed Specific Traits": "Dental care at home and professional is required. Leg breaks are a concern. Successful housetraining is challenging. An indoor potty area is useful.",
+      "Health": "Health Concerns for Italian Greyhounds include Familial Enamel Hypoplasia (FEH) (a lack of a sufficient amount of Enamel on the teeth), Progressive Retinal Atrophy (PRA), and Glaucoma, which are both conditions affecting the eyes. We are fortunate that there are now specific DNA tests available that will tell us whether dogs are clear, carriers or affected by any of these three conditions. Another thing that we look for is luxating patellas (slipping kneecaps) which is easily detected at a very young age by Veterinary examination. Ethical breeders of Italian Greyhounds test their breeding dogs to ensure the health of puppies produced. Regular eye exams by a certified Canine Ophthalmologist are also done in combination with the DNA testing to ensure the health of our dogs."
+    },
+    "akc_text": {
+      "Summary": "A true Greyhound in miniature, the elegant Italian Greyhound is an alert, playful, and highly affectionate toy companion. IGs make decorative couch dogs, but at heart they are flash-and-dash coursing hounds with an instinct for pursuit.",
+      "Coat": "Skin fine and supple, hair short, glossy like satin and soft to the touch.",
+      "General Appearance": "The Italian Greyhound is very similar to the Greyhound, but much smaller and more slender in all proportions and of ideal elegance and grace."
+    }
+  },
+  "_provisional": true
+}

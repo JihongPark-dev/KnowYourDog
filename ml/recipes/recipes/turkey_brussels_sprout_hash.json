@@ -1,0 +1,81 @@
+{
+  "id": "turkey_brussels_sprout_hash",
+  "status": "draft",
+  "title": "Turkey & Brussels sprout hash",
+  "summary": "Diced turkey, sweet potato and a few chopped Brussels sprouts, a cosy winter topper.",
+  "kind": "topper",
+  "ingredients": [
+    {
+      "ingredient": "turkey_breast",
+      "grams": 150,
+      "note": "cooked, skinless, boneless"
+    },
+    {
+      "ingredient": "sweet_potato",
+      "grams": 120,
+      "note": "peeled, cooked"
+    },
+    {
+      "ingredient": "brussels_sprouts",
+      "grams": 50,
+      "note": "stems trimmed, cooked"
+    }
+  ],
+  "steps": [
+    "Peel and dice the sweet potato and boil until tender, about 10 minutes.",
+    "Trim the sprout stems and steam or boil them until soft, then chop finely.",
+    "Dice the plain cooked turkey small, removing any skin, fat or bone.",
+    "Toss everything together and cool before serving."
+  ],
+  "active_minutes": 20,
+  "passive_minutes": 15,
+  "yield": {
+    "count": 18,
+    "unit": "tablespoon"
+  },
+  "life_stages": [
+    "adult",
+    "senior"
+  ],
+  "tags": [
+    "stovetop",
+    "high_protein",
+    "winter"
+  ],
+  "storage": "Refrigerate in a sealed container and use within 3 days.",
+  "sources": {
+    "akc_brussels": {
+      "title": "AKC: Can Dogs Eat Brussels Sprouts?",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-brussels-sprouts/"
+    },
+    "akc_turkey": {
+      "title": "AKC: Can Dogs Eat Turkey? Benefits, Risks, and Safety Tips",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-turkey/"
+    },
+    "akc_sweet_potato": {
+      "title": "AKC: Can Dogs Eat Sweet Potatoes?",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-sweet-potatoes/"
+    }
+  },
+  "safety_notes": [
+    {
+      "text": "Cook Brussels sprouts plain and keep the amount small; too many cause gas and loose stools.",
+      "src": [
+        "akc_brussels"
+      ]
+    },
+    {
+      "text": "Take off the turkey skin and fat and check there are no bones.",
+      "src": [
+        "akc_turkey"
+      ]
+    },
+    {
+      "text": "Sweet potato must be cooked, peeled and plain, never raw.",
+      "src": [
+        "akc_sweet_potato"
+      ]
+    }
+  ],
+  "image_prompt": "A warm hash of diced white turkey, orange sweet potato cubes and chopped green Brussels sprouts in a small bowl, winter kitchen light."
+}

@@ -1,0 +1,55 @@
+{
+  "id": "sweet_potato_training_cubes",
+  "status": "draft",
+  "title": "Sweet potato training cubes",
+  "summary": "Small soft cubes of plain steamed sweet potato, a low-calorie training reward.",
+  "kind": "treat",
+  "ingredients": [
+    {
+      "ingredient": "sweet_potato",
+      "grams": 300,
+      "note": "peeled"
+    },
+    {
+      "ingredient": "water",
+      "grams": 500
+    }
+  ],
+  "steps": [
+    "Cut the peeled sweet potato into 1 cm cubes.",
+    "Steam or simmer in the water for 8–10 minutes, until tender but still holding their shape.",
+    "Drain and cool completely before using."
+  ],
+  "active_minutes": 10,
+  "passive_minutes": 10,
+  "yield": {
+    "count": 50,
+    "unit": "cube"
+  },
+  "life_stages": [
+    "adult",
+    "senior"
+  ],
+  "tags": [
+    "stovetop",
+    "soft",
+    "low_calorie",
+    "training_treat"
+  ],
+  "storage": "Refrigerate in a sealed container and use within 3 days, or freeze for up to a month.",
+  "sources": {
+    "akc_sweet_potato": {
+      "title": "AKC: Can Dogs Eat Sweet Potatoes?",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-sweet-potatoes/"
+    }
+  },
+  "safety_notes": [
+    {
+      "text": "Sweet potato should be cooked, peeled and plain, never raw, and kept to small amounts.",
+      "src": [
+        "akc_sweet_potato"
+      ]
+    }
+  ],
+  "image_prompt": "Small neat orange cubes of steamed sweet potato in a shallow dish, soft daylight."
+}

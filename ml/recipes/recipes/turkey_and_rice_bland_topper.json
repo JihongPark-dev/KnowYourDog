@@ -1,0 +1,63 @@
+{
+  "id": "turkey_and_rice_bland_topper",
+  "status": "draft",
+  "title": "Plain turkey & rice topper",
+  "summary": "Soft shredded turkey and white rice, moistened with a little of the turkey's own cooking water.",
+  "kind": "topper",
+  "ingredients": [
+    {
+      "ingredient": "turkey_breast",
+      "grams": 150,
+      "note": "boneless, skinless, no seasoning"
+    },
+    {
+      "ingredient": "white_rice",
+      "grams": 150
+    },
+    {
+      "ingredient": "water",
+      "grams": 500
+    }
+  ],
+  "steps": [
+    "Simmer the turkey in the water for about 20 minutes, until cooked through with no pink inside.",
+    "Lift it out, let it cool, then shred it finely, discarding any skin or fat.",
+    "Mix the turkey with the cooked rice and stir in a few spoonfuls of the cooled cooking water to soften it."
+  ],
+  "active_minutes": 15,
+  "passive_minutes": 20,
+  "yield": {
+    "count": 12,
+    "unit": "tablespoon"
+  },
+  "life_stages": [
+    "puppy",
+    "adult",
+    "senior"
+  ],
+  "tags": [
+    "stovetop",
+    "soft",
+    "high_protein"
+  ],
+  "storage": "Refrigerate in a sealed container and use within 3 days.",
+  "sources": {
+    "akc_turkey": {
+      "title": "AKC: Can Dogs Eat Turkey? Benefits, Risks, and Safety Tips",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-turkey/"
+    },
+    "akc_rice": {
+      "title": "AKC: Can Dogs Eat Rice?",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-rice/"
+    }
+  },
+  "safety_notes": [
+    {
+      "text": "Take off all skin, fat and bones before using the turkey.",
+      "src": [
+        "akc_turkey"
+      ]
+    }
+  ],
+  "image_prompt": "A small bowl of finely shredded pale turkey mixed with fluffy white rice, slightly moist, spooned over dog kibble."
+}

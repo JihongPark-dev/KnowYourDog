@@ -1,0 +1,4334 @@
+{
+ "version": 1,
+ "facts": [
+  {
+   "id": "no_single_dog_cold_virus",
+   "topic": "health",
+   "text": "There's no single \"cold virus\" for dogs; several different viruses can cause their sneezing, sniffly, cold-like illnesses.",
+   "source": {
+    "title": "Can Dogs Get Colds? Causes, Symptoms, and When to Call Your Vet",
+    "url": "https://www.akc.org/expert-advice/health/can-dogs-get-colds/"
+   }
+  },
+  {
+   "id": "yawning_does_not_refill_brain_oxygen",
+   "topic": "body",
+   "text": "Scientists once thought yawning topped up the brain's oxygen, but research hasn't backed that idea up.",
+   "source": {
+    "title": "Why Do Dogs Yawn? What Your Dog May Be Trying to Communicate",
+    "url": "https://www.akc.org/expert-advice/advice/why-do-dogs-yawn/"
+   }
+  },
+  {
+   "id": "howling_to_music_is_not_pain",
+   "topic": "behavior",
+   "text": "A dog howling along to music isn't reacting to sore ears; a dog hurt by a sound would more likely flee, hide, or cover its head.",
+   "source": {
+    "title": "Why Do Dogs Howl to Music? You Can Thank Their Ancestors",
+    "url": "https://www.akc.org/expert-advice/advice/why-do-dogs-howl-to-music/"
+   }
+  },
+  {
+   "id": "cadaver_dogs_spot_brief_scent_contact",
+   "topic": "senses",
+   "text": "In one study, cadaver dogs picked out a carpet square that had touched a recently deceased person for 10 minutes 98% of the time; at two minutes, 94%.",
+   "source": {
+    "title": "Can Dogs Sense When People Are Going to Die?",
+    "url": "https://www.akc.org/expert-advice/advice/can-dogs-sense-death/"
+   }
+  },
+  {
+   "id": "classical_music_calms_dogs_most",
+   "topic": "mind",
+   "text": "In one study, classical music calmed dogs the most, heavy metal stirred up agitation and barking, and pop barely changed anything.",
+   "source": {
+    "title": "Why Do Dogs Howl to Music? You Can Thank Their Ancestors",
+    "url": "https://www.akc.org/expert-advice/advice/why-do-dogs-howl-to-music/"
+   }
+  },
+  {
+   "id": "wolves_howl_at_different_pitches",
+   "topic": "communication",
+   "text": "Wolves in a pack tend to howl on slightly different notes, which builds a layered, harmonious chorus.",
+   "source": {
+    "title": "Why Do Dogs Howl to Music? You Can Thank Their Ancestors",
+    "url": "https://www.akc.org/expert-advice/advice/why-do-dogs-howl-to-music/"
+   }
+  },
+  {
+   "id": "puppies_whimper_to_call_their_mother",
+   "topic": "puppies",
+   "text": "Puppies learn to whine and whimper to get their mother's attention, and many dogs keep using that \"crying\" as adults.",
+   "source": {
+    "title": "Can Dogs Cry? Do Dogs Cry Tears?",
+    "url": "https://www.akc.org/expert-advice/health/do-dogs-cry/"
+   }
+  },
+  {
+   "id": "anubis_had_head_of_jackal_or_dog",
+   "topic": "history",
+   "text": "Anubis, the ancient Egyptian god of death and embalming, was pictured with the head of a jackal or a dog.",
+   "source": {
+    "title": "Can Dogs Sense When People Are Going to Die?",
+    "url": "https://www.akc.org/expert-advice/advice/can-dogs-sense-death/"
+   }
+  },
+  {
+   "id": "exercise_needs_vary_by_breed",
+   "topic": "care",
+   "text": "High-energy breeds like Border Collies need an hour or more of hard exercise on most days, while Pugs may be happy with a few short walks.",
+   "source": {
+    "title": "Dog Myths Debunked: Can Dogs Get All the Exercise They Need in the Backyard?",
+    "url": "https://www.akc.org/expert-advice/health/dog-myths-debunked-exercise-in-backyard/"
+   }
+  },
+  {
+   "id": "colds_rarely_pass_between_people_and_dogs",
+   "topic": "health",
+   "text": "You and your dog are very unlikely to swap colds: the viruses that infect people usually differ from dog viruses and rarely jump species.",
+   "source": {
+    "title": "Can Dogs Get Colds? Causes, Symptoms, and When to Call Your Vet",
+    "url": "https://www.akc.org/expert-advice/health/can-dogs-get-colds/"
+   }
+  },
+  {
+   "id": "yawning_may_help_cool_the_brain",
+   "topic": "body",
+   "text": "Yawns happen more often in warm surroundings, so some researchers suspect yawning may help cool the brain.",
+   "source": {
+    "title": "Why Do Dogs Yawn? What Your Dog May Be Trying to Communicate",
+    "url": "https://www.akc.org/expert-advice/advice/why-do-dogs-yawn/"
+   }
+  },
+  {
+   "id": "dogs_repeat_wakeups_that_work",
+   "topic": "behavior",
+   "text": "Dogs repeat whatever pays off, so if waking you early gets them a walk or breakfast, the furry alarm clock keeps ringing.",
+   "source": {
+    "title": "Why Does My Dog Wake Me Up?",
+    "url": "https://www.akc.org/expert-advice/advice/why-does-my-dog-wake-me-up/"
+   }
+  },
+  {
+   "id": "fear_scent_keeps_dogs_near_owners",
+   "topic": "senses",
+   "text": "When dogs in one study smelled chemical signals from frightened people, they stayed closer to their owners than to strangers.",
+   "source": {
+    "title": "Can Dogs Sense When People Are Going to Die?",
+    "url": "https://www.akc.org/expert-advice/advice/can-dogs-sense-death/"
+   }
+  },
+  {
+   "id": "dogs_have_twice_cats_cortical_neurons",
+   "topic": "mind",
+   "text": "One study estimated dogs have about 530 million neurons in the cerebral cortex, more than double the roughly 250 million in a cat.",
+   "source": {
+    "title": "Are Dogs Smarter Than Cats? What Science Says",
+    "url": "https://www.akc.org/expert-advice/lifestyle/are-dogs-smarter-than-cats/"
+   }
+  },
+  {
+   "id": "dogs_yawn_to_defuse_conflict",
+   "topic": "communication",
+   "text": "When one dog acts aggressively, the other may answer with a yawn, signaling not submission but a lack of interest in fighting.",
+   "source": {
+    "title": "Why Do Dogs Yawn? What Your Dog May Be Trying to Communicate",
+    "url": "https://www.akc.org/expert-advice/advice/why-do-dogs-yawn/"
+   }
+  },
+  {
+   "id": "first_heat_age_depends_on_size",
+   "topic": "puppies",
+   "text": "A toy-breed female may have her first heat at 4 or 5 months, while big dogs like Great Danes or Wolfhounds may not until age 2.",
+   "source": {
+    "title": "How Long Are Dogs in Heat?",
+    "url": "https://www.akc.org/expert-advice/health/how-long-dogs-in-heat/"
+   }
+  },
+  {
+   "id": "xoloitzcuintli_name_honors_god_xolotl",
+   "topic": "history",
+   "text": "The name of the ancient Mexican breed Xoloitzcuintli blends Xolotl, a god of death, with the Nahuatl word for dog.",
+   "source": {
+    "title": "Can Dogs Sense When People Are Going to Die?",
+    "url": "https://www.akc.org/expert-advice/advice/can-dogs-sense-death/"
+   }
+  },
+  {
+   "id": "small_dogs_attract_predators",
+   "topic": "care",
+   "text": "Small dogs can look like easy targets to wildlife such as coyotes and hawks.",
+   "source": {
+    "title": "Dog Myths Debunked: Can Dogs Get All the Exercise They Need in the Backyard?",
+    "url": "https://www.akc.org/expert-advice/health/dog-myths-debunked-exercise-in-backyard/"
+   }
+  },
+  {
+   "id": "kennel_cough_sounds_like_honking_goose",
+   "topic": "health",
+   "text": "Kennel cough is known for a dry, honking cough that some people compare to the call of a goose.",
+   "source": {
+    "title": "Can Dogs Get Colds? Causes, Symptoms, and When to Call Your Vet",
+    "url": "https://www.akc.org/expert-advice/health/can-dogs-get-colds/"
+   }
+  },
+  {
+   "id": "dogs_have_a_third_eyelid",
+   "topic": "body",
+   "text": "Dogs have a third eyelid, and it is lined with the same tissue, the conjunctiva, that turns red and sore in pink eye.",
+   "source": {
+    "title": "Can Dogs Get Pink Eye?",
+    "url": "https://www.akc.org/expert-advice/health/can-dogs-get-pink-eye/"
+   }
+  },
+  {
+   "id": "ground_kicking_marks_territory",
+   "topic": "behavior",
+   "text": "When dogs kick backward after doing their business, they aren't covering it; they're marking territory with scent glands in their feet.",
+   "source": {
+    "title": "30 Fun and Fascinating Dog Facts",
+    "url": "https://www.akc.org/expert-advice/lifestyle/dog-facts/"
+   }
+  },
+  {
+   "id": "dogs_have_about_1700_taste_buds",
+   "topic": "senses",
+   "text": "A dog has only around 1,700 taste buds, compared with roughly 9,000 in a person.",
+   "source": {
+    "title": "Can Dogs Taste?",
+    "url": "https://www.akc.org/expert-advice/lifestyle/can-dogs-taste/"
+   }
+  },
+  {
+   "id": "golden_brain_outpaced_lion_and_bear",
+   "topic": "mind",
+   "text": "In one neuron-counting study, a Golden Retriever's brain held more cortical neurons than an African lion's or a brown bear's, despite their bigger cortices.",
+   "source": {
+    "title": "Are Dogs Smarter Than Cats? What Science Says",
+    "url": "https://www.akc.org/expert-advice/lifestyle/are-dogs-smarter-than-cats/"
+   }
+  },
+  {
+   "id": "paw_requests_are_called_manding",
+   "topic": "communication",
+   "text": "Behavior analysts have a name for a dog tapping you with a paw to ask for something: manding, meaning a request or a demand.",
+   "source": {
+    "title": "Why Does My Dog Put Their Paw On Me?",
+    "url": "https://www.akc.org/expert-advice/advice/why-does-my-dog-put-paw-on-me/"
+   }
+  },
+  {
+   "id": "puppy_teeth_arrive_at_two_weeks",
+   "topic": "puppies",
+   "text": "Puppies get their baby teeth far earlier than human babies do, starting as young as 2 weeks old.",
+   "source": {
+    "title": "Puppy Teething and Nipping: A Survival Guide",
+    "url": "https://www.akc.org/expert-advice/health/puppy-teething-and-nipping/"
+   }
+  },
+  {
+   "id": "us_has_most_pet_dogs",
+   "topic": "history",
+   "text": "The United States is home to more than 75 million pet dogs, more than any other country.",
+   "source": {
+    "title": "30 Fun and Fascinating Dog Facts",
+    "url": "https://www.akc.org/expert-advice/lifestyle/dog-facts/"
+   }
+  },
+  {
+   "id": "clipping_changes_how_hair_grows",
+   "topic": "care",
+   "text": "Cutting a dog's hair with clippers can change how it grows back and how it lies on the coat.",
+   "source": {
+    "title": "How Long Until My Dog Grows Back Her Thick Winter Coat?",
+    "url": "https://www.akc.org/expert-advice/health/how-long-until-dog-winter-coat-growth/"
+   }
+  },
+  {
+   "id": "infections_top_cause_of_dog_pink_eye",
+   "topic": "health",
+   "text": "Pink eye in dogs usually comes from bacterial or viral infections; irritants such as smoke, and allergens, are the next most likely culprits.",
+   "source": {
+    "title": "Can Dogs Get Pink Eye?",
+    "url": "https://www.akc.org/expert-advice/health/can-dogs-get-pink-eye/"
+   }
+  },
+  {
+   "id": "dogs_do_not_shed_emotional_tears",
+   "topic": "body",
+   "text": "Dogs have tear ducts, but there's no scientific evidence they shed tears over feelings; emotional crying seems to be a human thing.",
+   "source": {
+    "title": "Can Dogs Cry? Do Dogs Cry Tears?",
+    "url": "https://www.akc.org/expert-advice/health/do-dogs-cry/"
+   }
+  },
+  {
+   "id": "dogs_curl_up_to_protect_organs",
+   "topic": "behavior",
+   "text": "Dogs often sleep curled in a ball to shield their vital organs, a habit left over from when wild ancestors faced predators.",
+   "source": {
+    "title": "30 Fun and Fascinating Dog Facts",
+    "url": "https://www.akc.org/expert-advice/lifestyle/dog-facts/"
+   }
+  },
+  {
+   "id": "dogs_have_taste_buds_for_water",
+   "topic": "senses",
+   "text": "Dogs have taste buds tuned specifically to water. Cats and other carnivores have them too, but humans don't.",
+   "source": {
+    "title": "Can Dogs Taste?",
+    "url": "https://www.akc.org/expert-advice/lifestyle/can-dogs-taste/"
+   }
+  },
+  {
+   "id": "dog_dreams_peak_in_puppies_and_seniors",
+   "topic": "mind",
+   "text": "Every dog dreams, but puppies and seniors do so more often than dogs in their prime.",
+   "source": {
+    "title": "30 Fun and Fascinating Dog Facts",
+    "url": "https://www.akc.org/expert-advice/lifestyle/dog-facts/"
+   }
+  },
+  {
+   "id": "paw_touch_opens_a_conversation",
+   "topic": "communication",
+   "text": "A paw placed on you often works like a person saying \"uh\" or raising a hand: it's a dog's way of starting a conversation.",
+   "source": {
+    "title": "Why Does My Dog Put Their Paw On Me?",
+    "url": "https://www.akc.org/expert-advice/advice/why-does-my-dog-put-paw-on-me/"
+   }
+  },
+  {
+   "id": "adult_dogs_have_42_teeth",
+   "topic": "puppies",
+   "text": "Around 3 to 4 months, a puppy begins losing baby teeth, making way for 42 adult teeth, roughly 10 more than humans have.",
+   "source": {
+    "title": "Puppy Teething and Nipping: A Survival Guide",
+    "url": "https://www.akc.org/expert-advice/health/puppy-teething-and-nipping/"
+   }
+  },
+  {
+   "id": "police_dogs_trained_to_find_hard_drives",
+   "topic": "history",
+   "text": "In 2013, Connecticut State Police began teaching dogs to sniff out hidden hard drives, phones, and other electronic storage devices.",
+   "source": {
+    "title": "Can Dogs Detect Cybercrime and Pornography?",
+    "url": "https://www.akc.org/expert-advice/news/can-dogs-detect-cybercrime/"
+   }
+  },
+  {
+   "id": "meat_heavy_diet_calcium_deficiency",
+   "topic": "care",
+   "text": "Feeding a dog mostly meat can lead to calcium deficiency, according to the Merck Veterinary Manual.",
+   "source": {
+    "title": "Do Dogs Need Meat in Their Diets?",
+    "url": "https://www.akc.org/expert-advice/nutrition/do-dogs-need-meat-in-their-diets/"
+   }
+  },
+  {
+   "id": "one_eye_pink_eye_has_local_causes",
+   "topic": "health",
+   "text": "When pink eye shows up in just one eye, a foreign object, an inflamed tear sac, or dry eye may be behind it.",
+   "source": {
+    "title": "Can Dogs Get Pink Eye?",
+    "url": "https://www.akc.org/expert-advice/health/can-dogs-get-pink-eye/"
+   }
+  },
+  {
+   "id": "dog_tears_drain_toward_nose_and_throat",
+   "topic": "body",
+   "text": "Unlike in people, the fluid that keeps a dog's eyes clean drains back toward the throat and nose.",
+   "source": {
+    "title": "Can Dogs Cry? Do Dogs Cry Tears?",
+    "url": "https://www.akc.org/expert-advice/health/do-dogs-cry/"
+   }
+  },
+  {
+   "id": "many_us_dogs_sleep_in_owners_beds",
+   "topic": "behavior",
+   "text": "About 45 percent of dogs in the United States sleep in their owner's bed.",
+   "source": {
+    "title": "30 Fun and Fascinating Dog Facts",
+    "url": "https://www.akc.org/expert-advice/lifestyle/dog-facts/"
+   }
+  },
+  {
+   "id": "water_taste_buds_sharpen_after_salty_food",
+   "topic": "senses",
+   "text": "A dog's water taste buds sit right at the tongue's tip, where it curls to lap, and grow more sensitive after salty or sugary food.",
+   "source": {
+    "title": "Can Dogs Taste?",
+    "url": "https://www.akc.org/expert-advice/lifestyle/can-dogs-taste/"
+   }
+  },
+  {
+   "id": "dogs_show_unrewarded_kindness",
+   "topic": "mind",
+   "text": "One study suggests dogs belong to a small group of animals that are kind to others voluntarily, with no reward in it for them.",
+   "source": {
+    "title": "30 Fun and Fascinating Dog Facts",
+    "url": "https://www.akc.org/expert-advice/lifestyle/dog-facts/"
+   }
+  },
+  {
+   "id": "tail_flagging_signals_ready_to_mate",
+   "topic": "communication",
+   "text": "A female in heat who is ready to mate may \"flag\" her tail, holding it off to one side, when she meets a male.",
+   "source": {
+    "title": "How Long Are Dogs in Heat?",
+    "url": "https://www.akc.org/expert-advice/health/how-long-dogs-in-heat/"
+   }
+  },
+  {
+   "id": "puppies_swallow_most_baby_teeth",
+   "topic": "puppies",
+   "text": "Most puppies swallow the bulk of their baby teeth as they come out, though now and then you might find one on the floor.",
+   "source": {
+    "title": "Puppy Teething and Nipping: A Survival Guide",
+    "url": "https://www.akc.org/expert-advice/health/puppy-teething-and-nipping/"
+   }
+  },
+  {
+   "id": "first_dog_show_newcastle_1859",
+   "topic": "history",
+   "text": "Dog shows began in 1859 in Newcastle, England, where 27 Setters and 23 Pointers were shown as part of a yearly cattle show.",
+   "source": {
+    "title": "History of Conformation Dog Shows: The Evolution of Showing Dogs",
+    "url": "https://www.akc.org/expert-advice/sports/history-of-conformation/"
+   }
+  },
+  {
+   "id": "asphalt_hits_135_at_86_degrees",
+   "topic": "care",
+   "text": "On an 86°F day, asphalt can heat up to around 135°F, far hotter than the air feels.",
+   "source": {
+    "title": "How Hot Is Too Hot for a Dog’s Paws?",
+    "url": "https://www.akc.org/expert-advice/health/dog-paws-hot-pavement/"
+   }
+  },
+  {
+   "id": "flat_faced_dogs_overheat_more_easily",
+   "topic": "health",
+   "text": "Short-nosed, flat-faced dogs run an especially high heatstroke risk since they can't shed heat as efficiently as other dogs.",
+   "source": {
+    "title": "Do Dogs Sweat? You May Be Surprised by the Answer",
+    "url": "https://www.akc.org/expert-advice/health/do-dogs-sweat/"
+   }
+  },
+  {
+   "id": "dogs_sweat_through_paw_pads",
+   "topic": "body",
+   "text": "Dogs do sweat, mainly from glands in their paw pads, which is why you may spot damp paw prints on a hot day.",
+   "source": {
+    "title": "Do Dogs Sweat? You May Be Surprised by the Answer",
+    "url": "https://www.akc.org/expert-advice/health/do-dogs-sweat/"
+   }
+  },
+  {
+   "id": "shoe_greeting_rewarded_by_attention",
+   "topic": "behavior",
+   "text": "A dog that greets you holding a shoe may be acting on a natural urge to grab and carry things, an urge your attention can reinforce.",
+   "source": {
+    "title": "Why Does My Dog Bring a Shoe While Greeting Me?",
+    "url": "https://www.akc.org/expert-advice/lifestyle/why-does-my-dog-bring-a-shoe-while-greeting-me/"
+   }
+  },
+  {
+   "id": "dogs_lack_a_craving_for_salt",
+   "topic": "senses",
+   "text": "Dogs don't crave salt the way people do, likely because their ancestors' mostly-meat diet was already salty.",
+   "source": {
+    "title": "Can Dogs Taste?",
+    "url": "https://www.akc.org/expert-advice/lifestyle/can-dogs-taste/"
+   }
+  },
+  {
+   "id": "dogs_comfort_crying_strangers_too",
+   "topic": "mind",
+   "text": "In one study, dogs went to a person pretending to cry whether it was their owner or a stranger, hinting they respond to the emotion itself.",
+   "source": {
+    "title": "Do Dogs Really Know When We're Upset?",
+    "url": "https://www.akc.org/expert-advice/news/do-dogs-really-know-when-were-upset/"
+   }
+  },
+  {
+   "id": "dogs_sneeze_to_signal_play",
+   "topic": "communication",
+   "text": "A sneeze during play can be a dog's way of saying it's all in fun.",
+   "source": {
+    "title": "Why Does My Dog Keep Sneezing? Why Dogs Sneeze",
+    "url": "https://www.akc.org/expert-advice/health/why-do-dogs-sneeze/"
+   }
+  },
+  {
+   "id": "puppy_playmates_yelp_to_teach_gentle_bites",
+   "topic": "puppies",
+   "text": "Puppies learn how hard is too hard partly from playmates, who let out a loud yelp when a nip hurts.",
+   "source": {
+    "title": "Puppy Teething and Nipping: A Survival Guide",
+    "url": "https://www.akc.org/expert-advice/health/puppy-teething-and-nipping/"
+   }
+  },
+  {
+   "id": "first_dog_show_prizes_were_guns",
+   "topic": "history",
+   "text": "Winners at the very first dog show didn't get ribbons; they took home guns.",
+   "source": {
+    "title": "History of Conformation Dog Shows: The Evolution of Showing Dogs",
+    "url": "https://www.akc.org/expert-advice/sports/history-of-conformation/"
+   }
+  },
+  {
+   "id": "small_dogs_live_longer_on_average",
+   "topic": "care",
+   "text": "Lifetime-cost estimates assume small dogs live about 15 years on average, medium dogs about 13, and large dogs about 10.",
+   "source": {
+    "title": "How Much Will You Spend on Your Dog in Their Lifetime?",
+    "url": "https://www.akc.org/expert-advice/lifestyle/how-much-spend-on-dog-in-lifetime/"
+   }
+  },
+  {
+   "id": "allergies_cause_less_dog_sneezing",
+   "topic": "health",
+   "text": "Allergies are behind sneezing less often in dogs than in people, although they can still be the cause.",
+   "source": {
+    "title": "Why Does My Dog Keep Sneezing? Why Dogs Sneeze",
+    "url": "https://www.akc.org/expert-advice/health/why-do-dogs-sneeze/"
+   }
+  },
+  {
+   "id": "apocrine_glands_send_scent_not_cool",
+   "topic": "body",
+   "text": "Some of a dog's \"sweat\" glands, spread all over the body, do no cooling at all; they release pheromones that share scent information.",
+   "source": {
+    "title": "Do Dogs Sweat? You May Be Surprised by the Answer",
+    "url": "https://www.akc.org/expert-advice/health/do-dogs-sweat/"
+   }
+  },
+  {
+   "id": "assistance_dog_dropouts_become_detectors",
+   "topic": "behavior",
+   "text": "Many electronics-sniffing police dogs first trained as assistance dogs and washed out over quirks, like chasing small animals, that don't matter in detection work.",
+   "source": {
+    "title": "Can Dogs Detect Cybercrime and Pornography?",
+    "url": "https://www.akc.org/expert-advice/news/can-dogs-detect-cybercrime/"
+   }
+  },
+  {
+   "id": "without_smell_dogs_cant_tell_meats_apart",
+   "topic": "senses",
+   "text": "Without smell, a dog can tell meat from non-meat foods, but can't tell chicken from beef, fish, or pork.",
+   "source": {
+    "title": "Can Dogs Taste?",
+    "url": "https://www.akc.org/expert-advice/lifestyle/can-dogs-taste/"
+   }
+  },
+  {
+   "id": "dog_brains_light_up_with_similar_emotions",
+   "topic": "mind",
+   "text": "According to one expert, brain scans show that matching regions of a dog's brain activate when they feel emotions like ours.",
+   "source": {
+    "title": "Do Dogs Grieve the Loss of Their Owners?",
+    "url": "https://www.akc.org/expert-advice/training/do-dogs-grieve-human-owners/"
+   }
+  },
+  {
+   "id": "hearing_a_known_persons_yawn_is_contagious",
+   "topic": "communication",
+   "text": "Just hearing a human yawn can set off a yawn in a dog, and it's four times as likely when the yawner is someone the dog knows.",
+   "source": {
+    "title": "30 Fun and Fascinating Dog Facts",
+    "url": "https://www.akc.org/expert-advice/lifestyle/dog-facts/"
+   }
+  },
+  {
+   "id": "all_puppies_are_born_deaf",
+   "topic": "puppies",
+   "text": "Every puppy, whatever the breed, is born deaf.",
+   "source": {
+    "title": "30 Fun and Fascinating Dog Facts",
+    "url": "https://www.akc.org/expert-advice/lifestyle/dog-facts/"
+   }
+  },
+  {
+   "id": "first_national_kennel_club_1873",
+   "topic": "history",
+   "text": "The world's first national kennel club was founded in Britain in 1873 to bring consistent rules to dog shows and field trials.",
+   "source": {
+    "title": "History of Conformation Dog Shows: The Evolution of Showing Dogs",
+    "url": "https://www.akc.org/expert-advice/sports/history-of-conformation/"
+   }
+  },
+  {
+   "id": "routine_vet_care_yearly_cost",
+   "topic": "care",
+   "text": "Routine vet care, including checkups, vaccines, lab tests and dental care, can run roughly $700 to $1,500 a year, before any emergencies.",
+   "source": {
+    "title": "How Much Will You Spend on Your Dog in Their Lifetime?",
+    "url": "https://www.akc.org/expert-advice/lifestyle/how-much-spend-on-dog-in-lifetime/"
+   }
+  },
+  {
+   "id": "nasal_mites_live_in_dog_noses",
+   "topic": "health",
+   "text": "Nasal mites are tiny white parasites, only about 1 to 1.5 mm long, that can live inside a dog's nasal passages.",
+   "source": {
+    "title": "Why Does My Dog Keep Sneezing? Why Dogs Sneeze",
+    "url": "https://www.akc.org/expert-advice/health/why-do-dogs-sneeze/"
+   }
+  },
+  {
+   "id": "panting_evaporates_moisture_from_lungs",
+   "topic": "body",
+   "text": "Panting cools a dog by evaporating moisture off the tongue, the nasal passages, and even the lining of the lungs.",
+   "source": {
+    "title": "Do Dogs Sweat? You May Be Surprised by the Answer",
+    "url": "https://www.akc.org/expert-advice/health/do-dogs-sweat/"
+   }
+  },
+  {
+   "id": "fear_contagion_in_dogs",
+   "topic": "behavior",
+   "text": "Sensing alarm in a companion is called fear contagion; it helps group-living animals, since a danger to one is a danger to all.",
+   "source": {
+    "title": "Can Dogs Sense Stress?",
+    "url": "https://www.akc.org/expert-advice/advice/can-dogs-sense-stress/"
+   }
+  },
+  {
+   "id": "dog_noses_sense_heat",
+   "topic": "senses",
+   "text": "A dog's nose can sense heat and thermal radiation, which helps explain how blind or deaf dogs can still hunt.",
+   "source": {
+    "title": "30 Fun and Fascinating Dog Facts",
+    "url": "https://www.akc.org/expert-advice/lifestyle/dog-facts/"
+   }
+  },
+  {
+   "id": "dogs_notice_loss_through_routine_and_senses",
+   "topic": "mind",
+   "text": "Dogs may sense a loss through a changed routine and the missing sight, sound, or smell of someone who is gone.",
+   "source": {
+    "title": "Do Dogs Grieve the Loss of Their Owners?",
+    "url": "https://www.akc.org/expert-advice/training/do-dogs-grieve-human-owners/"
+   }
+  },
+  {
+   "id": "anal_sac_scent_holds_64_compounds",
+   "topic": "communication",
+   "text": "One study found 64 compounds in dogs' anal sac fluid, with the mix differing between males and females and from dog to dog.",
+   "source": {
+    "title": "Why Do Dogs Sniff Each Other's Butts?",
+    "url": "https://www.akc.org/expert-advice/training/why-do-dogs-sniff-butts/"
+   }
+  },
+  {
+   "id": "newborn_puppies_rely_on_their_noses",
+   "topic": "puppies",
+   "text": "Puppies can't see or hear for their first few weeks, but their noses work from the moment they're born.",
+   "source": {
+    "title": "Why Do Dogs Sniff Each Other's Butts?",
+    "url": "https://www.akc.org/expert-advice/training/why-do-dogs-sniff-butts/"
+   }
+  },
+  {
+   "id": "akc_founded_by_12_clubs_in_1884",
+   "topic": "history",
+   "text": "In 1884, representatives of 12 dog clubs met in Philadelphia and created the American Kennel Club.",
+   "source": {
+    "title": "History of Conformation Dog Shows: The Evolution of Showing Dogs",
+    "url": "https://www.akc.org/expert-advice/sports/history-of-conformation/"
+   }
+  },
+  {
+   "id": "treat_rule_counts_calories",
+   "topic": "care",
+   "text": "The 10% treat guideline is about calories, not the number of treats, and it includes training rewards and table scraps.",
+   "source": {
+    "title": "How Many Treats Can Your Dog Have?",
+    "url": "https://www.akc.org/expert-advice/nutrition/how-many-treats-can-dog-have/"
+   }
+  },
+  {
+   "id": "reverse_sneezing_is_mostly_harmless",
+   "topic": "health",
+   "text": "Reverse sneezing is a common and relatively harmless reaction to irritation at the back of a dog's nasal passages.",
+   "source": {
+    "title": "Why Does My Dog Keep Sneezing? Why Dogs Sneeze",
+    "url": "https://www.akc.org/expert-advice/health/why-do-dogs-sneeze/"
+   }
+  },
+  {
+   "id": "dogs_release_heat_through_ears_and_face",
+   "topic": "body",
+   "text": "Dogs also shed heat by widening blood vessels, especially in the ears and face, so warm blood passes close to the skin.",
+   "source": {
+    "title": "Do Dogs Sweat? You May Be Surprised by the Answer",
+    "url": "https://www.akc.org/expert-advice/health/do-dogs-sweat/"
+   }
+  },
+  {
+   "id": "sirens_make_dogs_howl",
+   "topic": "behavior",
+   "text": "Sirens and certain musical notes often get dogs howling, perhaps because the wail sounds like a howl worth joining.",
+   "source": {
+    "title": "Why Do Dogs Howl?",
+    "url": "https://www.akc.org/expert-advice/advice/why-do-dogs-howl/"
+   }
+  },
+  {
+   "id": "dogs_see_blue_and_yellow",
+   "topic": "senses",
+   "text": "Dogs aren't color-blind: blue and yellow are colors they can see.",
+   "source": {
+    "title": "30 Fun and Fascinating Dog Facts",
+    "url": "https://www.akc.org/expert-advice/lifestyle/dog-facts/"
+   }
+  },
+  {
+   "id": "stress_odor_makes_dogs_hesitant",
+   "topic": "mind",
+   "text": "One study found that when dogs smelled human stress, they were slower and less willing to check a bowl that might hold a treat.",
+   "source": {
+    "title": "Can Dogs Sense Stress?",
+    "url": "https://www.akc.org/expert-advice/advice/can-dogs-sense-stress/"
+   }
+  },
+  {
+   "id": "dog_poop_carries_a_scent_message",
+   "topic": "communication",
+   "text": "Each bowel movement squeezes a dog's anal sacs, scenting the poop so it works as a chemical message for other dogs.",
+   "source": {
+    "title": "Why Do Dogs Sniff Each Other's Butts?",
+    "url": "https://www.akc.org/expert-advice/training/why-do-dogs-sniff-butts/"
+   }
+  },
+  {
+   "id": "mother_dogs_clean_up_puppy_waste",
+   "topic": "puppies",
+   "text": "Eating poop is called coprophagia, and for mother dogs it's normal: they consume their young puppies' feces and urine.",
+   "source": {
+    "title": "Why Do Dogs Eat Cat Poop?",
+    "url": "https://www.akc.org/expert-advice/training/why-does-my-dog-eat-cat-poop/"
+   }
+  },
+  {
+   "id": "hounds_once_counted_as_sporting_dogs",
+   "topic": "history",
+   "text": "When AKC group judging began in 1924 there were only five groups, and hounds were lumped in with the sporting dogs.",
+   "source": {
+    "title": "History of Conformation Dog Shows: The Evolution of Showing Dogs",
+    "url": "https://www.akc.org/expert-advice/sports/history-of-conformation/"
+   }
+  },
+  {
+   "id": "kcal_means_calories_on_dog_food",
+   "topic": "care",
+   "text": "On pet food labels, kcal and calories are used interchangeably, so a food listing 364 kcal per cup just has 364 calories per cup.",
+   "source": {
+    "title": "How Many Treats Can Your Dog Have?",
+    "url": "https://www.akc.org/expert-advice/nutrition/how-many-treats-can-dog-have/"
+   }
+  },
+  {
+   "id": "foxtails_can_travel_into_the_nose",
+   "topic": "health",
+   "text": "A foxtail seed can burrow from the skin into a dog's nasal cavity, setting off long bouts of sneezing.",
+   "source": {
+    "title": "Why Does My Dog Keep Sneezing? Why Dogs Sneeze",
+    "url": "https://www.akc.org/expert-advice/health/why-do-dogs-sneeze/"
+   }
+  },
+  {
+   "id": "dog_coat_insulates_in_heat_and_cold",
+   "topic": "body",
+   "text": "A healthy coat works as insulation, trapping air that holds warmth in during winter and helps keep a dog cooler in summer.",
+   "source": {
+    "title": "Do Dogs Sweat? You May Be Surprised by the Answer",
+    "url": "https://www.akc.org/expert-advice/health/do-dogs-sweat/"
+   }
+  },
+  {
+   "id": "most_grass_eating_dogs_do_not_vomit",
+   "topic": "behavior",
+   "text": "In a small UC Davis study, only about 22% of grass-eating dogs vomited often afterward, and researchers called the habit normal.",
+   "source": {
+    "title": "Why Does My Dog Eat Grass?",
+    "url": "https://www.akc.org/expert-advice/advice/why-does-my-dog-eat-grass/"
+   }
+  },
+  {
+   "id": "dog_noses_have_300_million_receptors",
+   "topic": "senses",
+   "text": "A dog's nose can hold as many as 300 million scent receptors, versus about 5 million in a human nose.",
+   "source": {
+    "title": "30 Fun and Fascinating Dog Facts",
+    "url": "https://www.akc.org/expert-advice/lifestyle/dog-facts/"
+   }
+  },
+  {
+   "id": "dog_laughter_calms_shelter_dogs",
+   "topic": "mind",
+   "text": "A classic study found that recordings of dog laughter could ease stress behaviors in shelter dogs and encourage friendly behavior.",
+   "source": {
+    "title": "Do Dogs Have a Sense of Humor?",
+    "url": "https://www.akc.org/expert-advice/family-dog/do-dogs-find-things-funny/"
+   }
+  },
+  {
+   "id": "happy_voices_set_tails_wagging",
+   "topic": "communication",
+   "text": "Dogs read your mood from your voice: happy tones tend to bring on tail wagging, while sad or fearful ones can make a dog yawn.",
+   "source": {
+    "title": "Can Dogs Sense Stress?",
+    "url": "https://www.akc.org/expert-advice/advice/can-dogs-sense-stress/"
+   }
+  },
+  {
+   "id": "puppy_coat_differs_from_adult",
+   "topic": "puppies",
+   "text": "A puppy's coat often feels quite different from an adult's, and many dogs shed one coat as the other grows in.",
+   "source": {
+    "title": "How Long Until My Dog Grows Back Her Thick Winter Coat?",
+    "url": "https://www.akc.org/expert-advice/health/how-long-until-dog-winter-coat-growth/"
+   }
+  },
+  {
+   "id": "herding_group_created_in_1983",
+   "topic": "history",
+   "text": "Herding breeds got their own AKC group only in 1983; before that they belonged to the Working Group.",
+   "source": {
+    "title": "History of Conformation Dog Shows: The Evolution of Showing Dogs",
+    "url": "https://www.akc.org/expert-advice/sports/history-of-conformation/"
+   }
+  },
+  {
+   "id": "small_dogs_have_tiny_treat_budget",
+   "topic": "care",
+   "text": "A small dog eating about 182 calories a day has just around 18 calories left for treats, so one rich snack can blow the budget.",
+   "source": {
+    "title": "How Many Treats Can Your Dog Have?",
+    "url": "https://www.akc.org/expert-advice/nutrition/how-many-treats-can-dog-have/"
+   }
+  },
+  {
+   "id": "petting_lowers_blood_pressure_for_both",
+   "topic": "health",
+   "text": "Petting a dog lowers a person's blood pressure, and the dog's blood pressure goes down as well.",
+   "source": {
+    "title": "30 Fun and Fascinating Dog Facts",
+    "url": "https://www.akc.org/expert-advice/lifestyle/dog-facts/"
+   }
+  },
+  {
+   "id": "anestrus_rest_phase_lasts_months",
+   "topic": "body",
+   "text": "A female dog's reproductive cycle has four phases, and the resting phase, called anestrus, lasts about four to six months.",
+   "source": {
+    "title": "How Long Are Dogs in Heat?",
+    "url": "https://www.akc.org/expert-advice/health/how-long-dogs-in-heat/"
+   }
+  },
+  {
+   "id": "dogs_like_fresh_spring_grass",
+   "topic": "behavior",
+   "text": "Some dogs simply enjoy how wet grass tastes and feels, especially the new shoots that come up in spring.",
+   "source": {
+    "title": "Why Does My Dog Eat Grass?",
+    "url": "https://www.akc.org/expert-advice/advice/why-does-my-dog-eat-grass/"
+   }
+  },
+  {
+   "id": "dogs_smell_chemical_in_electronics",
+   "topic": "senses",
+   "text": "Electronic storage devices contain a chemical called TPPO whose odor is too faint for people to notice, yet trained dogs can sniff it out.",
+   "source": {
+    "title": "Can Dogs Detect Cybercrime and Pornography?",
+    "url": "https://www.akc.org/expert-advice/news/can-dogs-detect-cybercrime/"
+   }
+  },
+  {
+   "id": "your_laughter_rewards_your_dog",
+   "topic": "mind",
+   "text": "For a bonded dog, your laughter acts as a reward, so antics that make you laugh tend to be repeated.",
+   "source": {
+    "title": "Do Dogs Have a Sense of Humor?",
+    "url": "https://www.akc.org/expert-advice/family-dog/do-dogs-find-things-funny/"
+   }
+  },
+  {
+   "id": "dogs_bark_far_more_than_wolves",
+   "topic": "communication",
+   "text": "Dogs bark far more than wolves do, so their howls may carry a somewhat different meaning too.",
+   "source": {
+    "title": "Why Do Dogs Howl?",
+    "url": "https://www.akc.org/expert-advice/advice/why-do-dogs-howl/"
+   }
+  },
+  {
+   "id": "puppies_have_28_baby_teeth",
+   "topic": "puppies",
+   "text": "Just like people, dogs get two sets of teeth; puppies start with 28 baby teeth that can make their gums sore.",
+   "source": {
+    "title": "Puppy Teething Pain? There’s a Toy to Help With That",
+    "url": "https://www.akc.org/expert-advice/health/puppy-teething-pain-toy/"
+   }
+  },
+  {
+   "id": "k9_corps_recruited_family_pets",
+   "topic": "history",
+   "text": "U.S. military dogs became official in 1942, when a group called Dogs for Defense began recruiting the public's pets for the K-9 Corps.",
+   "source": {
+    "title": "Military Working Dogs: Canine War Heroes Through History",
+    "url": "https://www.akc.org/expert-advice/news/war-dogs-military-history/"
+   }
+  },
+  {
+   "id": "swimming_is_low_impact_for_dogs",
+   "topic": "care",
+   "text": "Swimming is low-impact exercise, which makes it a good workout for dogs with achy or troubled joints.",
+   "source": {
+    "title": "How Much Exercise Does a Dog Need Every Day?",
+    "url": "https://www.akc.org/expert-advice/health/how-much-exercise-does-dog-need/"
+   }
+  },
+  {
+   "id": "yellow_foam_means_empty_stomach",
+   "topic": "health",
+   "text": "Yellow foam a dog brings up is usually bile from an empty stomach, and some dogs may eat grass to help get it out.",
+   "source": {
+    "title": "Why Does My Dog Eat Grass?",
+    "url": "https://www.akc.org/expert-advice/advice/why-does-my-dog-eat-grass/"
+   }
+  },
+  {
+   "id": "most_females_cycle_twice_a_year",
+   "topic": "body",
+   "text": "Most female dogs come into heat twice a year, but some primitive breeds, like the Basenji, cycle only once a year.",
+   "source": {
+    "title": "How Long Are Dogs in Heat?",
+    "url": "https://www.akc.org/expert-advice/health/how-long-dogs-in-heat/"
+   }
+  },
+  {
+   "id": "dogs_roll_on_backs_to_wear_scent",
+   "topic": "behavior",
+   "text": "Dogs usually roll in stinky things on their backs and shoulders, which suggests they want to wear the smell, not mark it.",
+   "source": {
+    "title": "Why Does My Dog Roll in Dead Animals and Other Stinky Things?",
+    "url": "https://www.akc.org/expert-advice/advice/why-does-my-dog-roll-around-where-something-has-died/"
+   }
+  },
+  {
+   "id": "vomeronasal_organ_detects_pheromones",
+   "topic": "senses",
+   "text": "Dogs have a second scent system, the vomeronasal organ above the roof of the mouth, that picks up pheromones used in communication.",
+   "source": {
+    "title": "Why Do Dogs Sniff Each Other's Butts?",
+    "url": "https://www.akc.org/expert-advice/training/why-do-dogs-sniff-butts/"
+   }
+  },
+  {
+   "id": "dogs_replay_their_day_in_dreams",
+   "topic": "mind",
+   "text": "Scientists believe dogs dream a lot like we do, replaying bits of their day while they sleep.",
+   "source": {
+    "title": "Do Dogs Dream?",
+    "url": "https://www.akc.org/expert-advice/lifestyle/do-dogs-dream/"
+   }
+  },
+  {
+   "id": "dog_howl_says_here_i_am",
+   "topic": "communication",
+   "text": "Scientists aren't entirely sure why dogs howl, but it seems to be a social call that roughly means \"Here I am\" to anyone listening.",
+   "source": {
+    "title": "Why Do Dogs Howl?",
+    "url": "https://www.akc.org/expert-advice/advice/why-do-dogs-howl/"
+   }
+  },
+  {
+   "id": "adult_teeth_set_by_nine_months",
+   "topic": "puppies",
+   "text": "A puppy's adult teeth are usually fully in by around nine months of age.",
+   "source": {
+    "title": "Puppy Teething Pain? There’s a Toy to Help With That",
+    "url": "https://www.akc.org/expert-advice/health/puppy-teething-pain-toy/"
+   }
+  },
+  {
+   "id": "ww2_war_dogs_mostly_donated",
+   "topic": "history",
+   "text": "By the end of World War II, Dogs for Defense had supplied about 18,000 of the U.S. military's 20,000 dogs.",
+   "source": {
+    "title": "Military Working Dogs: Canine War Heroes Through History",
+    "url": "https://www.akc.org/expert-advice/news/war-dogs-military-history/"
+   }
+  },
+  {
+   "id": "healthy_weight_waist_and_ribs",
+   "topic": "care",
+   "text": "A dog at a good weight usually has a visible waist, looks well-proportioned, and has ribs you can feel.",
+   "source": {
+    "title": "How Much Should I Feed My Dog?",
+    "url": "https://www.akc.org/expert-advice/nutrition/how-much-should-i-feed-my-dog/"
+   }
+  },
+  {
+   "id": "pica_eating_non_food_items",
+   "topic": "health",
+   "text": "Pica is a condition in which dogs compulsively eat things that aren't food, like rocks or fabric, and it's sometimes tied to diet gaps.",
+   "source": {
+    "title": "Why Does My Dog Eat Grass?",
+    "url": "https://www.akc.org/expert-advice/advice/why-does-my-dog-eat-grass/"
+   }
+  },
+  {
+   "id": "dogs_do_not_go_through_menopause",
+   "topic": "body",
+   "text": "Dogs don't go through menopause: unspayed females keep having heat cycles, and can still get pregnant, well into old age.",
+   "source": {
+    "title": "How Long Are Dogs in Heat?",
+    "url": "https://www.akc.org/expert-advice/health/how-long-dogs-in-heat/"
+   }
+  },
+  {
+   "id": "dogs_lounge_when_alone_in_yard",
+   "topic": "behavior",
+   "text": "Left on their own in a yard, most dogs spend lots of time lounging in favorite spots; they usually need a person to get them moving.",
+   "source": {
+    "title": "Dog Myths Debunked: Can Dogs Get All the Exercise They Need in the Backyard?",
+    "url": "https://www.akc.org/expert-advice/health/dog-myths-debunked-exercise-in-backyard/"
+   }
+  },
+  {
+   "id": "dogs_detect_odor_in_a_trillion_particles",
+   "topic": "senses",
+   "text": "A dog can pick up one or two odor molecules among a trillion particles of air.",
+   "source": {
+    "title": "Why Do Dogs Sniff Each Other's Butts?",
+    "url": "https://www.akc.org/expert-advice/training/why-do-dogs-sniff-butts/"
+   }
+  },
+  {
+   "id": "small_dogs_dream_more_often",
+   "topic": "mind",
+   "text": "One expert notes that small dogs tend to dream more often than large dogs, starting a new dream about every ten minutes.",
+   "source": {
+    "title": "Do Dogs Dream?",
+    "url": "https://www.akc.org/expert-advice/lifestyle/do-dogs-dream/"
+   }
+  },
+  {
+   "id": "ancient_breeds_howl_more",
+   "topic": "communication",
+   "text": "One study found that ancient breeds genetically closest to wolves, such as Basenjis and Huskies, howl more often than newer breeds.",
+   "source": {
+    "title": "Why Do Dogs Howl?",
+    "url": "https://www.akc.org/expert-advice/advice/why-do-dogs-howl/"
+   }
+  },
+  {
+   "id": "puppies_and_seniors_dream_more",
+   "topic": "puppies",
+   "text": "Young puppies and older dogs are reported to dream more than dogs in middle age.",
+   "source": {
+    "title": "Do Dogs Dream?",
+    "url": "https://www.akc.org/expert-advice/lifestyle/do-dogs-dream/"
+   }
+  },
+  {
+   "id": "robbys_law_lets_war_dogs_be_adopted",
+   "topic": "history",
+   "text": "Since a 2000 law known as Robby's Law, retired U.S. military dogs can be adopted by former handlers, police agencies, and others.",
+   "source": {
+    "title": "Military Working Dogs: Canine War Heroes Through History",
+    "url": "https://www.akc.org/expert-advice/news/war-dogs-military-history/"
+   }
+  },
+  {
+   "id": "scent_games_build_confidence",
+   "topic": "care",
+   "text": "Scent-work games can help build confidence in fearful or nervous dogs, and searching tires out both body and mind.",
+   "source": {
+    "title": "How to Unleash Your Dog’s Super Sense of Smell",
+    "url": "https://www.akc.org/expert-advice/lifestyle/how-to-unleash-your-dogs-super-sense-of-smell/"
+   }
+  },
+  {
+   "id": "healthy_dogs_can_carry_salmonella",
+   "topic": "health",
+   "text": "A dog can spread Salmonella in its stool and saliva while showing no signs of illness at all.",
+   "source": {
+    "title": "Food Poisoning in Dogs: What to Know",
+    "url": "https://www.akc.org/expert-advice/health/can-dogs-get-food-poisoning/"
+   }
+  },
+  {
+   "id": "female_dogs_born_with_lifetime_eggs",
+   "topic": "body",
+   "text": "Female dogs start life with their full supply of eggs, and they tend to be most fertile between the ages of 2 and 4.",
+   "source": {
+    "title": "How Long Are Dogs in Heat?",
+    "url": "https://www.akc.org/expert-advice/health/how-long-dogs-in-heat/"
+   }
+  },
+  {
+   "id": "upset_dogs_prefer_grass_to_dirt",
+   "topic": "behavior",
+   "text": "According to one vet, dogs with tummy trouble are more likely to go for grass than for dirt.",
+   "source": {
+    "title": "Why Does My Dog Eat Dirt?",
+    "url": "https://www.akc.org/expert-advice/health/why-does-my-dog-eat-dirt/"
+   }
+  },
+  {
+   "id": "cat_poop_smells_like_cat_food_to_dogs",
+   "topic": "senses",
+   "text": "To a dog, cat poop probably smells a lot like cat food, which may explain those raids on the litter box.",
+   "source": {
+    "title": "Why Do Dogs Eat Cat Poop?",
+    "url": "https://www.akc.org/expert-advice/training/why-does-my-dog-eat-cat-poop/"
+   }
+  },
+  {
+   "id": "dreams_start_after_20_minutes",
+   "topic": "mind",
+   "text": "Dogs typically begin dreaming 10 to 20 minutes after dozing off; watch for eyes moving behind closed lids.",
+   "source": {
+    "title": "Do Dogs Dream?",
+    "url": "https://www.akc.org/expert-advice/lifestyle/do-dogs-dream/"
+   }
+  },
+  {
+   "id": "baying_announces_a_scent",
+   "topic": "communication",
+   "text": "Baying is a deep, drawn-out bark hounds use while hunting to tell people or other dogs they've found their quarry's scent.",
+   "source": {
+    "title": "Why Do Dogs Howl?",
+    "url": "https://www.akc.org/expert-advice/advice/why-do-dogs-howl/"
+   }
+  },
+  {
+   "id": "puppies_and_kittens_raised_together",
+   "topic": "puppies",
+   "text": "Puppies and kittens that meet while young are more likely to accept each other as they grow up.",
+   "source": {
+    "title": "Dog Myths Debunked: Do Dogs and Cats Hate Each Other?",
+    "url": "https://www.akc.org/expert-advice/training/dog-myths-debunked-dogs-really-hate-cats/"
+   }
+  },
+  {
+   "id": "dogs_raise_bomb_detection_to_80_percent",
+   "topic": "history",
+   "text": "The U.S. Defense Department has said ground patrols find about half of hidden roadside bombs on their own, but around 80 percent with dogs.",
+   "source": {
+    "title": "Military Working Dogs: Canine War Heroes Through History",
+    "url": "https://www.akc.org/expert-advice/news/war-dogs-military-history/"
+   }
+  },
+  {
+   "id": "many_dogs_sleep_in_owners_bed",
+   "topic": "care",
+   "text": "In an AKC survey, 45% of dog owners said their dog sleeps in their bed, while 20% use a crate and 17% give the dog its own bed.",
+   "source": {
+    "title": "Study: Sleeping With Pets May Be Beneficial",
+    "url": "https://www.akc.org/expert-advice/news/study-sleeping-with-pets-may-be-beneficial/"
+   }
+  },
+  {
+   "id": "aflatoxins_build_up_in_dogs",
+   "topic": "health",
+   "text": "Mold toxins called aflatoxins hit dogs especially hard, since many dogs eat one food for long periods and the toxins can accumulate.",
+   "source": {
+    "title": "Food Poisoning in Dogs: What to Know",
+    "url": "https://www.akc.org/expert-advice/health/can-dogs-get-food-poisoning/"
+   }
+  },
+  {
+   "id": "each_dog_nose_print_is_unique",
+   "topic": "body",
+   "text": "No two dogs share the same nose print; like a human fingerprint, each one is one of a kind.",
+   "source": {
+    "title": "30 Fun and Fascinating Dog Facts",
+    "url": "https://www.akc.org/expert-advice/lifestyle/dog-facts/"
+   }
+  },
+  {
+   "id": "dogs_copy_dirt_eating_habit",
+   "topic": "behavior",
+   "text": "Dogs can learn dirt eating from other dogs in the same household, so one dirt eater can become several.",
+   "source": {
+    "title": "Why Does My Dog Eat Dirt?",
+    "url": "https://www.akc.org/expert-advice/health/why-does-my-dog-eat-dirt/"
+   }
+  },
+  {
+   "id": "dogs_may_smell_the_time_of_day",
+   "topic": "senses",
+   "text": "One dog cognition researcher believes dogs may sense the time of day by smell, because the odors in a room shift as the day goes on.",
+   "source": {
+    "title": "Dogs Tell Time With Their Noses, Expert Says",
+    "url": "https://www.akc.org/expert-advice/news/dogs-tell-time-with-their-noses-expert-says/"
+   }
+  },
+  {
+   "id": "dreaming_pointers_go_on_point",
+   "topic": "mind",
+   "text": "Dreams can show a dog's working roots: a sleeping Pointer may go on point, and a Springer may flush a bird that isn't there.",
+   "source": {
+    "title": "Do Dogs Dream?",
+    "url": "https://www.akc.org/expert-advice/lifestyle/do-dogs-dream/"
+   }
+  },
+  {
+   "id": "rolling_shares_a_look_what_i_found",
+   "topic": "communication",
+   "text": "One theory says a dog that rolls in something smelly is bringing a \"look what I found\" message home to other dogs.",
+   "source": {
+    "title": "Why Does My Dog Roll in Dead Animals and Other Stinky Things?",
+    "url": "https://www.akc.org/expert-advice/advice/why-does-my-dog-roll-around-where-something-has-died/"
+   }
+  },
+  {
+   "id": "mother_dog_chews_umbilical_cord",
+   "topic": "puppies",
+   "text": "A mother dog usually chews through each newborn puppy's umbilical cord herself. The leftover stub dries and drops off within a few days.",
+   "source": {
+    "title": "Do Dogs Have Belly Buttons? Here's Where to Find Them",
+    "url": "https://www.akc.org/expert-advice/advice/do-dogs-have-belly-buttons/"
+   }
+  },
+  {
+   "id": "howling_does_not_predict_death",
+   "topic": "history",
+   "text": "Some cultures believe a dog's howl foretells a death, but there's no conclusive proof of any such link.",
+   "source": {
+    "title": "Why Do Dogs Howl?",
+    "url": "https://www.akc.org/expert-advice/advice/why-do-dogs-howl/"
+   }
+  },
+  {
+   "id": "pets_in_bed_may_not_hurt_sleep",
+   "topic": "care",
+   "text": "In a Mayo Clinic survey of sleep patients, 41% said their pet didn't disturb their sleep or even helped, through warmth or relaxation.",
+   "source": {
+    "title": "Study: Sleeping With Pets May Be Beneficial",
+    "url": "https://www.akc.org/expert-advice/news/study-sleeping-with-pets-may-be-beneficial/"
+   }
+  },
+  {
+   "id": "cooking_destroys_listeria",
+   "topic": "health",
+   "text": "Listeria, one bacterial cause of food poisoning in dogs, is destroyed by cooking and pasteurization.",
+   "source": {
+    "title": "Food Poisoning in Dogs: What to Know",
+    "url": "https://www.akc.org/expert-advice/health/can-dogs-get-food-poisoning/"
+   }
+  },
+  {
+   "id": "fur_shields_dogs_from_poison_ivy",
+   "topic": "body",
+   "text": "Fur makes it harder for poison ivy oil to reach a dog's skin, which is why dogs with short or thin coats may react more easily.",
+   "source": {
+    "title": "Can Dogs Get Poison Ivy?",
+    "url": "https://www.akc.org/expert-advice/health/can-dogs-get-poison-ivy/"
+   }
+  },
+  {
+   "id": "head_tilts_get_rewarded",
+   "topic": "behavior",
+   "text": "Head tilts may happen more often because they're usually followed by something good, like the offer of a walk or a cookie.",
+   "source": {
+    "title": "Why Do Dogs Tilt Their Heads?",
+    "url": "https://www.akc.org/expert-advice/lifestyle/why-does-my-dog-cock-his-head/"
+   }
+  },
+  {
+   "id": "scent_strength_tells_how_long_ago",
+   "topic": "senses",
+   "text": "Dogs may judge how long ago someone passed by from how strong their lingering scent is, one researcher suggests.",
+   "source": {
+    "title": "Dogs Tell Time With Their Noses, Expert Says",
+    "url": "https://www.akc.org/expert-advice/news/dogs-tell-time-with-their-noses-expert-says/"
+   }
+  },
+  {
+   "id": "dogs_stop_trusting_bad_pointers",
+   "topic": "mind",
+   "text": "In a Kyoto study, dogs stopped following a person's pointing after that person once led them to an empty container.",
+   "source": {
+    "title": "Can Dogs Tell If Someone is Untrustworthy?",
+    "url": "https://www.akc.org/expert-advice/news/can-dogs-tell-if-someone-is-trustworthy/"
+   }
+  },
+  {
+   "id": "dogs_have_a_breathy_play_laugh",
+   "topic": "communication",
+   "text": "Dogs have a play \"laugh\": a breathy, open-mouthed exhale that seems to help invite games like chase.",
+   "source": {
+    "title": "Do Dogs Have a Sense of Humor?",
+    "url": "https://www.akc.org/expert-advice/family-dog/do-dogs-find-things-funny/"
+   }
+  },
+  {
+   "id": "male_puppies_squat_before_adolescence",
+   "topic": "puppies",
+   "text": "Young male dogs squat to pee. Leg lifting usually begins around 6 months in small dogs and around 8 to 12 months in bigger males.",
+   "source": {
+    "title": "Why Do Male Dogs Lift Legs and Females Squat to Pee?",
+    "url": "https://www.akc.org/expert-advice/advice/why-do-dogs-lift-their-legs-to-pee/"
+   }
+  },
+  {
+   "id": "wolves_roll_to_mask_their_odor",
+   "topic": "history",
+   "text": "Wolves roll in strong smells too, possibly to disguise their own odor and get closer to prey.",
+   "source": {
+    "title": "Why Does My Dog Roll in Dead Animals and Other Stinky Things?",
+    "url": "https://www.akc.org/expert-advice/advice/why-does-my-dog-roll-around-where-something-has-died/"
+   }
+  },
+  {
+   "id": "some_sunscreen_ingredients_toxic",
+   "topic": "care",
+   "text": "Some sunscreen ingredients, like zinc oxide and PABA, are toxic to dogs if swallowed, which matters because dogs tend to lick their skin.",
+   "source": {
+    "title": "Do Dogs Need Sunscreen? What Pet Owners Should Know About UV Exposure",
+    "url": "https://www.akc.org/expert-advice/health/do-dogs-need-sunscreen/"
+   }
+  },
+  {
+   "id": "raw_diets_and_e_coli_study",
+   "topic": "health",
+   "text": "A 2022 study found disease-linked E. coli in raw meat-based dog diets, while no E. coli turned up in kibble or canned food.",
+   "source": {
+    "title": "Food Poisoning in Dogs: What to Know",
+    "url": "https://www.akc.org/expert-advice/health/can-dogs-get-food-poisoning/"
+   }
+  },
+  {
+   "id": "flat_faced_dogs_heat_intolerant",
+   "topic": "body",
+   "text": "Flat-faced breeds are especially sensitive to heat, while slim breeds like Italian Greyhounds have trouble with cold.",
+   "source": {
+    "title": "Dog Myths Debunked: Can Dogs Get All the Exercise They Need in the Backyard?",
+    "url": "https://www.akc.org/expert-advice/health/dog-myths-debunked-exercise-in-backyard/"
+   }
+  },
+  {
+   "id": "dogs_chase_cats_from_prey_drive",
+   "topic": "behavior",
+   "text": "Dogs that chase cats usually aren't acting out of dislike; a running animal simply sets off their inherited prey drive.",
+   "source": {
+    "title": "Dog Myths Debunked: Do Dogs and Cats Hate Each Other?",
+    "url": "https://www.akc.org/expert-advice/training/dog-myths-debunked-dogs-really-hate-cats/"
+   }
+  },
+  {
+   "id": "dogs_smell_every_ingredient_in_stew",
+   "topic": "senses",
+   "text": "Where you smell stew, a dog picks out each ingredient, like the carrots, pepper, and tomatoes, as one detection-dog trainer puts it.",
+   "source": {
+    "title": "Military Working Dogs: Canine War Heroes Through History",
+    "url": "https://www.akc.org/expert-advice/news/war-dogs-military-history/"
+   }
+  },
+  {
+   "id": "dogs_give_new_people_a_chance",
+   "topic": "mind",
+   "text": "After ignoring a misleading pointer, the same dogs happily followed a new person's pointing, trusting the newcomer right away.",
+   "source": {
+    "title": "Can Dogs Tell If Someone is Untrustworthy?",
+    "url": "https://www.akc.org/expert-advice/news/can-dogs-tell-if-someone-is-trustworthy/"
+   }
+  },
+  {
+   "id": "tickled_dogs_pant_or_sigh",
+   "topic": "communication",
+   "text": "Dogs don't laugh out loud when tickled, but they may pant or let out a sigh, a bit like a human saying \"ahh\" out loud.",
+   "source": {
+    "title": "Are Dogs Ticklish?",
+    "url": "https://www.akc.org/expert-advice/lifestyle/are-dogs-ticklish/"
+   }
+  },
+  {
+   "id": "puppies_have_28_milk_teeth",
+   "topic": "puppies",
+   "text": "Puppies have 28 baby teeth, which start showing up about two weeks after birth.",
+   "source": {
+    "title": "How Many Teeth Do Dogs Have?",
+    "url": "https://www.akc.org/expert-advice/health/how-many-teeth-do-dogs-have/"
+   }
+  },
+  {
+   "id": "darwin_on_dog_sense_of_humor",
+   "topic": "history",
+   "text": "Charles Darwin wrote in 1871 that dogs show something that may fairly be called a sense of humor, beyond simple play.",
+   "source": {
+    "title": "Do Dogs Have a Sense of Humor?",
+    "url": "https://www.akc.org/expert-advice/family-dog/do-dogs-find-things-funny/"
+   }
+  },
+  {
+   "id": "dogs_carry_poison_ivy_oil_to_people",
+   "topic": "health",
+   "text": "A dog with no rash at all can still carry poison ivy oil on its coat and pass it on to people who pet it.",
+   "source": {
+    "title": "Can Dogs Get Poison Ivy?",
+    "url": "https://www.akc.org/expert-advice/health/can-dogs-get-poison-ivy/"
+   }
+  },
+  {
+   "id": "double_coat_has_soft_undercoat",
+   "topic": "body",
+   "text": "Double-coated dogs grow a short, soft undercoat beneath a longer outer layer of hair.",
+   "source": {
+    "title": "How Long Until My Dog Grows Back Her Thick Winter Coat?",
+    "url": "https://www.akc.org/expert-advice/health/how-long-until-dog-winter-coat-growth/"
+   }
+  },
+  {
+   "id": "dogs_like_couches_that_smell_like_you",
+   "topic": "behavior",
+   "text": "Couches tempt dogs because they're cozy, often by a window for squirrel watching, and they carry their owner's scent.",
+   "source": {
+    "title": "Why Does My Dog Jump on Furniture?",
+    "url": "https://www.akc.org/expert-advice/training/why-does-my-dog-jump-on-furniture/"
+   }
+  },
+  {
+   "id": "dogs_smell_stress_with_90_percent_accuracy",
+   "topic": "senses",
+   "text": "In one study, dogs told a person's calm breath and sweat samples from stressed ones with over 90% accuracy.",
+   "source": {
+    "title": "Can Dogs Sense Stress?",
+    "url": "https://www.akc.org/expert-advice/advice/can-dogs-sense-stress/"
+   }
+  },
+  {
+   "id": "dogs_process_words_like_babies",
+   "topic": "mind",
+   "text": "Dogs process words loosely, much as babies do until about 14 months old, which may be why most learn only a few words.",
+   "source": {
+    "title": "How Much Language Do Dogs Really Understand?",
+    "url": "https://www.akc.org/expert-advice/news/how-much-language-do-dogs-really-understand/"
+   }
+  },
+  {
+   "id": "dogs_hear_sid_as_sit",
+   "topic": "communication",
+   "text": "Say \"sid\" instead of \"sit\" and most dogs will still sit, because they don't focus on fine sound details in speech.",
+   "source": {
+    "title": "How Much Language Do Dogs Really Understand?",
+    "url": "https://www.akc.org/expert-advice/news/how-much-language-do-dogs-really-understand/"
+   }
+  },
+  {
+   "id": "puppy_teeth_fall_out_in_order",
+   "topic": "puppies",
+   "text": "Puppies lose their front incisors first, at around 4 months, then their canines at about 5 to 6 months, ending up with 42 adult teeth.",
+   "source": {
+    "title": "How Many Teeth Do Dogs Have?",
+    "url": "https://www.akc.org/expert-advice/health/how-many-teeth-do-dogs-have/"
+   }
+  },
+  {
+   "id": "sighthounds_hunt_by_sight",
+   "topic": "history",
+   "text": "Sighthounds are hounds bred to spot fast prey with their eyes and run it down with pure speed.",
+   "source": {
+    "title": "Where Did Fast CAT Originate? Learn More About the History of Fast CAT",
+    "url": "https://www.akc.org/expert-advice/sports/history-of-fast-cat/"
+   }
+  },
+  {
+   "id": "urushiol_lingers_for_years",
+   "topic": "health",
+   "text": "Urushiol, the itchy oil in poison ivy and oak, can linger on surfaces for months or even years.",
+   "source": {
+    "title": "Can Dogs Get Poison Ivy?",
+    "url": "https://www.akc.org/expert-advice/health/can-dogs-get-poison-ivy/"
+   }
+  },
+  {
+   "id": "leg_kick_is_scratch_reflex",
+   "topic": "body",
+   "text": "That leg kick when you scratch a dog's side is the scratch reflex, a signal that runs from skin to spinal cord and back to the leg.",
+   "source": {
+    "title": "Are Dogs Ticklish?",
+    "url": "https://www.akc.org/expert-advice/lifestyle/are-dogs-ticklish/"
+   }
+  },
+  {
+   "id": "dogs_climb_furniture_for_a_view",
+   "topic": "behavior",
+   "text": "Some dogs hop on furniture because a higher perch lets them keep an eye on the whole room.",
+   "source": {
+    "title": "Why Does My Dog Jump on Furniture?",
+    "url": "https://www.akc.org/expert-advice/training/why-does-my-dog-jump-on-furniture/"
+   }
+  },
+  {
+   "id": "dogs_detect_stress_smell_of_strangers",
+   "topic": "senses",
+   "text": "Dogs picked up stress odors even from strangers, hinting at a shared stress smell they recognize without any training.",
+   "source": {
+    "title": "Can Dogs Sense Stress?",
+    "url": "https://www.akc.org/expert-advice/advice/can-dogs-sense-stress/"
+   }
+  },
+  {
+   "id": "gifted_dogs_learn_toy_names_fast",
+   "topic": "mind",
+   "text": "A few gifted dogs, most of them Border Collies, can learn a toy's name after hearing it only four times.",
+   "source": {
+    "title": "How Much Language Do Dogs Really Understand?",
+    "url": "https://www.akc.org/expert-advice/news/how-much-language-do-dogs-really-understand/"
+   }
+  },
+  {
+   "id": "dog_and_cat_tails_mean_opposites",
+   "topic": "communication",
+   "text": "A wagging dog tail often signals play, but a swishing cat tail usually means irritation, so the two species can misread each other.",
+   "source": {
+    "title": "Dog Myths Debunked: Do Dogs and Cats Hate Each Other?",
+    "url": "https://www.akc.org/expert-advice/training/dog-myths-debunked-dogs-really-hate-cats/"
+   }
+  },
+  {
+   "id": "puppy_teeth_sharp_for_weak_jaws",
+   "topic": "puppies",
+   "text": "Puppy teeth are needle-sharp for a reason: young jaws are weaker than an adult dog's, so the sharp points give them extra help chewing.",
+   "source": {
+    "title": "How Many Teeth Do Dogs Have?",
+    "url": "https://www.akc.org/expert-advice/health/how-many-teeth-do-dogs-have/"
+   }
+  },
+  {
+   "id": "wolf_is_dogs_only_ancestor_species",
+   "topic": "history",
+   "text": "Dogs can interbreed with golden jackals and coyotes, yet no canine species other than the wolf shows up in their family tree.",
+   "source": {
+    "title": "New Book \"The Dog\" Presents a Scholarly Portrait of Man's Best Friend",
+    "url": "https://www.akc.org/expert-advice/news/the-dog-a-natural-history/"
+   }
+  },
+  {
+   "id": "vets_use_dishaa_for_dog_dementia",
+   "topic": "health",
+   "text": "Vets use a memory aid, DISHAA, to help diagnose cognitive dysfunction syndrome, often called the canine version of Alzheimer's.",
+   "source": {
+    "title": "Can Senior Dogs Get Alzheimer's?",
+    "url": "https://www.akc.org/expert-advice/health/do-dogs-get-alzheimers/"
+   }
+  },
+  {
+   "id": "common_dog_tickle_spots",
+   "topic": "body",
+   "text": "Many dogs are ticklish on the belly and sides, and some are also sensitive on the ears, neck, or back.",
+   "source": {
+    "title": "Are Dogs Ticklish?",
+    "url": "https://www.akc.org/expert-advice/lifestyle/are-dogs-ticklish/"
+   }
+  },
+  {
+   "id": "pet_dogs_dont_fight_for_alpha",
+   "topic": "behavior",
+   "text": "Research shows pet dogs in human households generally don't try to battle their way up to an \"alpha\" rank.",
+   "source": {
+    "title": "New Book \"The Dog\" Presents a Scholarly Portrait of Man's Best Friend",
+    "url": "https://www.akc.org/expert-advice/news/the-dog-a-natural-history/"
+   }
+  },
+  {
+   "id": "dogs_feel_knismesis_tickles",
+   "topic": "senses",
+   "text": "Dogs feel knismesis, the light, itchy kind of tickle, but not gargalesis, the kind that makes people burst out laughing.",
+   "source": {
+    "title": "Are Dogs Ticklish?",
+    "url": "https://www.akc.org/expert-advice/lifestyle/are-dogs-ticklish/"
+   }
+  },
+  {
+   "id": "most_dogs_cannot_learn_object_names",
+   "topic": "mind",
+   "text": "In one study, typical dogs trained intensively for three months still didn't learn a single object's name.",
+   "source": {
+    "title": "How Much Language Do Dogs Really Understand?",
+    "url": "https://www.akc.org/expert-advice/news/how-much-language-do-dogs-really-understand/"
+   }
+  },
+  {
+   "id": "yelling_sounds_like_barking_to_dogs",
+   "topic": "communication",
+   "text": "To a barking dog, an owner who yells may sound like they're joining in, and since barking is contagious, it can backfire.",
+   "source": {
+    "title": "Why Does My Dog Bark at Nothing?",
+    "url": "https://www.akc.org/expert-advice/training/why-does-my-dog-bark-at-nothing/"
+   }
+  },
+  {
+   "id": "maternal_instinct_fades_after_litter",
+   "topic": "puppies",
+   "text": "A mother dog's maternal instinct toward a litter fades once the pups can fend for themselves, and it's gone by her next heat cycle.",
+   "source": {
+    "title": "Do Dogs Feel Jealousy or Envy?",
+    "url": "https://www.akc.org/expert-advice/lifestyle/do-dogs-feel-jealousy-or-envy/"
+   }
+  },
+  {
+   "id": "dogs_with_humans_16000_years",
+   "topic": "history",
+   "text": "Dogs have shared their lives with people for at least 16,000 to 32,000 years.",
+   "source": {
+    "title": "New Book \"The Dog\" Presents a Scholarly Portrait of Man's Best Friend",
+    "url": "https://www.akc.org/expert-advice/news/the-dog-a-natural-history/"
+   }
+  },
+  {
+   "id": "senior_dogs_can_sundown",
+   "topic": "health",
+   "text": "Dogs with dementia can experience \"sundowning,\" when anxiety and confusion surge in the late afternoon or early evening.",
+   "source": {
+    "title": "Can Senior Dogs Get Alzheimer's?",
+    "url": "https://www.akc.org/expert-advice/health/do-dogs-get-alzheimers/"
+   }
+  },
+  {
+   "id": "nose_print_unique_like_fingerprint",
+   "topic": "body",
+   "text": "The pattern on every dog's nose is one of a kind, as unique as a human fingerprint.",
+   "source": {
+    "title": "Can You Guess the Dog Breed by Its Nose?",
+    "url": "https://www.akc.org/expert-advice/lifestyle/dog-nose-quiz/"
+   }
+  },
+  {
+   "id": "small_females_lift_leg_more",
+   "topic": "behavior",
+   "text": "Small female dogs lift a leg to pee more often than big ones, which mostly squat. Some females use a blend of both, called the squat-raise.",
+   "source": {
+    "title": "Why Do Male Dogs Lift Legs and Females Squat to Pee?",
+    "url": "https://www.akc.org/expert-advice/advice/why-do-dogs-lift-their-legs-to-pee/"
+   }
+  },
+  {
+   "id": "long_muzzles_tilt_heads_more",
+   "topic": "senses",
+   "text": "A pilot study found long-muzzled dogs like Greyhounds tilt their heads at owners more than flat-faced dogs, perhaps to see past the snout.",
+   "source": {
+    "title": "Why Do Dogs Tilt Their Heads?",
+    "url": "https://www.akc.org/expert-advice/lifestyle/why-does-my-dog-cock-his-head/"
+   }
+  },
+  {
+   "id": "dog_brain_reads_vocal_emotion",
+   "topic": "mind",
+   "text": "Research suggests dogs have a special brain area that picks up clues about a person's emotional state from their voice.",
+   "source": {
+    "title": "Gentle Dog Uses Sixth Sense to Protect Family from Criminal",
+    "url": "https://www.akc.org/expert-advice/news/dog-uses-sixth-sense/"
+   }
+  },
+  {
+   "id": "leg_lift_puts_scent_at_nose_level",
+   "topic": "communication",
+   "text": "Lifting a leg lets a dog place its scent up high, close to other dogs' noses, and the urine trickles down to cover a bigger area.",
+   "source": {
+    "title": "Why Do Male Dogs Lift Legs and Females Squat to Pee?",
+    "url": "https://www.akc.org/expert-advice/advice/why-do-dogs-lift-their-legs-to-pee/"
+   }
+  },
+  {
+   "id": "young_puppies_need_hourly_breaks",
+   "topic": "puppies",
+   "text": "Puppies younger than 10 weeks usually need a bathroom break about every hour, since their bladders can't hold out longer.",
+   "source": {
+    "title": "How Long Can You Leave a Puppy Alone?",
+    "url": "https://www.akc.org/expert-advice/training/how-long-leave-puppy-alone/"
+   }
+  },
+  {
+   "id": "wolf_siblings_help_raise_pups",
+   "topic": "history",
+   "text": "In wolf packs, both parents and even older brothers and sisters help care for the pups and young wolves.",
+   "source": {
+    "title": "New Book \"The Dog\" Presents a Scholarly Portrait of Man's Best Friend",
+    "url": "https://www.akc.org/expert-advice/news/the-dog-a-natural-history/"
+   }
+  },
+  {
+   "id": "dementia_wrong_side_of_door",
+   "topic": "health",
+   "text": "Canine dementia can make a dog wait at the hinge side of a door to go out, or stare blankly at a wall.",
+   "source": {
+    "title": "Can Senior Dogs Get Alzheimer's?",
+    "url": "https://www.akc.org/expert-advice/health/do-dogs-get-alzheimers/"
+   }
+  },
+  {
+   "id": "dog_tail_has_6_to_23_bones",
+   "topic": "body",
+   "text": "Depending on how long it is, a dog's tail contains anywhere from 6 to 23 bones.",
+   "source": {
+    "title": "New Book \"The Dog\" Presents a Scholarly Portrait of Man's Best Friend",
+    "url": "https://www.akc.org/expert-advice/news/the-dog-a-natural-history/"
+   }
+  },
+  {
+   "id": "wolves_also_eat_leaves",
+   "topic": "behavior",
+   "text": "Leaf munching isn't just a pet habit. Wild wolves have been seen eating grass and leaves, especially when meat is hard to come by.",
+   "source": {
+    "title": "Why Does My Dog Eat Leaves?",
+    "url": "https://www.akc.org/expert-advice/advice/why-does-my-dog-eat-leaves/"
+   }
+  },
+  {
+   "id": "dogs_worse_at_locating_sounds",
+   "topic": "senses",
+   "text": "Dogs hear an impressive range of pitches, yet they're worse than people at pinpointing where a sound is coming from.",
+   "source": {
+    "title": "Why Do Dogs Tilt Their Heads?",
+    "url": "https://www.akc.org/expert-advice/lifestyle/why-does-my-dog-cock-his-head/"
+   }
+  },
+  {
+   "id": "no_proof_dogs_get_winter_sad",
+   "topic": "mind",
+   "text": "Science hasn't shown that dogs get seasonal affective disorder as humans do, even though dogs also have a pineal gland, which makes the sleep hormone melatonin.",
+   "source": {
+    "title": "Can Dogs Get Seasonal Affective Disorder in Winter?",
+    "url": "https://www.akc.org/expert-advice/health/can-dogs-get-seasonal-affective-disorder/"
+   }
+  },
+  {
+   "id": "high_scent_mark_seems_bigger",
+   "topic": "communication",
+   "text": "A scent mark placed high up can make a dog seem larger than it really is, which may work as a social message to other dogs.",
+   "source": {
+    "title": "Why Do Male Dogs Lift Legs and Females Squat to Pee?",
+    "url": "https://www.akc.org/expert-advice/advice/why-do-dogs-lift-their-legs-to-pee/"
+   }
+  },
+  {
+   "id": "puppies_imprint_on_owners",
+   "topic": "puppies",
+   "text": "Puppies up to about six months old can imprint on their owners, treating them much like they would their own mother.",
+   "source": {
+    "title": "Why Does My Dog Follow Me Everywhere?",
+    "url": "https://www.akc.org/expert-advice/advice/why-does-my-dog-follow-me-everywhere/"
+   }
+  },
+  {
+   "id": "two_dogs_orbited_earth_in_1960",
+   "topic": "history",
+   "text": "In 1960, two mixed-breed dogs orbited Earth several times aboard Sputnik 5 and came home safely, clearing the way for Yuri Gagarin's flight soon after.",
+   "source": {
+    "title": "Important Female Dogs In History",
+    "url": "https://www.akc.org/expert-advice/lifestyle/famous-female-dogs-in-history/"
+   }
+  },
+  {
+   "id": "no_single_test_for_dog_dementia",
+   "topic": "health",
+   "text": "No definitive test exists for canine dementia, so vets screen senior dogs for early signs during checkups.",
+   "source": {
+    "title": "Can Senior Dogs Get Alzheimer's?",
+    "url": "https://www.akc.org/expert-advice/health/do-dogs-get-alzheimers/"
+   }
+  },
+  {
+   "id": "dog_tongue_three_muscles_per_side",
+   "topic": "body",
+   "text": "A dog's tongue is a remarkable muscle organ, made of three major muscles on each side.",
+   "source": {
+    "title": "New Book \"The Dog\" Presents a Scholarly Portrait of Man's Best Friend",
+    "url": "https://www.akc.org/expert-advice/news/the-dog-a-natural-history/"
+   }
+  },
+  {
+   "id": "leaf_eating_can_signal_boredom",
+   "topic": "behavior",
+   "text": "A sudden interest in eating leaves can be a sign that a dog is bored and looking for something to occupy it.",
+   "source": {
+    "title": "Why Does My Dog Eat Leaves?",
+    "url": "https://www.akc.org/expert-advice/advice/why-does-my-dog-eat-leaves/"
+   }
+  },
+  {
+   "id": "dogs_hear_very_faint_high_sounds",
+   "topic": "senses",
+   "text": "At high pitches, dogs can pick up sounds far too faint for human ears, so they may bark at noises we never notice.",
+   "source": {
+    "title": "Why Does My Dog Bark at Nothing?",
+    "url": "https://www.akc.org/expert-advice/training/why-does-my-dog-bark-at-nothing/"
+   }
+  },
+  {
+   "id": "unrewarded_dog_quits_trick",
+   "topic": "mind",
+   "text": "When two dogs did the same trick but only one got treats, the unrewarded dog soon quit and showed signs of stress or annoyance.",
+   "source": {
+    "title": "Do Dogs Feel Jealousy or Envy?",
+    "url": "https://www.akc.org/expert-advice/lifestyle/do-dogs-feel-jealousy-or-envy/"
+   }
+  },
+  {
+   "id": "rolling_over_as_appeasement",
+   "topic": "communication",
+   "text": "A nervous dog may roll onto its back as an appeasement signal, a way to ease conflict and head off aggression.",
+   "source": {
+    "title": "Why Do Dogs Roll on Their Backs? What the Behavior Really Means",
+    "url": "https://www.akc.org/expert-advice/advice/why-does-my-dog-roll-on-their-back/"
+   }
+  },
+  {
+   "id": "puppies_sleep_18_to_20_hours",
+   "topic": "puppies",
+   "text": "Puppies usually snooze 18 to 20 hours a day, and that sleep helps build their brain, nervous system, immune system and muscles.",
+   "source": {
+    "title": "How to Make Sure Your Puppy Gets Enough Sleep",
+    "url": "https://www.akc.org/expert-advice/health/how-much-do-puppies-sleep/"
+   }
+  },
+  {
+   "id": "smoky_early_therapy_dog",
+   "topic": "history",
+   "text": "A little dog named Smoky, who kept visiting soldiers in veterans' hospitals, is seen by some as the very first therapy dog in America.",
+   "source": {
+    "title": "Important Female Dogs In History",
+    "url": "https://www.akc.org/expert-advice/lifestyle/famous-female-dogs-in-history/"
+   }
+  },
+  {
+   "id": "dirt_eating_and_anemia",
+   "topic": "health",
+   "text": "Frequent dirt eating can sometimes point to a bigger issue, such as anemia or a lack of minerals in the diet.",
+   "source": {
+    "title": "Why Does My Dog Eat Dirt?",
+    "url": "https://www.akc.org/expert-advice/health/why-does-my-dog-eat-dirt/"
+   }
+  },
+  {
+   "id": "dogs_have_about_18500_genes",
+   "topic": "body",
+   "text": "Geneticists estimate dogs have about 18,500 genes, not far from the roughly 19,500 found in humans.",
+   "source": {
+    "title": "New Book \"The Dog\" Presents a Scholarly Portrait of Man's Best Friend",
+    "url": "https://www.akc.org/expert-advice/news/the-dog-a-natural-history/"
+   }
+  },
+  {
+   "id": "rolling_over_in_play_is_tactical",
+   "topic": "behavior",
+   "text": "Rolling over during play isn't always surrender. One study found dogs often flipped onto their backs to launch their own play attacks or dodge neck bites.",
+   "source": {
+    "title": "Why Do Dogs Roll on Their Backs? What the Behavior Really Means",
+    "url": "https://www.akc.org/expert-advice/advice/why-does-my-dog-roll-on-their-back/"
+   }
+  },
+  {
+   "id": "dogs_see_with_quarter_of_the_light",
+   "topic": "senses",
+   "text": "Thanks to a mirror-like layer behind the retina and lots of rod cells, dogs can see with about a quarter of the light we need.",
+   "source": {
+    "title": "Why Does My Dog Bark at Nothing?",
+    "url": "https://www.akc.org/expert-advice/training/why-does-my-dog-bark-at-nothing/"
+   }
+  },
+  {
+   "id": "solo_dog_keeps_trying_longer",
+   "topic": "mind",
+   "text": "In the same research, a dog doing the trick alone with no reward kept offering its paw far longer and seemed much less frustrated.",
+   "source": {
+    "title": "Do Dogs Feel Jealousy or Envy?",
+    "url": "https://www.akc.org/expert-advice/lifestyle/do-dogs-feel-jealousy-or-envy/"
+   }
+  },
+  {
+   "id": "ground_scratching_is_marking",
+   "topic": "communication",
+   "text": "When a dog scrapes the ground with its back feet after going potty, it isn't covering the mess like a cat would. It's adding a territorial mark.",
+   "source": {
+    "title": "Why Does My Dog Kick Her Back Legs Over Her Poop?",
+    "url": "https://www.akc.org/expert-advice/lifestyle/why-does-my-dog-kick-her-back-legs-over-her-poop/"
+   }
+  },
+  {
+   "id": "puppy_naps_every_hour",
+   "topic": "puppies",
+   "text": "A young puppy may nap roughly every hour, with each nap lasting anywhere from half an hour to two hours.",
+   "source": {
+    "title": "How to Make Sure Your Puppy Gets Enough Sleep",
+    "url": "https://www.akc.org/expert-advice/health/how-much-do-puppies-sleep/"
+   }
+  },
+  {
+   "id": "seeing_eye_founded_1929",
+   "topic": "history",
+   "text": "The Seeing Eye, set up in 1929, was the first guide dog training program of its kind, thanks in part to a guide dog named Buddy.",
+   "source": {
+    "title": "Important Female Dogs In History",
+    "url": "https://www.akc.org/expert-advice/lifestyle/famous-female-dogs-in-history/"
+   }
+  },
+  {
+   "id": "upset_dogs_eat_greens_to_vomit",
+   "topic": "health",
+   "text": "A dog with an upset stomach may eat leaves or grass on purpose to make itself throw up.",
+   "source": {
+    "title": "Why Does My Dog Eat Leaves?",
+    "url": "https://www.akc.org/expert-advice/advice/why-does-my-dog-eat-leaves/"
+   }
+  },
+  {
+   "id": "dogs_have_hidden_belly_buttons",
+   "topic": "body",
+   "text": "Dogs really do have belly buttons. Like ours, they form from the umbilical cord, but a dog's is usually a tiny flat scar hidden under fur.",
+   "source": {
+    "title": "Do Dogs Have Belly Buttons? Here's Where to Find Them",
+    "url": "https://www.akc.org/expert-advice/advice/do-dogs-have-belly-buttons/"
+   }
+  },
+  {
+   "id": "why_dogs_roll_in_smelly_things",
+   "topic": "behavior",
+   "text": "No one knows for sure why dogs roll in stinky stuff. Theories include wolf ancestors masking their own scent while hunting, or dogs carrying smells home to share news.",
+   "source": {
+    "title": "Why Do Dogs Roll on Their Backs? What the Behavior Really Means",
+    "url": "https://www.akc.org/expert-advice/advice/why-does-my-dog-roll-on-their-back/"
+   }
+  },
+  {
+   "id": "whiskers_rooted_deep_with_nerves",
+   "topic": "senses",
+   "text": "Dog whiskers are stiffer and set deeper in the skin than ordinary hairs, and each one has a dense cluster of touch-sensing nerves at its base.",
+   "source": {
+    "title": "Why Do Dogs Have Whiskers?",
+    "url": "https://www.akc.org/expert-advice/family-dog/why-do-dogs-have-whiskers/"
+   }
+  },
+  {
+   "id": "dogs_care_about_fairness_not_equity",
+   "topic": "mind",
+   "text": "Dogs seem to care about fairness but not equity. When both were rewarded, one with chicken and one with bread, both kept working happily.",
+   "source": {
+    "title": "Do Dogs Feel Jealousy or Envy?",
+    "url": "https://www.akc.org/expert-advice/lifestyle/do-dogs-feel-jealousy-or-envy/"
+   }
+  },
+  {
+   "id": "ground_scratch_double_message",
+   "topic": "communication",
+   "text": "That post-potty scratching sends a double message: other dogs can both see the scuffed ground and smell what was left behind.",
+   "source": {
+    "title": "Why Does My Dog Kick Her Back Legs Over Her Poop?",
+    "url": "https://www.akc.org/expert-advice/lifestyle/why-does-my-dog-kick-her-back-legs-over-her-poop/"
+   }
+  },
+  {
+   "id": "puppies_potty_after_meals",
+   "topic": "puppies",
+   "text": "Eating gets a puppy's system moving, so most puppies need a bathroom break shortly after a meal.",
+   "source": {
+    "title": "How to Make Sure Your Puppy Gets Enough Sleep",
+    "url": "https://www.akc.org/expert-advice/health/how-much-do-puppies-sleep/"
+   }
+  },
+  {
+   "id": "freuds_dog_knew_session_length",
+   "topic": "history",
+   "text": "Sigmund Freud's dog Jofi sat in on so many therapy sessions that she learned how long they lasted, yawning and heading for the door near the end.",
+   "source": {
+    "title": "Important Female Dogs In History",
+    "url": "https://www.akc.org/expert-advice/lifestyle/famous-female-dogs-in-history/"
+   }
+  },
+  {
+   "id": "frostbite_targets_ears_tail_nose_paws",
+   "topic": "health",
+   "text": "In dogs, frostbite most often hits the ears, tail, nose, and paws.",
+   "source": {
+    "title": "Frostbite in Dogs: Signs, Symptoms, Treatments",
+    "url": "https://www.akc.org/expert-advice/health/can-dogs-get-frostbite/"
+   }
+  },
+  {
+   "id": "egg_laying_mammals_lack_belly_buttons",
+   "topic": "body",
+   "text": "Belly buttons come from the umbilical cord, so placental mammals like dogs have one, while egg-laying platypuses and echidnas don't.",
+   "source": {
+    "title": "Do Dogs Have Belly Buttons? Here's Where to Find Them",
+    "url": "https://www.akc.org/expert-advice/advice/do-dogs-have-belly-buttons/"
+   }
+  },
+  {
+   "id": "paw_licking_is_self_grooming",
+   "topic": "behavior",
+   "text": "Licking their paws now and then is a normal part of how dogs keep themselves clean, especially after a walk on dirty or sandy ground.",
+   "source": {
+    "title": "Why Does My Dog Lick Their Paws?",
+    "url": "https://www.akc.org/expert-advice/health/why-does-my-dog-lick-chew-paws/"
+   }
+  },
+  {
+   "id": "whisker_tap_makes_eye_blink",
+   "topic": "senses",
+   "text": "Gently tap a dog's whiskers and the eye on that side blinks, and the dog tends to turn its head away. Whiskers work as a built-in face guard.",
+   "source": {
+    "title": "Why Do Dogs Have Whiskers?",
+    "url": "https://www.akc.org/expert-advice/family-dog/why-do-dogs-have-whiskers/"
+   }
+  },
+  {
+   "id": "dogs_have_oxytocin",
+   "topic": "mind",
+   "text": "Dogs have the hormone oxytocin, which research in people has tied to feelings of both love and jealousy.",
+   "source": {
+    "title": "Do Dogs Feel Jealousy or Envy?",
+    "url": "https://www.akc.org/expert-advice/lifestyle/do-dogs-feel-jealousy-or-envy/"
+   }
+  },
+  {
+   "id": "basenji_yodels_instead_of_barking",
+   "topic": "communication",
+   "text": "Every breed sounds a little different when it barks, and the Basenji, nicknamed the African Barkless Dog, makes something closer to a yodel.",
+   "source": {
+    "title": "Can You Guess The Dog Breed By Its Bark?",
+    "url": "https://www.akc.org/expert-advice/news/guess-breed-by-its-bark/"
+   }
+  },
+  {
+   "id": "puppy_eye_shine_color_changes",
+   "topic": "puppies",
+   "text": "A dog's eye shine can glow green, blue, orange or yellow, and the color often shifts during a puppy's first three months.",
+   "source": {
+    "title": "Can Dogs See in the Dark?",
+    "url": "https://www.akc.org/expert-advice/lifestyle/can-dogs-see-in-the-dark/"
+   }
+  },
+  {
+   "id": "all_dogs_descend_from_gray_wolf",
+   "topic": "history",
+   "text": "Every dog, from Pomeranian to Poodle, descends directly from the gray wolf, yet changes in digestion lead many scientists to class dogs as omnivores.",
+   "source": {
+    "title": "Do Dogs Need Meat in Their Diets?",
+    "url": "https://www.akc.org/expert-advice/nutrition/do-dogs-need-meat-in-their-diets/"
+   }
+  },
+  {
+   "id": "frostbite_can_start_in_30_minutes",
+   "topic": "health",
+   "text": "Frostbite can set in fast. Under some conditions, a dog may start to develop it within 30 minutes.",
+   "source": {
+    "title": "Frostbite in Dogs: Signs, Symptoms, Treatments",
+    "url": "https://www.akc.org/expert-advice/health/can-dogs-get-frostbite/"
+   }
+  },
+  {
+   "id": "dog_belly_button_fur_whorl",
+   "topic": "body",
+   "text": "A dog's belly button sits on the midline of the belly just below the ribs, sometimes given away by a little swirl in the fur.",
+   "source": {
+    "title": "Do Dogs Have Belly Buttons? Here's Where to Find Them",
+    "url": "https://www.akc.org/expert-advice/advice/do-dogs-have-belly-buttons/"
+   }
+  },
+  {
+   "id": "pain_elsewhere_can_cause_paw_licking",
+   "topic": "behavior",
+   "text": "Some dogs in pain lick a front paw over and over, even when the pain is coming from a different part of the body.",
+   "source": {
+    "title": "Why Does My Dog Lick Their Paws?",
+    "url": "https://www.akc.org/expert-advice/health/why-does-my-dog-lick-chew-paws/"
+   }
+  },
+  {
+   "id": "whiskers_sense_air_currents",
+   "topic": "senses",
+   "text": "Whiskers can pick up faint shifts in air currents bouncing off nearby surfaces, so a dog can sense a wall before it touches it.",
+   "source": {
+    "title": "Why Do Dogs Have Whiskers?",
+    "url": "https://www.akc.org/expert-advice/family-dog/why-do-dogs-have-whiskers/"
+   }
+  },
+  {
+   "id": "animals_judge_time_with_neurons",
+   "topic": "mind",
+   "text": "Research suggests animals have brain cells that switch on while they wait for an expected outcome, so rather than telling time, they judge it.",
+   "source": {
+    "title": "Can Dogs Tell Time? Yes and No",
+    "url": "https://www.akc.org/expert-advice/news/can-dogs-tell-time-yes-and-no/"
+   }
+  },
+  {
+   "id": "dogs_bark_back_at_unseen_dogs",
+   "topic": "communication",
+   "text": "Many dogs answer barking they hear across the neighborhood, offering a social hello to dogs they can't even see.",
+   "source": {
+    "title": "Why Do Dogs Bark at Each Other?",
+    "url": "https://www.akc.org/expert-advice/advice/why-do-dogs-bark-at-each-other/"
+   }
+  },
+  {
+   "id": "puppy_tail_chasing_fades_with_age",
+   "topic": "puppies",
+   "text": "In puppies, tail-chasing is mostly harmless fun, and it often eases or stops as they get older.",
+   "source": {
+    "title": "Why Do Dogs Chase Their Tail?",
+    "url": "https://www.akc.org/expert-advice/advice/why-do-dogs-chase-their-tail/"
+   }
+  },
+  {
+   "id": "flea_control_brought_dogs_into_bed",
+   "topic": "history",
+   "text": "Modern flea control helped move dogs into their owners' beds, and one dermatologist suspects that closeness is why human-dander allergies now turn up more.",
+   "source": {
+    "title": "Can Dogs Be Allergic to Humans?",
+    "url": "https://www.akc.org/expert-advice/health/can-dogs-allergic-humans/"
+   }
+  },
+  {
+   "id": "excess_vitamin_d_toxic_to_dogs",
+   "topic": "health",
+   "text": "A dog on a well-balanced diet already gets the vitamins it needs, and too much vitamin D can actually be toxic to dogs.",
+   "source": {
+    "title": "Can Dogs Get Seasonal Affective Disorder in Winter?",
+    "url": "https://www.akc.org/expert-advice/health/can-dogs-get-seasonal-affective-disorder/"
+   }
+  },
+  {
+   "id": "belly_up_helps_dogs_cool_off",
+   "topic": "body",
+   "text": "A dog's belly usually has thinner fur than the rest of its body, so flipping over to expose it to cool air helps shed heat.",
+   "source": {
+    "title": "Why Do Dogs Roll on Their Backs? What the Behavior Really Means",
+    "url": "https://www.akc.org/expert-advice/advice/why-does-my-dog-roll-on-their-back/"
+   }
+  },
+  {
+   "id": "prey_drive_cant_tell_pet_from_vermin",
+   "topic": "behavior",
+   "text": "To a dog's hunting instinct, a pet rat and a wild one look the same. Dogs don't know which rat is a beloved family pet.",
+   "source": {
+    "title": "Can Dogs and Small Pets Coexist? Training and Safety Tips",
+    "url": "https://www.akc.org/expert-advice/training/can-dogs-and-small-pets-coexist/"
+   }
+  },
+  {
+   "id": "dogs_without_whiskers_move_slower",
+   "topic": "senses",
+   "text": "With their whiskers removed, dogs seem less confident in dim light and actually move more slowly.",
+   "source": {
+    "title": "Why Do Dogs Have Whiskers?",
+    "url": "https://www.akc.org/expert-advice/family-dog/why-do-dogs-have-whiskers/"
+   }
+  },
+  {
+   "id": "timing_sense_is_learned",
+   "topic": "mind",
+   "text": "That sense of timing appears to be learned, not instinctive. The mice in the study had to be trained to the wait before they could anticipate it.",
+   "source": {
+    "title": "Can Dogs Tell Time? Yes and No",
+    "url": "https://www.akc.org/expert-advice/news/can-dogs-tell-time-yes-and-no/"
+   }
+  },
+  {
+   "id": "warning_barks_are_deeper_and_longer",
+   "topic": "communication",
+   "text": "Warning barks from a fearful or annoyed dog are usually deeper in pitch and drawn out longer than playful ones.",
+   "source": {
+    "title": "Why Do Dogs Bark at Each Other?",
+    "url": "https://www.akc.org/expert-advice/advice/why-do-dogs-bark-at-each-other/"
+   }
+  },
+  {
+   "id": "puppies_hiccup_more_than_adults",
+   "topic": "puppies",
+   "text": "Puppies hiccup much more than adult dogs; one theory says hiccups are left over from practicing breathing muscles in the womb.",
+   "source": {
+    "title": "Can Dogs Get Hiccups?",
+    "url": "https://www.akc.org/expert-advice/health/can-dogs-get-hiccups/"
+   }
+  },
+  {
+   "id": "dog_ancestors_hunted_at_twilight",
+   "topic": "history",
+   "text": "Dogs' wild ancestors were crepuscular, most active at dawn and dusk, and dogs kept that knack for seeing in dim light.",
+   "source": {
+    "title": "Can Dogs See in the Dark?",
+    "url": "https://www.akc.org/expert-advice/lifestyle/can-dogs-see-in-the-dark/"
+   }
+  },
+  {
+   "id": "dogs_heart_failure_not_heart_attacks",
+   "topic": "health",
+   "text": "Dogs share most, but not all, human health problems. They can develop heart failure, for example, yet don't seem to have heart attacks like people do.",
+   "source": {
+    "title": "Do Dogs Get Headaches?",
+    "url": "https://www.akc.org/expert-advice/health/do-dogs-get-headaches/"
+   }
+  },
+  {
+   "id": "cold_body_diverts_blood_to_organs",
+   "topic": "body",
+   "text": "When a dog gets chilled, its body steers blood away from the extremities to protect vital organs, which leaves the parts farthest from the heart at risk.",
+   "source": {
+    "title": "Frostbite in Dogs: Signs, Symptoms, Treatments",
+    "url": "https://www.akc.org/expert-advice/health/can-dogs-get-frostbite/"
+   }
+  },
+  {
+   "id": "some_breeds_naturally_aloof",
+   "topic": "behavior",
+   "text": "Not every dog is eager to meet strangers. Dogs have their own personalities, and some breeds are naturally more reserved with people.",
+   "source": {
+    "title": "Why Does My Dog Bark At People?",
+    "url": "https://www.akc.org/expert-advice/training/why-does-my-dog-bark-at-people/"
+   }
+  },
+  {
+   "id": "odd_animal_behavior_minutes_before_quakes",
+   "topic": "senses",
+   "text": "In one review of reports, most odd animal behavior came in the hour before an earthquake, and almost 60% of those cases were in the final five minutes.",
+   "source": {
+    "title": "Can Dogs Predict Earthquakes?",
+    "url": "https://www.akc.org/expert-advice/lifestyle/can-dogs-predict-earthquakes/"
+   }
+  },
+  {
+   "id": "dogs_anticipate_fixed_durations",
+   "topic": "mind",
+   "text": "A dog that always practices for the exact same length of time learns to expect when the exercise will end.",
+   "source": {
+    "title": "Can Dogs Tell Time? Yes and No",
+    "url": "https://www.akc.org/expert-advice/news/can-dogs-tell-time-yes-and-no/"
+   }
+  },
+  {
+   "id": "lonely_barking_is_high_pitched",
+   "topic": "communication",
+   "text": "Barking from an anxious dog left home alone is usually high-pitched, and some dogs bark simply to calm themselves.",
+   "source": {
+    "title": "Why Do Dogs Bark at Each Other?",
+    "url": "https://www.akc.org/expert-advice/advice/why-do-dogs-bark-at-each-other/"
+   }
+  },
+  {
+   "id": "young_puppies_toy_breeds_temperature",
+   "topic": "puppies",
+   "text": "Puppies under eight weeks old and Toy breeds struggle more than other dogs to keep their body temperature steady.",
+   "source": {
+    "title": "How Long Can You Keep Your Dog Outside?",
+    "url": "https://www.akc.org/expert-advice/health/how-long-can-dogs-be-outside/"
+   }
+  },
+  {
+   "id": "darwin_saw_dog_humor",
+   "topic": "history",
+   "text": "Charles Darwin believed dogs have a sense of humor, describing a dog that teases its owner by darting off with a thrown stick.",
+   "source": {
+    "title": "Do Dogs Have a Sense of Humor?",
+    "url": "https://www.akc.org/expert-advice/lifestyle/do-dogs-have-a-sense-of-humor/"
+   }
+  },
+  {
+   "id": "migraine_like_episodes_in_dogs",
+   "topic": "health",
+   "text": "A 2013 review described migraine-like pain episodes in dogs, during which a dog became quiet, fearful, and unwilling to interact with anyone.",
+   "source": {
+    "title": "Do Dogs Get Headaches?",
+    "url": "https://www.akc.org/expert-advice/health/do-dogs-get-headaches/"
+   }
+  },
+  {
+   "id": "wet_fur_loses_heat_faster",
+   "topic": "body",
+   "text": "Damp fur makes a dog lose body heat faster, leaving exposed spots more vulnerable to cold injury.",
+   "source": {
+    "title": "Frostbite in Dogs: Signs, Symptoms, Treatments",
+    "url": "https://www.akc.org/expert-advice/health/can-dogs-get-frostbite/"
+   }
+  },
+  {
+   "id": "dog_territory_includes_car_and_routes",
+   "topic": "behavior",
+   "text": "To a dog, territory isn't just the house: the yard, your block, the car and familiar walking routes can all count.",
+   "source": {
+    "title": "Why Do Dogs Bark at Each Other?",
+    "url": "https://www.akc.org/expert-advice/advice/why-do-dogs-bark-at-each-other/"
+   }
+  },
+  {
+   "id": "dogs_anxious_day_before_earthquake",
+   "topic": "senses",
+   "text": "A researcher happened to be tracking 200 dogs the day before a 6.8 earthquake. That day, 49% grew much more anxious and 47% much more active.",
+   "source": {
+    "title": "Can Dogs Predict Earthquakes?",
+    "url": "https://www.akc.org/expert-advice/lifestyle/can-dogs-predict-earthquakes/"
+   }
+  },
+  {
+   "id": "velcro_dog_vs_separation_anxiety",
+   "topic": "mind",
+   "text": "A clingy dog isn't the same as an anxious one: Velcro dogs simply like being close, while dogs with true separation anxiety panic when apart.",
+   "source": {
+    "title": "Why Does My Dog Follow Me Everywhere?",
+    "url": "https://www.akc.org/expert-advice/advice/why-does-my-dog-follow-me-everywhere/"
+   }
+  },
+  {
+   "id": "some_breeds_are_quiet_or_yodel",
+   "topic": "communication",
+   "text": "How much a dog barks depends partly on breed: Greyhounds and Akitas are known as quiet types, and the Basenji is famous for yodeling instead.",
+   "source": {
+    "title": "Why Do Dogs Bark at Each Other?",
+    "url": "https://www.akc.org/expert-advice/advice/why-do-dogs-bark-at-each-other/"
+   }
+  },
+  {
+   "id": "puppies_need_exercise_in_short_bursts",
+   "topic": "puppies",
+   "text": "Puppies do best with exercise in short bursts; several brief play sessions are easier on a growing body than one long walk.",
+   "source": {
+    "title": "How Much Exercise Does a Dog Need Every Day?",
+    "url": "https://www.akc.org/expert-advice/health/how-much-exercise-does-dog-need/"
+   }
+  },
+  {
+   "id": "no_verified_albino_wolf",
+   "topic": "history",
+   "text": "No albino wolf has ever been verified, though such an animal may simply not have survived in the wild.",
+   "source": {
+    "title": "Can Dogs Be Albino?",
+    "url": "https://www.akc.org/expert-advice/health/can-dogs-be-albino/"
+   }
+  },
+  {
+   "id": "ibuprofen_naproxen_toxic_to_dogs",
+   "topic": "health",
+   "text": "Common human pain relievers like ibuprofen and naproxen are toxic to dogs.",
+   "source": {
+    "title": "Do Dogs Get Headaches?",
+    "url": "https://www.akc.org/expert-advice/health/do-dogs-get-headaches/"
+   }
+  },
+  {
+   "id": "sled_dogs_more_melatonin_in_winter",
+   "topic": "body",
+   "text": "In one study, sled dogs had higher levels of melatonin, a hormone that helps regulate sleep, in winter than in summer.",
+   "source": {
+    "title": "Can Dogs Get Seasonal Affective Disorder in Winter?",
+    "url": "https://www.akc.org/expert-advice/health/can-dogs-get-seasonal-affective-disorder/"
+   }
+  },
+  {
+   "id": "leash_frustration_barking",
+   "topic": "behavior",
+   "text": "Friendly dogs that love the dog park may still bark on walks, out of frustration that the leash keeps them from saying hello.",
+   "source": {
+    "title": "Why Do Dogs Bark at Each Other?",
+    "url": "https://www.akc.org/expert-advice/advice/why-do-dogs-bark-at-each-other/"
+   }
+  },
+  {
+   "id": "deaf_dogs_stayed_calm_before_quake",
+   "topic": "senses",
+   "text": "In that study, all but one of the dogs with hearing loss stayed calm before the quake, hinting that dogs may hear rocks grinding deep underground.",
+   "source": {
+    "title": "Can Dogs Predict Earthquakes?",
+    "url": "https://www.akc.org/expert-advice/lifestyle/can-dogs-predict-earthquakes/"
+   }
+  },
+  {
+   "id": "dogs_notice_a_missing_companion",
+   "topic": "mind",
+   "text": "Dogs may not understand death itself, but they clearly notice when a companion is no longer around.",
+   "source": {
+    "title": "Do Dogs Grieve Other Dogs?",
+    "url": "https://www.akc.org/expert-advice/health/do-dogs-grieve-other-dogs/"
+   }
+  },
+  {
+   "id": "poop_spot_is_a_message_board",
+   "topic": "communication",
+   "text": "A sniff of another dog's bathroom spot can reveal who left it, roughly when, and possibly hints about that dog's health.",
+   "source": {
+    "title": "Why Do Dogs Spin Before They Poop?",
+    "url": "https://www.akc.org/expert-advice/advice/why-do-dogs-spin-before-poop/"
+   }
+  },
+  {
+   "id": "puppy_zoomies_several_times_a_day",
+   "topic": "puppies",
+   "text": "Many puppies get the \"zoomies\" several times a day: wild sprints around the house, sometimes at night, before flopping into a heap.",
+   "source": {
+    "title": "How Much Exercise Does a Dog Need Every Day?",
+    "url": "https://www.akc.org/expert-advice/health/how-much-exercise-does-dog-need/"
+   }
+  },
+  {
+   "id": "black_and_white_vision_myth_origin",
+   "topic": "history",
+   "text": "The myth that dogs see only in black and white is often credited to Will Judy, a dog writer and former publisher of Dog Week magazine.",
+   "source": {
+    "title": "Can Dogs See Color?",
+    "url": "https://www.akc.org/expert-advice/health/can-dogs-see-color/"
+   }
+  },
+  {
+   "id": "dog_nosebleed_called_epistaxis",
+   "topic": "health",
+   "text": "Vets call a nosebleed epistaxis. In dogs it can follow something as simple as bumping heads with another pet, or have a less obvious cause.",
+   "source": {
+    "title": "Nosebleeds in Dogs: What to Know",
+    "url": "https://www.akc.org/expert-advice/health/dog-nosebleed/"
+   }
+  },
+  {
+   "id": "dogs_have_more_bottom_molars",
+   "topic": "body",
+   "text": "Dogs have four molars on top but six on the bottom. These flat back teeth do the grinding.",
+   "source": {
+    "title": "How Many Teeth Do Dogs Have?",
+    "url": "https://www.akc.org/expert-advice/health/how-many-teeth-do-dogs-have/"
+   }
+  },
+  {
+   "id": "circling_checks_for_predators",
+   "topic": "behavior",
+   "text": "One theory holds that circling before pooping lets a dog catch the scent of any predator lurking upwind while it is most vulnerable.",
+   "source": {
+    "title": "Why Do Dogs Spin Before They Poop?",
+    "url": "https://www.akc.org/expert-advice/advice/why-do-dogs-spin-before-poop/"
+   }
+  },
+  {
+   "id": "small_heads_hear_higher_pitches",
+   "topic": "senses",
+   "text": "Mammals with smaller heads hear high-pitched sounds better, and in one study the smallest-headed dogs reacted most strongly before an earthquake.",
+   "source": {
+    "title": "Can Dogs Predict Earthquakes?",
+    "url": "https://www.akc.org/expert-advice/lifestyle/can-dogs-predict-earthquakes/"
+   }
+  },
+  {
+   "id": "dog_grief_fades_in_months",
+   "topic": "mind",
+   "text": "Grieving behavior varies from dog to dog, but it typically settles back to normal within two to six months.",
+   "source": {
+    "title": "Do Dogs Grieve Other Dogs?",
+    "url": "https://www.akc.org/expert-advice/health/do-dogs-grieve-other-dogs/"
+   }
+  },
+  {
+   "id": "belly_up_signals_feeling_safe",
+   "topic": "communication",
+   "text": "A dog snoozing belly-up is putting its most vulnerable spot on display, which usually means it feels safe and fully relaxed.",
+   "source": {
+    "title": "Why Does My Dog Sleep on Their Back?",
+    "url": "https://www.akc.org/expert-advice/advice/why-does-my-dog-sleep-on-his-back/"
+   }
+  },
+  {
+   "id": "puppies_need_more_calories",
+   "topic": "puppies",
+   "text": "Growing puppies need more calories, protein and other nutrients than older dogs, who usually need fewer calories.",
+   "source": {
+    "title": "How Much Should I Feed My Dog?",
+    "url": "https://www.akc.org/expert-advice/nutrition/how-much-should-i-feed-my-dog/"
+   }
+  },
+  {
+   "id": "retrieving_drive_bred_over_centuries",
+   "topic": "history",
+   "text": "Breeds like Labradors and Standard Poodles were bred with a built-in urge to pick things up, an interest shaped over centuries.",
+   "source": {
+    "title": "Why Doesn't My Dog Play Fetch?",
+    "url": "https://www.akc.org/expert-advice/health/why-does-my-dog-not-care-about-playing-fetch/"
+   }
+  },
+  {
+   "id": "nosebleed_causes_differ_by_age",
+   "topic": "health",
+   "text": "Young dogs get nosebleeds mostly from knocks during active play or from swallowing toxins, while in older dogs tumors or clotting problems are more likely.",
+   "source": {
+    "title": "Nosebleeds in Dogs: What to Know",
+    "url": "https://www.akc.org/expert-advice/health/dog-nosebleed/"
+   }
+  },
+  {
+   "id": "incisors_used_for_self_grooming",
+   "topic": "body",
+   "text": "A dog's 12 small front teeth, the incisors, are used both for pulling meat off bones and for grooming itself.",
+   "source": {
+    "title": "How Many Teeth Do Dogs Have?",
+    "url": "https://www.akc.org/expert-advice/health/how-many-teeth-do-dogs-have/"
+   }
+  },
+  {
+   "id": "spinning_flattens_the_bathroom_spot",
+   "topic": "behavior",
+   "text": "Spinning before pooping tramples grass into a cleaner spot, and dogs tend to end up facing the direction where they feel safest.",
+   "source": {
+    "title": "Why Do Dogs Spin Before They Poop?",
+    "url": "https://www.akc.org/expert-advice/advice/why-do-dogs-spin-before-poop/"
+   }
+  },
+  {
+   "id": "floppy_ears_muffle_sound",
+   "topic": "senses",
+   "text": "Floppy ear flaps partly block incoming sound. In one study, prick-eared dogs reacted more than floppy-eared dogs on the day before an earthquake.",
+   "source": {
+    "title": "Can Dogs Predict Earthquakes?",
+    "url": "https://www.akc.org/expert-advice/lifestyle/can-dogs-predict-earthquakes/"
+   }
+  },
+  {
+   "id": "grief_depends_on_the_bond",
+   "topic": "mind",
+   "text": "Dogs that merely shared a home without bonding may show no signs of grief at all when the other dog passes.",
+   "source": {
+    "title": "Do Dogs Grieve Other Dogs?",
+    "url": "https://www.akc.org/expert-advice/health/do-dogs-grieve-other-dogs/"
+   }
+  },
+  {
+   "id": "dogs_have_a_play_laugh",
+   "topic": "communication",
+   "text": "Researchers found dogs make a distinct breathy, forced exhale during play, dubbed the dog-laugh, and other dogs respond with play bows and tail wags.",
+   "source": {
+    "title": "Do Dogs Have a Sense of Humor?",
+    "url": "https://www.akc.org/expert-advice/lifestyle/do-dogs-have-a-sense-of-humor/"
+   }
+  },
+  {
+   "id": "teething_relief_teaches_chewing",
+   "topic": "puppies",
+   "text": "Chewing eases a teething puppy's sore gums, and that relief can teach it which objects are fun to chew, a lesson that may outlast teething.",
+   "source": {
+    "title": "Why Does My Dog Chew My Furniture and Baseboards?",
+    "url": "https://www.akc.org/expert-advice/training/why-does-my-dog-chew-my-furniture-and-baseboards/"
+   }
+  },
+  {
+   "id": "small_dogs_were_foot_warmers",
+   "topic": "history",
+   "text": "Sitting on feet has history: aristocratic ladies once used some small dog breeds as living foot warmers.",
+   "source": {
+    "title": "Why Does My Dog Sit on My Feet?",
+    "url": "https://www.akc.org/expert-advice/lifestyle/why-does-my-dog-sit-on-my-feet/"
+   }
+  },
+  {
+   "id": "excitement_worsens_nosebleeds",
+   "topic": "health",
+   "text": "Excitement raises a dog's blood pressure, which can make a nosebleed flow even more.",
+   "source": {
+    "title": "Nosebleeds in Dogs: What to Know",
+    "url": "https://www.akc.org/expert-advice/health/dog-nosebleed/"
+   }
+  },
+  {
+   "id": "canine_teeth_win_tug_of_war",
+   "topic": "body",
+   "text": "Dogs have only four canine teeth, or fangs, built to puncture and grip, which is a big part of why they're so good at tug-of-war.",
+   "source": {
+    "title": "How Many Teeth Do Dogs Have?",
+    "url": "https://www.akc.org/expert-advice/health/how-many-teeth-do-dogs-have/"
+   }
+  },
+  {
+   "id": "velcro_dogs_nickname",
+   "topic": "behavior",
+   "text": "Dogs that trail their people from room to room are nicknamed Velcro dogs because they seem stuck to their owner's side.",
+   "source": {
+    "title": "Why Does My Dog Follow Me Everywhere?",
+    "url": "https://www.akc.org/expert-advice/advice/why-does-my-dog-follow-me-everywhere/"
+   }
+  },
+  {
+   "id": "feet_are_salty_and_informative",
+   "topic": "senses",
+   "text": "To a dog, sweaty feet are packed with information like pheromones, and the salt in sweat is a taste many dogs enjoy.",
+   "source": {
+    "title": "Why Does My Dog Lick My Feet?",
+    "url": "https://www.akc.org/expert-advice/training/why-does-my-dog-lick-my-feet/"
+   }
+  },
+  {
+   "id": "stressed_owners_stressed_dogs",
+   "topic": "mind",
+   "text": "A 2019 study measuring cortisol in human hair and dog fur suggested that people under stress at home tend to have dogs showing stress too.",
+   "source": {
+    "title": "Do Dogs Grieve Other Dogs?",
+    "url": "https://www.akc.org/expert-advice/health/do-dogs-grieve-other-dogs/"
+   }
+  },
+  {
+   "id": "play_bow_means_its_all_fun",
+   "topic": "communication",
+   "text": "The play bow, rear end up and front legs down, tells others that a dog wants to play and that whatever follows is just in fun.",
+   "source": {
+    "title": "Do Dogs Have a Sense of Humor?",
+    "url": "https://www.akc.org/expert-advice/lifestyle/do-dogs-have-a-sense-of-humor/"
+   }
+  },
+  {
+   "id": "puppies_start_wagging_at_30_to_50_days",
+   "topic": "puppies",
+   "text": "Newborn puppies don't wag. Wagging usually starts at around 30 to 50 days old, right when littermates begin playing and interacting.",
+   "source": {
+    "title": "Why Do Dogs Have Tails?",
+    "url": "https://www.akc.org/expert-advice/advice/why-do-dogs-have-tails/"
+   }
+  },
+  {
+   "id": "wolves_buried_meat_to_keep_it",
+   "topic": "history",
+   "text": "Dogs' wild ancestors buried extra meat because soil shields it from the sun, so it spoils more slowly, like a hidden pantry.",
+   "source": {
+    "title": "Why Do Dogs Bury Bones? The Answer Is Surprisingly Simple",
+    "url": "https://www.akc.org/expert-advice/training/why-do-dogs-bury-bones/"
+   }
+  },
+  {
+   "id": "car_drool_from_motion_sickness",
+   "topic": "health",
+   "text": "Motion sickness causes nausea, which is why many dogs drool on car rides. The drooling usually stops soon after the ride ends.",
+   "source": {
+    "title": "Dog Drooling: When Is It Cause for Concern?",
+    "url": "https://www.akc.org/expert-advice/health/why-do-dogs-drool/"
+   }
+  },
+  {
+   "id": "heavy_drooling_called_ptyalism",
+   "topic": "body",
+   "text": "Heavy drooling has a medical name, ptyalism. Breeds like the Bloodhound and Saint Bernard simply can't hold in all the saliva they make.",
+   "source": {
+    "title": "Dog Drooling: When Is It Cause for Concern?",
+    "url": "https://www.akc.org/expert-advice/health/why-do-dogs-drool/"
+   }
+  },
+  {
+   "id": "working_herding_breeds_attach_closely",
+   "topic": "behavior",
+   "text": "Working and herding breeds, developed to labor right alongside people, are especially likely to bond very tightly with their owners.",
+   "source": {
+    "title": "Why Does My Dog Follow Me Everywhere?",
+    "url": "https://www.akc.org/expert-advice/advice/why-does-my-dog-follow-me-everywhere/"
+   }
+  },
+  {
+   "id": "jacobsons_organ_taste_and_smell",
+   "topic": "senses",
+   "text": "Dogs have an extra sense organ, the Jacobson's organ, linking the nose to the roof of the mouth so they can taste and smell at once.",
+   "source": {
+    "title": "Why Does My Dog Lick My Feet?",
+    "url": "https://www.akc.org/expert-advice/training/why-does-my-dog-lick-my-feet/"
+   }
+  },
+  {
+   "id": "dog_brains_detect_foreign_language",
+   "topic": "mind",
+   "text": "In a brain-scan study, dogs' brains reacted differently to their household language than to an unfamiliar one, even in a story full of words they didn't know.",
+   "source": {
+    "title": "Can Dogs Understand Different Languages? New Study Investigates",
+    "url": "https://www.akc.org/expert-advice/news/can-dogs-understand-different-languages/"
+   }
+  },
+  {
+   "id": "air_licking_during_scratches",
+   "topic": "communication",
+   "text": "Some dogs lick the air when you hit just the right spot during a scratch or petting session, showing how good it feels.",
+   "source": {
+    "title": "Why Does My Dog Lick the Air?",
+    "url": "https://www.akc.org/expert-advice/lifestyle/why-does-my-dog-lick-the-air/"
+   }
+  },
+  {
+   "id": "puppy_growth_plates_close_late",
+   "topic": "puppies",
+   "text": "The growth plates in a puppy's bones don't close until around a year of age or later, depending on breed, which is why hard jumping is best saved for later.",
+   "source": {
+    "title": "How Much Playtime Do Dogs Need?",
+    "url": "https://www.akc.org/expert-advice/health/how-much-playtime-do-dogs-need/"
+   }
+  },
+  {
+   "id": "dog_ancestors_feast_or_famine",
+   "topic": "history",
+   "text": "Wolves and other wild ancestors of dogs lived feast or famine, gorging when they could because the next meal might be days away.",
+   "source": {
+    "title": "Why Do Dogs Bury Bones? The Answer Is Surprisingly Simple",
+    "url": "https://www.akc.org/expert-advice/training/why-do-dogs-bury-bones/"
+   }
+  },
+  {
+   "id": "constant_licking_feeds_infections",
+   "topic": "health",
+   "text": "Constant paw licking keeps the skin damp, and that moisture can lead to bacterial or yeast infections that make the itching even worse.",
+   "source": {
+    "title": "Why Does My Dog Lick Their Paws?",
+    "url": "https://www.akc.org/expert-advice/health/why-does-my-dog-lick-chew-paws/"
+   }
+  },
+  {
+   "id": "droopy_upper_lips_called_flews",
+   "topic": "body",
+   "text": "The big, droopy upper lips on jowly dogs are called flews. Saliva pools in the loose skin folds and drips off them or flies out when the dog shakes its head.",
+   "source": {
+    "title": "Dog Drooling: When Is It Cause for Concern?",
+    "url": "https://www.akc.org/expert-advice/health/why-do-dogs-drool/"
+   }
+  },
+  {
+   "id": "flock_guardians_skip_belly_up_sleep",
+   "topic": "behavior",
+   "text": "According to AKC's chief vet, guardian and herding breeds that watch over flocks don't sleep on their backs; they seem to doze with one eye open.",
+   "source": {
+    "title": "Why Does My Dog Sleep on Their Back?",
+    "url": "https://www.akc.org/expert-advice/advice/why-does-my-dog-sleep-on-his-back/"
+   }
+  },
+  {
+   "id": "wet_nose_catches_scent",
+   "topic": "senses",
+   "text": "A dog's nose stays wet for a reason: scent particles cling better to a moist surface, helping the dog smell its world.",
+   "source": {
+    "title": "Why Is My Dog's Nose Dry?",
+    "url": "https://www.akc.org/expert-advice/health/why-is-my-dogs-nose-dry/"
+   }
+  },
+  {
+   "id": "dogs_first_animal_to_tell_languages",
+   "topic": "mind",
+   "text": "Dogs are the first non-human animal shown to tell two human languages apart, and they managed it with no training at all.",
+   "source": {
+    "title": "Can Dogs Understand Different Languages? New Study Investigates",
+    "url": "https://www.akc.org/expert-advice/news/can-dogs-understand-different-languages/"
+   }
+  },
+  {
+   "id": "bites_usually_come_with_warnings",
+   "topic": "communication",
+   "text": "Dog bites rarely come out of the blue: most dogs first signal discomfort by barking, growling or snapping without contact.",
+   "source": {
+    "title": "Why Do Dogs Bite? Understanding the Reasons Why Dogs React",
+    "url": "https://www.akc.org/expert-advice/training/why-do-dogs-bite/"
+   }
+  },
+  {
+   "id": "puppies_may_sleep_18_to_20_hours",
+   "topic": "puppies",
+   "text": "Puppies tend to play and explore until they're worn out, and they may need as much as 18 to 20 hours of sleep.",
+   "source": {
+    "title": "Why Do Dogs Sleep So Much?",
+    "url": "https://www.akc.org/expert-advice/health/why-do-dogs-sleep-so-much/"
+   }
+  },
+  {
+   "id": "measles_vaccine_once_protected_puppies",
+   "topic": "history",
+   "text": "Vets once gave very young puppies a measles vaccine to guard against distemper, because antibodies from the mother could cancel out the distemper shot.",
+   "source": {
+    "title": "Can Dogs Get Measles?",
+    "url": "https://www.akc.org/expert-advice/health/can-dogs-get-measles/"
+   }
+  },
+  {
+   "id": "dry_nose_not_sign_of_sickness",
+   "topic": "health",
+   "text": "A warm, dry nose isn't a reliable sign of illness. There are many normal reasons for it, and sick dogs can have wet noses too.",
+   "source": {
+    "title": "Why Is My Dog's Nose Dry?",
+    "url": "https://www.akc.org/expert-advice/health/why-is-my-dogs-nose-dry/"
+   }
+  },
+  {
+   "id": "dogs_drool_expecting_food",
+   "topic": "body",
+   "text": "Even dogs that rarely slobber may drip a little when they expect something tasty, since saliva is an important part of digestion.",
+   "source": {
+    "title": "Dog Drooling: When Is It Cause for Concern?",
+    "url": "https://www.akc.org/expert-advice/health/why-do-dogs-drool/"
+   }
+  },
+  {
+   "id": "scooting_relieves_itch_or_pain",
+   "topic": "behavior",
+   "text": "When a dog drags its rear along the floor, it is trying to ease itching or pain around its bottom.",
+   "source": {
+    "title": "Can Dogs Get Hemorrhoids?",
+    "url": "https://www.akc.org/expert-advice/health/can-dogs-get-hemorrhoids/"
+   }
+  },
+  {
+   "id": "dogs_have_20_75_vision",
+   "topic": "senses",
+   "text": "Dogs typically have about 20/75 eyesight, so fine detail is blurrier for them than for a person with normal vision.",
+   "source": {
+    "title": "Can Dogs See in the Dark?",
+    "url": "https://www.akc.org/expert-advice/lifestyle/can-dogs-see-in-the-dark/"
+   }
+  },
+  {
+   "id": "older_dogs_better_at_languages",
+   "topic": "mind",
+   "text": "Older dogs showed stronger brain responses to language differences, perhaps thanks to extra years of listening to people talk.",
+   "source": {
+    "title": "Can Dogs Understand Different Languages? New Study Investigates",
+    "url": "https://www.akc.org/expert-advice/news/can-dogs-understand-different-languages/"
+   }
+  },
+  {
+   "id": "head_tilt_may_tune_into_your_words",
+   "topic": "communication",
+   "text": "One behaviorist thinks that when you stand right in front of a dog, its head tilt is less about locating your voice and more about catching what you say.",
+   "source": {
+    "title": "Why Do Dogs Tilt Their Heads?",
+    "url": "https://www.akc.org/expert-advice/advice/why-do-dogs-tilt-their-heads/"
+   }
+  },
+  {
+   "id": "puppy_bladder_one_hour_per_month",
+   "topic": "puppies",
+   "text": "A common rule of thumb: a sleeping puppy can hold it for about one hour per month of age, plus one, so a 5-month-old can go about six hours.",
+   "source": {
+    "title": "Why Do Dogs Sleep So Much?",
+    "url": "https://www.akc.org/expert-advice/health/why-do-dogs-sleep-so-much/"
+   }
+  },
+  {
+   "id": "dogs_can_be_allergic_to_people",
+   "topic": "health",
+   "text": "Dogs can be allergic to people, because humans shed skin dander just like other animals do.",
+   "source": {
+    "title": "Can Dogs Be Allergic to Humans?",
+    "url": "https://www.akc.org/expert-advice/health/can-dogs-allergic-humans/"
+   }
+  },
+  {
+   "id": "dogs_make_more_amylase_than_wolves",
+   "topic": "body",
+   "text": "Dogs make far more amylase than wolves do. This enzyme lets them digest starchy foods that wolves can't handle.",
+   "source": {
+    "title": "Do Dogs Need Meat in Their Diets?",
+    "url": "https://www.akc.org/expert-advice/nutrition/do-dogs-need-meat-in-their-diets/"
+   }
+  },
+  {
+   "id": "vet_visits_make_dogs_pant",
+   "topic": "behavior",
+   "text": "Panting isn't only about heat or exercise: some dogs pant from stress just from being in the vet's exam room.",
+   "source": {
+    "title": "Why Does My Dog Pant? What to Know",
+    "url": "https://www.akc.org/expert-advice/health/why-do-dogs-pant/"
+   }
+  },
+  {
+   "id": "tapetum_mirror_boosts_night_vision",
+   "topic": "senses",
+   "text": "Behind a dog's retina sits a mirror-like layer called the tapetum lucidum that bounces light back for a second look, something human eyes lack.",
+   "source": {
+    "title": "Can Dogs See in the Dark?",
+    "url": "https://www.akc.org/expert-advice/lifestyle/can-dogs-see-in-the-dark/"
+   }
+  },
+  {
+   "id": "dogs_recognize_words_across_voices",
+   "topic": "mind",
+   "text": "A University of Sussex study found dogs can recognize a word spoken by different strangers, an ability once thought to be uniquely human.",
+   "source": {
+    "title": "Can My Dog Recognize My Voice?",
+    "url": "https://www.akc.org/expert-advice/training/can-dogs-recognize-voices/"
+   }
+  },
+  {
+   "id": "sniffing_reveals_another_dogs_sex_age",
+   "topic": "communication",
+   "text": "A quick sniff tells a dog the other dog's sex, plus hints about how old and how healthy it is.",
+   "source": {
+    "title": "Why Does My Dog Sniff Everything?",
+    "url": "https://www.akc.org/expert-advice/advice/why-does-my-dog-sniff-everything/"
+   }
+  },
+  {
+   "id": "small_breeds_grow_up_faster",
+   "topic": "puppies",
+   "text": "Small breeds reach adult size at about 12 months, while larger dogs may not be physically mature until 18 to 24 months.",
+   "source": {
+    "title": "How Long Does Puppyhood Last?",
+    "url": "https://www.akc.org/expert-advice/puppy-information/how-long-does-puppyhood-last/"
+   }
+  },
+  {
+   "id": "one_clinic_30_percent_human_dander",
+   "topic": "health",
+   "text": "At one veterinary dermatology practice, about 30 percent of dog and cat patients tested allergic to human dander, though the vet called it suggestive, not hard data.",
+   "source": {
+    "title": "Can Dogs Be Allergic to Humans?",
+    "url": "https://www.akc.org/expert-advice/health/can-dogs-allergic-humans/"
+   }
+  },
+  {
+   "id": "dog_saliva_lacks_amylase",
+   "topic": "body",
+   "text": "Unlike other omnivores, dogs don't put amylase in their saliva, one reason some scientists still call them carnivores.",
+   "source": {
+    "title": "Do Dogs Need Meat in Their Diets?",
+    "url": "https://www.akc.org/expert-advice/nutrition/do-dogs-need-meat-in-their-diets/"
+   }
+  },
+  {
+   "id": "air_licking_moves_sticky_food",
+   "topic": "behavior",
+   "text": "Licking at the air can help a dog shift sticky food like peanut butter around its mouth so it can be swallowed.",
+   "source": {
+    "title": "Why Does My Dog Lick the Air?",
+    "url": "https://www.akc.org/expert-advice/lifestyle/why-does-my-dog-lick-the-air/"
+   }
+  },
+  {
+   "id": "tv_may_flicker_for_dogs",
+   "topic": "senses",
+   "text": "Dogs detect flicker at higher rates than we do, so a TV image that looks smooth to you might appear to flicker to your dog.",
+   "source": {
+    "title": "Can Dogs See in the Dark?",
+    "url": "https://www.akc.org/expert-advice/lifestyle/can-dogs-see-in-the-dark/"
+   }
+  },
+  {
+   "id": "dogs_find_hidden_owner_by_voice",
+   "topic": "mind",
+   "text": "In a Hungarian study of 28 dogs, most could locate their hidden owner from the sound of their voice alone.",
+   "source": {
+    "title": "Can My Dog Recognize My Voice?",
+    "url": "https://www.akc.org/expert-advice/training/can-dogs-recognize-voices/"
+   }
+  },
+  {
+   "id": "feet_sitting_claims_my_person",
+   "topic": "communication",
+   "text": "At the dog park, a dog parked on its owner's feet may be guarding them or announcing to other dogs that this person is taken.",
+   "source": {
+    "title": "Why Does My Dog Sit on My Feet?",
+    "url": "https://www.akc.org/expert-advice/lifestyle/why-does-my-dog-sit-on-my-feet/"
+   }
+  },
+  {
+   "id": "body_and_brain_mature_at_different_times",
+   "topic": "puppies",
+   "text": "Body and mind don't always grow up together: a Labrador Retriever may be full-sized by two but not mentally mature until two to four years old.",
+   "source": {
+    "title": "How Long Does Puppyhood Last?",
+    "url": "https://www.akc.org/expert-advice/puppy-information/how-long-does-puppyhood-last/"
+   }
+  },
+  {
+   "id": "dog_allergies_show_up_as_itchy_skin",
+   "topic": "health",
+   "text": "In dogs, allergies mostly show up as itchy skin rather than sneezing; breathing or tummy symptoms are less common.",
+   "source": {
+    "title": "Can Dogs Be Allergic to Humans?",
+    "url": "https://www.akc.org/expert-advice/health/can-dogs-allergic-humans/"
+   }
+  },
+  {
+   "id": "nose_dries_during_sleep",
+   "topic": "body",
+   "text": "A dog's nose often dries out during a nap because it isn't licking it, and it usually gets wet again within 10 minutes of waking.",
+   "source": {
+    "title": "Why Is My Dog's Nose Dry?",
+    "url": "https://www.akc.org/expert-advice/health/why-is-my-dogs-nose-dry/"
+   }
+  },
+  {
+   "id": "aggression_rooted_in_fear",
+   "topic": "behavior",
+   "text": "At some level, most aggressive behavior in dogs is driven by fear.",
+   "source": {
+    "title": "Why Do Dogs Bite? Understanding the Reasons Why Dogs React",
+    "url": "https://www.akc.org/expert-advice/training/why-do-dogs-bite/"
+   }
+  },
+  {
+   "id": "blue_eyed_dogs_may_show_red_eye",
+   "topic": "senses",
+   "text": "Some dogs, most often blue-eyed ones, have no tapetum, so flash photos give them red eyes instead of the usual greenish glow.",
+   "source": {
+    "title": "Can Dogs See in the Dark?",
+    "url": "https://www.akc.org/expert-advice/lifestyle/can-dogs-see-in-the-dark/"
+   }
+  },
+  {
+   "id": "dogs_drawn_to_matching_temperament",
+   "topic": "mind",
+   "text": "Dogs may gravitate to the family member whose temperament matches their own, whether that is laid-back, high-energy or in between.",
+   "source": {
+    "title": "Why Does My Dog Prefer My Partner Over Me?",
+    "url": "https://www.akc.org/expert-advice/training/why-does-my-dog-prefer-my-partner-over-me/"
+   }
+  },
+  {
+   "id": "dogs_smell_joy_vs_stress_in_dogs",
+   "topic": "communication",
+   "text": "In one study, dogs could tell a dog's \"joy\" scent from its stress and neutral scents, suggesting emotions change how a dog smells.",
+   "source": {
+    "title": "Can Dogs Smell Each Other's Emotions?",
+    "url": "https://www.akc.org/expert-advice/training/can-dogs-smell-each-others-emotions/"
+   }
+  },
+  {
+   "id": "puppies_teethe_until_about_seven_months",
+   "topic": "puppies",
+   "text": "Teething lasts until a puppy is about seven months old, and some dogs stay as playful as puppies into their second year.",
+   "source": {
+    "title": "Why Does My Puppy Nip at Me and Chew on My Clothes?",
+    "url": "https://www.akc.org/expert-advice/training/why-does-my-dog-treat-my-arm-like-a-chew-toy-and-playfully-nip-at-me/"
+   }
+  },
+  {
+   "id": "small_breeds_prone_to_clogged_glands",
+   "topic": "health",
+   "text": "Big and giant dogs often go their whole lives without anal gland trouble, while small breeds are more prone to clogged glands.",
+   "source": {
+    "title": "Can Dogs Get Hemorrhoids?",
+    "url": "https://www.akc.org/expert-advice/health/can-dogs-get-hemorrhoids/"
+   }
+  },
+  {
+   "id": "flat_faced_dogs_get_dry_noses",
+   "topic": "body",
+   "text": "Short-snouted dogs like Pugs and Bulldogs often have trouble licking their own noses, so they tend to get dry noses.",
+   "source": {
+    "title": "Why Is My Dog's Nose Dry?",
+    "url": "https://www.akc.org/expert-advice/health/why-is-my-dogs-nose-dry/"
+   }
+  },
+  {
+   "id": "punished_growls_skip_the_warning",
+   "topic": "behavior",
+   "text": "Dogs punished for growling may learn to drop the warning and go straight to biting when uncomfortable.",
+   "source": {
+    "title": "Why Do Dogs Bite? Understanding the Reasons Why Dogs React",
+    "url": "https://www.akc.org/expert-advice/training/why-do-dogs-bite/"
+   }
+  },
+  {
+   "id": "air_licking_feeds_scent_organ",
+   "topic": "senses",
+   "text": "Licking the air helps a dog push odors toward its vomeronasal, or Jacobson's, organ, a scent detector in the roof of the mouth.",
+   "source": {
+    "title": "Why Does My Dog Lick the Air?",
+    "url": "https://www.akc.org/expert-advice/lifestyle/why-does-my-dog-lick-the-air/"
+   }
+  },
+  {
+   "id": "dogs_split_evenly_left_and_right",
+   "topic": "mind",
+   "text": "Dogs can be right- or left-pawed, but unlike people, who are mostly right-handed, dogs split far more evenly between the two.",
+   "source": {
+    "title": "Is Your Dog Right- or Left-Pawed?",
+    "url": "https://www.akc.org/expert-advice/lifestyle/dog-right-or-left-pawed/"
+   }
+  },
+  {
+   "id": "stress_may_spread_between_dogs_by_scent",
+   "topic": "communication",
+   "text": "In one study, dogs that smelled another dog's stress odor kept farther from a stranger, suggesting stress may be contagious by scent.",
+   "source": {
+    "title": "Can Dogs Smell Each Other's Emotions?",
+    "url": "https://www.akc.org/expert-advice/training/can-dogs-smell-each-others-emotions/"
+   }
+  },
+  {
+   "id": "dog_strep_is_group_g",
+   "topic": "health",
+   "text": "Dogs can get strep throat, but theirs comes from Group G streptococcus, a different strain from the Group A that infects people.",
+   "source": {
+    "title": "Can Dogs Get Strep Throat?",
+    "url": "https://www.akc.org/expert-advice/health/can-dogs-get-strep-throat/"
+   }
+  },
+  {
+   "id": "scent_glands_in_paw_pads",
+   "topic": "body",
+   "text": "Dogs have scent glands in their paw pads as well as near the tail, so kicking up the ground after pooping leaves a scent mark.",
+   "source": {
+    "title": "Why Do Dogs Spin Before They Poop?",
+    "url": "https://www.akc.org/expert-advice/advice/why-do-dogs-spin-before-poop/"
+   }
+  },
+  {
+   "id": "redirected_bite",
+   "topic": "behavior",
+   "text": "A frustrated dog held back by a leash or a hand may turn and bite whatever is restraining it, which is called a redirected bite.",
+   "source": {
+    "title": "Why Do Dogs Bite? Understanding the Reasons Why Dogs React",
+    "url": "https://www.akc.org/expert-advice/training/why-do-dogs-bite/"
+   }
+  },
+  {
+   "id": "flehmen_response_lip_curl",
+   "topic": "senses",
+   "text": "A dog that curls its upper lip, wrinkles its nose and chatters its teeth while sniffing is doing the Flehmen response, steering scent to a special organ.",
+   "source": {
+    "title": "Why Does My Dog Lick the Air?",
+    "url": "https://www.akc.org/expert-advice/lifestyle/why-does-my-dog-lick-the-air/"
+   }
+  },
+  {
+   "id": "kong_test_finds_equal_thirds",
+   "topic": "mind",
+   "text": "In food-toy tests of paw use, lefties, righties and dogs with no favorite paw tend to turn up in roughly equal numbers.",
+   "source": {
+    "title": "Is Your Dog Right- or Left-Pawed?",
+    "url": "https://www.akc.org/expert-advice/lifestyle/dog-right-or-left-pawed/"
+   }
+  },
+  {
+   "id": "emotion_scent_from_saliva_paws_glands",
+   "topic": "communication",
+   "text": "To capture a dog's emotional scent, researchers swabbed its cheeks, the sweat on its paw pads, and the area near its anal glands.",
+   "source": {
+    "title": "Can Dogs Smell Each Other's Emotions?",
+    "url": "https://www.akc.org/expert-advice/training/can-dogs-smell-each-others-emotions/"
+   }
+  },
+  {
+   "id": "dogs_rarely_catch_strep_from_people",
+   "topic": "health",
+   "text": "Because the strains differ, a dog with strep throat almost certainly didn't catch it from a human family member.",
+   "source": {
+    "title": "Can Dogs Get Strep Throat?",
+    "url": "https://www.akc.org/expert-advice/health/can-dogs-get-strep-throat/"
+   }
+  },
+  {
+   "id": "belly_up_sleep_releases_heat",
+   "topic": "body",
+   "text": "Sleeping belly-up helps a dog cool off, because the belly and paw pads have the thinnest fur and shed heat most easily.",
+   "source": {
+    "title": "Why Does My Dog Sleep on Their Back?",
+    "url": "https://www.akc.org/expert-advice/advice/why-does-my-dog-sleep-on-his-back/"
+   }
+  },
+  {
+   "id": "older_dogs_startle_awake",
+   "topic": "behavior",
+   "text": "Older dogs with fading sight or hearing can be especially disoriented when startled out of sleep, which can lead to a surprise bite.",
+   "source": {
+    "title": "Why Do Dogs Bite? Understanding the Reasons Why Dogs React",
+    "url": "https://www.akc.org/expert-advice/training/why-do-dogs-bite/"
+   }
+  },
+  {
+   "id": "dog_brains_spot_scrambled_speech",
+   "topic": "senses",
+   "text": "Dog brains respond differently to real speech than to computer-scrambled sound, though that may just mean they notice natural versus unnatural noise.",
+   "source": {
+    "title": "Can Dogs Understand Different Languages? New Study Investigates",
+    "url": "https://www.akc.org/expert-advice/news/can-dogs-understand-different-languages/"
+   }
+  },
+  {
+   "id": "first_step_test_favors_right_paw",
+   "topic": "mind",
+   "text": "Watching which front paw a dog steps off with first gives different results from food-toy tests, with many more dogs favoring the right.",
+   "source": {
+    "title": "Is Your Dog Right- or Left-Pawed?",
+    "url": "https://www.akc.org/expert-advice/lifestyle/dog-right-or-left-pawed/"
+   }
+  },
+  {
+   "id": "air_snapping_can_be_a_warning",
+   "topic": "communication",
+   "text": "Snapping at the air can be a warning: an anxious or threatened dog may snap at nothing first, and a bite may follow if that is ignored.",
+   "source": {
+    "title": "Why Does My Dog Snap At The Air Before He Barks?",
+    "url": "https://www.akc.org/expert-advice/training/why-does-my-dog-snap-at-the-air-before-he-barks/"
+   }
+  },
+  {
+   "id": "strep_hits_young_and_old_dogs",
+   "topic": "health",
+   "text": "Strep throat in dogs shows up mostly in very young puppies and seniors, whose immune systems are still developing or weakening with age.",
+   "source": {
+    "title": "Can Dogs Get Strep Throat?",
+    "url": "https://www.akc.org/expert-advice/health/can-dogs-get-strep-throat/"
+   }
+  },
+  {
+   "id": "adult_dogs_sleep_half_the_day",
+   "topic": "body",
+   "text": "A typical adult dog sleeps around 12 to 14 hours daily, and puppies and seniors often log even more.",
+   "source": {
+    "title": "Why Does My Dog Sleep on Their Back?",
+    "url": "https://www.akc.org/expert-advice/advice/why-does-my-dog-sleep-on-his-back/"
+   }
+  },
+  {
+   "id": "mail_carrier_reinforces_barking",
+   "topic": "behavior",
+   "text": "Mail delivery accidentally rewards barking: the carrier always leaves, so the dog concludes its barking drove the intruder off.",
+   "source": {
+    "title": "Why Does My Dog Bark at the Mail Carrier?",
+    "url": "https://www.akc.org/expert-advice/training/why-does-my-dog-bark-at-the-mail-carrier/"
+   }
+  },
+  {
+   "id": "dogs_trust_voice_over_scent",
+   "topic": "senses",
+   "text": "When researchers played an owner's voice from a stranger's hiding spot, dogs went toward the voice even without their owner's scent there.",
+   "source": {
+    "title": "Can My Dog Recognize My Voice?",
+    "url": "https://www.akc.org/expert-advice/training/can-dogs-recognize-voices/"
+   }
+  },
+  {
+   "id": "right_pawed_guide_dogs_succeed",
+   "topic": "mind",
+   "text": "One study found that right-pawed guide dog candidates are more likely to make it through their training programs.",
+   "source": {
+    "title": "Is Your Dog Right- or Left-Pawed?",
+    "url": "https://www.akc.org/expert-advice/lifestyle/dog-right-or-left-pawed/"
+   }
+  },
+  {
+   "id": "tail_wag_spreads_dog_scent",
+   "topic": "communication",
+   "text": "A wag does more than signal mood: it squeezes the muscles around the anal glands under the tail, spreading the dog's personal scent.",
+   "source": {
+    "title": "Why Do Dogs Have Tails?",
+    "url": "https://www.akc.org/expert-advice/advice/why-do-dogs-have-tails/"
+   }
+  },
+  {
+   "id": "bad_teeth_top_cause_of_sore_throats",
+   "topic": "health",
+   "text": "Poor dental health is the leading reason dogs develop throat infections and tonsillitis, according to AKC's chief vet.",
+   "source": {
+    "title": "Can Dogs Get Strep Throat?",
+    "url": "https://www.akc.org/expert-advice/health/can-dogs-get-strep-throat/"
+   }
+  },
+  {
+   "id": "curled_up_sleep_saves_heat",
+   "topic": "body",
+   "text": "When a dog sleeps curled into a tight ball, stomach pressed to the ground, it is usually holding on to warmth and energy.",
+   "source": {
+    "title": "Why Does My Dog Sleep on Their Back?",
+    "url": "https://www.akc.org/expert-advice/advice/why-does-my-dog-sleep-on-his-back/"
+   }
+  },
+  {
+   "id": "biggest_greeting_for_least_seen",
+   "topic": "behavior",
+   "text": "The biggest welcome often goes to whoever is home less, simply because their arrival breaks the dog's usual routine.",
+   "source": {
+    "title": "Why Does My Dog Prefer My Partner Over Me?",
+    "url": "https://www.akc.org/expert-advice/training/why-does-my-dog-prefer-my-partner-over-me/"
+   }
+  },
+  {
+   "id": "some_human_scents_put_dogs_off",
+   "topic": "senses",
+   "text": "Some people carry smells dogs find off-putting, like sweat or alcohol, which can make a dog less keen to snuggle up.",
+   "source": {
+    "title": "Why Does My Dog Prefer My Partner Over Me?",
+    "url": "https://www.akc.org/expert-advice/training/why-does-my-dog-prefer-my-partner-over-me/"
+   }
+  },
+  {
+   "id": "one_eighth_of_dog_brain_for_smell",
+   "topic": "mind",
+   "text": "About one-eighth of a dog's brain works on making sense of odors, and its smell region is 40 times larger than ours.",
+   "source": {
+    "title": "Why Does My Dog Sniff Everything?",
+    "url": "https://www.akc.org/expert-advice/advice/why-does-my-dog-sniff-everything/"
+   }
+  },
+  {
+   "id": "wagging_tail_works_like_a_smile",
+   "topic": "communication",
+   "text": "Dogs' eyes pick up motion very well, so a wagging tail is an easy signal to read. One expert likens it to a human smile or friendly nod.",
+   "source": {
+    "title": "Why Do Dogs Wag Their Tails?",
+    "url": "https://www.akc.org/expert-advice/advice/why-do-dogs-wag-their-tails/"
+   }
+  },
+  {
+   "id": "overheating_stages_by_temperature",
+   "topic": "health",
+   "text": "In dogs, a body temperature above 104°F means heat stress, above 105°F heat exhaustion, and above 106°F heatstroke.",
+   "source": {
+    "title": "How Hot Is Too Hot for a Dog’s Paws?",
+    "url": "https://www.akc.org/expert-advice/health/dog-paws-hot-pavement/"
+   }
+  },
+  {
+   "id": "dogs_dont_get_hemorrhoids",
+   "topic": "body",
+   "text": "Dogs technically don't get hemorrhoids: their horizontal body puts far less pressure on the veins around the rectum than our upright posture does.",
+   "source": {
+    "title": "Can Dogs Get Hemorrhoids?",
+    "url": "https://www.akc.org/expert-advice/health/can-dogs-get-hemorrhoids/"
+   }
+  },
+  {
+   "id": "tail_chasing_scolding_counts_as_attention",
+   "topic": "behavior",
+   "text": "Some dogs chase their tails to get noticed, and for them even a scolding like \"Stop that!\" can feel like a reward.",
+   "source": {
+    "title": "Why Do Dogs Chase Their Tail?",
+    "url": "https://www.akc.org/expert-advice/advice/why-do-dogs-chase-their-tail/"
+   }
+  },
+  {
+   "id": "bloodhounds_have_300_million_receptors",
+   "topic": "senses",
+   "text": "People have roughly 5 to 6 million scent receptors; many dogs have 100 million or more, and Bloodhounds about 300 million.",
+   "source": {
+    "title": "Why Does My Dog Sniff Everything?",
+    "url": "https://www.akc.org/expert-advice/advice/why-does-my-dog-sniff-everything/"
+   }
+  },
+  {
+   "id": "dogs_link_doorbell_to_open_door",
+   "topic": "mind",
+   "text": "Dogs learn household routines and link events together, so a ringing doorbell can become a cue that the door is about to open.",
+   "source": {
+    "title": "Why Do Dogs Run Away?",
+    "url": "https://www.akc.org/expert-advice/health/why-do-dogs-run-away/"
+   }
+  },
+  {
+   "id": "slow_wag_can_mean_unsure",
+   "topic": "communication",
+   "text": "Not every wag is happy. A slow wag can mean a dog feels unsure or insecure about what is going on.",
+   "source": {
+    "title": "Why Do Dogs Wag Their Tails?",
+    "url": "https://www.akc.org/expert-advice/advice/why-do-dogs-wag-their-tails/"
+   }
+  },
+  {
+   "id": "short_legs_mean_more_ground_heat",
+   "topic": "health",
+   "text": "Small and short-legged dogs overheat more easily because their bodies sit so close to the hot ground, and flat-faced breeds heat up faster too.",
+   "source": {
+    "title": "How Hot Is Too Hot for a Dog’s Paws?",
+    "url": "https://www.akc.org/expert-advice/health/dog-paws-hot-pavement/"
+   }
+  },
+  {
+   "id": "anal_glands_like_skunk_glands",
+   "topic": "body",
+   "text": "Dogs have two small scent sacs beside the anus, a bit like a skunk's, whose fishy fluid gives each dog's poop its own scent signature.",
+   "source": {
+    "title": "Can Dogs Get Hemorrhoids?",
+    "url": "https://www.akc.org/expert-advice/health/can-dogs-get-hemorrhoids/"
+   }
+  },
+  {
+   "id": "tail_chasing_may_run_in_genes",
+   "topic": "behavior",
+   "text": "Studies hint that tail-chasing can partly run in the genes, so some breeds are more likely to spin after their tails than others.",
+   "source": {
+    "title": "Why Do Dogs Chase Their Tail?",
+    "url": "https://www.akc.org/expert-advice/advice/why-do-dogs-chase-their-tail/"
+   }
+  },
+  {
+   "id": "dogs_smell_each_cookie_ingredient",
+   "topic": "senses",
+   "text": "Where you smell a cookie, a dog can pick out the separate ingredients, like the chocolate, the flour and the eggs.",
+   "source": {
+    "title": "Why Does My Dog Sniff Everything?",
+    "url": "https://www.akc.org/expert-advice/advice/why-does-my-dog-sniff-everything/"
+   }
+  },
+  {
+   "id": "training_may_not_carry_to_new_home",
+   "topic": "mind",
+   "text": "Training doesn't always transfer: a dog that waited at the door in an old home may not realize the same rule applies in a new one.",
+   "source": {
+    "title": "Why Do Dogs Run Away?",
+    "url": "https://www.akc.org/expert-advice/health/why-do-dogs-run-away/"
+   }
+  },
+  {
+   "id": "high_tail_signals_interest",
+   "topic": "communication",
+   "text": "A tail held higher than usual often means something has grabbed a dog's attention, such as a toy or a squirrel dashing past.",
+   "source": {
+    "title": "Why Do Dogs Wag Their Tails?",
+    "url": "https://www.akc.org/expert-advice/advice/why-do-dogs-wag-their-tails/"
+   }
+  },
+  {
+   "id": "fever_differs_from_overheating",
+   "topic": "health",
+   "text": "A fever and overheating are different: with a fever the brain raises body temperature on purpose, while hyperthermia means the body can't keep up with the heat.",
+   "source": {
+    "title": "Why Does My Dog Pant? What to Know",
+    "url": "https://www.akc.org/expert-advice/health/why-do-dogs-pant/"
+   }
+  },
+  {
+   "id": "paw_pads_toughen_with_use",
+   "topic": "body",
+   "text": "Paw pads adapt to their surfaces: regular walks on pavement in cool weather toughen them before summer heat arrives.",
+   "source": {
+    "title": "How Hot Is Too Hot for a Dog’s Paws?",
+    "url": "https://www.akc.org/expert-advice/health/dog-paws-hot-pavement/"
+   }
+  },
+  {
+   "id": "head_tilts_grow_with_praise",
+   "topic": "behavior",
+   "text": "Our delighted reaction to a head tilt may be why some dogs do it so often, since dogs repeat behaviors that get rewarded.",
+   "source": {
+    "title": "Why Do Dogs Tilt Their Heads?",
+    "url": "https://www.akc.org/expert-advice/advice/why-do-dogs-tilt-their-heads/"
+   }
+  },
+  {
+   "id": "dogs_see_blues_and_yellows",
+   "topic": "senses",
+   "text": "Dogs do see color, mainly blues, yellows and mixes of the two, which leaves much of their world in grayish-brown tones.",
+   "source": {
+    "title": "Can Dogs See Color?",
+    "url": "https://www.akc.org/expert-advice/health/can-dogs-see-color/"
+   }
+  },
+  {
+   "id": "dogs_notice_pregnancy_scent_not_why",
+   "topic": "mind",
+   "text": "Dogs may pick up on the scent changes that come with pregnancy, but they likely don't grasp what is causing them.",
+   "source": {
+    "title": "Can Dogs Sense Pregnancy? Here's What We Know",
+    "url": "https://www.akc.org/expert-advice/lifestyle/can-dogs-sense-pregnancy/"
+   }
+  },
+  {
+   "id": "hard_stare_is_a_warning",
+   "topic": "communication",
+   "text": "Among wolves, staring is a threat, and some dogs still see it that way. A hard, unblinking stare paired with a stiff body is a warning sign.",
+   "source": {
+    "title": "Why Does My Dog Stare At Me?",
+    "url": "https://www.akc.org/expert-advice/advice/why-does-my-dog-stare-at-me/"
+   }
+  },
+  {
+   "id": "panting_can_signal_pain",
+   "topic": "health",
+   "text": "Panting can be a sign of pain, and dogs with arthritis often arrive at the vet panting.",
+   "source": {
+    "title": "Why Does My Dog Pant? What to Know",
+    "url": "https://www.akc.org/expert-advice/health/why-do-dogs-pant/"
+   }
+  },
+  {
+   "id": "dry_paw_pads_burn_easier",
+   "topic": "body",
+   "text": "Dry, cracked paw pads are more vulnerable to burns from hot pavement than well-moisturized ones.",
+   "source": {
+    "title": "How Hot Is Too Hot for a Dog’s Paws?",
+    "url": "https://www.akc.org/expert-advice/health/dog-paws-hot-pavement/"
+   }
+  },
+  {
+   "id": "herding_is_a_trimmed_hunting_sequence",
+   "topic": "behavior",
+   "text": "Herding is a toned-down hunting sequence: herding breeds keep the search, stalk and chase steps strong, while the later steps were largely bred down.",
+   "source": {
+    "title": "Why Does My Dog Herd My Kids?",
+    "url": "https://www.akc.org/expert-advice/advice/why-does-my-dog-herd-my-kids/"
+   }
+  },
+  {
+   "id": "green_lawn_looks_like_dead_hay",
+   "topic": "senses",
+   "text": "To a dog, a lush green lawn probably looks more like dry, dead hay, and a bright red cushion like a dark brown blob.",
+   "source": {
+    "title": "Can Dogs See Color?",
+    "url": "https://www.akc.org/expert-advice/health/can-dogs-see-color/"
+   }
+  },
+  {
+   "id": "dogs_fail_mirror_test",
+   "topic": "mind",
+   "text": "Dogs don't pass the classic mirror test of self-recognition, a test that only a handful of animal species have ever passed.",
+   "source": {
+    "title": "Do Dogs Have Self-Awareness?",
+    "url": "https://www.akc.org/expert-advice/lifestyle/do-dogs-have-self-awareness/"
+   }
+  },
+  {
+   "id": "left_wags_raise_heart_rate",
+   "topic": "communication",
+   "text": "In one study, dogs wagged more to the right on seeing their owner and more to the left for an unfamiliar dog, and their heart rates rose with left-leaning wags.",
+   "source": {
+    "title": "Did Your Dog Just Yawn Because You Did?",
+    "url": "https://www.akc.org/expert-advice/lifestyle/do-dogs-yawn-because-owners-do/"
+   }
+  },
+  {
+   "id": "senior_dogs_night_waking",
+   "topic": "health",
+   "text": "Senior dogs can develop age-related dementia called canine cognitive dysfunction, one of several reasons an old dog may wake and bark at night.",
+   "source": {
+    "title": "5 Amazing Superpowers You Can Gain from Old Dogs",
+    "url": "https://www.akc.org/expert-advice/lifestyle/five-amazing-superpowers-you-can-gain-from-old-dogs/"
+   }
+  },
+  {
+   "id": "panting_cools_by_evaporation",
+   "topic": "body",
+   "text": "Sweating does little to cool a dog; panting does the heavy lifting by evaporating moisture from the tongue and airways.",
+   "source": {
+    "title": "Why Does My Dog Pant? What to Know",
+    "url": "https://www.akc.org/expert-advice/health/why-do-dogs-pant/"
+   }
+  },
+  {
+   "id": "collie_chases_heeler_nips",
+   "topic": "behavior",
+   "text": "A Border Collie's herding instinct usually stops at the chase, while the Australian Cattle Dog, or Blue Heeler, goes further and nips at cattle's heels.",
+   "source": {
+    "title": "Why Does My Dog Herd My Kids?",
+    "url": "https://www.akc.org/expert-advice/advice/why-does-my-dog-herd-my-kids/"
+   }
+  },
+  {
+   "id": "dogs_have_two_cone_types",
+   "topic": "senses",
+   "text": "Dogs have just two kinds of color-sensing cones while people have three, and dog retinas hold more rods than cones.",
+   "source": {
+    "title": "Can Dogs See Color?",
+    "url": "https://www.akc.org/expert-advice/health/can-dogs-see-color/"
+   }
+  },
+  {
+   "id": "dogs_pass_a_sniff_mirror_test",
+   "topic": "mind",
+   "text": "Sniff-test experiments suggest dogs recognize their own scent as theirs, so they may pass a nose-based version of the mirror test.",
+   "source": {
+    "title": "Do Dogs Have Self-Awareness?",
+    "url": "https://www.akc.org/expert-advice/lifestyle/do-dogs-have-self-awareness/"
+   }
+  },
+  {
+   "id": "guilty_look_is_stress_signals",
+   "topic": "communication",
+   "text": "The so-called guilty look, with cowering, lip licking, flattened ears and averted eyes, is made of well-known stress and appeasement signals.",
+   "source": {
+    "title": "Do Dogs Feel Guilt? Here's What We Know",
+    "url": "https://www.akc.org/expert-advice/training/do-dogs-feel-guilt/"
+   }
+  },
+  {
+   "id": "three_mutations_cause_dog_albinism",
+   "topic": "health",
+   "text": "Scientists have found at least three different gene mutations that can cause albinism in dogs, and there may be more.",
+   "source": {
+    "title": "Can Dogs Be Albino?",
+    "url": "https://www.akc.org/expert-advice/health/can-dogs-be-albino/"
+   }
+  },
+  {
+   "id": "resting_dogs_breathe_20_to_35",
+   "topic": "body",
+   "text": "A healthy dog at rest normally takes somewhere between 20 and 35 breaths each minute.",
+   "source": {
+    "title": "Why Does My Dog Pant? What to Know",
+    "url": "https://www.akc.org/expert-advice/health/why-do-dogs-pant/"
+   }
+  },
+  {
+   "id": "herding_instinct_triggered_by_movement",
+   "topic": "behavior",
+   "text": "When a herding dog circles or nips at running kids, it usually isn't seeking attention; the instinct is simply switched on by movement.",
+   "source": {
+    "title": "Why Does My Dog Herd My Kids?",
+    "url": "https://www.akc.org/expert-advice/advice/why-does-my-dog-herd-my-kids/"
+   }
+  },
+  {
+   "id": "red_orange_toys_hard_for_dogs",
+   "topic": "senses",
+   "text": "Red and orange are the most popular colors for dog toys, yet they're among the hardest colors for dogs to pick out.",
+   "source": {
+    "title": "Can Dogs See Color?",
+    "url": "https://www.akc.org/expert-advice/health/can-dogs-see-color/"
+   }
+  },
+  {
+   "id": "dogs_prefer_sniffing_strangers_urine",
+   "topic": "mind",
+   "text": "In one study, dogs lingered longer over a strange dog's urine sample than over a sample of their own.",
+   "source": {
+    "title": "Do Dogs Have Self-Awareness?",
+    "url": "https://www.akc.org/expert-advice/lifestyle/do-dogs-have-self-awareness/"
+   }
+  },
+  {
+   "id": "dogs_use_mouths_like_we_use_hands",
+   "topic": "communication",
+   "text": "Where people show feelings with their hands, through hugs and clapping, dogs use their mouths, which is one reason puppies nip.",
+   "source": {
+    "title": "Why Does My Puppy Nip at Me and Chew on My Clothes?",
+    "url": "https://www.akc.org/expert-advice/training/why-does-my-dog-treat-my-arm-like-a-chew-toy-and-playfully-nip-at-me/"
+   }
+  },
+  {
+   "id": "albino_dogs_not_prone_to_deafness",
+   "topic": "health",
+   "text": "Despite a popular belief, albino dogs show no extra risk of deafness, and most live a normal lifespan for their breed.",
+   "source": {
+    "title": "Can Dogs Be Albino?",
+    "url": "https://www.akc.org/expert-advice/health/can-dogs-be-albino/"
+   }
+  },
+  {
+   "id": "healthy_gums_are_pale_pink",
+   "topic": "body",
+   "text": "A healthy dog's gums are normally a pale pink color.",
+   "source": {
+    "title": "Why Does My Dog Pant? What to Know",
+    "url": "https://www.akc.org/expert-advice/health/why-do-dogs-pant/"
+   }
+  },
+  {
+   "id": "dogs_rarely_roam_to_hunt",
+   "topic": "behavior",
+   "text": "Leaving home to hunt is more of a cat thing: dogs rely more on people for food, so they're less likely to roam for a meal.",
+   "source": {
+    "title": "Why Do Dogs Run Away?",
+    "url": "https://www.akc.org/expert-advice/health/why-do-dogs-run-away/"
+   }
+  },
+  {
+   "id": "dogs_may_tell_apart_100000_odors",
+   "topic": "senses",
+   "text": "One vet estimates dogs can tell apart 30,000 to 100,000 different odors, helped by about 60 times as many smell receptors as people.",
+   "source": {
+    "title": "Can Dogs Sense Pregnancy? Here's What We Know",
+    "url": "https://www.akc.org/expert-advice/lifestyle/can-dogs-sense-pregnancy/"
+   }
+  },
+  {
+   "id": "dogs_watch_for_the_leash_signal",
+   "topic": "mind",
+   "text": "Dogs watch us closely for clues about what comes next. Many quickly learn that a hand reaching for the leash means a walk is coming.",
+   "source": {
+    "title": "Why Does My Dog Stare At Me?",
+    "url": "https://www.akc.org/expert-advice/advice/why-does-my-dog-stare-at-me/"
+   }
+  },
+  {
+   "id": "stillness_can_come_before_a_bite",
+   "topic": "communication",
+   "text": "Playful nips are loose and bouncy, but a serious bite is usually preceded by a stiff, silent body and a sudden, focused stillness.",
+   "source": {
+    "title": "Why Does My Puppy Nip at Me and Chew on My Clothes?",
+    "url": "https://www.akc.org/expert-advice/training/why-does-my-dog-treat-my-arm-like-a-chew-toy-and-playfully-nip-at-me/"
+   }
+  },
+  {
+   "id": "albino_dogs_squint_in_bright_light",
+   "topic": "health",
+   "text": "Albino dogs tend to squint in bright light because their unpigmented irises let most light pass straight through, whatever size the pupil is.",
+   "source": {
+    "title": "Can Dogs Be Albino?",
+    "url": "https://www.akc.org/expert-advice/health/can-dogs-be-albino/"
+   }
+  },
+  {
+   "id": "dogs_have_grape_sized_anal_glands",
+   "topic": "body",
+   "text": "Every dog has two anal glands, grape-sized sacs beside the anus that add a scent-marking fluid each time the dog poops.",
+   "source": {
+    "title": "Why Do Dogs Chase Their Tail?",
+    "url": "https://www.akc.org/expert-advice/advice/why-do-dogs-chase-their-tail/"
+   }
+  },
+  {
+   "id": "dogs_have_fetch_toy_preferences",
+   "topic": "behavior",
+   "text": "Some dogs are picky about what they retrieve, preferring certain textures, shapes and even weights of toys.",
+   "source": {
+    "title": "Why Doesn't My Dog Play Fetch?",
+    "url": "https://www.akc.org/expert-advice/health/why-does-my-dog-not-care-about-playing-fetch/"
+   }
+  },
+  {
+   "id": "whisker_touch_triggers_blink",
+   "topic": "senses",
+   "text": "Touching a dog's whiskers sets off a protective blink of the eye on that side, and the dog tends to turn its head away.",
+   "source": {
+    "title": "Why Do Dogs Have Whiskers (And Do They Really Need Them)?",
+    "url": "https://www.akc.org/expert-advice/lifestyle/why-do-dogs-have-whiskers-and-do-they-really-need-them/"
+   }
+  },
+  {
+   "id": "mutual_gaze_releases_love_hormone",
+   "topic": "mind",
+   "text": "When a dog and its person gaze at each other, oxytocin is released, the same bonding hormone a new mother gets when she looks at her baby.",
+   "source": {
+    "title": "Why Does My Dog Stare At Me?",
+    "url": "https://www.akc.org/expert-advice/advice/why-does-my-dog-stare-at-me/"
+   }
+  },
+  {
+   "id": "short_white_coats_sunburn_easily",
+   "topic": "health",
+   "text": "Dogs can get sunburned, and those with very short or white coats burn especially easily.",
+   "source": {
+    "title": "How Long Can You Keep Your Dog Outside?",
+    "url": "https://www.akc.org/expert-advice/health/how-long-can-dogs-be-outside/"
+   }
+  },
+  {
+   "id": "albino_dogs_have_blue_eyes",
+   "topic": "body",
+   "text": "Albino dogs don't usually have red eyes like albino mice; their eyes are light blue to nearly white, and their fur is cream to white.",
+   "source": {
+    "title": "Can Dogs Be Albino?",
+    "url": "https://www.akc.org/expert-advice/health/can-dogs-be-albino/"
+   }
+  },
+  {
+   "id": "dogs_often_protective_in_pregnancy",
+   "topic": "behavior",
+   "text": "Many pregnant people say their dogs turn more affectionate or protective, likely reacting to shifts in scent, hormones and mood.",
+   "source": {
+    "title": "Can Dogs Sense Pregnancy? Here's What We Know",
+    "url": "https://www.akc.org/expert-advice/lifestyle/can-dogs-sense-pregnancy/"
+   }
+  },
+  {
+   "id": "whiskers_feel_air_off_walls",
+   "topic": "senses",
+   "text": "Whiskers can feel air bouncing back off a nearby wall, letting a dog sense an object before it ever touches it.",
+   "source": {
+    "title": "Why Do Dogs Have Whiskers (And Do They Really Need Them)?",
+    "url": "https://www.akc.org/expert-advice/lifestyle/why-do-dogs-have-whiskers-and-do-they-really-need-them/"
+   }
+  },
+  {
+   "id": "play_can_replace_treats_in_training",
+   "topic": "mind",
+   "text": "Play can be a training reward too: a quick toss of the ball or a round of tug can reinforce good behavior instead of a treat.",
+   "source": {
+    "title": "How Much Playtime Do Dogs Need?",
+    "url": "https://www.akc.org/expert-advice/health/how-much-playtime-do-dogs-need/"
+   }
+  },
+  {
+   "id": "noise_phobia_can_signal_pain",
+   "topic": "health",
+   "text": "A dog's fear of noises can sometimes be linked to hidden pain, such as arthritis or stomach and gut discomfort.",
+   "source": {
+    "title": "Why Do Dogs Run Away?",
+    "url": "https://www.akc.org/expert-advice/health/why-do-dogs-run-away/"
+   }
+  },
+  {
+   "id": "albino_eyes_reflect_red",
+   "topic": "body",
+   "text": "Albino dogs can seem red-eyed in a beam of light because they lack the reflective eye layer, so the light bounces back red off blood vessels.",
+   "source": {
+    "title": "Can Dogs Be Albino?",
+    "url": "https://www.akc.org/expert-advice/health/can-dogs-be-albino/"
+   }
+  },
+  {
+   "id": "sitting_on_feet_is_a_dog_hug",
+   "topic": "behavior",
+   "text": "When a dog plops down on your feet, it is often a sign of affection, a bit like a canine hug.",
+   "source": {
+    "title": "Why Does My Dog Sit on My Feet?",
+    "url": "https://www.akc.org/expert-advice/lifestyle/why-does-my-dog-sit-on-my-feet/"
+   }
+  },
+  {
+   "id": "dogs_chew_things_that_smell_like_you",
+   "topic": "senses",
+   "text": "Dogs often go for shoes and remotes because those items are packed with scent information, above all your smell.",
+   "source": {
+    "title": "Why Does My Dog Chew My Furniture and Baseboards?",
+    "url": "https://www.akc.org/expert-advice/training/why-does-my-dog-chew-my-furniture-and-baseboards/"
+   }
+  },
+  {
+   "id": "dogs_catch_their_owners_yawns",
+   "topic": "mind",
+   "text": "In a University of Tokyo study, just over half of the dogs yawned after watching their owner yawn, but they yawned only about half as often for a stranger.",
+   "source": {
+    "title": "Did Your Dog Just Yawn Because You Did?",
+    "url": "https://www.akc.org/expert-advice/lifestyle/do-dogs-yawn-because-owners-do/"
+   }
+  },
+  {
+   "id": "arthritis_can_dull_love_of_fetch",
+   "topic": "health",
+   "text": "A dog that loses interest in a once-loved game of fetch may be dealing with a physical issue such as arthritis.",
+   "source": {
+    "title": "Why Doesn't My Dog Play Fetch?",
+    "url": "https://www.akc.org/expert-advice/health/why-does-my-dog-not-care-about-playing-fetch/"
+   }
+  },
+  {
+   "id": "albinism_is_recessive_in_dogs",
+   "topic": "body",
+   "text": "Albinism in dogs is recessive, so it can hide for generations; when two carriers are bred, each puppy has on average a 25% chance of being albino.",
+   "source": {
+    "title": "Can Dogs Be Albino?",
+    "url": "https://www.akc.org/expert-advice/health/can-dogs-be-albino/"
+   }
+  },
+  {
+   "id": "classical_music_calms_shelter_dogs",
+   "topic": "behavior",
+   "text": "In one shelter study, classical music seemed to calm dogs, heavy metal led to barking and agitation, and pop music had little effect.",
+   "source": {
+    "title": "Do Dogs Like Listening to Music?",
+    "url": "https://www.akc.org/expert-advice/news/do-dogs-like-listening-to-music/"
+   }
+  },
+  {
+   "id": "shepherds_have_225_million_receptors",
+   "topic": "senses",
+   "text": "With around 225 million scent receptors in breeds like the German Shepherd, dogs have worked for decades finding drugs, bombs and missing people.",
+   "source": {
+    "title": "How to Unleash Your Dog’s Super Sense of Smell",
+    "url": "https://www.akc.org/expert-advice/lifestyle/how-to-unleash-your-dogs-super-sense-of-smell/"
+   }
+  },
+  {
+   "id": "dogs_catch_yawns_by_sound",
+   "topic": "mind",
+   "text": "Dogs may even catch a yawn by sound alone: in one study, 12 of 29 dogs yawned after hearing an audio recording of their owner's yawn.",
+   "source": {
+    "title": "Did Your Dog Just Yawn Because You Did?",
+    "url": "https://www.akc.org/expert-advice/lifestyle/do-dogs-yawn-because-owners-do/"
+   }
+  },
+  {
+   "id": "arthritic_dogs_like_raised_seats",
+   "topic": "health",
+   "text": "Dogs with arthritis may like perching on your feet because the higher spot saves them from bending all the way down.",
+   "source": {
+    "title": "Why Does My Dog Sit on My Feet?",
+    "url": "https://www.akc.org/expert-advice/lifestyle/why-does-my-dog-sit-on-my-feet/"
+   }
+  },
+  {
+   "id": "dog_hiccups_come_from_diaphragm",
+   "topic": "body",
+   "text": "A dog's hiccup starts with a spasm of the diaphragm, which snaps the glottis shut and makes the \"hic\" sound, just as in people.",
+   "source": {
+    "title": "Can Dogs Get Hiccups?",
+    "url": "https://www.akc.org/expert-advice/health/can-dogs-get-hiccups/"
+   }
+  },
+  {
+   "id": "hunting_breeds_bury_more",
+   "topic": "behavior",
+   "text": "Hunting breeds seem more prone to burying bones and toys than herding or non-sporting breeds.",
+   "source": {
+    "title": "Why Do Dogs Bury Bones? The Answer Is Surprisingly Simple",
+    "url": "https://www.akc.org/expert-advice/training/why-do-dogs-bury-bones/"
+   }
+  },
+  {
+   "id": "dogs_smell_leftover_treat_traces",
+   "topic": "senses",
+   "text": "A dog's nose is sharp enough to keep picking up leftover traces of an earlier treat on your hand.",
+   "source": {
+    "title": "How to Unleash Your Dog’s Super Sense of Smell",
+    "url": "https://www.akc.org/expert-advice/lifestyle/how-to-unleash-your-dogs-super-sense-of-smell/"
+   }
+  },
+  {
+   "id": "dogs_recognize_dogs_in_pictures",
+   "topic": "mind",
+   "text": "One 2013 study found dogs can recognize other dogs in images by sight alone, even when the pictures showed very different-looking breeds.",
+   "source": {
+    "title": "Why Does My Dog Watch TV?",
+    "url": "https://www.akc.org/expert-advice/lifestyle/why-does-my-dog-watch-tv/"
+   }
+  },
+  {
+   "id": "sudden_hiding_can_signal_stress",
+   "topic": "health",
+   "text": "When a dog suddenly starts hiding under furniture and never did before, the new habit can be a sign of stress or that something is wrong.",
+   "source": {
+    "title": "Why Does My Dog Hide Under the Bed?",
+    "url": "https://www.akc.org/expert-advice/advice/why-does-my-dog-hide-under-the-bed/"
+   }
+  },
+  {
+   "id": "no_one_knows_why_mammals_hiccup",
+   "topic": "body",
+   "text": "Scientists still don't know why dogs, people and other mammals get hiccups at all.",
+   "source": {
+    "title": "Can Dogs Get Hiccups?",
+    "url": "https://www.akc.org/expert-advice/health/can-dogs-get-hiccups/"
+   }
+  },
+  {
+   "id": "frame_chewing_and_separation_anxiety",
+   "topic": "behavior",
+   "text": "When a dog gnaws around doors or window frames, separation anxiety may be part of the reason.",
+   "source": {
+    "title": "Why Does My Dog Chew My Furniture and Baseboards?",
+    "url": "https://www.akc.org/expert-advice/training/why-does-my-dog-chew-my-furniture-and-baseboards/"
+   }
+  },
+  {
+   "id": "detection_dogs_find_surprising_targets",
+   "topic": "senses",
+   "text": "Detection dogs have been taught to sniff out a surprising range of targets, from smuggled cell phones in prisons to bedbugs and dangerous bacteria.",
+   "source": {
+    "title": "Can Dogs Sniff Out Stolen Treasure?",
+    "url": "https://www.akc.org/expert-advice/lifestyle/can-dogs-sniff-out-stolen-treasure/"
+   }
+  },
+  {
+   "id": "many_dogs_value_praise_like_food",
+   "topic": "mind",
+   "text": "In one brain-scan study, most dogs reacted about as strongly to expected praise from their owner as to an expected piece of hot dog.",
+   "source": {
+    "title": "Do Dogs Prefer Praise or Food? Unlocking the Mysteries of the Canine Mind",
+    "url": "https://www.akc.org/expert-advice/news/do-dogs-prefer-praise-or-food-unlocking-the-mysteries-of-the-canine-mind/"
+   }
+  },
+  {
+   "id": "dogs_can_be_allergic_to_cats",
+   "topic": "health",
+   "text": "Dogs can be allergic to cats, just as they can react to pollen, grass or certain foods.",
+   "source": {
+    "title": "Can Dogs Be Allergic to Cats? — American Kennel Club",
+    "url": "https://www.akc.org/expert-advice/health/can-dogs-be-allergic-to-cats/"
+   }
+  },
+  {
+   "id": "dogs_have_heat_cycles_not_periods",
+   "topic": "body",
+   "text": "Female dogs don't have periods the way women do; instead they go through estrus, or \"heat,\" cycles.",
+   "source": {
+    "title": "Do Dogs Have Periods?",
+    "url": "https://www.akc.org/expert-advice/health/do-dogs-have-periods/"
+   }
+  },
+  {
+   "id": "dogs_like_furniture_that_never_moves",
+   "topic": "behavior",
+   "text": "Many dogs treat the space under a bed or table as a private den, and its permanence may be part of the appeal: unlike a mat, it stays put.",
+   "source": {
+    "title": "Why Does My Dog Hide Under the Bed?",
+    "url": "https://www.akc.org/expert-advice/advice/why-does-my-dog-hide-under-the-bed/"
+   }
+  },
+  {
+   "id": "dogs_trained_on_ancient_pottery_scent",
+   "topic": "senses",
+   "text": "To train dogs to find looted artifacts, researchers captured the scent of ancient pottery on absorbent material and rewarded dogs for picking it out, just as in bomb-dog training.",
+   "source": {
+    "title": "Can Dogs Sniff Out Stolen Treasure?",
+    "url": "https://www.akc.org/expert-advice/lifestyle/can-dogs-sniff-out-stolen-treasure/"
+   }
+  },
+  {
+   "id": "brain_scans_predicted_dog_choices",
+   "topic": "mind",
+   "text": "In one study, brain scans predicted real choices: in a Y-shaped maze, food-loving dogs went for the bowl, while praise-loving dogs went to their owner.",
+   "source": {
+    "title": "Do Dogs Prefer Praise or Food? Unlocking the Mysteries of the Canine Mind",
+    "url": "https://www.akc.org/expert-advice/news/do-dogs-prefer-praise-or-food-unlocking-the-mysteries-of-the-canine-mind/"
+   }
+  },
+  {
+   "id": "allergic_dogs_have_leaky_skin",
+   "topic": "health",
+   "text": "Many allergic dogs are born with a faulty skin barrier that lets allergens such as pollen, dust and dander soak into their skin.",
+   "source": {
+    "title": "Can Dogs Be Allergic to Cats? — American Kennel Club",
+    "url": "https://www.akc.org/expert-advice/health/can-dogs-be-allergic-to-cats/"
+   }
+  },
+  {
+   "id": "first_heat_around_six_months",
+   "topic": "body",
+   "text": "Most female dogs have their first heat at about six months old, but some start at four months and big dogs may wait until age two.",
+   "source": {
+    "title": "Do Dogs Have Periods?",
+    "url": "https://www.akc.org/expert-advice/health/do-dogs-have-periods/"
+   }
+  },
+  {
+   "id": "dogs_hide_to_escape_commotion",
+   "topic": "behavior",
+   "text": "Dogs used to a quiet home may slip under a bed when guests arrive, simply to take a break from all the bustle.",
+   "source": {
+    "title": "Why Does My Dog Hide Under the Bed?",
+    "url": "https://www.akc.org/expert-advice/advice/why-does-my-dog-hide-under-the-bed/"
+   }
+  },
+  {
+   "id": "dogs_see_motion_faster_than_us",
+   "topic": "senses",
+   "text": "Dogs process visual information faster than people, so a rolling ball looks a little slower to them than it does to us.",
+   "source": {
+    "title": "Why Does My Dog Watch TV?",
+    "url": "https://www.akc.org/expert-advice/lifestyle/why-does-my-dog-watch-tv/"
+   }
+  },
+  {
+   "id": "dogs_trained_to_lie_still_in_mri",
+   "topic": "mind",
+   "text": "Researchers have trained pet dogs to lie awake and perfectly still inside an MRI scanner, wearing earmuffs against the noise, to study how they think.",
+   "source": {
+    "title": "Do Dogs Prefer Praise or Food? Unlocking the Mysteries of the Canine Mind",
+    "url": "https://www.akc.org/expert-advice/news/do-dogs-prefer-praise-or-food-unlocking-the-mysteries-of-the-canine-mind/"
+   }
+  },
+  {
+   "id": "less_furry_spots_itch_most",
+   "topic": "health",
+   "text": "In allergic dogs, the itchiest spots tend to be the least furry ones, like the paws, eyes, mouth and belly, where skin is more exposed.",
+   "source": {
+    "title": "Can Dogs Be Allergic to Cats? — American Kennel Club",
+    "url": "https://www.akc.org/expert-advice/health/can-dogs-be-allergic-to-cats/"
+   }
+  },
+  {
+   "id": "small_dogs_cycle_more_often",
+   "topic": "body",
+   "text": "Small dogs can come into heat three or four times a year, while large breeds like Great Danes may cycle only once a year.",
+   "source": {
+    "title": "Do Dogs Have Periods?",
+    "url": "https://www.akc.org/expert-advice/health/do-dogs-have-periods/"
+   }
+  },
+  {
+   "id": "dogs_dont_know_pool_steps",
+   "topic": "behavior",
+   "text": "Dogs aren't born knowing how to use pool steps or ladders, so a dog new to swimming may have real trouble getting out of the pool.",
+   "source": {
+    "title": "Are Chlorine Pools Safe for Dogs? Swimming and Safety Tips",
+    "url": "https://www.akc.org/expert-advice/health/can-dogs-swim-in-chlorine-pools/"
+   }
+  },
+  {
+   "id": "scent_hounds_may_ignore_tv",
+   "topic": "senses",
+   "text": "Interest in TV probably depends more on a dog's personality and breed than on the show. A scent hound may ignore the screen because it has no smell.",
+   "source": {
+    "title": "Why Does My Dog Watch TV?",
+    "url": "https://www.akc.org/expert-advice/lifestyle/why-does-my-dog-watch-tv/"
+   }
+  },
+  {
+   "id": "guilty_look_follows_scolding",
+   "topic": "mind",
+   "text": "In a 2009 study, dogs looked 'guilty' more often when their owners scolded them, whether or not they had actually done anything wrong.",
+   "source": {
+    "title": "Do Dogs Feel Guilt? Here's What We Know",
+    "url": "https://www.akc.org/expert-advice/training/do-dogs-feel-guilt/"
+   }
+  },
+  {
+   "id": "dogs_cannot_catch_measles",
+   "topic": "health",
+   "text": "Dogs can't catch or pass on human measles, but canine distemper comes from the very same virus family.",
+   "source": {
+    "title": "Can Dogs Get Measles?",
+    "url": "https://www.akc.org/expert-advice/health/can-dogs-get-measles/"
+   }
+  },
+  {
+   "id": "double_coat_works_in_layers",
+   "topic": "body",
+   "text": "A double coat works in layers: long outer guard hairs shed snow and even water, while the soft undercoat near the skin holds in warmth.",
+   "source": {
+    "title": "How Long Can You Keep Your Dog Outside?",
+    "url": "https://www.akc.org/expert-advice/health/how-long-can-dogs-be-outside/"
+   }
+  },
+  {
+   "id": "shoe_theft_is_an_invitation_to_chase",
+   "topic": "behavior",
+   "text": "A dog that grabs your shoe, shows it to you, then bolts the moment you stand up is usually trying to start a game of chase.",
+   "source": {
+    "title": "How Much Playtime Do Dogs Need?",
+    "url": "https://www.akc.org/expert-advice/health/how-much-playtime-do-dogs-need/"
+   }
+  },
+  {
+   "id": "detection_training_takes_years",
+   "topic": "senses",
+   "text": "Training a police scent-detection dog can take as long as two to three years, and most of these dogs specialize in finding one kind of odor.",
+   "source": {
+    "title": "How a Dog's Nose Supports Police Work",
+    "url": "https://www.akc.org/expert-advice/news/how-a-dogs-nose-supports-police-work/"
+   }
+  },
+  {
+   "id": "distemper_infects_many_wild_animals",
+   "topic": "health",
+   "text": "Canine distemper isn't only a dog disease: foxes, wolves, ferrets, skunks and even bears can catch it, though people cannot.",
+   "source": {
+    "title": "Can Dogs Get Measles?",
+    "url": "https://www.akc.org/expert-advice/health/can-dogs-get-measles/"
+   }
+  },
+  {
+   "id": "cold_weather_dogs_burn_more_energy",
+   "topic": "body",
+   "text": "Staying warm is hard work: dogs that spend time out in severe cold can need between 10% and 90% extra energy compared with other dogs.",
+   "source": {
+    "title": "How Much Should I Feed My Dog?",
+    "url": "https://www.akc.org/expert-advice/nutrition/how-much-should-i-feed-my-dog/"
+   }
+  },
+  {
+   "id": "dogs_face_where_they_feel_safe",
+   "topic": "behavior",
+   "text": "Before pooping, a dog tends to face the direction where it feels safest, and the spinning flattens grass to make a cleaner spot.",
+   "source": {
+    "title": "Why Do Dogs Spin Before They Poop?",
+    "url": "https://www.akc.org/expert-advice/lifestyle/why-do-dogs-spin-around-before-they-poop/"
+   }
+  },
+  {
+   "id": "dogs_can_detect_arson_accelerants",
+   "topic": "senses",
+   "text": "Some detection dogs can even pick out the accelerants used to start fires in arson cases.",
+   "source": {
+    "title": "How a Dog's Nose Supports Police Work",
+    "url": "https://www.akc.org/expert-advice/news/how-a-dogs-nose-supports-police-work/"
+   }
+  },
+  {
+   "id": "chlorine_tablets_worse_than_pool_water",
+   "topic": "health",
+   "text": "For dogs, the main chlorine danger isn't the pool water itself but the chlorine tablets, which can be toxic if swallowed.",
+   "source": {
+    "title": "Are Chlorine Pools Safe for Dogs? Swimming and Safety Tips",
+    "url": "https://www.akc.org/expert-advice/health/can-dogs-swim-in-chlorine-pools/"
+   }
+  },
+  {
+   "id": "chewing_cleans_teeth_and_works_jaws",
+   "topic": "body",
+   "text": "Chewing does more than pass the time for dogs: it helps clean their teeth and gives their jaws a workout.",
+   "source": {
+    "title": "Why Does My Dog Chew My Furniture and Baseboards?",
+    "url": "https://www.akc.org/expert-advice/training/why-does-my-dog-chew-my-furniture-and-baseboards/"
+   }
+  },
+  {
+   "id": "hoarding_comes_from_feast_or_famine",
+   "topic": "behavior",
+   "text": "Stashing toys and food comes from dogs' ancestors, who might eat only every few days and would bury extra food somewhere safe for later.",
+   "source": {
+    "title": "Ask Our Trainers: Why Does My Dog Hoard?",
+    "url": "https://www.akc.org/expert-advice/training/why-do-dogs-hoard/"
+   }
+  },
+  {
+   "id": "air_scent_dogs_search_off_leash",
+   "topic": "senses",
+   "text": "Air-scenting search and rescue dogs work off-leash, methodically sweeping large areas, often far away from their handlers.",
+   "source": {
+    "title": "How a Dog's Nose Supports Police Work",
+    "url": "https://www.akc.org/expert-advice/news/how-a-dogs-nose-supports-police-work/"
+   }
+  },
+  {
+   "id": "floppy_ears_trap_swim_water",
+   "topic": "health",
+   "text": "Floppy-eared dogs may get more ear infections after a swim, since water can stay trapped inside their ear canals.",
+   "source": {
+    "title": "Are Chlorine Pools Safe for Dogs? Swimming and Safety Tips",
+    "url": "https://www.akc.org/expert-advice/health/can-dogs-swim-in-chlorine-pools/"
+   }
+  },
+  {
+   "id": "tail_is_a_counterweight_in_turns",
+   "topic": "body",
+   "text": "When a running dog changes direction, its tail swings toward the turn as a counterweight, which helps keep the dog from spinning out or tumbling.",
+   "source": {
+    "title": "Why Do Dogs Have Tails?",
+    "url": "https://www.akc.org/expert-advice/advice/why-do-dogs-have-tails/"
+   }
+  },
+  {
+   "id": "socks_appeal_because_they_smell_of_you",
+   "topic": "behavior",
+   "text": "Dogs are often drawn to socks and underwear because they carry their owner's scent and are easy to chew.",
+   "source": {
+    "title": "Why Does My Dog Chew On My Underwear and Socks?",
+    "url": "https://www.akc.org/expert-advice/training/why-does-my-dog-chew-on-my-underwear-and-socks/"
+   }
+  },
+  {
+   "id": "water_intoxication_from_any_source",
+   "topic": "health",
+   "text": "Though uncommon, a dog can get water intoxication by gulping too much water too fast, whether from a pool, a lake or its own bowl.",
+   "source": {
+    "title": "Are Chlorine Pools Safe for Dogs? Swimming and Safety Tips",
+    "url": "https://www.akc.org/expert-advice/health/can-dogs-swim-in-chlorine-pools/"
+   }
+  },
+  {
+   "id": "tail_shapes_suit_different_jobs",
+   "topic": "body",
+   "text": "Tails are built for the job: northern breeds tuck their noses under thick tails in the cold, and water dogs use their sturdy tails as rudders.",
+   "source": {
+    "title": "Why Do Dogs Have Tails?",
+    "url": "https://www.akc.org/expert-advice/advice/why-do-dogs-have-tails/"
+   }
+  },
+  {
+   "id": "herding_breeds_may_nip_more",
+   "topic": "behavior",
+   "text": "Herding breeds like Corgis and Collies may nip more often, since they were bred to move cattle and sheep by nipping at their heels.",
+   "source": {
+    "title": "Why Does My Puppy Nip at Me and Chew on My Clothes?",
+    "url": "https://www.akc.org/expert-advice/training/why-does-my-dog-treat-my-arm-like-a-chew-toy-and-playfully-nip-at-me/"
+   }
+  },
+  {
+   "id": "light_skinned_dogs_sunburn_easily",
+   "topic": "health",
+   "text": "Dogs can get sunburned too. Hairless dogs, dogs with thin or white coats, and dogs with pale noses and eyelids are most at risk.",
+   "source": {
+    "title": "Do Dogs Need Sunscreen? What Pet Owners Should Know About UV Exposure",
+    "url": "https://www.akc.org/expert-advice/health/do-dogs-need-sunscreen/"
+   }
+  },
+  {
+   "id": "dogs_sleep_up_to_half_the_day",
+   "topic": "body",
+   "text": "Dogs can spend up to half the day asleep, about 30 percent awake but lounging, and only around 20 percent being active.",
+   "source": {
+    "title": "Why Do Dogs Sleep So Much?",
+    "url": "https://www.akc.org/expert-advice/health/why-do-dogs-sleep-so-much/"
+   }
+  },
+  {
+   "id": "belly_up_sunbathers_can_burn",
+   "topic": "health",
+   "text": "Dogs that sunbathe on concrete or other light surfaces can get sunburned, especially those that like to lie belly-up.",
+   "source": {
+    "title": "Do Dogs Need Sunscreen? What Pet Owners Should Know About UV Exposure",
+    "url": "https://www.akc.org/expert-advice/health/do-dogs-need-sunscreen/"
+   }
+  },
+  {
+   "id": "dogs_get_less_rem_sleep",
+   "topic": "body",
+   "text": "Only about 10 percent of a dog's sleep is REM, versus up to 25 percent for people, so dogs need more total sleep to make up the difference.",
+   "source": {
+    "title": "Why Do Dogs Sleep So Much?",
+    "url": "https://www.akc.org/expert-advice/health/why-do-dogs-sleep-so-much/"
+   }
+  },
+  {
+   "id": "small_dogs_break_the_size_rule",
+   "topic": "health",
+   "text": "In most of the animal kingdom, bigger animals live longer. Dogs flip that rule: small breeds often outlive large ones by several years.",
+   "source": {
+    "title": "How Long Do Dogs Live?",
+    "url": "https://www.akc.org/expert-advice/health/how-long-do-dogs-live/"
+   }
+  },
+  {
+   "id": "dogs_smell_like_their_surroundings",
+   "topic": "body",
+   "text": "Dogs take on the smells of their surroundings: yard dogs often smell of grass, and small dogs that get held a lot can smell like their owner's detergent or perfume.",
+   "source": {
+    "title": "Why Does My Dog Smell So Bad?",
+    "url": "https://www.akc.org/expert-advice/health/why-does-my-dog-smell/"
+   }
+  },
+  {
+   "id": "fast_growth_may_shorten_big_dog_lives",
+   "topic": "health",
+   "text": "One idea for why big dogs die younger: they race from puppy to adult so quickly that it may raise the odds of abnormal cell growth and cancer.",
+   "source": {
+    "title": "How Long Do Dogs Live?",
+    "url": "https://www.akc.org/expert-advice/health/how-long-do-dogs-live/"
+   }
+  },
+  {
+   "id": "wolves_cannot_make_puppy_eyes",
+   "topic": "body",
+   "text": "Dogs raise their inner eyebrows more when a person is paying attention to them, an expression wolves can't make because they lack the facial muscles.",
+   "source": {
+    "title": "Did Your Dog Just Yawn Because You Did?",
+    "url": "https://www.akc.org/expert-advice/lifestyle/do-dogs-yawn-because-owners-do/"
+   }
+  },
+  {
+   "id": "obese_dogs_live_two_years_less",
+   "topic": "health",
+   "text": "Roughly a third of U.S. adult dogs carry extra weight, and research suggests obese dogs live about two years less than dogs kept at a healthy weight.",
+   "source": {
+    "title": "How Long Do Dogs Live?",
+    "url": "https://www.akc.org/expert-advice/health/how-long-do-dogs-live/"
+   }
+  },
+  {
+   "id": "giant_breeds_live_8_to_10_years",
+   "topic": "health",
+   "text": "Giant dog breeds live about 8 to 10 years on average, while large breeds typically reach 10 to 12.",
+   "source": {
+    "title": "How Long Do Dogs Live?",
+    "url": "https://www.akc.org/expert-advice/health/how-long-do-dogs-live/"
+   }
+  },
+  {
+   "id": "dog_odor_usually_yeast_or_bacteria",
+   "topic": "health",
+   "text": "The most common medical reasons for a smelly dog are secondary yeast or bacterial infections of the skin or ears, often set off by allergies.",
+   "source": {
+    "title": "Why Does My Dog Smell So Bad?",
+    "url": "https://www.akc.org/expert-advice/health/why-does-my-dog-smell/"
+   }
+  },
+  {
+   "id": "chronic_inflammation_darkens_skin",
+   "topic": "health",
+   "text": "Long-lasting inflammation can change the color of a dog's skin, anywhere from red all the way to black.",
+   "source": {
+    "title": "Why Does My Dog Smell So Bad?",
+    "url": "https://www.akc.org/expert-advice/health/why-does-my-dog-smell/"
+   }
+  },
+  {
+   "id": "partial_blockage_can_cause_diarrhea",
+   "topic": "health",
+   "text": "A partial intestinal blockage doesn't always stop a dog from pooping. Diarrhea is actually a common sign of one.",
+   "source": {
+    "title": "Why Does My Dog Chew On My Underwear and Socks?",
+    "url": "https://www.akc.org/expert-advice/training/why-does-my-dog-chew-on-my-underwear-and-socks/"
+   }
+  },
+  {
+   "id": "labradors_lead_in_sock_surgeries",
+   "topic": "health",
+   "text": "A vet surgeon who has removed many socks from dog intestines says puppies are frequent offenders and Labradors show up more than any other breed.",
+   "source": {
+    "title": "Why Does My Dog Chew On My Underwear and Socks?",
+    "url": "https://www.akc.org/expert-advice/training/why-does-my-dog-chew-on-my-underwear-and-socks/"
+   }
+  }
+ ]
+}

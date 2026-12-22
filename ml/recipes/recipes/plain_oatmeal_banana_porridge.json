@@ -1,0 +1,65 @@
+{
+  "id": "plain_oatmeal_banana_porridge",
+  "status": "draft",
+  "title": "Oatmeal & banana porridge",
+  "summary": "Soft oatmeal cooked in water with a little mashed banana stirred through.",
+  "kind": "topper",
+  "ingredients": [
+    {
+      "ingredient": "oats",
+      "grams": 240,
+      "note": "rolled oats cooked in water"
+    },
+    {
+      "ingredient": "banana",
+      "grams": 60,
+      "note": "half a ripe banana"
+    }
+  ],
+  "steps": [
+    "Cook the rolled oats in plain water until soft, with no sugar or milk.",
+    "Mash the banana and stir it into the warm oatmeal.",
+    "Let it cool before serving."
+  ],
+  "active_minutes": 10,
+  "passive_minutes": 5,
+  "yield": {
+    "count": 16,
+    "unit": "tablespoon"
+  },
+  "life_stages": [
+    "adult",
+    "senior"
+  ],
+  "tags": [
+    "stovetop",
+    "soft",
+    "winter"
+  ],
+  "storage": "Refrigerate in a sealed container and use within 3 days.",
+  "sources": {
+    "akc_oat": {
+      "title": "AKC: Can Dogs Eat Oatmeal? Is Oatmeal Good for Dogs?",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-oatmeal/"
+    },
+    "akc_banana": {
+      "title": "AKC: Can Dogs Eat Bananas? Benefits, Risks, and Safe Serving Tips",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-bananas/"
+    }
+  },
+  "safety_notes": [
+    {
+      "text": "Cook the oats in plain water with no sugar.",
+      "src": [
+        "akc_oat"
+      ]
+    },
+    {
+      "text": "Bananas are high in sugar, so keep this an occasional treat.",
+      "src": [
+        "akc_banana"
+      ]
+    }
+  ],
+  "image_prompt": "A small bowl of creamy oatmeal with mashed banana swirled in and a few thin banana slices on top."
+}

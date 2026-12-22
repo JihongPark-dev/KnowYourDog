@@ -1,0 +1,221 @@
+{
+  "id": "malinois",
+  "status": "verified",
+  "reviewed_by": "JihongPark-dev (provisional: owner sign-off, not checked line by line)",
+  "reviewed_on": "2026-12-21",
+  "sources": {
+    "fci": {
+      "title": "FCI breed standard No. 15: Chien De Berger Belge",
+      "url": "https://www.fci.be/Nomenclature/Standards/015g01-en.pdf"
+    },
+    "rkc": {
+      "title": "The Royal Kennel Club: Belgian Malinois breed information",
+      "url": "https://www.royalkennelclub.com/search/breeds-a-to-z/breeds/pastoral/belgian-shepherd-dog-malinois/"
+    },
+    "ckc": {
+      "title": "Canadian Kennel Club: Belgian Malinois breed information",
+      "url": "https://www.ckc.ca/en/breed/belgian-shepherd-dog/"
+    },
+    "akc": {
+      "title": "American Kennel Club: Belgian Malinois breed information",
+      "url": "https://www.akc.org/dog-breeds/belgian-malinois/"
+    }
+  },
+  "facts": {
+    "origin": {
+      "value": "Belgium",
+      "src": [
+        "fci"
+      ],
+      "auto": true
+    },
+    "bred_for": {
+      "value": "Sheepdog, now a working, service and family dog",
+      "src": [
+        "fci"
+      ]
+    },
+    "energy": {
+      "value": "high",
+      "src": [
+        "rkc"
+      ],
+      "auto": true
+    },
+    "grooming": {
+      "value": "moderate",
+      "src": [
+        "rkc"
+      ],
+      "auto": true
+    },
+    "height_cm": {
+      "value": [58, 62],
+      "src": [
+        "fci"
+      ]
+    },
+    "weight_kg": {
+      "value": [20, 30],
+      "src": [
+        "fci"
+      ]
+    },
+    "temperament": {
+      "value": "Watchful, energetic, confident and protective",
+      "src": [
+        "fci"
+      ]
+    },
+    "coat": {
+      "value": "Short, dense coat with a ruff at the neck; fawn with black overlay and a black mask",
+      "src": [
+        "fci"
+      ]
+    },
+    "lifespan_years": {
+      "value": [14, 16],
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "barking": {
+      "value": "moderate",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "shedding": {
+      "value": "moderate",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "trainability": {
+      "value": "high",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    }
+  },
+  "health": [
+    {
+      "condition": "Recommended health screening",
+      "note": "Breeding dogs of this breed are recommended to have: Elbow testing (for elbow dysplasia) using the BVA/KC Elbow Dysplasia Scheme; Eye testing using the BVA/KC/ISDS Eye Scheme; Hip testing (for hip dysplasia) using the BVA/KC Hip Dysplasia Scheme. Ask the breeder for results.",
+      "src": [
+        "rkc"
+      ],
+      "auto": true
+    }
+  ],
+  "fun_facts": [
+    {
+      "text": "The Malinois is the short-haired one of four Belgian Shepherd varieties, which differ only in coat and colour.",
+      "src": [
+        "fci",
+        "rkc",
+        "ckc"
+      ]
+    },
+    {
+      "text": "In 1891 Professor Adolphe Reul gathered 117 herding dogs to pick the best, laying the foundations of the breed.",
+      "src": [
+        "fci",
+        "rkc"
+      ]
+    },
+    {
+      "text": "The four varieties were named after the parts of Belgium where they came from.",
+      "src": [
+        "rkc"
+      ]
+    },
+    {
+      "text": "Seen as a dog of ordinary people, the breed lacked status and was only entered in the Belgian stud book in 1901.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "It is widely used as a service dog by police and armed forces.",
+      "src": [
+        "rkc"
+      ]
+    },
+    {
+      "text": "Two Malinois parents can sometimes produce long-coated Tervueren puppies in the same litter.",
+      "src": [
+        "rkc"
+      ]
+    },
+    {
+      "text": "Its sister varieties are the long-coated Groenendael and Tervueren and the rough-coated Laekenois.",
+      "src": [
+        "ckc"
+      ]
+    },
+    {
+      "text": "A bored Belgian Shepherd may develop unwanted habits, so it needs mental as well as physical work.",
+      "src": [
+        "ckc"
+      ]
+    }
+  ],
+  "_review_notes": "Shared FCI standard No. 15 (Belgian Shepherd Dog); only Malinois-specific coat/colour used. Height [58, 62] is the FCI ideal average (58 females, 62 males), ignoring the -2/+4 cm limits (full allowed range would be 56–66). Weight from FCI 'about' ranges. Lifespan omitted: RKC only says 'Over 10 years'. 2026-12-21 CKC: CKC page is the shared Belgian Shepherd page; only facts true for all varieties used.",
+  "_extracted": {
+    "fci": {
+      "brief historical summary": "In Belgium, at the end of the 1800s, there were a great many herding dogs, whose type was varied and whose coats were extremely dissimilar. In order to rationalise this state of affairs, some enthusiastic dog fanciers formed a group and sought guidance from Prof. A. Reul of the Cureghem Veterinary Medical School, whom one must consider to have been the real pioneer and founder of the breed. The breed was officially born between 1891 and 1897. On September 29th, 1891, the Belgian Shepherd Dog Club (Club du Chien de Berger Belge) was founded in Brussels and in the same year on November 15th in Cureghem, Professor A. Reul organised a gathering of 117 dogs, which allowed him to carry out a return and choose the best specimens. In the following years they began a real programme of selection, carrying out some very close interbreeding involving a few stud dogs. By April 3rd, 1892, a first detailed breed standard had already been drawn up by the Belgian Shepherd Dog Club. One single breed was allowed, with three coat varieties. However, as was said at the time, the Belgian Shepherd only belonged to ordinary people and therefore the breed still lacked status. St-FCI n°15/ 19.04.2002 As a result, it wasn’t until 1901 that the first Belgian Shepherds were registered with the Royal Saint-Hubert Society Stud Book (L.O.S.H.). During the following years, the prime movers among the Belgian Shepherd enthusiasts set to work with great determination to unify the type and correct the faults. It",
+      "temperament": "The Belgian Shepherd is a watchful and active dog, bursting with energy, and always ready to leap into action. As well as its innate skill at guarding flocks, it also possesses the highly prized qualities of the best guard dog of property. Without any hesitation it is the stubborn and keen protector of its owner. It brings together all those qualities necessary for a shepherd, guard, defence and service dog. St-FCI n°15/ 19.04.2002 Its lively, alert temperament and its confident nature, showing no fear or aggressiveness, should be obvious in its body stance and the proud attentive expression in its sparkling eyes. When judging this breed, one should take into consideration its calm and fearless temperament.",
+      "general appearance": "The Belgian Shepherd is a mediolineal dog, harmoniously proportioned, combining elegance and power, of medium size, with dry, strong muscle, fitting into a square, rustic, used to the open air life and built to resist the frequent atmospheric variations of the Belgian climate. Through the harmony of its shape and its high head-carriage, the Belgian Shepherd should give the impression of that elegant strength which has become the heritage of the selected representatives of a working breed. The Belgian Shepherd is to be judged in its natural stance, without physical contact with the handler."
+    },
+    "rkc": {
+      "Size": "Medium-Large",
+      "Exercise": "More than 2 hours per day",
+      "Grooming": "More than once a week",
+      "Coat length": "Medium",
+      "Sheds": "Yes",
+      "Lifespan": "Over 10 years",
+      "Town or country": "Either"
+    },
+    "rkc_text": [
+      "Sheepdogs of this type date back in Belgium to the Middle Ages. Four varieties of the breed exist sharing the same physical attributes and alluded only by coat and colour - Groenendael: black and long coat; Tervueren: long coated and seen in red, fawn or grey, often with a black mask and overlay; Malinois: with a dense, short coat and with the same colourings as the Tervueren; Laekenois: a harsh wiry coat, red/fawn with some black shadings.",
+      "It was not until 1891, the first breed club was formed and Professor Adolphe Reul of the Belgian veterinary school examined 117 examples of the breed and classified the varieties which were named according to the area of Belgium where they originated. The Laekenois gained its name from the Château of Laeken – a royal residence of Queen Marie Henriette who favoured the variety.",
+      "Their physical attributes equip them to be excellent herding dogs: they are agile, fast and lightly built yet robust, but the breed has shown its versatility as a service dog, widely used by the police and armed forces. They have an appetite for work, being watchful, wary and highly intelligent.",
+      "The Pastoral Group consists of herding dogs that are associated with working cattle, sheep, reindeer and other cloven footed animals.",
+      "Usually this type of dog has a weatherproof double coat to protect it from the elements when working in severe conditions. Breeds such as the Collie family, Old English Sheepdogs and Samoyeds who have been herding reindeer for centuries are but a few included in this group.",
+      "Category 0: Breeds with no NBS colour registration options. Read more about Colour Watch.",
+      "Non-breed-standard colour means that the colour is not accepted within the breed standard and whilst some dogs within the breed may be this colour it is advised to only select a dog that fits within the breed standards for all points.",
+      "Colour is only one consideration when picking a breed or individual dog, health and temperament should always be a priority over colour.",
+      "You can also view the inbreeding coefficient calculation for a puppy's parents, or for a dog you're thinking of breeding from.",
+      "You can read more about the breeding for health framework here, and watch this space as we update and progress this framework to apply to your breed",
+      "f you have any concerns about a particular health condition in your breed then you may wish to speak to your vet or you could contact your breed health co-ordinator.Breed health co-ordinators are individuals working on behalf of breed clubs and councils who are advocates for the health and welfare of their chosen breed. They acts as a spokesperson on matters of health and will collaborate with The Kennel Club on any health concerns the breed may have.To contact your breed health co-ordinator please email",
+      "Currently no points of concern specific to this breed have been identified for special attention by judges, other than those covered routinely by The Kennel Club's breed standard.",
+      "Belgian Shepherd (Malinois) parents may produce one or more Belgian Shepherd (Tervueren) puppies in a litter. The option to register online is not available and must be submitted by post on a litter application form. A note should be made next to the relevant puppy or in the form of an accompanying letter.",
+      "Looking for a Belgian Shepherd (Malinois)? Explore our list of puppies and rescue dogs for sale near you.",
+      "Use our Find a Club service to locate a breed club who can offer support and advice for the breed you're interested in.",
+      "The Royal Kennel Club's Find a Puppy service connects you with breeders who have puppies available. Search our register, and let's help you find your new best friend.",
+      "At Royal Kennel Club Pet Insurance, we want you to focus on getting the best possible treatment for your dog without worrying about the cost."
+    ],
+    "ckc_text": {
+      "Summary": "A square-bodied, medium-sized breed that combines strength and agility exhibiting the alertness, intelligence, and trainability required of herding dogs. Four varieties identical in size and body outline, differing in coat length, colour and texture",
+      "Origin": "The Belgian Shepherd Dog originated as a herding dog in Belgium. When the breed was standardized in the 1890s, certain combinations of coat type and colour were more popular in different areas. The four varieties recognized today were named for towns in Belgium where that particular combination of coat length, colour, and texture was especially popular: the long-haired Groenendael and Tervueren, short-haired Malinois, and rough-haired Laekenois.",
+      "Temperament": "Noted for its intelligence, courage, alertness, devotion and aptitude as guardian of flocks, Belgians are protective of owner and property, with a strong sense of family. Watchful, attentive, without showing fear or viciousness.",
+      "Activity Level": "An active family dog and loyal companion with a high energy level. All varieties have a strong desire to work, and require regular mental and physical exercise. This versatile breed can excel in a range of work and performance sports.",
+      "Coat": "There are two long-haired varieties: the Tervueren and the Groenendael. The short-coated variety is the Malinois, and the rough-coated variety is the Laekenois.",
+      "Colour": "Black, Black, white markings, Fawn, black overlay, Grey, black overlay, Mahogany, black overlay, Reddish brown, black overlay",
+      "Grooming": "Grooming requirements vary with the type of coat, but in general the long-coated varieties require thorough weekly brushing. All varieties are double-coated with a soft undercoat and a harsh topcoat.",
+      "Training, Socialization & Breed Specific Traits": "Mental and physical stimulation must be provided as a bored Belgian may develop unacceptable behaviours.",
+      "Health": "Health issues: epilepsy and, particularly in the long-coated varieties, stomach cancer. Responsible breeders certify hips, elbows, eyes."
+    },
+    "akc_text": {
+      "Summary": "The smart, confident, and versatile Belgian Malinois is a world-class worker who forges an unbreakable bond with his human partner. To deny a Mal activity and the pleasure of your company is to deprive him of his very reasons for being.",
+      "General Appearance": "The Belgian Malinois is a well balanced, square dog, elegant in appearance with an exceedingly proud carriage of the head and neck. The dog is strong, agile, well muscled, alert, and full of life. He stands squarely on all fours and viewed from the side, the topline, forelegs, and hind legs closely approximate a square. The whole conformation gives the impression of depth and solidity without bulkiness. The male is usually somewhat more impressive and grand than his female counterpart, which has a distinctly feminine look.",
+      "Coat": "The coat should be comparatively short, straight, hard enough to be weather resistant, with dense undercoat. It should be very short on the head, ears, and lower legs. The hair is somewhat longer around the neck where it forms a collarette, and on the tail and backs of the thighs. The coat should conform to the body without standing out or hanging down."
+    }
+  },
+  "_provisional": true
+}

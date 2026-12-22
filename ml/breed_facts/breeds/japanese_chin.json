@@ -1,0 +1,220 @@
+{
+  "id": "japanese_chin",
+  "status": "verified",
+  "reviewed_by": "JihongPark-dev (provisional: owner sign-off, not checked line by line)",
+  "reviewed_on": "2026-12-21",
+  "sources": {
+    "fci": {
+      "title": "FCI breed standard No. 206: Chin",
+      "url": "https://www.fci.be/Nomenclature/Standards/206g09-en.pdf"
+    },
+    "rkc": {
+      "title": "The Royal Kennel Club: Japanese Chin breed information",
+      "url": "https://www.royalkennelclub.com/search/breeds-a-to-z/breeds/toy/japanese-chin/"
+    },
+    "ckc": {
+      "title": "Canadian Kennel Club: Japanese Chin breed information",
+      "url": "https://www.ckc.ca/en/breed/japanese-chin/"
+    },
+    "akc": {
+      "title": "American Kennel Club: Japanese Chin breed information",
+      "url": "https://www.akc.org/dog-breeds/japanese-chin/"
+    }
+  },
+  "facts": {
+    "bred_for": {
+      "value": "Companion dog",
+      "src": [
+        "fci"
+      ],
+      "auto": true
+    },
+    "energy": {
+      "value": "low",
+      "src": [
+        "rkc"
+      ],
+      "auto": true
+    },
+    "grooming": {
+      "value": "moderate",
+      "src": [
+        "rkc"
+      ],
+      "auto": true
+    },
+    "origin": {
+      "value": "Japan, from ancestors brought over from mainland Asia",
+      "src": [
+        "fci",
+        "rkc"
+      ]
+    },
+    "temperament": {
+      "value": "Clever, mild and lovable",
+      "src": [
+        "fci"
+      ]
+    },
+    "coat": {
+      "value": "Long, straight, silky coat with heavy feathering; white with black or red markings",
+      "src": [
+        "fci"
+      ]
+    },
+    "lifespan_years": {
+      "value": [10, 12],
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "barking": {
+      "value": "low",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "shedding": {
+      "value": "moderate",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "trainability": {
+      "value": "moderate",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    }
+  },
+  "health": [
+    {
+      "condition": "Recommended health screening",
+      "note": "Breeding dogs of this breed are recommended to have: Breathing testing (for brachycephalic obstructive airway syndrome (BOAS)) using the KC Respiratory Function Grading scheme.; Eye testing using the BVA/KC/ISDS Eye Scheme. Ask the breeder for results.",
+      "src": [
+        "rkc"
+      ],
+      "auto": true
+    }
+  ],
+  "fun_facts": [
+    {
+      "text": "Its ancestors are thought to have reached the Japanese court in 732 as a present from Korea's rulers.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "Under Shogun Tsunayoshi Tokugawa (1680–1709), Chins were raised as indoor toy dogs in Edo Castle.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "A British captain named Searles is recorded bringing a Chin to England as early as 1613.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "Commodore Perry brought several Chins to the USA in 1853, and two of them were presented to Queen Victoria.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "The word 'Chin' is said to mean 'catlike', perhaps for its head shape and its habit of wiping its face with its paws.",
+      "src": [
+        "rkc"
+      ]
+    },
+    {
+      "text": "Its typical look of astonishment comes from a little white showing at the inner corners of the eyes.",
+      "src": [
+        "rkc"
+      ]
+    },
+    {
+      "text": "Long loved by Japan's Imperial court, the Chin is thought to be related to the Pug and the Pekingese.",
+      "src": [
+        "ckc"
+      ]
+    },
+    {
+      "text": "It was first shown in 1862 under the name 'Japanese Pug'.",
+      "src": [
+        "ckc"
+      ]
+    },
+    {
+      "text": "Chins seem to know how small they are: unlike some toys, they don't act like big dogs in tiny bodies.",
+      "src": [
+        "ckc"
+      ]
+    },
+    {
+      "text": "As a flat-faced breed, the Chin needs care in hot weather and gentle handling.",
+      "src": [
+        "ckc"
+      ]
+    }
+  ],
+  "_review_notes": "Origin conflict: FCI gives no ORIGIN line and says the ancestors came from Korea (and envoys brought dogs back from China and North Korea); RKC says the origins lie in China. Written as 'Japan, from ancestors brought over from mainland Asia'; please confirm. Height left out: FCI only gives males 'approximately 25 cm', females slightly smaller. RKC page has brachycephalic (BOAS) and dental crowding advice that could become a sourced health note. Lifespan omitted: RKC only says 'Over 10 years'. 2026-12-21 CKC: CKC says small dogs reached Japan around 500 BC as gifts to the Mikado, conflicting with FCI (ancestors arrived in 732 from Korea) - not added. CKC: Perry was given a pair in 1853 and presented them to Queen Victoria (existing FCI fact says he brought several to the USA and two went to the Queen).",
+  "_extracted": {
+    "fci": {
+      "brief historical summary": "According to ancient documents it is assumed that the ancestors of the Chin were presented as a gift from the rulers of Korea (during the Silla Dynasty age 377–935) to the Japanese court in 732. For a successive 100 years, there appears to have been a large number of Chins coming into Japan. Historical records also indicate that envoys sent to China (during the Tung Dynasty age 618–910) and North Korea (during the Po H’ai Dynasty age 698–926) brought back dogs of this breed directly. During the reign of the Shogunate Tsunayoshi Tokugawa (1680–1709) the breed was raised as an indoor toy dog in the Castle of Edo. In 1613 a British Captain, named Searles brought a Chin to England and in 1853 Commodore Perry from the U.S. brought several to the U.S. of which two were presented to Queen Victoria of England. Since 1868, the Chin has been favored as a lapdog by ladies of the upper classes, and currently is being widely spread as a companion dog.",
+      "temperament": "Clever, mild and lovely.",
+      "general appearance": "Small sized dog with broad face, covered with profuse coat, with elegant and graceful figure.",
+      "coat": "Hair: Silky, straight and long. Whole body except face covered with profuse hair. The ears, neck, thighs and tail have profuse feathering. Colour: White with markings of black or red. Markings symmetrically distributed from around eyes over ears as on whole body desirable. Especially white and wide blaze from muzzle to crown desirable.",
+      "size and weight": "Height at the withers: Males: approximately 25 cm Females: slightly smaller than males."
+    },
+    "rkc": {
+      "Size": "Small",
+      "Exercise": "Up to 30 minutes per day",
+      "Grooming": "More than once a week",
+      "Coat length": "Medium",
+      "Sheds": "Yes",
+      "Lifespan": "Over 10 years",
+      "Town or country": "Either"
+    },
+    "rkc_text": [
+      "Despite its name, the breed's origins lie in China but a dog gifted by the Empress of China to her counterpart in Japan saw the breed introduced and developed in that country. The word 'Chin' means 'catlike' and perhaps this refers to the shape of his head and his fastidious cleanliness, often wiping his face with his paws. One of the features of the breed is his expression of astonishment produced by a small amount of white showing in the inner corners of his eyes. In recent years the breed has gained great popularity.",
+      "The Toy breeds are small companion or lap dogs. Many of the Toy breeds were bred for this capacity although some have been placed into this category simply due to their size. They should have friendly personalities and love attention. They do not need a large amount of exercise and some can be finicky eaters.",
+      "Category 0: Breeds with no NBS colour registration options. Read more about Colour Watch.",
+      "Non-breed-standard colour means that the colour is not accepted within the breed standard and whilst some dogs within the breed may be this colour it is advised to only select a dog that fits within the breed standards for all points.",
+      "Colour is only one consideration when picking a breed or individual dog, health and temperament should always be a priority over colour.",
+      "You can also view the inbreeding coefficient calculation for a puppy's parents, or for a dog you're thinking of breeding from.",
+      "You can read more about the breeding for health framework here, and watch this space as we update and progress this framework to apply to your breed",
+      "Dogs with a flat, wide shaped head, are said to be brachycephalic (brachy, meaning short and cephalic, meaning head). This particular skull shape will often give these dogs a characteristic flattened face and a short muzzle. Although the shape of these dogs’ heads can make them look very cute, dogs with a very flat face and short muzzle have a higher risk of developing certain health issues associated with their features. Some of these issues are outlined below, but for more information on the health and welfare of flat-faced dogs, visit our brachycephalic hub.",
+      "The soft tissue in the nose and throat of some brachycephalic dogs may be excessive for the airways, making it difficult for them to breathe normally (causing heavy panting or noisy breathing). Some dogs may also have narrow nostrils making it even more difficult to breathe.",
+      "Dogs with a shortened skull will often have a shortened jaw, but the number and size of teeth will stay the same. This can mean that the teeth become overcrowded and can cause dental and gum problems.More information can be found on our advice page on how to take care of your dogs teeth.",
+      "Currently no points of concern specific to this breed have been identified for special attention by judges, other than those covered routinely by The Kennel Club's breed standard.",
+      "There are not currently any additional breed specific restrictions in place for this breed.",
+      "Looking for a Japanese Chin? Explore our list of puppies and rescue dogs for sale near you.",
+      "Use our Find a Club service to locate a breed club who can offer support and advice for the breed you're interested in.",
+      "The Royal Kennel Club's Find a Puppy service connects you with breeders who have puppies available. Search our register, and let's help you find your new best friend.",
+      "At Royal Kennel Club Pet Insurance, we want you to focus on getting the best possible treatment for your dog without worrying about the cost."
+    ],
+    "ckc_text": {
+      "Summary": "A favourite of the Japanese Imperial court, it is thought that this breed shares ancestry with the Pug and the Pekingese.",
+      "Origin": "The Japanese Chin shares its ancestry with the Pug and Pekingese. It’s thought the small dogs were brought to Japan around 500 BC as gifts to the Mikado. In 1853, Commodore Perry was presented with a pair of Japanese Chins while visiting Japan on a trade mission, that he presented to Queen Victoria on his return. The breed was first exhibited under the name Japanese Pug in 1862 and became favourites of both royalty and the public.",
+      "Temperament": "Playful, agile and friendly, the Japanese Chin is responsive and affectionate. They can be reserved in new situations, and are well aware of their small size. They are not big dogs in small packages.",
+      "Activity Level": "This lively, high-bred little dog fits well into small living spaces and does not need a lot of exercise. They do enjoy active play.",
+      "Coat": "The coat is profuse, long, straight and rather silky. Rather than lying flat, it has a tendency to stand out, particularly at the neck to give the appearance of a mane. It also carries substantial feathering on the thighs and tail.",
+      "Colour": "Black & white, Lemon & white, Mahogany & white, Orange & white, Red & white, Sable & white, White & black, White & red",
+      "Grooming": "The silky coat should be brushed and combed frequently. The large, prominent eyes should be examined regularly and gently cleansed if needed.",
+      "Training, Socialization & Breed Specific Traits": "This is Brachycephalic breed, so care must be taken in hot weather. Chin are somewhat delicate and must be treated with a gentle hand.",
+      "Health": "Heart problems are an issue in the breed; breeding stock should be tested clear."
+    },
+    "akc_text": {
+      "Summary": "The Japanese Chin is a charming toy companion of silky, profuse coat and an unmistakably aristocratic bearing. Often described as a distinctly “feline” breed, this bright and amusing lapdog is fastidious, graceful, and generally quiet.",
+      "General Appearance": "The Japanese Chin is a small, well balanced, lively, aristocratic toy dog with a distinctive Oriental expression. It is light and stylish in action. The plumed tail is carried over the back, curving to either side. The coat is profuse, silky, soft and straight. The dog's outline presents a square appearance.",
+      "Coat": "Abundant, straight, single, and silky. Has a resilient texture and a tendency to stand out from the body, especially on neck, shoulders, and chest areas where the hair forms a thick mane or ruff. The tail is profusely coated and forms a plume. The rump area is heavily coated and forms culottes or pants. The head and muzzle are covered with short hair except for the heavily feathered ears. The forelegs have short hair blending into profuse feathering on the backs of the legs. The rear legs have the previously described culottes, and in mature dogs, light feathering from hock joint to the foot."
+    }
+  },
+  "_provisional": true
+}

@@ -1,0 +1,64 @@
+{
+  "id": "peach_blueberry_cup",
+  "status": "draft",
+  "title": "Peach & blueberry cup",
+  "summary": "Small cubes of fresh peach with blueberries, a juicy summer snack ready in minutes.",
+  "kind": "treat",
+  "ingredients": [
+    {
+      "ingredient": "peach",
+      "grams": 120,
+      "note": "fresh, pit and stem removed"
+    },
+    {
+      "ingredient": "blueberries",
+      "grams": 60,
+      "note": "washed"
+    }
+  ],
+  "steps": [
+    "Halve the peach, throw away the pit and stem, and cut the flesh into small cubes.",
+    "Wash the blueberries and mix them with the peach.",
+    "Serve a few pieces at a time."
+  ],
+  "active_minutes": 6,
+  "passive_minutes": 0,
+  "yield": {
+    "count": 12,
+    "unit": "bite"
+  },
+  "life_stages": [
+    "adult",
+    "senior"
+  ],
+  "tags": [
+    "no_cook",
+    "summer"
+  ],
+  "storage": "Best served fresh; cover and keep in the fridge and use within a day.",
+  "sources": {
+    "akc_blueberries": {
+      "title": "AKC: Can Dogs Eat Blueberries? Benefits, Risks, and Feeding Tips",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-blueberries/"
+    },
+    "akc_peach": {
+      "title": "AKC: Can Dogs Eat Peaches?",
+      "url": "https://www.akc.org/expert-advice/advice/can-dogs-eat-peaches/"
+    }
+  },
+  "safety_notes": [
+    {
+      "text": "Use fresh peach only, in small cubes; the pit, stem and leaves are dangerous, and canned peaches are not suitable.",
+      "src": [
+        "akc_peach"
+      ]
+    },
+    {
+      "text": "Blueberries are a bite-sized fruit dogs can eat; wash them first.",
+      "src": [
+        "akc_blueberries"
+      ]
+    }
+  ],
+  "image_prompt": "Small golden peach cubes and blueberries in a ceramic bowl with a fresh peach half beside it."
+}

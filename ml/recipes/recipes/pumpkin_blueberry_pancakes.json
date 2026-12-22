@@ -1,0 +1,86 @@
+{
+  "id": "pumpkin_blueberry_pancakes",
+  "status": "draft",
+  "title": "Pumpkin & blueberry mini pancakes",
+  "summary": "Coin-sized pancakes of pumpkin, oats and egg dotted with blueberries, cooked in a dry nonstick pan.",
+  "kind": "treat",
+  "ingredients": [
+    {
+      "ingredient": "pumpkin_puree",
+      "grams": 120,
+      "note": "plain, not pie filling"
+    },
+    {
+      "ingredient": "oats_dry",
+      "grams": 80,
+      "note": "blended into oat flour"
+    },
+    {
+      "ingredient": "egg_for_baking",
+      "grams": 100,
+      "note": "2 eggs"
+    },
+    {
+      "ingredient": "blueberries",
+      "grams": 60,
+      "note": "washed, halved if large"
+    }
+  ],
+  "steps": [
+    "Blend the oats into flour, then whisk with the pumpkin and eggs into a thick batter.",
+    "Heat a dry nonstick pan over medium-low heat and drop in teaspoons of batter; press a few blueberries into each.",
+    "Cook about 2 minutes per side until set all the way through with no wet batter.",
+    "Cool on a rack before serving."
+  ],
+  "active_minutes": 20,
+  "passive_minutes": 0,
+  "yield": {
+    "count": 24,
+    "unit": "piece"
+  },
+  "life_stages": [
+    "adult",
+    "senior"
+  ],
+  "tags": [
+    "stovetop",
+    "soft",
+    "make_ahead"
+  ],
+  "storage": "Refrigerate in a sealed container and use within 3 days, or freeze for up to a month.",
+  "sources": {
+    "akc_blueberries": {
+      "title": "AKC: Can Dogs Eat Blueberries? Benefits, Risks, and Feeding Tips",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-blueberries/"
+    },
+    "akc_eggs": {
+      "title": "AKC: Can Dogs Eat Eggs? Benefits, Risks, and How to Feed Them",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-eggs/"
+    },
+    "akc_pumpkin": {
+      "title": "AKC: Can Pumpkin Help Dogs With Diarrhea? Benefits, Dosage, & Tips",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-pumpkin-help-with-dog-diarrhea/"
+    }
+  },
+  "safety_notes": [
+    {
+      "text": "Use plain pumpkin only, never pumpkin pie filling.",
+      "src": [
+        "akc_pumpkin"
+      ]
+    },
+    {
+      "text": "Cook until the egg is fully set; no seasoning.",
+      "src": [
+        "akc_eggs"
+      ]
+    },
+    {
+      "text": "Blueberries are a bite-sized treat; wash them first.",
+      "src": [
+        "akc_blueberries"
+      ]
+    }
+  ],
+  "image_prompt": "A small stack of coin-sized orange pancakes studded with blueberries on a plate."
+}

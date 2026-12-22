@@ -1,0 +1,74 @@
+{
+  "id": "zucchini_turkey_skillet",
+  "status": "draft",
+  "title": "Zucchini & turkey skillet",
+  "summary": "Diced turkey, zucchini and carrot cooked together in a dry pan with a splash of water, no oil needed.",
+  "kind": "topper",
+  "ingredients": [
+    {
+      "ingredient": "turkey_breast",
+      "grams": 150,
+      "note": "cooked weight; skinless, boneless, diced small"
+    },
+    {
+      "ingredient": "zucchini",
+      "grams": 150,
+      "note": "diced"
+    },
+    {
+      "ingredient": "carrot",
+      "grams": 60,
+      "note": "peeled, finely diced"
+    },
+    {
+      "ingredient": "water",
+      "grams": 60
+    }
+  ],
+  "steps": [
+    "Cook the diced turkey in a dry nonstick pan over medium heat, adding a splash of water as needed, until cooked through with no pink.",
+    "Add the carrot and the rest of the water, cover and cook for 5 minutes.",
+    "Add the zucchini and cook 3–4 minutes more until everything is tender and the water has mostly gone.",
+    "Cool before serving; no oil, salt or seasoning."
+  ],
+  "active_minutes": 20,
+  "passive_minutes": 5,
+  "yield": {
+    "count": 14,
+    "unit": "tablespoon"
+  },
+  "life_stages": [
+    "adult",
+    "senior"
+  ],
+  "tags": [
+    "stovetop",
+    "high_protein"
+  ],
+  "storage": "Refrigerate in a sealed container and use within 3 days, or freeze for up to a month.",
+  "sources": {
+    "akc_turkey": {
+      "title": "AKC: Can Dogs Eat Turkey? Benefits, Risks, and Safety Tips",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-turkey/"
+    },
+    "akc_zucchini": {
+      "title": "AKC: Can Dogs Eat Zucchini?",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-zucchini/"
+    }
+  },
+  "safety_notes": [
+    {
+      "text": "Turkey should be plain, with skin, fat and bones removed.",
+      "src": [
+        "akc_turkey"
+      ]
+    },
+    {
+      "text": "Serve zucchini plain and chopped small, never in seasoned dishes.",
+      "src": [
+        "akc_zucchini"
+      ]
+    }
+  ],
+  "image_prompt": "A small skillet of diced turkey with green zucchini and orange carrot pieces, lightly steamed, no oil sheen."
+}

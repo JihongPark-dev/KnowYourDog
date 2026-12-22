@@ -1,0 +1,86 @@
+{
+  "id": "harvest_turkey_brussels_plate",
+  "status": "draft",
+  "title": "Harvest turkey, squash & sprouts plate",
+  "summary": "Turkey with roasted squash, a couple of sprouts and apple bits, a fall harvest plate served occasionally in place of part of a meal.",
+  "kind": "special_meal",
+  "ingredients": [
+    {
+      "ingredient": "turkey_breast",
+      "grams": 150,
+      "note": "cooked, skinless, boneless, diced small"
+    },
+    {
+      "ingredient": "butternut_squash",
+      "grams": 150,
+      "note": "peeled, seeded, cubed"
+    },
+    {
+      "ingredient": "brussels_sprouts",
+      "grams": 40,
+      "note": "stems trimmed, cooked, quartered"
+    },
+    {
+      "ingredient": "apple",
+      "grams": 40,
+      "note": "no core or seeds, diced small"
+    }
+  ],
+  "steps": [
+    "Roast the squash cubes on a lined tray with no oil at 200 °C (400 °F) for 25 minutes until soft.",
+    "Steam the trimmed sprouts for 8 minutes until tender and quarter them.",
+    "Plate the turkey with squash, a few sprout pieces and diced apple, then cool before serving.",
+    "Serve it now and then in place of part of a regular meal; it is not a complete diet."
+  ],
+  "active_minutes": 15,
+  "passive_minutes": 25,
+  "yield": {
+    "count": 4,
+    "unit": "portion"
+  },
+  "life_stages": [
+    "adult",
+    "senior"
+  ],
+  "tags": [
+    "baked",
+    "high_protein",
+    "winter"
+  ],
+  "storage": "Refrigerate in a sealed container and use within 3 days.",
+  "sources": {
+    "akc_turkey": {
+      "title": "AKC: Can Dogs Eat Turkey? Benefits, Risks, and Safety Tips",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-turkey/"
+    },
+    "akc_brussels_sprouts": {
+      "title": "AKC: Can Dogs Eat Brussels Sprouts?",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-brussels-sprouts/"
+    },
+    "akc_squash": {
+      "title": "AKC: Can Dogs Eat Squash?",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-squash/"
+    }
+  },
+  "safety_notes": [
+    {
+      "text": "Take off the turkey skin and fat and check there are no bones.",
+      "src": [
+        "akc_turkey"
+      ]
+    },
+    {
+      "text": "Cook the sprouts plain and trim the stem; too many cause gas and diarrhea.",
+      "src": [
+        "akc_brussels_sprouts"
+      ]
+    },
+    {
+      "text": "Remove the squash seeds and skin and cook it plain.",
+      "src": [
+        "akc_squash"
+      ]
+    }
+  ],
+  "image_prompt": "An autumn plate of diced turkey, roasted orange squash cubes, quartered Brussels sprouts and small apple pieces."
+}

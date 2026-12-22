@@ -1,0 +1,80 @@
+{
+  "id": "salmon_nori_cucumber_flakes",
+  "status": "draft",
+  "title": "Salmon flakes with nori & cucumber",
+  "summary": "Flaked cooked salmon with tiny cucumber cubes and a pinch of crumbled plain nori.",
+  "kind": "topper",
+  "ingredients": [
+    {
+      "ingredient": "salmon",
+      "grams": 120,
+      "note": "cooked, boneless, skin removed"
+    },
+    {
+      "ingredient": "cucumber",
+      "grams": 80,
+      "note": "washed, diced small"
+    },
+    {
+      "ingredient": "nori",
+      "grams": 2,
+      "note": "plain, unseasoned sheet"
+    }
+  ],
+  "steps": [
+    "Bake the salmon at 200 °C (400 °F) for 12–15 minutes or poach it until it flakes easily; cool.",
+    "Remove the skin and check carefully for bones, then flake.",
+    "Mix with diced cucumber and a few tiny flakes of plain nori.",
+    "Spoon a little over your dog's food."
+  ],
+  "active_minutes": 10,
+  "passive_minutes": 15,
+  "yield": {
+    "count": 12,
+    "unit": "tablespoon"
+  },
+  "life_stages": [
+    "adult",
+    "senior"
+  ],
+  "tags": [
+    "baked",
+    "high_protein"
+  ],
+  "storage": "Refrigerate in a sealed container and use within 3 days, or freeze in portions for up to 1 month.",
+  "sources": {
+    "akc_cucumber": {
+      "title": "AKC: Can Dogs Eat Cucumbers?",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-cucumbers/"
+    },
+    "akc_salmon": {
+      "title": "AKC: Can Dogs Eat Salmon?",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-salmon/"
+    },
+    "akc_seaweed": {
+      "title": "AKC: Can Dogs Eat Seaweed?",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-seaweed/"
+    }
+  },
+  "safety_notes": [
+    {
+      "text": "Salmon must be fully cooked and boneless; never serve it raw.",
+      "src": [
+        "akc_salmon"
+      ]
+    },
+    {
+      "text": "Cucumber is very low in calories and full of water.",
+      "src": [
+        "akc_cucumber"
+      ]
+    },
+    {
+      "text": "Use only a little plain, unseasoned nori with no soy sauce or salt.",
+      "src": [
+        "akc_seaweed"
+      ]
+    }
+  ],
+  "image_prompt": "Pink salmon flakes with small cucumber cubes and dark nori flecks in a small bowl."
+}

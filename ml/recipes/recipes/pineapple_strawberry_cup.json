@@ -1,0 +1,69 @@
+{
+  "id": "pineapple_strawberry_cup",
+  "status": "draft",
+  "title": "Pineapple & strawberry cup",
+  "summary": "Juicy pineapple chunks and strawberry pieces, stretched with cool cucumber.",
+  "kind": "treat",
+  "ingredients": [
+    {
+      "ingredient": "pineapple",
+      "grams": 60,
+      "note": "fresh, skin and core removed"
+    },
+    {
+      "ingredient": "strawberries",
+      "grams": 60,
+      "note": "washed, tops removed"
+    },
+    {
+      "ingredient": "cucumber",
+      "grams": 60
+    }
+  ],
+  "steps": [
+    "Cut fresh pineapple into small chunks, leaving out the skin and core.",
+    "Wash and quarter the strawberries; dice the cucumber.",
+    "Mix and serve a small portion."
+  ],
+  "active_minutes": 10,
+  "passive_minutes": 0,
+  "yield": {
+    "count": 6,
+    "unit": "portion"
+  },
+  "life_stages": [
+    "adult",
+    "senior"
+  ],
+  "tags": [
+    "no_cook",
+    "summer",
+    "low_calorie"
+  ],
+  "storage": "Best served fresh; refrigerate leftovers and use within 1 day.",
+  "sources": {
+    "akc_pineapple": {
+      "title": "AKC: Can Dogs Eat Pineapple?",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-pineapple/"
+    },
+    "akc_strawberries": {
+      "title": "AKC: Can Dogs Eat Strawberries?",
+      "url": "https://www.akc.org/expert-advice/nutrition/natural-foods/feed-dog-strawberries/"
+    }
+  },
+  "safety_notes": [
+    {
+      "text": "Use fresh pineapple with the skin and core removed, never canned fruit in syrup.",
+      "src": [
+        "akc_pineapple"
+      ]
+    },
+    {
+      "text": "Wash strawberries and cut them into small pieces.",
+      "src": [
+        "akc_strawberries"
+      ]
+    }
+  ],
+  "image_prompt": "A small cup of yellow pineapple chunks, red strawberry pieces and green cucumber cubes."
+}

@@ -1,0 +1,80 @@
+{
+  "id": "turkey_pea_oat_porridge",
+  "status": "draft",
+  "title": "Turkey, pea & oat porridge",
+  "summary": "Oats cooked soft with chopped turkey and green peas, a hearty spoonful for colder days.",
+  "kind": "topper",
+  "ingredients": [
+    {
+      "ingredient": "turkey_breast",
+      "grams": 100,
+      "note": "cooked, skinless, boneless"
+    },
+    {
+      "ingredient": "oats",
+      "grams": 200,
+      "note": "rolled oats cooked in water"
+    },
+    {
+      "ingredient": "peas",
+      "grams": 50,
+      "note": "frozen (not canned)"
+    }
+  ],
+  "steps": [
+    "Cook the turkey in simmering water until cooked through (74 °C / 165 °F inside), then chop finely.",
+    "Cook the oats in plain water; add the frozen peas for the last 3 minutes.",
+    "Stir in the turkey and let it cool before topping your dog's meal."
+  ],
+  "active_minutes": 12,
+  "passive_minutes": 20,
+  "yield": {
+    "count": 22,
+    "unit": "tablespoon"
+  },
+  "life_stages": [
+    "adult",
+    "senior"
+  ],
+  "tags": [
+    "stovetop",
+    "soft",
+    "winter"
+  ],
+  "storage": "Refrigerate in a sealed container and use within 3 days, or freeze in portions for up to 1 month.",
+  "sources": {
+    "akc_oatmeal": {
+      "title": "AKC: Can Dogs Eat Oatmeal? Is Oatmeal Good for Dogs?",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-oatmeal/"
+    },
+    "akc_peas": {
+      "title": "AKC: Can Dogs Eat Peas?",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-peas/"
+    },
+    "akc_turkey": {
+      "title": "AKC: Can Dogs Eat Turkey? Benefits, Risks, and Safety Tips",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-turkey/"
+    }
+  },
+  "safety_notes": [
+    {
+      "text": "Take off the turkey skin, fat and bones before serving.",
+      "src": [
+        "akc_turkey"
+      ]
+    },
+    {
+      "text": "Cook the oats in plain water with no sugar.",
+      "src": [
+        "akc_oatmeal"
+      ]
+    },
+    {
+      "text": "Use fresh or frozen peas, never canned ones, which are too salty.",
+      "src": [
+        "akc_peas"
+      ]
+    }
+  ],
+  "image_prompt": "Creamy oat porridge dotted with green peas and small turkey pieces in a warm bowl."
+}

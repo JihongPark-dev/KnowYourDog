@@ -1,0 +1,70 @@
+{
+  "id": "layered_sweet_potato_banana_pops",
+  "status": "draft",
+  "title": "Layered sweet potato & banana pops",
+  "summary": "Paper-cup pops with a sweet potato layer under a creamy banana layer.",
+  "kind": "treat",
+  "ingredients": [
+    {
+      "ingredient": "sweet_potato",
+      "grams": 100,
+      "note": "cooked, peeled, plain"
+    },
+    {
+      "ingredient": "banana",
+      "grams": 100,
+      "note": "ripe, peeled"
+    },
+    {
+      "ingredient": "water",
+      "grams": 60
+    }
+  ],
+  "steps": [
+    "Mash the sweet potato with half the water until smooth; fill 10 small paper cups (no sticks) halfway and freeze for 1 hour.",
+    "Blend the banana with the rest of the water, spoon on top and freeze for 3 more hours.",
+    "Peel off the paper before serving. Serve one at a time outdoors or on a mat, and stay nearby while your dog eats it."
+  ],
+  "active_minutes": 10,
+  "passive_minutes": 240,
+  "yield": {
+    "count": 10,
+    "unit": "piece"
+  },
+  "life_stages": [
+    "adult",
+    "senior"
+  ],
+  "tags": [
+    "frozen",
+    "no_cook",
+    "soft",
+    "summer"
+  ],
+  "storage": "Keep frozen in a sealed container or bag and use within a month.",
+  "sources": {
+    "akc_banana": {
+      "title": "AKC: Can Dogs Eat Bananas? Benefits, Risks, and Safe Serving Tips",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-bananas/"
+    },
+    "akc_sweet_potato": {
+      "title": "AKC: Can Dogs Eat Sweet Potatoes?",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-sweet-potatoes/"
+    }
+  },
+  "safety_notes": [
+    {
+      "text": "Cook and peel the sweet potato and keep it plain; never give it raw.",
+      "src": [
+        "akc_sweet_potato"
+      ]
+    },
+    {
+      "text": "Banana is high in sugar, so keep it an occasional treat.",
+      "src": [
+        "akc_banana"
+      ]
+    }
+  ],
+  "image_prompt": "Small frozen pops with an orange sweet potato base and a pale cream banana layer, paper peeled away."
+}

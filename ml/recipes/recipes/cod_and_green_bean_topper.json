@@ -1,0 +1,70 @@
+{
+  "id": "cod_and_green_bean_topper",
+  "status": "draft",
+  "title": "Cod & green bean topper",
+  "summary": "Flaky white cod with chopped green beans and carrot, a light fish topper without rice.",
+  "kind": "topper",
+  "ingredients": [
+    {
+      "ingredient": "cod",
+      "grams": 150,
+      "note": "cooked, boneless, skin removed"
+    },
+    {
+      "ingredient": "green_beans",
+      "grams": 100,
+      "note": "plain, trimmed"
+    },
+    {
+      "ingredient": "carrot",
+      "grams": 50,
+      "note": "peeled, diced"
+    }
+  ],
+  "steps": [
+    "Steam or bake the cod without oil until it is opaque and flakes easily, then check carefully for bones.",
+    "Steam the green beans and carrot until tender, about 7 minutes, and chop them small.",
+    "Flake the cod into the vegetables and cool before serving."
+  ],
+  "active_minutes": 15,
+  "passive_minutes": 15,
+  "yield": {
+    "count": 14,
+    "unit": "tablespoon"
+  },
+  "life_stages": [
+    "adult",
+    "senior"
+  ],
+  "tags": [
+    "stovetop",
+    "low_calorie",
+    "high_protein"
+  ],
+  "storage": "Refrigerate in a sealed container and use within 3 days, or freeze for up to a month.",
+  "sources": {
+    "akc_fish": {
+      "title": "AKC: Can Dogs Eat Fish?",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-fish/"
+    },
+    "akc_green_beans": {
+      "title": "AKC: Can Dogs Eat Green Beans?",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-have-green-beans/"
+    }
+  },
+  "safety_notes": [
+    {
+      "text": "Cook fish fully without oil or seasoning and remove all bones.",
+      "src": [
+        "akc_fish"
+      ]
+    },
+    {
+      "text": "Green beans should be plain and unsalted.",
+      "src": [
+        "akc_green_beans"
+      ]
+    }
+  ],
+  "image_prompt": "White flakes of cod mixed with chopped green beans and orange carrot, in a small white dish."
+}

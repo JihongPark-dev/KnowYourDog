@@ -1,0 +1,75 @@
+{
+  "id": "sweet_potato_beef_biscuits",
+  "status": "draft",
+  "title": "Sweet potato & beef biscuits",
+  "summary": "Oat biscuits made with mashed sweet potato and finely crumbled lean beef.",
+  "kind": "treat",
+  "ingredients": [
+    {
+      "ingredient": "sweet_potato",
+      "grams": 150,
+      "note": "cooked, peeled, mashed"
+    },
+    {
+      "ingredient": "lean_beef",
+      "grams": 100,
+      "note": "cooked plain, drained, finely crumbled"
+    },
+    {
+      "ingredient": "oats_dry",
+      "grams": 120,
+      "note": "blended into oat flour"
+    },
+    {
+      "ingredient": "egg_for_baking",
+      "grams": 50,
+      "note": "1 egg"
+    }
+  ],
+  "steps": [
+    "Heat the oven to 180 °C (350 °F) and line a baking tray.",
+    "Brown the beef in a dry pan with no seasoning until fully cooked; drain the fat and crumble it very finely.",
+    "Mix the mashed sweet potato, beef and egg, then stir in the oat flour to a firm dough.",
+    "Roll small balls, flatten on the tray and bake 20–25 minutes until firm; cool completely."
+  ],
+  "active_minutes": 20,
+  "passive_minutes": 25,
+  "yield": {
+    "count": 32,
+    "unit": "piece"
+  },
+  "life_stages": [
+    "adult",
+    "senior"
+  ],
+  "tags": [
+    "baked",
+    "make_ahead"
+  ],
+  "storage": "Keep in a sealed container in the fridge for up to 3 days, or freeze in portions for up to a month.",
+  "sources": {
+    "akc_beef": {
+      "title": "AKC: Can Dogs Eat Hamburgers?",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-hamburger/"
+    },
+    "akc_sweet_potato": {
+      "title": "AKC: Can Dogs Eat Sweet Potatoes?",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-sweet-potatoes/"
+    }
+  },
+  "safety_notes": [
+    {
+      "text": "Cook the beef plain, with no onion, garlic or salt.",
+      "src": [
+        "akc_beef"
+      ]
+    },
+    {
+      "text": "Serve sweet potato cooked, peeled and plain, never raw.",
+      "src": [
+        "akc_sweet_potato"
+      ]
+    }
+  ],
+  "image_prompt": "Small round orange-brown biscuits with tiny flecks of beef, stacked on a wooden board."
+}

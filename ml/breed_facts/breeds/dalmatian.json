@@ -1,0 +1,223 @@
+{
+  "id": "dalmatian",
+  "status": "verified",
+  "reviewed_by": "JihongPark-dev (provisional: owner sign-off, not checked line by line)",
+  "reviewed_on": "2026-12-21",
+  "sources": {
+    "fci": {
+      "title": "FCI breed standard No. 153: Dalmatinski Pas",
+      "url": "https://www.fci.be/Nomenclature/Standards/153g06-en.pdf"
+    },
+    "rkc": {
+      "title": "The Royal Kennel Club: Dalmatian breed information",
+      "url": "https://www.royalkennelclub.com/search/breeds-a-to-z/breeds/utility/dalmatian/"
+    },
+    "ckc": {
+      "title": "Canadian Kennel Club: Dalmatian breed information",
+      "url": "https://www.ckc.ca/en/breed/dalmatian/"
+    },
+    "akc": {
+      "title": "American Kennel Club: Dalmatian breed information",
+      "url": "https://www.akc.org/dog-breeds/dalmatian/"
+    }
+  },
+  "facts": {
+    "origin": {
+      "value": "Croatia",
+      "src": [
+        "fci"
+      ],
+      "auto": true
+    },
+    "bred_for": {
+      "value": "Hunting and carriage dog; today a companion and family dog",
+      "src": [
+        "fci",
+        "rkc"
+      ]
+    },
+    "height_cm": {
+      "value": [54.0, 62.0],
+      "src": [
+        "fci"
+      ],
+      "auto": true
+    },
+    "energy": {
+      "value": "high",
+      "src": [
+        "rkc"
+      ],
+      "auto": true
+    },
+    "grooming": {
+      "value": "low",
+      "src": [
+        "rkc"
+      ],
+      "auto": true
+    },
+    "temperament": {
+      "value": "Friendly, lively, loyal and easy to train",
+      "src": [
+        "fci"
+      ]
+    },
+    "coat": {
+      "value": "Short, hard, shiny coat; pure white with clearly defined black or liver spots",
+      "src": [
+        "fci"
+      ]
+    },
+    "lifespan_years": {
+      "value": [11, 13],
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "barking": {
+      "value": "moderate",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "shedding": {
+      "value": "high",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "trainability": {
+      "value": "high",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    }
+  },
+  "health": [
+    {
+      "condition": "Recommended health screening",
+      "note": "Breeding dogs of this breed are recommended to have: DNA Test –; DNA test for hyperuricosuria (HUU); Elbow testing (for elbow dysplasia) using the BVA/KC Elbow Dysplasia Scheme; Hearing testing (for deafness) using the KC BAER Scheme (including litter screening).; Hip testing (for hip dysplasia) using the BVA/KC Hip Dysplasia Scheme. Ask the breeder for results.",
+      "src": [
+        "rkc"
+      ],
+      "auto": true
+    }
+  ],
+  "fun_facts": [
+    {
+      "text": "Dalmatians appear in an altar painting from 1600-1630 in a church on the Croatian island of Lošinj.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "Croatian church chronicles from 1719 and 1737 describe the dog under the Latin name 'Canis Dalmaticus'.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "Writers in the late 1700s, including Thomas Pennant and Thomas Bewick, called it the Dalmatian; Bewick also called it the 'Coach Dog'.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "In the Regency era it trotted beside horse-drawn carriages as a status symbol, earning the nickname 'the Spotted Coach Dog'.",
+      "src": [
+        "rkc"
+      ]
+    },
+    {
+      "text": "Dalmatians also ran ahead of horse-drawn fire engines to clear the way.",
+      "src": [
+        "rkc",
+        "ckc"
+      ]
+    },
+    {
+      "text": "Spot colour follows genetics: a litter from two liver-spotted parents can't include black-spotted pups.",
+      "src": [
+        "rkc"
+      ]
+    },
+    {
+      "text": "The FCI first published its standard in 1955, under the name 'Dalmatian Huntingdog'.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "It loves water and the outdoors and has a strong hound instinct.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "The Dalmatian is the only dog breed with distinct spots.",
+      "src": [
+        "ckc"
+      ]
+    },
+    {
+      "text": "Over time Dals have been firehouse dogs, rescuers, hunters, herders, ratters and even circus performers.",
+      "src": [
+        "ckc"
+      ]
+    }
+  ],
+  "_extracted": {
+    "fci": {
+      "brief historical summary": "The origin of the Dalmatian dog can be recognized in paintings and in church chronicles from the 16th to the 18th century. Dalmatians can be found on the altar painting “Madonna with Jesus and Angels” in the church “Gospa od andjela” in the town Veli Losinj, island Losinj in Croatia dating back to 1600 – 1630 and also in a fresco in Zaostrog, Dalmatia, Croatia. It suggests that the Dalmatian originates from the eastern Mediterranean region, in particular the historic province Dalmatia. The first descriptions of the Dalmatian were found in the diocese Djakovo, in the Croatia, namely in the church chronicles of the Bishop Petar Bakic from the year 1719 and the church chronicles of Andreas Keczkemety from the year 1737. The dog was named with the Latin name “Canis Dalmaticus” and the height of the dog described with 4-5 “Spithamus”. Thomas Pennant described this breed in his work “Synopsis of Quadrupeds” in the year 1771 as very independent, named it “Dalmatian” and wrote the origin of this breed to be Dalmatia. A work by Thomas Bewick, published in 1790, refers to this breed as “Dalmatian or Coach Dog”. The first unofficial Dalmatian Standard was written by an Englishman named Vero Shaw in the year 1882. After the formation of the Dalmatian Club in England in the year 1890 this standard was transferred to the first official breed standard. St-FCI n°153 - 30.05.2011 The FCI published the first Dalmatian standard on the 7th of April 1955 under the name of “Dalmatian Huntingdog”.",
+      "temperament": "Pleasant temperament, friendly, not shy or hesitant, free from nervousness and aggression. Lively kind, loyal, independent and easy to train. The Dalmatian likes water and outdoor activities. It has a marked hound instinct.",
+      "general appearance": "Mesocephalic. Head prismatic form with hanging ears. The body is rectangular, strong, muscled and distinctively spotted. The movement must be elegant. The sexual difference must be visible.",
+      "size and weight": "Height at the withers: Males 56 – 62 cms. Females 54 – 60 cms. Dogs with excellent type and balance should not be penalised if above the upper limit."
+    },
+    "rkc": {
+      "Size": "Large",
+      "Exercise": "More than 2 hours per day",
+      "Grooming": "Once a week",
+      "Coat length": "Short",
+      "Sheds": "Yes",
+      "Lifespan": "Over 12 years",
+      "Town or country": "Either"
+    },
+    "rkc_text": [
+      "The origins of the breed are debatable as is the name of the breed: there is little evidence that he originated in the Dalmatian coastal region of the Balkans. In the late 18th Century there was a type of white spotted dog known as the Talbot Hound and these dogs were used to accompany horse-drawn carriages and guard the passengers and the cargo. In 1791 Thomas Bewick named this type of dog as the Dalmatian.",
+      "In the Regency period 1795-1837 the breed became a status symbol trotting alongside the horse-drawn carriages and those with decorative spotting were highly prized. For this reason he earned the epithet 'the Spotted Coach Dog'. The dogs would also guard the stables at night. The breed was also used to run ahead of horse-drawn fire engines clearing the route for the vehicles.",
+      "Non-breed-standard colour means that the colour is not accepted within the breed standard and whilst some dogs within the breed may be this colour it is advised to only select a dog that fits within the breed standards for all points.",
+      "Colour is only one consideration when picking a breed or individual dog, health and temperament should always be a priority over colour.",
+      "You can also view the inbreeding coefficient calculation for a puppy's parents, or for a dog you're thinking of breeding from",
+      "You can read more about the breeding for health framework here, and watch this space as we update and progress this framework to apply to your breed",
+      "Currently no points of concern specific to this breed have been identified for special attention by judges, other than those covered routinely by The Kennel Club's breed standard.",
+      "It is genetically proven that two liver-spotted parents cannot produce black spotted puppies. Therefore with effect from 7 July 2008, The Kennel Club will only accept the registration of liver spotted puppies produced from two liver-spotted parents.",
+      "Looking for a Dalmatian? Explore our list of puppies and rescue dogs for sale near you.",
+      "Use our Find a Club service to locate a breed club who can offer support and advice for the breed you're interested in.",
+      "The Royal Kennel Club's Find a Puppy service connects you with breeders who have puppies available. Search our register, and let's help you find your new best friend.",
+      "At Royal Kennel Club Pet Insurance, we want you to focus on getting the best possible treatment for your dog without worrying about the cost."
+    ],
+    "ckc_text": {
+      "Summary": "The Dalmatian is the only breed of dog with distinct spotting. A sleek, medium sized dog, the Dal is affectionate, athletic, intelligent & energetic. Their versatility, natural athleticism & endurance allow Dalmatians to excel in a variety of sports.",
+      "Origin": "There is evidence that the breed has been around since the Middle Ages and is in fact one of the oldest breeds. There are many theories about the breed’s origin and their name comes from Dalmatia, (now a part of Croatia) where they were found with Romany travellers. The breed is very versatile and have had many roles, including carriage dogs, guarding horses and coaches, firehouse dogs running with fire engines, helping locate & rescue fire victims, guard dogs, hunters, retrievers, herding, drafting, rodent control, circus performers, as well as faithful loyal companions and family dogs.",
+      "Temperament": "Dalmatians are a lively, active dog of good demeanour. Originally bred to guard horses & coaches, a protective instinct remains. Reserved & dignified, Dals can be aloof with strangers, however with their family are bright, loyal & loving house dogs.",
+      "Activity Level": "Dalmatians are an active breed that were bred to travel great distances accompanying a carriage all day. They require regular physical and mental exercise to stay fit and happy.",
+      "Coat": "The coat should be short, dense and fine with a slight gloss.",
+      "Colour": "White, black spots, White, liver spots",
+      "Grooming": "Dalmatians are typically very clean dogs who do not require frequent bathing. A vigorous rubdown can take care of the Dal’s grooming needs. Nails need to be clipped and/or ground regularly to ensure safe and comfortable movement.",
+      "Training, Socialization & Breed Specific Traits": "Early socialization and training, proper diet and hydration, including unrestricted access to water, regular exercise and mental stimulation are essential to a well-behaved, healthy Dalmatian.",
+      "Health": "Dals are a healthy breed. Health issues may include deafness, allergies, urinary stones & Copper Storage Disease (CSD). There’s no magic breeding to guarantee a perfectly healthy dog but a combination of limited selective breeding, full health screening & proper feeding, exercise & care, will help your Dal have a long happy life."
+    },
+    "akc_text": {
+      "Summary": "The dignified Dalmatian, dogdom’s citizen of the world, is famed for his spotted coat and unique job description. During their long history, these “coach dogs” have accompanied the horse-drawn rigs of nobles, travelers, and firefighters.",
+      "General Appearance": "The Dalmatian is a distinctively spotted dog; poised and alert; strong, muscular and active; free of shyness; intelligent in expression; symmetrical in outline; and without exaggeration or coarseness. The Dalmatian is capable of great endurance, combined with fair amount of speed. Deviations from the described ideal should be penalized in direct proportion to the degree of the deviation.",
+      "Coat": "The coat is short, dense, fine and close fitting. It is neither woolly nor silky. It is sleek, glossy and healthy in appearance."
+    }
+  },
+  "_review_notes": "Drafted from the FCI standard and Royal Kennel Club page. Origin conflict: FCI gives Croatia; RKC says there is little evidence it came from the Dalmatian coast. Naming date: FCI credits Pennant (1771) and Bewick (1790); RKC credits Bewick in 1791. FCI gives no weight. Lifespan omitted: RKC 'Over 12 years' is not a range.",
+  "_provisional": true
+}

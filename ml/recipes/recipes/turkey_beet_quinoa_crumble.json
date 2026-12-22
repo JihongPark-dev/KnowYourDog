@@ -1,0 +1,80 @@
+{
+  "id": "turkey_beet_quinoa_crumble",
+  "status": "draft",
+  "title": "Turkey & beet quinoa crumble",
+  "summary": "Fluffy quinoa with turkey crumbles and a little grated beet that turns it a cheerful pink.",
+  "kind": "topper",
+  "ingredients": [
+    {
+      "ingredient": "turkey_breast",
+      "grams": 120,
+      "note": "cooked, skinless, boneless"
+    },
+    {
+      "ingredient": "quinoa",
+      "grams": 120,
+      "note": "rinsed, cooked in plain water"
+    },
+    {
+      "ingredient": "beets",
+      "grams": 30,
+      "note": "cooked, peeled"
+    }
+  ],
+  "steps": [
+    "Cook the turkey until done (74 °C / 165 °F inside) and chop it into small crumbles.",
+    "Rinse the quinoa well and cook it in plain water until fluffy; cool.",
+    "Grate a small piece of cooked, peeled beet and fold it through with the turkey.",
+    "Serve a spoonful on top of food."
+  ],
+  "active_minutes": 15,
+  "passive_minutes": 20,
+  "yield": {
+    "count": 18,
+    "unit": "tablespoon"
+  },
+  "life_stages": [
+    "adult",
+    "senior"
+  ],
+  "tags": [
+    "stovetop",
+    "high_protein"
+  ],
+  "storage": "Refrigerate in a sealed container and use within 3 days, or freeze in portions for up to 1 month.",
+  "sources": {
+    "akc_beets": {
+      "title": "AKC: Can Dogs Eat Beets?",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-beets/"
+    },
+    "akc_quinoa": {
+      "title": "AKC: Can Dogs Eat Quinoa?",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-quinoa/"
+    },
+    "akc_turkey": {
+      "title": "AKC: Can Dogs Eat Turkey? Benefits, Risks, and Safety Tips",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-turkey/"
+    }
+  },
+  "safety_notes": [
+    {
+      "text": "Take off the turkey skin, fat and bones before serving.",
+      "src": [
+        "akc_turkey"
+      ]
+    },
+    {
+      "text": "Rinse quinoa and cook it in plain water with nothing added; start with a little.",
+      "src": [
+        "akc_quinoa"
+      ]
+    },
+    {
+      "text": "Peel beets and cut them small; a reddish tint in urine for a day afterwards is harmless.",
+      "src": [
+        "akc_beets"
+      ]
+    }
+  ],
+  "image_prompt": "Pink-tinted fluffy quinoa with turkey crumbles and flecks of grated beet in a bowl."
+}

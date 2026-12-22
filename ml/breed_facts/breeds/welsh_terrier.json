@@ -1,0 +1,224 @@
+{
+  "id": "welsh_terrier",
+  "status": "verified",
+  "reviewed_by": "JihongPark-dev (provisional: owner sign-off, not checked line by line)",
+  "reviewed_on": "2026-12-21",
+  "sources": {
+    "fci": {
+      "title": "FCI breed standard No. 78: Welsh Terrier",
+      "url": "https://www.fci.be/Nomenclature/Standards/078g03-en.pdf"
+    },
+    "rkc": {
+      "title": "The Royal Kennel Club: Welsh Terrier breed information",
+      "url": "https://www.royalkennelclub.com/search/breeds-a-to-z/breeds/terrier/welsh-terrier/"
+    },
+    "ckc": {
+      "title": "Canadian Kennel Club: Welsh Terrier breed information",
+      "url": "https://www.ckc.ca/en/breed/welsh-terrier/"
+    },
+    "akc": {
+      "title": "American Kennel Club: Welsh Terrier breed information",
+      "url": "https://www.akc.org/dog-breeds/welsh-terrier/"
+    }
+  },
+  "facts": {
+    "origin": {
+      "value": "Great Britain",
+      "src": [
+        "fci"
+      ],
+      "auto": true
+    },
+    "bred_for": {
+      "value": "Working terrier for fox, badger and otter, often running with hunts",
+      "src": [
+        "fci",
+        "rkc"
+      ]
+    },
+    "weight_kg": {
+      "value": [9.0, 9.5],
+      "src": [
+        "fci"
+      ],
+      "auto": true
+    },
+    "energy": {
+      "value": "moderate",
+      "src": [
+        "rkc"
+      ],
+      "auto": true
+    },
+    "grooming": {
+      "value": "moderate",
+      "src": [
+        "rkc"
+      ],
+      "auto": true
+    },
+    "temperament": {
+      "value": "Affectionate, obedient and happy; fearless but not aggressive",
+      "src": [
+        "fci"
+      ]
+    },
+    "coat": {
+      "value": "Wiry, hard, very close and abundant coat; black and tan or black grizzle and tan",
+      "src": [
+        "fci"
+      ]
+    },
+    "lifespan_years": {
+      "value": [12, 15],
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "barking": {
+      "value": "high",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "shedding": {
+      "value": "low",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "trainability": {
+      "value": "high",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    }
+  },
+  "health": [
+    {
+      "condition": "Recommended health screening",
+      "note": "Breeding dogs of this breed are recommended to have: DNA test for primary lens luxation (PLL). Ask the breeder for results.",
+      "src": [
+        "rkc"
+      ],
+      "auto": true
+    }
+  ],
+  "fun_facts": [
+    {
+      "text": "It was once called the 'Welsh Black and Tan Rough Coated Terrier', a name later shortened.",
+      "src": [
+        "rkc"
+      ]
+    },
+    {
+      "text": "The Welsh and Lakeland Terriers may share an origin dating back before the Roman invasion of Britain.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "It hunted fox, badger and even otter, often running alongside the hounds.",
+      "src": [
+        "fci",
+        "rkc"
+      ]
+    },
+    {
+      "text": "The first breed club was formed in Pwllheli in 1885, when the first breed show was held.",
+      "src": [
+        "rkc"
+      ]
+    },
+    {
+      "text": "Welsh huntsmen added Irish Terrier, Airedale and later Lakeland blood to reduce size and add refinement.",
+      "src": [
+        "rkc"
+      ]
+    },
+    {
+      "text": "Rough-coated black-and-tan terriers of the 1700s lie behind many of today's terrier breeds.",
+      "src": [
+        "rkc"
+      ]
+    },
+    {
+      "text": "The standard notes it may be a little less exuberant than some other terriers.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "The Welsh Terrier has been known in Wales since 1737.",
+      "src": [
+        "ckc"
+      ]
+    },
+    {
+      "text": "Fans say it keeps so much hunting instinct that it could work as a gun dog with very little training.",
+      "src": [
+        "ckc"
+      ]
+    },
+    {
+      "text": "Its coat should be hand-stripped; if clipped, the harsh topcoat turns soft and may lose its rich colour.",
+      "src": [
+        "ckc"
+      ]
+    }
+  ],
+  "_extracted": {
+    "fci": {
+      "brief historical summary": "The Welsh Terrier is a breed with a truly working background, he is perhaps rather less exuberant than some of the other members of his group. Like so many of his cousins, he was originally used in hunting the fox, badger and even otter. The Welsh and Lakeland Terriers, which have considerable similarity, may well have had a common origin prior to the Roman invasion of Britain when their Celtic owners retreated to the Welsh mountains and the Lake District. He is a neat, workmanlike dog with a tight wiry coat normally of black and tan.",
+      "temperament": "Affectionate, obedient and easily controlled. Happy and volatile, rarely of shy nature. Game and fearless but definitely not aggressive although at all times able to hold his own when necessary",
+      "general appearance": "Smart, workmanlike, well-balanced and compact.",
+      "size and weight": "Height at the withers: Not exceeding 39 cm. Weight: 9 – 9,5 kg."
+    },
+    "rkc": {
+      "Size": "Small",
+      "Exercise": "Up to 1 hour per day",
+      "Grooming": "More than once a week",
+      "Coat length": "Medium",
+      "Sheds": "Yes",
+      "Lifespan": "Over 12 years",
+      "Town or country": "Either"
+    },
+    "rkc_text": [
+      "An early name for the breed was the Welsh Black and Tan Rough Coated Terrier – and that is a very accurate description, now compressed into its present title. The broken coated black and tan terriers of the 18th century were influential behind many terrier breeds and the huntsmen of Wales stayed true to this colour, adding Irish Terrier and Airedale and later the Lakeland to reduce size and add some refinement in the development of breed type.",
+      "The breed was used on fox, otter and badger and was often used by hunts, running alongside hounds.",
+      "The first breed club was formed in 1885 in Pwllheli when the first breed show was held.",
+      "Dogs originally bred and used for hunting vermin. 'Terrier' comes from the Latin word Terra, meaning earth. This hardy collection of dogs were selectively bred to be extremely brave and tough, and to pursue fox, badger, rat and otter (to name but a few) above and below ground. Dogs of terrier type have been known here since ancient times, and as early as the Middle Ages, these game breeds were portrayed by writers and painters.",
+      "Category 0: Breeds with no NBS colour registration options. Read more about Colour Watch.",
+      "Non-breed-standard colour means that the colour is not accepted within the breed standard and whilst some dogs within the breed may be this colour it is advised to only select a dog that fits within the breed standards for all points.",
+      "Colour is only one consideration when picking a breed or individual dog, health and temperament should always be a priority over colour.",
+      "You can also view the inbreeding coefficient calculation for a puppy's parents, or for a dog you're thinking of breeding from",
+      "You can read more about the breeding for health framework here, and watch this space as we update and progress this framework to apply to your breed",
+      "Currently no points of concern specific to this breed have been identified for special attention by judges, other than those covered routinely by The Kennel Club breed standard.",
+      "There are not currently any additional breed specific restrictions in place for this breed.",
+      "Looking for a Welsh Terrier? Explore our list of puppies and rescue dogs for sale near you.",
+      "Use our Find a Club service to locate a breed club who can offer support and advice for the breed you're interested in.",
+      "The Royal Kennel Club's Find a Puppy service connects you with breeders who have puppies available. Search our register, and let's help you find your new best friend.",
+      "At Royal Kennel Club Pet Insurance, we want you to focus on getting the best possible treatment for your dog without worrying about the cost."
+    ],
+    "ckc_text": {
+      "Summary": "The Welsh is a descendant of the old English Black and Tan Terrier and has been known in Wales, its country of origin, since 1737.",
+      "Origin": "A descendant of the Old English Black and Tan Terrier, the Welsh has been known in Wales since 1737. Some of Britain’s earliest sporting prints feature rough-coated black-and-tan terriers strikingly similar to the modern Welsh. A true working terrier, the Welsh was bred to hunt badger, fox and otter. Today’s fanciers claim the breed retains so much of the hunting instinct that it could be used as a gun dog with a minimum of training.",
+      "Temperament": "Friendly, intelligent and eager to please are hallmarks of the Welsh Terrier. Although game, the Welsh is not quarrelsome. The well-mannered dog is a smart, responsive worker in obedience.",
+      "Activity Level": "The spunky Welsh is alert and spirited. This is a busy, active breed, best suited to a busy active family. His small size suits him to most accommodation, but the Welsh should have access to a good, safe exercise area where he can work off some of his exuberance.",
+      "Coat": "The short coat should be wiry, dense, hard, close and abundant. There are dense and wiry furnishings on the muzzle and legs.",
+      "Colour": "Black & tan, Black grizzle & tan",
+      "Grooming": "Considerable hand-stripping is necessary to keep the coat trim and wiry. If clipped, the harsh outer coat will become soft and may lose rich color."
+    },
+    "akc_text": {
+      "Summary": "The Welsh Terrier is as alert and spirited as any self-respecting terrier, but a bit calmer than most—“game, not quarrelsome,” as breed fanciers say. The Welshman was bred to do battle with badgers, otters, and other dangerous opponents.",
+      "General Appearance": "The Welsh Terrier is a sturdy, compact, rugged dog of medium size with a coarse wire-textured coat. The legs, underbody and head are tan; the jacket black (or occasionally grizzle). The tail is docked to length meant to complete the image of a \"square dog\" approximately as high as he is long. The movement is a terrier trot typical of the long-legged terrier. It is effortless, with good reach and drive. The Welsh Terrier is friendly, outgoing to people and other dogs, showing spirit and courage. The \"Welsh Terrier expression\" comes from the set, color, and position of the eyes combined with the use of the ears.",
+      "Coat": "The coat is hard, wiry, and dense with a close-fitting thick jacket. There is a short, soft undercoat. Furnishings on muzzle, legs, and quarters are dense and wiry."
+    }
+  },
+  "_review_notes": "Drafted from FCI No. 78 and the Royal Kennel Club page. Height removed: FCI gives only 'not exceeding 39 cm'. Weight 9-9.5 kg from FCI. Lifespan omitted: RKC only says 'Over 12 years'. 2026-12-21: removed single-value height_cm 39 (D-011 addendum 2: one value is not a range).",
+  "_provisional": true
+}

@@ -1,0 +1,86 @@
+{
+  "id": "egg_and_zucchini_frittata_bites",
+  "status": "draft",
+  "title": "Egg & zucchini frittata bites",
+  "summary": "Mini egg cups baked in a muffin tin with grated zucchini and a little red pepper.",
+  "kind": "treat",
+  "ingredients": [
+    {
+      "ingredient": "egg_for_baking",
+      "grams": 200,
+      "note": "4 eggs"
+    },
+    {
+      "ingredient": "zucchini",
+      "grams": 120,
+      "note": "grated, squeezed dry"
+    },
+    {
+      "ingredient": "bell_pepper",
+      "grams": 30,
+      "note": "seeds and stem removed, finely diced"
+    },
+    {
+      "ingredient": "oats_dry",
+      "grams": 20,
+      "note": "blended into oat flour"
+    }
+  ],
+  "steps": [
+    "Heat the oven to 180 °C (350 °F) and line a 24-hole mini muffin tin with paper cases.",
+    "Whisk the eggs, then stir in the zucchini, bell pepper and oat flour.",
+    "Spoon into the cases and bake 15–18 minutes until fully set in the middle.",
+    "Cool completely and cut in half for small dogs."
+  ],
+  "active_minutes": 15,
+  "passive_minutes": 18,
+  "yield": {
+    "count": 24,
+    "unit": "bite"
+  },
+  "life_stages": [
+    "adult",
+    "senior"
+  ],
+  "tags": [
+    "baked",
+    "soft",
+    "make_ahead"
+  ],
+  "storage": "Refrigerate in a sealed container and use within 3 days, or freeze for up to a month.",
+  "sources": {
+    "akc_bell_pepper": {
+      "title": "AKC: Can Dogs Eat Bell Peppers? Benefits, Risks, and Serving Tips",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-bell-peppers/"
+    },
+    "akc_eggs": {
+      "title": "AKC: Can Dogs Eat Eggs? Benefits, Risks, and How to Feed Them",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-eggs/"
+    },
+    "akc_zucchini": {
+      "title": "AKC: Can Dogs Eat Zucchini?",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-zucchini/"
+    }
+  },
+  "safety_notes": [
+    {
+      "text": "Bake until the egg is fully set; no seasoning.",
+      "src": [
+        "akc_eggs"
+      ]
+    },
+    {
+      "text": "Serve zucchini plain and chopped small.",
+      "src": [
+        "akc_zucchini"
+      ]
+    },
+    {
+      "text": "Remove bell pepper seeds and stem.",
+      "src": [
+        "akc_bell_pepper"
+      ]
+    }
+  ],
+  "image_prompt": "Mini yellow egg frittata bites with green zucchini and red pepper flecks, in paper cases on a tray."
+}

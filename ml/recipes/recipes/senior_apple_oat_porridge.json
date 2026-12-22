@@ -1,0 +1,69 @@
+{
+  "id": "senior_apple_oat_porridge",
+  "status": "draft",
+  "title": "Apple oat porridge",
+  "summary": "Plain oats cooked soft with grated apple, a warm porridge topper with a hint of fruit.",
+  "kind": "topper",
+  "ingredients": [
+    {
+      "ingredient": "oats",
+      "grams": 200,
+      "note": "cooked in water"
+    },
+    {
+      "ingredient": "apple",
+      "grams": 100,
+      "note": "peeled, cored, no seeds, finely grated"
+    },
+    {
+      "ingredient": "water",
+      "grams": 100
+    }
+  ],
+  "steps": [
+    "Put the cooked oats, grated apple and water in a small pan.",
+    "Simmer gently for 5 minutes, stirring, until the apple is soft and the porridge is thick.",
+    "Cool to lukewarm and stir well before serving."
+  ],
+  "active_minutes": 10,
+  "passive_minutes": 10,
+  "yield": {
+    "count": 14,
+    "unit": "tablespoon"
+  },
+  "life_stages": [
+    "adult",
+    "senior"
+  ],
+  "tags": [
+    "stovetop",
+    "soft",
+    "winter"
+  ],
+  "storage": "Refrigerate in a sealed container and use within 3 days, or freeze for up to a month.",
+  "sources": {
+    "akc_oatmeal": {
+      "title": "AKC: Can Dogs Eat Oatmeal? Is Oatmeal Good for Dogs?",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-oatmeal/"
+    },
+    "akc_apples": {
+      "title": "AKC: Can Dogs Eat Apples? How to Safely Feed Apples to Dogs",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-apples/"
+    }
+  },
+  "safety_notes": [
+    {
+      "text": "Cook oats in plain water with no sugar.",
+      "src": [
+        "akc_oatmeal"
+      ]
+    },
+    {
+      "text": "Remove the apple core and seeds before cooking.",
+      "src": [
+        "akc_apples"
+      ]
+    }
+  ],
+  "image_prompt": "A small bowl of creamy oat porridge flecked with soft grated apple, steam rising, cozy winter kitchen."
+}

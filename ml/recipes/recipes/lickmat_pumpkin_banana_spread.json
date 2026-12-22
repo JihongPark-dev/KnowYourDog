@@ -1,0 +1,65 @@
+{
+  "id": "lickmat_pumpkin_banana_spread",
+  "status": "draft",
+  "title": "Pumpkin & banana lick-mat spread",
+  "summary": "A smooth spread of plain pumpkin and banana to press thinly into a lick mat.",
+  "kind": "treat",
+  "ingredients": [
+    {
+      "ingredient": "pumpkin_puree",
+      "grams": 120,
+      "note": "plain, not pie filling"
+    },
+    {
+      "ingredient": "banana",
+      "grams": 60,
+      "note": "ripe, peeled"
+    }
+  ],
+  "steps": [
+    "Mash the banana until completely smooth.",
+    "Stir in the pumpkin.",
+    "Spread about one tablespoon thinly into the grooves of a lick mat and serve right away."
+  ],
+  "active_minutes": 5,
+  "passive_minutes": 0,
+  "yield": {
+    "count": 12,
+    "unit": "tablespoon"
+  },
+  "life_stages": [
+    "adult",
+    "senior"
+  ],
+  "tags": [
+    "no_cook",
+    "soft",
+    "low_calorie"
+  ],
+  "storage": "Keep covered in the fridge and use within 3 days.",
+  "sources": {
+    "akc_pumpkin": {
+      "title": "AKC: Can Pumpkin Help Dogs With Diarrhea? Benefits, Dosage, & Tips",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-pumpkin-help-with-dog-diarrhea/"
+    },
+    "akc_banana": {
+      "title": "AKC: Can Dogs Eat Bananas? Benefits, Risks, and Safe Serving Tips",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-bananas/"
+    }
+  },
+  "safety_notes": [
+    {
+      "text": "Use plain pumpkin only, never pumpkin pie filling.",
+      "src": [
+        "akc_pumpkin"
+      ]
+    },
+    {
+      "text": "Bananas are high in sugar, so keep them an occasional treat.",
+      "src": [
+        "akc_banana"
+      ]
+    }
+  ],
+  "image_prompt": "A rubber lick mat with a thin layer of smooth orange pumpkin and banana spread pressed into its grooves."
+}

@@ -1,0 +1,85 @@
+{
+  "id": "chicken_peach_quinoa_plate",
+  "status": "draft",
+  "title": "Chicken & peach quinoa plate",
+  "summary": "Chicken on quinoa with lettuce and a few small fresh peach cubes, a late-summer plate for an occasional meal swap.",
+  "kind": "special_meal",
+  "ingredients": [
+    {
+      "ingredient": "chicken_breast",
+      "grams": 150,
+      "note": "cooked, boneless, diced small"
+    },
+    {
+      "ingredient": "quinoa",
+      "grams": 150,
+      "note": "rinsed, cooked in plain water"
+    },
+    {
+      "ingredient": "peach",
+      "grams": 50,
+      "note": "fresh, no pit or stem, diced small"
+    },
+    {
+      "ingredient": "lettuce",
+      "grams": 30,
+      "note": "washed, shredded"
+    }
+  ],
+  "steps": [
+    "Cut the fresh peach flesh away from the pit and dice it small; discard the pit and stem.",
+    "Spoon quinoa onto plates and top with chicken, shredded lettuce and a few peach cubes.",
+    "Serve it now and then in place of part of a regular meal; it is not a complete diet."
+  ],
+  "active_minutes": 10,
+  "passive_minutes": 0,
+  "yield": {
+    "count": 4,
+    "unit": "portion"
+  },
+  "life_stages": [
+    "adult",
+    "senior"
+  ],
+  "tags": [
+    "no_cook",
+    "summer",
+    "high_protein"
+  ],
+  "storage": "Refrigerate in a sealed container and use within 3 days.",
+  "sources": {
+    "akc_chicken": {
+      "title": "AKC: Can Dogs Eat Chicken?",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-chicken/"
+    },
+    "akc_peaches": {
+      "title": "AKC: Can Dogs Eat Peaches?",
+      "url": "https://www.akc.org/expert-advice/advice/can-dogs-eat-peaches/"
+    },
+    "akc_lettuce": {
+      "title": "AKC: Can Dogs Eat Lettuce?",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-lettuce/"
+    }
+  },
+  "safety_notes": [
+    {
+      "text": "Use plain cooked chicken with no bones and no seasoning.",
+      "src": [
+        "akc_chicken"
+      ]
+    },
+    {
+      "text": "Use fresh peach flesh in small cubes; the pit, stem and leaves are dangerous.",
+      "src": [
+        "akc_peaches"
+      ]
+    },
+    {
+      "text": "Wash plain lettuce and chop it; keep the amount modest, as too much may cause diarrhea.",
+      "src": [
+        "akc_lettuce"
+      ]
+    }
+  ],
+  "image_prompt": "A plate of fluffy quinoa with diced chicken, small golden peach cubes and shredded lettuce."
+}

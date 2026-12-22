@@ -1,0 +1,51 @@
+{
+  "id": "dried_beef_crumble_sprinkle",
+  "status": "draft",
+  "title": "Crunchy beef crumble sprinkle",
+  "summary": "Cooked lean beef crumbles dried until crisp, for sprinkling a pinch over the usual food.",
+  "kind": "topper",
+  "ingredients": [
+    {
+      "ingredient": "lean_beef",
+      "grams": 200,
+      "note": "plain ground beef, cooked"
+    }
+  ],
+  "steps": [
+    "Cook the ground beef in a dry nonstick pan, breaking it into very fine crumbles, until no pink remains.",
+    "Drain off all fat and blot the crumbles with paper towel.",
+    "Spread on a lined tray and dry at 110 °C (230 °F) for about 1½ hours, stirring twice, until crisp.",
+    "Cool completely before storing."
+  ],
+  "active_minutes": 15,
+  "passive_minutes": 100,
+  "yield": {
+    "count": 20,
+    "unit": "tablespoon"
+  },
+  "life_stages": [
+    "adult"
+  ],
+  "tags": [
+    "baked",
+    "crunchy",
+    "high_protein",
+    "make_ahead"
+  ],
+  "storage": "Store in an airtight container in the fridge and use within a week.",
+  "sources": {
+    "akc_hamburger": {
+      "title": "AKC: Can Dogs Eat Hamburgers?",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-hamburger/"
+    }
+  },
+  "safety_notes": [
+    {
+      "text": "Use plain cooked ground beef only: no onion, garlic, salt or toppings.",
+      "src": [
+        "akc_hamburger"
+      ]
+    }
+  ],
+  "image_prompt": "A small jar of dark brown crunchy beef crumbles with a spoonful sprinkled over a bowl of kibble."
+}

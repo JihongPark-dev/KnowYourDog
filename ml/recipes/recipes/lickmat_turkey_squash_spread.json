@@ -1,0 +1,70 @@
+{
+  "id": "lickmat_turkey_squash_spread",
+  "status": "draft",
+  "title": "Turkey & squash lick-mat spread",
+  "summary": "Plain turkey blended into cooked butternut squash with a little water for a smooth savoury spread.",
+  "kind": "treat",
+  "ingredients": [
+    {
+      "ingredient": "turkey_breast",
+      "grams": 50,
+      "note": "cooked, skin and fat removed"
+    },
+    {
+      "ingredient": "butternut_squash",
+      "grams": 120,
+      "note": "cooked, seeds and skin removed"
+    },
+    {
+      "ingredient": "water",
+      "grams": 30
+    }
+  ],
+  "steps": [
+    "Put leftover plain turkey, squash and water in a blender.",
+    "Blend until smooth and spreadable.",
+    "Spread about one tablespoon thinly on a lick mat."
+  ],
+  "active_minutes": 8,
+  "passive_minutes": 0,
+  "yield": {
+    "count": 12,
+    "unit": "tablespoon"
+  },
+  "life_stages": [
+    "puppy",
+    "adult",
+    "senior"
+  ],
+  "tags": [
+    "no_cook",
+    "soft",
+    "high_protein"
+  ],
+  "storage": "Keep covered in the fridge and use within 3 days.",
+  "sources": {
+    "akc_turkey": {
+      "title": "AKC: Can Dogs Eat Turkey? Benefits, Risks, and Safety Tips",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-turkey/"
+    },
+    "akc_squash": {
+      "title": "AKC: Can Dogs Eat Squash?",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-squash/"
+    }
+  },
+  "safety_notes": [
+    {
+      "text": "Use plain cooked turkey with the skin, fat and bones removed.",
+      "src": [
+        "akc_turkey"
+      ]
+    },
+    {
+      "text": "Serve squash cooked and plain, with the seeds and skin removed.",
+      "src": [
+        "akc_squash"
+      ]
+    }
+  ],
+  "image_prompt": "A lick mat with a smooth orange squash and turkey spread pressed into its grooves."
+}

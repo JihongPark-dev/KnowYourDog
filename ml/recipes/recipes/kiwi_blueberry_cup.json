@@ -1,0 +1,64 @@
+{
+  "id": "kiwi_blueberry_cup",
+  "status": "draft",
+  "title": "Kiwi & blueberry cup",
+  "summary": "Peeled kiwi in tiny pieces with fresh blueberries, a colourful no-cook snack.",
+  "kind": "treat",
+  "ingredients": [
+    {
+      "ingredient": "kiwi",
+      "grams": 70,
+      "note": "1 kiwi, peeled"
+    },
+    {
+      "ingredient": "blueberries",
+      "grams": 60,
+      "note": "washed"
+    }
+  ],
+  "steps": [
+    "Peel the kiwi and cut it into small pieces.",
+    "Wash the blueberries and mix them with the kiwi.",
+    "Serve a few pieces at a time."
+  ],
+  "active_minutes": 5,
+  "passive_minutes": 0,
+  "yield": {
+    "count": 12,
+    "unit": "bite"
+  },
+  "life_stages": [
+    "adult",
+    "senior"
+  ],
+  "tags": [
+    "no_cook",
+    "low_calorie"
+  ],
+  "storage": "Best served fresh; cover and keep in the fridge and use within a day.",
+  "sources": {
+    "akc_blueberries": {
+      "title": "AKC: Can Dogs Eat Blueberries? Benefits, Risks, and Feeding Tips",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-blueberries/"
+    },
+    "akc_kiwi": {
+      "title": "AKC: Can Dogs Eat Kiwi?",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-kiwi/"
+    }
+  },
+  "safety_notes": [
+    {
+      "text": "Peel kiwi and cut it into small pieces; a whole kiwi can choke, and too much fiber can cause diarrhea.",
+      "src": [
+        "akc_kiwi"
+      ]
+    },
+    {
+      "text": "Blueberries are a bite-sized fruit dogs can eat; wash them first.",
+      "src": [
+        "akc_blueberries"
+      ]
+    }
+  ],
+  "image_prompt": "A small bowl of bright green kiwi pieces mixed with blueberries, viewed from above."
+}

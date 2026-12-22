@@ -1,0 +1,86 @@
+{
+  "id": "salmon_quinoa_balls",
+  "status": "draft",
+  "title": "Salmon & quinoa baked balls",
+  "summary": "Little baked balls of flaked salmon and cooked quinoa with a crisp outside.",
+  "kind": "treat",
+  "ingredients": [
+    {
+      "ingredient": "salmon",
+      "grams": 150,
+      "note": "cooked, boneless, flaked"
+    },
+    {
+      "ingredient": "quinoa",
+      "grams": 120,
+      "note": "rinsed, cooked in plain water"
+    },
+    {
+      "ingredient": "egg_for_baking",
+      "grams": 50,
+      "note": "1 egg"
+    },
+    {
+      "ingredient": "oats_dry",
+      "grams": 30,
+      "note": "blended into oat flour"
+    }
+  ],
+  "steps": [
+    "Heat the oven to 180 °C (350 °F) and line a baking tray with baking paper.",
+    "Mash the salmon and quinoa together, then mix in the egg and oat flour.",
+    "Roll into grape-sized balls and place on the tray.",
+    "Bake 18–20 minutes until golden and firm; cool completely."
+  ],
+  "active_minutes": 20,
+  "passive_minutes": 20,
+  "yield": {
+    "count": 36,
+    "unit": "bite"
+  },
+  "life_stages": [
+    "adult",
+    "senior"
+  ],
+  "tags": [
+    "baked",
+    "high_protein",
+    "make_ahead"
+  ],
+  "storage": "Refrigerate in a sealed container and use within 3 days, or freeze for up to a month.",
+  "sources": {
+    "akc_eggs": {
+      "title": "AKC: Can Dogs Eat Eggs? Benefits, Risks, and How to Feed Them",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-eggs/"
+    },
+    "akc_quinoa": {
+      "title": "AKC: Can Dogs Eat Quinoa?",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-quinoa/"
+    },
+    "akc_salmon": {
+      "title": "AKC: Can Dogs Eat Salmon?",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-salmon/"
+    }
+  },
+  "safety_notes": [
+    {
+      "text": "Salmon must be fully cooked and boneless; never use it raw.",
+      "src": [
+        "akc_salmon"
+      ]
+    },
+    {
+      "text": "Rinse the quinoa and cook it in plain water with no salt, garlic or onion.",
+      "src": [
+        "akc_quinoa"
+      ]
+    },
+    {
+      "text": "Bake until the egg is cooked all the way through; add no seasoning.",
+      "src": [
+        "akc_eggs"
+      ]
+    }
+  ],
+  "image_prompt": "Small round salmon-pink balls with visible quinoa grains, golden on the outside, on a tray."
+}

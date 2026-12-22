@@ -1,0 +1,79 @@
+{
+  "id": "baked_rice_pumpkin_squares",
+  "status": "draft",
+  "title": "Baked rice & pumpkin squares",
+  "summary": "Sticky white rice and pumpkin pressed into a tray and baked into soft little squares.",
+  "kind": "treat",
+  "ingredients": [
+    {
+      "ingredient": "white_rice",
+      "grams": 200,
+      "note": "cooked, soft and sticky"
+    },
+    {
+      "ingredient": "pumpkin_puree",
+      "grams": 150,
+      "note": "plain, not pie filling"
+    }
+  ],
+  "steps": [
+    "Heat the oven to 160 °C (325 °F) and line a small square tin with parchment.",
+    "Mash the rice and pumpkin together well, then press firmly into the tin about 2 cm thick.",
+    "Bake about 40 minutes until set at the edges and firm enough to cut.",
+    "Cool completely, then cut into 20 small squares."
+  ],
+  "active_minutes": 10,
+  "passive_minutes": 60,
+  "yield": {
+    "count": 20,
+    "unit": "piece"
+  },
+  "life_stages": [
+    "puppy",
+    "adult",
+    "senior"
+  ],
+  "tags": [
+    "baked",
+    "soft",
+    "sensitive_stomach",
+    "low_calorie",
+    "make_ahead"
+  ],
+  "storage": "Refrigerate in a sealed container and use within 3 days, or freeze for up to a month.",
+  "sources": {
+    "akc_rice": {
+      "title": "AKC: Can Dogs Eat Rice?",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-rice/"
+    },
+    "akc_pumpkin": {
+      "title": "AKC: Can Pumpkin Help Dogs With Diarrhea? Benefits, Dosage, & Tips",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-pumpkin-help-with-dog-diarrhea/"
+    },
+    "akc_upset": {
+      "title": "AKC: Best Foods to Soothe Your Dog's Upset Stomach",
+      "url": "https://www.akc.org/expert-advice/nutrition/food-for-dogs-stomach-upset/"
+    }
+  },
+  "safety_notes": [
+    {
+      "text": "Plain cooked white rice is easy on an upset stomach.",
+      "src": [
+        "akc_rice"
+      ]
+    },
+    {
+      "text": "Use plain pumpkin only, never pumpkin pie filling.",
+      "src": [
+        "akc_pumpkin"
+      ]
+    },
+    {
+      "text": "If an upset stomach lasts or comes back, ask your vet instead of relying on home food.",
+      "src": [
+        "akc_upset"
+      ]
+    }
+  ],
+  "image_prompt": "Neat small orange squares of baked rice and pumpkin on parchment, slightly golden edges, wooden counter."
+}

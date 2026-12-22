@@ -1,0 +1,67 @@
+{
+  "id": "puppy_frozen_beef_pumpkin_drops",
+  "status": "draft",
+  "title": "Puppy beef & pumpkin drops",
+  "summary": "Fine lean beef crumbs folded into pumpkin and frozen in tiny drops for warm days.",
+  "kind": "treat",
+  "ingredients": [
+    {
+      "ingredient": "lean_beef",
+      "grams": 80,
+      "note": "95% lean, unseasoned; cooked weight"
+    },
+    {
+      "ingredient": "pumpkin_puree",
+      "grams": 150,
+      "note": "plain, not pie filling"
+    }
+  ],
+  "steps": [
+    "Brown the beef in a dry nonstick pan, breaking it into very fine crumbs, until no pink remains; drain off any fat.",
+    "Cool, then mix the beef into the pumpkin.",
+    "Spoon small dots into a mini silicone mold.",
+    "Freeze for about 3 hours, until firm."
+  ],
+  "active_minutes": 12,
+  "passive_minutes": 190,
+  "yield": {
+    "count": 30,
+    "unit": "bite"
+  },
+  "life_stages": [
+    "puppy",
+    "adult",
+    "senior"
+  ],
+  "tags": [
+    "frozen",
+    "make_ahead",
+    "summer"
+  ],
+  "storage": "Keep frozen in a sealed container and use within a month.",
+  "sources": {
+    "akc_hamburger": {
+      "title": "AKC: Can Dogs Eat Hamburgers?",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-hamburger/"
+    },
+    "akc_pumpkin": {
+      "title": "AKC: Can Pumpkin Help Dogs With Diarrhea? Benefits, Dosage, & Tips",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-pumpkin-help-with-dog-diarrhea/"
+    }
+  },
+  "safety_notes": [
+    {
+      "text": "Use plain cooked ground beef only: no onion, garlic, salt or toppings, and cut it small.",
+      "src": [
+        "akc_hamburger"
+      ]
+    },
+    {
+      "text": "Use plain pumpkin only, never pumpkin pie filling.",
+      "src": [
+        "akc_pumpkin"
+      ]
+    }
+  ],
+  "image_prompt": "Small frozen orange drops dotted with brown beef crumbs on a parchment-lined tray."
+}

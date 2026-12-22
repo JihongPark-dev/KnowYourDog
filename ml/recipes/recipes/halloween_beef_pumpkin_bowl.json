@@ -1,0 +1,85 @@
+{
+  "id": "halloween_beef_pumpkin_bowl",
+  "status": "draft",
+  "title": "Halloween beef & pumpkin bowl",
+  "summary": "Orange pumpkin rice with plain beef and a few blackberries, a Halloween bowl to serve occasionally as part of a meal.",
+  "kind": "special_meal",
+  "ingredients": [
+    {
+      "ingredient": "lean_beef",
+      "grams": 150,
+      "note": "cooked, unseasoned, drained"
+    },
+    {
+      "ingredient": "pumpkin_puree",
+      "grams": 120,
+      "note": "plain, not pie filling"
+    },
+    {
+      "ingredient": "white_rice",
+      "grams": 150,
+      "note": "cooked"
+    },
+    {
+      "ingredient": "blackberries",
+      "grams": 30,
+      "note": "fresh, unsweetened"
+    }
+  ],
+  "steps": [
+    "Brown the beef in a dry nonstick pan until no pink remains and drain the fat.",
+    "Stir the plain pumpkin into the warm rice until it turns orange.",
+    "Top with the beef and a few blackberries (halved for small dogs) and cool before serving.",
+    "Serve it now and then in place of part of a regular meal; it is not a complete diet."
+  ],
+  "active_minutes": 15,
+  "passive_minutes": 0,
+  "yield": {
+    "count": 4,
+    "unit": "portion"
+  },
+  "life_stages": [
+    "adult",
+    "senior"
+  ],
+  "tags": [
+    "stovetop",
+    "high_protein"
+  ],
+  "storage": "Refrigerate in a sealed container and use within 3 days.",
+  "sources": {
+    "akc_hamburger": {
+      "title": "AKC: Can Dogs Eat Hamburgers?",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-hamburger/"
+    },
+    "akc_pumpkin": {
+      "title": "AKC: Can Pumpkin Help Dogs With Diarrhea? Benefits, Dosage, & Tips",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-pumpkin-help-with-dog-diarrhea/"
+    },
+    "akc_blackberries": {
+      "title": "AKC: Can Dogs Eat Blackberries?",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-blackberries/"
+    }
+  },
+  "safety_notes": [
+    {
+      "text": "Use plain cooked beef only: no onion, garlic, salt, toppings or bones, and cut it small.",
+      "src": [
+        "akc_hamburger"
+      ]
+    },
+    {
+      "text": "Use plain pumpkin only, never pumpkin pie filling.",
+      "src": [
+        "akc_pumpkin"
+      ]
+    },
+    {
+      "text": "Use a few fresh, unsweetened blackberries.",
+      "src": [
+        "akc_blackberries"
+      ]
+    }
+  ],
+  "image_prompt": "A bowl of bright orange pumpkin rice topped with browned beef crumbles and a few dark blackberries, autumn Halloween mood."
+}

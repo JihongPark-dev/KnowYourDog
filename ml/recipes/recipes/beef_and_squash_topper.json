@@ -1,0 +1,81 @@
+{
+  "id": "beef_and_squash_topper",
+  "status": "draft",
+  "title": "Beef & butternut squash topper",
+  "summary": "Lean beef with soft butternut squash and green beans, for a warming spoonful on top of dinner.",
+  "kind": "topper",
+  "ingredients": [
+    {
+      "ingredient": "lean_beef",
+      "grams": 200,
+      "note": "cooked plain, drained"
+    },
+    {
+      "ingredient": "butternut_squash",
+      "grams": 200,
+      "note": "peeled, seeds removed, diced"
+    },
+    {
+      "ingredient": "green_beans",
+      "grams": 80,
+      "note": "plain, chopped small"
+    }
+  ],
+  "steps": [
+    "Peel the squash, scoop out the seeds and dice it small; steam with the green beans until soft, about 12 minutes.",
+    "Brown the beef in a dry pan with no seasoning until fully cooked, then drain off the fat.",
+    "Mix everything, breaking up any large pieces, and cool before serving."
+  ],
+  "active_minutes": 20,
+  "passive_minutes": 10,
+  "yield": {
+    "count": 30,
+    "unit": "tablespoon"
+  },
+  "life_stages": [
+    "adult",
+    "senior"
+  ],
+  "tags": [
+    "stovetop",
+    "high_protein",
+    "winter",
+    "make_ahead"
+  ],
+  "storage": "Keep in a sealed container in the fridge for up to 3 days, or freeze in portions for up to a month.",
+  "sources": {
+    "akc_beef": {
+      "title": "AKC: Can Dogs Eat Hamburgers?",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-hamburger/"
+    },
+    "akc_green_beans": {
+      "title": "AKC: Can Dogs Eat Green Beans?",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-have-green-beans/"
+    },
+    "akc_squash": {
+      "title": "AKC: Can Dogs Eat Squash?",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-squash/"
+    }
+  },
+  "safety_notes": [
+    {
+      "text": "Cook the beef plain, with no onion, garlic or salt.",
+      "src": [
+        "akc_beef"
+      ]
+    },
+    {
+      "text": "Remove the squash seeds and skin and keep it unseasoned.",
+      "src": [
+        "akc_squash"
+      ]
+    },
+    {
+      "text": "Use plain, unsalted green beans.",
+      "src": [
+        "akc_green_beans"
+      ]
+    }
+  ],
+  "image_prompt": "A bowl of browned crumbled beef with bright orange squash cubes and chopped green beans."
+}

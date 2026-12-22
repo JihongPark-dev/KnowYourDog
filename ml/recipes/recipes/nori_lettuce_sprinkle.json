@@ -1,0 +1,64 @@
+{
+  "id": "nori_lettuce_sprinkle",
+  "status": "draft",
+  "title": "Nori & lettuce sprinkle",
+  "summary": "Chopped lettuce with a few crumbled flakes of plain nori, a light, savory-smelling sprinkle.",
+  "kind": "topper",
+  "ingredients": [
+    {
+      "ingredient": "lettuce",
+      "grams": 80,
+      "note": "washed, finely chopped"
+    },
+    {
+      "ingredient": "nori",
+      "grams": 2,
+      "note": "plain, unseasoned sheet"
+    }
+  ],
+  "steps": [
+    "Wash the lettuce, pat dry and chop it finely.",
+    "Tear or snip a small piece of plain nori into tiny flakes.",
+    "Toss the nori flakes through the lettuce and sprinkle a spoonful over your dog's meal."
+  ],
+  "active_minutes": 5,
+  "passive_minutes": 0,
+  "yield": {
+    "count": 6,
+    "unit": "tablespoon"
+  },
+  "life_stages": [
+    "adult",
+    "senior"
+  ],
+  "tags": [
+    "no_cook",
+    "low_calorie"
+  ],
+  "storage": "Refrigerate in a sealed container and use within 2 days.",
+  "sources": {
+    "akc_lettuce": {
+      "title": "AKC: Can Dogs Eat Lettuce?",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-lettuce/"
+    },
+    "akc_seaweed": {
+      "title": "AKC: Can Dogs Eat Seaweed?",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-seaweed/"
+    }
+  },
+  "safety_notes": [
+    {
+      "text": "Wash lettuce and chop it small; plain leaves only, and too much may cause diarrhea.",
+      "src": [
+        "akc_lettuce"
+      ]
+    },
+    {
+      "text": "Use only a little plain, unseasoned nori with no soy sauce or salt.",
+      "src": [
+        "akc_seaweed"
+      ]
+    }
+  ],
+  "image_prompt": "Finely chopped green lettuce scattered with tiny dark green flakes of nori in a small dish."
+}

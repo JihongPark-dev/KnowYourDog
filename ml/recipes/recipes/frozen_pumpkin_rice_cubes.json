@@ -1,0 +1,82 @@
+{
+  "id": "frozen_pumpkin_rice_cubes",
+  "status": "draft",
+  "title": "Frozen pumpkin & rice cubes",
+  "summary": "Plain pumpkin and soft white rice frozen into bland little cubes.",
+  "kind": "treat",
+  "ingredients": [
+    {
+      "ingredient": "pumpkin_puree",
+      "grams": 150,
+      "note": "plain, not pie filling"
+    },
+    {
+      "ingredient": "white_rice",
+      "grams": 80,
+      "note": "cooked, plain"
+    },
+    {
+      "ingredient": "water",
+      "grams": 60
+    }
+  ],
+  "steps": [
+    "Mash the rice into the pumpkin with the water.",
+    "Press into 14 ice-cube spaces and freeze for at least 3 hours.",
+    "Serve one at a time outdoors or on a mat, and stay nearby while your dog eats it."
+  ],
+  "active_minutes": 5,
+  "passive_minutes": 180,
+  "yield": {
+    "count": 14,
+    "unit": "cube"
+  },
+  "life_stages": [
+    "puppy",
+    "adult",
+    "senior"
+  ],
+  "tags": [
+    "frozen",
+    "no_cook",
+    "soft",
+    "sensitive_stomach",
+    "summer"
+  ],
+  "storage": "Keep frozen in a sealed container or bag and use within a month.",
+  "sources": {
+    "akc_pumpkin": {
+      "title": "AKC: Can Pumpkin Help Dogs With Diarrhea? Benefits, Dosage, & Tips",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-pumpkin-help-with-dog-diarrhea/"
+    },
+    "akc_rice": {
+      "title": "AKC: Can Dogs Eat Rice?",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-rice/"
+    },
+    "akc_upset": {
+      "title": "AKC: Best Foods to Soothe Your Dog's Upset Stomach",
+      "url": "https://www.akc.org/expert-advice/nutrition/food-for-dogs-stomach-upset/"
+    }
+  },
+  "safety_notes": [
+    {
+      "text": "Plain pumpkin and white rice both appear on the list of bland foods for an upset stomach.",
+      "src": [
+        "akc_upset"
+      ]
+    },
+    {
+      "text": "Use plain cooked or canned pumpkin, never sweetened pumpkin pie filling.",
+      "src": [
+        "akc_pumpkin"
+      ]
+    },
+    {
+      "text": "Plain white rice cooked in water is gentle on the stomach.",
+      "src": [
+        "akc_rice"
+      ]
+    }
+  ],
+  "image_prompt": "Orange frozen cubes of pumpkin with grains of white rice visible, in a small bowl."
+}

@@ -1,0 +1,224 @@
+{
+  "id": "bedlington_terrier",
+  "status": "verified",
+  "reviewed_by": "JihongPark-dev (provisional: owner sign-off, not checked line by line)",
+  "reviewed_on": "2026-12-21",
+  "sources": {
+    "fci": {
+      "title": "FCI breed standard No. 9: Bedlington Terrier",
+      "url": "https://www.fci.be/Nomenclature/Standards/009g03-en.pdf"
+    },
+    "rkc": {
+      "title": "The Royal Kennel Club: Bedlington Terrier breed information",
+      "url": "https://www.royalkennelclub.com/search/breeds-a-to-z/breeds/terrier/bedlington-terrier/"
+    },
+    "ckc": {
+      "title": "Canadian Kennel Club: Bedlington Terrier breed information",
+      "url": "https://www.ckc.ca/en/breed/bedlington-terrier/"
+    },
+    "akc": {
+      "title": "American Kennel Club: Bedlington Terrier breed information",
+      "url": "https://www.akc.org/dog-breeds/bedlington-terrier/"
+    }
+  },
+  "facts": {
+    "origin": {
+      "value": "Great Britain (Northumberland, north of England)",
+      "src": [
+        "fci",
+        "rkc"
+      ]
+    },
+    "bred_for": {
+      "value": "Terrier; originally caught rabbits for the family pot",
+      "src": [
+        "fci"
+      ]
+    },
+    "weight_kg": {
+      "value": [8.0, 10.0],
+      "src": [
+        "fci"
+      ],
+      "auto": true
+    },
+    "energy": {
+      "value": "moderate",
+      "src": [
+        "rkc"
+      ],
+      "auto": true
+    },
+    "grooming": {
+      "value": "low",
+      "src": [
+        "rkc"
+      ],
+      "auto": true
+    },
+    "shedding": {
+      "value": "low",
+      "src": [
+        "rkc"
+      ],
+      "auto": true
+    },
+    "temperament": {
+      "value": "Spirited, game, good-tempered and affectionate; mild until roused",
+      "src": [
+        "fci"
+      ]
+    },
+    "coat": {
+      "value": "Thick, linty coat standing out from the skin, tending to twist on the head; blue, liver or sandy",
+      "src": [
+        "fci"
+      ]
+    },
+    "lifespan_years": {
+      "value": [11, 16],
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "barking": {
+      "value": "moderate",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "trainability": {
+      "value": "moderate",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    }
+  },
+  "health": [
+    {
+      "condition": "Recommended health screening",
+      "note": "Breeding dogs of this breed are recommended to have: DNA test for copper toxicosis (COMMD1); Eye testing using the BVA/KC/ISDS Eye Scheme. Ask the breeder for results.",
+      "src": [
+        "rkc"
+      ],
+      "auto": true
+    }
+  ],
+  "fun_facts": [
+    {
+      "text": "The Bedlington is said to have the longest traceable pedigree of all terriers.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "Named after the Northumberland mining town of Bedlington, it was also known as the Rothbury Terrier.",
+      "src": [
+        "fci",
+        "rkc"
+      ]
+    },
+    {
+      "text": "It may look like a lamb, but it is a tough terrier through and through.",
+      "src": [
+        "fci",
+        "ckc"
+      ]
+    },
+    {
+      "text": "Its original job was catching rabbits for the family pot, and it remains a sporting dog.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "The breed's fame spread beyond its home region, and an association for it was started in 1877.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "Northumberland coal miners created it in the 1870s as an all-round terrier that could swim after otters, chase rabbits and tackle vermin.",
+      "src": [
+        "ckc"
+      ]
+    },
+    {
+      "text": "Whippet blood was added to make it faster, which explains its sighthound-like outline and galloping speed.",
+      "src": [
+        "ckc"
+      ]
+    },
+    {
+      "text": "Its hunting talents made it a poacher's favourite, and in some places it is still nicknamed the 'Gypsy Dog'.",
+      "src": [
+        "ckc"
+      ]
+    },
+    {
+      "text": "Later taken up by the upper classes, the old working terrier was refined into the stylish show dog seen today.",
+      "src": [
+        "ckc"
+      ]
+    },
+    {
+      "text": "Keeping its distinctive look takes skilled scissoring, so many owners book regular visits to a professional groomer.",
+      "src": [
+        "ckc"
+      ]
+    }
+  ],
+  "_extracted": {
+    "fci": {
+      "brief historical summary": "It is claimed that the Bedlington can boast a longer traceable pedigree than any other terrier and once was known as the Rothbury Terrier, hailing from the former mining areas of the north of England. His fame spread outside his native region and an association was started for the breed in 1877. Although his expression is mild, he is quite capable of fending for himself, but will not seek a scrap. He is a tough little dog, this unique breed has a lamb-like look about it, but don’t be fooled, and he is a terrier through and through. A North Country dog, originally his role was to catch rabbits for the family pot, and a sporting dog he still remains.",
+      "temperament": "Spirited and game, full of confidence. An intelligent companion with strong sporting instincts. Good-tempered, having an affectionate nature, dignified, not shy or nervous. Mild in repose but full of courage when roused. St-FCI N° 9 /06.10.2026 HEAD Covered with profuse silky top-knot which should be nearly white. CRANIAL REGION: Skull: Narrow, but deep and rounded. Stop: There must be no stop: the line from occiput to nose-end straight and unbroken. FACIAL REGION: Nose: Nostrils large and well defined. Blue and blue and tan must have black noses, liver and sandies must have brown noses. Muzzle: Well filled up beneath eyes. Lips: Close fitting, without flew. Jaw / Teeth: Teeth large and strong. Scissor bite, i.e. upper teeth closely overlapping the lower teeth and set square to the jaws. EYES : Relatively small, bright. Ideal eye has appearance of being triangular. Blues have a dark eye; blue and tans have lighter eye with amber lights, livers and sandies have a light hazel eye. EARS : Moderately sized, filbert-shaped, set on low, and hanging flat to cheek. Thin and velvety in texture; covered with short fine hair with fringe of whitish silky hair at tip.",
+      "general appearance": "A graceful, lithe, muscular dog, with no signs of either weakness or coarseness. Whole head pear or wedge- shaped, and expression in repose mild and gentle.",
+      "coat": "Hair: Very distinctive. Thick and linty, standing well out from skin, but not wiry. A distinct tendency to twist, particularly on head and face. Colour: Blue, liver, or sandy with or without tan. Darker pigment to be encouraged. Blues and blue and tans must have black noses; liver and sandies must have brown noses. Any other colour or combination of colours unacceptable. St-FCI N° 9 /06.10.2026",
+      "size and weight": "Height at the withers: About 41 cm. This allows for slight variation below in the case of a bitch and above in the case of a dog. Weight: Between 8 -10 kg."
+    },
+    "rkc": {
+      "Size": "Small",
+      "Exercise": "Up to 1 hour per day",
+      "Grooming": "Once a week",
+      "Coat length": "Medium",
+      "Sheds": "No",
+      "Lifespan": "Over 10 years",
+      "Town or country": "Either"
+    },
+    "rkc_text": [
+      "Like many breeds the Bedlington was developed and was popular in one locality before gaining national recognition. From the Northumberland mining town of Bedlington, he was also known a little further north as the Rothbury Terrier.",
+      "The linty coat and distinctive arched loin of the Bedlington and his long head give him a lamb-like appearance, but he is an excellent dispatcher of vermin from rabbit to fox. The origins of the breed are much debated with some suggestion of the Bull Terrier and the Otterhound and perhaps some Dandie Dinmont but as in many breeds there is some dispute in the background of the breed.",
+      "Dogs originally bred and used for hunting vermin. 'Terrier' comes from the Latin word Terra, meaning earth. This hardy collection of dogs were selectively bred to be extremely brave and tough, and to pursue fox, badger, rat and otter (to name but a few) above and below ground. Dogs of terrier type have been known here since ancient times, and as early as the Middle Ages, these game breeds were portrayed by writers and painters.",
+      "Category 0: Breeds with no NBS colour registration options. Read more about Colour Watch.",
+      "Non-breed-standard colour means that the colour is not accepted within the breed standard and whilst some dogs within the breed may be this colour it is advised to only select a dog that fits within the breed standards for all points.",
+      "Colour is only one consideration when picking a breed or individual dog, health and temperament should always be a priority over colour.",
+      "This breed can be affected by conformational concerns, more information can be found here",
+      "You can also view the inbreeding coefficient calculation for a puppy's parents, or for a dog you're thinking of breeding from.",
+      "You can read more about the breeding for health framework here, and watch this space as we update and progress this framework to apply to your breed",
+      "There are not currently any additional breed specific restrictions in place for this breed.",
+      "Looking for a Bedlington Terrier? Explore our list of puppies and rescue dogs for sale near you.",
+      "Use our Find a Club service to locate a breed club who can offer support and advice for the breed you're interested in.",
+      "The Royal Kennel Club's Find a Puppy service connects you with breeders who have puppies available. Search our register, and let's help you find your new best friend.",
+      "At Royal Kennel Club Pet Insurance, we want you to focus on getting the best possible treatment for your dog without worrying about the cost."
+    ],
+    "ckc_text": {
+      "Summary": "Once known as the Rothbury Terrier, this energetic and courageous breed was developed in the north of England during the 1870s by coal miners who wanted a terrier-of-all-work - a dog that could swim down an otter, course a rabbit and fight in the pit.",
+      "Origin": "In the 1870s, coal miners in England’s Northumberland county came up with a terrier-of-all-work that could swim down an otter, draw a badger, dispatch vermin, run down a rabbit and hold his own in a fight. To add to its swiftness, it was crossed with the Whippet, giving it its present-day conformation. Once known as the Rothbury Terrier, it was eventually renamed the Bedlington Terrier. The breed’s gameness and talents caused it to become the poacher’s greatest asset and in some places, it’s still known as the ‘Gypsy Dog.’ In time, it was adopted by the elite and developed into the stylish pet we see in the show rings today.",
+      "Temperament": "Despite the lamb-like appearance, the Bedlington is all terrier. He is alert and possesses immense energy and courage.",
+      "Activity Level": "With the body outline of a sighthound, the Bedlington is capable of galloping at great speed. Gentle in repose, he likes a certain amount of action and has never lost his proclivity for work. He requires regular moderate exercise.",
+      "Coat": "The thick and linty coat is a distinctive mixture of hard and soft hair that stands out from the skin and shows a tendency to curl.",
+      "Colour": "Blue, Blue & tan, Liver, Liver & tan, Sandy, Sandy & tan",
+      "Grooming": "Maintaining the breed’s unique appearance takes time, talent and a fair amount of scissoring skill on the part of the owner. The alternative is a regular appointment with a professional groomer."
+    },
+    "akc_text": {
+      "Summary": "Graceful terriers in sheep’s clothing, Bedlington Terriers, named for the English mining shire where they were first bred, are genial housemates, alert watchdogs, versatile athletes, and irresistibly cuddly TV-time companions.",
+      "General Appearance": "A graceful, lithe, well-balanced dog with no sign of coarseness, weakness or shelliness. In repose, the dog's expression is mild and gentle, not shy or nervous. Aroused, the dog is particularly alert and full of immense energy and courage. Noteworthy for endurance, Bedlingtons also gallop at great speed, as their body outline clearly shows.",
+      "Coat": "A very distinctive mixture of hard and soft hair standing well out from the skin. Crisp to the touch but not wiry, having a tendency to curl, especially on the head and face. When in show trim must not exceed 1 inch on body; hair on legs is slightly longer."
+    }
+  },
+  "_review_notes": "Height removed: FCI gives only 'about 41 cm' (bitches slightly less, dogs slightly more). Lifespan omitted: RKC only states 'Over 10 years'. 2026-12-21: removed single-value height_cm 41 (D-011 addendum 2: one value is not a range).",
+  "_provisional": true
+}

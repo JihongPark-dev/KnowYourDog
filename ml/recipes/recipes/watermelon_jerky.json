@@ -1,0 +1,52 @@
+{
+  "id": "watermelon_jerky",
+  "status": "draft",
+  "title": "Watermelon jerky",
+  "summary": "Seedless watermelon strips dried for hours into surprisingly chewy, candy-like bites.",
+  "kind": "treat",
+  "ingredients": [
+    {
+      "ingredient": "watermelon",
+      "grams": 600,
+      "note": "seedless, rind removed, cut into 1 cm strips"
+    }
+  ],
+  "steps": [
+    "Heat the oven to 80 °C (175 °F) and line two trays with parchment.",
+    "Pick out any seeds and pat the strips dry.",
+    "Dry 6–8 hours, turning once halfway, until chewy and leathery.",
+    "Cool completely and cut into short pieces."
+  ],
+  "active_minutes": 10,
+  "passive_minutes": 420,
+  "yield": {
+    "count": 24,
+    "unit": "chew"
+  },
+  "life_stages": [
+    "adult"
+  ],
+  "tags": [
+    "baked",
+    "chewy",
+    "low_calorie",
+    "make_ahead",
+    "summer"
+  ],
+  "storage": "Store in an airtight container in the fridge and use within a week.",
+  "sources": {
+    "akc_watermelon": {
+      "title": "AKC: Can Dogs Eat Watermelon? Benefits, Risks, and Safe Serving Tips",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-watermelon/"
+    }
+  },
+  "safety_notes": [
+    {
+      "text": "Remove every seed and all of the rind.",
+      "src": [
+        "akc_watermelon"
+      ]
+    }
+  ],
+  "image_prompt": "Dark pink chewy strips of dried watermelon on parchment, a fresh watermelon wedge in the background."
+}

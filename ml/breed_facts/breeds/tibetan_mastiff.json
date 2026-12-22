@@ -1,0 +1,222 @@
+{
+  "id": "tibetan_mastiff",
+  "status": "verified",
+  "reviewed_by": "JihongPark-dev (provisional: owner sign-off, not checked line by line)",
+  "reviewed_on": "2026-12-21",
+  "sources": {
+    "fci": {
+      "title": "FCI breed standard No. 230: Do-Khyi",
+      "url": "https://www.fci.be/Nomenclature/Standards/230g02-en.pdf"
+    },
+    "rkc": {
+      "title": "The Royal Kennel Club: Tibetan Mastiff breed information",
+      "url": "https://www.royalkennelclub.com/search/breeds-a-to-z/breeds/working/tibetan-mastiff/"
+    },
+    "ckc": {
+      "title": "Canadian Kennel Club: Tibetan Mastiff breed information",
+      "url": "https://www.ckc.ca/en/breed/tibetan-mastiff/"
+    },
+    "akc": {
+      "title": "American Kennel Club: Tibetan Mastiff breed information",
+      "url": "https://www.akc.org/dog-breeds/tibetan-mastiff/"
+    }
+  },
+  "facts": {
+    "origin": {
+      "value": "Tibet (China)",
+      "src": [
+        "fci"
+      ]
+    },
+    "bred_for": {
+      "value": "Guardian for Himalayan nomad herders and Tibetan monasteries; today a companion, watch and guard dog",
+      "src": [
+        "fci",
+        "rkc"
+      ]
+    },
+    "energy": {
+      "value": "moderate",
+      "src": [
+        "rkc"
+      ],
+      "auto": true
+    },
+    "grooming": {
+      "value": "moderate",
+      "src": [
+        "rkc"
+      ],
+      "auto": true
+    },
+    "temperament": {
+      "value": "Independent, protective and very loyal to family and territory",
+      "src": [
+        "fci"
+      ]
+    },
+    "coat": {
+      "value": "Harsh, thick, straight coat with a mane on neck and shoulders and a woolly winter undercoat; black, blue, gold or sable",
+      "src": [
+        "fci"
+      ]
+    },
+    "height_cm": {
+      "value": [61.0, 66.0],
+      "src": [
+        "fci"
+      ],
+      "auto": true
+    },
+    "lifespan_years": {
+      "value": [10, 12],
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "barking": {
+      "value": "moderate",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "shedding": {
+      "value": "high",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "trainability": {
+      "value": "moderate",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    }
+  },
+  "health": [
+    {
+      "condition": "Recommended health screening",
+      "note": "Breeding dogs of this breed are recommended to have: DNA testing services; Elbow testing (for elbow dysplasia) using the BVA/KC Elbow Dysplasia Scheme; Hip testing (for hip dysplasia) using the BVA/KC Hip Dysplasia Scheme. Ask the breeder for results.",
+      "src": [
+        "rkc"
+      ],
+      "auto": true
+    }
+  ],
+  "fun_facts": [
+    {
+      "text": "Aristotle mentioned the breed, and Marco Polo's famous writings praised it too.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "Even its bark has been praised as one of the breed's most prized features.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "Some early experts believed it was the ancestor of every large mastiff and mountain dog.",
+      "src": [
+        "fci",
+        "rkc"
+      ]
+    },
+    {
+      "text": "In 1847 Lord Hardinge, Viceroy of India, sent a male to Queen Victoria, one of the first known in the West.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "King George IV gave a Tibetan Mastiff to London Zoo in 1828.",
+      "src": [
+        "rkc"
+      ]
+    },
+    {
+      "text": "In the 1880s the future Edward VII brought two of these dogs back to England.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "These dogs were often tied up at the entrance of a homestead to keep intruders away.",
+      "src": [
+        "rkc"
+      ]
+    },
+    {
+      "text": "It matures slowly: females reach their best at 2-3 years and males not before 4.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "It guarded Tibetan monasteries and also protected homes, flocks, villages and caravans.",
+      "src": [
+        "ckc"
+      ]
+    },
+    {
+      "text": "It tends to bark at night, which is one reason it suits country life better than town.",
+      "src": [
+        "ckc"
+      ]
+    }
+  ],
+  "_extracted": {
+    "fci": {
+      "brief historical summary": "The Tibetan Mastiff (Do Khyi) is an ancient working breed of the nomad herders of the Himalaya and a traditional guardian of the Tibetan monasteries. It has been surrounded by great myth since its first discovery in antiquity. From the mentioning by Aristoteles (384-322 b.C.) to the famous writings of Marco Polo, who went to Asia in 1271, all historical reports praise the natural strength and impressiveness of the Tibetan Mastiff- both physically and mentally. Even its bark has been described as a unique and highly treasured feature of the breed. Leading European cynologists of the past, like Martin and Youatt, Megnin, Beckmann, Siber as well as Strebel and Bylandt have intensively covered the Tibetan Mastiff, as they had been fascinated by its origin and function in the Tibetan culture. Some even considered the breed to be the very forefather of all large mountain and mastiff breeds. One of the first known Tibetan Mastiffs to reach Western shores was a male sent to Queen Victoria by Lord Hardinge (then Viceroy of India) in 1847. Later in the 1880s, Edward VII (then Prince of Wales) took two dogs back to England. An early recorded litter of Tibetan Mastiffs was born in 1898 in the Berlin Zoo.",
+      "temperament": "Independent. Protective. Commands respect. Most loyal to his family and territory.",
+      "general appearance": "Powerful, heavy, well built, with good bone. Impressive; of solemn and earnest appearance. Combines majestic strength, robustness and endurance; fit to work in all climate conditions. Slow to mature, only reaching its best at 2-3 years in females and at least 4 years in males.",
+      "size and weight": "Height at the withers: Males: 66 cm minimum. Females: 61 cm minimum."
+    },
+    "rkc": {
+      "Size": "Large",
+      "Exercise": "Up to 1 hour per day",
+      "Grooming": "More than once a week",
+      "Coat length": "Medium",
+      "Sheds": "Yes",
+      "Lifespan": "Over 10 years",
+      "Town or country": "Either"
+    },
+    "rkc_text": [
+      "This is the largest of the Tibetan breeds, and is regarded by some as one of the world's most ancient breeds, and as the ancestor of all the mastiff breeds. Bred in the Himalayan region to protect homestead and livestock, the Tibetan Mastiffs were often tethered at the entrance of the property to deter intruders. Early British explorers in the Himalayas spoke of the giant breed, with its great substance and its dense protective coat. In 1828 King George IV presented a Tibetan Mastiff to the London Zoo.",
+      "The Chinese invasion of Tibet in 1950 brought the compulsory slaughtering of dogs and only a few Tibetan Mastiffs living in remote areas escaped. It was this stock which formed the foundation of the modern breed.",
+      "Over the centuries these dogs were selectively bred to become guards and search and rescue dogs. Arguably, the working group consists of some of the most heroic canines in the world, aiding humans in many walks of life, including the Boxer, Great Dane and St. Bernard. This group consists of the real specialists in their field who excel in their line of work.",
+      "Category 0: Breeds with no NBS colour registration options. Read more about Colour Watch.",
+      "Colour is only one consideration when picking a breed or individual dog, health and temperament should always be a priority over colour.",
+      "You can also view the inbreeding coefficient calculation for a puppy's parents, or for a dog you're thinking of breeding from.",
+      "We don’t currently offer a breed-specific DNA testing package for this breed, but we have a wide selection of individual DNA tests available. To find out more and view our full selection, click here",
+      "You can read more about the breeding for health framework here, and watch this space as we update and progress this framework to apply to your breed",
+      "There are not currently any additional breed specific restrictions in place for this breed.",
+      "Currently no points of concern specific to this breed have been identified for special attention by judges, other than those covered routinely by The Kennel Club's breed standard.",
+      "Looking for a Tibetan Mastiff? Explore our list of puppies and rescue dogs for sale near you.",
+      "Use our Find a Club service to locate a breed club who can offer support and advice for the breed you're interested in.",
+      "The Royal Kennel Club's Find a Puppy service connects you with breeders who have puppies available. Search our register, and let's help you find your new best friend.",
+      "At Royal Kennel Club Pet Insurance, we want you to focus on getting the best possible treatment for your dog without worrying about the cost."
+    ],
+    "ckc_text": {
+      "Summary": "As early as the 13th century, Marco Polo told of seeing these Mastiffs in his Far East wanderings.",
+      "Origin": "As early as the 13th century, Marco Polo wrote of seeing “dogs as big as donkeys” in his Far East wanderings. This ancient breed gained fame for its legendary fierceness as the outside guardian of Tibetan monasteries and also served as the fearless protector of homes, livestock, villages and caravans. Few breeds can claim to be the forerunner of so many other breeds. The Tibetan Mastiff is considered to be one of the ancestors of the Newfoundland, the Great Pyrenees, the Dogue de Bordeaux, the Great Dane and many others.",
+      "Temperament": "Fanciers will quickly point out that this is not the dog for everyone and can be a real challenge, even for experienced dog owners. Though patient, gentle, stable and loyal, the TM is also independent, powerful and courageous, and prefers to think for itself. Bred for centuries as a guardian, it is apt to be suspicious of strangers, aloof and ready to defend fiercely. The intelligent TM can become destructive to relieve monotony. It has also been noted that the breed is inclined to be a nocturnal barker, which may not endear him to the neighbours.",
+      "Activity Level": "Tibetan Mastiffs require a fair amount of attention and exercise to keep them occupied. Because of large size and nocturnal vocalizing, the TM is best suited to country living. Fenced property is an absolute must for this breed.",
+      "Coat": "The TM wears a medium-length, thick, weather-resistant double coat.",
+      "Colour": "Black, Black & tan, Blue, Blue & tan, Gold, Gold sable",
+      "Grooming": "Regular, thorough grooming is recommended to remove dead coat."
+    },
+    "akc_text": {
+      "Summary": "Watchful, aloof, imposing, and intimidating: The ancient Tibetan Mastiff is the guardian dog supreme. These densely-coated giants are mellow and calm around the house, sweetly devoted to family, and aloof and territorial with strangers.",
+      "General Appearance": "Noble and impressive: a large, but not a giant breed. An athletic and substantial dog, of solemn but kindly appearance. The Tibetan Mastiff stands well up on the pasterns, with strong, tight, cat feet, giving an alert appearance. The body is slightly longer than tall. The hallmarks of the breed are the head and the tail. The head is broad and impressive, with substantial back skull, the eyes deep-set and almond shaped, slightly slanted, the muzzle broad and well-padded, giving a square appearance. The typical expression of the breed is one of watchfulness. The tail and britches are well feathered and the tail is carried over the back in a single curl falling over the loin, balancing the head. The coat and heavy mane is thick, with coarse guard hair and a wooly undercoat.",
+      "Coat": "In general, dogs carry noticeably more coat than bitches. The quality of the coat is of greater importance than length. Double-coated, with fairly long, thick coarse guard hair, with heavy soft undercoat in cold weather which becomes rather sparse in warmer months. Hair is fine but hard, straight and stand-off; never silky, curly or wavy. Heavy undercoat, when present, rather woolly. Neck and shoulders heavily coated, especially in dogs, giving mane-like appearance. Tail and britches densely coated and heavily feathered. The Tibetan Mastiff is shown naturally. Trimming is not acceptable except to provide a clean cut appearance of feet and hocks. Dogs are not to be penalized if shown with a summer coat."
+    }
+  },
+  "_review_notes": "Drafted from FCI No. 230 and the Royal Kennel Club page. Height removed: FCI gives only minimums (males 66 cm, females 61 cm); no weight given. Lifespan omitted: RKC only says 'Over 10 years'. Possible conflict: FCI calls the 1847 dog for Queen Victoria one of the first in the West, while RKC dates a London Zoo dog to 1828; both kept. RKC also says the modern breed was founded on survivors of compulsory dog culls after the 1950 invasion of Tibet; not used as a fun fact (sensitive), owner to decide.",
+  "_provisional": true
+}

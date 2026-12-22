@@ -1,0 +1,86 @@
+{
+  "id": "quinoa_pea_zucchini_pancakes",
+  "status": "draft",
+  "title": "Quinoa, pea & zucchini pancakes",
+  "summary": "Savory mini pancakes of cooked quinoa, peas and grated zucchini held together with egg.",
+  "kind": "treat",
+  "ingredients": [
+    {
+      "ingredient": "quinoa",
+      "grams": 160,
+      "note": "rinsed, cooked in plain water"
+    },
+    {
+      "ingredient": "egg_for_baking",
+      "grams": 100,
+      "note": "2 eggs"
+    },
+    {
+      "ingredient": "peas",
+      "grams": 40,
+      "note": "cooked, lightly mashed"
+    },
+    {
+      "ingredient": "zucchini",
+      "grams": 60,
+      "note": "grated, squeezed dry"
+    }
+  ],
+  "steps": [
+    "Mix the quinoa, eggs, peas and zucchini.",
+    "Heat a dry nonstick pan over medium-low heat and drop in tablespoons of the mixture, pressing flat.",
+    "Cook 3 minutes per side until firm and cooked through.",
+    "Cool before serving."
+  ],
+  "active_minutes": 20,
+  "passive_minutes": 0,
+  "yield": {
+    "count": 20,
+    "unit": "piece"
+  },
+  "life_stages": [
+    "adult",
+    "senior"
+  ],
+  "tags": [
+    "stovetop",
+    "soft",
+    "make_ahead"
+  ],
+  "storage": "Refrigerate in a sealed container and use within 3 days, or freeze for up to a month.",
+  "sources": {
+    "akc_eggs": {
+      "title": "AKC: Can Dogs Eat Eggs? Benefits, Risks, and How to Feed Them",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-eggs/"
+    },
+    "akc_peas": {
+      "title": "AKC: Can Dogs Eat Peas?",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-peas/"
+    },
+    "akc_quinoa": {
+      "title": "AKC: Can Dogs Eat Quinoa?",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-quinoa/"
+    }
+  },
+  "safety_notes": [
+    {
+      "text": "Rinse the quinoa and cook it in plain water with no salt, garlic or onion.",
+      "src": [
+        "akc_quinoa"
+      ]
+    },
+    {
+      "text": "Use fresh or frozen peas; canned peas carry too much salt.",
+      "src": [
+        "akc_peas"
+      ]
+    },
+    {
+      "text": "Cook until the egg is set all the way through; add no seasoning.",
+      "src": [
+        "akc_eggs"
+      ]
+    }
+  ],
+  "image_prompt": "Small round savory pancakes speckled with green peas and zucchini, on a light ceramic plate."
+}

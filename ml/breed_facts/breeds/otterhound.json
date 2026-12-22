@@ -1,0 +1,222 @@
+{
+  "id": "otterhound",
+  "status": "verified",
+  "reviewed_by": "JihongPark-dev (provisional: owner sign-off, not checked line by line)",
+  "reviewed_on": "2026-12-21",
+  "sources": {
+    "fci": {
+      "title": "FCI breed standard No. 294: Otterhound",
+      "url": "https://www.fci.be/Nomenclature/Standards/294g06-en.pdf"
+    },
+    "rkc": {
+      "title": "The Royal Kennel Club: Otterhound breed information",
+      "url": "https://www.royalkennelclub.com/search/breeds-a-to-z/breeds/hound/otterhound/"
+    },
+    "ckc": {
+      "title": "Canadian Kennel Club: Otterhound breed information",
+      "url": "https://www.ckc.ca/en/breed/otterhound/"
+    },
+    "akc": {
+      "title": "American Kennel Club: Otterhound breed information",
+      "url": "https://www.akc.org/dog-breeds/otterhound/"
+    }
+  },
+  "facts": {
+    "bred_for": {
+      "value": "Scent hound built to hunt otter in water for long days",
+      "src": [
+        "fci",
+        "rkc"
+      ]
+    },
+    "height_cm": {
+      "value": [61.0, 69.0],
+      "src": [
+        "fci"
+      ],
+      "auto": true
+    },
+    "energy": {
+      "value": "high",
+      "src": [
+        "rkc"
+      ],
+      "auto": true
+    },
+    "grooming": {
+      "value": "moderate",
+      "src": [
+        "rkc"
+      ],
+      "auto": true
+    },
+    "origin": {
+      "value": "Great Britain",
+      "src": [
+        "fci"
+      ]
+    },
+    "temperament": {
+      "value": "Amiable, kindly and even-tempered",
+      "src": [
+        "fci"
+      ]
+    },
+    "coat": {
+      "value": "Long (4–8 cm), dense, rough, waterproof double coat, sometimes slightly oily; many hound colours",
+      "src": [
+        "fci"
+      ]
+    },
+    "lifespan_years": {
+      "value": [10, 13],
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "barking": {
+      "value": "high",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "shedding": {
+      "value": "low",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "trainability": {
+      "value": "high",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    }
+  },
+  "health": [
+    {
+      "condition": "Recommended health screening",
+      "note": "Breeding dogs of this breed are recommended to have: DNA test for Glanzmann’s thrombasthenia; Elbow testing (for elbow dysplasia) using the BVA/KC Elbow Dysplasia Scheme; Hip testing (for hip dysplasia) using the BVA/KC Hip Dysplasia Scheme. Ask the breeder for results.",
+      "src": [
+        "rkc"
+      ],
+      "auto": true
+    }
+  ],
+  "fun_facts": [
+    {
+      "text": "An Otterhound can follow an otter's trail on land (the 'drag') for up to 12 hours, and swim after its scent in water (the 'wash') for five.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "It has webbed feet and an oily, weather-resistant coat, both suited to working in water.",
+      "src": [
+        "fci",
+        "rkc",
+        "ckc"
+      ]
+    },
+    {
+      "text": "After otter hunting was banned in 1978, packs were broken up and a small group of fans kept the breed alive.",
+      "src": [
+        "rkc",
+        "ckc"
+      ]
+    },
+    {
+      "text": "It has a loud baying call it uses to announce that it has found something interesting.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "Its ancestry is thought to blend French hounds with English hound strains.",
+      "src": [
+        "fci",
+        "rkc"
+      ]
+    },
+    {
+      "text": "For the show ring its coat is left untrimmed and presented naturally.",
+      "src": [
+        "fci",
+        "ckc"
+      ]
+    },
+    {
+      "text": "The breed has been known in Britain since the 13th century.",
+      "src": [
+        "ckc"
+      ]
+    },
+    {
+      "text": "The Bloodhound and the Southern Harrier may be part of its ancestry.",
+      "src": [
+        "ckc"
+      ]
+    },
+    {
+      "text": "In North America, Otterhounds have hunted quarry such as mink, raccoon, bear and even mountain lion.",
+      "src": [
+        "ckc"
+      ]
+    }
+  ],
+  "_extracted": {
+    "fci": {
+      "brief historical summary": "It is generally felt that the Otterhounds ancestry includes a French influence combined with original English hound strains. He is a kindly fellow with a typical loud baying call which he can use to good effect when he needs to indicate that he has found a prey that interests him, though today his primary purpose of hunting otters is banned. The breed has keen scenting ability. When following the scent of an otter on land the scent is called a drag and in water a wash. An Otterhound can follow a drag for up to twelve hours and when following a wash may swim for five hours. In addition to his oily coat he has webbed feet.",
+      "temperament": "Amiable and even tempered. Signs of aggression or nervousness unacceptable .",
+      "general appearance": "Large, straight limbed and sound, rough-coated with majestic head, strong body and loose, long striding action. Rough double coat and large feet essential. Free moving. IMPORTANT PROPORTION : Distance from nose end to stop slightly shorter than from stop to occiput.",
+      "size and weight": "Height at the withers: Males approximately: 69 cm Females approximately: 61 cm"
+    },
+    "rkc": {
+      "Size": "Large",
+      "Exercise": "More than 2 hours per day",
+      "Grooming": "More than once a week",
+      "Coat length": "Medium",
+      "Sheds": "Yes",
+      "Lifespan": "Over 10 years",
+      "Town or country": "Country"
+    },
+    "rkc_text": [
+      "With the banning of otter hunting in 1978, the dispersal and destruction of some packs of the breed threatened the future of the Otterhound. However, a small nucleus of breed enthusiasts have kept the breed going often with the use of pack hounds. It is thought that there are French hounds mixed with English hounds in the ancestry and certainly there is a look of French hound nobility in his head and expression. His weather resistant double coat which is oily (and often odorous) and his webbed feet, well developed nostrils and scenting powers make him fit for his original function.",
+      "Breeds originally used for hunting either by scent or by sight. The scent hounds include the Beagle and Bloodhound and the sight hounds such breeds as the Whippet and Greyhound. Many of them enjoy a significant amount of exercise and can be described as dignified, aloof but trustworthy companions.",
+      "Category 0: Breeds with no NBS colour registration options. Read more about Colour Watch.",
+      "Non-breed-standard colour means that the colour is not accepted within the breed standard and whilst some dogs within the breed may be this colour it is advised to only select a dog that fits within the breed standards for all points.",
+      "Colour is only one consideration when picking a breed or individual dog, health and temperament should always be a priority over colour.",
+      "This breed also has a breed club health scheme, with further information available here",
+      "You can also view the inbreeding coefficient calculation for a puppy's parents, or for a dog you're thinking of breeding from.",
+      "You can read more about the breeding for health framework here, and watch this space as we update and progress this framework to apply to your breed",
+      "Currently no points of concern specific to this breed have been identified for special attention by judges, other than those covered routinely by The Kennel Club's breed standard.",
+      "With effect from 6 January 2025, The Kennel Club will only register imported Otterhounds that are proven to be clear or carrier of Glanzmann's thrombasthenia or have hereditary status in place.",
+      "Identified carriers may be used for breeding providing that they are only mated to a Otterhound that is either hereditarily clear or DNA tested clear of Glanzmann's thrombasthenia.",
+      "This scheme has been put in place, at the request of the Breed Club(s), to protect the population from the introduction of this condition into the UK.",
+      "Looking for an Otterhound? Explore our list of puppies and rescue dogs for sale near you.",
+      "Use our Find a Club service to locate a breed club who can offer support and advice for the breed you're interested in.",
+      "The Royal Kennel Club's Find a Puppy service connects you with breeders who have puppies available. Search our register, and let's help you find your new best friend.",
+      "At Royal Kennel Club Pet Insurance, we want you to focus on getting the best possible treatment for your dog without worrying about the cost."
+    ],
+    "ckc_text": {
+      "Summary": "Used in Britain to swim down the otter, this breed has been known there since the early 13th century.",
+      "Origin": "With webbed feet and the ability to swim for hours, the Otterhound is definitely a water dog. Used in Britain to swim down the otter that robbed the streams of fish, the Otterhound has been known there since the 13th century. Though the breed’s ancestry is uncertain, it is believed the Bloodhound and Southern Harrier may have contributed to its makeup. When pollution made both fish and otter scarce, the otter became a protected species in 1978 and the breed’s usefulness came to an abrupt halt. Two purebred packs remained and the owners were determined to keep the breed alive. An association was formed, a standard was drawn up and the Otterhound became a show dog. On this continent, the Otterhound has been used to hunt mink, raccoon, mountain lion and bear.",
+      "Temperament": "The Otterhound is described as amiable, boisterous and even-tempered, displaying unfailing devotion to its owner.",
+      "Activity Level": "The breed’s working qualities have always been emphasized. This is a dog that should be kept in lean, well-muscled condition and needs lots of outdoor exercise, including some water where it can hone its swimming skills. The Otterhound is best suited for country living.",
+      "Coat": "The outer coat is dense, rough, coarse and crisp. It’s natural to have softer hair on the head and lower legs. Of importance is the water-resistant undercoat of short, woolly, slightly oily hair. The breed should be able to stand any amount of immersion in water.",
+      "Colour": "Black & tan, Black grizzle & tan, Dark grizzle & tan, Grizzle, Grizzle & tan, Red grizzle, Sandy, Tan, Tan & black, Wheaten",
+      "Grooming": "The Otterhound is shown in a natural state with no sculpturing or shaping of the coat allowed. A good going-over with a slicker brush should suffice."
+    },
+    "akc_text": {
+      "Summary": "Big, boisterous, and affectionate, the Otterhound was bred in medieval England for the now-outlawed activity of otter hunting. This scarce breed is known for his dense shaggy coat, webbed feet, acute sense of smell, and affinity for swimming.",
+      "General Appearance": "The Otterhound is a large, rough-coated hound with an imposing head showing great strength and dignity, and the strong body and long striding action fit for a long day's work. It has an extremely sensitive nose, and is inquisitive and perseverant in investigating scents. The Otterhound hunts its quarry on land and water and requires a combination of characteristics unique among hounds-most notably a rough, double coat; and substantial webbed feet. Otterhounds should not be penalized for being shown in working condition (lean, well muscled, with a naturally stripped coat). Any departure from the following points should be considered a fault; its seriousness should be regarded in exact proportion to its degree.",
+      "Coat": "The coat is an essential feature of the Otterhound. Coat texture and quality are more important than the length. The outer coat is dense, rough, coarse and crisp, of broken appearance. Softer hair on the head and lower legs is natural. The outer coat is two to four inches long on the back and shorter on the extremities. A water-resistant undercoat of short wooly, slightly oily hair is essential, but in the summer months may be hard to find except on the thighs and shoulders. The ears are well covered with hair, and the tail is feathered (covered and fringed with hair). A naturally stripped coat lacking length and fringes is correct for an Otterhound that is being worked. A proper hunting coat will show a hard outer coat and wooly undercoat. The Otterhound is shown in a natural coat, with no sculpturing or shaping of the coat."
+    }
+  },
+  "_review_notes": "Height [61, 69] from FCI 'approximately 69 cm' (males) and 'approximately 61 cm' (females); confirm. No weight given. RKC lifespan 'Over 10 years' is not a range. 2026-12-21 CKC: CKC ancestry (Bloodhound, Southern Harrier) differs in detail from FCI/RKC (French + English hounds); both kept as 'may/thought'.",
+  "_provisional": true
+}

@@ -1,0 +1,85 @@
+{
+  "id": "baked_chicken_eggplant_bites",
+  "status": "draft",
+  "title": "Baked chicken & eggplant bites",
+  "summary": "Minced chicken and soft peeled eggplant bound with oats and baked into small rounds.",
+  "kind": "treat",
+  "ingredients": [
+    {
+      "ingredient": "chicken_breast",
+      "grams": 150,
+      "note": "cooked, boneless, skinless"
+    },
+    {
+      "ingredient": "eggplant",
+      "grams": 100,
+      "note": "peeled, cooked until soft"
+    },
+    {
+      "ingredient": "oats_dry",
+      "grams": 40
+    },
+    {
+      "ingredient": "egg_for_baking",
+      "grams": 50,
+      "note": "1 egg"
+    }
+  ],
+  "steps": [
+    "Heat the oven to 180 °C (350 °F) and line a tray with parchment.",
+    "Pulse the cooked chicken, soft eggplant, oats and egg in a food processor into a thick paste.",
+    "Roll into 30 small balls and flatten them slightly on the tray.",
+    "Bake 20 minutes until firm and cooked through; cool before serving."
+  ],
+  "active_minutes": 20,
+  "passive_minutes": 20,
+  "yield": {
+    "count": 30,
+    "unit": "bite"
+  },
+  "life_stages": [
+    "adult",
+    "senior"
+  ],
+  "tags": [
+    "baked",
+    "high_protein",
+    "make_ahead"
+  ],
+  "storage": "Refrigerate in a sealed container and use within 3 days, or freeze for up to a month.",
+  "sources": {
+    "akc_chicken": {
+      "title": "AKC: Can Dogs Eat Chicken?",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-chicken/"
+    },
+    "akc_eggplant": {
+      "title": "AKC: Can Dogs Eat Eggplants?",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-eggplants/"
+    },
+    "akc_eggs": {
+      "title": "AKC: Can Dogs Eat Eggs? Benefits, Risks, and How to Feed Them",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-eggs/"
+    }
+  },
+  "safety_notes": [
+    {
+      "text": "Use boneless, skinless chicken with no seasoning, cooked all the way through.",
+      "src": [
+        "akc_chicken"
+      ]
+    },
+    {
+      "text": "Serve eggplant cooked and peeled, in small amounts; too much can upset the stomach.",
+      "src": [
+        "akc_eggplant"
+      ]
+    },
+    {
+      "text": "Cook the egg fully and add no seasoning.",
+      "src": [
+        "akc_eggs"
+      ]
+    }
+  ],
+  "image_prompt": "Small round golden chicken bites on parchment, with a peeled eggplant half on a cutting board behind them."
+}

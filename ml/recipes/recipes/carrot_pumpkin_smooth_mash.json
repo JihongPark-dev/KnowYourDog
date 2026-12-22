@@ -1,0 +1,71 @@
+{
+  "id": "carrot_pumpkin_smooth_mash",
+  "status": "draft",
+  "title": "Smooth carrot & pumpkin mash",
+  "summary": "Soft cooked carrot blended with plain pumpkin into a smooth, mild mash that is easy to stir in.",
+  "kind": "topper",
+  "ingredients": [
+    {
+      "ingredient": "carrot",
+      "grams": 150,
+      "note": "peeled, sliced"
+    },
+    {
+      "ingredient": "pumpkin_puree",
+      "grams": 150,
+      "note": "plain, not pie filling"
+    },
+    {
+      "ingredient": "water",
+      "grams": 400
+    }
+  ],
+  "steps": [
+    "Simmer the carrot slices in the water for 12–15 minutes until very soft.",
+    "Drain and mash or blend with the pumpkin until smooth.",
+    "Cool completely, then add a spoonful to your dog's food."
+  ],
+  "active_minutes": 8,
+  "passive_minutes": 15,
+  "yield": {
+    "count": 18,
+    "unit": "tablespoon"
+  },
+  "life_stages": [
+    "puppy",
+    "adult",
+    "senior"
+  ],
+  "tags": [
+    "stovetop",
+    "low_calorie",
+    "soft",
+    "make_ahead"
+  ],
+  "storage": "Refrigerate in a sealed container and use within 3 days, or freeze in portions for up to 1 month.",
+  "sources": {
+    "akc_carrots": {
+      "title": "AKC: Can Dogs Eat Carrots? Are Carrots Good for Dogs? Can Dogs Have Carrots?",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-carrots/"
+    },
+    "akc_pumpkin": {
+      "title": "AKC: Can Pumpkin Help Dogs With Diarrhea? Benefits, Dosage, & Tips",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-pumpkin-help-with-dog-diarrhea/"
+    }
+  },
+  "safety_notes": [
+    {
+      "text": "Carrots are a low-calorie vegetable that dogs can enjoy plain.",
+      "src": [
+        "akc_carrots"
+      ]
+    },
+    {
+      "text": "Use plain pumpkin only, never pumpkin pie filling.",
+      "src": [
+        "akc_pumpkin"
+      ]
+    }
+  ],
+  "image_prompt": "A bowl of silky bright orange carrot and pumpkin mash with a spoon resting in it."
+}

@@ -1,0 +1,64 @@
+{
+  "id": "pear_kiwi_snack_cup",
+  "status": "draft",
+  "title": "Pear & kiwi snack cup",
+  "summary": "Small cubes of fresh pear and peeled kiwi in a bright green and white cup.",
+  "kind": "treat",
+  "ingredients": [
+    {
+      "ingredient": "pear",
+      "grams": 100,
+      "note": "core and seeds removed"
+    },
+    {
+      "ingredient": "kiwi",
+      "grams": 60,
+      "note": "peeled"
+    }
+  ],
+  "steps": [
+    "Core the pear and remove every seed.",
+    "Peel the kiwi.",
+    "Cut both into small cubes, mix and serve a few pieces at a time."
+  ],
+  "active_minutes": 8,
+  "passive_minutes": 0,
+  "yield": {
+    "count": 6,
+    "unit": "portion"
+  },
+  "life_stages": [
+    "adult",
+    "senior"
+  ],
+  "tags": [
+    "no_cook",
+    "summer"
+  ],
+  "storage": "Best served fresh; refrigerate leftovers and use within 1 day.",
+  "sources": {
+    "akc_pear": {
+      "title": "AKC: Can Dogs Eat Pears?",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-pears/"
+    },
+    "akc_kiwi": {
+      "title": "AKC: Can Dogs Eat Kiwi?",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-kiwi/"
+    }
+  },
+  "safety_notes": [
+    {
+      "text": "Remove the pear seeds and core; fresh pears only, as canned ones are too sugary.",
+      "src": [
+        "akc_pear"
+      ]
+    },
+    {
+      "text": "Peel kiwi and cut it into small pieces; a whole kiwi can be a choking risk.",
+      "src": [
+        "akc_kiwi"
+      ]
+    }
+  ],
+  "image_prompt": "A small cup of pale pear cubes and bright green kiwi pieces with tiny black seeds."
+}

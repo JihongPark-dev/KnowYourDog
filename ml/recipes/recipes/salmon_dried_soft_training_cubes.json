@@ -1,0 +1,52 @@
+{
+  "id": "salmon_dried_soft_training_cubes",
+  "status": "draft",
+  "title": "Dried-soft salmon training cubes",
+  "summary": "Plain baked salmon cut into tiny cubes and dried low and slow into chewy, very tempting rewards.",
+  "kind": "treat",
+  "ingredients": [
+    {
+      "ingredient": "salmon",
+      "grams": 200,
+      "note": "boneless, skin removed; cooked weight"
+    }
+  ],
+  "steps": [
+    "Bake the salmon at 200 °C (400 °F) for about 15 minutes, until opaque and cooked through; cool.",
+    "Remove the skin and check carefully for bones.",
+    "Cut into 1 cm cubes and spread on a lined tray.",
+    "Dry at 90 °C (200 °F) for about 90 minutes, until firm and dry outside; cool completely."
+  ],
+  "active_minutes": 12,
+  "passive_minutes": 110,
+  "yield": {
+    "count": 80,
+    "unit": "cube"
+  },
+  "life_stages": [
+    "adult"
+  ],
+  "tags": [
+    "baked",
+    "chewy",
+    "high_protein",
+    "training_treat",
+    "make_ahead"
+  ],
+  "storage": "Refrigerate in a sealed container and use within 1 week, or freeze for up to a month.",
+  "sources": {
+    "akc_salmon": {
+      "title": "AKC: Can Dogs Eat Salmon?",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-salmon/"
+    }
+  },
+  "safety_notes": [
+    {
+      "text": "Salmon must be fully cooked and boneless; never feed it raw.",
+      "src": [
+        "akc_salmon"
+      ]
+    }
+  ],
+  "image_prompt": "Tiny pink-orange salmon cubes on parchment, dried and firm at the edges."
+}

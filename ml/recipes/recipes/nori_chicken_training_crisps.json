@@ -1,0 +1,92 @@
+{
+  "id": "nori_chicken_training_crisps",
+  "status": "draft",
+  "title": "Nori & chicken training crisps",
+  "summary": "A thin baked chicken sheet with a pinch of plain nori, snapped into tiny crisp pieces.",
+  "kind": "treat",
+  "ingredients": [
+    {
+      "ingredient": "chicken_breast",
+      "grams": 150,
+      "note": "boneless, skinless, no seasoning"
+    },
+    {
+      "ingredient": "egg_for_baking",
+      "grams": 50,
+      "note": "1 large egg ≈ 50 g"
+    },
+    {
+      "ingredient": "oats_dry",
+      "grams": 30,
+      "note": "plain rolled oats"
+    },
+    {
+      "ingredient": "nori",
+      "grams": 3,
+      "note": "about 1 plain sheet"
+    },
+    {
+      "ingredient": "water",
+      "grams": 600
+    }
+  ],
+  "steps": [
+    "Simmer the chicken in the water for about 20 minutes, until cooked through; cool. Heat the oven to 160 °C (325 °F).",
+    "Blend the oats into flour, then blend in the chicken and egg; crumble in the nori.",
+    "Spread very thin (about 3 mm) on parchment and bake 25 to 30 minutes, until dry and crisp.",
+    "Cool completely, then snap into small pieces."
+  ],
+  "active_minutes": 15,
+  "passive_minutes": 60,
+  "yield": {
+    "count": 90,
+    "unit": "piece"
+  },
+  "life_stages": [
+    "adult",
+    "senior"
+  ],
+  "tags": [
+    "baked",
+    "crunchy",
+    "high_protein",
+    "training_treat",
+    "make_ahead"
+  ],
+  "storage": "Keep in a sealed container in the fridge and use within 1 week.",
+  "sources": {
+    "akc_chicken": {
+      "title": "AKC: Can Dogs Eat Chicken?",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-chicken/"
+    },
+    "akc_seaweed": {
+      "title": "AKC: Can Dogs Eat Seaweed?",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-seaweed/"
+    },
+    "akc_eggs": {
+      "title": "AKC: Can Dogs Eat Eggs? Benefits, Risks, and How to Feed Them",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-eggs/"
+    }
+  },
+  "safety_notes": [
+    {
+      "text": "Use boneless chicken with no seasoning; plain chicken is a classic bland-diet food.",
+      "src": [
+        "akc_chicken"
+      ]
+    },
+    {
+      "text": "Use only small amounts of plain, unseasoned nori, with no soy sauce or salt.",
+      "src": [
+        "akc_seaweed"
+      ]
+    },
+    {
+      "text": "Bake until the egg is fully set; serve eggs cooked and unseasoned, never raw.",
+      "src": [
+        "akc_eggs"
+      ]
+    }
+  ],
+  "image_prompt": "Thin golden crisps with dark green nori flecks, broken into small shards on a board."
+}

@@ -1,0 +1,80 @@
+{
+  "id": "salmon_quinoa_topper",
+  "status": "draft",
+  "title": "Salmon & quinoa topper",
+  "summary": "Flaked salmon, fluffy quinoa and chopped green beans for a little variety in the bowl.",
+  "kind": "topper",
+  "ingredients": [
+    {
+      "ingredient": "salmon",
+      "grams": 120,
+      "note": "cooked, skinless, all bones removed"
+    },
+    {
+      "ingredient": "quinoa",
+      "grams": 120,
+      "note": "rinsed, cooked in plain water"
+    },
+    {
+      "ingredient": "green_beans",
+      "grams": 80,
+      "note": "plain, cooked, chopped"
+    }
+  ],
+  "steps": [
+    "Rinse the quinoa and simmer it in plain water until tender, about 15 minutes; drain and cool.",
+    "Bake or poach the salmon with no oil or seasoning until it flakes easily and is cooked through.",
+    "Flake the salmon and check carefully for bones.",
+    "Boil the green beans until tender, chop small and mix everything together once cool."
+  ],
+  "active_minutes": 20,
+  "passive_minutes": 15,
+  "yield": {
+    "count": 20,
+    "unit": "tablespoon"
+  },
+  "life_stages": [
+    "adult",
+    "senior"
+  ],
+  "tags": [
+    "stovetop",
+    "high_protein"
+  ],
+  "storage": "Refrigerate in a sealed container and use within 3 days.",
+  "sources": {
+    "akc_salmon": {
+      "title": "AKC: Can Dogs Eat Salmon?",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-salmon/"
+    },
+    "akc_quinoa": {
+      "title": "AKC: Can Dogs Eat Quinoa?",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-quinoa/"
+    },
+    "akc_green_beans": {
+      "title": "AKC: Can Dogs Eat Green Beans?",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-have-green-beans/"
+    }
+  },
+  "safety_notes": [
+    {
+      "text": "Salmon must be fully cooked and boneless; never feed it raw.",
+      "src": [
+        "akc_salmon"
+      ]
+    },
+    {
+      "text": "Rinse quinoa and cook it in plain water with no salt, garlic or onion; start with a small amount.",
+      "src": [
+        "akc_quinoa"
+      ]
+    },
+    {
+      "text": "Serve green beans plain and unsalted.",
+      "src": [
+        "akc_green_beans"
+      ]
+    }
+  ],
+  "image_prompt": "Pink flaked salmon over pale quinoa with bright chopped green beans in a small bowl, soft natural light."
+}

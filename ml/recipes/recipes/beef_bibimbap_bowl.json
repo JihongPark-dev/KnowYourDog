@@ -1,0 +1,91 @@
+{
+  "id": "beef_bibimbap_bowl",
+  "status": "draft",
+  "title": "Beef bibimbap-style bowl",
+  "summary": "Rice topped with plain beef, carrot, cucumber and a cooked egg in neat sections, a sauce-free bowl for an occasional meal swap.",
+  "kind": "special_meal",
+  "ingredients": [
+    {
+      "ingredient": "white_rice",
+      "grams": 200,
+      "note": "cooked"
+    },
+    {
+      "ingredient": "lean_beef",
+      "grams": 150,
+      "note": "cooked, unseasoned, drained"
+    },
+    {
+      "ingredient": "carrot",
+      "grams": 60,
+      "note": "peeled, cut into thin matchsticks"
+    },
+    {
+      "ingredient": "cucumber",
+      "grams": 60,
+      "note": "cut into thin matchsticks"
+    },
+    {
+      "ingredient": "egg",
+      "grams": 100,
+      "note": "2 eggs, fully cooked"
+    }
+  ],
+  "steps": [
+    "Brown the beef in a dry nonstick pan until no pink remains and drain the fat.",
+    "Simmer the carrot matchsticks in plain water for 4 minutes until soft.",
+    "Fry the eggs in a dry nonstick pan until the yolk and white are fully set, then chop.",
+    "Arrange beef, carrot, cucumber and egg in sections over the rice and cool before serving.",
+    "Serve it now and then in place of part of a regular meal; it is not a complete diet."
+  ],
+  "active_minutes": 20,
+  "passive_minutes": 0,
+  "yield": {
+    "count": 4,
+    "unit": "portion"
+  },
+  "life_stages": [
+    "adult",
+    "senior"
+  ],
+  "tags": [
+    "stovetop",
+    "high_protein"
+  ],
+  "storage": "Refrigerate in a sealed container and use within 3 days.",
+  "sources": {
+    "akc_hamburger": {
+      "title": "AKC: Can Dogs Eat Hamburgers?",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-hamburger/"
+    },
+    "akc_eggs": {
+      "title": "AKC: Can Dogs Eat Eggs? Benefits, Risks, and How to Feed Them",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-eggs/"
+    },
+    "akc_rice": {
+      "title": "AKC: Can Dogs Eat Rice?",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-rice/"
+    }
+  },
+  "safety_notes": [
+    {
+      "text": "Use plain cooked beef only: no onion, garlic, salt, toppings or bones, and cut it small.",
+      "src": [
+        "akc_hamburger"
+      ]
+    },
+    {
+      "text": "Cook the egg fully and leave out all seasoning.",
+      "src": [
+        "akc_eggs"
+      ]
+    },
+    {
+      "text": "Plain cooked white rice is a mild food that is easy on upset stomachs.",
+      "src": [
+        "akc_rice"
+      ]
+    }
+  ],
+  "image_prompt": "A round bowl of white rice with neat sections of browned beef, orange carrot and green cucumber matchsticks, and chopped cooked egg in the centre."
+}

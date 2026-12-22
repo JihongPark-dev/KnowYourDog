@@ -1,0 +1,56 @@
+{
+  "id": "crunchy_green_bean_sticks",
+  "status": "draft",
+  "title": "Crunchy green bean sticks",
+  "summary": "Plain green beans blanched and slowly baked until they snap, a light low-calorie crunch.",
+  "kind": "treat",
+  "ingredients": [
+    {
+      "ingredient": "green_beans",
+      "grams": 300,
+      "note": "fresh, ends trimmed"
+    },
+    {
+      "ingredient": "water",
+      "grams": 1000
+    }
+  ],
+  "steps": [
+    "Trim the ends of the beans.",
+    "Boil them for 3 minutes, drain and pat dry.",
+    "Spread on a lined tray and bake at 110 °C (230 °F) for about 2.5 hours, turning once, until dry and crunchy.",
+    "Cool completely; cut long beans in half for small dogs."
+  ],
+  "active_minutes": 15,
+  "passive_minutes": 150,
+  "yield": {
+    "count": 60,
+    "unit": "piece"
+  },
+  "life_stages": [
+    "adult",
+    "senior"
+  ],
+  "tags": [
+    "baked",
+    "crunchy",
+    "low_calorie",
+    "make_ahead"
+  ],
+  "storage": "Store in an airtight container in the fridge for up to a week.",
+  "sources": {
+    "akc_green_beans": {
+      "title": "AKC: Can Dogs Eat Green Beans?",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-have-green-beans/"
+    }
+  },
+  "safety_notes": [
+    {
+      "text": "Serve green beans plain and unsalted; they make a good low-calorie snack.",
+      "src": [
+        "akc_green_beans"
+      ]
+    }
+  ],
+  "image_prompt": "Dried, slightly shrivelled green bean sticks in a small jar and scattered on a board, clean background."
+}

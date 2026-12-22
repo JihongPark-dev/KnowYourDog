@@ -1,0 +1,51 @@
+{
+  "id": "turkey_jerky_strips",
+  "status": "draft",
+  "title": "Turkey jerky strips",
+  "summary": "Roasted turkey breast sliced thin and dried in a low oven into pale, chewy strips.",
+  "kind": "treat",
+  "ingredients": [
+    {
+      "ingredient": "turkey_breast",
+      "grams": 300,
+      "note": "boneless, skinless, no seasoning (cooked weight)"
+    }
+  ],
+  "steps": [
+    "Roast the turkey breast at 180 °C (350 °F) until cooked through to the centre, about 30 minutes; let it cool.",
+    "Trim off any fat and slice along the grain into strips about 5 mm thick.",
+    "Dry on a lined tray at 100 °C (210 °F) for about 2 hours, turning once, until chewy.",
+    "Cool completely and cut into short pieces."
+  ],
+  "active_minutes": 15,
+  "passive_minutes": 150,
+  "yield": {
+    "count": 30,
+    "unit": "chew"
+  },
+  "life_stages": [
+    "adult"
+  ],
+  "tags": [
+    "baked",
+    "chewy",
+    "high_protein",
+    "make_ahead"
+  ],
+  "storage": "Store in an airtight container in the fridge and use within a week.",
+  "sources": {
+    "akc_turkey": {
+      "title": "AKC: Can Dogs Eat Turkey? Benefits, Risks, and Safety Tips",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-turkey/"
+    }
+  },
+  "safety_notes": [
+    {
+      "text": "Use turkey meat only, with the skin, fat and bones removed, and no seasoning.",
+      "src": [
+        "akc_turkey"
+      ]
+    }
+  ],
+  "image_prompt": "Pale golden turkey jerky strips fanned out on parchment paper in soft daylight."
+}

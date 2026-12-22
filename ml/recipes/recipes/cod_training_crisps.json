@@ -1,0 +1,73 @@
+{
+  "id": "cod_training_crisps",
+  "status": "draft",
+  "title": "Cod training crisps",
+  "summary": "Thin baked crisps of plain cod and oats, broken into small crunchy training pieces.",
+  "kind": "treat",
+  "ingredients": [
+    {
+      "ingredient": "cod",
+      "grams": 200,
+      "note": "boneless, skinless fillet"
+    },
+    {
+      "ingredient": "egg_for_baking",
+      "grams": 50,
+      "note": "1 egg"
+    },
+    {
+      "ingredient": "oats_dry",
+      "grams": 40,
+      "note": "blended into oat flour"
+    }
+  ],
+  "steps": [
+    "Heat the oven to 150 °C (300 °F) and line a baking tray.",
+    "Flake the cooked cod, checking for bones, and blend it with the egg and oat flour into a paste.",
+    "Spread very thin on the tray and bake 35–40 minutes, until dry and crisp.",
+    "Cool completely and snap into small pieces."
+  ],
+  "active_minutes": 15,
+  "passive_minutes": 40,
+  "yield": {
+    "count": 60,
+    "unit": "piece"
+  },
+  "life_stages": [
+    "adult",
+    "senior"
+  ],
+  "tags": [
+    "baked",
+    "crunchy",
+    "high_protein",
+    "training_treat",
+    "make_ahead"
+  ],
+  "storage": "Once fully cooled, keep in a sealed container in the fridge for up to a week, or freeze for up to a month.",
+  "sources": {
+    "akc_fish": {
+      "title": "AKC: Can Dogs Eat Fish?",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-fish/"
+    },
+    "akc_egg": {
+      "title": "AKC: Can Dogs Eat Eggs? Benefits, Risks, and How to Feed Them",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-eggs/"
+    }
+  },
+  "safety_notes": [
+    {
+      "text": "Cook the fish fully with no oil or seasoning, and remove every bone.",
+      "src": [
+        "akc_fish"
+      ]
+    },
+    {
+      "text": "Serve eggs cooked and plain, with no seasoning.",
+      "src": [
+        "akc_egg"
+      ]
+    }
+  ],
+  "image_prompt": "Thin pale golden fish crisps snapped into small pieces on a baking tray, bright daylight."
+}

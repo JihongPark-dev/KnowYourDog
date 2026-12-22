@@ -1,0 +1,225 @@
+{
+  "id": "lakeland_terrier",
+  "status": "verified",
+  "reviewed_by": "JihongPark-dev (provisional: owner sign-off, not checked line by line)",
+  "reviewed_on": "2026-12-21",
+  "sources": {
+    "fci": {
+      "title": "FCI breed standard No. 70: Lakeland Terrier",
+      "url": "https://www.fci.be/Nomenclature/Standards/070g03-en.pdf"
+    },
+    "rkc": {
+      "title": "The Royal Kennel Club: Lakeland Terrier breed information",
+      "url": "https://www.royalkennelclub.com/search/breeds-a-to-z/breeds/terrier/lakeland-terrier/"
+    },
+    "ckc": {
+      "title": "Canadian Kennel Club: Lakeland Terrier breed information",
+      "url": "https://www.ckc.ca/en/breed/lakeland-terrier/"
+    },
+    "akc": {
+      "title": "American Kennel Club: Lakeland Terrier breed information",
+      "url": "https://www.akc.org/dog-breeds/lakeland-terrier/"
+    }
+  },
+  "facts": {
+    "origin": {
+      "value": "Great Britain",
+      "src": [
+        "fci"
+      ],
+      "auto": true
+    },
+    "bred_for": {
+      "value": "Working terrier that ran with hound packs to bolt fox and badger",
+      "src": [
+        "fci",
+        "rkc"
+      ]
+    },
+    "weight_kg": {
+      "value": [6.8, 7.7],
+      "src": [
+        "fci"
+      ],
+      "auto": true
+    },
+    "energy": {
+      "value": "moderate",
+      "src": [
+        "rkc"
+      ],
+      "auto": true
+    },
+    "grooming": {
+      "value": "moderate",
+      "src": [
+        "rkc"
+      ],
+      "auto": true
+    },
+    "shedding": {
+      "value": "low",
+      "src": [
+        "rkc"
+      ],
+      "auto": true
+    },
+    "temperament": {
+      "value": "Bold, friendly, fearless and self-confident",
+      "src": [
+        "fci"
+      ]
+    },
+    "coat": {
+      "value": "Dense, harsh, weather-resistant coat with a good undercoat; black and tan, blue and tan, red, wheaten, grizzle, liver, blue or black",
+      "src": [
+        "fci"
+      ]
+    },
+    "lifespan_years": {
+      "value": [12, 15],
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "barking": {
+      "value": "moderate",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "trainability": {
+      "value": "moderate",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    }
+  },
+  "health": [
+    {
+      "condition": "Recommended health screening",
+      "note": "Breeding dogs of this breed are recommended to have: Eye testing using the BVA/KC/ISDS Eye Scheme. Ask the breeder for results.",
+      "src": [
+        "rkc"
+      ],
+      "auto": true
+    }
+  ],
+  "fun_facts": [
+    {
+      "text": "The breed was developed from the working terriers of different valleys in the Lake District of Cumberland and Westmorland.",
+      "src": [
+        "rkc"
+      ]
+    },
+    {
+      "text": "Lakelands ran with packs of hounds and their followers on foot over the steep, rocky fells.",
+      "src": [
+        "rkc"
+      ]
+    },
+    {
+      "text": "The old Black and Tan Terrier lies behind it, perhaps with some Welsh, Border, Fox and even Bedlington Terrier input.",
+      "src": [
+        "rkc"
+      ]
+    },
+    {
+      "text": "A breed club was set up in 1912, and Kennel Club recognition came in 1921.",
+      "src": [
+        "rkc"
+      ]
+    },
+    {
+      "text": "Its standard pictures it as always 'on the tip-toe of expectation'.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "Southern English terriers only drove foxes out of their dens, but the Lakeland was bred to finish the job and kill.",
+      "src": [
+        "ckc"
+      ]
+    },
+    {
+      "text": "That job called for strong jaws and a slim, agile body to follow a fox through narrow rock crevices.",
+      "src": [
+        "ckc"
+      ]
+    },
+    {
+      "text": "It has gone by several names, including Patterdale, Fell, Cumberland and Westmoreland.",
+      "src": [
+        "ckc"
+      ]
+    },
+    {
+      "text": "The first president of its breed association was Lord Lonsdale, whose family had bred Lakelands for over 50 years.",
+      "src": [
+        "ckc"
+      ]
+    },
+    {
+      "text": "Don't expect a people-pleaser: it is independent and stubborn, but always up for play and walks.",
+      "src": [
+        "ckc"
+      ]
+    }
+  ],
+  "_review_notes": "Height left out: FCI only says 'not exceeding 37 cm' (lone bound). Weight [6.8, 7.7] uses the single FCI weights for bitches and dogs. Lifespan omitted: RKC only says 'Over 12 years'. 2026-12-21: removed single-value height_cm 37 (D-011 addendum 2: one value is not a range). 2026-12-21 CKC: CKC says the breed association was organized in 1921; RKC says a breed club was set up in 1912 and Kennel Club recognition came in 1921. Date left out of the Lord Lonsdale fact.",
+  "_extracted": {
+    "fci": {
+      "temperament": "Gay, fearless demeanour, keen of expression, quick of movement, on the tip-toe of expectation. Bold, friendly and self-confident.",
+      "general appearance": "Smart, workmanlike, well balanced and compact.",
+      "size and weight": "Height: Not exceeding 37 cm at shoulder. Weight: Dogs 7,7 kg; bitches 6,8 kg."
+    },
+    "rkc": {
+      "Size": "Small",
+      "Exercise": "Up to 1 hour per day",
+      "Grooming": "More than once a week",
+      "Coat length": "Short",
+      "Sheds": "No",
+      "Lifespan": "Over 12 years",
+      "Town or country": "Either"
+    },
+    "rkc_text": [
+      "In the counties of Cumberland and Westmorland, an area known as the Lake District several different valleys developed their own type of working terrier and it is from these that the Lakeland Terrier was developed.",
+      "Behind the Lakeland is the Black and Tan Terrier – the root blood of many of the English native terrier breeds, with perhaps some input from other neighbouring 'breeds' – the Welsh Terrier, the Border Terrier and the Fox Terrier with some suggesting Bedlington input.",
+      "The breed was developed to run with packs of hounds and their foot followers over the steep and rocky fells of the Lake District so stamina, agility and courage to bolt or kill fox or badger were required.",
+      "The first breed club was formed in 1912 and recognition from The Kennel Club came in 1921.",
+      "Dogs originally bred and used for hunting vermin. 'Terrier' comes from the Latin word Terra, meaning earth. This hardy collection of dogs were selectively bred to be extremely brave and tough, and to pursue fox, badger, rat and otter (to name but a few) above and below ground. Dogs of terrier type have been known here since ancient times, and as early as the Middle Ages, these game breeds were portrayed by writers and painters.",
+      "Category 0: Breeds with no NBS colour registration options. Read more about Colour Watch.",
+      "Non-breed-standard colour means that the colour is not accepted within the breed standard and whilst some dogs within the breed may be this colour it is advised to only select a dog that fits within the breed standards for all points.",
+      "Colour is only one consideration when picking a breed or individual dog, health and temperament should always be a priority over colour.",
+      "You can also view the inbreeding coefficient calculation for a puppy's parents, or for a dog you're thinking of breeding from.",
+      "You can read more about the breeding for health framework here, and watch this space as we update and progress this framework to apply to your breed",
+      "Currently no points of concern specific to this breed have been identified for special attention by judges, other than those covered routinely by The Kennel Club breed standard.",
+      "There are not currently any additional breed specific restrictions in place for this breed.",
+      "Looking for a Lakeland Terrier? Explore our list of puppies and rescue dogs for sale near you.",
+      "Use our Find a Club service to locate a breed club who can offer support and advice for the breed you're interested in.",
+      "The Royal Kennel Club's Find a Puppy service connects you with breeders who have puppies available. Search our register, and let's help you find your new best friend.",
+      "At Royal Kennel Club Pet Insurance, we want you to focus on getting the best possible treatment for your dog without worrying about the cost."
+    ],
+    "ckc_text": {
+      "Summary": "Originating in Britain, the Lakeland Terrier was developed in the border county of Cumberland in the early 19th century.",
+      "Origin": "This small working terrier originated in Britain and was developed in the border county of Cumberland in the early 19th century. Unlike terriers in the south of England that were used to rout foxes from their dens, the Lakeland was bred to go in for the kill. This necessitated strong jaws and a slender, agile body to follow the fox through narrow crevices. The background breeding used to create the tough Lakeland is only a guess and several breeds have been suggested such as the Border, Bedlington and Fox Terriers. To add to the confusion, the breed has been known by a variety of names including Patterdale, Fell, Cumberland and Westmoreland. In 1921, a breed association was organized and its first president was Lord Lonsdale whose family had been breeding Lakelands for over 50 years.",
+      "Temperament": "Look for the typical Lakeland to be bold, friendly, happy and self-confident.",
+      "Activity Level": "With a true terrier nature, the Lakeland revels in activity and likes to be busy. This hardy canine makes a good watchdog and a pleasant companion. He needs daily walks on lead.",
+      "Coat": "Over the soft undercoat is a short, hard and wiry outer coat. There are plentiful furnishings on the muzzle and legs.",
+      "Colour": "Black, Black & tan, Blue, Blue & tan, Grizzle & tan, Liver, Red, Red grizzle, Wheaten",
+      "Grooming": "For show purposes, a fair amount of grooming skill is needed to maintain the desired coat texture and correct styling.",
+      "Training, Socialization & Breed Specific Traits": "If you’re looking for a dog to hang on your every word and strive to please you all the time this is not the breed. Very independent and stubborn, but makes up for it with general willingness to play, walk and have fun. A firm hand is very much required and a willingness to put the time in training a young one.",
+      "Health": "Lakelands have no significant health issues."
+    },
+    "akc_text": {
+      "Summary": "A bold, zesty “big dog in a small package,” the Lakeland Terrier, named for the Lake District of his native England, was once a farmer’s dog bred to work in packs on sheep-stealing foxes. The Lakeland’s coat is hard, wiry, and low-shedding.",
+      "General Appearance": "The Lakeland Terrier is a small, workmanlike dog of square, sturdy build. His body is deep and relatively narrow, which allows him to squeeze into rocky dens. He has sufficient length of leg under him to cover rough ground easily. His neck is long, leading smoothly into high withers and a short topline ending in a high tail set. His attitude is gay, friendly, and self-confident, but not overly aggressive. He is alert and ready to go. His movement is lithe and graceful, with a straight-ahead, free stride of good length. His head is rectangular, jaws are powerful, and ears are V-shaped. A dense, wiry coat is finished off with longer furnishings on muzzle and legs.",
+      "Coat": "Two-ply or double, the outer coat is hard and wiry in texture, the undercoat is close to the skin and soft and should never overpower the wiry outer coat. The Lakeland is hand stripped to show his outline. (Clipping is inappropriate for the show ring.) The appearance should be neat and workmanlike. The coat on the skull, ears, forechest, shoulders and behind the tail is trimmed short and smooth. The coat on the body is longer (about one-half to one inch) and may be slightly wavy or straight. The furnishings on the legs and foreface are plentiful as opposed to profuse and should be tidy. They are crisp in texture. The legs should appear cylindrical. The face is traditionally trimmed, with the hair left longer over the eyes to give the head a rectangular appearance from all angles, with the eyes covered from above. From the front, the eyes are quite apparent, giving the Lakeland his own unique mischievous expression."
+    }
+  },
+  "_provisional": true
+}

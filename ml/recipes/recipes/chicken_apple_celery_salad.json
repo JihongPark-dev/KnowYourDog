@@ -1,0 +1,80 @@
+{
+  "id": "chicken_apple_celery_salad",
+  "status": "draft",
+  "title": "Chicken, apple & celery salad",
+  "summary": "A quick chopped salad of plain chicken, crisp apple and celery to add to a meal.",
+  "kind": "topper",
+  "ingredients": [
+    {
+      "ingredient": "chicken_breast",
+      "grams": 80,
+      "note": "cooked, boneless, skinless, unseasoned"
+    },
+    {
+      "ingredient": "apple",
+      "grams": 60,
+      "note": "core and seeds removed"
+    },
+    {
+      "ingredient": "celery",
+      "grams": 30,
+      "note": "strings removed"
+    }
+  ],
+  "steps": [
+    "Dice leftover plain chicken small.",
+    "Core the apple, remove every seed and dice it with the celery.",
+    "Mix and spoon a little over your dog's food."
+  ],
+  "active_minutes": 10,
+  "passive_minutes": 0,
+  "yield": {
+    "count": 6,
+    "unit": "portion"
+  },
+  "life_stages": [
+    "adult",
+    "senior"
+  ],
+  "tags": [
+    "no_cook",
+    "high_protein",
+    "crunchy"
+  ],
+  "storage": "Keep covered in the fridge and use within 3 days.",
+  "sources": {
+    "akc_chicken": {
+      "title": "AKC: Can Dogs Eat Chicken?",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-chicken/"
+    },
+    "akc_apple": {
+      "title": "AKC: Can Dogs Eat Apples? How to Safely Feed Apples to Dogs",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-apples/"
+    },
+    "akc_celery": {
+      "title": "AKC: Can Dogs Eat Celery? Benefits, Risks, and Serving Tips",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-celery/"
+    }
+  },
+  "safety_notes": [
+    {
+      "text": "Use plain cooked chicken: boneless, skinless and unseasoned.",
+      "src": [
+        "akc_chicken"
+      ]
+    },
+    {
+      "text": "Remove the apple core and seeds.",
+      "src": [
+        "akc_apple"
+      ]
+    },
+    {
+      "text": "Cut celery into bite-size pieces to prevent choking.",
+      "src": [
+        "akc_celery"
+      ]
+    }
+  ],
+  "image_prompt": "A small bowl of diced chicken, pale apple cubes and green celery pieces."
+}

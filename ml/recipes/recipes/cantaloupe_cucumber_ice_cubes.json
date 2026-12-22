@@ -1,0 +1,77 @@
+{
+  "id": "cantaloupe_cucumber_ice_cubes",
+  "status": "draft",
+  "title": "Cantaloupe & cucumber ice cubes",
+  "summary": "Light, hydrating ice cubes of cantaloupe and cucumber for drooping summer days.",
+  "kind": "treat",
+  "ingredients": [
+    {
+      "ingredient": "cantaloupe",
+      "grams": 200,
+      "note": "no rind or seeds"
+    },
+    {
+      "ingredient": "cucumber",
+      "grams": 150
+    },
+    {
+      "ingredient": "water",
+      "grams": 150
+    }
+  ],
+  "steps": [
+    "Scoop out the cantaloupe seeds and cut the flesh away from the rind.",
+    "Wash the cucumber and cut it into chunks.",
+    "Blend the cantaloupe, cucumber and water until smooth.",
+    "Pour into an ice-cube tray and freeze until solid, at least 4 hours."
+  ],
+  "active_minutes": 10,
+  "passive_minutes": 240,
+  "yield": {
+    "count": 15,
+    "unit": "cube"
+  },
+  "life_stages": [
+    "adult",
+    "senior"
+  ],
+  "tags": [
+    "frozen",
+    "no_cook",
+    "summer",
+    "low_calorie",
+    "make_ahead"
+  ],
+  "storage": "Keep frozen in a sealed container; use within a month.",
+  "sources": {
+    "akc_cantaloupe": {
+      "title": "AKC: Can Dogs Eat Cantaloupe?",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-cantaloupe/"
+    },
+    "akc_cucumber": {
+      "title": "AKC: Can Dogs Eat Cucumbers?",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-cucumbers/"
+    }
+  },
+  "safety_notes": [
+    {
+      "text": "Remove the cantaloupe rind and seeds first.",
+      "src": [
+        "akc_cantaloupe"
+      ]
+    },
+    {
+      "text": "Cantaloupe is sugary; keep portions small and ask your vet first if your dog is diabetic.",
+      "src": [
+        "akc_cantaloupe"
+      ]
+    },
+    {
+      "text": "Cucumber is very low in calories and hydrating.",
+      "src": [
+        "akc_cucumber"
+      ]
+    }
+  ],
+  "image_prompt": "Pale green-orange ice cubes in a glass dish with cucumber slices and a wedge of cantaloupe beside them, bright summer light."
+}

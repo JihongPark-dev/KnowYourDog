@@ -1,0 +1,229 @@
+{
+  "id": "pug",
+  "status": "verified",
+  "reviewed_by": "JihongPark-dev (provisional: owner sign-off, not checked line by line)",
+  "reviewed_on": "2026-12-20",
+  "sources": {
+    "fci": {
+      "title": "FCI breed standard No. 253: Pug",
+      "url": "https://www.fci.be/Nomenclature/Standards/253g09-en.pdf"
+    },
+    "rkc": {
+      "title": "The Royal Kennel Club: Pug breed information",
+      "url": "https://www.royalkennelclub.com/search/breeds-a-to-z/breeds/toy/pug/"
+    },
+    "ckc": {
+      "title": "Canadian Kennel Club: Pug breed information",
+      "url": "https://www.ckc.ca/en/breed/pug/"
+    },
+    "akc": {
+      "title": "American Kennel Club: Pug breed information",
+      "url": "https://www.akc.org/dog-breeds/pug/"
+    }
+  },
+  "facts": {
+    "weight_kg": {
+      "value": [6.3, 8.1],
+      "src": [
+        "fci"
+      ],
+      "auto": true
+    },
+    "origin": {
+      "value": "China (breed patronage: Great Britain)",
+      "src": [
+        "fci"
+      ],
+      "auto": true
+    },
+    "bred_for": {
+      "value": "Companion dog, bred purely for company",
+      "src": [
+        "fci",
+        "rkc"
+      ]
+    },
+    "energy": {
+      "value": "moderate",
+      "src": [
+        "rkc"
+      ],
+      "auto": true
+    },
+    "grooming": {
+      "value": "low",
+      "src": [
+        "rkc"
+      ],
+      "auto": true
+    },
+    "temperament": {
+      "value": "Charming, even-tempered, happy and lively",
+      "src": [
+        "fci"
+      ]
+    },
+    "coat": {
+      "value": "Fine, smooth, soft, short glossy coat; silver, apricot, fawn or black with a black mask",
+      "src": [
+        "fci"
+      ]
+    },
+    "lifespan_years": {
+      "value": [13, 15],
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "barking": {
+      "value": "low",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "shedding": {
+      "value": "high",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "trainability": {
+      "value": "high",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    }
+  },
+  "health": [
+    {
+      "condition": "Recommended health screening",
+      "note": "Breeding dogs of this breed are recommended to have: Breathing testing (for brachycephalic obstructive airway syndrome (BOAS)) using the KC Respiratory Function Grading scheme; DNA test for Pug dog encephalitis (PDE); Eye testing using the BVA/KC/ISDS Eye Scheme; Hip testing (for hip dysplasia) using the BVA/KC Hip Dysplasia Scheme. Ask the breeder for results.",
+      "src": [
+        "rkc"
+      ],
+      "auto": true
+    }
+  ],
+  "fun_facts": [
+    {
+      "text": "Pugs are described by the Latin motto 'multum in parvo': a lot of dog in a small body.",
+      "src": [
+        "fci",
+        "rkc"
+      ]
+    },
+    {
+      "text": "Dutch East India Company traders are thought to have brought Pugs from China to the Netherlands in the 1500s.",
+      "src": [
+        "fci",
+        "rkc"
+      ]
+    },
+    {
+      "text": "Until 1877, Pugs in England came only in fawn; that year a black pair was brought over from the East.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "The Pug's story probably starts in ancient China around 600 BC.",
+      "src": [
+        "ckc"
+      ]
+    },
+    {
+      "text": "Mealtime is a Pug's favourite part of the day, and it gains weight easily, so treats should be rationed.",
+      "src": [
+        "ckc"
+      ]
+    },
+    {
+      "text": "Pugs range from couch potatoes to quite athletic dogs, but most are content with a short walk, some play and a nap.",
+      "src": [
+        "ckc"
+      ]
+    },
+    {
+      "text": "With patient training, Pugs compete in obedience, rally, agility, scent work and tracking.",
+      "src": [
+        "ckc"
+      ]
+    },
+    {
+      "text": "Pugs overheat easily, so take extra care in hot weather.",
+      "src": [
+        "ckc"
+      ]
+    }
+  ],
+  "_review_links": [
+    "https://en.wikipedia.org/wiki/Pug"
+  ],
+  "_review_notes": "Drafted from the FCI standard and/or Royal Kennel Club page. FCI gives only weight; Wikidata height and lifespan removed (RKC lifespan 'over 10 years'). RKC page has extra brachycephalic (BOAS, skin folds, eyes, teeth) guidance a reviewer may want to add as health notes.",
+  "_extracted": {
+    "fci": {
+      "brief historical summary": "A certain amount of speculation has taken place regarding the origin of this breed, which would seem to have come from the Orient. His home country is listed as China, where snub-nosed dogs have always been in favour. He found his way to Europe with traders of the Dutch East India Company and as far back as the 1500s was being admired in the Netherlands. In fact, the Pug became the symbol for the royal patriots. The Pug arrived in England when William III came to the throne. Until 1877 the breed was seen here only in fawn but in that year a black pair was introduced from the Orient.",
+      "temperament": "Great charm, dignity and intelligence. Even-tempered, happy and lively disposition. HEAD Relatively large and in proportion to body, round, not apple-headed. CRANIAL REGION: Skull: With no indentation. Wrinkles on forehead clearly defined without exaggeration. FACIAL REGION: Nose: Black with fairly large well opened nostrils. Pinched nostrils and heavy over nose wrinkle is unacceptable . Muzzle: Relatively short, blunt, square, not upfaced. Eyes or nose never adversely affected or obscured by over nose wrinkle. Jaws / Teeth: Slightly undershot. Wide lower jaw with incisors almost in a straight line. Wry mouth, teeth or tongue showing all highly undesirable. EYES: Dark, relatively large, round in shape, soft and solicitous in expression, very lustrous, and when excited, full of fire. Never protruding, exaggerated or showing white when looking straight ahead. Free from obvious eye problems. EARS: Thin, small, soft like black velvet. Two kinds – “Rose ear” - small drop-ear which folds over and back to reveal the burr. “Button ear” - ear flap folding forward, tip lying close to skull to cover opening. Preference given to latter.",
+      "general appearance": "Decidedly square and cobby, it is “multum in parvo” shown in compactness of form, well-knit proportions and hardness of muscle, but never to appear either low on legs or leggy.",
+      "coat": "Hair: Fine, smooth, soft, short and glossy, neither harsh, off standing nor woolly. Any stripping or trimming of the coat which alters the length, texture or outline should be penalised. Colour: Silver, apricot, fawn or black. Each clearly defined, to make contrast complete between colour, trace (black line extending from occiput to tail) and mask. Markings clearly defined. Muzzle or mask, ears, moles on cheeks, thumb mark or diamond on forehead and trace as black as possible. Any other colour or combination of colours unacceptable.",
+      "size and weight": "Weight: Ideal weight 6,3 – 8,1 kg. Should be hard of muscle but substance must not be confused with overweight."
+    },
+    "rkc": {
+      "Size": "Small",
+      "Exercise": "Up to 1 hour per day",
+      "Grooming": "Once a week",
+      "Coat length": "Short",
+      "Sheds": "Yes",
+      "Lifespan": "Over 10 years",
+      "Town or country": "Either"
+    },
+    "rkc_text": [
+      "The Chinese passion for short faced, small breeds might well have been responsible for the development of the Pug. It is thought that traders from the Dutch East India Company took dogs of this type from China back to the Netherlands in the 16th Century where they became very popular in court circles. When William of Orange succeeded to the English throne, his Pugs came with him and gained the attention of the aristocracy. Soon the breed gained popularity in court circles. In the 21st century he has maintained his popularity as a companion breed as a result of his great personality. He is the most substantial of the Toy breeds earning the descriptor ‘multum in parvo’ – a lot of dog in a small frame!",
+      "Pugs are affectionate, sociable dogs that thrive on human company and were bred purely as companions, not for work. They are typically friendly with strangers, good with children when interactions are supervised, and usually get along well with other dogs and household pets.",
+      "Despite their comical, easy-going reputation, Pugs are intelligent and can be strong-willed, which sometimes makes training a little slower than with more eager-to-please breeds. Positive, reward-based training works best, as Pugs are sensitive to tone and don't respond well to harsh handling.",
+      "They dislike being left alone for long periods and can be prone to separation anxiety, so they suit owners who are home for a good part of the day. Their exercise needs are modest (in line with the \"up to 1 hour per day\" noted above), but they still benefit from regular short walks and mental stimulation through play, as they can become bored, and occasionally food-motivated to the point of overeating, if under-stimulated.",
+      "Pug owners should be mindful that Pugs' flat-faced structure limits their tolerance for heat, humidity, and strenuous activity, so exercise should always be kept gentle and moderated in warm weather.",
+      "The Toy breeds are small companion or lap dogs. Many of the Toy breeds were bred for this capacity although some have been placed into this category simply due to their size. They should have friendly personalities and love attention. They do not need a large amount of exercise and some can be finicky eaters.",
+      "Category 4: Breeds with >30% registered NBS colours or more than 1000 NBS registrations per annum Read more about Colour Watch.",
+      "Non-breed-standard colour means that the colour is not accepted within the breed standard and whilst some dogs within the breed may be this colour, it is advised to only select a dog that fits within the breed standards for all points.",
+      "Colour is only one consideration when picking a breed or individual dog. Health and temperament should always be a priority over colour.",
+      "This breed also has a breed club health scheme, with further information available here",
+      "This breed can be affected by conformational concerns, more information can be found here.",
+      "You can also view the inbreeding coefficient calculation for a puppy's parents, or for a dog you're thinking of breeding from.",
+      "You can read more about the breeding for health framework here, and watch this space as we update and progress this framework to apply to your breed",
+      "Dogs with a flat, wide shaped head, are said to be brachycephalic (brachy, meaning short and cephalic, meaning head). This particular skull shape will often give these dogs a characteristic flattened face and a short muzzle. Although the shape of these dogs’ heads can make them look very cute, dogs with a very flat face and short muzzle have a higher risk of developing certain health issues associated with their features. Some of these issues are outlined below, but for more information on the health and welfare of flat-faced dogs, visit our brachycephalic hub.",
+      "The soft tissue in the nose and throat of some brachycephalic dogs may be excessive for the airways, making it difficult for them to breathe normally (causing heavy panting or noisy breathing). Some dogs may also have narrow nostrils making it even more difficult to breathe.",
+      "Some brachycephalic dogs may have an excess of skin, which creates folds, especially around the front of the face. These folds can make a warm, moist environment which is perfect for bacteria and yeast to grow, possibly leading to infection and severe itching.More information can be found in our article on skin problems in flat-faced dogs.",
+      "Dogs with a shortened skull will often have a shortened jaw, but the number and size of teeth will stay the same. This can mean that the teeth become overcrowded and can cause dental and gum problems.More information can be found on our advice page on how to take care of your dogs teeth.",
+      "Some brachycephalic dogs may have shallow eye sockets, causing their eyes to become more prominent and at a higher risk of trauma, ulcers and increasing the chance of them becoming dry and painful (due to not being able to blink properly).More information can be found in our article on eye problems in flat-faced dogs.",
+      "There are a number of The Royal Kennel Club's rules and regulations that may prevent a litter from being registered, find out about our general and breed specific breeding restrictions below.",
+      "The Royal Kennel Club will not register merle Pugs, including those imported from overseas. This is because the merle gene in this breed carries an increased risk of impaired hearing and sight problems.",
+      "Looking for a Pug? Explore our list of puppies and rescue dogs for sale near you.",
+      "Yes. Pugs are typically affectionate and playful, and their sturdy build makes them a popular choice for families with children, though all interactions between dogs and young children should be supervised.",
+      "No. Pugs have relatively low exercise needs, generally up to an hour a day split into shorter sessions, and shouldn't be over-exercised, particularly in hot weather, due to their brachycephalic (flat-faced) airways.",
+      "Yes, despite their short coat, Pugs are known to shed considerably and benefit from a weekly groom to manage loose hair.",
+      "Pugs are intelligent but can be independent-minded, so training may take patience. Positive reinforcement methods work best, and early socialisation is recommended."
+    ],
+    "ckc_text": {
+      "Summary": "Originating in China this toy dog is known to be an excellent companion, especially with children. It’s recognizable by it’s flat, wrinkled face and curly tail.",
+      "Origin": "The origin of the Pug as a breed probably begins in ancient China around 600 BC. Pugs are known for being extremely affectionate and are wonderful companions for people of all ages. They can live in the city or country, and as a single dog or in a multi-dog household. Feeding time is the favourite time of day and treats should be rationed as they tend to gain weight easily. Pugs do best in moderate climates but with proper care they can thrive anywhere. Pugs are wonderful companions and excellent watch dogs. Pugs are very trainable with patience and compete in every sport for which they are eligible, including obedience, rally-O, agility, scent dog and tracking.",
+      "Temperament": "The Pug is even tempered, displaying playfulness, dignity and an outgoing, lovable disposition.",
+      "Activity Level": "A pug adapts well to town or country living. Pugs can vary in activity level from couch potatoes to being quite athletic and energetic; however, most are happy with a short walk and a play in the yard, after which they will enjoy nap on the couch.",
+      "Coat": "The coat is fine, short, smooth and glossy.",
+      "Colour": "Black, Fawn",
+      "Grooming": "Gentle brushing keeps the coat shiny; whilst brushing once a day will keep the shedding to a minimum.",
+      "Training, Socialization & Breed Specific Traits": "Be watchful in extreme temperatures specifically heat, as the pug can easily overheat.",
+      "Health": "PDE (pug dog encephalitis) RFGS ( Respiratory Function Grading Scheme) for BOAS ( Brachycephalic Obstructive Airways Syndrome) ( Note: not available at the moment Canada wide)"
+    },
+    "akc_text": {
+      "Summary": "Once the mischievous companion of Chinese emperors, and later the mascot of Holland’s royal House of Orange, the small but solid Pug is today adored by his millions of fans around the world. Pugs live to love and to be loved in return.",
+      "General Appearance": "Symmetry and general appearance are decidedly square and cobby. A lean, leggy Pug and a dog with short legs and a long body are equally objectionable.",
+      "Coat": "The coat is fine, smooth, soft, short and glossy, neither hard nor woolly."
+    }
+  },
+  "_provisional": true
+}

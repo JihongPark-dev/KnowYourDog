@@ -1,0 +1,230 @@
+{
+  "id": "chesapeake_bay_retriever",
+  "status": "verified",
+  "reviewed_by": "JihongPark-dev (provisional: owner sign-off, not checked line by line)",
+  "reviewed_on": "2026-12-21",
+  "sources": {
+    "fci": {
+      "title": "FCI breed standard No. 263: Chesapeake Bay Retriever",
+      "url": "https://www.fci.be/Nomenclature/Standards/263g08-en.pdf"
+    },
+    "rkc": {
+      "title": "The Royal Kennel Club: Chesapeake Bay Retriever breed information",
+      "url": "https://www.royalkennelclub.com/search/breeds-a-to-z/breeds/gundog/retriever-chesapeake-bay/"
+    },
+    "ckc": {
+      "title": "Canadian Kennel Club: Chesapeake Bay Retriever breed information",
+      "url": "https://www.ckc.ca/en/breed/chesapeake-bay-retriever/"
+    },
+    "akc": {
+      "title": "American Kennel Club: Chesapeake Bay Retriever breed information",
+      "url": "https://www.akc.org/dog-breeds/chesapeake-bay-retriever/"
+    }
+  },
+  "facts": {
+    "bred_for": {
+      "value": "Waterfowl retriever, equally at home on land and in water",
+      "src": [
+        "fci"
+      ]
+    },
+    "height_cm": {
+      "value": [53.0, 66.0],
+      "src": [
+        "fci"
+      ],
+      "auto": true
+    },
+    "weight_kg": {
+      "value": [25.0, 36.5],
+      "src": [
+        "fci"
+      ],
+      "auto": true
+    },
+    "origin": {
+      "value": "USA (Chesapeake Bay)",
+      "src": [
+        "fci"
+      ]
+    },
+    "temperament": {
+      "value": "Bright, happy, intelligent and affectionately protective",
+      "src": [
+        "fci"
+      ]
+    },
+    "coat": {
+      "value": "Short, harsh, wavy, oily outer coat over a dense woolly undercoat; brown, sedge or deadgrass",
+      "src": [
+        "fci"
+      ]
+    },
+    "energy": {
+      "value": "high",
+      "src": [
+        "rkc"
+      ],
+      "auto": true
+    },
+    "grooming": {
+      "value": "low",
+      "src": [
+        "rkc"
+      ],
+      "auto": true
+    },
+    "lifespan_years": {
+      "value": [10, 13],
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "barking": {
+      "value": "moderate",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "shedding": {
+      "value": "moderate",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "trainability": {
+      "value": "high",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    }
+  },
+  "health": [
+    {
+      "condition": "Recommended health screening",
+      "note": "Breeding dogs of this breed are recommended to have: DNA test for Degenerative myelopathy (DM); DNA test for Progressive retinal atrophy (prcd-PRA); Elbow testing (for elbow dysplasia) using the BVA/RKC Elbow Dysplasia Scheme; Eye testing using the BVA/RKC/ISDS Eye Scheme; Hip testing (for hip dysplasia) using the BVA/RKC Hip Dysplasia Scheme. Ask the breeder for results.",
+      "src": [
+        "rkc"
+      ],
+      "auto": true
+    }
+  ],
+  "fun_facts": [
+    {
+      "text": "It was developed around the Chesapeake Bay to retrieve waterfowl in harsh weather, sometimes having to break through ice.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "Its oily coat repels water much like a duck's feathers; after a shake the dog is only slightly damp.",
+      "src": [
+        "fci",
+        "ckc"
+      ]
+    },
+    {
+      "text": "Its coat colour is meant to blend in with its working surroundings: shades of brown, sedge or 'deadgrass'.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "Its jaws are built to carry large game birds with a gentle, easy hold.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "In the show ring, 'honourable scars' from work are not held against a Chesapeake.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "Its hindquarters are as high as, or slightly higher than, its shoulders.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "It shares some ancestry with the Labrador: Newfoundland dogs are thought to have been crossed with retrievers to found the breed.",
+      "src": [
+        "rkc"
+      ]
+    },
+    {
+      "text": "Sturdier than a Labrador, it is known for strength, stamina and legendary skill at retrieving ducks.",
+      "src": [
+        "rkc"
+      ]
+    },
+    {
+      "text": "The breed traces back to an 1807 shipwreck off Maryland: two rescued Newfoundland pups, Sailor and Canton, were bred with local sporting dogs.",
+      "src": [
+        "ckc"
+      ]
+    },
+    {
+      "text": "The Chessie has always been prized for what it can do rather than for its looks.",
+      "src": [
+        "ckc"
+      ]
+    }
+  ],
+  "_extracted": {
+    "fci": {
+      "temperament": "The Chesapeake is valued for its bright and happy disposition, intelligence, quiet good sense, and affectionate protective nature. Courage, willingness to work, alertness, nose, intelligence, love of water, general quality and, most of all, disposition should be given primary consideration in the selection and breeding of the Chesapeake Bay Retriever. Extreme shyness or extreme aggressive tendencies are not desirable in the breed either as a gun dog or companion.",
+      "general appearance": "Equally proficient on land and in the water, the Chesapeake Bay Retriever was developed along the Chesapeake Bay to hunt waterfowl under the most adverse weather and water conditions, often having to break ice during the course of many strenuous multiple retrieves. Frequently the Chesapeake must face wind, tide and long cold swims in its work. The breed's characteristics are specifically suited to enable the Chesapeake to function with ease, efficiency and endurance. In head, the Chesapeake's skull is broad and round with a medium stop. The jaws should be of sufficient length and strength to carry large game birds with an easy, tender hold. The double coat consists of a short, harsh, wavy outer coat and a dense, fine, wooly undercoat containing an abundance of natural oil and is ideally suited for the icy rugged conditions of weather the Chesapeake often works in. In body, the Chesapeake is a strong, well-balanced, powerfully built animal of moderate size and medium length in body and leg, deep and wide in chest, the shoulders built with full liberty of movement, and with no tendency to weakness in any feature, particularly the rear. The power though, should not be at the expense of agility or stamina. Size and substance should not be excessive as this is a working retriever of an active nature. Distinctive features include eyes that are very clear, of yellowish or amber hue, hindquarters as high or a trifle higher than the shoulders, and a double coat which tends to wave on ",
+      "coat": "Hair: Coat should be thick and short, nowhere over 1 1/2 inches (4 cm) long, with a dense, fine, woolly undercoat. Hair on the face and legs should be very short and straight with a tendency to wave on the shoulders, neck, back and loins only. Moderate feathering on rear of hindquarters and tail is permissible. The texture of the Chespeake's coat is very important, as the Chesapeake is used for hunting under all sorts of adverse weather conditions, often working in ice and snow. The oil in the harsh outer coat and woolly undercoat is of extreme value in preventing the cold water from reaching the Chesapeake's skin and aids in quick drying. A Chesapeake's coat should resist the water in the same way that a duck's feathers do. When the Chesapeake leaves the water and shakes, the coat should not hold water at all, being merely moist. Colour: The colour of the Chesapeake Bay Retriever must be as nearly that of its working surroundings as possible. Any colour of brown, sedge or deadgrass is acceptable, self-coloured Chesapeakes being preferred. One colour is not to be preferred over another. A white spot on the breast, belly, toes, or back of the feet (immediately above the large pad) is permissible, but the smaller the spot the better, solid coloured preferred. The colour of the coat and its texture must be given every consideration when judging on the bench or in the ring. Honorable scars are not to be penalized.",
+      "size and weight": "Height at the withers: Males should measure 23 to 26 inches; (58 - 66cm). Females should measure 21 to 24 inches; (53 - 61cm). Oversized or undersized animals are to be severely penalized. Weight: Males should weigh 65 to 80 pounds (29,5-36,5kg); females should weigh 55 to 70 pounds (25-32kg)."
+    },
+    "rkc": {
+      "Size": "Large",
+      "Exercise": "More than 2 hours per day",
+      "Grooming": "Once a week",
+      "Coat length": "Short",
+      "Sheds": "Yes",
+      "Lifespan": "Over 10 years",
+      "Town or country": "Country"
+    },
+    "rkc_text": [
+      "The Chesapeake Bay Retriever shares some common ancestry with the Labrador as its thought that Newfoundland dogs were mated to Retrievers to form the basis of the breed. The crossing produced dogs with the water abilities of the Newfoundland combined with retrieving skills. Unique amongst the Retrievers for his coat of camouflage colour - sedge, dead grass or straw colour, and which has a thick undercoat and a harsh oily top coat giving him essential protection for working in the icy Atlantic waters of Chesapeake Bay. More substantial than the Labrador, the Chesapeake Bay is renowned for his strength and stamina and his love of working. His duck retrieving skills are legendary.",
+      "Dogs that were originally trained to find live game and/or to retrieve game that had been shot and wounded. This group is divided into four categories - Retrievers, Spaniels, Hunt/Point/Retrieve, Pointers and Setters - although many of the breeds are capable of doing the same work as the other sub-groups. They make good companions, their temperament making them ideal all-round family dogs.",
+      "Category 0: Breeds with no NBS colour registration options. Read more about Colour Watch.",
+      "Non-breed-standard colour means that the colour is not accepted within the breed standard and whilst some dogs within the breed may be this colour it is advised to only select a dog that fits within the breed standards for all points.",
+      "Colour is only one consideration when picking a breed or individual dog, health and temperament should always be a priority over colour.",
+      "You can also view the inbreeding coefficient calculation for a puppy's parents, or for a dog you're thinking of breeding from.",
+      "You can read more about the breeding for health framework here, and watch this space as we update and progress this framework to apply to your breed",
+      "Currently no points of concern specific to this breed have been identified for special attention by judges, other than those covered routinely by The Royal Kennel Club's breed standard.",
+      "There are a number of The Royal Kennel Club's rules and regulations that may prevent a litter from being registered, find out about our general and breed specific breeding restrictions below.",
+      "There are not currently any additional breed specific restrictions in place for this breed.",
+      "Looking for a Retriever (Chesapeake Bay)? Explore our list of puppies and rescue dogs for sale near you.",
+      "Use our Find a Club service to locate a breed club who can offer support and advice for the breed you're interested in.",
+      "The Royal Kennel Club's Find a Puppy service connects you with breeders who have puppies available. Search our register, and let's help you find your new best friend.",
+      "At Royal Kennel Club Pet Insurance, we want you to focus on getting the best possible treatment for your dog without worrying about the cost."
+    ],
+    "ckc_text": {
+      "Summary": "Developed in the northeastern United States during the 1800s to hunt the harsh conditions of Chesapeake Bay, the Chesapeake is a handsome, powerful retriever that is equally proficient on land and in water. Devoted to their families and somewhat reserved",
+      "Origin": "The history of the Chesapeake Bay Retriever began in 1807 with the wreck of a British ship off the coast of Maryland. Among the survivors were two Newfoundland pups, a male named ‘Sailor’ and a female later named ‘Canton’ in honour of the American rescue ship. Both proved to be excellent water retrievers and were mated to local sporting dogs that may have included both Curly and Flat-coated Retrievers among others. The breed that emerged from this mixture proved to be one without equal in cold and rough water. A powerful swimmer and an excellent duck retriever, the Chessie has always been valued for his talents rather than his appearance.",
+      "Temperament": "The breed is very intelligent and should display courage, alertness, a willingness to work and a happy disposition. Chesapeakes are devoted to their owners and their families, and often reserved around strangers.",
+      "Activity Level": "The breed is deeply endowed with a love of water. The strong, powerfully built Chessie exhibits a great deal of stamina and agility. This breed does best in country or seaside settings with lots of outdoor exercise.",
+      "Coat": "The coat is the breed’s most distinctive feature. The harsh, thick and short outer coat is slightly oily and has a tendency to wave. The soft undercoat also has an oily feel to it. The result is that a Chessie’s coat resists water much like a duck’s feathers. One good shake after a plunge into an icy bay and the Chessie’s coat is almost dry.",
+      "Colour": "Brown, Dark brown, Dark deadgrass, Deadgrass, Light brown, Light deadgrass, Sedge",
+      "Grooming": "A weekly brushing with a stiff slicker will help to remove dead hair.",
+      "Training, Socialization & Breed Specific Traits": "Socialization with people, other animals and situations are essential.",
+      "Health": "The CBRCC recommends that all males and females used for breeding be tested beforehand for Degenerative myelopathy (DM), Exercise-induced collapse (EIC), Progressive retinal atrophy (PRA), hip and elbow dysplasia, and have regular eye checks."
+    },
+    "akc_text": {
+      "Summary": "The Chesapeake Bay Retriever, peerless duck dog of the Mid-Atlantic, is an American original who embodies the classic traits of a good retriever: loyal, upbeat, affectionate, and tireless. The Chessie is famous for his waterproof coat.",
+      "General Appearance": "The breed's characteristics are specifically suited to enable the Chesapeake to function with ease, efficiency and endurance. In head, the Chesapeake's skull is broad and round with a medium stop. The jaws should be of sufficient length and strength to carry large game birds with an easy, tender hold. The double coat consists of a short, harsh, wavy outer coat and a dense, fine, wooly undercoat containing an abundance of natural oil and is ideally suited for the icy rugged conditions of weather the Chesapeake often works in. In body, the Chesapeake is a strong, well-balanced, powerfully built animal of moderate size and medium length in body and leg, deep and wide in chest, the shoulders built with full liberty of movement, and with no tendency to weakness in any feature, particularly the rear.",
+      "Coat": "Coat should be thick and short, nowhere over 1_ inches long, with a dense fine wooly undercoat. Hair on the face and legs should be very short and straight with a tendency to wave on the shoulders, neck, back and loins only. Moderate feathering on rear of hindquarters and tail is permissible. The texture of the Chesapeake's coat is very important, as the Chesapeake is used for hunting under all sorts of adverse weather conditions, often working in ice and snow. The oil in the harsh outer coat and wooly undercoat is of extreme value in preventing the cold water from reaching the Chesapeake's skin and aids in quick drying. A Chesapeake's coat should resist the water in the same way that a duck's feathers do. When the Chesapeake leaves the water and shakes, the coat should not hold water at all, being merely moist. Disqualifications: A coat that is curly or has a tendency to curl all over the body must be disqualified. Feathering on the tail or legs over 1_ inches long must be disqualified."
+    }
+  },
+  "_review_notes": "Drafted from the FCI standard. No RKC source; no lifespan source.",
+  "_provisional": true
+}

@@ -1,0 +1,224 @@
+{
+  "id": "entlebucher",
+  "status": "verified",
+  "reviewed_by": "JihongPark-dev (provisional: owner sign-off, not checked line by line)",
+  "reviewed_on": "2026-12-21",
+  "sources": {
+    "fci": {
+      "title": "FCI breed standard No. 47: Entlebucher Sennenhund",
+      "url": "https://www.fci.be/Nomenclature/Standards/047g02-en.pdf"
+    },
+    "rkc": {
+      "title": "The Royal Kennel Club: Entlebucher Mountain Dog breed information",
+      "url": "https://www.royalkennelclub.com/search/breeds-a-to-z/breeds/working/entlebucher-mountain-dog-imp/"
+    },
+    "ckc": {
+      "title": "Canadian Kennel Club: Entlebucher Mountain Dog breed information",
+      "url": "https://www.ckc.ca/en/breed/entlebucher-mountain-dog/"
+    },
+    "akc": {
+      "title": "American Kennel Club: Entlebucher Mountain Dog breed information",
+      "url": "https://www.akc.org/dog-breeds/entlebucher-mountain-dog/"
+    }
+  },
+  "facts": {
+    "origin": {
+      "value": "Switzerland",
+      "src": [
+        "fci"
+      ],
+      "auto": true
+    },
+    "bred_for": {
+      "value": "Cattle-driving, watch and farm dog, traditionally bringing cows down from mountain pastures; today also a family dog",
+      "src": [
+        "fci",
+        "rkc"
+      ]
+    },
+    "energy": {
+      "value": "moderate",
+      "src": [
+        "rkc"
+      ],
+      "auto": true
+    },
+    "grooming": {
+      "value": "low",
+      "src": [
+        "rkc"
+      ],
+      "auto": true
+    },
+    "height_cm": {
+      "value": [42, 50],
+      "src": [
+        "fci"
+      ]
+    },
+    "temperament": {
+      "value": "Lively, confident and fearless; devoted to its family, a little wary of strangers",
+      "src": [
+        "fci"
+      ]
+    },
+    "coat": {
+      "value": "Short, harsh, shiny topcoat over a dense undercoat; tricolour black with tan and white markings",
+      "src": [
+        "fci"
+      ]
+    },
+    "lifespan_years": {
+      "value": [11, 13],
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "barking": {
+      "value": "moderate",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "shedding": {
+      "value": "moderate",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "trainability": {
+      "value": "moderate",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    }
+  },
+  "health": [
+    {
+      "condition": "Recommended health screening",
+      "note": "Breeding dogs of this breed are recommended to have: DNA test for progressive retinal atrophy (prcd-PRA); Hip testing (for hip dysplasia) using the BVA/KC Hip Dysplasia Scheme. Ask the breeder for results.",
+      "src": [
+        "rkc"
+      ],
+      "auto": true
+    }
+  ],
+  "fun_facts": [
+    {
+      "text": "Of the four Swiss mountain dog breeds, the Entlebucher is the most compact.",
+      "src": [
+        "fci",
+        "rkc",
+        "ckc"
+      ]
+    },
+    {
+      "text": "It is named after the Entlebuch valley, in the Lucerne and Bern region of Switzerland.",
+      "src": [
+        "fci",
+        "rkc"
+      ]
+    },
+    {
+      "text": "Some puppies are born with a natural bobtail; a long tail and a bobtail are equally accepted.",
+      "src": [
+        "fci",
+        "rkc"
+      ]
+    },
+    {
+      "text": "It was first described as the 'Entlibucherhund' in 1889, yet for years no one distinguished it from the Appenzell cattle dog.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "In 1913 four of these small bobtailed herders were shown to Prof. Albert Heim at Langenthal and entered in the Swiss stud book as the fourth Mountain Dog breed.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "Its breed standard describes it as a watchdog that can't be bribed.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "Fans call them 'Entles', pronounced 'ent-lees'.",
+      "src": [
+        "ckc"
+      ]
+    },
+    {
+      "text": "It is almost self-cleaning: it licks dried mud from its coat and leaves it in a small pile where it rests.",
+      "src": [
+        "ckc"
+      ]
+    },
+    {
+      "text": "A keen player, an Entlebucher can clear a barrier of about 1.5 m (5 ft) to get a lost ball and will fetch until worn out.",
+      "src": [
+        "ckc"
+      ]
+    },
+    {
+      "text": "Once the alpine herdsman's helper, it could herd, guard and even pull a milk cart.",
+      "src": [
+        "ckc"
+      ]
+    }
+  ],
+  "_extracted": {
+    "fci": {
+      "temperament": "Lively, high-spirited, self- assured and fearless. Good-natured and devoted towards people familiar to him, slightly suspicious of strangers. Cannot be bribed as a watch dog. Cheerful and capable of learning.",
+      "general appearance": "Only just medium-sized, compactly built dog of slightly elongated shape. Tricolour like all the Swiss Mountain and Cattle Dogs, very agile and deft; alert, clever and friendly facial expression."
+    },
+    "rkc": {
+      "Size": "Medium",
+      "Exercise": "Up to 1 hour per day",
+      "Grooming": "Once a week",
+      "Coat length": "Short",
+      "Sheds": "Yes",
+      "Lifespan": "Over 12 years",
+      "Town or country": "Either"
+    },
+    "rkc_text": [
+      "The Entlebucher is the smallest of the four breeds of Swiss Mountain Dog. He carries the same tricolour coat pattern, but his coat is close fitting and dense. His tail may be long or naturally bobbed. He was traditionally used as a herding dog bringing the cows down from the mountain pastures.",
+      "He takes his name from the Entlebuch Valley in Switzerland and was first recognised as a separate breed in 1923 with the first Standard published in 1927.",
+      "Over the centuries these dogs were selectively bred to become guards and search and rescue dogs. Arguably, the working group consists of some of the most heroic canines in the world, aiding humans in many walks of life, including the Boxer, Great Dane and St. Bernard. This group consists of the real specialists in their field who excel in their line of work.",
+      "Category 0: Breeds with no NBS colour registration options. Read more about Colour Watch.",
+      "Colour is only one consideration when picking a breed or individual dog, health and temperament should always be a priority over colour.",
+      "You can also view the inbreeding coefficient calculation for a puppy's parents, or for a dog you're thinking of breeding from.",
+      "You can read more about the breeding for health framework here, and watch this space as we update and progress this framework to apply to your breed",
+      "There are not currently any additional breed specific restrictions in place for this breed.",
+      "Currently no points of concern specific to this breed have been identified for special attention by judges, other than those covered routinely by The Kennel Club breed standard.",
+      "Looking for an Entlebucher Mountain Dog (Imp)? Explore our list of puppies and rescue dogs for sale near you.",
+      "Use our Find a Club service to locate a breed club who can offer support and advice for the breed you're interested in.",
+      "The Royal Kennel Club's Find a Puppy service connects you with breeders who have puppies available. Search our register, and let's help you find your new best friend.",
+      "At Royal Kennel Club Pet Insurance, we want you to focus on getting the best possible treatment for your dog without worrying about the cost."
+    ],
+    "ckc_text": {
+      "Summary": "The EMD is a medium sized, strongly muscled and energetic dog. Their short, top coat is shiny black with symmetrical markings of white on blaze, muzzle, chest and feet, with fawn to mahogany present on eyebrows and between black & white markings.",
+      "Origin": "The Entlebucher is believed to have descended the Mollossoids, an ancient, large, mastiff-type dog of the Roman Empire. First recognized in 1913, it is the smallest of the Swiss Mountain Dog breeds. The Entlebucher Sennenhund, once the alpine herdsman’s companion, is a versatile breed capable of herding, guarding and pulling a milk wagon.",
+      "Temperament": "Entles (ent-lees), are active, friendly dogs, devoted to their families. Entlebuchers can be reserved with strangers, and puppies must be well socialized to adapt well to life with humans. Boisterously enthusiastic, these confident, lively, persistent dogs are highly intelligent, versatile and almost tireless companions.",
+      "Activity Level": "This high energy breed loves to play, can easily clear a 5 foot barrier to retrieve a lost ball and will fetch to the point of exhaustion. Entlebuchers excel at competitive dog sports such as agility, FastCat and Barn Hunt but equally enjoy quiet hikes with their owner.",
+      "Coat": "Entlebuchers have a double coat. The topcoat is short, dense, hard and glossy with a brush of hair on the underside of the tail. The undercoat is dense or varying colour, most obvious along the flanks.",
+      "Colour": "Black brown & white, Black fawn & white, Black rust & white, Black tan & white, Black, yellow & white",
+      "Grooming": "The breed is almost self-cleaning, licking the dried mud off their coats and leaving it in a little pile by their resting spot. While they do not require much brushing they love to be stroked and fussed over.",
+      "Training, Socialization & Breed Specific Traits": "As a high energy, herding dog, early socialization is critical to a happy, peaceful life with an Entlebucher. Puppies should be exposed to all sounds, sights, smells, textures and experiences prior to leaving their mother’s care. Exposures should be short, positive and comfortable for the pup, with the dam close by for psychological support.",
+      "Health": "Entlebuchers are generally sturdy, healthy dogs, stoic about pain. Health testing of breeding dogs should include xrays of hips, elbows and patellas, DNA testing for PRA-prcd and an annual eye exam (CAER and gonioscopy) to watch for developing problems. They are prone to ectopic ureter; any dribbling urine should be thoroughly investigated."
+    },
+    "akc_text": {
+      "Summary": "The Entlebucher Mountain Dog, tricolor “Laughing Dog” of the Swiss Alps, is a rugged and determined mover of cattle. These spirited, energetic workers and athletes are independent problem solvers and are happiest with a job to perform.",
+      "General Appearance": "The Entlebucher is a compact, strongly muscled, elongated drover with ample bone. He has a short, hard and shiny coat, bright black with symmetrical markings of pure white on blaze, muzzle, chest, and feet; shades of rich fawn to mahogany are present on the eyebrows and between the black and white markings.",
+      "Coat": "Double coat. Topcoat short, close fitting, harsh and shiny. Undercoat dense; of varying color. Wavy or soft coat tolerated but not preferred. Disqualifying fault: Single coat."
+    }
+  },
+  "_review_notes": "Drafted from the FCI standard and Royal Kennel Club page. Weight omitted: FCI gives no weight. Height = FCI 42-50 cm (tolerances up to 52/50 cm ignored). Lifespan omitted: RKC only states 'Over 12 years'.",
+  "_provisional": true
+}

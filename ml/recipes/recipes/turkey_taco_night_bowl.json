@@ -1,0 +1,91 @@
+{
+  "id": "turkey_taco_night_bowl",
+  "status": "draft",
+  "title": "Turkey taco-night bowl",
+  "summary": "A spice-free taco bowl of rice, turkey, red pepper and lettuce with a cilantro leaf garnish, for an occasional meal swap.",
+  "kind": "special_meal",
+  "ingredients": [
+    {
+      "ingredient": "turkey_breast",
+      "grams": 150,
+      "note": "cooked, skinless, boneless, diced small"
+    },
+    {
+      "ingredient": "white_rice",
+      "grams": 160,
+      "note": "cooked"
+    },
+    {
+      "ingredient": "bell_pepper",
+      "grams": 30,
+      "note": "red, no seeds or stem, diced small"
+    },
+    {
+      "ingredient": "lettuce",
+      "grams": 30,
+      "note": "washed, shredded"
+    },
+    {
+      "ingredient": "cilantro",
+      "grams": 2,
+      "note": "a few leaves, no stems"
+    }
+  ],
+  "steps": [
+    "Steam the diced pepper for 3 minutes until soft.",
+    "Layer rice, diced turkey, pepper and shredded lettuce in 4 bowls.",
+    "Tear one or two cilantro leaves over each bowl.",
+    "Serve it now and then in place of part of a regular meal; it is not a complete diet."
+  ],
+  "active_minutes": 10,
+  "passive_minutes": 5,
+  "yield": {
+    "count": 4,
+    "unit": "portion"
+  },
+  "life_stages": [
+    "adult",
+    "senior"
+  ],
+  "tags": [
+    "no_cook",
+    "high_protein",
+    "summer"
+  ],
+  "storage": "Refrigerate in a sealed container and use within 3 days.",
+  "sources": {
+    "akc_turkey": {
+      "title": "AKC: Can Dogs Eat Turkey? Benefits, Risks, and Safety Tips",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-turkey/"
+    },
+    "akc_bell_peppers": {
+      "title": "AKC: Can Dogs Eat Bell Peppers? Benefits, Risks, and Serving Tips",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-bell-peppers/"
+    },
+    "akc_cilantro": {
+      "title": "AKC: Can Dogs Eat Cilantro?",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-cilantro/"
+    }
+  },
+  "safety_notes": [
+    {
+      "text": "Take off the turkey skin and fat and check there are no bones.",
+      "src": [
+        "akc_turkey"
+      ]
+    },
+    {
+      "text": "Remove the pepper's seeds and stem, keep the share small, and never use spicy peppers.",
+      "src": [
+        "akc_bell_peppers"
+      ]
+    },
+    {
+      "text": "Add just a few leaves and no stems; too much can upset the stomach.",
+      "src": [
+        "akc_cilantro"
+      ]
+    }
+  ],
+  "image_prompt": "A bowl of white rice with diced turkey, red pepper pieces, shredded lettuce and a couple of cilantro leaves."
+}

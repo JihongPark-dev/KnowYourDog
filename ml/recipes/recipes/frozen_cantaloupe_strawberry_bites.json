@@ -1,0 +1,66 @@
+{
+  "id": "frozen_cantaloupe_strawberry_bites",
+  "status": "draft",
+  "title": "Frozen cantaloupe & strawberry bites",
+  "summary": "Cantaloupe and strawberries blended and frozen into small peachy-pink bites.",
+  "kind": "treat",
+  "ingredients": [
+    {
+      "ingredient": "cantaloupe",
+      "grams": 150,
+      "note": "no rind or seeds"
+    },
+    {
+      "ingredient": "strawberries",
+      "grams": 80,
+      "note": "washed, hulled"
+    }
+  ],
+  "steps": [
+    "Blend the cantaloupe and strawberries until smooth.",
+    "Pour into a silicone mould with 10 small spaces and freeze for 3 hours.",
+    "Serve one at a time outdoors or on a mat, and stay nearby while your dog eats it."
+  ],
+  "active_minutes": 10,
+  "passive_minutes": 180,
+  "yield": {
+    "count": 10,
+    "unit": "bite"
+  },
+  "life_stages": [
+    "adult",
+    "senior"
+  ],
+  "tags": [
+    "frozen",
+    "no_cook",
+    "low_calorie",
+    "summer"
+  ],
+  "storage": "Keep frozen in a sealed container or bag and use within a month.",
+  "sources": {
+    "akc_cantaloupe": {
+      "title": "AKC: Can Dogs Eat Cantaloupe?",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-cantaloupe/"
+    },
+    "akc_strawberries": {
+      "title": "AKC: Can Dogs Eat Strawberries?",
+      "url": "https://www.akc.org/expert-advice/nutrition/natural-foods/feed-dog-strawberries/"
+    }
+  },
+  "safety_notes": [
+    {
+      "text": "Take off the rind and seeds; cantaloupe is sugary, so keep portions small.",
+      "src": [
+        "akc_cantaloupe"
+      ]
+    },
+    {
+      "text": "Wash strawberries and cut them into small pieces.",
+      "src": [
+        "akc_strawberries"
+      ]
+    }
+  ],
+  "image_prompt": "Small peach-pink frozen bites popped from a silicone mould, with a slice of cantaloupe beside them."
+}

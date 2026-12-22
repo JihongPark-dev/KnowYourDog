@@ -1,0 +1,70 @@
+{
+  "id": "frozen_peas_and_carrots_cups",
+  "status": "draft",
+  "title": "Frozen peas & carrots cups",
+  "summary": "Mini muffin-tin cups of green peas and diced carrot set in ice.",
+  "kind": "treat",
+  "ingredients": [
+    {
+      "ingredient": "peas",
+      "grams": 80,
+      "note": "frozen, cooked plain"
+    },
+    {
+      "ingredient": "carrot",
+      "grams": 80,
+      "note": "peeled, diced small, steamed"
+    },
+    {
+      "ingredient": "water",
+      "grams": 200
+    }
+  ],
+  "steps": [
+    "Steam the peas and carrot until just tender, then cool.",
+    "Divide between 12 mini-muffin cups, top up with water and freeze for 3 hours.",
+    "Pop out of the tin and serve one at a time; let it soften a minute for small dogs."
+  ],
+  "active_minutes": 10,
+  "passive_minutes": 180,
+  "yield": {
+    "count": 12,
+    "unit": "piece"
+  },
+  "life_stages": [
+    "adult",
+    "senior"
+  ],
+  "tags": [
+    "frozen",
+    "stovetop",
+    "low_calorie",
+    "summer"
+  ],
+  "storage": "Keep frozen in a sealed container or bag and use within a month.",
+  "sources": {
+    "akc_carrot": {
+      "title": "AKC: Can Dogs Eat Carrots? Are Carrots Good for Dogs? Can Dogs Have Carrots?",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-carrots/"
+    },
+    "akc_peas": {
+      "title": "AKC: Can Dogs Eat Peas?",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-peas/"
+    }
+  },
+  "safety_notes": [
+    {
+      "text": "Use fresh or frozen peas in small amounts; canned peas are too salty.",
+      "src": [
+        "akc_peas"
+      ]
+    },
+    {
+      "text": "Plain carrot is a low-calorie, crunchy vegetable for dogs.",
+      "src": [
+        "akc_carrot"
+      ]
+    }
+  ],
+  "image_prompt": "Round ice pucks packed with green peas and little orange carrot cubes, popped out of a mini muffin tin."
+}

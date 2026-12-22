@@ -1,0 +1,85 @@
+{
+  "id": "salmon_kedgeree_rice",
+  "status": "draft",
+  "title": "Salmon kedgeree-style rice",
+  "summary": "Plain rice with flaked salmon, peas and chopped egg, a spice-free take on kedgeree for an occasional meal swap.",
+  "kind": "special_meal",
+  "ingredients": [
+    {
+      "ingredient": "white_rice",
+      "grams": 200,
+      "note": "cooked"
+    },
+    {
+      "ingredient": "salmon",
+      "grams": 120,
+      "note": "cooked, boneless, flaked"
+    },
+    {
+      "ingredient": "peas",
+      "grams": 60,
+      "note": "frozen, cooked"
+    },
+    {
+      "ingredient": "egg",
+      "grams": 50,
+      "note": "1 egg, hard-boiled, chopped"
+    }
+  ],
+  "steps": [
+    "Bake or poach the salmon until cooked through, then flake it and remove every bone.",
+    "Hard-boil the egg for 10 minutes, cool, peel and chop it.",
+    "Fold the salmon, peas and egg gently into the warm rice and cool before serving.",
+    "Serve it now and then in place of part of a regular meal; it is not a complete diet."
+  ],
+  "active_minutes": 15,
+  "passive_minutes": 20,
+  "yield": {
+    "count": 4,
+    "unit": "portion"
+  },
+  "life_stages": [
+    "adult",
+    "senior"
+  ],
+  "tags": [
+    "stovetop",
+    "high_protein"
+  ],
+  "storage": "Refrigerate in a sealed container and use within 3 days.",
+  "sources": {
+    "akc_salmon": {
+      "title": "AKC: Can Dogs Eat Salmon?",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-salmon/"
+    },
+    "akc_eggs": {
+      "title": "AKC: Can Dogs Eat Eggs? Benefits, Risks, and How to Feed Them",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-eggs/"
+    },
+    "akc_peas": {
+      "title": "AKC: Can Dogs Eat Peas?",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-peas/"
+    }
+  },
+  "safety_notes": [
+    {
+      "text": "Cook the salmon all the way through and pick out every bone; never serve it raw.",
+      "src": [
+        "akc_salmon"
+      ]
+    },
+    {
+      "text": "Cook the egg fully and leave out all seasoning.",
+      "src": [
+        "akc_eggs"
+      ]
+    },
+    {
+      "text": "Use fresh or frozen peas, not canned ones, which are too salty.",
+      "src": [
+        "akc_peas"
+      ]
+    }
+  ],
+  "image_prompt": "A shallow bowl of white rice folded with pink salmon flakes, green peas and chopped hard-boiled egg."
+}

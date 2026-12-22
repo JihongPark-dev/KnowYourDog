@@ -1,0 +1,216 @@
+{
+  "id": "wire_fox_terrier",
+  "status": "verified",
+  "reviewed_by": "JihongPark-dev (provisional: owner sign-off, not checked line by line)",
+  "reviewed_on": "2026-12-21",
+  "sources": {
+    "fci": {
+      "title": "FCI breed standard No. 169: Fox Terrier (Wire)",
+      "url": "https://www.fci.be/Nomenclature/Standards/169g03-en.pdf"
+    },
+    "rkc": {
+      "title": "The Royal Kennel Club: Wire Fox Terrier breed information",
+      "url": "https://www.royalkennelclub.com/search/breeds-a-to-z/breeds/terrier/fox-terrier-wire/"
+    },
+    "ckc": {
+      "title": "Canadian Kennel Club: Wire Fox Terrier breed information",
+      "url": "https://www.ckc.ca/en/breed/wire-fox-terrier/"
+    },
+    "akc": {
+      "title": "American Kennel Club: Wire Fox Terrier breed information",
+      "url": "https://www.akc.org/dog-breeds/wire-fox-terrier/"
+    }
+  },
+  "facts": {
+    "origin": {
+      "value": "Great Britain",
+      "src": [
+        "fci"
+      ],
+      "auto": true
+    },
+    "bred_for": {
+      "value": "Terrier descended from the hunt terriers",
+      "src": [
+        "fci",
+        "rkc"
+      ]
+    },
+    "energy": {
+      "value": "moderate",
+      "src": [
+        "rkc"
+      ],
+      "auto": true
+    },
+    "grooming": {
+      "value": "moderate",
+      "src": [
+        "rkc"
+      ],
+      "auto": true
+    },
+    "temperament": {
+      "value": "Alert, keen, friendly, forthcoming and fearless",
+      "src": [
+        "fci"
+      ]
+    },
+    "coat": {
+      "value": "Dense, very wiry coat over a short, softer undercoat; mainly white with black, tan or black-and-tan markings",
+      "src": [
+        "fci"
+      ]
+    },
+    "lifespan_years": {
+      "value": [12, 15],
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "barking": {
+      "value": "high",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "shedding": {
+      "value": "low",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "trainability": {
+      "value": "high",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    }
+  },
+  "health": [
+    {
+      "condition": "Recommended health screening",
+      "note": "Breeding dogs of this breed are recommended to have: Eye testing using the BVA/KC/ISDS Eye Scheme. Ask the breeder for results.",
+      "src": [
+        "rkc"
+      ],
+      "auto": true
+    }
+  ],
+  "fun_facts": [
+    {
+      "text": "Early Fox Terriers of all coat types were shown together until Wires got their own classes in the 1870s.",
+      "src": [
+        "rkc"
+      ]
+    },
+    {
+      "text": "The Smooth Fox Terrier was established first, but from about 1900 the Wire surged ahead to become the more popular of the two.",
+      "src": [
+        "rkc"
+      ]
+    },
+    {
+      "text": "In post-war Britain many children learned to walk holding a toy Wire Fox Terrier on a wheeled frame.",
+      "src": [
+        "rkc"
+      ]
+    },
+    {
+      "text": "The work needed to trim and present the coat has made the breed less popular today.",
+      "src": [
+        "rkc"
+      ]
+    },
+    {
+      "text": "The standard pictures it as always on tiptoe, expecting action at the slightest excuse.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "It was made by crossing Smooth Fox Terriers with the rough-haired Black and Tan Terrier.",
+      "src": [
+        "ckc"
+      ]
+    },
+    {
+      "text": "Paintings show that both Fox Terrier coat types existed by the mid-1700s.",
+      "src": [
+        "ckc"
+      ]
+    },
+    {
+      "text": "Asta, the little Wire from the Thin Man films, made the breed famous in North America.",
+      "src": [
+        "ckc"
+      ]
+    },
+    {
+      "text": "Its job in the hunt was to drive the fox out of its hiding place.",
+      "src": [
+        "ckc"
+      ]
+    },
+    {
+      "text": "Always ready for a romp, it is a good playmate for children and an alert watchdog.",
+      "src": [
+        "ckc"
+      ]
+    }
+  ],
+  "_extracted": {
+    "fci": {
+      "temperament": "Alert, quick of movement, keen of expression, on tiptoe of expectation at slightest provocation. Friendly, forthcoming and fearless.",
+      "general appearance": "Active and lively, bone and strength in small compass, never cloddy or coarse. Conformation to show perfect balance; in particular this applies to the relative proportions of skull and foreface, and similarly height at withers and length of body from shoulder point to buttocks appear approximately equal. Standing like a short-backed hunter covering a lot of ground.",
+      "size and weight": "Height at the withers not exceeding 39 cm in dogs, females slightly less. Ideal weight in show condition 8,25 kg for males, females slightly less."
+    },
+    "rkc": {
+      "Size": "Small",
+      "Exercise": "Up to 1 hour per day",
+      "Grooming": "More than once a week",
+      "Coat length": "Medium",
+      "Sheds": "Yes",
+      "Lifespan": "Over 12 years",
+      "Town or country": "Either"
+    },
+    "rkc_text": [
+      "Since the ancestors of the Fox Terrier, the hunt terriers, contained broken coated, wire coated and smooth terriers, it is understandable that the early Fox Terriers contained dogs of all three coats and in the early show classes they were shown together. In the 1870s the Wires were given separate classes and from that time interbreeding of the two coats was discouraged.",
+      "Whilst the Smooth variety had been the first to be established, registered separately and had been more popular until 1920, the development of the Wire from the turn of the century was such that it overtook the Smooth as the most popular breed. Post war Britain saw many children learning to walk with the aid of the most popular toy: a model of a Wire Fox Terrier on a wheeled frame.",
+      "Sadly, the demands of trimming and presentation have made the breed less popular in modern society and in the show ring.",
+      "Dogs originally bred and used for hunting vermin. 'Terrier' comes from the Latin word Terra, meaning earth. This hardy collection of dogs were selectively bred to be extremely brave and tough, and to pursue fox, badger, rat and otter (to name but a few) above and below ground. Dogs of terrier type have been known here since ancient times, and as early as the Middle Ages, these game breeds were portrayed by writers and painters.",
+      "Category 0: Breeds with no NBS colour registration options. Read more about Colour Watch.",
+      "Non-breed-standard colour means that the colour is not accepted within the breed standard and whilst some dogs within the breed may be this colour it is advised to only select a dog that fits within the breed standards for all points.",
+      "Colour is only one consideration when picking a breed or individual dog, health and temperament should always be a priority over colour.",
+      "You can also view the inbreeding coefficient calculation for a puppy's parents, or for a dog you're thinking of breeding from.",
+      "You can read more about the breeding for health framework here, and watch this space as we update and progress this framework to apply to your breed",
+      "Currently no points of concern specific to this breed have been identified for special attention by judges, other than those covered routinely by The Kennel Club's breed standard.",
+      "There are not currently any additional breed specific restrictions in place for this breed.",
+      "Looking for a Fox Terrier (Wire)? Explore our list of puppies and rescue dogs for sale near you.",
+      "Use our Find a Club service to locate a breed club who can offer support and advice for the breed you're interested in.",
+      "The Royal Kennel Club's Find a Puppy service connects you with breeders who have puppies available. Search our register, and let's help you find your new best friend.",
+      "At Royal Kennel Club Pet Insurance, we want you to focus on getting the best possible treatment for your dog without worrying about the cost."
+    ],
+    "ckc_text": {
+      "Summary": "The more recently developed variety of the Fox Terrier, the Wire Fox Terrier was created by crossing the smooth variety with the rough-coated Black and Tan Terrier.",
+      "Origin": "The Wire Fox Terrier was created by breeding the smooth variety with the rough-coated Black and Tan Terrier. Though the Wire is the more recent of the two, paintings of the dogs confirm that both coat varieties have been around since the middle of the 18th century. The two were classified as separate breeds until 1878. After the first breed standard was penned, both coat types were given separate terrier classification. Like the Smooth, the Wire was used as a hunt terrier whose job was to rout out the fox. The Wire attracted attention on the North American continent when the little dog ‘Asta’ appeared in the Thin Man movies.",
+      "Temperament": "Pep and personality are two keys words in describing the Wire Fox Terrier. Always ready for play, the breed is a good child’s pet. With its alert nature, it makes a fine watchdog.",
+      "Activity Level": "Active and playful, the Wire Fox Terrier is always ready to romp. He needs daily outdoor exercise.",
+      "Coat": "The coat should be hard and wiry in texture.",
+      "Colour": "White, White, black & tan markings, White, black markings, White, brown markings, White, tan markings",
+      "Grooming": "For pet Wires, clippers may be used to keep the tailored look. For showing, handstripping is the only way correct coat texture can be maintained. Weekly brushing will keep the coat mat free.",
+      "Training, Socialization & Breed Specific Traits": "Can be aggressive with other dogs and other animals. Can become overweight if not properly fed and exercised."
+    },
+    "akc_text": {
+      "Summary": "The Wire Fox Terrier breed standard says they should be “on the tip-toe of expectation at the slightest provocation.” Once a mainstay of traditional British foxhunts, today’s Wire is a handsome and amusing companion and master show dog.",
+      "General Appearance": "The Terrier should be alert, quick of movement, keen of expression, on the tip-toe of expectation at the slightest provocation. Character is imparted by the expression of the eyes and by the carriage of ears and tail. Bone and strength in a small compass are essential, but this must not be taken to mean that a Terrier should be \"cloddy,\" or in any way coarse - speed and endurance being requisite as well as power. The Terrier must on no account be leggy, nor must he be too short on the leg. He should stand like a cleverly made, short-backed hunter, covering a lot of ground. N.B. Old scars or injuries, the result of work or accident, should not be allowed to prejudice a Terrier's chance in the show ring, unless they interfere with its movement or with its utility for work or stud.",
+      "Coat": "The best coats appear to be broken, the hairs having a tendency to twist, and are of dense, wiry texture - like coconut matting - the hairs growing so closely and strongly together that, when parted with the fingers, the skin cannot be seen. At the base of these stiff hairs is a shorter growth of finer and softer hair - termed the undercoat. The coat on the sides is never quite so hard as that on the back and quarters. Some of the hardest coats are \"crinkly\" or slightly waved, but a curly coat is very objectionable."
+    }
+  },
+  "_review_notes": "Drafted from FCI No. 169 and the Royal Kennel Club page. Height removed: FCI gives only 'not exceeding 39 cm'. Weight removed: FCI gives only an ideal 8.25 kg for males. Lifespan omitted: RKC only says 'Over 12 years'. 2026-12-21: removed single-value height_cm 39, weight_kg 8.25 (D-011 addendum 2: one value is not a range). 2026-12-21 CKC: CKC says the two Fox Terrier coats 'were classified as separate breeds until 1878' (wording unclear); RKC says all coats were shown together until Wires got their own classes in the 1870s. Not used.",
+  "_provisional": true
+}

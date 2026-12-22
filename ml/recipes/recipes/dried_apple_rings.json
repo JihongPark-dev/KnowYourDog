@@ -1,0 +1,52 @@
+{
+  "id": "dried_apple_rings",
+  "status": "draft",
+  "title": "Dried apple rings",
+  "summary": "Thin apple rings, cored and seed-free, dried slowly in the oven into chewy treats.",
+  "kind": "treat",
+  "ingredients": [
+    {
+      "ingredient": "apple",
+      "grams": 360,
+      "note": "2 apples, core and seeds removed"
+    }
+  ],
+  "steps": [
+    "Heat the oven to 100 °C (210 °F) and line two baking trays.",
+    "Cut out the core of each apple, making sure no seeds remain, and slice into rings about 3 mm thick.",
+    "Lay the rings in a single layer and bake for about 2.5 hours, turning once, until dry and leathery.",
+    "Cool completely and cut each ring into smaller pieces for small dogs."
+  ],
+  "active_minutes": 15,
+  "passive_minutes": 150,
+  "yield": {
+    "count": 24,
+    "unit": "chew"
+  },
+  "life_stages": [
+    "adult",
+    "senior"
+  ],
+  "tags": [
+    "baked",
+    "chewy",
+    "make_ahead",
+    "low_calorie"
+  ],
+  "storage": "Store in an airtight container in the fridge for up to a week.",
+  "sources": {
+    "akc_apple": {
+      "title": "AKC: Can Dogs Eat Apples? How to Safely Feed Apples to Dogs",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-apples/"
+    }
+  },
+  "safety_notes": [
+    {
+      "text": "Remove the core and all seeds from apples first.",
+      "src": [
+        "akc_apple"
+      ]
+    }
+  ],
+  "image_prompt": "Pale golden dried apple rings with slightly curled edges stacked on a wooden board, autumn light."
+}

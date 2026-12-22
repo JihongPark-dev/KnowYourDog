@@ -1,0 +1,86 @@
+{
+  "id": "beef_and_beet_patties",
+  "status": "draft",
+  "title": "Beef & beet mini patties",
+  "summary": "Small baked patties of lean beef with just a little grated cooked beet for color, crumbled over a meal.",
+  "kind": "topper",
+  "ingredients": [
+    {
+      "ingredient": "lean_beef",
+      "grams": 200,
+      "note": "cooked plain, fat drained"
+    },
+    {
+      "ingredient": "beets",
+      "grams": 30,
+      "note": "peeled, boiled, finely grated"
+    },
+    {
+      "ingredient": "oats_dry",
+      "grams": 30,
+      "note": "blended into oat flour"
+    },
+    {
+      "ingredient": "egg_for_baking",
+      "grams": 50,
+      "note": "1 egg"
+    }
+  ],
+  "steps": [
+    "Heat the oven to 180 °C (350 °F) and line a baking tray with parchment.",
+    "Boil the peeled beet until tender, cool and grate finely; brown the beef in a dry pan until no pink remains and drain the fat.",
+    "Mix the beef, beet, oat flour and egg and shape into 8 small flat patties.",
+    "Bake about 18 minutes until firm and the egg is fully cooked.",
+    "Cool, then crumble or cut into small pieces over your dog's usual food."
+  ],
+  "active_minutes": 20,
+  "passive_minutes": 20,
+  "yield": {
+    "count": 8,
+    "unit": "piece"
+  },
+  "life_stages": [
+    "adult"
+  ],
+  "tags": [
+    "baked",
+    "high_protein",
+    "make_ahead"
+  ],
+  "storage": "Refrigerate in a sealed container and use within 3 days, or freeze for up to a month.",
+  "sources": {
+    "akc_beets": {
+      "title": "AKC: Can Dogs Eat Beets?",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-beets/"
+    },
+    "akc_eggs": {
+      "title": "AKC: Can Dogs Eat Eggs? Benefits, Risks, and How to Feed Them",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-eggs/"
+    },
+    "akc_hamburger": {
+      "title": "AKC: Can Dogs Eat Hamburgers?",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-hamburger/"
+    }
+  },
+  "safety_notes": [
+    {
+      "text": "Beets are high in sugar, so use only a small amount, plain and unseasoned; harmless red urine for a day can follow.",
+      "src": [
+        "akc_beets"
+      ]
+    },
+    {
+      "text": "Beef must be plain and fully cooked: no onion, garlic, salt or seasoning.",
+      "src": [
+        "akc_hamburger"
+      ]
+    },
+    {
+      "text": "Bake until the egg is fully cooked.",
+      "src": [
+        "akc_eggs"
+      ]
+    }
+  ],
+  "image_prompt": "Small round browned beef patties with a deep red tint, two cut into small pieces, on a plate."
+}

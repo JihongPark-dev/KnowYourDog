@@ -1,0 +1,207 @@
+{
+  "id": "brittany",
+  "status": "verified",
+  "reviewed_by": "JihongPark-dev (provisional: owner sign-off, not checked line by line)",
+  "reviewed_on": "2026-12-20",
+  "sources": {
+    "fci": {
+      "title": "FCI breed standard No. 95: Epagneul Breton",
+      "url": "https://www.fci.be/Nomenclature/Standards/095g07-en.pdf"
+    },
+    "rkc": {
+      "title": "The Royal Kennel Club: Brittany breed information",
+      "url": "https://www.royalkennelclub.com/search/breeds-a-to-z/breeds/gundog/brittany/"
+    },
+    "ckc": {
+      "title": "Canadian Kennel Club: Brittany breed information",
+      "url": "https://www.ckc.ca/en/breed/brittany-spaniel/"
+    },
+    "akc": {
+      "title": "American Kennel Club: Brittany breed information",
+      "url": "https://www.akc.org/dog-breeds/brittany/"
+    }
+  },
+  "facts": {
+    "height_cm": {
+      "value": [47, 51],
+      "src": [
+        "fci"
+      ]
+    },
+    "origin": {
+      "value": "France",
+      "src": [
+        "fci"
+      ],
+      "auto": true
+    },
+    "bred_for": {
+      "value": "Versatile pointing gundog that also retrieves",
+      "src": [
+        "fci",
+        "rkc"
+      ]
+    },
+    "energy": {
+      "value": "high",
+      "src": [
+        "rkc"
+      ],
+      "auto": true
+    },
+    "grooming": {
+      "value": "moderate",
+      "src": [
+        "rkc"
+      ],
+      "auto": true
+    },
+    "temperament": {
+      "value": "Sociable, adaptable, attentive and well balanced",
+      "src": [
+        "fci"
+      ]
+    },
+    "coat": {
+      "value": "Fine, flat or slightly wavy coat with feathering; white with orange, black or liver",
+      "src": [
+        "fci"
+      ]
+    },
+    "lifespan_years": {
+      "value": [12, 14],
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "barking": {
+      "value": "moderate",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "shedding": {
+      "value": "moderate",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "trainability": {
+      "value": "high",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    }
+  },
+  "health": [
+    {
+      "condition": "Recommended health screening",
+      "note": "Breeding dogs of this breed are recommended to have: DNA testing services; Hip testing (for hip dysplasia) using the BVA/KC Hip Dysplasia. Ask the breeder for results.",
+      "src": [
+        "rkc"
+      ],
+      "auto": true
+    }
+  ],
+  "fun_facts": [
+    {
+      "text": "It's the smallest of the pointing breeds.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "A naturally short tail is common in the breed: France's first Brittany club even put 'naturally short-tailed' in its name.",
+      "src": [
+        "rkc",
+        "fci"
+      ]
+    },
+    {
+      "text": "In the UK the word 'spaniel' was dropped from its name because it points and retrieves as well as flushing game.",
+      "src": [
+        "rkc"
+      ]
+    },
+    {
+      "text": "It was the hunting dog of Breton peasants and is thought to come from crossing English Setters with small French land spaniels.",
+      "src": [
+        "ckc"
+      ]
+    },
+    {
+      "text": "The breed has been known in the French province of Brittany since the mid-1800s.",
+      "src": [
+        "ckc"
+      ]
+    },
+    {
+      "text": "It made its show debut in Paris in 1900, and its reputation in the field soon spread among hunters worldwide.",
+      "src": [
+        "ckc"
+      ]
+    },
+    {
+      "text": "Brittanys reached North America in the 1920s; both the American and Canadian Kennel Clubs recognised the breed in 1934.",
+      "src": [
+        "ckc"
+      ]
+    }
+  ],
+  "_review_links": [
+    "https://en.wikipedia.org/wiki/Brittany_Spaniel"
+  ],
+  "_review_notes": "Drafted from the FCI standard and Royal Kennel Club page. Height corrected from auto [48, 50] to [47, 51] (males 48-51, females 47-50). Weight omitted: FCI gives none. Lifespan omitted: RKC only states 'Over 10 years' (not a range); add from a vet source (e.g. VetCompass).",
+  "_extracted": {
+    "fci": {
+      "brief historical summary": "Of French origin and more precisely, from the centre of Brittany. At present, in first place numerically among French sporting breeds. Probably one of the oldest of the spaniel type dogs, improved at the beginning of the 20th century by diverse outcrosses and selections. A draft of a breed standard drawn up in Nantes in 1907 was presented and adopted at the first General Assembly held in Loudéac (in former Côtes du Nord department, now Côtes d’Armor), June 7, 1908. This was the first standard of the « Naturally Short-Tailed Brittany Spaniel Club ».",
+      "temperament": "Dog adapting itself to any environment, sociable, with an intelligent and attentive expression, mentally balanced. Versatile pointing dog, for any game on any terrain, precocious in revealing its hunting passion. Remarkable in its searching for game, its gaits, its scenting ability, its ranging in the field, its spontaneity and duration of pointing, its retrieving and its aptitude for training.",
+      "general appearance": "Smallest of the pointing breeds. The Brittany spaniel is a dog with a Continental spaniel-type head (braccoïde in French) and a short or inexistent tail. Built harmoniously on a solid but not weighty frame. The whole is compact and well-knit, without undue heaviness, while staying sufficiently elegant. The dog is vigorous, the look is bright and the expression intelligent. The general aspect is « COBBY » (brachymorphic), full of energy, having conserved in the course of its evolution the short-coupled model sought after and fixed by those having recreated the breed.",
+      "size and weight": "Heitght at the withers: Males: 48 cm minimum (18,9’’) with a tolerance of 1 cm (0,4’’). 51 cm maximum (20,1’’) with a tolerance of 1 cm (0,4’’). Ideal height: 49 to 50 cm (19,3’’ to 19,7’’). Females:47 cm minimum (18,5’’) with a tolerance of 1 cm (0,4’’). 50 cm maximum (20,1’’) with a tolerance of 1 cm (0,4’’). Ideal height: 48 to 49 cm (18,9’’ to 19,3’’)."
+    },
+    "rkc": {
+      "Size": "Medium",
+      "Exercise": "More than 2 hours per day",
+      "Grooming": "More than once a week",
+      "Coat length": "Medium",
+      "Sheds": "Yes",
+      "Lifespan": "Over 10 years",
+      "Town or country": "Country"
+    },
+    "rkc_text": [
+      "In France the breed carries the name Epagneul Breton – the Brittany Spaniel – and was founded on a breed of spaniel found in Northern France known locally as 'Le Fougere'. To this foundation was added some English Setter and Pointer blood to give scenting and pointing qualities and the result was the Brittany – a short backed, cobby dog capable of flushing, pointing and retrieving – a true HPR breed. For this reason the nomenclature was changed and the word 'spaniel' was dropped.",
+      "The breed is often, but not always naturally bob-tailed and for this reason the first breed club in France, when founded in 1907, was named the Club of the Naturally Short-Tailed Brittany.",
+      "Dogs that were originally trained to find live game and/or to retrieve game that had been shot and wounded. This group is divided into four categories - Retrievers, Spaniels, Hunt/Point/Retrieve, Pointers and Setters - although many of the breeds are capable of doing the same work as the other sub-groups. They make good companions, their temperament making them ideal all-round family dogs.",
+      "Category 0: Breeds with no NBS colour registration options. Read more about Colour Watch.",
+      "Non-breed-standard colour means that the colour is not accepted within the breed standard and whilst some dogs within the breed may be this colour it is advised to only select a dog that fits within the breed standards for all points.",
+      "Colour is only one consideration when picking a breed or individual dog, health and temperament should always be a priority over colour.",
+      "You can also view the inbreeding coefficient calculation for a puppy's parents, or for a dog you're thinking of breeding from.",
+      "We don’t currently offer a breed-specific DNA testing package for this breed, but we have a wide selection of individual DNA tests available. To find out more and view our full selection, click here",
+      "You can read more about the breeding for health framework here, and watch this space as we update and progress this framework to apply to your breed",
+      "Currently no points of concern specific to this breed have been identified for special attention by judges, other than those covered routinely by The Kennel Club's breed standard.",
+      "In October 2008, our Board agreed to record puppies that are born with naturally bobbed tails on registration certificates. The decision was made in order to help breeders identify which dogs or lines carry the tailless gene. The word bobtail is the only description of the tail which is accepted. The description of any other tail length or tails which are not naturally bobbed, such as full tail or legally docked will not be recorded. Confirmation of the tail status of puppies must be accompanied by veterinary certification (on practice headed paper) and sent with the litter registration form. As veterinary certification is required to record the status, this service is not available online.",
+      "Looking for a Brittany? Explore our list of puppies and rescue dogs for sale near you."
+    ],
+    "ckc_text": {
+      "Summary": "This is the Breton peasant’s hunting dog, known since the mid-19th century in the French province of Brittany and thought to represent a cross between the English Setter and small French land spaniels.",
+      "Origin": "The Brittany is thought to represent a cross between the English Setter and the small French land spaniels. This is the Breton peasant’s hunting dog, known since the mid-19th century in the French province of Brittany and regarded as the smallest of the versatile gun dogs. The breed is able to point and retrieve game and works well in open country or dense cover. First exhibited in the Paris dog show in 1900, the Brittany’s reputation in the field soon spread among sportsmen around the world. The breed was first imported to this continent in the 1920s and by 1934 there was enough interest to warrant recognition by both the American and Canadian Kennel Clubs.",
+      "Temperament": "A happy, alert dog, the Brittany makes a good pet.",
+      "Activity Level": "The Brittany likes activity and needs daily exercise. A fine companion for the weekend hunter, he’s a gentle friend at home.",
+      "Coat": "The coat is dense, of medium length and flat or wavy. Though the Brittany carries some furnishings, they are not profuse.",
+      "Colour": "Liver & white roan, Liver & white, tan markings, Liver, white patching, Orange & white roan, Orange, white patching, White, liver patching, White, orange patching",
+      "Grooming": "Grooming presents no problem. Occasional brushing will suffice.",
+      "Training, Socialization & Breed Specific Traits": "Exercise is a must for this breed, and mental stimulation in order to be happy dogs. Regular grooming is a must. Socialization is very important.",
+      "Health": "Responsible breeders perform Hip testing, evaluation but either OFA or Pennhip. Epilepsy exists in the breed, but there is no known screening for it, nor is the mode of inheritance known."
+    },
+    "akc_text": {
+      "Summary": "Sportsmen on both sides of the Atlantic cherish the agile, energetic Brittany as a stylish and versatile gundog. Bright and eager at home, and tireless afield, Brittanys require a lot of exercises, preferably with their favorite humans.",
+      "General Appearance": "A compact, closely knit dog of medium size, a leggy dog having the appearance, as well as the agility, of a great ground coverer. Strong, vigorous, energetic and quick of movement. Ruggedness, without clumsiness, is a characteristic of the breed. He can be tailless or has a tail docked to approximately four inches.",
+      "Coat": "Dense, flat or wavy, never curly. Texture neither wiry nor silky. Ears should carry little fringe. The front and hind legs should have some feathering, but too little is definitely preferable to too much. Dogs with long or profuse feathering or furnishings shall be so severely penalized as to effectively eliminate them from competition. Skin - Fine and fairly loose. A loose skin rolls with briars and sticks, thus diminishing punctures or tearing. A skin so loose as to form pouches is undesirable."
+    }
+  },
+  "_provisional": true
+}

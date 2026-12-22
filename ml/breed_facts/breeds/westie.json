@@ -1,0 +1,200 @@
+{
+  "id": "westie",
+  "status": "verified",
+  "reviewed_by": "JihongPark-dev (provisional: owner sign-off, not checked line by line)",
+  "reviewed_on": "2026-12-20",
+  "sources": {
+    "fci": {
+      "title": "FCI breed standard No. 85: West Highland White Terrier",
+      "url": "https://www.fci.be/Nomenclature/Standards/085g03-en.pdf"
+    },
+    "rkc": {
+      "title": "The Royal Kennel Club: West Highland White Terrier breed information",
+      "url": "https://www.royalkennelclub.com/search/breeds-a-to-z/breeds/terrier/west-highland-white-terrier/"
+    },
+    "ckc": {
+      "title": "Canadian Kennel Club: West Highland White Terrier breed information",
+      "url": "https://www.ckc.ca/en/breed/west-highland-white-terrier/"
+    },
+    "akc": {
+      "title": "American Kennel Club: West Highland White Terrier breed information",
+      "url": "https://www.akc.org/dog-breeds/west-highland-white-terrier/"
+    }
+  },
+  "facts": {
+    "origin": {
+      "value": "Great Britain",
+      "src": [
+        "fci"
+      ],
+      "auto": true
+    },
+    "bred_for": {
+      "value": "Terrier",
+      "src": [
+        "fci"
+      ],
+      "auto": true
+    },
+    "energy": {
+      "value": "moderate",
+      "src": [
+        "rkc"
+      ],
+      "auto": true
+    },
+    "grooming": {
+      "value": "moderate",
+      "src": [
+        "rkc"
+      ],
+      "auto": true
+    },
+    "temperament": {
+      "value": "Alert, cheerful, brave and self-reliant, yet friendly",
+      "src": [
+        "fci"
+      ]
+    },
+    "coat": {
+      "value": "White double coat: harsh, straight outer coat about 5 cm long over a soft, close undercoat",
+      "src": [
+        "fci"
+      ]
+    },
+    "lifespan_years": {
+      "value": [13, 15],
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "barking": {
+      "value": "high",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "shedding": {
+      "value": "moderate",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "trainability": {
+      "value": "moderate",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    }
+  },
+  "health": [],
+  "fun_facts": [
+    {
+      "text": "Westies descend from Cairn terriers: the Malcolms of Poltalloch bred a white strain because white dogs were easier to spot on the moors.",
+      "src": [
+        "rkc"
+      ]
+    },
+    {
+      "text": "Before it was the West Highland White, the breed went by the Poltalloch and Roseneath terrier names.",
+      "src": [
+        "rkc"
+      ]
+    },
+    {
+      "text": "The word 'terrier' comes from the Latin 'terra', earth, because these dogs chased quarry above and below ground.",
+      "src": [
+        "rkc"
+      ]
+    },
+    {
+      "text": "White dogs were also less likely to be mistaken for a fox when working among rocks.",
+      "src": [
+        "ckc"
+      ]
+    },
+    {
+      "text": "Col. E.D. Malcolm, whose family had bred the little white terriers for two generations, showed the breed as the Poltalloch Terrier in 1900.",
+      "src": [
+        "ckc"
+      ]
+    },
+    {
+      "text": "A breed club formed in 1905, and two years later The Kennel Club recognised it as the West Highland White Terrier.",
+      "src": [
+        "ckc"
+      ]
+    },
+    {
+      "text": "Fans say Westies have 'westitude', a big helping of Scottish spunk.",
+      "src": [
+        "ckc"
+      ]
+    },
+    {
+      "text": "Be warned: Westies like to dig, which is part of their terrier heritage.",
+      "src": [
+        "ckc"
+      ]
+    }
+  ],
+  "_review_links": [
+    "https://en.wikipedia.org/wiki/West_Highland_White_Terrier"
+  ],
+  "_review_notes": "Drafted from the FCI standard and Royal Kennel Club page. Height omitted: FCI gives only 'approximately 28 cm' (not a range); no weight given. Lifespan omitted: RKC only states 'over 12 years' (not a range); add from a vet source (e.g. VetCompass) if available.",
+  "_extracted": {
+    "fci": {
+      "temperament": "Small, active, game, hardly, possessed of no small amount of self-esteem with a varminty appearance. Alert, gay, courageous, self-reliant but friendly.",
+      "general appearance": "Strongly built; deep in chest and back ribs; level back and powerful quarters on muscular legs and exhibiting in a marked degree a great combination of strength and activity.",
+      "coat": "Hair: Double coated. Outer coat consists of harsh hair, about 5 cm long, free from any curl. Undercoat, which resembles fur, short, soft and close. Open coats most highly undesirable. Colour: White. Any other colour or combination of colours unacceptable.",
+      "size and weight": "Height at the withers: Approximately 28 cm. St-FCI N°85 / 06.10.2026"
+    },
+    "rkc": {
+      "Size": "Small",
+      "Exercise": "Up to 1 hour per day",
+      "Grooming": "More than once a week",
+      "Coat length": "Medium",
+      "Sheds": "Yes",
+      "Lifespan": "Over 12 years",
+      "Town or country": "Either"
+    },
+    "rkc_text": [
+      "The breed was developed from Cairn terrier ancestry and it was the Malcolms of Poltalloch in Argyllshire who developed a white strain of Cairns in the mid 19th century. Many breeders of Cairns had been in the practice of culling white puppies but the Malcolms asserted that they were easier to see when working on the moors. The West Highland White was eventually developed to become a little shorter in the body and with a higher tail carriage than the Cairn.",
+      "Early names for the breed were the Poltalloch terrier, and the Roseneath terrier – after a strain developed on the Duke of Argyll's Roseneath Estate.",
+      "Recognised by The Kennel Club in 1907, the West Highland White remains one of the most popular breeds in the group.",
+      "Dogs originally bred and used for hunting vermin. 'Terrier' comes from the Latin word Terra, meaning earth. This hardy collection of dogs were selectively bred to be extremely brave and tough, and to pursue fox, badger, rat and otter (to name but a few) above and below ground. Dogs of terrier type have been known here since ancient times, and as early as the Middle Ages, these game breeds were portrayed by writers and painters.",
+      "Category 0: Breeds with no NBS colour registration options. Read more about Colour Watch.",
+      "Non-breed-standard colour means that the colour is not accepted within the breed standard and whilst some dogs within the breed may be this colour it is advised to only select a dog that fits within the breed standards for all points.",
+      "Colour is only one consideration when picking a breed or individual dog, health and temperament should always be a priority over colour.",
+      "At this time this breed does not have any recommended pre-breeding health screening in place, however breeders and puppy buyers should check frequently as this may change once new evidence and research becomes available.",
+      "This breed can be affected by conformational concerns, more information can be found here",
+      "You can also view the inbreeding coefficient calculation for a puppy's parents, or for a dog you're thinking of breeding from.",
+      "You can read more about the breeding for health framework here, and watch this space as we update and progress this framework to apply to your breed",
+      "There are not currently any additional breed specific restrictions in place for this breed.",
+      "Looking for a West Highland White Terrier? Explore our list of puppies and rescue dogs for sale near you.",
+      "Use our Find a Club service to locate a breed club who can offer support and advice for the breed you're interested in.",
+      "The Royal Kennel Club's Find a Puppy service connects you with breeders who have puppies available. Search our register, and let's help you find your new best friend.",
+      "At Royal Kennel Club Pet Insurance, we want you to focus on getting the best possible treatment for your dog without worrying about the cost."
+    ],
+    "ckc_text": {
+      "Summary": "Part of the family of terriers once known collectively as the ‘terriers of Scotland,’ the Westie is close kin to the Cairn Terrier.",
+      "Origin": "It’s likely that the West Highland White and several of the other terriers of Scotland came from the same root stock. Though many terriers were earth-coloured, there were some breeders who preferred white dogs, because of their visibility when working among rocks and so they wouldn’t be mistaken for quarry, like the fox. Credit for developing the modern Westie goes to Col. E.D. Malcolm of Poltalloch, whose family had been breeding the little white dogs for two generations before him. He introduced the breed as the Poltalloch Terrier at a dog show in 1900. In 1905, a specialty club was formed and a standard was adopted. Two years later, the breed was renamed as the West Highland White Terrier and given official breed status by The Kennel Club (England).",
+      "Temperament": "All terrier, Westies love to romp and play and are endowed with a huge helping of Scottish spunk and determination. The breed is light-hearted, understanding and devoted. They are known to have what is referred to as “westitude”.",
+      "Activity Level": "Outdoors, the Westie is speedy, alert and tough as nails. Agile and quick in movement, he possesses tremendous stamina. He makes a fine watchdog and family pet for town or country. His exercise needs are minimal but be forewarned he likes to dig. It’s part of the terrier heritage",
+      "Coat": "The outer coat consists of straight, hard hair about 2 in (5 cm) long . There’s a soft undercoat. The ideal coat consists of hard outer coat about 2 inches long with a soft under coat.",
+      "Colour": "White",
+      "Grooming": "Considerable hand work is needed to maintain the coat in condition and achieve the correct body outline. Weekly brushing and combing is required in addition to regular professional grooming.",
+      "Training, Socialization & Breed Specific Traits": "A health concern in the breed includes food and environmental allergies which can lead to skin and digestive issues."
+    },
+    "akc_text": {
+      "Summary": "Smart, confident, and always entertaining at play, the adorable West Highland White Terrier (Westie, for short) has charmed owners for over 300 years. This diminutive but sturdy earthdog is among the most popular of the small terriers.",
+      "General Appearance": "The West Highland White Terrier is a small, game, well-balanced hardy looking terrier, exhibiting good showmanship, possessed with no small amount of self-esteem, strongly built, deep in chest and back ribs, with a straight back and powerful hindquarters on muscular legs, and exhibiting in marked degree a great combination of strength and activity. The coat is about two inches long, white in color, hard, with plenty of soft undercoat. The dog should be neatly presented, the longer coat on the back and sides, trimmed to blend into the shorter neck and shoulder coat. Considerable hair is left around the head to act as a frame for the face to yield a typical Westie expression.",
+      "Coat": "Very important and seldom seen to perfection. Must be double-coated. The head is shaped by plucking the hair, to present the round appearance. The outer coat consists of straight hard white hair, about two inches long, with shorter coat on neck and shoulders, properly blended and trimmed to blend shorter areas into furnishings, which are longer on stomach and legs. The ideal coat is hard, straight and white, but a hard straight coat which may have some wheaten tipping is preferable to a white fluffy or soft coat. Furnishings may be somewhat softer and longer but should never give the appearance of fluff. Faults - Soft coat. Any silkiness or tendency to curl. Any open or single coat, or one which is too short."
+    }
+  },
+  "_provisional": true
+}

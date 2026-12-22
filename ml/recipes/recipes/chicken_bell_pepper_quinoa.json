@@ -1,0 +1,80 @@
+{
+  "id": "chicken_bell_pepper_quinoa",
+  "status": "draft",
+  "title": "Chicken, bell pepper & quinoa",
+  "summary": "Shredded chicken and plain quinoa with a little soft red bell pepper for colour.",
+  "kind": "topper",
+  "ingredients": [
+    {
+      "ingredient": "chicken_breast",
+      "grams": 200,
+      "note": "cooked, skinless, boneless, shredded"
+    },
+    {
+      "ingredient": "bell_pepper",
+      "grams": 60,
+      "note": "seeds and stem removed, diced small"
+    },
+    {
+      "ingredient": "quinoa",
+      "grams": 120,
+      "note": "rinsed, cooked in plain water"
+    }
+  ],
+  "steps": [
+    "Rinse the quinoa and cook it in plain water with no salt; drain.",
+    "Remove the pepper's seeds and stem, dice it small and steam until soft, about 5 minutes.",
+    "Mix the chicken, pepper and quinoa and cool before serving."
+  ],
+  "active_minutes": 15,
+  "passive_minutes": 15,
+  "yield": {
+    "count": 25,
+    "unit": "tablespoon"
+  },
+  "life_stages": [
+    "adult",
+    "senior"
+  ],
+  "tags": [
+    "stovetop",
+    "high_protein",
+    "make_ahead"
+  ],
+  "storage": "Keep in a sealed container in the fridge for up to 3 days, or freeze in portions for up to a month.",
+  "sources": {
+    "akc_bell_pepper": {
+      "title": "AKC: Can Dogs Eat Bell Peppers? Benefits, Risks, and Serving Tips",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-bell-peppers/"
+    },
+    "akc_chicken": {
+      "title": "AKC: Can Dogs Eat Chicken?",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-chicken/"
+    },
+    "akc_quinoa": {
+      "title": "AKC: Can Dogs Eat Quinoa?",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-quinoa/"
+    }
+  },
+  "safety_notes": [
+    {
+      "text": "Use sweet bell pepper only, never spicy peppers; remove the seeds and stem, and keep amounts small.",
+      "src": [
+        "akc_bell_pepper"
+      ]
+    },
+    {
+      "text": "Use boneless chicken with no seasoning.",
+      "src": [
+        "akc_chicken"
+      ]
+    },
+    {
+      "text": "Cook quinoa in plain water with no salt, garlic or onion.",
+      "src": [
+        "akc_quinoa"
+      ]
+    }
+  ],
+  "image_prompt": "A bowl of shredded chicken with fluffy quinoa and small red pepper pieces."
+}

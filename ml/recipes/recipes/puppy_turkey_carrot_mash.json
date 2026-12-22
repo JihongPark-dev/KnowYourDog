@@ -1,0 +1,71 @@
+{
+  "id": "puppy_turkey_carrot_mash",
+  "status": "draft",
+  "title": "Puppy turkey & carrot mash",
+  "summary": "Finely shredded turkey with soft-boiled carrot, mashed into a gentle topper for small mouths.",
+  "kind": "topper",
+  "ingredients": [
+    {
+      "ingredient": "turkey_breast",
+      "grams": 150,
+      "note": "boneless, skinless, no seasoning"
+    },
+    {
+      "ingredient": "carrot",
+      "grams": 100,
+      "note": "peeled, sliced thin"
+    },
+    {
+      "ingredient": "water",
+      "grams": 600
+    }
+  ],
+  "steps": [
+    "Simmer the turkey and carrot slices in the water for about 20 minutes, until the turkey is cooked through and the carrot is very soft.",
+    "Drain and let cool; remove any skin or fat.",
+    "Shred the turkey finely and mash it with the carrot.",
+    "Serve a spoonful on top of the usual food."
+  ],
+  "active_minutes": 12,
+  "passive_minutes": 25,
+  "yield": {
+    "count": 16,
+    "unit": "tablespoon"
+  },
+  "life_stages": [
+    "puppy",
+    "adult",
+    "senior"
+  ],
+  "tags": [
+    "stovetop",
+    "soft",
+    "high_protein"
+  ],
+  "storage": "Refrigerate in a sealed container and use within 3 days, or freeze portions for up to a month.",
+  "sources": {
+    "akc_turkey": {
+      "title": "AKC: Can Dogs Eat Turkey? Benefits, Risks, and Safety Tips",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-turkey/"
+    },
+    "akc_carrots": {
+      "title": "AKC: Can Dogs Eat Carrots? Are Carrots Good for Dogs? Can Dogs Have Carrots?",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-carrots/"
+    }
+  },
+  "safety_notes": [
+    {
+      "text": "Take off all skin, fat and bones before using the turkey.",
+      "src": [
+        "akc_turkey"
+      ]
+    },
+    {
+      "text": "Carrots are a low-calorie vegetable; cut or grate them small.",
+      "src": [
+        "akc_carrots"
+      ]
+    }
+  ],
+  "image_prompt": "A shallow bowl of finely shredded turkey mixed with bright orange mashed carrot."
+}

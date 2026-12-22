@@ -1,0 +1,229 @@
+{
+  "id": "flat_coated_retriever",
+  "status": "verified",
+  "reviewed_by": "JihongPark-dev (provisional: owner sign-off, not checked line by line)",
+  "reviewed_on": "2026-12-21",
+  "sources": {
+    "fci": {
+      "title": "FCI breed standard No. 121: Flat Coated Retriever",
+      "url": "https://www.fci.be/Nomenclature/Standards/121g08-en.pdf"
+    },
+    "rkc": {
+      "title": "The Royal Kennel Club: Flat-Coated Retriever breed information",
+      "url": "https://www.royalkennelclub.com/search/breeds-a-to-z/breeds/gundog/retriever-flat-coated/"
+    },
+    "ckc": {
+      "title": "Canadian Kennel Club: Flat-Coated Retriever breed information",
+      "url": "https://www.ckc.ca/en/breed/flat-coated-retriever/"
+    },
+    "akc": {
+      "title": "American Kennel Club: Flat-Coated Retriever breed information",
+      "url": "https://www.akc.org/dog-breeds/flat-coated-retriever/"
+    }
+  },
+  "facts": {
+    "origin": {
+      "value": "Great Britain",
+      "src": [
+        "fci"
+      ],
+      "auto": true
+    },
+    "bred_for": {
+      "value": "Retriever gundog",
+      "src": [
+        "fci"
+      ]
+    },
+    "height_cm": {
+      "value": [56.5, 61.5],
+      "src": [
+        "fci"
+      ],
+      "auto": true
+    },
+    "weight_kg": {
+      "value": [25.0, 36.0],
+      "src": [
+        "fci"
+      ],
+      "auto": true
+    },
+    "temperament": {
+      "value": "Optimistic, friendly, confident and kind, with a busy wagging tail",
+      "src": [
+        "fci"
+      ]
+    },
+    "coat": {
+      "value": "Dense, flat coat of fine to medium texture with feathered legs and tail; solid black or liver",
+      "src": [
+        "fci"
+      ]
+    },
+    "energy": {
+      "value": "high",
+      "src": [
+        "rkc"
+      ],
+      "auto": true
+    },
+    "grooming": {
+      "value": "moderate",
+      "src": [
+        "rkc"
+      ],
+      "auto": true
+    },
+    "lifespan_years": {
+      "value": [8, 10],
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "barking": {
+      "value": "moderate",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "shedding": {
+      "value": "moderate",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "trainability": {
+      "value": "high",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    }
+  },
+  "health": [
+    {
+      "condition": "Recommended health screening",
+      "note": "Breeding dogs of this breed are recommended to have: Elbow testing (for elbow dysplasia) using the BVA/KC Elbow Dysplasia Scheme; Eye testing (and gonioscopy for PLA) using the BVA/KC/ISDS Eye Scheme; Hip testing (for hip dysplasia) using the BVA/KC Hip Dysplasia Scheme. Ask the breeder for results.",
+      "src": [
+        "rkc"
+      ],
+      "auto": true
+    }
+  ],
+  "fun_facts": [
+    {
+      "text": "Its standard treats a happy, enthusiastically wagging tail as a sign of the breed's friendly character.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "Its jaws should be long and strong enough to carry a hare or a pheasant.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "The breed was once known as the Wavy Coated Retriever.",
+      "src": [
+        "rkc"
+      ]
+    },
+    {
+      "text": "Its racy outline is thought to come from a dash of Setter in its ancestry, alongside Spaniel and Retriever lines.",
+      "src": [
+        "rkc"
+      ]
+    },
+    {
+      "text": "Early breeders kept only black puppies, even though a golden pup turned up now and then; liver was established later by selective breeding.",
+      "src": [
+        "rkc"
+      ]
+    },
+    {
+      "text": "It was a favourite on big shooting estates in the late 1800s, before the Labrador overtook it as a working gundog.",
+      "src": [
+        "rkc"
+      ]
+    },
+    {
+      "text": "Sewallis Evelyn Shirley, who founded The Kennel Club and led it as chairman for 1873-1899, was a keen fan who helped settle the breed's type.",
+      "src": [
+        "rkc",
+        "ckc"
+      ]
+    },
+    {
+      "text": "Until World War I it was both the most popular show dog in Britain and the leading working retriever.",
+      "src": [
+        "ckc"
+      ]
+    },
+    {
+      "text": "For 60 years H.R. Cooke's Riverside Kennels ruled the breed in England, discouraging other breeders; Cooke also left a detailed record of its history.",
+      "src": [
+        "ckc"
+      ]
+    },
+    {
+      "text": "Flat-Coats are known for a 'Peter Pan' personality that never seems to grow old.",
+      "src": [
+        "ckc"
+      ]
+    }
+  ],
+  "_extracted": {
+    "fci": {
+      "temperament": "Generously endowed with natural gundog ability, optimism and friendliness demonstrated by enthusiastic tail action; confident and kindly.",
+      "general appearance": "A bright, active dog of medium size with an intelligent expression, showing power without lumber, and raciness without weediness.",
+      "size and weight": "Preferred height: Dogs: 59 - 61,5 cm (23-24 ins), Bitches: 56,5 - 59 cm (22-23 ins). Preferred weight in hard condition: Dogs: 27 - 36 kg (60-80 lbs), Bitches: 25 - 32 kg (55-70 lbs)."
+    },
+    "rkc": {
+      "Size": "Large",
+      "Exercise": "More than 2 hours per day",
+      "Grooming": "More than once a week",
+      "Coat length": "Medium",
+      "Sheds": "Yes",
+      "Lifespan": "Under 10 years",
+      "Town or country": "Either"
+    },
+    "rkc_text": [
+      "At one time the breed was known as the Wavy Coated Retriever and it is thought that the more racy lines of the Flatcoat comes from some Setter ancestry mixed with Spaniel and Retriever blood. At first the early breeders kept only black puppies despite the occasional golden puppy in the litter. Later selective breeding established the liver colour. The early popularity of the breed as a working gundog has been overtaken by the Labrador. The Flatcoat was popular in the late 1800’s on the large shooting estates. The founder of The Kennel Club, Mr Sewallis Evelyn Shirley, who was its Chairman from 1873 to 1899, was a great enthusiast of the breed and helped stabilise breed type.",
+      "Dogs that were originally trained to find live game and/or to retrieve game that had been shot and wounded. This group is divided into four categories - Retrievers, Spaniels, Hunt/Point/Retrieve, Pointers and Setters - although many of the breeds are capable of doing the same work as the other sub-groups. They make good companions, their temperament making them ideal all-round family dogs.",
+      "Non-breed-standard colour means that the colour is not accepted within the breed standard and whilst some dogs within the breed may be this colour it is advised to only select a dog that fits within the breed standards for all points.",
+      "Colour is only one consideration when picking a breed or individual dog, health and temperament should always be a priority over colour.",
+      "You can also view the inbreeding coefficient calculation for a puppy's parents, or for a dog you're thinking of breeding from.",
+      "You can read more about the breeding for health framework here, and watch this space as we update and progress this framework to apply to your breed",
+      "Take part in a research project run by the University of Cambridge investigating common causes of death.",
+      "Currently no points of concern specific to this breed have been identified for special attention by judges, other than those covered routinely by The Kennel Club breed standard.",
+      "There are not currently any additional breed specific restrictions in place for this breed.",
+      "Looking for a Retriever (Flat Coated)? Explore our list of puppies and rescue dogs for sale near you.",
+      "Use our Find a Club service to locate a breed club who can offer support and advice for the breed you're interested in.",
+      "The Royal Kennel Club's Find a Puppy service connects you with breeders who have puppies available. Search our register, and let's help you find your new best friend.",
+      "At Royal Kennel Club Pet Insurance, we want you to focus on getting the best possible treatment for your dog without worrying about the cost."
+    ],
+    "ckc_text": {
+      "Summary": "A Flat-Coat is often described as having \"power without lumber, raciness without weediness\", to emphasize that the breed is physically moderate in every respect. They also have a Peter Pan personality and a never-grow-old attitude towards life.",
+      "Origin": "Credit for the development of the Flat-Coated Retriever is given to a sportsman, S.E. Shirley, whose other noteworthy accomplishment was the founding of The Kennel Club (England). How the Flat-coat was developed is not clear but it’s thought the breed may have originated from crossing continental water dogs, the Newfoundland and land spaniels combined with Border Collie breeding to add to working ability and straighten the coat. Until World War I, this was the most popular of show dogs in Britain as well as the premier working retriever. Later, sportsmen turned to the Labrador and Golden Retrievers, in part because of H.R. Cooke, whose Riverside Kennels dominated the breed in England for 60 years and proved a discouragement to other breeders. However, Cooke also left behind an extensive, documented history of the Flat-coat, from the late 1800’s to mid 1900’s, and working retrievers in general. There has been an upsurge of interest in the breed in the last two decades but the Flat-Coat remains a ‘distinctive minority.’",
+      "Temperament": "As a companion, the Flat-Coat is an affectionate friend. A good-natured and optimistic canine, he’s inclined to be friendly to all he meets. Sensible and intelligent, he also sports a good-humoured outlook on life.",
+      "Activity Level": "As a hunting dog, the Flat-Coat is a determined and resourceful retriever with an excellent nose. Bright and active, he adapts well to city or country living provided he gets lots of outdoor exercise.",
+      "Coat": "The ideal coat is straight and flat-lying. It should be of moderate length, dense, glossy and full.",
+      "Colour": "Black, Liver",
+      "Grooming": "The occasional bath and frequent brushing keep the coat in condition.",
+      "Training, Socialization & Breed Specific Traits": "Flat-Coats need to be part of family activities and do not do well as outdoor or kennel dogs. Early and consistent training for good canine manners is important as the Flat-Coat is a gregarious dog whose exuberance can unintentionally injure small children or frail adults.",
+      "Health": "Overall, the Flat-Coat is a healthy dog with few breed specific issues. This is largely due to an emphasis on preventive health screenings prior to breeding. The only major health challenge is cancer, especially histiocytic sarcoma, which can affect the breed at the prematurely young age of 7-9 yrs."
+    },
+    "akc_text": {
+      "Summary": "The Peter Pan of the Sporting Group, the forever-young Flat-Coated Retriever is a gundog of relatively recent origin. Happy, self-assured, and willing to please, a good Flat-Coat will retrieve a duck or a show ribbon with equal aplomb.",
+      "General Appearance": "The distinctive and most important features of the Flat-Coat are the silhouette (both moving and standing), smooth effortless movement, head type, coat and character. In silhouette the Flat-Coat has a long, strong, clean, \"one piece\" head, which is unique to the breed. Free from exaggeration of stop or cheek, the head is set well into a moderately long neck which flows smoothly into well laid back shoulders. A level topline combined with a deep, long rib cage tapering to a moderate tuck-up create the impression of a blunted triangle. The brisket is well developed and the forechest forms a prominent prow. This utilitarian retriever is well balanced, strong, but elegant; never cobby, short legged or rangy. The coat is thick and flat lying, and the legs and tail are well feathered. A proud carriage, responsive attitude, waving tail and overall look of functional strength, quality, style and symmetry complete the picture of the typical Flat-Coat.",
+      "Coat": "Coat is of moderate length density and fullness, with a high lustre. The ideal coat is straight and flat lying. A slight waviness is permissible but the coat is not curly, wooly, short, silky or fluffy. The Flat-Coat is a working retriever and the coat must provide protection from all types of weather, water and ground cover. This requires a coat of sufficient texture, length and fullness to allow for adequate insulation. When the dog is in full coat the ears, front, chest, back of forelegs, thighs and underside of tail are thickly feathered without being bushy, stringy or silky. Mane of longer heavier coat on the neck extending over the withers and shoulders is considered typical, especially in the male dog, and can cause the neck to appear thicker and the withers higher, sometimes causing the appearance of a dip behind the withers. Since the Flat-Coat is a hunting retriever, the feathering is not excessively long."
+    }
+  },
+  "_review_notes": "Drafted from the FCI standard. Thin sources: only the FCI standard is cited (no RKC page cached, and the FCI text has no history section), so only 2 fun facts. No lifespan source. 2026-12-21 CKC: CKC suggests ancestry from continental water dogs, Newfoundland, land spaniels and Border Collie; RKC mentions Setter. Not treated as a conflict, not added. Earlier note about FCI-only sources is outdated.",
+  "_provisional": true
+}

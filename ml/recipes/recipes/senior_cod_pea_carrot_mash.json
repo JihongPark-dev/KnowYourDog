@@ -1,0 +1,85 @@
+{
+  "id": "senior_cod_pea_carrot_mash",
+  "status": "draft",
+  "title": "Cod, pea & carrot mash",
+  "summary": "Flaky white fish mashed with soft peas and carrot for a tender, easy-to-eat topper.",
+  "kind": "topper",
+  "ingredients": [
+    {
+      "ingredient": "cod",
+      "grams": 150,
+      "note": "boneless, skinless fillet"
+    },
+    {
+      "ingredient": "peas",
+      "grams": 80,
+      "note": "frozen, not canned"
+    },
+    {
+      "ingredient": "carrot",
+      "grams": 80,
+      "note": "peeled, sliced thin"
+    },
+    {
+      "ingredient": "water",
+      "grams": 400
+    }
+  ],
+  "steps": [
+    "Simmer the carrot slices in the water for 8 minutes, then add the peas and cook 4 minutes more.",
+    "Lay the cod in the pan and poach gently for 6–8 minutes until it flakes and is opaque all the way through.",
+    "Lift everything out, check carefully for bones and mash together with a fork until soft.",
+    "Cool to lukewarm before serving."
+  ],
+  "active_minutes": 15,
+  "passive_minutes": 20,
+  "yield": {
+    "count": 14,
+    "unit": "tablespoon"
+  },
+  "life_stages": [
+    "adult",
+    "senior"
+  ],
+  "tags": [
+    "stovetop",
+    "soft",
+    "high_protein"
+  ],
+  "storage": "Refrigerate in a sealed container and use within 3 days, or freeze for up to a month.",
+  "sources": {
+    "akc_fish": {
+      "title": "AKC: Can Dogs Eat Fish?",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-fish/"
+    },
+    "akc_peas": {
+      "title": "AKC: Can Dogs Eat Peas?",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-peas/"
+    },
+    "akc_carrots": {
+      "title": "AKC: Can Dogs Eat Carrots? Are Carrots Good for Dogs? Can Dogs Have Carrots?",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-carrots/"
+    }
+  },
+  "safety_notes": [
+    {
+      "text": "Cook the fish fully with no oil or seasoning and remove every bone.",
+      "src": [
+        "akc_fish"
+      ]
+    },
+    {
+      "text": "Use fresh or frozen peas, not canned, and only a small amount.",
+      "src": [
+        "akc_peas"
+      ]
+    },
+    {
+      "text": "Carrots are a low-calorie snack; cut them small for small dogs.",
+      "src": [
+        "akc_carrots"
+      ]
+    }
+  ],
+  "image_prompt": "A soft mash of white flaked fish, bright green peas and orange carrot in a shallow ceramic bowl, soft daylight."
+}

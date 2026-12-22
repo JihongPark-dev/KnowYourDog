@@ -1,0 +1,67 @@
+{
+  "id": "puppy_egg_sweet_potato_squares",
+  "status": "draft",
+  "title": "Puppy egg & sweet potato squares",
+  "summary": "A soft baked slab of egg and mashed sweet potato cut into small squares.",
+  "kind": "treat",
+  "ingredients": [
+    {
+      "ingredient": "egg_for_baking",
+      "grams": 100,
+      "note": "2 eggs"
+    },
+    {
+      "ingredient": "sweet_potato",
+      "grams": 150,
+      "note": "peeled"
+    }
+  ],
+  "steps": [
+    "Heat the oven to 175 °C (350 °F) and line a small baking dish with parchment.",
+    "Mash the cooked, peeled sweet potato and whisk in the eggs.",
+    "Spread about 2 cm thick and bake 20 to 25 minutes, until fully set.",
+    "Cool, then cut into 2 cm squares."
+  ],
+  "active_minutes": 10,
+  "passive_minutes": 40,
+  "yield": {
+    "count": 24,
+    "unit": "piece"
+  },
+  "life_stages": [
+    "puppy",
+    "adult",
+    "senior"
+  ],
+  "tags": [
+    "baked",
+    "soft",
+    "make_ahead"
+  ],
+  "storage": "Refrigerate in a sealed container and use within 3 days, or freeze for up to a month.",
+  "sources": {
+    "akc_eggs": {
+      "title": "AKC: Can Dogs Eat Eggs? Benefits, Risks, and How to Feed Them",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-eggs/"
+    },
+    "akc_sweet_potato": {
+      "title": "AKC: Can Dogs Eat Sweet Potatoes?",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-sweet-potatoes/"
+    }
+  },
+  "safety_notes": [
+    {
+      "text": "Bake until the egg is fully set; serve eggs cooked and unseasoned, never raw.",
+      "src": [
+        "akc_eggs"
+      ]
+    },
+    {
+      "text": "Sweet potato should be cooked, peeled and plain, never raw, and kept to a small share.",
+      "src": [
+        "akc_sweet_potato"
+      ]
+    }
+  ],
+  "image_prompt": "Neat soft orange-yellow squares on a cutting board, a parchment sheet beneath."
+}

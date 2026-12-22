@@ -1,0 +1,85 @@
+{
+  "id": "winter_salmon_sweet_potato_stew",
+  "status": "draft",
+  "title": "Winter salmon & sweet potato stew",
+  "summary": "Salmon, sweet potato and green beans simmered into a chunky stew, a winter warmer served now and then as part of a meal.",
+  "kind": "special_meal",
+  "ingredients": [
+    {
+      "ingredient": "salmon",
+      "grams": 150,
+      "note": "cooked, boneless, flaked"
+    },
+    {
+      "ingredient": "sweet_potato",
+      "grams": 150,
+      "note": "peeled, cubed small"
+    },
+    {
+      "ingredient": "green_beans",
+      "grams": 60,
+      "note": "cut short"
+    },
+    {
+      "ingredient": "water",
+      "grams": 350
+    }
+  ],
+  "steps": [
+    "Simmer the sweet potato and green beans in the water for 15 minutes until soft.",
+    "Lightly mash a few sweet potato cubes to thicken the stew.",
+    "Fold in the flaked salmon, check again for bones and cool to lukewarm before serving.",
+    "Serve it now and then in place of part of a regular meal; it is not a complete diet."
+  ],
+  "active_minutes": 10,
+  "passive_minutes": 20,
+  "yield": {
+    "count": 4,
+    "unit": "portion"
+  },
+  "life_stages": [
+    "adult",
+    "senior"
+  ],
+  "tags": [
+    "stovetop",
+    "high_protein",
+    "winter"
+  ],
+  "storage": "Refrigerate in a sealed container and use within 3 days, or freeze portions for up to a month.",
+  "sources": {
+    "akc_salmon": {
+      "title": "AKC: Can Dogs Eat Salmon?",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-salmon/"
+    },
+    "akc_sweet_potatoes": {
+      "title": "AKC: Can Dogs Eat Sweet Potatoes?",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-sweet-potatoes/"
+    },
+    "akc_green_beans": {
+      "title": "AKC: Can Dogs Eat Green Beans?",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-have-green-beans/"
+    }
+  },
+  "safety_notes": [
+    {
+      "text": "Cook the salmon all the way through and pick out every bone; never serve it raw.",
+      "src": [
+        "akc_salmon"
+      ]
+    },
+    {
+      "text": "Sweet potato must be cooked, peeled and plain, never raw.",
+      "src": [
+        "akc_sweet_potatoes"
+      ]
+    },
+    {
+      "text": "Serve green beans plain and unsalted.",
+      "src": [
+        "akc_green_beans"
+      ]
+    }
+  ],
+  "image_prompt": "A bowl of chunky stew with orange sweet potato cubes, green beans and pink salmon flakes, winter kitchen."
+}

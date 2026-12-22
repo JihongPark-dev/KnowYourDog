@@ -1,0 +1,55 @@
+{
+  "id": "sweet_potato_mash_topper",
+  "status": "draft",
+  "title": "Sweet potato mash topper",
+  "summary": "Smooth mashed sweet potato with nothing added, for a spoonful of color on the regular food.",
+  "kind": "topper",
+  "ingredients": [
+    {
+      "ingredient": "sweet_potato",
+      "grams": 300,
+      "note": "peeled, cut into chunks"
+    },
+    {
+      "ingredient": "water",
+      "grams": 1000
+    }
+  ],
+  "steps": [
+    "Boil the peeled sweet potato chunks in the water for 15–20 minutes, until very soft.",
+    "Drain and mash until smooth, adding a splash of the cooking water if it is stiff.",
+    "Cool before serving."
+  ],
+  "active_minutes": 10,
+  "passive_minutes": 20,
+  "yield": {
+    "count": 20,
+    "unit": "tablespoon"
+  },
+  "life_stages": [
+    "adult",
+    "senior"
+  ],
+  "tags": [
+    "stovetop",
+    "soft",
+    "make_ahead",
+    "winter"
+  ],
+  "storage": "Refrigerate in a sealed container and use within 3 days, or freeze for up to a month.",
+  "sources": {
+    "akc_sweet_potato": {
+      "title": "AKC: Can Dogs Eat Sweet Potatoes?",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-sweet-potatoes/"
+    }
+  },
+  "safety_notes": [
+    {
+      "text": "Sweet potato should be cooked, peeled and plain, never raw, and kept to small amounts.",
+      "src": [
+        "akc_sweet_potato"
+      ]
+    }
+  ],
+  "image_prompt": "A small bowl of smooth bright orange mashed sweet potato with a spoon, warm rustic light."
+}

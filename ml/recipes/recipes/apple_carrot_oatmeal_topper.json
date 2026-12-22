@@ -1,0 +1,80 @@
+{
+  "id": "apple_carrot_oatmeal_topper",
+  "status": "draft",
+  "title": "Apple & carrot oatmeal topper",
+  "summary": "Plain oatmeal cooked with grated carrot and apple until soft and warm.",
+  "kind": "topper",
+  "ingredients": [
+    {
+      "ingredient": "oats",
+      "grams": 200,
+      "note": "rolled oats cooked in water"
+    },
+    {
+      "ingredient": "carrot",
+      "grams": 60,
+      "note": "peeled, finely grated"
+    },
+    {
+      "ingredient": "apple",
+      "grams": 60,
+      "note": "cored, seeds removed, finely grated"
+    }
+  ],
+  "steps": [
+    "Cook the oats in plain water; stir in the grated carrot and apple for the last 5 minutes.",
+    "Simmer until the carrot is soft and the oatmeal is thick.",
+    "Cool to lukewarm and spoon a tablespoon or two over your dog's meal."
+  ],
+  "active_minutes": 10,
+  "passive_minutes": 10,
+  "yield": {
+    "count": 14,
+    "unit": "tablespoon"
+  },
+  "life_stages": [
+    "adult",
+    "senior"
+  ],
+  "tags": [
+    "stovetop",
+    "soft",
+    "winter"
+  ],
+  "storage": "Refrigerate in a sealed container and use within 3 days.",
+  "sources": {
+    "akc_oatmeal": {
+      "title": "AKC: Can Dogs Eat Oatmeal? Is Oatmeal Good for Dogs?",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-oatmeal/"
+    },
+    "akc_apples": {
+      "title": "AKC: Can Dogs Eat Apples? How to Safely Feed Apples to Dogs",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-apples/"
+    },
+    "akc_carrots": {
+      "title": "AKC: Can Dogs Eat Carrots? Are Carrots Good for Dogs? Can Dogs Have Carrots?",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-carrots/"
+    }
+  },
+  "safety_notes": [
+    {
+      "text": "Cook oats in plain water with no sugar.",
+      "src": [
+        "akc_oatmeal"
+      ]
+    },
+    {
+      "text": "Remove the apple core and seeds before cooking.",
+      "src": [
+        "akc_apples"
+      ]
+    },
+    {
+      "text": "Carrots are a low-calorie snack; cut them small for small dogs.",
+      "src": [
+        "akc_carrots"
+      ]
+    }
+  ],
+  "image_prompt": "A bowl of thick oatmeal speckled with orange carrot and pale apple shreds, steam rising, on a linen napkin."
+}

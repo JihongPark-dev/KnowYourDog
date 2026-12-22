@@ -1,0 +1,80 @@
+{
+  "id": "salmon_and_peas_mash",
+  "status": "draft",
+  "title": "Salmon & peas mash",
+  "summary": "Soft flaked salmon mashed with sweet potato and peas, easy to mix into a meal.",
+  "kind": "topper",
+  "ingredients": [
+    {
+      "ingredient": "salmon",
+      "grams": 150,
+      "note": "cooked plain, skin and all bones removed"
+    },
+    {
+      "ingredient": "peas",
+      "grams": 100,
+      "note": "frozen, not canned"
+    },
+    {
+      "ingredient": "sweet_potato",
+      "grams": 150,
+      "note": "cooked, peeled"
+    }
+  ],
+  "steps": [
+    "Simmer the peas in plain water for about 5 minutes until soft; drain.",
+    "Flake the cooked salmon and check carefully for bones.",
+    "Mash the sweet potato and peas together, fold in the salmon and cool before serving."
+  ],
+  "active_minutes": 15,
+  "passive_minutes": 5,
+  "yield": {
+    "count": 25,
+    "unit": "tablespoon"
+  },
+  "life_stages": [
+    "adult",
+    "senior"
+  ],
+  "tags": [
+    "soft",
+    "stovetop",
+    "make_ahead"
+  ],
+  "storage": "Keep in a sealed container in the fridge for up to 3 days, or freeze in portions for up to a month.",
+  "sources": {
+    "akc_peas": {
+      "title": "AKC: Can Dogs Eat Peas?",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-peas/"
+    },
+    "akc_salmon": {
+      "title": "AKC: Can Dogs Eat Salmon?",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-salmon/"
+    },
+    "akc_sweet_potato": {
+      "title": "AKC: Can Dogs Eat Sweet Potatoes?",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-sweet-potatoes/"
+    }
+  },
+  "safety_notes": [
+    {
+      "text": "Salmon must be fully cooked and boneless; never raw.",
+      "src": [
+        "akc_salmon"
+      ]
+    },
+    {
+      "text": "Use fresh or frozen peas, not canned.",
+      "src": [
+        "akc_peas"
+      ]
+    },
+    {
+      "text": "Serve sweet potato cooked, peeled and plain.",
+      "src": [
+        "akc_sweet_potato"
+      ]
+    }
+  ],
+  "image_prompt": "A soft orange mash with pink salmon flakes and green peas in a small bowl."
+}

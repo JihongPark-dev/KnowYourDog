@@ -1,0 +1,91 @@
+{
+  "id": "salmon_nori_crackers",
+  "status": "draft",
+  "title": "Salmon & nori crackers",
+  "summary": "Thin, crisp salmon crackers with a few flecks of plain nori, snapped into small training pieces.",
+  "kind": "treat",
+  "ingredients": [
+    {
+      "ingredient": "salmon",
+      "grams": 120,
+      "note": "cooked, boneless, flaked"
+    },
+    {
+      "ingredient": "oats_dry",
+      "grams": 150,
+      "note": "blended into oat flour"
+    },
+    {
+      "ingredient": "egg_for_baking",
+      "grams": 50,
+      "note": "1 egg"
+    },
+    {
+      "ingredient": "nori",
+      "grams": 3,
+      "note": "1 plain unseasoned sheet, crumbled very fine"
+    },
+    {
+      "ingredient": "water",
+      "grams": 30
+    }
+  ],
+  "steps": [
+    "Heat the oven to 160 °C (325 °F) and line two baking trays with baking paper.",
+    "Blend the salmon, oat flour, egg and water into a smooth paste, then stir in the crumbled nori.",
+    "Spread very thin (about 3 mm) on the trays and score into small squares.",
+    "Bake 30–35 minutes until dry and crisp, then cool and snap along the lines."
+  ],
+  "active_minutes": 15,
+  "passive_minutes": 35,
+  "yield": {
+    "count": 60,
+    "unit": "piece"
+  },
+  "life_stages": [
+    "adult",
+    "senior"
+  ],
+  "tags": [
+    "baked",
+    "crunchy",
+    "training_treat",
+    "make_ahead"
+  ],
+  "storage": "Refrigerate in a sealed container and use within 3 days, or freeze for up to a month.",
+  "sources": {
+    "akc_eggs": {
+      "title": "AKC: Can Dogs Eat Eggs? Benefits, Risks, and How to Feed Them",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-eggs/"
+    },
+    "akc_salmon": {
+      "title": "AKC: Can Dogs Eat Salmon?",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-salmon/"
+    },
+    "akc_seaweed": {
+      "title": "AKC: Can Dogs Eat Seaweed?",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-seaweed/"
+    }
+  },
+  "safety_notes": [
+    {
+      "text": "Salmon must be fully cooked and boneless; never use it raw.",
+      "src": [
+        "akc_salmon"
+      ]
+    },
+    {
+      "text": "Only a small amount of plain, unseasoned nori: no soy sauce or salt.",
+      "src": [
+        "akc_seaweed"
+      ]
+    },
+    {
+      "text": "Bake until the egg is cooked all the way through; add no seasoning.",
+      "src": [
+        "akc_eggs"
+      ]
+    }
+  ],
+  "image_prompt": "Thin pinkish crackers with tiny dark green nori flecks, snapped into small squares in a bowl."
+}

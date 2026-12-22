@@ -1,0 +1,71 @@
+{
+  "id": "banana_oat_mini_pancakes",
+  "status": "draft",
+  "title": "Banana oat mini pancakes",
+  "summary": "Coin-size pancakes made from banana, egg and oats, cooked in a dry nonstick pan.",
+  "kind": "treat",
+  "ingredients": [
+    {
+      "ingredient": "banana",
+      "grams": 120,
+      "note": "1 ripe medium banana, mashed"
+    },
+    {
+      "ingredient": "egg_for_baking",
+      "grams": 100,
+      "note": "2 eggs"
+    },
+    {
+      "ingredient": "oats_dry",
+      "grams": 60,
+      "note": "blended into oat flour"
+    }
+  ],
+  "steps": [
+    "Blend the banana, eggs and oat flour into a smooth batter.",
+    "Heat a dry nonstick pan over medium-low heat and drop in teaspoons of batter.",
+    "Cook about 2 minutes per side until set all the way through.",
+    "Cool on a rack before serving."
+  ],
+  "active_minutes": 20,
+  "passive_minutes": 0,
+  "yield": {
+    "count": 20,
+    "unit": "piece"
+  },
+  "life_stages": [
+    "adult",
+    "senior"
+  ],
+  "tags": [
+    "stovetop",
+    "soft",
+    "make_ahead"
+  ],
+  "storage": "Refrigerate in a sealed container and use within 3 days, or freeze for up to a month.",
+  "sources": {
+    "akc_banana": {
+      "title": "AKC: Can Dogs Eat Bananas? Benefits, Risks, and Safe Serving Tips",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-bananas/"
+    },
+    "akc_eggs": {
+      "title": "AKC: Can Dogs Eat Eggs? Benefits, Risks, and How to Feed Them",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-eggs/"
+    }
+  },
+  "safety_notes": [
+    {
+      "text": "Bananas are sugary, so keep these an occasional treat.",
+      "src": [
+        "akc_banana"
+      ]
+    },
+    {
+      "text": "Cook until the egg is set all the way through; add no seasoning.",
+      "src": [
+        "akc_eggs"
+      ]
+    }
+  ],
+  "image_prompt": "A small stack of golden coin-size pancakes with banana slices on the side, on a white plate."
+}

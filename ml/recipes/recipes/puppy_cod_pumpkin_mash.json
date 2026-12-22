@@ -1,0 +1,70 @@
+{
+  "id": "puppy_cod_pumpkin_mash",
+  "status": "draft",
+  "title": "Puppy cod & pumpkin mash",
+  "summary": "Flaky white cod folded into plain pumpkin for a soft, mild spoonful on top of puppy food.",
+  "kind": "topper",
+  "ingredients": [
+    {
+      "ingredient": "cod",
+      "grams": 150,
+      "note": "boneless, skin removed"
+    },
+    {
+      "ingredient": "pumpkin_puree",
+      "grams": 150,
+      "note": "plain, not pie filling"
+    },
+    {
+      "ingredient": "water",
+      "grams": 400
+    }
+  ],
+  "steps": [
+    "Simmer the cod in the water for about 10 minutes, until it is opaque and flakes easily.",
+    "Drain, cool, and check carefully for bones with your fingers.",
+    "Flake the fish finely and mash it into the pumpkin until smooth.",
+    "Serve a spoonful on top of the usual food, at room temperature."
+  ],
+  "active_minutes": 12,
+  "passive_minutes": 15,
+  "yield": {
+    "count": 16,
+    "unit": "tablespoon"
+  },
+  "life_stages": [
+    "puppy",
+    "adult",
+    "senior"
+  ],
+  "tags": [
+    "stovetop",
+    "soft"
+  ],
+  "storage": "Refrigerate in a sealed container and use within 3 days, or freeze portions for up to a month.",
+  "sources": {
+    "akc_fish": {
+      "title": "AKC: Can Dogs Eat Fish?",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-fish/"
+    },
+    "akc_pumpkin": {
+      "title": "AKC: Can Pumpkin Help Dogs With Diarrhea? Benefits, Dosage, & Tips",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-pumpkin-help-with-dog-diarrhea/"
+    }
+  },
+  "safety_notes": [
+    {
+      "text": "Cook fish fully with no oil or seasoning and remove every bone.",
+      "src": [
+        "akc_fish"
+      ]
+    },
+    {
+      "text": "Use plain pumpkin only, never pumpkin pie filling.",
+      "src": [
+        "akc_pumpkin"
+      ]
+    }
+  ],
+  "image_prompt": "A small white bowl of smooth pale-orange mash flecked with white fish, a spoon resting beside it."
+}

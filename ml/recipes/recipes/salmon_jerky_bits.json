@@ -1,0 +1,60 @@
+{
+  "id": "salmon_jerky_bits",
+  "status": "draft",
+  "title": "Salmon jerky bits",
+  "summary": "Thin slices of cooked salmon slowly dried in the oven into small chewy bits.",
+  "kind": "treat",
+  "ingredients": [
+    {
+      "ingredient": "salmon",
+      "grams": 200,
+      "note": "cooked plain, skin and all bones removed"
+    }
+  ],
+  "steps": [
+    "Heat the oven to 100 °C (210 °F) and line a baking tray with parchment.",
+    "Cut the cooked salmon into thin strips, checking for any bones.",
+    "Dry on the tray for about 2 hours, turning once, until firm and chewy.",
+    "Cool completely and cut into small bits."
+  ],
+  "active_minutes": 10,
+  "passive_minutes": 120,
+  "yield": {
+    "count": 30,
+    "unit": "chew"
+  },
+  "life_stages": [
+    "adult"
+  ],
+  "tags": [
+    "chewy",
+    "high_protein",
+    "make_ahead"
+  ],
+  "storage": "Keep in a sealed container in the fridge for up to 3 days, or freeze in portions for up to a month.",
+  "sources": {
+    "akc_fish": {
+      "title": "AKC: Can Dogs Eat Fish?",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-fish/"
+    },
+    "akc_salmon": {
+      "title": "AKC: Can Dogs Eat Salmon?",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-salmon/"
+    }
+  },
+  "safety_notes": [
+    {
+      "text": "Salmon must be fully cooked and boneless; never raw.",
+      "src": [
+        "akc_salmon"
+      ]
+    },
+    {
+      "text": "Fish should be cooked without oil or seasoning.",
+      "src": [
+        "akc_fish"
+      ]
+    }
+  ],
+  "image_prompt": "Small dark-pink chewy salmon pieces scattered on parchment paper, rustic kitchen light."
+}

@@ -1,0 +1,92 @@
+{
+  "id": "turkey_green_bean_training_crisps",
+  "status": "draft",
+  "title": "Turkey & green bean training crisps",
+  "summary": "Turkey and green beans blended and baked thin into crunchy shards that break into tiny rewards.",
+  "kind": "treat",
+  "ingredients": [
+    {
+      "ingredient": "turkey_breast",
+      "grams": 120,
+      "note": "boneless, skinless, no seasoning"
+    },
+    {
+      "ingredient": "green_beans",
+      "grams": 80,
+      "note": "plain, unsalted"
+    },
+    {
+      "ingredient": "egg_for_baking",
+      "grams": 50,
+      "note": "1 large egg ≈ 50 g"
+    },
+    {
+      "ingredient": "oats_dry",
+      "grams": 40,
+      "note": "plain rolled oats"
+    },
+    {
+      "ingredient": "water",
+      "grams": 600
+    }
+  ],
+  "steps": [
+    "Simmer the turkey in the water for about 20 minutes, adding the green beans for the last 8; drain and cool. Heat the oven to 160 °C (325 °F).",
+    "Blend the oats into flour, then blend in the turkey, beans and egg.",
+    "Spread about 3 mm thick on parchment and bake 30 minutes, until dry and crisp.",
+    "Cool completely, then snap into small pieces."
+  ],
+  "active_minutes": 18,
+  "passive_minutes": 60,
+  "yield": {
+    "count": 80,
+    "unit": "piece"
+  },
+  "life_stages": [
+    "adult",
+    "senior"
+  ],
+  "tags": [
+    "baked",
+    "crunchy",
+    "high_protein",
+    "training_treat",
+    "make_ahead"
+  ],
+  "storage": "Keep in a sealed container in the fridge and use within 1 week.",
+  "sources": {
+    "akc_turkey": {
+      "title": "AKC: Can Dogs Eat Turkey? Benefits, Risks, and Safety Tips",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-turkey/"
+    },
+    "akc_green_beans": {
+      "title": "AKC: Can Dogs Eat Green Beans?",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-have-green-beans/"
+    },
+    "akc_eggs": {
+      "title": "AKC: Can Dogs Eat Eggs? Benefits, Risks, and How to Feed Them",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-eggs/"
+    }
+  },
+  "safety_notes": [
+    {
+      "text": "Take off all skin, fat and bones before using the turkey.",
+      "src": [
+        "akc_turkey"
+      ]
+    },
+    {
+      "text": "Use plain, unsalted green beans.",
+      "src": [
+        "akc_green_beans"
+      ]
+    },
+    {
+      "text": "Bake until the egg is fully set; serve eggs cooked and unseasoned, never raw.",
+      "src": [
+        "akc_eggs"
+      ]
+    }
+  ],
+  "image_prompt": "Thin pale-green and golden crisp shards piled in a small jar."
+}
