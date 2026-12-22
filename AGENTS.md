@@ -8,6 +8,7 @@ Start here. This file is the entry point for any AI agent (or new teammate) work
 3. [`docs/DECISIONS.md`](docs/DECISIONS.md): why things are the way they are. **Don't re-open a decision without a new reason; add a new entry instead.**
 4. [`docs/SESSION_LOG.md`](docs/SESSION_LOG.md): chronological history of work sessions. **Append an entry at the end of every session.**
 5. [`docs/BREED_MODEL.md`](docs/BREED_MODEL.md): breed-scan ML design, dataset policy, retraining plan.
+6. [`docs/SYSTEM_DESIGN.md`](docs/SYSTEM_DESIGN.md): backend, accounts/sync, content delivery (D-022).
 
 ## Product in one paragraph
 "Know Your Dog" (working name) is a cross-platform (iOS + Android) dog-care app built with React Native / Expo.
@@ -20,8 +21,9 @@ donut chart of which breeds the dog resembles, with percentages and breed descri
 - **Inform, don't quiz.** The scan never asks the user "is this correct?". Results are presented as insight.
 - **Honest wording.** Photo results = *visual resemblance*, not genetic ancestry. Keep the disclaimer on the
   result screen; never claim DNA-level accuracy (consumer-protection risk in the US and EU).
-- **On-device first.** Inference runs on the phone (TFLite). There is no backend and no per-scan cloud cost.
-  Data is stored locally (expo-sqlite kv-store).
+- **On-device first.** Inference runs on the phone (TFLite); no per-scan cloud cost. Data is stored locally first
+  (expo-sqlite). A Supabase backend for optional accounts/sync and over-the-air content is planned (D-022,
+  [`docs/SYSTEM_DESIGN.md`](docs/SYSTEM_DESIGN.md)); the app must keep working as a guest and offline.
 - **Dataset and model origin policy:** any source is allowed **except datasets from China** (e.g. Tsinghua Dogs).
   Track each image's source and license in the dataset manifest. See docs/DECISIONS.md D-008 (supersedes D-004/D-007).
 - **User data for training** is opt-in only, never default-on. Strip EXIF/GPS before upload.

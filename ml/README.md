@@ -36,11 +36,13 @@ KYD_CONTACT=<url-or-email> .venv/bin/python -m kyd_ml.fetch_wikimedia --target 2
 ```
 
 ## Colab without GitHub
-1. On your computer: `cd ml && .venv/bin/python -m kyd_ml.pack_colab` → `ml/dist/KnowYourDog-colab.zip`
-   (training code + `lib/breed/breeds.ts` + ImageNet labels; includes uncommitted changes).
-2. Upload it to Google Drive `My Drive/know-your-dog/` (replace the old zip whenever the code changes).
+1. On your computer: `cd ml && .venv/bin/python -m kyd_ml.pack_colab` → `ml/dist/KnowYourDog-colab.json`
+   (a plain-text bundle, because zip uploads can be blocked; training code + `lib/breed/breeds.ts` + ImageNet labels;
+   includes uncommitted changes). `--zip` writes `KnowYourDog-colab.zip` instead, if zip uploads are allowed.
+2. Upload it to Google Drive `My Drive/know-your-dog/` (replace the old one whenever the code changes).
 3. Open `train_colab.ipynb` in Colab. **Run Step 1 (Setup) every time you connect**, then the step you need.
-   Setup uses the newest zip (Drive or 📁 Files panel), falling back to GitHub only if there is none.
+   Setup uses the newest bundle, .json or .zip (Drive or 📁 Files panel), checks its sha256, and falls back to
+   GitHub only if there is none.
 
 ## Interrupted training (Colab GPU limit)
 Progress is saved to `export/` after every epoch: `last.weights.h5`, `best.weights.h5` (best validation accuracy)

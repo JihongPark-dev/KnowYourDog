@@ -425,3 +425,18 @@ photo-quality check; Petfinder (API terms unverified).
     deworming, no dog parks, don't overwhelm).
   - Final scan: no pair ≥ 40% word overlap; no aversive term in any "do" item or tip. 211 pages cited. ML tests
     OK; 34 app tests pass; typecheck ok. `assets/data/behavior_guide.json` 383 KB.
+- **System design (D-022, `docs/SYSTEM_DESIGN.md`).** Owner's answers: accounts + cloud sync yes; content updates
+  without a store release yes; only the owner edits content for now (maybe others later); small budget (hosting +
+  developer accounts).
+  - Supabase (Auth, Postgres + RLS, Storage, Edge Functions) on the free tier. Content stays in the repo pipelines
+    (git as CMS) and ships as versioned, sha256-checked static files + `manifest.json`; the app bundles a baseline
+    and downloads newer versions. Postgres + Supabase Studio only if non-technical editors join.
+  - Optional accounts (Apple, Google, magic link), guest/offline keep working; local-first sync with household-owned
+    rows (family sharing ready); RevenueCat; EAS Update; local notifications first.
+  - D-002 partly superseded (no backend → backend for user data; on-device inference stays); D-017/D-018 folded in.
+    AGENTS.md "On-device first" rule updated; PROGRESS has a new backend milestone with phases P0–P3.
+- **Colab code upload without zip.** The owner's computer can't upload zip files, so `kyd_ml.pack_colab` now writes a
+  plain-text bundle `ml/dist/KnowYourDog-colab.json` (`{format, sha256, files: {path: text}}`, 18 files, 193 KB);
+  `--zip` keeps the old zip. The notebook Setup cell takes the newest `.json` or `.zip` from Drive or the Files
+  panel, checks the sha256 and refuses paths outside `KnowYourDog/`. Unpacking was simulated locally (train.py
+  present); the setup cell compiles. Not yet run in Colab.

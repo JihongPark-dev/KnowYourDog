@@ -1,0 +1,172 @@
+# System design
+
+_Status: agreed direction (D-022, 2026-12-21). Build in phases; check vendor limits and prices when each phase starts._
+
+## Requirements (owner, 2026-12-21)
+1. **Accounts and cloud sync**: a user's dogs, checklist history, etc. survive a new phone and can sync across devices.
+2. **Content updates without an app release**: new recipes, facts, behavior tips, breed facts ship without a store
+   build and review.
+3. **Editors**: only the owner edits content for now; others may join later (not decided).
+4. **Budget**: small. Hosting plus the developer accounts (Apple $99/yr, Google Play $25 once), nothing per user.
+
+Kept from earlier decisions:
+- Breed scan inference stays **on the phone** (D-002), so there is no per-scan cloud cost. Photos stay local unless
+  the user opts in.
+- The app works **without an account and offline** (local-first). An account adds backup and sync; it never gates
+  free features or safety info (D-009).
+- Content quality rules stay in the repo pipelines: trusted sources, word-for-word evidence checks (D-011, D-015,
+  D-020, D-021).
+
+## Overview
+
+```
+ ┌──────────────── repo (source of truth for content) ────────────────┐
+ │ ml/<dataset>/*.json → python -m kyd_ml.<dataset> check/build        │
+ │ → assets/data/*.json (bundled baseline)                             │
+ │ → python -m kyd_ml.publish → content/<dataset>/<version>.json.gz    │
+ │                              + manifest.json                        │
+ └────────────────────────────────┬───────────────────────────────────┘
+                                  │ upload (owner runs it, or CI)
+                                  ▼
+ ┌──────────── Supabase project (free tier to start) ────────────┐
+ │ Storage  public bucket "content": manifest + datasets + images │
+ │ Auth     Apple, Google, email magic link                        │
+ │ Postgres user data (row-level security), entitlements mirror    │
+ │ Edge Fn  RevenueCat webhook, account deletion, push (later)     │
+ └───────────────┬──────────────────────────────┬────────────────┘
+                 │ HTTPS (CDN), no login         │ supabase-js, signed-in only
+                 ▼                               ▼
+ ┌──────────────────────────── phone app ──────────────────────────────┐
+ │ content loader: bundled baseline → check manifest → download changed │
+ │   datasets → verify sha256 → swap → index in local SQLite            │
+ │ user data: local SQLite (primary) ⇄ sync engine ⇄ Postgres           │
+ │ breed model: TFLite on device (unchanged)                            │
+ └─────────────────────────────────────────────────────────────────────┘
+```
+
+Separately: **EAS Update** ships JavaScript and asset fixes without a store build (native changes still need one).
+**RevenueCat** handles subscriptions on both stores.
+
+## 1. Content delivery (no database needed)
+
+Content is the same for every user and read-only, so **static files on a CDN** are enough: no queries, no server
+code, almost no cost. "Our database" for content is git plus the pipelines. That fits a single editor, and every
+change gets the evidence checks and a reviewable diff.
+
+**Publish step (new `python -m kyd_ml.publish`):**
+- Runs every dataset's `check` and `build`; refuses to publish if any check fails.
+- Writes `content/<dataset>/<version>.json.gz` (immutable, version = content sha256 prefix) and `manifest.json`:
+  ```json
+  {
+    "schema": 1,
+    "published_at": "2026-12-21T00:00:00Z",
+    "datasets": {
+      "recipes": {"version": "a1b2c3d4", "url": "content/recipes/a1b2c3d4.json.gz",
+                  "sha256": "…", "bytes": 123456, "min_app": "1.0.0", "format": 1}
+    }
+  }
+  ```
+- Uploads changed files, then the manifest last, so a reader never sees a manifest pointing at a missing file.
+- Recipe images: `images/recipes/<id>-<w>.webp` in a few sizes, immutable names, long cache headers.
+
+**App side (`lib/content/`):**
+- The app bundles a baseline of every dataset (today's `assets/data/*.json`), so first launch and offline work.
+- On launch (at most every ~6 h) and on pull-to-refresh, fetch `manifest.json` with `If-None-Match`.
+  For each dataset whose version changed and whose `min_app` ≤ app version: download, check sha256, write to a
+  temp file, then switch atomically. A failed download leaves the old version in place.
+- Datasets that need search or filtering (recipes, foods, breed facts) are imported into local SQLite tables;
+  small ones are read as JSON.
+- `format` lets the data shape change: an old app ignores a dataset whose format it does not know and keeps its
+  bundled copy.
+
+**If other editors join later:** first option is still git (a pull request per change, run `check` in CI).
+If non-technical editors need a UI, move content into Postgres tables and edit them in Supabase Studio (or a small
+admin page). A publish job then exports the same files, so the app side does not change.
+
+## 2. Accounts
+
+- **Optional.** Guest mode is the default; "Sign in to back up and sync" appears in settings and after a
+  meaningful moment (e.g. a second dog, a new phone).
+- **Providers:** Sign in with Apple (App Store guideline 4.8 when social login is offered), Google, email magic
+  link (Supabase Auth). No passwords to store.
+- **Guest → account:** on first sign-in, the local data is uploaded and tagged with the new user id. If the account
+  already has data (second phone), merge by row id with the sync rules below.
+- **Account deletion in the app** (Apple 5.1.1(v); Google Play also requires a web deletion link): an Edge Function
+  deletes the user's rows, photos and auth user. Also data export (JSON) and a privacy policy page.
+
+## 3. User data and sync
+
+The phone stays the primary copy (local-first); Postgres is the backup and the link between devices.
+
+**Tables** (each row: `id uuid` made on the phone, `household_id`, `updated_at`, `deleted_at`, `updated_by`):
+
+| Table | Holds | Today in the app |
+|---|---|---|
+| `households`, `household_members` | owner + family members (family sharing later) | n/a |
+| `dogs` | name, breed (scan/manual), birth date, weight, sex, neutered, photo ref | `kyd.v1.dog` (one dog) |
+| `routine_settings` | per dog: meals/walks/play targets | `kyd.v1.routine` |
+| `checklist_days` | per dog per date: what was done | `kyd.v1.day.<iso>` |
+| `scans` | results only (breed %s, model version), no photo by default | `kyd.v1.scans` |
+| `health_events`, `reminders` | vaccines, meds, vet visits, weight log (premium, D-009) | not built |
+| `favorites` | saved recipes / tips | not built |
+| `entitlements` | mirrored from RevenueCat (read-only to the app) | n/a |
+
+- Data belongs to a **household**, not a user, so family sharing later is a membership row, not a migration.
+  Row-level security: a user may read and write rows whose `household_id` is in their memberships.
+- **Sync:** each table has a local copy plus a "dirty" flag. Push dirty rows (upsert), then pull rows with
+  `server_updated_at > last_cursor` (cursor set by the server, not the phone clock). Conflicts: last write wins
+  per row; checklist days merge by OR-ing done items, because "done" never needs to be undone remotely.
+  Deletes are soft (`deleted_at`) so they sync. Runs on app foreground, after a change (debounced), and on sign-in.
+- **Photos:** dog profile photos upload only if the user turns on "back up photos"; EXIF/GPS stripped first;
+  private bucket, path `<household_id>/<dog_id>.jpg`, signed URLs. Scan photos are never uploaded except under the
+  separate opt-in training program (AGENTS.md rule).
+- **Local storage migration:** move from the kv-store blobs (`kyd.v1.*`) to SQLite tables with the same shapes,
+  with a one-time migration. Needed for multiple dogs and sync anyway.
+
+No paid sync service (PowerSync, etc.): the tables are few and conflicts are simple. Revisit if that changes.
+
+## 4. Subscriptions (D-009)
+
+- **RevenueCat** (free below a revenue threshold; check at setup) wraps StoreKit and Play Billing, handles
+  receipts, restores and family sharing on the store side.
+- App reads entitlements from the RevenueCat SDK (works without our account system). With an account, the
+  RevenueCat app user id = Supabase user id, and a webhook → Edge Function writes `entitlements` so the household
+  can share premium.
+- Premium features still run on the device (D-009). Safety content is never behind the paywall.
+
+## 5. Notifications
+
+Local notifications first (`expo-notifications`, no server): reminders, daily fact or meal. Remote push later from
+an Edge Function via Expo Push (needs an FCM credential for Android; see D-018) for family activity and new content.
+
+## 6. Security and privacy
+
+- The app holds only the Supabase **anon key**; every table has row-level security, tested with a second account.
+- Service-role key only in Edge Functions and the owner's publish environment, never in the app or repo.
+- Content files are public and checked by sha256 from the manifest. Signing the manifest can come later if needed.
+- Store privacy labels: account email, dog profile, usage history; no location, no ads tracking.
+
+## 7. Cost (verify at setup)
+
+| Item | Cost |
+|---|---|
+| Apple Developer | $99 / year |
+| Google Play | $25 once |
+| Supabase | free tier (note: free projects pause after a period of inactivity; Pro ~$25/mo when there are real users) |
+| Expo EAS Build / Update | free tier |
+| RevenueCat | free until a revenue threshold |
+| Cloudflare R2 | fallback for images if Supabase egress costs grow (no egress fees) |
+
+## 8. Phases
+
+| Phase | What | Needs from the owner |
+|---|---|---|
+| **P0** (now, $0) | `kyd_ml.publish` (manifest + versioned files, dry-run to a local folder); `lib/content` loader with bundled baseline and tests; SQL schema + RLS policies in `supabase/migrations/` | nothing |
+| **P1** | Create the Supabase project; content bucket; app checks the manifest; EAS Update | Supabase account |
+| **P2** | Auth (Apple, Google, magic link), kv → SQLite migration, sync for dogs/routine/checklist/scans, account deletion, privacy policy | Apple + Google developer accounts, bundle ids |
+| **P3** | RevenueCat + entitlements, households / family sharing, photo backup, remote push | store products, prices |
+
+## Open questions
+- Whether to sync scan photos at all (default: no).
+- Analytics / crash reporting (Sentry free tier?), decided with P2.
+- Whether other content editors join (decides git-only vs Postgres + Studio).

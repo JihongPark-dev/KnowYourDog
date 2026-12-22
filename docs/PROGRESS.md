@@ -2,7 +2,7 @@
 
 Status legend: ✅ done · 🟡 in progress / partially verified · ⬜ not started
 
-_Last updated: 2026-12-21 (session 8)_
+_Last updated: 2026-12-21 (session 8, system design D-022)_
 
 ## Milestone v1: MVP (on-device, local-only)
 | Item | Status | Notes |
@@ -28,7 +28,7 @@ _Last updated: 2026-12-21 (session 8)_
 |---|---|---|
 | Dataset pipeline (5 sources, unified taxonomy, dedupe, license manifest) | ✅ | `ml/`; verified on a sample |
 | Wikimedia fetcher for missing breeds (Coton, Havanese, doodles…) | ✅ | Category lookup with dog-category check; rate-limited |
-| Training script + Colab notebook (EfficientNetV2-B0, class-balanced) | 🟡 | Smoke-tested locally; **full run on Colab pending**. Survives disconnects (session 7): saved every epoch, `--resume`, `--export-only` (PARTIAL label), `--mixed-precision`, imports old `best.keras`. No GitHub needed: `kyd_ml.pack_colab` zip on Drive + notebook Setup cell (run every time) |
+| Training script + Colab notebook (EfficientNetV2-B0, class-balanced) | 🟡 | Smoke-tested locally; **full run on Colab pending**. Survives disconnects (session 7): saved every epoch, `--resume`, `--export-only` (PARTIAL label), `--mixed-precision`, imports old `best.keras`. No GitHub needed: `kyd_ml.pack_colab` plain-text `KnowYourDog-colab.json` on Drive (zip uploads blocked; `--zip` still available) + notebook Setup cell (run every time) |
 | App support for a fine-tuned model (ImageNet gate + custom model, designer crosses) | 🟡 | Bundles with a model installed; on-device check pending |
 | Breed profiles (group/size/energy/blurb) for non-ImageNet breeds | ⬜ | New breeds show only their name for now |
 | Photo-quality check (blur, darkness, dog too small) | ⬜ | Suggested after owner testing |
@@ -78,7 +78,17 @@ Never paywall: food safety guide, poison-control info, the scan disclaimer.
 |---|---|---|
 | Train soft-label model on DNA-labeled mixed-breed photos (+ Stanford Dogs) | ⬜ | See docs/BREED_MODEL.md |
 | Fixed evaluation set and ship gate | ⬜ | Only ship if it beats the current model |
-| Accounts and cloud sync (Supabase/Firebase free tier) | ⬜ | Only if needed |
+
+## Milestone: backend, accounts, over-the-air content (D-022, `docs/SYSTEM_DESIGN.md`)
+| Item | Status | Notes |
+|---|---|---|
+| System design agreed | ✅ | Supabase; content = static versioned files + manifest; optional accounts; local-first sync |
+| P0: `kyd_ml.publish` (check all → versioned .json.gz + manifest, local dry-run) | ⬜ | $0, no accounts needed |
+| P0: `lib/content` loader (bundled baseline → manifest → sha256 → swap) + tests | ⬜ | |
+| P0: SQL schema + RLS policies (`supabase/migrations/`) | ⬜ | households, dogs, routine, checklist_days, scans… |
+| P1: Supabase project + content bucket + EAS Update | ⬜ | Needs owner's Supabase account |
+| P2: Auth (Apple/Google/magic link), kv → SQLite migration, sync, account deletion, privacy policy | ⬜ | Needs developer accounts, bundle ids |
+| P3: RevenueCat entitlements, family sharing, photo backup, remote push | ⬜ | |
 
 ## Next steps: data queue (2026-12-21)
 Owner: data first, all UI provisional. In order:

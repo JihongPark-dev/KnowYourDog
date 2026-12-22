@@ -11,6 +11,7 @@ supersedes the old one (don't edit history).
 **Consequences:** Native ML libs require dev builds (not Expo Go). EAS handles builds/OTA updates.
 
 ## D-002: On-device inference, local-first storage, no backend (2026-12-17)
+_Partly superseded by D-022 (2026-12-21): on-device inference and local-first stay; "no backend" does not._
 **Context:** Owner wants the app to be cost-effective.
 **Decision:** Run the breed model on the phone (`react-native-fast-tflite`). Store all data locally
 (`expo-sqlite/kv-store`). No server for v1.
@@ -277,6 +278,7 @@ optional `image_prompt` (a description of the dish) so illustrations can be gene
 Images still block `verified` until the route is chosen.
 
 ## D-017: Plan: fetch recipe content from static file hosting, no database (2026-12-20, planned)
+_Folded into D-022 (2026-12-21): static content files kept; a backend now exists for user data._
 **Context:** 400+ recipes with images (D-016) would make the app heavy if all were bundled. The owner asked whether
 to fetch content from a database instead. Status: **plan**, to confirm when the recipe feature is built.
 **Plan:**
@@ -291,6 +293,7 @@ to fetch content from a database instead. Status: **plan**, to confirm when the 
 **Open:** which host; cache/update rules; whether the content files need a signature or checksum.
 
 ## D-018: Backend plan: Supabase preferred; notifications via Expo; Firebase optional (2026-12-21, planned)
+_Confirmed by D-022 (2026-12-21)._
 **Context:** Follow-up to D-017. The owner asked whether to use Supabase or Firebase (or both) as the app grows,
 and wants push notifications eventually. What actually makes the app heavy is recipe images (D-016); the model
 (~4 MB now, ~12 MB fine-tuned) and data (breed facts 88 KB) stay small, and training data never ships.
@@ -400,3 +403,25 @@ lines may be `URL | Title`). dacvb.org serves a Cloudflare bot challenge to auto
 consensus conflicts (e.g. "flooding by professionals", "keep puppy from all dogs until vaccinated" vs AVSAB's
 conditional socialization). Result: 506 do/don't + 114 tips; no pair ≥ 40% word overlap; no aversive method in
 any "do" item or tip.
+
+## D-022: Backend for accounts, cloud sync and over-the-air content (2026-12-21)
+**Context:** The owner wants (1) accounts with cloud sync, (2) content updates without a store release, (3) only
+the owner edits content for now, maybe others later, (4) a small budget: hosting plus developer accounts.
+This changes D-002 (no backend) and confirms the plans in D-017/D-018. Full design: `docs/SYSTEM_DESIGN.md`.
+**Decision:**
+- **Supabase** (free tier to start): Auth, Postgres with row-level security, Storage, Edge Functions.
+- **Content = static files, not database rows.** The repo pipelines stay the source of truth (git is the CMS for a
+  single editor). A new `kyd_ml.publish` step runs every check, then uploads versioned, sha256-checked dataset files
+  plus a `manifest.json` to a public Storage bucket. The app bundles a baseline and downloads newer versions.
+  If non-technical editors join, content moves to Postgres + Supabase Studio and the same files are exported.
+- **Accounts are optional**; guest mode and offline keep working. Sign in with Apple, Google, email magic link.
+  In-app account deletion and data export.
+- **Local-first sync:** phone SQLite is primary; Postgres mirrors it. Rows have client-made uuids, soft deletes,
+  server-set cursors, last-write-wins per row. Data belongs to a household so family sharing is a membership row.
+- **Kept from D-002:** breed inference on the device, no per-scan cloud cost, photos stay local unless the user opts
+  in. **Replaced from D-002:** "no backend" and "all data local only".
+- RevenueCat for subscriptions (entitlements mirrored by webhook); EAS Update for JS fixes; local notifications
+  first, remote push later (D-018).
+**Consequences:** Needs a privacy policy, store privacy labels, and account deletion before P2 ships. Free-tier
+limits (e.g. paused inactive projects) must be checked when the project is created. P0 (publish script, content
+loader, schema) costs nothing and needs no accounts.
