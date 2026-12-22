@@ -1,0 +1,11 @@
+{
+  "_doc": "D-021: extra sites the behavior guide may cite, on top of the breed-facts and food trusted lists (read by ml/kyd_ml/behavior_guide.py). Veterinary behavior bodies and major welfare charities. Adding a site is a reviewed change: say why in the commit. Not sources: trainer blogs, product/brand sites, forums, social media, AI-drafted text.",
+  "domains": {
+    "avsab.org": "American Veterinary Society of Animal Behavior (position statements on punishment, dominance, socialization)",
+    "dacvb.org": "American College of Veterinary Behaviorists. Cite by hand only: the site serves a Cloudflare bot challenge (HTTP 403) to automated requests, so `fetch` can't cache it (checked 2026-12-21)",
+    "rspca.org.uk": "RSPCA (UK animal welfare charity; dog behaviour and welfare advice)",
+    "humanesociety.org": "Humane Society of the United States, renamed Humane World for Animals; humanesociety.org now redirects to humaneworld.org",
+    "aspca.org": "ASPCA (dog behavior and training advice)",
+    "humaneworld.org": "Humane World for Animals (new name and domain of the Humane Society of the US; dog behavior and training advice)"
+  }
+}

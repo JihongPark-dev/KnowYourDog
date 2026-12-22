@@ -1,0 +1,92 @@
+{
+  "tips": [
+    {
+      "id": "build_a_routine_with_rest_time",
+      "goal": "separation",
+      "title": "Build a daily routine that includes rest time on their own",
+      "life_stages": [
+        "puppy",
+        "adult"
+      ],
+      "summary": "A predictable day, with active time first and then quiet time alone with chews, teaches your dog to be comfortable by itself.",
+      "steps": [
+        "Start the day by meeting your dog's needs for company, play and exercise.",
+        "Follow with a quiet spell where your dog can nap or work on food toys and chews.",
+        "Use a crate, exercise pen or room as a safe haven for these quiet spells.",
+        "Repeat the same pattern each day so your dog knows what comes next."
+      ],
+      "mistakes": [
+        "Leaving an unsupervised puppy free to roam, which sets it up for accidents and chewing."
+      ],
+      "source": {
+        "title": "Normal Social Behavior in Dogs - Dog Owners - Merck Veterinary Manual",
+        "url": "https://www.merckvetmanual.com/dog-owners/behavior-of-dogs/normal-social-behavior-in-dogs"
+      },
+      "evidence": [
+        "A daily routine can be established that provides stability and predictability for the dog, beginning with meeting the dog's social and physical needs, followed by sessions of inattention during which the dog is given the opportunity to nap and rest or to engage in exploratory play with its food and chew toys.",
+        "Of particular value to establish a safe haven is a crate, exercise pen, or room to provide security and safety for the dog when it cannot be supervised or wants to be alone.",
+        "When the puppy cannot be effectively supervised, the household should be set up to ensure success (and avoid failure)."
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "redirect_mouthing_to_games_and_toys",
+      "goal": "puppy_biting",
+      "title": "Give a mouthy puppy better things to do with its teeth",
+      "life_stages": [
+        "puppy"
+      ],
+      "summary": "Puppies explore with their mouths, so offer games and chews that don't involve your skin, and reward what you want.",
+      "steps": [
+        "Plan daily games like tug, fetch, chase and hide-and-seek.",
+        "Mix in short training sessions where your puppy earns treats.",
+        "Keep chew toys and food-stuffed or food-dispensing toys within reach.",
+        "Reward calm, gentle play, and quietly ignore or prevent mouthing.",
+        "When you can't watch, set your puppy up in a safe area where it can't get it wrong."
+      ],
+      "mistakes": [],
+      "source": {
+        "title": "Normal Social Behavior in Dogs - Dog Owners - Merck Veterinary Manual",
+        "url": "https://www.merckvetmanual.com/dog-owners/behavior-of-dogs/normal-social-behavior-in-dogs"
+      },
+      "evidence": [
+        "providing constructive social activities that do not include mouthing or biting people, such as tug games, retrieving, walking and running, chasing, hide and seek, playing with other dogs, and training for rewards",
+        "Another way to manage chewing and biting is to provide chew toys, food-stuffed toys, and food-dispensing toys.",
+        "The goal should be to reinforce desirable behaviors and to ignore or prevent unwanted behaviors."
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "plan_exercise_for_age_and_weather",
+      "goal": "play_and_games",
+      "title": "Plan exercise that fits your dog's age, fitness and the weather",
+      "life_stages": [
+        "puppy",
+        "adult",
+        "senior"
+      ],
+      "summary": "Regular exercise keeps dogs healthier and helps prevent behavior problems, but the right amount depends on age, fitness, breed and heat.",
+      "steps": [
+        "Give your dog regular daily exercise.",
+        "Go gently with puppies, older dogs and dogs that are out of shape.",
+        "Cut back on hot or humid days.",
+        "Choose shorter walks for breeds with breathing trouble, such as Pugs.",
+        "Add more attention and activity for high-energy dogs."
+      ],
+      "mistakes": [
+        "Assuming more exercise is always better; overdoing it can cause harm."
+      ],
+      "source": {
+        "title": "Providing a Home for a Dog - Dog Owners - Merck Veterinary Manual",
+        "url": "https://www.merckvetmanual.com/dog-owners/selecting-and-providing-a-home-for-a-dog/providing-a-home-for-a-dog"
+      },
+      "evidence": [
+        "Dogs need regular exercise to stay healthy and avoid behavior problems.",
+        "However, too much exercise can be harmful, especially for out-of-shape, very young, or very old dogs. Owners should be careful not to overdo it, especially in hot or humid weather.",
+        "Some breeds with breathing issues, like French Bulldogs or Pugs, may not handle long exercise sessions well but can still benefit from shorter walks.",
+        "Some breeds, like Irish Setters and Dalmatians, are more energetic than calmer breeds, like Newfoundlands or Basset Hounds, and might need more attention."
+      ],
+      "status": "verified"
+    }
+  ]
+}

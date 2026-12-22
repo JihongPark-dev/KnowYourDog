@@ -2,7 +2,7 @@
 
 Status legend: ✅ done · 🟡 in progress / partially verified · ⬜ not started
 
-_Last updated: 2026-12-21 (session 7)_
+_Last updated: 2026-12-21 (session 8)_
 
 ## Milestone v1: MVP (on-device, local-only)
 | Item | Status | Notes |
@@ -57,6 +57,8 @@ Build in this order. Everything stays on-device (local storage + local notificat
 | 2b | Vet review of recipe content before launch | n/a | ⬜ | Needs a reviewer; marketing: "vet-reviewed" |
 | 2b | **"Try this meal today"**: daily personalized topper/treat suggestion + recipe + image on the Today tab and Food Guide (picked on-device from profile: size, life stage, tags, season; no repeats for a year) | Premium | ⬜ | D-014, D-016. Launch at ~100 recipes; needs the recipe data model first |
 | 2b | **Daily dog facts**: one general dog fact per day, each citing a trusted page (data only; UI provisional) | Free | 🟡 | D-020. **481 facts, all evidence-checked** (2026-12-21): `ml/dog_facts/` (reading list `pages.txt` = 143 AKC expert-advice articles, `facts/*.json`), `python -m kyd_ml.dog_facts fetch/check/build/stats`, `assets/data/dog_facts.json`, `lib/facts/dailyFacts.ts` (`factForDay`), `tests/dogFacts.test.ts`. Topics: health 76, body 70, behavior 66, senses 64, mind 61, communication 52, puppies 40, history 36, care 16. Next: Today-tab card; more sources (vet schools, Merck, papers) to widen beyond AKC |
+| 2c | **Do & don't: how to treat a dog** — what dogs like / dislike and how owner behavior affects them, good and bad (hitting / physical punishment, yelling and harsh voice tone, staring, hugging, teasing, sudden handling vs. calm voice, praise, predictable routine, reading body language, consent-based petting); each item = do/don't + why (effect on the dog) + trusted source | Free (proposal: welfare info is never paywalled, like safety) | 🟡 | D-021. **506 items (329 do / 177 don't) from 6 sources, all evidence-checked + reviewed** (2026-12-21): AKC 290 (incl. tips), Humane World 107, ASPCA 63, AVSAB 59, RSPCA 57, Merck 44 (items + tips by source); 211 pages. Topics: routine/home 76, training approach 65, vet/care 50, play 47, stress/fear 42, body language 38, handling 37, socialization 28, gear 26, kids 25, punishment 25, greetings 24, voice 23. UI TBD |
+| 2c | **Training tips** — humane, reward-based basics: name, sit/down/stay, recall, loose-leash walking, house training, crate, socialization, handling, and fixing common problems (jumping, nipping, chewing, barking, pulling, separation stress); puppy vs. adult; short steps + common mistakes | Free basics / Premium programs (TBD) | 🟡 | D-021. **114 tips, all evidence-checked + reviewed**: 31 goals (rewards basics 9, house training 8, handling/grooming 7, barking 6, leash 6, play 6, socialization 6, …); puppy 105 / adult 95 / senior 59. Validator blocks aversive methods outside "don't" items. `python -m kyd_ml.behavior_guide`, `assets/data/behavior_guide.json` (383 KB), `lib/behavior/`. UI TBD |
 | 2b | Recipe dataset: **400+ recipes** in batches (~100 to launch daily suggestions), structured pipeline like `ml/breed_facts` (ingredients → `foods.ts`, kcal/serving, life stage, tags, season, sources, **image + source/license**) | n/a | 🟡 | D-014, D-015, D-016. Images: own / commercially licensed / labeled AI illustrations; thumbnails bundled, full images from a static CDN. Vet review per base recipe. **Format + validator done (D-019):** `ml/recipes/` (README, `ingredients.json` = 16 safe foods + water), `python -m kyd_ml.recipes check/build/stats`, `lib/recipes/` (types, `treatPortion` 10% budget, `imageCredit`), **405 drafts — 400+ target reached** (batches 1–4, 2026-12-21; each with `image_prompt`; 245 treats / 103 toppers / 57 special meals; puppy 64, senior 373, sensitive_stomach 20, training 35, birthday 15, summer 118, winter 53). Ingredients: 42 + water; calories: 11 / 42 from USDA FDC (`recipes fdc` command fills the rest; needs `FDC_API_KEY` or DEMO_KEY quota). **Blocked:** image workflow; FDC quota for the other 31 ingredients |
 | 2b | Remote content (plan): recipe JSON + images on **Supabase Storage** (public bucket), cached on the phone; starter set bundled for offline | n/a | ⬜ | D-017, D-018 (planned). No database yet; Cloudflare R2 as cost fallback |
 | 3 | Breed-based care plan (exercise, grooming, diet by breed mix, size, age) → feeds the checklist | Premium | ⬜ | Needs breed profile fields for all trained breeds |
@@ -77,6 +79,20 @@ Never paywall: food safety guide, poison-control info, the scan disclaimer.
 | Train soft-label model on DNA-labeled mixed-breed photos (+ Stanford Dogs) | ⬜ | See docs/BREED_MODEL.md |
 | Fixed evaluation set and ship gate | ⬜ | Only ship if it beats the current model |
 | Accounts and cloud sync (Supabase/Firebase free tier) | ⬜ | Only if needed |
+
+## Next steps: data queue (2026-12-21)
+Owner: data first, all UI provisional. In order:
+1. ~~Commit the session's work~~ done: `1ea772a` (owner).
+2. ~~Do & don't + training tips~~ done: 506 + 114 from AKC, Merck, Humane World, RSPCA, ASPCA, AVSAB (dacvb.org
+   blocks bots; cite by hand).
+3. ASPCA toxic / non-toxic plants list (free safety content; large, trusted).
+4. Breed health watchlist from vet sources (RVC VetCompass, OFA, Merck; needs those domains allowed).
+5. Breed facts at scale for the next model's ~392 classes (drafts from FCI/RKC/CKC/AKC standards).
+6. Widen daily dog fact sources beyond AKC (Merck, vet schools, papers).
+7. Care guides: puppy milestones, exercise/grooming by size and type, seasonal safety.
+
+Blocked on the owner: USDA `FDC_API_KEY` (31 ingredient calories → all 405 recipes); recipe image route
+(leaning AI illustrations; 405 prompts ready); vet reviewer for recipes; APBT + Patterdale via UKC by hand.
 
 ## Known issues / open questions
 - The ImageNet class list lacks some popular US breeds (e.g. Australian Shepherd, Cavapoo-type doodles,

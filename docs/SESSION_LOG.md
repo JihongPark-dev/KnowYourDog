@@ -377,3 +377,51 @@ photo-quality check; Petfinder (API terms unverified).
   - 486 written → removed 5 same-fact-different-words pairs (whiskers, vomeronasal organ, paw scent glands, head
     tilt) and tightened the near-duplicate threshold to 45% word overlap → 481. 142 pages cited.
   - ML tests OK; 31 app tests pass; typecheck ok.
+- Reviewed "what else can be done now" with the owner; recorded the ordered data queue in PROGRESS
+  ("Next steps: data queue"): commit; do & don't + training tips; ASPCA plants; health watchlist; breed facts at
+  scale; more dog-fact sources; care guides. Blocked on the owner: FDC key, image route, vet reviewer, UKC.
+- **Owner request → D-021 (planned):** new "Do & don't" section (how to treat a dog: what dogs like/dislike, how
+  hitting, yelling/voice tone and other owner behavior affect them, good and bad) + **training tips** (humane,
+  reward-based). Data first, UI TBD; it is the next data step. Plan: same evidence-checked pipeline as daily
+  facts; reward-based only (punishment/aversive tools appear only as "don't" with reasons); proposed sources AKC,
+  ASPCA, AVSAB, ACVB, RSPCA, HSUS, Merck behavior, vet-school behavior services. Added 2 PROGRESS rows (2c).
+- Owner committed the session's data work as `1ea772a` ("data": recipes, dog facts, breed facts, food guide,
+  pipelines, docs through the daily dog facts). The D-021 plan + data queue edits above came after it.
+- **D-021 first batch: behavior guide = 207 do & don't items + 83 training tips, all evidence-checked and
+  reviewed.**
+  - Network: only www.akc.org reachable; avsab.org, aspca.org, rspca.org.uk, humanesociety.org,
+    merckvetmanual.com, dacvb.org were denied by the network filter → batch 1 is AKC-only.
+  - Reading list `ml/behavior_guide/pages.txt`: 62 do/don't pages + 83 training pages, hand-picked from AKC's 556
+    training articles and behavior pieces (no news, sports, breed timelines). All 145 fetched.
+  - New `ml/kyd_ml/behavior_guide.py` (+ 9 tests) reusing `dog_facts` fetch/evidence/copy helpers (made
+    `run_fetch` / `cached` / `page_urls` take a pages list + cache dir). Reward-based rule in code (AVERSIVE).
+    App: `lib/behavior/guide.ts` (`dosForTopic`, `tipsFor`), `guideData.ts`, `tests/behaviorGuide.test.ts` (3).
+  - 7 writer agents (brief: scratchpad `behavior_brief.md`): 228 items + 96 tips. Writers refused aversive page
+    advice (bitter/pepper/citronella sprays, "eh eh", scruffing, "OUCH", "everything belongs to you").
+  - I removed "don't soothe with it's okay" (comfort-reinforces-fear myth; contradicts AVSAB and another item).
+  - Independent review against full pages + AVSAB consensus: 207 do/don't (46 rewritten, 20 dropped), 83 tips
+    (25 edited, 13 dropped; 19 tips got extra evidence quotes for steps that rested on text outside the quotes).
+    E.g. "Don't hold a hard stare" was really about a dog's stare → "Don't ignore a dog's long, hard stare".
+  - Fixed: the two new Python test files lacked the `sys.path` line, so `unittest discover -s ml/tests` from the
+    repo root failed on import; now OK. 34 app tests pass; typecheck ok.
+- Owner allowed www.dacvb.org in the network filter, but the site answers every automated request (pages,
+  sitemap, robots.txt) with a Cloudflare bot challenge (HTTP 403, `cf-mitigated: challenge`). Not worked around;
+  noted in `ml/behavior_guide/trusted_sources.json` as "cite by hand only" (like UC Davis VGL). Other expert sites
+  (avsab.org, aspca.org, rspca.org.uk, humanesociety.org, merckvetmanual.com) are still not allowed.
+- humanesociety.org now redirects to www.humaneworld.org (HSUS renamed Humane World for Animals); added both to `ml/behavior_guide/trusted_sources.json`. The new domain is not yet allowed in the network filter.
+- **D-021 expert sources → behavior guide 506 do & don't + 114 training tips (all evidence-checked + reviewed).**
+  - Owner allowed www.dacvb.org (Cloudflare bot challenge, HTTP 403 → cite by hand only), www.merckvetmanual.com,
+    www.humaneworld.org (humanesociety.org redirects there), www.rspca.org.uk, www.aspca.org, avsab.org.
+    robots.txt checked for each (none reserve AI use; ASPCA asks Crawl-delay 10 s → honored).
+  - Fetcher upgrades (`ml/kyd_ml/dog_facts.py`): `<main>` fallback for non-AKC pages, per-host `CRAWL_DELAY`,
+    PDF extraction (`extract_pdf`, pypdf) + `URL | Title` lines in reading lists.
+  - Reading list +87 pages: Merck 7, Humane World 24, RSPCA 34 (some redirect to the same page), ASPCA 17, AVSAB 5
+    position statements (humane training, dominance, puppy socialization, positive vet care, choosing a trainer).
+  - 5 writers (M1, H1, R1, A1, V1): +429 do/don't, +61 tips. Refused aversive page advice (startle noises/cans of
+    pennies, holding the muzzle, citronella/anti-bark/shock/prong/choke collars, squirts, bitter sprays, "punishment
+    may be appropriate", holding down for nail trims); no drug names.
+  - 3 reviewers (full page + AVSAB consensus): do/don't 636 → 506, tips 144 → 114, mostly cross-source duplicates;
+    AVSAB socialization item now states all of AVSAB's conditions (1 set of vaccines ≥ 7 days before class, first
+    deworming, no dog parks, don't overwhelm).
+  - Final scan: no pair ≥ 40% word overlap; no aversive term in any "do" item or tip. 211 pages cited. ML tests
+    OK; 34 app tests pass; typecheck ok. `assets/data/behavior_guide.json` 383 KB.

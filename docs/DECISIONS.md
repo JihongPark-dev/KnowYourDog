@@ -353,3 +353,50 @@ breed facts and recipes. The owner wants a large volume, but every item from a t
   by topic; an optional per-install offset so users don't all see the same fact. Source link shown with it.
 **Consequences:** The daily fact is free content (no paywall needed; it's a reason to open the app). More
 sources (vet schools, Merck, peer-reviewed papers) can be added to `pages.txt` later; fetch caches them.
+
+## D-021: "Do & don't" (how to treat a dog) + training tips sections (2026-12-21)
+**Context:** Owner request: a section on what dogs like and dislike and how owner behavior affects them, good and
+bad (violence/hitting, voice tone, etc.), i.e. how to treat a dog properly, plus useful training tips for raising
+and training a dog. UI is TBD; gather the data first (next data step).
+**Decision (planned):**
+- Two datasets, built like the daily dog facts (D-020): trusted pages → cached text → items with a word-for-word
+  `evidence` quote checked by a validator → app JSON.
+  - **Do & don't:** each item = `do` or `dont`, a short title, why it matters (the effect on the dog), topic
+    (handling, voice and body language, play, home and routine, stress signals, kids and dogs, …), source.
+  - **Training tips:** each tip = goal (e.g. recall), life stage (puppy/adult/senior), short steps, common
+    mistakes, source.
+- **Humane, reward-based content only.** Physical punishment, intimidation, alpha rolls and aversive tools
+  (shock, prong, choke) appear only as "don't", with the reason. The words "tame/domesticate" from the request
+  are framed as training and socialization (pet dogs are already domesticated).
+- **Sources:** AKC training/behavior articles and ASPCA (already trusted); proposed additions, each a reviewed
+  change to the trusted list: AVSAB (veterinary behavior position statements, e.g. on punishment and
+  dominance), ACVB / DACVB (board-certified veterinary behaviorists), RSPCA, Humane Society of the US, Merck
+  Veterinary Manual behavior chapters, vet-school behavior services (Cornell, UC Davis, Tufts).
+- **Tier (proposal):** do & don't is welfare information and stays free like safety info; basic training tips
+  free, structured training programs a premium candidate. To confirm when the UI is designed.
+**Consequences:** Needs the new domains allowed in the network filter before fetching. Not veterinary or
+behaviorist advice: aggression or severe anxiety items point to a vet or certified behaviorist.
+
+**Addendum (2026-12-21, implemented):** `ml/kyd_ml/behavior_guide.py` (fetch / check / build / stats; reuses the
+daily-facts fetch, evidence and copy checks), `ml/behavior_guide/` (README, `pages.txt`, `trusted_sources.json`
+with the proposed extra sites, `dos/`, `training/`), `assets/data/behavior_guide.json`, `lib/behavior/`.
+- The reward-based rule is enforced in code: an `AVERSIVE` word list (punish, hit, yell at, alpha roll, scruff,
+  shock/prong/choke, spray bottle, leash correction, dominance…) is an error in a "do" item or a training tip
+  unless negated ("never…", "avoid…", "instead of…").
+- **Second review pass:** the evidence check proves the quotes exist but not that every claim/step is covered,
+  so independent reviewers re-read each item against its full page and against veterinary behavior consensus
+  (AVSAB): 227 → 207 do/don't (46 rewritten, 20 dropped, mostly duplicates) and 96 → 83 tips (25 edited, 13
+  dropped). Removed before review: an AKC-sourced "don't comfort a scared dog, it rewards fear" item (consensus:
+  comfort does not reinforce fear). Writers also refused page suggestions that are aversive (bitter/pepper sprays
+  for biting, citronella collars, "eh eh" interrupters, scruffing, "everything belongs to you").
+- First batch is AKC-only; the expert sites need network access before batch 2.
+
+**Addendum 2 (2026-12-21, expert sources):** the owner allowed the expert sites. Added to the reading list and
+fetched: Merck Veterinary Manual (dog-owner behavior chapters), Humane World for Animals (HSUS renamed;
+humanesociety.org → humaneworld.org), RSPCA dog advice, ASPCA dog care (robots.txt `Crawl-delay: 10` honored:
+`CRAWL_DELAY` in `dog_facts.py`), AVSAB position statements (PDFs; fetcher now extracts PDF text, reading-list
+lines may be `URL | Title`). dacvb.org serves a Cloudflare bot challenge to automated requests: not worked around,
+"cite by hand only". Same write → full-page review loop; reviewers dropped ~160 cross-source duplicates and a few
+consensus conflicts (e.g. "flooding by professionals", "keep puppy from all dogs until vaccinated" vs AVSAB's
+conditional socialization). Result: 506 do/don't + 114 tips; no pair ≥ 40% word overlap; no aversive method in
+any "do" item or tip.

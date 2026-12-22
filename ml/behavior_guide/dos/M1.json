@@ -1,0 +1,655 @@
+{
+  "items": [
+    {
+      "id": "ask_about_the_puppys_mother",
+      "kind": "do",
+      "topic": "socialization",
+      "title": "Ask about the mother dog's temperament when choosing a puppy",
+      "why": "Temperament is partly inherited and shaped by the mother: pups kept with a fearful mother are more likely to be fearful than pups separated from her.",
+      "source": {
+        "title": "Introduction to Behavior of Dogs - Dog Owners - Merck Veterinary Manual",
+        "url": "https://www.merckvetmanual.com/dog-owners/behavior-of-dogs/introduction-to-behavior-of-dogs"
+      },
+      "evidence": [
+        "Several dog studies have shown that behavior can be inherited to some degree.",
+        "In addition, maternal influences can affect personality and temperament.",
+        "If puppies are separated from a fearful mother, the puppies are less likely to be fearful than if they are left with their mother."
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "dont_treat_your_dog_as_a_rival_for_rank",
+      "kind": "dont",
+      "topic": "training_approach",
+      "title": "Don't treat your dog as a pack member you have to outrank",
+      "why": "Rank among dogs shifts with the resource at stake and is kept mostly by one dog yielding, not by fights. It describes dog-to-dog life, not how your dog relates to you.",
+      "source": {
+        "title": "Normal Social Behavior in Dogs - Dog Owners - Merck Veterinary Manual",
+        "url": "https://www.merckvetmanual.com/dog-owners/behavior-of-dogs/normal-social-behavior-in-dogs"
+      },
+      "evidence": [
+        "it is not an accurate description of dogs' relationship with each other or with people",
+        "It is maintained primarily by lower-ranking dogs giving way to higher-ranking ones and not, as commonly believed, by fighting.",
+        "it only applies to a dog's relationship to other dogs, not to its interaction with people."
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "dont_keep_a_puppy_away_from_people",
+      "kind": "dont",
+      "topic": "socialization",
+      "title": "Don't keep a young puppy kenneled away from people",
+      "why": "A pup that lives only in a kennel, or meets no people by about 14 weeks, can grow up with badly underdeveloped social skills.",
+      "source": {
+        "title": "Normal Social Behavior in Dogs - Dog Owners - Merck Veterinary Manual",
+        "url": "https://www.merckvetmanual.com/dog-owners/behavior-of-dogs/normal-social-behavior-in-dogs"
+      },
+      "evidence": [
+        "Dogs that are kept exclusively kenneled or not exposed to people by 14 weeks of age may have severely undeveloped social skills."
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "bring_puppy_home_around_eight_weeks",
+      "kind": "do",
+      "topic": "socialization",
+      "title": "Bring a new puppy home at around 8 weeks old",
+      "why": "About 8 weeks is considered the best age to adopt, and a pup shouldn't leave before 7 and a half weeks unless you truly have no alternative.",
+      "source": {
+        "title": "Normal Social Behavior in Dogs - Dog Owners - Merck Veterinary Manual",
+        "url": "https://www.merckvetmanual.com/dog-owners/behavior-of-dogs/normal-social-behavior-in-dogs"
+      },
+      "evidence": [
+        "The best age to adopt a puppy is at about 8 weeks of age. Unless there is no other choice, puppies should not be adopted until at least 7½ weeks of age."
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "allow_for_breed_differences_in_signals",
+      "kind": "do",
+      "topic": "body_language",
+      "title": "Allow for breed differences when you read a dog's signals",
+      "why": "Breeding has changed how dogs look, behave and signal, so cues that are obvious in one breed can be hard for people, and other dogs, to read in another.",
+      "source": {
+        "title": "Normal Social Behavior in Dogs - Dog Owners - Merck Veterinary Manual",
+        "url": "https://www.merckvetmanual.com/dog-owners/behavior-of-dogs/normal-social-behavior-in-dogs"
+      },
+      "evidence": [
+        "domestication and breeding practices have created variations in appearance, temperament, and social signaling. These variations can make it difficult for dogs and people to communicate with different breeds."
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "let_your_dog_meet_varied_dogs_early",
+      "kind": "do",
+      "topic": "socialization",
+      "title": "Let your young dog meet lots of different friendly dogs",
+      "why": "Regular, early contact with all kinds of dogs helps your dog get better at reading and getting along with other dogs and with people too.",
+      "source": {
+        "title": "Normal Social Behavior in Dogs - Dog Owners - Merck Veterinary Manual",
+        "url": "https://www.merckvetmanual.com/dog-owners/behavior-of-dogs/normal-social-behavior-in-dogs"
+      },
+      "evidence": [
+        "Early and frequent socialization with many different dogs can help improve a dog's ability to interact with other dogs and people."
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "steer_mouthy_puppy_into_games",
+      "kind": "do",
+      "topic": "play_and_enrichment",
+      "title": "Channel a mouthy puppy into tug, fetch and hide-and-seek",
+      "why": "Puppies explore the world with their mouths. Games like tug, retrieving, chasing and training for treats give that urge an outlet that doesn't involve teeth on you.",
+      "source": {
+        "title": "Normal Social Behavior in Dogs - Dog Owners - Merck Veterinary Manual",
+        "url": "https://www.merckvetmanual.com/dog-owners/behavior-of-dogs/normal-social-behavior-in-dogs"
+      },
+      "evidence": [
+        "puppies need to explore and play and use their mouths to explore their world",
+        "such as tug games, retrieving, walking and running, chasing, hide and seek, playing with other dogs, and training for rewards"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "offer_choices_you_both_accept",
+      "kind": "do",
+      "topic": "routine_and_home",
+      "title": "Give your dog choices that work for both of you",
+      "why": "Blocking unwanted options while leaving good ones open lets your dog decide for itself, which lowers uncertainty and anxiety.",
+      "source": {
+        "title": "Normal Social Behavior in Dogs - Dog Owners - Merck Veterinary Manual",
+        "url": "https://www.merckvetmanual.com/dog-owners/behavior-of-dogs/normal-social-behavior-in-dogs"
+      },
+      "evidence": [
+        "Preventing undesirable behaviors while providing the dog with options acceptable to the owners and the dog gives the dog control to make choices, reduces uncertainty and anxiety, and prevents undesirable behaviors."
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "watch_for_changes_at_social_maturity",
+      "kind": "do",
+      "topic": "stress_and_fear",
+      "title": "Watch for new aggression or anxiety between ages 1 and 3",
+      "why": "Dogs reach social maturity at about 12 to 36 months, which is when problems with aggression and anxiety tend to show up, so notice and act early.",
+      "source": {
+        "title": "Normal Social Behavior in Dogs - Dog Owners - Merck Veterinary Manual",
+        "url": "https://www.merckvetmanual.com/dog-owners/behavior-of-dogs/normal-social-behavior-in-dogs"
+      },
+      "evidence": [
+        "social maturity develops at 12 to 36 months of age",
+        "Social maturity is also the time when problems with aggression and anxiety develop."
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "dont_call_family_aggression_dominance",
+      "kind": "dont",
+      "topic": "training_approach",
+      "title": "Don't write off growling at family members as a power grab",
+      "why": "What looks like a bid for rank is usually fear, guarding of prized things, redirected frustration or inner conflict, so the real cause needs addressing.",
+      "source": {
+        "title": "Behavior Problems in Dogs - Dog Owners - Merck Veterinary Manual",
+        "url": "https://www.merckvetmanual.com/dog-owners/behavior-of-dogs/behavior-problems-in-dogs"
+      },
+      "evidence": [
+        "Aggression toward family members is often mistakenly called dominance aggression.",
+        "aggression toward family members is most commonly due to fear, possessive aggression, redirected behavior, or conflict"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "take_care_with_restraint_and_taking_things",
+      "kind": "do",
+      "topic": "handling",
+      "title": "Take extra care when holding your dog or moving it off its bed",
+      "why": "Being held down, or having food, toys or a resting place controlled, are situations that often provoke aggression from a dog.",
+      "source": {
+        "title": "Behavior Problems in Dogs - Dog Owners - Merck Veterinary Manual",
+        "url": "https://www.merckvetmanual.com/dog-owners/behavior-of-dogs/behavior-problems-in-dogs"
+      },
+      "evidence": [
+        "Situations that often provoke aggression from the dog include physical restraint and control of food, toys, or resting places."
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "enjoy_tug_of_war_together",
+      "kind": "do",
+      "topic": "play_and_enrichment",
+      "title": "Go ahead and enjoy a game of tug with your dog",
+      "why": "Contrary to older advice, lively games such as tug-of-war don't necessarily make a dog aggressive.",
+      "source": {
+        "title": "Behavior Problems in Dogs - Dog Owners - Merck Veterinary Manual",
+        "url": "https://www.merckvetmanual.com/dog-owners/behavior-of-dogs/behavior-problems-in-dogs"
+      },
+      "evidence": [
+        "In contrast to previously held beliefs, energetic play by humans with dogs (for example, tug-of-war) does not necessarily produce play aggression."
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "time_potty_trips_after_meals_and_naps",
+      "kind": "do",
+      "topic": "routine_and_home",
+      "title": "Take your puppy out 15 to 30 minutes after it eats",
+      "why": "Trips out shortly after meals, and right after play, waking up or slowing down, help a puppy learn where to go faster.",
+      "source": {
+        "title": "Behavior Problems in Dogs - Dog Owners - Merck Veterinary Manual",
+        "url": "https://www.merckvetmanual.com/dog-owners/behavior-of-dogs/behavior-problems-in-dogs"
+      },
+      "evidence": [
+        "Taking dogs outside 15 to 30 minutes after eating and immediately after play, awakening, or if they slow down, can help speed housetraining."
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "clean_accidents_fully_and_supervise",
+      "kind": "do",
+      "topic": "routine_and_home",
+      "title": "Clean up indoor accidents quickly and completely",
+      "why": "Thorough cleanup is part of humane house training, together with close supervision, frequent trips out and plenty of praise.",
+      "source": {
+        "title": "Behavior Problems in Dogs - Dog Owners - Merck Veterinary Manual",
+        "url": "https://www.merckvetmanual.com/dog-owners/behavior-of-dogs/behavior-problems-in-dogs"
+      },
+      "evidence": [
+        "continuous supervision to avoid indoor accidents, quickly and completely cleaning up any accidents",
+        "absence of physical punishment, emphasis on positive reinforcement, frequent trips to the desired area"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "know_fear_anxiety_and_phobia_apart",
+      "kind": "do",
+      "topic": "stress_and_fear",
+      "title": "Learn how fear, anxiety and phobia differ",
+      "why": "Fear reacts to a threat that's here, anxiety to one that's expected, and a phobia is sudden, outsized panic. Shaking, trembling and avoidance can signal any of them.",
+      "source": {
+        "title": "Behavior Problems in Dogs - Dog Owners - Merck Veterinary Manual",
+        "url": "https://www.merckvetmanual.com/dog-owners/behavior-of-dogs/behavior-problems-in-dogs"
+      },
+      "evidence": [
+        "Fear is a normal response to a real or perceived threat. Anxiety is a response to fear or apprehension when an animal anticipates a threat.",
+        "Some nonspecific signs, such as avoidance, shaking, and trembling, can be characteristic of both fear and anxiety.",
+        "Phobia is an exaggerated fear response that is sudden and profound and results in panic."
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "dont_mistake_energy_for_hyperactivity",
+      "kind": "dont",
+      "topic": "routine_and_home",
+      "title": "Don't mistake a lively, energetic dog for a hyperactive one",
+      "why": "True hyperactivity is rare. Most high-energy dogs are simply very active and can still settle down and respond to you.",
+      "source": {
+        "title": "Behavior Problems in Dogs - Dog Owners - Merck Veterinary Manual",
+        "url": "https://www.merckvetmanual.com/dog-owners/behavior-of-dogs/behavior-problems-in-dogs"
+      },
+      "evidence": [
+        "True hyperactivity is rare in dogs and is different from overactivity.",
+        "Overactive dogs are highly energetic and active, but are able to calm down and respond to human control."
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "watch_first_half_hour_after_leaving",
+      "kind": "do",
+      "topic": "stress_and_fear",
+      "title": "Watch for panic in the first half hour after you leave",
+      "why": "Separation anxiety tends to peak in the first 15 to 30 minutes alone, with barking, pacing, accidents, or damage to crates, walls and doors.",
+      "source": {
+        "title": "Behavior Problems in Dogs - Dog Owners - Merck Veterinary Manual",
+        "url": "https://www.merckvetmanual.com/dog-owners/behavior-of-dogs/behavior-problems-in-dogs"
+      },
+      "evidence": [
+        "Signs are often most severe within the first 15 to 30 minutes of the dog being left alone.",
+        "may lead the dog to bark, pace, or eliminate inside the house",
+        "Dogs that are confined commonly destroy kennels, walls, or doors in an attempt to reunite with their owners."
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "raise_behavior_worries_at_vet_visits",
+      "kind": "do",
+      "topic": "vet_and_care",
+      "title": "Bring up behavior worries at every vet visit",
+      "why": "Behavior problems are a leading reason dogs are rehomed or euthanized, yet many owners never mention them. If your vet doesn't ask, speak up.",
+      "source": {
+        "title": "Diagnosing Behavior Problems in Dogs - Dog Owners - Merck Veterinary Manual",
+        "url": "https://www.merckvetmanual.com/dog-owners/behavior-of-dogs/diagnosing-behavior-problems-in-dogs"
+      },
+      "evidence": [
+        "If your veterinarian does not ask about behavior problems, be sure to mention them yourself.",
+        "these problems are a major reason pets are given away or put to sleep."
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "film_the_problem_behavior",
+      "kind": "do",
+      "topic": "vet_and_care",
+      "title": "Film your dog's problem behavior to show your vet",
+      "why": "A video shows your vet more than a description can, which helps them reach an accurate diagnosis and plan treatment with you.",
+      "source": {
+        "title": "Diagnosing Behavior Problems in Dogs - Dog Owners - Merck Veterinary Manual",
+        "url": "https://www.merckvetmanual.com/dog-owners/behavior-of-dogs/diagnosing-behavior-problems-in-dogs"
+      },
+      "evidence": [
+        "Video of your dog’s behavior can help ensure that your veterinarian makes an accurate diagnosis.",
+        "By viewing the problematic behavior on video, your veterinarian can work with you to help treat the condition."
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "note_what_comes_before_and_after",
+      "kind": "do",
+      "topic": "training_approach",
+      "title": "Note what happens just before and just after a problem behavior",
+      "why": "Looking at the trigger, the behavior and what follows shows what sets your dog off and what may be rewarding it, so you can head trouble off.",
+      "source": {
+        "title": "Diagnosing Behavior Problems in Dogs - Dog Owners - Merck Veterinary Manual",
+        "url": "https://www.merckvetmanual.com/dog-owners/behavior-of-dogs/diagnosing-behavior-problems-in-dogs"
+      },
+      "evidence": [
+        "What happens prior to the behavior (the A ntecedent)? What is the B ehavior? What happens immediately afterward (the C onsequences)?",
+        "When you recognize the behaviors leading to or associated with the problematic ones, you can avoid or prevent the situation that leads up to the problem."
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "check_a_behaviorists_credentials",
+      "kind": "do",
+      "topic": "training_approach",
+      "title": "Ask about a behavior helper's training before you book",
+      "why": "Anyone can call themselves a behaviorist. Since medical problems often drive behavior, vets, including board-certified behavior specialists, can offer the fullest care.",
+      "source": {
+        "title": "Diagnosing Behavior Problems in Dogs - Dog Owners - Merck Veterinary Manual",
+        "url": "https://www.merckvetmanual.com/dog-owners/behavior-of-dogs/diagnosing-behavior-problems-in-dogs"
+      },
+      "evidence": [
+        "nonveterinarians sometimes call themselves behaviorists",
+        "Owners who need help for their pet should ask about the background and training of the person offering the behavior consultation before setting up an appointment.",
+        "Because many behavior problems in pets can be influenced by medical conditions, veterinarians are the professionals who can offer the most comprehensive care."
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "dont_expect_a_quick_fix",
+      "kind": "dont",
+      "topic": "training_approach",
+      "title": "Don't expect a quick fix for a behavior problem",
+      "why": "Lasting change takes time and steady effort, with no magic pill, and the safety of people, other pets and the dog itself comes first, above all with aggression.",
+      "source": {
+        "title": "Diagnosing Behavior Problems in Dogs - Dog Owners - Merck Veterinary Manual",
+        "url": "https://www.merckvetmanual.com/dog-owners/behavior-of-dogs/diagnosing-behavior-problems-in-dogs"
+      },
+      "evidence": [
+        "Treatment for abnormal behaviors takes time and commitment from pet owners. Quick fixes or \"magic pills\" do not exist for behavior problems.",
+        "the safety of household members, other pets, and the pet itself must be considered, especially in the cases of aggression"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ask_about_muzzle_or_head_halter",
+      "kind": "do",
+      "topic": "gear",
+      "title": "Ask your vet whether a muzzle or head halter could help",
+      "why": "Tools like muzzles and no-pull head halters can make things safer and calmer while a behavior plan does its work.",
+      "source": {
+        "title": "Diagnosing Behavior Problems in Dogs - Dog Owners - Merck Veterinary Manual",
+        "url": "https://www.merckvetmanual.com/dog-owners/behavior-of-dogs/diagnosing-behavior-problems-in-dogs"
+      },
+      "evidence": [
+        "the use of products that improve safety, reduce anxiety, or quicken improvements (for example, muzzles or no-pull head halters)"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "dont_risk_a_shock_collar_phobia",
+      "kind": "dont",
+      "topic": "gear",
+      "title": "Don't risk a shock collar; it can leave a lasting phobia",
+      "why": "After a phobic scare, anything linked to it can trigger panic again, and such fears can stay as strong for years even if it never happens again.",
+      "source": {
+        "title": "Diagnosing Behavior Problems in Dogs - Dog Owners - Merck Veterinary Manual",
+        "url": "https://www.merckvetmanual.com/dog-owners/behavior-of-dogs/diagnosing-behavior-problems-in-dogs"
+      },
+      "evidence": [
+        "Once a phobic event has been experienced, any event associated with it or the memory of it is enough to generate the reaction.",
+        "Even without re-exposure, such as the use of a shock collar on a dog, phobias can remain at or exceed their former high level for years."
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "recognize_a_dog_in_conflict",
+      "kind": "do",
+      "topic": "body_language",
+      "title": "Recognize a dog torn between wanting a treat and fearing a person",
+      "why": "A conflicted dog may edge toward food yet hang back. That inner tug-of-war can spill over into aggression or odd unrelated acts like scratching or grooming.",
+      "source": {
+        "title": "Diagnosing Behavior Problems in Dogs - Dog Owners - Merck Veterinary Manual",
+        "url": "https://www.merckvetmanual.com/dog-owners/behavior-of-dogs/diagnosing-behavior-problems-in-dogs"
+      },
+      "evidence": [
+        "For example, a dog may want to approach a person to get a treat, but may also be afraid of the person and unwilling to come too close.",
+        "Conflict might result in aggression or displacement behaviors",
+        "Examples of these irrelevant activities are grooming, feeding, scratching, and sleeping."
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ease_ordinary_fears_gradually",
+      "kind": "do",
+      "topic": "stress_and_fear",
+      "title": "Work on everyday fears with slow, gradual exposure",
+      "why": "Most fears are learned and can fade with careful, step-by-step exposure. True phobias are different: they don't ease this way, or simply with time.",
+      "source": {
+        "title": "Diagnosing Behavior Problems in Dogs - Dog Owners - Merck Veterinary Manual",
+        "url": "https://www.merckvetmanual.com/dog-owners/behavior-of-dogs/diagnosing-behavior-problems-in-dogs"
+      },
+      "evidence": [
+        "Most fearful reactions are learned and can be unlearned with gradual exposure.",
+        "Phobias , though, are profound, fearful reactions that do not diminish either with gradual exposure to the object or without exposure over time."
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "dont_count_on_punishment_working",
+      "kind": "dont",
+      "topic": "punishment",
+      "title": "Don't count on punishment working, even with good timing",
+      "why": "It only works if it lands the instant a behavior starts, every single time, at just the right strength, which few people manage, and it can raise fear or aggression.",
+      "source": {
+        "title": "Behavior Modification in Dogs - Dog Owners - Merck Veterinary Manual",
+        "url": "https://www.merckvetmanual.com/dog-owners/behavior-of-dogs/behavior-modification-in-dogs"
+      },
+      "evidence": [
+        "For punishment (such as screaming at the dog) to be successful, it must occur at the beginning of the behavior, be consistently delivered, and be strong enough to stop the unwanted behavior.",
+        "Most punishments are not given at the right time or are not the appropriate type for the situation.",
+        "It can also lead to other negative consequences, such as increasing the chance of fear or aggression."
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "expect_a_burst_before_a_habit_fades",
+      "kind": "do",
+      "topic": "training_approach",
+      "title": "Expect an ignored habit to get worse before it fades",
+      "why": "When a behavior stops paying off, dogs often try harder at first. Hold steady, because giving in teaches your dog that more effort wins.",
+      "source": {
+        "title": "Behavior Modification in Dogs - Dog Owners - Merck Veterinary Manual",
+        "url": "https://www.merckvetmanual.com/dog-owners/behavior-of-dogs/behavior-modification-in-dogs"
+      },
+      "evidence": [
+        "a behavior you are trying to extinguish may get worse before it gets better. It is critical that you do not give in.",
+        "The dog will learn that, although your threshold has increased, the dog can override it by working harder."
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "dont_reward_an_ignored_habit_now_and_then",
+      "kind": "dont",
+      "topic": "training_approach",
+      "title": "Don't give in now and then to a habit you're ignoring",
+      "why": "Even an occasional payoff keeps the habit alive, and the more valuable and less certain the reward, the longer your dog will keep trying.",
+      "source": {
+        "title": "Behavior Modification in Dogs - Dog Owners - Merck Veterinary Manual",
+        "url": "https://www.merckvetmanual.com/dog-owners/behavior-of-dogs/behavior-modification-in-dogs"
+      },
+      "evidence": [
+        "However, even occasional petting of the dog in response to its jumping will reinforce the pattern.",
+        "The more valuable the original reward, the longer it has been present, and the more uncertainty there is about whether the reward has been truly removed, the greater the resistance to extinction."
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "expect_old_habits_to_resurface",
+      "kind": "do",
+      "topic": "training_approach",
+      "title": "Stay calm if an old habit briefly returns",
+      "why": "A behavior that has faded can pop up again after a long gap. This is normal, so keep responding the way that worked before.",
+      "source": {
+        "title": "Behavior Modification in Dogs - Dog Owners - Merck Veterinary Manual",
+        "url": "https://www.merckvetmanual.com/dog-owners/behavior-of-dogs/behavior-modification-in-dogs"
+      },
+      "evidence": [
+        "However, the bad behavior comes back every now and then. This is called spontaneous recovery.",
+        "If there is a long period of time between when a dog has experienced an event to which it had habituated and re-exposure to the same event, the dog may again react."
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "keep_exposures_mild",
+      "kind": "do",
+      "topic": "stress_and_fear",
+      "title": "Keep exposures mild so your dog can get used to them",
+      "why": "Getting used to something only works while the reaction stays small. If your dog is very frightened, repeated exposure can make the fear grow instead.",
+      "source": {
+        "title": "Behavior Modification in Dogs - Dog Owners - Merck Veterinary Manual",
+        "url": "https://www.merckvetmanual.com/dog-owners/behavior-of-dogs/behavior-modification-in-dogs"
+      },
+      "evidence": [
+        "If the fearful response is too intense, the dog may become more fearful instead of adjusting to the stimulus."
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "practice_calm_behaviors_until_automatic",
+      "kind": "do",
+      "topic": "training_approach",
+      "title": "Practice a known calm behavior until it becomes automatic",
+      "why": "Repeating a learned behavior many times delays forgetting and turns it into a near reflex in similar moments, which can help a dog cope with fear.",
+      "source": {
+        "title": "Behavior Modification in Dogs - Dog Owners - Merck Veterinary Manual",
+        "url": "https://www.merckvetmanual.com/dog-owners/behavior-of-dogs/behavior-modification-in-dogs"
+      },
+      "evidence": [
+        "Overlearning accomplishes 3 things: it delays forgetting, it increases the resistance to extinction, and it increases the chance that the behavior will become an automatic or “knee-jerk” response in similar situations.",
+        "This aspect can be extremely useful in teaching a dog to overcome a fear or anxiety."
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "dont_pick_a_choke_chain_trainer",
+      "kind": "dont",
+      "topic": "gear",
+      "title": "Don't sign up with a trainer who insists on choke chains",
+      "why": "Head collars are a humane alternative to choke and pinch collars, and a good trainer welcomes food, one of the strongest motivators for dogs.",
+      "source": {
+        "title": "Behavior Modification in Dogs - Dog Owners - Merck Veterinary Manual",
+        "url": "https://www.merckvetmanual.com/dog-owners/behavior-of-dogs/behavior-modification-in-dogs"
+      },
+      "evidence": [
+        "Avoid trainers who insist on using a choke chain. Head collars are humane alternatives to choke chains and pinch collars.",
+        "Avoid trainers who object to using food as a training reward. Food is one of the best ways to motivate a dog."
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ask_trainer_to_explain_plan_first",
+      "kind": "do",
+      "topic": "training_approach",
+      "title": "Ask a trainer to explain the plan before they work with your dog",
+      "why": "Knowing in advance exactly what will be done lets you decide whether you're comfortable before your dog goes through it, and you can stop it at any time.",
+      "source": {
+        "title": "Behavior Modification in Dogs - Dog Owners - Merck Veterinary Manual",
+        "url": "https://www.merckvetmanual.com/dog-owners/behavior-of-dogs/behavior-modification-in-dogs"
+      },
+      "evidence": [
+        "Do not allow trainers to work with your dog unless they tell you beforehand exactly what they plan to do.",
+        "Do not be afraid to tell a trainer to stop if she or he does something (or tells you to do something) to your dog that you do not feel comfortable with."
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "vet_exam_after_suspected_trainer_cruelty",
+      "kind": "do",
+      "topic": "vet_and_care",
+      "title": "Get a vet exam right away if you think a trainer was cruel",
+      "why": "A prompt, documented exam and witnesses' contact details can serve as evidence if the matter ends up in court.",
+      "source": {
+        "title": "Behavior Modification in Dogs - Dog Owners - Merck Veterinary Manual",
+        "url": "https://www.merckvetmanual.com/dog-owners/behavior-of-dogs/behavior-modification-in-dogs"
+      },
+      "evidence": [
+        "If you believe your dog has been subjected to cruel treatment by a trainer, get the names and phone numbers of witnesses.",
+        "Take your dog to your veterinarian immediately for a complete physical examination."
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "avoiding_triggers_isnt_giving_in",
+      "kind": "dont",
+      "topic": "stress_and_fear",
+      "title": "Don't worry that steering clear of triggers lets your dog win",
+      "why": "Avoidance isn't handing your dog control. Every aggressive outburst rehearses the habit, so fewer outbursts help it fade while you get qualified help.",
+      "source": {
+        "title": "Behavior Modification in Dogs - Dog Owners - Merck Veterinary Manual",
+        "url": "https://www.merckvetmanual.com/dog-owners/behavior-of-dogs/behavior-modification-in-dogs"
+      },
+      "evidence": [
+        "Avoidance does not mean that the pet has control, or that you are giving in to the dog. Instead, it may help extinguish the aggressive behavior.",
+        "Every time a dog becomes aggressive, it learns that aggression may help it cope with the situation, thus reinforcing the problem."
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ask_vet_whether_medication_could_help",
+      "kind": "do",
+      "topic": "vet_and_care",
+      "title": "Ask your vet whether medication could help alongside training",
+      "why": "Medicine works best combined with behavior work and may need a long stretch of treatment before it takes effect, so ask your vet whether it suits your dog.",
+      "source": {
+        "title": "Behavior Modification in Dogs - Dog Owners - Merck Veterinary Manual",
+        "url": "https://www.merckvetmanual.com/dog-owners/behavior-of-dogs/behavior-modification-in-dogs"
+      },
+      "evidence": [
+        "Drug treatment for almost any behavior change is most useful when combined with behavior modification.",
+        "Your veterinarian can discuss whether medication might be appropriate for your dog.",
+        "the need to treat for a considerable length of time before the medication takes effect"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "join_a_puppy_class_once_vaccinated",
+      "kind": "do",
+      "topic": "socialization",
+      "title": "Join a puppy class as soon as vaccinations allow",
+      "why": "Some classes accept pups from 8 weeks once vaccinated. Training together is fun, strengthens your bond and teaches good manners.",
+      "source": {
+        "title": "Puppy Care - Dog Owners - Merck Veterinary Manual",
+        "url": "https://www.merckvetmanual.com/dog-owners/routine-care-of-dogs/puppy-care"
+      },
+      "evidence": [
+        "Some training classes accept puppies as young as 8 weeks old, as long as they have been vaccinated. Training is a fun way to bond with your dog and teach it good behavior."
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "feed_meals_in_a_quiet_spot",
+      "kind": "do",
+      "topic": "routine_and_home",
+      "title": "Serve meals in a quiet spot away from household bustle",
+      "why": "Vets advise feeding in a calm area without distractions, so your dog can eat in peace.",
+      "source": {
+        "title": "Providing a Home for a Dog - Dog Owners - Merck Veterinary Manual",
+        "url": "https://www.merckvetmanual.com/dog-owners/selecting-and-providing-a-home-for-a-dog/providing-a-home-for-a-dog"
+      },
+      "evidence": [
+        "Meals should be fed in a quiet area away from distractions."
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "dont_overdo_exercise_in_heat",
+      "kind": "dont",
+      "topic": "play_and_enrichment",
+      "title": "Don't overdo exercise in the heat or with very young or old dogs",
+      "why": "Exercise keeps dogs healthy, but too much can harm puppies, seniors and unfit dogs, especially on hot or humid days.",
+      "source": {
+        "title": "Providing a Home for a Dog - Dog Owners - Merck Veterinary Manual",
+        "url": "https://www.merckvetmanual.com/dog-owners/selecting-and-providing-a-home-for-a-dog/providing-a-home-for-a-dog"
+      },
+      "evidence": [
+        "However, too much exercise can be harmful, especially for out-of-shape, very young, or very old dogs.",
+        "Owners should be careful not to overdo it, especially in hot or humid weather."
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "match_temperament_to_kids_and_pets",
+      "kind": "do",
+      "topic": "kids_and_dogs",
+      "title": "Choose a dog whose temperament suits your kids and other pets",
+      "why": "If your home has small children or other animals, weigh a dog's temperament before bringing it home so it fits the household.",
+      "source": {
+        "title": "Providing a Home for a Dog - Dog Owners - Merck Veterinary Manual",
+        "url": "https://www.merckvetmanual.com/dog-owners/selecting-and-providing-a-home-for-a-dog/providing-a-home-for-a-dog"
+      },
+      "evidence": [
+        "If you have small children or other pets, consider the dog’s temperament to ensure it is a good fit for your household."
+      ],
+      "status": "verified"
+    }
+  ]
+}

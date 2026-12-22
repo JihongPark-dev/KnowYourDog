@@ -1,0 +1,910 @@
+{
+  "items": [
+    {
+      "id": "avsab_rewards_for_all_training",
+      "kind": "do",
+      "topic": "training_approach",
+      "title": "Use rewards for all training, even for problem behavior",
+      "why": "The veterinary behavior experts find that reward-based teaching works best and harms welfare least, and that nothing shows harsh methods are ever needed.",
+      "source": {
+        "title": "AVSAB Position Statement on Humane Dog Training (2021)",
+        "url": "https://avsab.org/wp-content/uploads/2024/12/AVSAB-Humane-Dog-Training-Position-Statement-2021.pdf"
+      },
+      "evidence": [
+        "Evidence supports the use of reward based methods for all canine training.",
+        "There is no evidence that aversive training is necessary for dog training or behavior modification."
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "avsab_no_force_pain_or_discomfort",
+      "kind": "dont",
+      "topic": "punishment",
+      "title": "Don't train with force, pain or physical or emotional discomfort",
+      "why": "Aversive methods work by making your dog hurt or feel bad, and how you teach shapes its future behavior and emotional wellbeing, not just the skill.",
+      "source": {
+        "title": "AVSAB Position Statement on Humane Dog Training (2021)",
+        "url": "https://avsab.org/wp-content/uploads/2024/12/AVSAB-Humane-Dog-Training-Position-Statement-2021.pdf"
+      },
+      "evidence": [
+        "rely on application of force, pain, or emotional or physical discomfort",
+        "The techniques used to teach these manners and skills can strongly affect an animal’s future behavior and emotional wellbeing."
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "avsab_arrange_home_for_success",
+      "kind": "do",
+      "topic": "routine_and_home",
+      "title": "Arrange your home so jumping, barking and accidents are less likely",
+      "why": "Everyday issues like these can usually be managed by setting things up well and paying your dog for good choices, so it rarely gets to practice the habit.",
+      "source": {
+        "title": "AVSAB Position Statement on Humane Dog Training (2021)",
+        "url": "https://avsab.org/wp-content/uploads/2024/12/AVSAB-Humane-Dog-Training-Position-Statement-2021.pdf"
+      },
+      "evidence": [
+        "Common training issues such as jumping, barking, and housetraining can be managed by arranging the environment appropriately and reinforcing desirable responses.",
+        "Management can include avoiding situations that lead to the unwanted behavior and ensuring the safety of all involved."
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "avsab_plan_for_fear_and_aggression",
+      "kind": "do",
+      "topic": "stress_and_fear",
+      "title": "Get a full treatment plan for aggression, anxiety or fear",
+      "why": "These problems need more than lessons: management, behavior modification and sometimes medication, after a vet checks for a medical cause and makes a diagnosis.",
+      "source": {
+        "title": "AVSAB Position Statement on Humane Dog Training (2021)",
+        "url": "https://avsab.org/wp-content/uploads/2024/12/AVSAB-Humane-Dog-Training-Position-Statement-2021.pdf"
+      },
+      "evidence": [
+        "More serious behavior concerns such as aggression, anxiety, and fear require a treatment plan that includes environmental management, behavior modification, and, in some cases, medication.",
+        "These individuals should always be evaluated by a veterinarian so that an accurate diagnosis and treatment plan can be made"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "avsab_watch_stress_signs_in_lessons",
+      "kind": "do",
+      "topic": "body_language",
+      "title": "Watch for lip licking, yawning and a low tail during lessons",
+      "why": "Studies saw these stress signs, along with panting and a tense, lowered body, in dogs trained harshly, while reward-trained dogs paid more attention to their owners.",
+      "source": {
+        "title": "AVSAB Position Statement on Humane Dog Training (2021)",
+        "url": "https://avsab.org/wp-content/uploads/2024/12/AVSAB-Humane-Dog-Training-Position-Statement-2021.pdf"
+      },
+      "evidence": [
+        "showed stress-related behaviors during training, including tense body, lower body posture, lip licking, tail lowering, lifting front leg, panting, yawning, and yelping.",
+        "Dogs trained with reward-based methods showed increased attentiveness to their owner."
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "avsab_harsh_methods_linked_to_problems",
+      "kind": "dont",
+      "topic": "punishment",
+      "title": "Don't count on harsh methods to fix behavior problems",
+      "why": "Surveys link aversive training with later aggression and anxiety; whatever the cause, it clearly isn't removing problems, and reward-trained dogs show fewer of them.",
+      "source": {
+        "title": "AVSAB Position Statement on Humane Dog Training (2021)",
+        "url": "https://avsab.org/wp-content/uploads/2024/12/AVSAB-Humane-Dog-Training-Position-Statement-2021.pdf"
+      },
+      "evidence": [
+        "Survey studies have shown an association between the use of aversive training methods and long-term behavior problems including aggressive behavior towards people and other dogs",
+        "this association shows that aversive training methods are not effective in eliminating problem behaviors",
+        "dogs trained with reward-based methods have lower rates of behavior concerns compared with dogs trained with aversive methods."
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "avsab_scary_cue_stays_scary",
+      "kind": "dont",
+      "topic": "training_approach",
+      "title": "Don't teach a cue through fear, or the cue itself turns scary",
+      "why": "Dogs taught with unpleasant methods kept showing stress whenever they heard the cue later, so the fear outlasts the lesson and sticks to the word.",
+      "source": {
+        "title": "AVSAB Position Statement on Humane Dog Training (2021)",
+        "url": "https://avsab.org/wp-content/uploads/2024/12/AVSAB-Humane-Dog-Training-Position-Statement-2021.pdf"
+      },
+      "evidence": [
+        "After dogs learned a cue taught using aversive training methods, they continued to show stress-related behaviors when the cue was presented, suggesting the cue itself had become aversive."
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "avsab_harsh_training_pessimism",
+      "kind": "dont",
+      "topic": "stress_and_fear",
+      "title": "Don't risk a gloomier outlook in your dog with harsh training",
+      "why": "In a 2020 study, harshly trained dogs were on average more 'pessimistic' than reward-trained ones, a sign the effect reaches your dog's mood.",
+      "source": {
+        "title": "AVSAB Position Statement on Humane Dog Training (2021)",
+        "url": "https://avsab.org/wp-content/uploads/2024/12/AVSAB-Humane-Dog-Training-Position-Statement-2021.pdf"
+      },
+      "evidence": [
+        "found that dogs trained with aversive methods were more ‘pessimistic’ on average compared to dogs trained using reward-based methods."
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "avsab_skip_balanced_training",
+      "kind": "dont",
+      "topic": "training_approach",
+      "title": "Don't mix rewards with corrections in so-called balanced training",
+      "why": "In one study obedience was highest with rewards only and lowest with aversives only; the mix landed in between, worse than pure reward training.",
+      "source": {
+        "title": "AVSAB Position Statement on Humane Dog Training (2021)",
+        "url": "https://avsab.org/wp-content/uploads/2024/12/AVSAB-Humane-Dog-Training-Position-Statement-2021.pdf"
+      },
+      "evidence": [
+        "obedience levels were highest for dogs trained exclusively with reward-based methods and lowest for dogs trained exclusively with aversive-based methods.",
+        "(often referred to as ‘balanced’ in the dog training industry) produced lower obedience levels than reward-based but better than exclusively aversive-based training."
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "avsab_harsh_training_slows_learning",
+      "kind": "dont",
+      "topic": "punishment",
+      "title": "Don't expect a harshly trained dog to pick up new skills easily",
+      "why": "Aversive training has been shown to get in the way of learning new tasks, and reward-trained dogs reached higher obedience across several surveys.",
+      "source": {
+        "title": "AVSAB Position Statement on Humane Dog Training (2021)",
+        "url": "https://avsab.org/wp-content/uploads/2024/12/AVSAB-Humane-Dog-Training-Position-Statement-2021.pdf"
+      },
+      "evidence": [
+        "Aversive training has been shown to impair dogs’ ability to learn new tasks.",
+        "Multiple survey studies have shown higher obedience in dogs trained with reward based methods."
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "avsab_no_shock_collar_for_recall",
+      "kind": "dont",
+      "topic": "gear",
+      "title": "Don't reach for a shock collar to teach your dog to come",
+      "why": "Recall is the top reason owners use them, yet even with experienced trainers they worked no better than rewards, and reward-trained dogs answered faster.",
+      "source": {
+        "title": "AVSAB Position Statement on Humane Dog Training (2021)",
+        "url": "https://avsab.org/wp-content/uploads/2024/12/AVSAB-Humane-Dog-Training-Position-Statement-2021.pdf"
+      },
+      "evidence": [
+        "Recall training is the most common reason dog owners use remote electronic shock collars.",
+        "Even in the hands of experienced trainers, no difference in the effectiveness was found between remote electronic shock collars versus reward based methods",
+        "Dogs trained with reward-based methods in this study had a shorter delay before responding than the group trained with electronic shock collars."
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "avsab_cue_mark_reward",
+      "kind": "do",
+      "topic": "training_approach",
+      "title": "Ask with a cue, mark the moment, then pay with a treat or toy",
+      "why": "A word or hand signal asks, a clicker or marker word tells your dog exactly what earned the reward, and capturing, shaping or luring builds new behaviors.",
+      "source": {
+        "title": "AVSAB Position Statement on Humane Dog Training (2021)",
+        "url": "https://avsab.org/wp-content/uploads/2024/12/AVSAB-Humane-Dog-Training-Position-Statement-2021.pdf"
+      },
+      "evidence": [
+        "Trainers may use verbal or visual cues to signal (request) the required behavior, a clicker or verbal marker to mark the behavior",
+        "Capturing, shaping, and luring may be used to teach desired behaviors."
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "avsab_rules_without_fear",
+      "kind": "do",
+      "topic": "routine_and_home",
+      "title": "Keep clear rules and routines, and teach them kindly",
+      "why": "Reward training doesn't mean anything goes: dogs learn best with structure, routine and guidelines, as long as those limits are taught with no fear or pain.",
+      "source": {
+        "title": "AVSAB Position Statement on Humane Dog Training (2021)",
+        "url": "https://avsab.org/wp-content/uploads/2024/12/AVSAB-Humane-Dog-Training-Position-Statement-2021.pdf"
+      },
+      "evidence": [
+        "Use of reward-based methods does not mean dogs are allowed to do anything they want.",
+        "All animals learn best when given appropriate structure, routine, and guidelines.",
+        "it is imperative that these boundaries be taught without the use of fear, intimidation, or pain."
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "avsab_no_heavy_hand_for_aggression",
+      "kind": "dont",
+      "topic": "stress_and_fear",
+      "title": "Don't make an exception for an aggressive dog and get tough",
+      "why": "Experts say aggression calls for compassionate, humane, effective methods with no exceptions; a stuck trainer should bring in another reward-based trainer or a vet behaviorist.",
+      "source": {
+        "title": "AVSAB Position Statement on Humane Dog Training (2021)",
+        "url": "https://avsab.org/wp-content/uploads/2024/12/AVSAB-Humane-Dog-Training-Position-Statement-2021.pdf"
+      },
+      "evidence": [
+        "Animals with challenging behavior disorders such as aggression should be treated with effective, compassionate, and humane methods of training",
+        "There are no exceptions to this standard.",
+        "they should consult with another reward-based trainer, or refer to a veterinarian, board-certified veterinary behaviorist, or certified applied animal behaviorist."
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "avsab_no_intimidation_tools",
+      "kind": "dont",
+      "topic": "voice_and_words",
+      "title": "Don't startle your dog with squirt bottles, shaker cans or shouting",
+      "why": "Spraying, rattling cans, air blasts, yelling and hard stares all work through intimidation, and your dog should always feel safe while it learns.",
+      "source": {
+        "title": "AVSAB Position Statement on Humane Dog Training (2021)",
+        "url": "https://avsab.org/wp-content/uploads/2024/12/AVSAB-Humane-Dog-Training-Position-Statement-2021.pdf"
+      },
+      "evidence": [
+        "intimidation (squirt bottles, shaker noise cans, compressed air cans, shouting, staring",
+        "The learner must always feel safe"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "avsab_let_dog_opt_out",
+      "kind": "do",
+      "topic": "training_approach",
+      "title": "Let your dog take a break or opt out of a session",
+      "why": "A learner who can step away feels safe, and respectful, clear communication keeps your dog willing to come back and try again.",
+      "source": {
+        "title": "AVSAB Position Statement on Humane Dog Training (2021)",
+        "url": "https://avsab.org/wp-content/uploads/2024/12/AVSAB-Humane-Dog-Training-Position-Statement-2021.pdf"
+      },
+      "evidence": [
+        "The learner must always feel safe and have the ability to “opt out” of training sessions.",
+        "All efforts should be made to communicate effectively and respectfully with the learner."
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "avsab_aversive_fallout",
+      "kind": "dont",
+      "topic": "punishment",
+      "title": "Don't risk fear, avoidance and shutdown from aversive methods",
+      "why": "Well-documented fallout includes more anxiety, fear-based aggression, avoidance and learned helplessness, plus a dog less keen to train or to be near the family.",
+      "source": {
+        "title": "AVSAB Position Statement on Humane Dog Training (2021)",
+        "url": "https://avsab.org/wp-content/uploads/2024/12/AVSAB-Humane-Dog-Training-Position-Statement-2021.pdf"
+      },
+      "evidence": [
+        "These include increased anxiety and fear-related aggression, avoidance, and learned helplessness.",
+        "Animals may be less motivated to engage in training and less likely to interact with human members of the household."
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "avsab_pair_scary_with_good",
+      "kind": "do",
+      "topic": "stress_and_fear",
+      "title": "Pair things your dog fears with things it loves",
+      "why": "Building good associations with what frightens your dog is key to easing fear and anxiety, and there is no place for aversives in a behavior plan.",
+      "source": {
+        "title": "AVSAB Position Statement on Humane Dog Training (2021)",
+        "url": "https://avsab.org/wp-content/uploads/2024/12/AVSAB-Humane-Dog-Training-Position-Statement-2021.pdf"
+      },
+      "evidence": [
+        "Creating positive associations to stimuli perceived by the dog as frightening is essential in easing fear and anxiety.",
+        "There is no role for aversive training in behavior modification plans."
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "avsab_new_skills_build_confidence",
+      "kind": "do",
+      "topic": "training_approach",
+      "title": "Teach new skills to build your dog's confidence",
+      "why": "Fresh skills give a worried dog confidence and a different, home-friendly way to respond, and rewards keep it engaged while it learns.",
+      "source": {
+        "title": "AVSAB Position Statement on Humane Dog Training (2021)",
+        "url": "https://avsab.org/wp-content/uploads/2024/12/AVSAB-Humane-Dog-Training-Position-Statement-2021.pdf"
+      },
+      "evidence": [
+        "Teaching new skills can build confidence and provide the animal with alternative patterns of behavior",
+        "Positive reinforcement of appropriate behavior helps the animal student learn while keeping them engaged in the process."
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "avsab_medication_not_last_resort",
+      "kind": "dont",
+      "topic": "vet_and_care",
+      "title": "Don't treat behavior medication as only a last resort",
+      "why": "Serious problems like aggression, noise phobia, separation anxiety or compulsive habits may need medicine, and behavior vets say it shouldn't be held back until all else fails.",
+      "source": {
+        "title": "AVSAB Position Statement on Humane Dog Training (2021)",
+        "url": "https://avsab.org/wp-content/uploads/2024/12/AVSAB-Humane-Dog-Training-Position-Statement-2021.pdf"
+      },
+      "evidence": [
+        "Medication may also be necessary for serious behavior problems such as fear, aggression, separation anxiety, noise phobia, or compulsive disorders.",
+        "should not consider the use of pharmaceuticals as a “last resort” for behavior problems."
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "avsab_not_a_bid_for_rank",
+      "kind": "dont",
+      "topic": "training_approach",
+      "title": "Don't assume your dog misbehaves to climb the ranks",
+      "why": "Most unwanted habits have nothing to do with access to resources or status; they happen because the behavior was accidentally rewarded.",
+      "source": {
+        "title": "AVSAB Position Statement on the Use of Dominance Theory in Behavior Modification of Animals",
+        "url": "https://avsab.org/wp-content/uploads/2024/12/Dominance_Position_Statement-download.pdf"
+      },
+      "evidence": [
+        "Most undesirable behaviors in our pets are not related to priority access to resources; rather, they are due to accidental rewarding of the undesirable behavior."
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "avsab_jumping_earns_attention",
+      "kind": "do",
+      "topic": "greetings",
+      "title": "Look at what your dog gets out of jumping up or climbing on you",
+      "why": "Jumping and lap-climbing usually continue because they earn attention, not because your dog wants a higher rank, so look at what the behavior is getting it.",
+      "source": {
+        "title": "AVSAB Position Statement on the Use of Dominance Theory in Behavior Modification of Animals",
+        "url": "https://avsab.org/wp-content/uploads/2024/12/Dominance_Position_Statement-download.pdf"
+      },
+      "evidence": [
+        "Most unruly behaviors in dogs occur not out of the desire to gain higher rank, but simply because the undesirable behaviors have been rewarded.",
+        "dogs jump on people and climb into their laps because when they do so, they get attention."
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "avsab_distractions_outcompete_recall",
+      "kind": "do",
+      "topic": "training_approach",
+      "title": "Notice what distraction is paying your dog when it won't come",
+      "why": "A dog that ignores your call is usually being rewarded by whatever caught its interest, so your recall has to be worth more than that.",
+      "source": {
+        "title": "AVSAB Position Statement on the Use of Dominance Theory in Behavior Modification of Animals",
+        "url": "https://avsab.org/wp-content/uploads/2024/12/Dominance_Position_Statement-download.pdf"
+      },
+      "evidence": [
+        "dogs fail to come when called if they are being rewarded by the objects or activities that are distracting them."
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "avsab_food_stealing_not_status",
+      "kind": "dont",
+      "topic": "routine_and_home",
+      "title": "Don't read counter surfing as a power play",
+      "why": "Taking food while you aren't looking is just a strategy that worked; each success makes your dog more likely to try again.",
+      "source": {
+        "title": "AVSAB Position Statement on the Use of Dominance Theory in Behavior Modification of Animals",
+        "url": "https://avsab.org/wp-content/uploads/2024/12/Dominance_Position_Statement-download.pdf"
+      },
+      "evidence": [
+        "Even stealing food when humans are not watching is not a play for higher rank.",
+        "Those who are rewarded by success are more likely to continue stealing in this manner."
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "avsab_lead_by_rewarding",
+      "kind": "do",
+      "topic": "training_approach",
+      "title": "Aim to guide your dog willingly, not to rule over it",
+      "why": "Good leadership with a pet means influencing it to choose the behavior, and that comes from rewarding good choices with things your dog values, not from dominance.",
+      "source": {
+        "title": "AVSAB Position Statement on the Use of Dominance Theory in Behavior Modification of Animals",
+        "url": "https://avsab.org/wp-content/uploads/2024/12/Dominance_Position_Statement-download.pdf"
+      },
+      "evidence": [
+        "what owners really want is not to gain dominance, but to obtain the ability to influence their pets to perform behaviors willingly",
+        "leadership should be attained by more positive means—by rewarding appropriate behaviors and using desired resources as reinforcers for these behaviors."
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "avsab_clear_limits_quick_rewards",
+      "kind": "do",
+      "topic": "routine_and_home",
+      "title": "Set clear limits and reward the right choice right away",
+      "why": "Consistent rules, instant rewards for good choices and removing the payoff for bad ones before it lands are what turn good behavior into a habit.",
+      "source": {
+        "title": "AVSAB Position Statement on the Use of Dominance Theory in Behavior Modification of Animals",
+        "url": "https://avsab.org/wp-content/uploads/2024/12/Dominance_Position_Statement-download.pdf"
+      },
+      "evidence": [
+        "consistently set clear limits for behavior and effectively communicate the rules by immediately rewarding the correct behaviors",
+        "only reinforce the desirable behaviors frequently enough and consistently enough for the good behaviors to become a habit"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "avsab_threats_cause_fear_aggression",
+      "kind": "dont",
+      "topic": "body_language",
+      "title": "Don't use threats or force to show your dog who's boss",
+      "why": "Rather than backing down, a threatened dog may become aggressive, not to gain status but because the person scares it.",
+      "source": {
+        "title": "AVSAB Position Statement on the Use of Dominance Theory in Behavior Modification of Animals",
+        "url": "https://avsab.org/wp-content/uploads/2024/12/Dominance_Position_Statement-download.pdf"
+      },
+      "evidence": [
+        "pets subjected to threats or force may not offer submissive behaviors.",
+        "Instead, they may react with aggression, not because they are trying to be dominant but because the human threatening them makes them afraid."
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "avsab_dogs_are_not_wolves",
+      "kind": "dont",
+      "topic": "training_approach",
+      "title": "Don't base your training on how wolves supposedly behave",
+      "why": "Dogs split from wolves thousands of years ago and live very differently, so the best guide to dogs is dogs themselves, not pack myths.",
+      "source": {
+        "title": "AVSAB Position Statement on the Use of Dominance Theory in Behavior Modification of Animals",
+        "url": "https://avsab.org/wp-content/uploads/2024/12/Dominance_Position_Statement-download.pdf"
+      },
+      "evidence": [
+        "the best model for understanding domestic dogs is domestic dogs.",
+        "Dogs have diverged significantly from wolves in the last 15,000 years."
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "avsab_scolding_can_provoke",
+      "kind": "dont",
+      "topic": "voice_and_words",
+      "title": "Don't assume a harsh scolding or wagging finger is harmless",
+      "why": "Even punishment without touch can prompt defensive aggression if your dog feels threatened by it.",
+      "source": {
+        "title": "AVSAB Position Statement on the Use of Dominance Theory in Behavior Modification of Animals",
+        "url": "https://avsab.org/wp-content/uploads/2024/12/Dominance_Position_Statement-download.pdf"
+      },
+      "evidence": [
+        "Even non-physical punishment, such as a harsh verbal reprimand or shaking a finger at a dog, can elicit defensive aggression if the dog feels threatened by it."
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "avsab_doors_and_meals_myth",
+      "kind": "dont",
+      "topic": "routine_and_home",
+      "title": "Don't worry about going through doors or eating before your dog",
+      "why": "These rules come from wolf myths: top wolves lead the hunt only part of the time and don't always get food first.",
+      "source": {
+        "title": "AVSAB Position Statement on the Use of Dominance Theory in Behavior Modification of Animals",
+        "url": "https://avsab.org/wp-content/uploads/2024/12/Dominance_Position_Statement-download.pdf"
+      },
+      "evidence": [
+        "the highest ranking wolves only lead the hunt a fraction of the time",
+        "Higherranking wolves don’t necessarily have priority access to food."
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "avsab_treats_for_calm_not_jumping",
+      "kind": "do",
+      "topic": "training_approach",
+      "title": "Hand out treats for calm sitting, not for jumping or barking",
+      "why": "Sharing food won't make your dog think it outranks you, but paying for jumping or barking builds unruly habits, so wait for a calm sit first.",
+      "source": {
+        "title": "AVSAB Position Statement on the Use of Dominance Theory in Behavior Modification of Animals",
+        "url": "https://avsab.org/wp-content/uploads/2024/12/Dominance_Position_Statement-download.pdf"
+      },
+      "evidence": [
+        "Even among wild animals, sharing of food does not relate to dominance.",
+        "Giving a dog a treat when he jumps up or barks at you can result in unruly behavior.",
+        "you can wait until he sits or lies down patiently and then give him a treat."
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "avsab_dont_mimic_wolf_growls",
+      "kind": "dont",
+      "topic": "handling",
+      "title": "Don't growl at, nip or claw-poke your dog to 'speak dog'",
+      "why": "Nothing shows your growls or finger jabs read to a dog like a real dog's; instead, watch how your dog responds to learn how it took each interaction.",
+      "source": {
+        "title": "AVSAB Position Statement on the Use of Dominance Theory in Behavior Modification of Animals",
+        "url": "https://avsab.org/wp-content/uploads/2024/12/Dominance_Position_Statement-download.pdf"
+      },
+      "evidence": [
+        "we shouldn’t assume that our actions mimic those of a dog or a wolf.",
+        "observe their response to determine how the pet perceived it."
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "avsab_checkup_when_dogs_fight",
+      "kind": "do",
+      "topic": "vet_and_care",
+      "title": "Get every dog checked when dogs in your home start fighting",
+      "why": "Rank shouldn't be assumed to be the reason for fights at home; a medical and behavioral exam of all the animals involved finds the real cause.",
+      "source": {
+        "title": "AVSAB Position Statement on the Use of Dominance Theory in Behavior Modification of Animals",
+        "url": "https://avsab.org/wp-content/uploads/2024/12/Dominance_Position_Statement-download.pdf"
+      },
+      "evidence": [
+        "dominance should not be automatically presumed to be the cause of such conflicts, especially when the conflict occurs within a human household.",
+        "a thorough medical and behavioral assessment should be conducted on all animals involved in the conflict to determine the true cause or causes of the aggression."
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "avsab_socialize_before_full_vaccination",
+      "kind": "dont",
+      "topic": "socialization",
+      "title": "Don't wait for the full vaccine series to start socializing",
+      "why": "Vets call early socialization the standard of care, done safely and without overwhelming the pup: one set of shots at least 7 days before class, a first deworming, and no dog parks.",
+      "source": {
+        "title": "AVSAB Position Statement on Puppy Socialization",
+        "url": "https://avsab.org/wp-content/uploads/2024/12/Puppy-Socialization-Position-Statement-FINAL.pdf"
+      },
+      "evidence": [
+        "it should be the standard of care for puppies to receive such socialization before they are fully vaccinated.",
+        "the combination of maternal immunity, primary vaccination, and appropriate care makes the risk of infection relatively small compared to the chance of death from a behavior problem.",
+        "Puppies should receive a minimum of one set of vaccines at least 7 days prior to the ﬁrst class and a ﬁrst deworming.",
+        "exposed to as many new people, animals, stimuli and environments as can be achieved safely and without causing overstimulation manifested as excessive fear, withdrawal or avoidance behavior."
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "avsab_gaps_raise_later_problems",
+      "kind": "dont",
+      "topic": "socialization",
+      "title": "Don't let the socialization window pass by",
+      "why": "Missing or poor socialization raises the odds of fear, avoidance or aggression later, and behavior problems, not infections, are the leading cause of death in dogs under three.",
+      "source": {
+        "title": "AVSAB Position Statement on Puppy Socialization",
+        "url": "https://avsab.org/wp-content/uploads/2024/12/Puppy-Socialization-Position-Statement-FINAL.pdf"
+      },
+      "evidence": [
+        "Incomplete or improper socialization during this important time can increase the risk of behavioral problems later in life including fear, avoidance, and/or aggression.",
+        "Behavioral issues, not infectious diseases, are the number one cause of death for dogs under three years of age."
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "avsab_skip_dog_parks_for_young_puppy",
+      "kind": "dont",
+      "topic": "vet_and_care",
+      "title": "Don't take a young puppy to dog parks or busy dog areas",
+      "why": "Places that aren't cleaned and see lots of dogs with unknown vaccine or health status should be avoided while you socialize your puppy.",
+      "source": {
+        "title": "AVSAB Position Statement on Puppy Socialization",
+        "url": "https://avsab.org/wp-content/uploads/2024/12/Puppy-Socialization-Position-Statement-FINAL.pdf"
+      },
+      "evidence": [
+        "Visits to dog parks or other areas that are not sanitized and/or are highly trafﬁcked by dogs of unknown vaccination or disease status should be avoided."
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "avsab_handle_all_body_parts",
+      "kind": "do",
+      "topic": "handling",
+      "title": "Gently handle every part of your puppy's body from the start",
+      "why": "Puppies handled from birth learn to accept having every part of their body touched and moved, as part of a broad, gentle start to socialization.",
+      "source": {
+        "title": "AVSAB Position Statement on Puppy Socialization",
+        "url": "https://avsab.org/wp-content/uploads/2024/12/Puppy-Socialization-Position-Statement-FINAL.pdf"
+      },
+      "evidence": [
+        "Puppies should be handled from birth, learning to accept manipulation of all body parts."
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "avsab_varied_surfaces_and_tunnels",
+      "kind": "do",
+      "topic": "play_and_enrichment",
+      "title": "Offer your puppy new surfaces, tunnels and steps to explore",
+      "why": "Puppies should be encouraged to investigate and handle their world, and interactive toys and varied footing make their surroundings richer.",
+      "source": {
+        "title": "AVSAB Position Statement on Puppy Socialization",
+        "url": "https://avsab.org/wp-content/uploads/2024/12/Puppy-Socialization-Position-Statement-FINAL.pdf"
+      },
+      "evidence": [
+        "Puppies should be encouraged to explore, investigate, and manipulate their environments.",
+        "Interactive toys and games, a variety of surfaces, tunnels, steps, chutes, and other stimuli can enrich the puppy’s environment."
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "avsab_puppy_car_trips",
+      "kind": "do",
+      "topic": "socialization",
+      "title": "Bring your puppy along on as many car rides as you can",
+      "why": "Regular rides are part of a well-rounded start, and keeping up new experiences into adulthood helps a dog stay outgoing and sociable.",
+      "source": {
+        "title": "AVSAB Position Statement on Puppy Socialization",
+        "url": "https://avsab.org/wp-content/uploads/2024/12/Puppy-Socialization-Position-Statement-FINAL.pdf"
+      },
+      "evidence": [
+        "Puppies should accompany their breeders/owners on as many car trips as possible.",
+        "These exposures should continue into adulthood to maintain an outgoing and sociable dog."
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "avsab_keep_socializing_after_puppyhood",
+      "kind": "do",
+      "topic": "socialization",
+      "title": "Keep up new people, pets and places after three months",
+      "why": "The early window matters most, but owners of older puppies are strongly urged to keep exposing them to as much as is practical.",
+      "source": {
+        "title": "AVSAB Position Statement on Puppy Socialization",
+        "url": "https://avsab.org/wp-content/uploads/2024/12/Puppy-Socialization-Position-Statement-FINAL.pdf"
+      },
+      "evidence": [
+        "owners of puppies that have passed this milestone are strongly encouraged to continue to socialize their puppies to as many people, pets, and locations as is practical."
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "avsab_fearful_puppy_see_vet",
+      "kind": "do",
+      "topic": "vet_and_care",
+      "title": "Ask your vet for help if your puppy seems fearful",
+      "why": "Socializing a frightened puppy isn't a do-it-yourself job; behavior experts advise getting veterinary guidance.",
+      "source": {
+        "title": "AVSAB Position Statement on Puppy Socialization",
+        "url": "https://avsab.org/wp-content/uploads/2024/12/Puppy-Socialization-Position-Statement-FINAL.pdf"
+      },
+      "evidence": [
+        "However, owners of puppies displaying fear should seek veterinary guidance."
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "avsab_alone_time_with_toys",
+      "kind": "do",
+      "topic": "routine_and_home",
+      "title": "Schedule solo play and naps for your puppy",
+      "why": "Time alone with a favorite toy, like a stuffed food toy, teaches a puppy to amuse itself and may help prevent becoming overly attached to you.",
+      "source": {
+        "title": "AVSAB Position Statement on Puppy Socialization",
+        "url": "https://avsab.org/wp-content/uploads/2024/12/Puppy-Socialization-Position-Statement-FINAL.pdf"
+      },
+      "evidence": [
+        "Time must be scheduled for puppies to play alone with their favorite toys (such as stuffed food toys) or take naps in safe places such as crates or puppy pens.",
+        "This teaches puppies to amuse themselves, and may help to prevent problems of over attachment to the owners."
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "avsab_positive_puppy_lessons",
+      "kind": "do",
+      "topic": "training_approach",
+      "title": "Teach your puppy with frequent praise, play, petting and treats",
+      "why": "Positive, consistent training is tied to fewer behavior problems and better obedience than harsh, force-based approaches.",
+      "source": {
+        "title": "AVSAB Position Statement on Puppy Socialization",
+        "url": "https://avsab.org/wp-content/uploads/2024/12/Puppy-Socialization-Position-Statement-FINAL.pdf"
+      },
+      "evidence": [
+        "Classes and at-home training should be based on positive reinforcement with frequent rewards praise, petting, play and/ or treats.",
+        "Positive and consistent training is associated with fewer behavioral problems and greater obedience"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "avsab_vet_anxiety_starts_at_home",
+      "kind": "do",
+      "topic": "body_language",
+      "title": "Notice vet nerves that start at home or in the car",
+      "why": "Yawning, panting or whining on the drive can be early anxiety signs, and spotting them lets you and your vet work on the fear.",
+      "source": {
+        "title": "AVSAB Position Statement on Positive Veterinary Care",
+        "url": "https://avsab.org/wp-content/uploads/2024/12/Positive-Veterinary-Care-Position-Statement-download.pdf"
+      },
+      "evidence": [
+        "The signs of anxiety often begin at home.",
+        "Dogs may yawn, pant, or vocalize during the car ride."
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "avsab_frozen_dog_is_afraid",
+      "kind": "dont",
+      "topic": "stress_and_fear",
+      "title": "Don't take a frozen, quiet dog at the vet as a calm one",
+      "why": "Shutting down is a fear response just like fighting or fleeing, and one bad visit can be enough to make every future visit frightening.",
+      "source": {
+        "title": "AVSAB Position Statement on Positive Veterinary Care",
+        "url": "https://avsab.org/wp-content/uploads/2024/12/Positive-Veterinary-Care-Position-Statement-download.pdf"
+      },
+      "evidence": [
+        "Patients exhibiting any of these responses are experiencing fear, even those that appear passive.",
+        "It only takes one experience to trigger these responses, and lead to generalized fear affecting all future visits."
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "avsab_pleasant_home_care",
+      "kind": "do",
+      "topic": "handling",
+      "title": "Make pills and ear cleaning pleasant with treats and training",
+      "why": "Ask your vet team to show you how to do home care with counter-conditioning and positive training; it lowers your dog's stress and your risk of a bite.",
+      "source": {
+        "title": "AVSAB Position Statement on Positive Veterinary Care",
+        "url": "https://avsab.org/wp-content/uploads/2024/12/Positive-Veterinary-Care-Position-Statement-download.pdf"
+      },
+      "evidence": [
+        "The veterinary team should teach clients at-home care (such as medication administration or ear cleanings) using counter-conditioning and positive training techniques.",
+        "This will not only reduce stress, but it will also decrease the risk of caregiver injury."
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "avsab_split_care_when_stressed",
+      "kind": "do",
+      "topic": "vet_and_care",
+      "title": "Ask to split care into several visits if your dog gets stressed",
+      "why": "Spreading care out, with treats and toys to redirect, keeps a stressed dog from being pushed past what it can cope with.",
+      "source": {
+        "title": "AVSAB Position Statement on Positive Veterinary Care",
+        "url": "https://avsab.org/wp-content/uploads/2024/12/Positive-Veterinary-Care-Position-Statement-download.pdf"
+      },
+      "evidence": [
+        "If a patient is exhibiting signs of stress, consider breaking care into multiple visits, and use redirection with treats and toys."
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "avsab_ask_about_anxiety_meds",
+      "kind": "do",
+      "topic": "vet_and_care",
+      "title": "Ask your vet about anti-anxiety options for visits",
+      "why": "Vets can recommend medicines or products that lower anxiety, and teach you to counter-condition, so visits feel less frightening.",
+      "source": {
+        "title": "AVSAB Position Statement on Positive Veterinary Care",
+        "url": "https://avsab.org/wp-content/uploads/2024/12/Positive-Veterinary-Care-Position-Statement-download.pdf"
+      },
+      "evidence": [
+        "Veterinarians can encourage owners to accept recommendations for anxietyreducing medications or products, and to learn how to counter-condition their pets."
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "avsab_gentle_handling_at_vet",
+      "kind": "do",
+      "topic": "handling",
+      "title": "Look for a clinic that handles your dog with as little restraint as possible",
+      "why": "The aim is to skip force and let your dog cooperate, and minimal restraint is used whenever possible.",
+      "source": {
+        "title": "AVSAB Position Statement on Positive Veterinary Care",
+        "url": "https://avsab.org/wp-content/uploads/2024/12/Positive-Veterinary-Care-Position-Statement-download.pdf"
+      },
+      "evidence": [
+        "Minimal restraint should be used whenever possible.",
+        "The goal is to avoid force and allow the patient to cooperate in care."
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "avsab_stay_in_exam_room",
+      "kind": "do",
+      "topic": "vet_and_care",
+      "title": "Stay with your dog in the exam room when you can",
+      "why": "Having you there means your dog doesn't have to adjust to a new place alone, which lowers stress, though you shouldn't be the one restraining.",
+      "source": {
+        "title": "AVSAB Position Statement on Positive Veterinary Care",
+        "url": "https://avsab.org/wp-content/uploads/2024/12/Positive-Veterinary-Care-Position-Statement-download.pdf"
+      },
+      "evidence": [
+        "Keeping owners in the exam area (not involved in restraint or handling) prevents the patient from having to acclimate to a new environment, thus reducing stress."
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "avsab_muzzle_with_treats",
+      "kind": "do",
+      "topic": "gear",
+      "title": "Pair a basket muzzle or towel wrap with tasty food",
+      "why": "Gentle tools like towel wraps and basket muzzles, combined with something your dog enjoys, help make vet care a better experience.",
+      "source": {
+        "title": "AVSAB Position Statement on Positive Veterinary Care",
+        "url": "https://avsab.org/wp-content/uploads/2024/12/Positive-Veterinary-Care-Position-Statement-download.pdf"
+      },
+      "evidence": [
+        "The use of things the animal finds pleasant (usually food) paired with non-aversive tools, such as towel wraps, blindfold, and basket muzzles help create a positive experience."
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "avsab_trainer_without_punishment",
+      "kind": "do",
+      "topic": "training_approach",
+      "title": "Pick a trainer who never uses punishment and listens to your goals",
+      "why": "A good fit works without punishment and clearly understands what you want and what your particular dog needs.",
+      "source": {
+        "title": "AVSAB: How to Choose a Trainer",
+        "url": "https://avsab.org/wp-content/uploads/2026/12/How-to-Choose-a-Trainer.pdf"
+      },
+      "evidence": [
+        "Seek out a trainer who prioritizes methods that exclude punishment and demonstrates a clear understanding of your objectives and your pet's specific requirements."
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "avsab_trainer_red_flag_words",
+      "kind": "dont",
+      "topic": "training_approach",
+      "title": "Don't hire a trainer who talks about being boss, alpha or pack leader",
+      "why": "Words on a trainer's website and videos hint at their methods; talk of dominance, respect and obedience points toward outdated, force-based training.",
+      "source": {
+        "title": "AVSAB: How to Choose a Trainer",
+        "url": "https://avsab.org/wp-content/uploads/2026/12/How-to-Choose-a-Trainer.pdf"
+      },
+      "evidence": [
+        "Words, phrases, and observation of videos on trainer websites and social media often provide clues about their training techniques and professionalism.",
+        "Boss, alpha, pack leader, dominant/submissive, respect, obey, command"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "avsab_trainer_red_flag_tools",
+      "kind": "dont",
+      "topic": "gear",
+      "title": "Don't pick a trainer who shows leash jerks, ear twists or rattle cans",
+      "why": "Pushing, poking, rolling dogs over and spray bottles are red flags; look instead for treats, toys, praise and clicker work.",
+      "source": {
+        "title": "AVSAB: How to Choose a Trainer",
+        "url": "https://avsab.org/wp-content/uploads/2026/12/How-to-Choose-a-Trainer.pdf"
+      },
+      "evidence": [
+        "Prong or shock collar, push, pull, poke, hit, leash jerks, roll dog onto their back, twist ears/lips, rattle can, water spray bottle",
+        "Rewards- treats, toys, praise"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "avsab_speak_up_in_class",
+      "kind": "do",
+      "topic": "training_approach",
+      "title": "Speak up or switch trainers if your dog looks stressed in class",
+      "why": "Training should be fun for both of you; watch your dog's body language and ask for other options, or move on, if you don't feel heard.",
+      "source": {
+        "title": "AVSAB: How to Choose a Trainer",
+        "url": "https://avsab.org/wp-content/uploads/2026/12/How-to-Choose-a-Trainer.pdf"
+      },
+      "evidence": [
+        "Effective training should be enjoyable for dogs and people.",
+        "Watch for any stressed or fearful body language.",
+        "Speak out; ask for other options; choose a different trainer if you don't feel heard or supported."
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "avsab_check_trainer_education",
+      "kind": "do",
+      "topic": "training_approach",
+      "title": "Check that a trainer studied modern, science-based methods",
+      "why": "Credentials don't guarantee quality, but trainers from humane, science-based programs are more likely to rely on rewards and skip outdated methods.",
+      "source": {
+        "title": "AVSAB: How to Choose a Trainer",
+        "url": "https://avsab.org/wp-content/uploads/2026/12/How-to-Choose-a-Trainer.pdf"
+      },
+      "evidence": [
+        "When choosing a trainer, look for a formal education from modern, science-based, humane training programs.",
+        "While credentials alone do not guarantee quality"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "avsab_trainer_allows_choice",
+      "kind": "do",
+      "topic": "play_and_enrichment",
+      "title": "Choose a trainer who lets your dog be a dog and make choices",
+      "why": "Good trainers give outlets for normal behavior and choice; shutting those down and demanding total control is a red flag.",
+      "source": {
+        "title": "AVSAB: How to Choose a Trainer",
+        "url": "https://avsab.org/wp-content/uploads/2026/12/How-to-Choose-a-Trainer.pdf"
+      },
+      "evidence": [
+        "Promotes outlets for normal dog behavior, choice and overall well-being",
+        "Shut down normal dog behavior, limit choice, and demand control over the dog"
+      ],
+      "status": "verified"
+    }
+  ]
+}

@@ -58,6 +58,8 @@ lib/recipes/             Recipe model + portion rule (D-019); data = assets/data
                         ml/recipes/ by `python -m kyd_ml.recipes build` (never hand-edit; see ml/recipes/README.md)
 lib/facts/               Daily dog fact picker (D-020); data = assets/data/dog_facts.json, generated from
                         ml/dog_facts/ by `python -m kyd_ml.dog_facts build` (never hand-edit; see ml/dog_facts/README.md)
+lib/behavior/             Do & don't + training tips (D-021); data = assets/data/behavior_guide.json, generated from
+                        ml/behavior_guide/ by `python -m kyd_ml.behavior_guide build` (never hand-edit; see its README)
 lib/dog.ts              Dog profile model (pure: breed from scan/manual, age, life stage) + lib/dogPhoto.ts
 lib/routine.ts          Checklist model
 lib/storage.ts          Local persistence + keys (versioned `kyd.v1.*`)

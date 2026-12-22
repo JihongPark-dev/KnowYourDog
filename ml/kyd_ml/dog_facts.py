@@ -33,6 +33,8 @@ OUT = REPO / "assets" / "data" / "dog_facts.json"
 
 UA = "KnowYourDogFactsBuilder/0.1 (dog facts with citations; low request rate)"
 DELAY_S = 2.0
+# robots.txt Crawl-delay per host (seconds); the fetcher waits max(DELAY_S, this) before each request to that host
+CRAWL_DELAY = {"www.aspca.org": 10.0}
 TOPICS = ("senses", "body", "behavior", "communication", "mind", "puppies", "history", "health", "care")
 STATUSES = ("draft", "verified")
 TEXT_MIN, TEXT_MAX = 40, 220
@@ -88,35 +90,62 @@ def extract(page: str) -> tuple[str, str]:
                 end = i
         body = page[start:end]
     else:
-        body = page
+        main = re.search(r"(?is)<main\b[^>]*>(.*?)</main>", page)
+        body = main.group(1) if main else page
     text = "\n".join(_blocks(body))
     return title, re.sub(r"[\u200b-\u200d\ufeff]", "", text)
 
 
-def page_urls() -> list[str]:
-    if not PAGES.exists():
+def page_entries(pages: Path = PAGES) -> list[tuple[str, str | None]]:
+    """(url, title override) per reading-list line; a line may be `URL | Title` (used for PDFs)."""
+    if not pages.exists():
         return []
-    return [ln.strip() for ln in PAGES.read_text(encoding="utf-8").splitlines()
-            if ln.strip() and not ln.lstrip().startswith("#")]
+    out = []
+    for ln in pages.read_text(encoding="utf-8").splitlines():
+        ln = ln.strip()
+        if not ln or ln.startswith("#"):
+            continue
+        url, _, title = (part.strip() for part in ln.partition(" | "))
+        out.append((url, title or None))
+    return out
 
 
-def cached(url: str) -> dict | None:
-    p = CACHE / (slug(url) + ".json")
+def page_urls(pages: Path = PAGES) -> list[str]:
+    return [u for u, _ in page_entries(pages)]
+
+
+def extract_pdf(data: bytes) -> str:
+    """Plain text of a PDF; joins hyphenated line breaks and wrapped lines so quotes can be matched."""
+    import io
+
+    from pypdf import PdfReader
+
+    text = "\n".join(p.extract_text() or "" for p in PdfReader(io.BytesIO(data)).pages)
+    text = re.sub(r"(\w)-\n(\w)", r"\1\2", text)
+    text = re.sub(r"(?<![.!?:])\n(?=[a-z(])", " ", text)
+    return re.sub(r"[ \t]+", " ", text)
+
+
+def cached(url: str, cache: Path = CACHE) -> dict | None:
+    p = cache / (slug(url) + ".json")
     return json.loads(p.read_text(encoding="utf-8")) if p.exists() else None
 
 
-def run_fetch(refresh: bool = False) -> int:
+def run_fetch(refresh: bool = False, pages: Path = PAGES, cache: Path = CACHE,
+              domains: list[str] | None = None) -> int:
+    """Download + extract every trusted page in a reading list into `cache` (shared by other datasets)."""
     import requests
 
-    domains = trusted_domains()
+    domains = domains if domains is not None else trusted_domains()
     last, fetched, failed = 0.0, 0, 0
-    for url in page_urls():
+    for url, title_override in page_entries(pages):
         if not is_trusted(url, domains):
             print(f"  skip (not a trusted domain): {url}")
             continue
-        if cached(url) and not refresh:
+        if cached(url, cache) and not refresh:
             continue
-        wait = DELAY_S - (time.time() - last)
+        host = re.sub(r"^https?://([^/]+).*", r"\1", url).lower()
+        wait = max(DELAY_S, CRAWL_DELAY.get(host, 0.0)) - (time.time() - last)
         if wait > 0:
             time.sleep(wait)
         try:
@@ -127,13 +156,17 @@ def run_fetch(refresh: bool = False) -> int:
             print(f"  failed: {url}: {e}")
             failed += 1
             continue
-        title, text = extract(r.content.decode(r.encoding or "utf-8", errors="replace"))
-        CACHE.mkdir(parents=True, exist_ok=True)
-        (CACHE / (slug(url) + ".json")).write_text(
+        if url.lower().endswith(".pdf") or "pdf" in r.headers.get("content-type", ""):
+            title, text = (title_override or url.rsplit("/", 1)[-1]), extract_pdf(r.content)
+        else:
+            title, text = extract(r.content.decode(r.encoding or "utf-8", errors="replace"))
+            title = title_override or title
+        cache.mkdir(parents=True, exist_ok=True)
+        (cache / (slug(url) + ".json")).write_text(
             json.dumps({"url": url, "title": title, "text": text}, ensure_ascii=False, indent=1), encoding="utf-8")
         fetched += 1
         print(f"  {len(text):6d} chars  {title[:70]}")
-    print(f"fetched {fetched}, failed {failed}, cached {len(list(CACHE.glob('*.json'))) if CACHE.exists() else 0}")
+    print(f"fetched {fetched}, failed {failed}, cached {len(list(cache.glob('*.json'))) if cache.exists() else 0}")
     return 1 if failed else 0
 
 

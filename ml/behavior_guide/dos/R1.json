@@ -1,0 +1,875 @@
+{
+  "items": [
+    {
+      "id": "rspca_no_shouting_scared_dogs_misbehave",
+      "kind": "dont",
+      "topic": "punishment",
+      "title": "Don't shout at or punish your dog when they get it wrong",
+      "why": "Dogs tend to behave worse when they are frightened or in pain. Reward the behavior you want, and get family and friends to respond to your dog the same way you do.",
+      "source": {
+        "title": "Understanding Your Dog's Behaviour - RSPCA - rspca.org.uk",
+        "url": "https://www.rspca.org.uk/adviceandwelfare/pets/dogs/behaviour"
+      },
+      "evidence": [
+        "Always encourage good behaviour with rewards – never shout at or punish your dog.",
+        "Dogs are more likely to behave badly if they're scared or suffering.",
+        "Be consistent in the way you, your family and your friends react to your dog."
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "rspca_teach_toy_release_early",
+      "kind": "dont",
+      "topic": "training_approach",
+      "title": "Don't put off teaching a puppy to give up toys",
+      "why": "Dogs learn from what happens right after they act. Enjoying tug-of-war over toys with a young puppy now may reinforce a holding-on habit you won't want once they're grown.",
+      "source": {
+        "title": "Understanding Your Dog's Behaviour - RSPCA - rspca.org.uk",
+        "url": "https://www.rspca.org.uk/adviceandwelfare/pets/dogs/behaviour"
+      },
+      "evidence": [
+        "Dogs learn by the immediate consequence of their behaviour.",
+        "You may just be reinforcing the behaviour that you don’t want later on in life."
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "rspca_respect_worried_dog_signals",
+      "kind": "do",
+      "topic": "body_language",
+      "title": "Back off when your dog's posture says they're worried",
+      "why": "A worried or upset dog is telling you they feel uncomfortable and want you to keep away. Give them room, and ask your vet first if their behavior concerns you.",
+      "source": {
+        "title": "Understanding Your Dog's Body Language - RSPCA - rspca.org.uk",
+        "url": "https://www.rspca.org.uk/adviceandwelfare/pets/dogs/behaviour/understanding"
+      },
+      "evidence": [
+        "These dogs are telling you they’re uncomfortable and don’t want you to go near them.",
+        "These dogs aren't happy and want you to stay away or go away."
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "rspca_stop_and_stand_still_when_warned",
+      "kind": "do",
+      "topic": "stress_and_fear",
+      "title": "Stop what you're doing and stand still when a dog warns you",
+      "why": "A growl means 'stop'. Stepping toward the dog can look like a threat and stepping away can encourage a bite, so freeze, then work out what set it off and avoid it.",
+      "source": {
+        "title": "Aggression in Dogs - RSPCA - rspca.org.uk",
+        "url": "https://www.rspca.org.uk/adviceandwelfare/pets/dogs/behaviour/aggression"
+      },
+      "evidence": [
+        "Firstly, discontinue whatever it is you're doing.",
+        "Movement towards an aggressive dog may be interpreted as a threat, and movement away may make the dog bold enough to bite.",
+        "If the aggression stops, think about what caused it and avoid doing the same thing again."
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "rspca_never_leave_dog_with_baby",
+      "kind": "dont",
+      "topic": "kids_and_dogs",
+      "title": "Never leave a dog alone with a baby, however friendly they are",
+      "why": "A baby's small cries and wriggling can look and sound like prey to some dogs. Even a gentle family dog needs you there whenever the baby is within reach.",
+      "source": {
+        "title": "Aggression in Dogs - RSPCA - rspca.org.uk",
+        "url": "https://www.rspca.org.uk/adviceandwelfare/pets/dogs/behaviour/aggression"
+      },
+      "evidence": [
+        "The little noises that babies make and their uncoordinated wriggling actions can remind some dogs of prey",
+        "it's vitally important never to leave dogs unattended with babies, no matter how safe and friendly you may think they might be."
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "rspca_stand_still_let_strange_dog_sniff",
+      "kind": "do",
+      "topic": "greetings",
+      "title": "Stand still and let an approaching strange dog sniff you",
+      "why": "A dog checking you out usually loses interest once they know you're harmless. Reaching for them, sudden moves or running off can turn curiosity into a chase.",
+      "source": {
+        "title": "Aggression in Dogs - RSPCA - rspca.org.uk",
+        "url": "https://www.rspca.org.uk/adviceandwelfare/pets/dogs/behaviour/aggression"
+      },
+      "evidence": [
+        "Stand still and let the dog sniff.",
+        "Don't try to touch the dog, or make sudden movements, but speak reassuringly.",
+        "Don't try to outpace the dog as this may encourage them to chase you."
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "rspca_know_what_your_dog_defends",
+      "kind": "do",
+      "topic": "handling",
+      "title": "Know what your dog dislikes, like being leaned over or woken in bed",
+      "why": "Every dog has things they may defend. Knowing them lets you steer around risky moments and prevent injuries while you get proper help.",
+      "source": {
+        "title": "Aggression in Dogs - RSPCA - rspca.org.uk",
+        "url": "https://www.rspca.org.uk/adviceandwelfare/pets/dogs/behaviour/aggression"
+      },
+      "evidence": [
+        "Do they dislike particular things such as being leant over or disturbed in their bed?",
+        "Every dog has preferences that they may be prepared to defend.",
+        "it will prevent injury while you seek professional help."
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "rspca_vet_check_for_sudden_barking",
+      "kind": "do",
+      "topic": "vet_and_care",
+      "title": "Rule out health problems when your dog starts barking more",
+      "why": "A rise in barking can come from a health problem such as poor hearing, so have your vet check for one before working on the barking itself.",
+      "source": {
+        "title": "How To Stop Your Dog Barking Too Much - RSPCA - rspca.org.uk",
+        "url": "https://www.rspca.org.uk/adviceandwelfare/pets/dogs/behaviour/barking"
+      },
+      "evidence": [
+        "If your dog is barking excessively or more than usual, it's best to make sure there are no health issues",
+        "any problems with your dog's hearing which could be causing the barking."
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "rspca_dont_let_dog_cry_it_out",
+      "kind": "dont",
+      "topic": "stress_and_fear",
+      "title": "Don't leave a distressed dog to 'cry it out'",
+      "why": "Dogs left to cry learn that being alone is frightening. Each episode floods them with stress hormones, and some just learn to suffer quietly.",
+      "source": {
+        "title": "Separation Anxiety in Dogs - RSPCA - rspca.org.uk",
+        "url": "https://www.rspca.org.uk/adviceandwelfare/pets/dogs/behaviour/separationrelatedbehaviour"
+      },
+      "evidence": [
+        "Dogs and puppies left to cry it out will only learn that being alone is terrifying.",
+        "stress hormones occur in the body which can take days to reduce.",
+        "Some will sadly learn that calling for their owner to come back doesn't work, so they learn to suffer in silence."
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "rspca_camera_check_hidden_distress",
+      "kind": "do",
+      "topic": "stress_and_fear",
+      "title": "Film your dog now and then while you're out",
+      "why": "Many dogs who struggle alone show no obvious signs. A camera can reveal trembling, pacing or whining you would never see otherwise.",
+      "source": {
+        "title": "Separation Anxiety in Dogs - RSPCA - rspca.org.uk",
+        "url": "https://www.rspca.org.uk/adviceandwelfare/pets/dogs/behaviour/separationrelatedbehaviour"
+      },
+      "evidence": [
+        "Yet, half won't show any obvious signs and so it can be easy for owners to miss.",
+        "You can do this by installing a camera to monitor your pet while you're out."
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "rspca_four_hours_alone_max",
+      "kind": "do",
+      "topic": "routine_and_home",
+      "title": "Keep time alone to four hours at most, and far less for puppies",
+      "why": "Dogs who struggle alone can grow anxious within minutes. A dog sitter or walking service can keep your dog company and get them out while you're gone.",
+      "source": {
+        "title": "Separation Anxiety in Dogs - RSPCA - rspca.org.uk",
+        "url": "https://www.rspca.org.uk/adviceandwelfare/pets/dogs/behaviour/separationrelatedbehaviour"
+      },
+      "evidence": [
+        "We recommend that you don't leave your dog alone for more than four hours; for puppies much less.",
+        "Using a dog sitter or dog walking service means that someone can keep your dog company and take them for a walk."
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "rspca_end_session_on_known_cue",
+      "kind": "do",
+      "topic": "training_approach",
+      "title": "Finish each training session with something your dog already knows",
+      "why": "Ending on an easy win leaves your dog feeling good about learning and keen for the next lesson.",
+      "source": {
+        "title": "How to Train Your Dog & Top Training Tips - RSPCA - rspca.org.uk",
+        "url": "https://www.rspca.org.uk/adviceandwelfare/pets/dogs/training"
+      },
+      "evidence": [
+        "Always end with something your dog knows, so the session finishes positively"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "rspca_find_your_dogs_favourite_reward",
+      "kind": "do",
+      "topic": "training_approach",
+      "title": "Find out which rewards your dog likes best",
+      "why": "Dogs repeat what earns them something they value. The more your dog loves the reward, the more they enjoy training.",
+      "source": {
+        "title": "How to Train Your Dog & Top Training Tips - RSPCA - rspca.org.uk",
+        "url": "https://www.rspca.org.uk/adviceandwelfare/pets/dogs/training"
+      },
+      "evidence": [
+        "It's important to find out what your dog really likes and what their favourite things are.",
+        "The better the reward, the more your dog will enjoy training and learning!"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "rspca_short_sessions_patience",
+      "kind": "do",
+      "topic": "training_approach",
+      "title": "Keep lessons short and be patient with slow progress",
+      "why": "Brief, frequent sessions stop your dog from being overwhelmed, and every dog learns at their own pace, so a slow start is normal.",
+      "source": {
+        "title": "How to Train Your Dog & Top Training Tips - RSPCA - rspca.org.uk",
+        "url": "https://www.rspca.org.uk/adviceandwelfare/pets/dogs/training"
+      },
+      "evidence": [
+        "Break training up into short but regular sessions so your dog isn't overwhelmed",
+        "dogs all learn at different rates so don't worry if your dog doesn't pick things up straight away"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "rspca_watch_class_dogs_body_language",
+      "kind": "do",
+      "topic": "training_approach",
+      "title": "Sit in on a class without your dog and watch how the dogs look",
+      "why": "In a good class the dogs settle and look interested. Cowering, tucked tails, avoided eye contact or lots of shouting point to a stressful setting.",
+      "source": {
+        "title": "How To Find the Right Dog Trainer - RSPCA - rspca.org.uk",
+        "url": "https://www.rspca.org.uk/adviceandwelfare/pets/dogs/training/trainer"
+      },
+      "evidence": [
+        "Observe a training class without your dog before joining it with them.",
+        "Be wary if dogs are cowering, have their tail between their legs or don't make eye contact.",
+        "Lots of shouting or barking indicates high-stress levels."
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "rspca_pain_links_to_children",
+      "kind": "dont",
+      "topic": "stress_and_fear",
+      "title": "Don't let painful gear teach your dog to fear children or passers-by",
+      "why": "If a collar hurts just as a child walks up, your dog may blame the child. A fear that wasn't there before can grow into a real behavior problem.",
+      "source": {
+        "title": "Prong Collars | RSPCA - RSPCA - rspca.org.uk",
+        "url": "https://www.rspca.org.uk/adviceandwelfare/pets/dogs/training/prongcollars"
+      },
+      "evidence": [
+        "if a dog is pinched by the prongs at the same time as being approached by a child, they might link the child with the pain they feel from the prongs.",
+        "leading to behaviour problems that didn't exist in the first place."
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "rspca_harness_and_food_for_lead_skills",
+      "kind": "do",
+      "topic": "gear",
+      "title": "Use a comfortable harness and food rewards to teach lead walking",
+      "why": "A well-fitting harness gives you control without pain, and reward-based practice builds trust between you instead of fear.",
+      "source": {
+        "title": "Prong Collars | RSPCA - RSPCA - rspca.org.uk",
+        "url": "https://www.rspca.org.uk/adviceandwelfare/pets/dogs/training/prongcollars"
+      },
+      "evidence": [
+        "You can safely use a well-fitting and comfortable harness to help control your dog.",
+        "You can also teach them, using food, to walk nicely by your side.",
+        "builds trust and strengthens the bond between you both."
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "rspca_sit_when_greeting",
+      "kind": "do",
+      "topic": "greetings",
+      "title": "Ask for a sit when your dog meets people or waits at a curb",
+      "why": "A dog who is sitting can't jump up on a visitor, and a sit at the roadside makes crossing safer.",
+      "source": {
+        "title": "Learn How To Train Your Dog To Sit - RSPCA - rspca.org.uk",
+        "url": "https://www.rspca.org.uk/adviceandwelfare/pets/dogs/training/sit"
+      },
+      "evidence": [
+        "teaching your dog to sit at curbs can make crossing roads safer",
+        "asking your dog to sit when greeting people means they're less likely to jump up."
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "rspca_never_scold_after_recall",
+      "kind": "dont",
+      "topic": "voice_and_words",
+      "title": "Never tell your dog off after calling them to you",
+      "why": "If coming back leads to a scolding, your dog learns to hesitate next time you call.",
+      "source": {
+        "title": "Train Your Dog To Come When Called - RSPCA - rspca.org.uk",
+        "url": "https://www.rspca.org.uk/adviceandwelfare/pets/dogs/training/come"
+      },
+      "evidence": [
+        "do not call your dog and then tell them off as it means they will be less likely to come back next time you call."
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "rspca_dont_call_only_to_leash",
+      "kind": "dont",
+      "topic": "training_approach",
+      "title": "Don't call your dog only when the fun is about to end",
+      "why": "If being called always means the lead goes back on, your dog soon links the two and becomes slow to return.",
+      "source": {
+        "title": "Train Your Dog To Come When Called - RSPCA - rspca.org.uk",
+        "url": "https://www.rspca.org.uk/adviceandwelfare/pets/dogs/training/come"
+      },
+      "evidence": [
+        "Don't only call your dog to put them back on the lead - they'll soon make the association and be reluctant to come back."
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "rspca_special_toy_only_when_alone",
+      "kind": "do",
+      "topic": "play_and_enrichment",
+      "title": "Keep a special chew or toy just for the times you're out",
+      "why": "Saving it for alone time keeps it exciting. If your dog leaves a favorite food treat untouched while alone, that can be a sign they're worried.",
+      "source": {
+        "title": "How to Train Your Dog to Stay Home Alone - RSPCA - rspca.org.uk",
+        "url": "https://www.rspca.org.uk/adviceandwelfare/pets/dogs/training/leftalone"
+      },
+      "evidence": [
+        "Make sure that this is a ‘special’ toy by only giving it to them when you go out or when they're separated from you in another room in the house.",
+        "you can tell that your dog is worried if they leave something that they'd normally enjoy munching."
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "rspca_play_after_toileting",
+      "kind": "do",
+      "topic": "routine_and_home",
+      "title": "Stay out and play for a bit after your dog goes to the toilet",
+      "why": "If going straight back in follows every toilet trip, your dog may hold on as long as possible to make the outing last.",
+      "source": {
+        "title": "How To Toilet Train Your Puppy or Dog - RSPCA - rspca.org.uk",
+        "url": "https://www.rspca.org.uk/adviceandwelfare/pets/dogs/training/toilettraining"
+      },
+      "evidence": [
+        "Before going back inside, walk your dog around or play for a while.",
+        "which could mean they hold on until the last minute before going in order to extend playtime."
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "rspca_regular_dog_friends",
+      "kind": "do",
+      "topic": "socialization",
+      "title": "Let a dog-friendly dog spend time with other dogs regularly",
+      "why": "Dogs are social animals. Regular time with people and friendly dogs keeps loneliness and boredom away.",
+      "source": {
+        "title": "Keeping Your Dog Company - RSPCA - rspca.org.uk",
+        "url": "https://www.rspca.org.uk/adviceandwelfare/pets/dogs/company"
+      },
+      "evidence": [
+        "If your dog is friendly towards other dogs, allow them to interact with them regularly.",
+        "Make sure that they have enough chances to spend time with human and/or animal companions so that they don't get lonely or bored."
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "rspca_multi_dog_space_to_retreat",
+      "kind": "do",
+      "topic": "routine_and_home",
+      "title": "Give dogs who live together room to get away from each other",
+      "why": "Sharing a home works best when each dog can step away from the other whenever they want a break.",
+      "source": {
+        "title": "Keeping Your Dog Company - RSPCA - rspca.org.uk",
+        "url": "https://www.rspca.org.uk/adviceandwelfare/pets/dogs/company"
+      },
+      "evidence": [
+        "If you have more than one dog, house them together if possible, but make sure they have enough space and can get away from one another if they want to."
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "rspca_kids_no_hugs_or_face_contact",
+      "kind": "dont",
+      "topic": "kids_and_dogs",
+      "title": "Don't let children hug, kiss or push their face up to a dog",
+      "why": "Kids show love with close face contact and kisses, but that runs against how dogs behave socially and can feel threatening. Most dogs dislike being hugged.",
+      "source": {
+        "title": "Children & Dogs - How They Can Live Together - RSPCA - rspca.org.uk",
+        "url": "https://www.rspca.org.uk/adviceandwelfare/pets/dogs/company/children"
+      },
+      "evidence": [
+        "Much of this is exactly the opposite to dog social behaviour and your dog may find it threatening.",
+        "putting your face right up to your dog’s face",
+        "hugging. Most dogs dislike it"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "rspca_kids_inside_voice_near_dogs",
+      "kind": "dont",
+      "topic": "voice_and_words",
+      "title": "Don't let children scream and run wildly around dogs",
+      "why": "Shrieks and sudden dashes are hard for dogs to make sense of. Using an indoor voice helps your dog stay calm around kids.",
+      "source": {
+        "title": "Children & Dogs - How They Can Live Together - RSPCA - rspca.org.uk",
+        "url": "https://www.rspca.org.uk/adviceandwelfare/pets/dogs/company/children"
+      },
+      "evidence": [
+        "they cry, yell, shriek, crawl and run about unpredictably.",
+        "screaming and shouting around dogs. Use your ‘inside’ voice instead"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "rspca_give_unknown_dogs_space",
+      "kind": "dont",
+      "topic": "greetings",
+      "title": "Don't walk right up close to a dog you don't know",
+      "why": "Some dogs feel threatened when a stranger gets too near and may react aggressively. Keeping your distance helps them feel safe.",
+      "source": {
+        "title": "Meeting a Dog You Don't Know - RSPCA - rspca.org.uk",
+        "url": "https://www.rspca.org.uk/adviceandwelfare/pets/dogs/company/unfamiliar"
+      },
+      "evidence": [
+        "some may behave aggressively if someone approaches too closely.",
+        "can help you make them feel less threatened and reduce the chance of them being aggressive towards you."
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "rspca_small_changes_affect_dogs",
+      "kind": "do",
+      "topic": "routine_and_home",
+      "title": "Expect small changes in your life to show up in your dog's behavior",
+      "why": "Dogs try hard to fit in with us, so even minor shifts in how you interact with them, their surroundings or their routine can change how they behave. Be patient.",
+      "source": {
+        "title": "#DogKind: Understanding Your Dog - RSPCA - rspca.org.uk",
+        "url": "https://www.rspca.org.uk/adviceandwelfare/pets/dogs/kind"
+      },
+      "evidence": [
+        "Dogs try to fit in with us as best they can, so even small changes in our interaction with them or their environment and/or routine can affect their behaviour."
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "rspca_restrain_dog_in_car",
+      "kind": "do",
+      "topic": "gear",
+      "title": "Secure your dog in the car with a roomy crate or fitted harness",
+      "why": "A loose dog can distract the driver or be hurt in a sudden stop. A crate should let them stand, turn and lie down comfortably.",
+      "source": {
+        "title": "Creating a Good Home For Your Dog - RSPCA - rspca.org.uk",
+        "url": "https://www.rspca.org.uk/adviceandwelfare/pets/dogs/environment"
+      },
+      "evidence": [
+        "It's also important that a dog is suitably restrained in a vehicle so that they don’t distract the driver or injure them if the vehicle stops quickly",
+        "make sure your dog has enough room to sit and stand up at full height, turn around easily and lie down in a natural position."
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "rspca_dont_move_dog_outdoors_for_problems",
+      "kind": "dont",
+      "topic": "routine_and_home",
+      "title": "Don't move your dog outdoors to solve a behavior problem",
+      "why": "Destructiveness or toilet trouble can have a medical cause, and a vet or behaviorist can help. Life outside rarely meets a dog's social and behavioral needs.",
+      "source": {
+        "title": "Keeping Dogs Outside - What To Do - RSPCA - rspca.org.uk",
+        "url": "https://www.rspca.org.uk/adviceandwelfare/pets/dogs/environment/livingoutside"
+      },
+      "evidence": [
+        "owners consider keeping their dogs outdoors because of behavioural problems",
+        "you should talk to your vet to rule out any potential health issues.",
+        "meeting these needs can be very hard, if not impossible, for dogs living outside."
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "rspca_outdoor_dog_company_and_shade",
+      "kind": "do",
+      "topic": "routine_and_home",
+      "title": "Make sure any dog kept outside gets company, play and shade daily",
+      "why": "Outdoor dogs still need daily exercise, play and time with people and animals, plus shelter from sun and rain. Loneliness can show as barking, howling or hiding.",
+      "source": {
+        "title": "Keeping Dogs Outside - What To Do - RSPCA - rspca.org.uk",
+        "url": "https://www.rspca.org.uk/adviceandwelfare/pets/dogs/environment/livingoutside"
+      },
+      "evidence": [
+        "provided with the opportunity for daily exercise, play and interaction with animals and people.",
+        "dogs should always be able to move where they feel more comfortable, away from direct sunlight and into the shade.",
+        "Signs of a distressed dog included barking, howling or whining excessively, as well as panting, hiding and/or showing aggression."
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "rspca_no_all_day_crating",
+      "kind": "dont",
+      "topic": "routine_and_home",
+      "title": "Don't shut your dog in a crate all day while you're at work",
+      "why": "Adult dogs who see their crate as a safe haven are normally content there for around three hours, and puppies can't hold their bladder and bowels as long as adults.",
+      "source": {
+        "title": "How to Crate Train a Puppy - RSPCA - rspca.org.uk",
+        "url": "https://www.rspca.org.uk/adviceandwelfare/pets/dogs/environment/crates"
+      },
+      "evidence": [
+        "It’s never acceptable to shut your dog in the crate all day while you go to work.",
+        "normally quite happy to be left for about three hours.",
+        "Puppies are unable to hold their bladders and bowels for as long as adult dogs can"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "rspca_check_kennel_walks_and_monitoring",
+      "kind": "do",
+      "topic": "vet_and_care",
+      "title": "Check a boarding kennel walks your dog daily and keeps an eye on them",
+      "why": "Your dog should have their own space, at least one walk a day, toys and staff watching their behavior. Better kennels offer two walks of 20 minutes or more.",
+      "source": {
+        "title": "Choosing a Dog Boarding Kennel or Daycare - RSPCA - rspca.org.uk",
+        "url": "https://www.rspca.org.uk/adviceandwelfare/pets/dogs/environment/kennels"
+      },
+      "evidence": [
+        "At least one walk a day outside their kennel.",
+        "Their behaviour monitored by staff.",
+        "Boarders who aspire to higher standards will offer two walks per day, each lasting for at least 20 minutes."
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "rspca_daycare_assessment_and_retreat",
+      "kind": "do",
+      "topic": "vet_and_care",
+      "title": "Choose a daycare that assesses your dog first and has a quiet retreat",
+      "why": "A good daycare checks your dog isn't stressed by other dogs and people, and lets them take a break from everyone when they want.",
+      "source": {
+        "title": "Choosing a Dog Boarding Kennel or Daycare - RSPCA - rspca.org.uk",
+        "url": "https://www.rspca.org.uk/adviceandwelfare/pets/dogs/environment/kennels"
+      },
+      "evidence": [
+        "Assessed before they can go to the daycare provider to make sure they're not scared, anxious or stressed around other dogs and people.",
+        "Able to access a safe space where they can avoid seeing people or other dogs if they choose to."
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "rspca_watch_stress_signs_on_walks",
+      "kind": "do",
+      "topic": "body_language",
+      "title": "Keep your dog in sight on walks and watch for signs of stress",
+      "why": "Lip licking or a low, slow wag can mean your dog is uneasy. Watching closely also lets you spot what has caught their attention before they bolt.",
+      "source": {
+        "title": "Walking your dog safely and responsibly in the UK - RSPCA - rspca.org.uk",
+        "url": "https://www.rspca.org.uk/adviceandwelfare/pets/dogs/walking"
+      },
+      "evidence": [
+        "Signs they’re stressed can include licking their lips and a low tail slowly wagging.",
+        "Keep them within sight at all times to prevent them running off and chasing wildlife."
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "rspca_lead_near_livestock",
+      "kind": "do",
+      "topic": "gear",
+      "title": "Keep your dog on a lead around farm animals and on-lead dogs",
+      "why": "A lead prevents chasing accidents and injuries, and matching another owner's on-lead dog avoids awkward meetings.",
+      "source": {
+        "title": "Walking your dog safely and responsibly in the UK - RSPCA - rspca.org.uk",
+        "url": "https://www.rspca.org.uk/adviceandwelfare/pets/dogs/walking"
+      },
+      "evidence": [
+        "We always recommend keeping your dog on the lead around farmed animals to prevent accidents or injury.",
+        "If you see another dog on a lead, ensure yours is, too."
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "rspca_drop_lead_if_chased_by_cattle",
+      "kind": "do",
+      "topic": "gear",
+      "title": "Let go of the lead if farm animals chase you",
+      "why": "If you feel threatened in a field, releasing your dog lets them run clear while you leave calmly by the nearest exit.",
+      "source": {
+        "title": "Walking your dog safely and responsibly in the UK - RSPCA - rspca.org.uk",
+        "url": "https://www.rspca.org.uk/adviceandwelfare/pets/dogs/walking"
+      },
+      "evidence": [
+        "If you are chased or feel threatened, the safest thing to do is let your dog off the lead so they can run away and exit the field calmly and quickly"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "rspca_dont_walk_in_midday_heat",
+      "kind": "dont",
+      "topic": "vet_and_care",
+      "title": "Don't walk your dog in the hottest hours of a summer day",
+      "why": "Midday walks in summer can bring on heatstroke, which can kill if untreated. Flat-faced dogs are at special risk because panting cools them poorly.",
+      "source": {
+        "title": "Walking your dog safely and responsibly in the UK - RSPCA - rspca.org.uk",
+        "url": "https://www.rspca.org.uk/adviceandwelfare/pets/dogs/walking"
+      },
+      "evidence": [
+        "Don't walk your dog during the hottest hours of the day in summer",
+        "This can lead to heatstroke in dogs , which can be fatal if left untreated"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "rspca_dont_punish_teen_dog",
+      "kind": "dont",
+      "topic": "punishment",
+      "title": "Don't punish a teenage dog for losing their manners",
+      "why": "Scolding, shouting or rough handling can leave an adolescent dog more scared and worried, which makes their behavior worse.",
+      "source": {
+        "title": "Managing Your Adolescent Puppy - RSPCA - rspca.org.uk",
+        "url": "https://www.rspca.org.uk/adviceandwelfare/pets/dogs/health/adolescentpuppies"
+      },
+      "evidence": [
+        "It's really important that they're not punished for their 'bad manners'.",
+        "Telling dogs off, shouting or using more physical methods can make dogs even more scared and worried and their behaviour can get worse."
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "rspca_teen_not_stubborn_or_dominant",
+      "kind": "dont",
+      "topic": "training_approach",
+      "title": "Don't take teenage disobedience as stubbornness or 'dominance'",
+      "why": "Adolescent dogs go through big hormonal and brain changes and struggle to control their impulses. Patience works better than a battle of wills.",
+      "source": {
+        "title": "Managing Your Adolescent Puppy - RSPCA - rspca.org.uk",
+        "url": "https://www.rspca.org.uk/adviceandwelfare/pets/dogs/health/adolescentpuppies"
+      },
+      "evidence": [
+        "This kind of change is often interpreted by owners as the dog being stubborn or trying to assert their dominance.",
+        "Instead, it's their dog finding it difficult to control their impulses."
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "rspca_feed_dog_before_family_meal",
+      "kind": "do",
+      "topic": "play_and_enrichment",
+      "title": "Feed your dog before you eat and give them a chew during your meal",
+      "why": "Young dogs get frustrated watching people eat food they can't have, and may jump or bark. Being fed and busy takes the pressure off.",
+      "source": {
+        "title": "Managing Your Adolescent Puppy - RSPCA - rspca.org.uk",
+        "url": "https://www.rspca.org.uk/adviceandwelfare/pets/dogs/health/adolescentpuppies"
+      },
+      "evidence": [
+        "Dogs in general, and young dogs in particular, get frustrated when people eat.",
+        "Minimise their frustration by feeding your pet before you eat, then giving them something to chew or perhaps a dog puzzle while you eat."
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "rspca_cue_start_and_end_of_play",
+      "kind": "do",
+      "topic": "play_and_enrichment",
+      "title": "Signal clearly when a play session starts and when it ends",
+      "why": "Predictable play is less frustrating. A word to start, a word to finish and something else to do afterwards help your dog cope when the fun stops.",
+      "source": {
+        "title": "Managing Your Adolescent Puppy - RSPCA - rspca.org.uk",
+        "url": "https://www.rspca.org.uk/adviceandwelfare/pets/dogs/health/adolescentpuppies"
+      },
+      "evidence": [
+        "Remember to give cues about when the play session starts and when it finishes.",
+        "This is useful to minimise the frustration at the end of a pleasant activity."
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "rspca_senior_predictable_routine",
+      "kind": "do",
+      "topic": "routine_and_home",
+      "title": "Keep an older dog's days predictable",
+      "why": "Senior dogs prefer a steady routine. Limiting change helps keep their stress low.",
+      "source": {
+        "title": "Caring for Older Dogs - Senior Dog Care - RSPCA - rspca.org.uk",
+        "url": "https://www.rspca.org.uk/adviceandwelfare/pets/dogs/health/seniordogs"
+      },
+      "evidence": [
+        "Older dogs prefer to have a predictable routine so try to minimise stress by avoiding too much change."
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "rspca_senior_rugs_on_slippery_floors",
+      "kind": "do",
+      "topic": "handling",
+      "title": "Lay rugs on slippery floors for an older dog",
+      "why": "Smooth floors are hard for aging legs. A rug or carpet gives grip, and keeping food, water and bed close saves effort.",
+      "source": {
+        "title": "Caring for Older Dogs - Senior Dog Care - RSPCA - rspca.org.uk",
+        "url": "https://www.rspca.org.uk/adviceandwelfare/pets/dogs/health/seniordogs"
+      },
+      "evidence": [
+        "Smooth, slippery floors can be difficult for older dogs to walk on, so put a rug or carpet down to give them something to grip.",
+        "Make sure everything your dog needs is within easy reach"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "rspca_senior_no_sudden_noises",
+      "kind": "dont",
+      "topic": "voice_and_words",
+      "title": "Don't startle an older dog, or assume they're ignoring you on purpose",
+      "why": "Hearing and sight often fade with age, so sudden loud noises can frighten an older dog, and seeming to ignore you may mean they simply can't hear.",
+      "source": {
+        "title": "Caring for Older Dogs - Senior Dog Care - RSPCA - rspca.org.uk",
+        "url": "https://www.rspca.org.uk/adviceandwelfare/pets/dogs/health/seniordogs"
+      },
+      "evidence": [
+        "Older dogs may have poor hearing and/or eyesight, so ask your family to avoid sudden loud noises so that they don't get startled.",
+        "If your dog appears to be ignoring you, it could be because their hearing has deteriorated."
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "rspca_senior_gentle_grooming_time",
+      "kind": "do",
+      "topic": "handling",
+      "title": "Spend quiet time grooming your older dog gently",
+      "why": "Many older dogs enjoy a gentle brush, and it lets you find lumps or sore spots where they don't like to be touched.",
+      "source": {
+        "title": "Caring for Older Dogs - Senior Dog Care - RSPCA - rspca.org.uk",
+        "url": "https://www.rspca.org.uk/adviceandwelfare/pets/dogs/health/seniordogs"
+      },
+      "evidence": [
+        "They may enjoy some gentle grooming, which also gives you the chance to check for lumps and bumps, or any places where they might be uncomfortable being touched."
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "rspca_no_dogs_in_hot_sheds_tents",
+      "kind": "dont",
+      "topic": "vet_and_care",
+      "title": "Don't leave your dog in a conservatory, caravan, shed or tent when it's warm",
+      "why": "Cars aren't the only spaces that trap heat. These places can get dangerously hot fast, and a dog inside can't escape.",
+      "source": {
+        "title": "Dogs Die in Hot Cars - RSPCA - rspca.org.uk",
+        "url": "https://www.rspca.org.uk/adviceandwelfare/pets/dogs/health/dogsinhotcars"
+      },
+      "evidence": [
+        "Cars aren’t the only places that can heat up quickly.",
+        "Never leave your dog unattended in a conservatory, caravan, shed or tent on a warm day."
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "rspca_cool_first_then_vet",
+      "kind": "do",
+      "topic": "vet_and_care",
+      "title": "Cool an overheated dog straight away, then get them to a vet",
+      "why": "The longer a dog stays too hot, the greater the harm. Move them to shade, pour cool water over the body (not the head) and fan them before travelling.",
+      "source": {
+        "title": "Dogs Die in Hot Cars - RSPCA - rspca.org.uk",
+        "url": "https://www.rspca.org.uk/adviceandwelfare/pets/dogs/health/dogsinhotcars"
+      },
+      "evidence": [
+        "Pour water that's cooler than the dog over their body, avoiding their head.",
+        "Cool first, transport second.",
+        "The longer a dog stays overheated, the greater the risk to their health."
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "rspca_heat_risk_flat_faced_thick_coat",
+      "kind": "do",
+      "topic": "vet_and_care",
+      "title": "Take extra care in warm weather with flat-faced, heavy or thick-coated dogs",
+      "why": "These dogs heat up faster and cool down more slowly, and can struggle even on mild spring days after winter.",
+      "source": {
+        "title": "Dogs Die On Hot Walks - RSPCA - rspca.org.uk",
+        "url": "https://www.rspca.org.uk/adviceandwelfare/pets/dogs/health/hotwalks"
+      },
+      "evidence": [
+        "Dogs with existing health conditions, flat-faced breeds and those with thick coats are more at risk of overheating",
+        "unfit and overweight dogs and those with heart or respiratory disease are more likely to heat up faster and take longer to cool down."
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "rspca_small_frequent_drinks",
+      "kind": "do",
+      "topic": "vet_and_care",
+      "title": "Offer small sips of water often on hot outings",
+      "why": "Regular small drinks keep your dog cool. Letting them gulp while panting hard can cause bloating and vomiting.",
+      "source": {
+        "title": "Dogs Die On Hot Walks - RSPCA - rspca.org.uk",
+        "url": "https://www.rspca.org.uk/adviceandwelfare/pets/dogs/health/hotwalks"
+      },
+      "evidence": [
+        "offer your dog small amounts of water every 15-20 minutes.",
+        "Don’t let them drink water while they’re panting heavily, as this can cause bloating and vomiting."
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "rspca_stop_shade_water_overheating",
+      "kind": "do",
+      "topic": "vet_and_care",
+      "title": "Stop, find shade and give water at the first sign of overheating",
+      "why": "Heavy panting, drooling or wobbliness means your dog is struggling. Rest and cool them, and follow emergency first aid if they get worse.",
+      "source": {
+        "title": "Dogs Die On Hot Walks - RSPCA - rspca.org.uk",
+        "url": "https://www.rspca.org.uk/adviceandwelfare/pets/dogs/health/hotwalks"
+      },
+      "evidence": [
+        "Heavy panting and difficulty breathing",
+        "Stop moving, give them water and find shade.",
+        "If they get worse, follow our emergency first aid advice at once"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "rspca_dont_force_grooming",
+      "kind": "dont",
+      "topic": "handling",
+      "title": "Don't force grooming on a dog who isn't enjoying it",
+      "why": "Grooming should feel good. Use rewards to build up comfort with tools and the setting slowly, and ask a vet if your dog keeps struggling.",
+      "source": {
+        "title": "Choosing the Right Dog Groomer - RSPCA - rspca.org.uk",
+        "url": "https://www.rspca.org.uk/adviceandwelfare/pets/dogs/health/grooming"
+      },
+      "evidence": [
+        "don't force them to be groomed if they don't enjoy it.",
+        "the use of reward-based training methods to gradually get your dog used to any grooming equipment and products"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "rspca_avoid_drying_boxes",
+      "kind": "dont",
+      "topic": "vet_and_care",
+      "title": "Don't use a groomer who puts dogs in drying boxes",
+      "why": "In a drying box a dog can't move away from the heat to control their temperature. Dogs have been badly burned or died after faulty or unsupervised drying.",
+      "source": {
+        "title": "Choosing the Right Dog Groomer - RSPCA - rspca.org.uk",
+        "url": "https://www.rspca.org.uk/adviceandwelfare/pets/dogs/health/grooming"
+      },
+      "evidence": [
+        "In these machines, dogs can’t remove themselves from the heat source even if supervised, which means they can’t control their own body temperature.",
+        "Dogs have suffered severe burns or even died in grooming establishments when equipment has been faulty or where animals have been left unsupervised while being dried."
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "rspca_groomer_who_reads_anxiety",
+      "kind": "do",
+      "topic": "handling",
+      "title": "Choose a groomer who knows your dog's sore spots and spots anxiety",
+      "why": "Talk through anything your dog dislikes, such as paw handling. A good groomer notices signs of worry and adjusts, and uses rewards when needed.",
+      "source": {
+        "title": "Choosing the Right Dog Groomer - RSPCA - rspca.org.uk",
+        "url": "https://www.rspca.org.uk/adviceandwelfare/pets/dogs/health/grooming"
+      },
+      "evidence": [
+        "does your dog have sensitive skin, or a dislike of particular parts of their body being touched, like their paws?",
+        "can the groomer recognise signs of anxiety in a dog and know how to respond?",
+        "do they use reward-based training methods (praise or suitable treats) if required?"
+      ],
+      "status": "verified"
+    }
+  ]
+}

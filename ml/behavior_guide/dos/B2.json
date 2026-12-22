@@ -1,0 +1,1117 @@
+{
+  "items": [
+    {
+      "id": "ask_owner_before_greeting_unknown_dog",
+      "kind": "do",
+      "topic": "greetings",
+      "title": "Ask the owner before you say hello to a dog you don't know",
+      "why": "A dog can't tell you it would rather be left alone, so its owner speaks for it. They may know about a sore spot, a fear, or training in progress.",
+      "source": {
+        "title": "How to Safely Greet a Dog You Don't Know",
+        "url": "https://www.akc.org/expert-advice/advice/how-to-safely-greet-a-strange-dog/"
+      },
+      "evidence": [
+        "You should always ask permission from a dog’s owner before greeting their dog.",
+        "Maybe their dog has a sore spot they don’t want you to inadvertently pat."
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "let_unfamiliar_dog_come_to_you",
+      "kind": "do",
+      "topic": "greetings",
+      "title": "Wait for a new dog to come to you instead of reaching out",
+      "why": "Walking over to you is the dog's way of saying yes. If it hangs back, it isn't in the mood, even if its owner said hello was fine.",
+      "source": {
+        "title": "How to Safely Greet a Dog You Don't Know",
+        "url": "https://www.akc.org/expert-advice/advice/how-to-safely-greet-a-strange-dog/"
+      },
+      "evidence": [
+        "wait for the dog to come to you",
+        "If the dog approaches you, they’re saying they want to meet you.",
+        "If they hang back, respect they simply aren’t in the mood, despite what their owner said."
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "turn_sideways_when_meeting_dog",
+      "kind": "do",
+      "topic": "body_language",
+      "title": "Stand a little sideways and glance, rather than facing a new dog head-on",
+      "why": "In dog language, walking straight at someone and locking eyes looks threatening. A side-on stance and a soft, indirect look seem much friendlier.",
+      "source": {
+        "title": "How to Safely Greet a Dog You Don't Know",
+        "url": "https://www.akc.org/expert-advice/advice/how-to-safely-greet-a-strange-dog/"
+      },
+      "evidence": [
+        "turn your body slightly to the side and look at the dog with your peripheral vision",
+        "In dog language, head-on approaches and direct eye contact are threatening, so avoid them if possible."
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "no_head_pats_or_hugs_for_new_dogs",
+      "kind": "dont",
+      "topic": "handling",
+      "title": "Don't pat a new dog on the head or wrap it in a hug",
+      "why": "A hand coming over the head is scary, and most dogs dislike head pats and hugs, especially from strangers. Stroke the side, neck, back, or chest instead.",
+      "source": {
+        "title": "How to Safely Greet a Dog You Don't Know",
+        "url": "https://www.akc.org/expert-advice/advice/how-to-safely-greet-a-strange-dog/"
+      },
+      "evidence": [
+        "Avoid reaching over the dog’s head as that is frightening.",
+        "Restrict your pats to the dog’s side, neck, back, or chest.",
+        "Most dogs disli ke pats on the head and hugs."
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "dont_thrust_hand_at_dog",
+      "kind": "dont",
+      "topic": "greetings",
+      "title": "Don't push your hand toward a dog's face",
+      "why": "Dogs greet with their noses and can smell you from a distance. A hand shoved at them can startle them, so offer a loose fist and let them choose.",
+      "source": {
+        "title": "How to Safely Greet a Dog You Don't Know",
+        "url": "https://www.akc.org/expert-advice/advice/how-to-safely-greet-a-strange-dog/"
+      },
+      "evidence": [
+        "Don’t thrust your hand at the dog. They can smell you just fine from a distance, and the sudden movement could startle them.",
+        "hold your hand in a fist so they can approach and sniff if they choose"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "teach_kids_be_a_tree",
+      "kind": "do",
+      "topic": "kids_and_dogs",
+      "title": "Teach children to \"be a tree\" when a loose dog comes near",
+      "why": "Standing still with arms tucked in and eyes down avoids staring and sudden movement, which can spook a dog or set off its urge to chase.",
+      "source": {
+        "title": "How to Safely Greet a Dog You Don't Know",
+        "url": "https://www.akc.org/expert-advice/advice/how-to-safely-greet-a-strange-dog/"
+      },
+      "evidence": [
+        "Be a Tree refers to standing still, with your arms tucked into your sides and your hands folded in front of you, while you look down.",
+        "they aren’t doing anything to threaten or spook the dog like making eye contact or triggering the dog’s chase response with movement"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "happy_drop_in_visits_to_vet",
+      "kind": "do",
+      "topic": "vet_and_care",
+      "title": "Make short, happy drop-in visits to the vet clinic",
+      "why": "Popping in so staff can greet your dog, hand over a treat, and send you on your way helps your dog link the clinic with good things.",
+      "source": {
+        "title": "Kinder, Calmer Checkups? Reducing Anxiety For Vet Visits",
+        "url": "https://www.akc.org/expert-advice/health/kinder-calmer-checkups/"
+      },
+      "evidence": [
+        "Make a few quick drop-ins to the clinic. Enter and ask the receptionist to greet your dog, hand out a treat, and leave. These trips build a bond with the office."
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "stay_calm_at_vet_visits",
+      "kind": "do",
+      "topic": "voice_and_words",
+      "title": "Keep your voice low and calm during vet visits",
+      "why": "Dogs pick up on your nerves. If you feel tense, your dog will sense it too, so staying patient and speaking softly helps it settle.",
+      "source": {
+        "title": "Kinder, Calmer Checkups? Reducing Anxiety For Vet Visits",
+        "url": "https://www.akc.org/expert-advice/health/kinder-calmer-checkups/"
+      },
+      "evidence": [
+        "Remain patient and keep a low, calm voice. If you’re feeling apprehensive, your dog will pick up your stress."
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "wait_in_car_not_vet_lobby",
+      "kind": "do",
+      "topic": "vet_and_care",
+      "title": "Wait in the car instead of a busy vet waiting room",
+      "why": "A long, crowded wait can wind your dog up before the exam begins. Ask the clinic to call or text you when a room is free.",
+      "source": {
+        "title": "Kinder, Calmer Checkups? Reducing Anxiety For Vet Visits",
+        "url": "https://www.akc.org/expert-advice/health/kinder-calmer-checkups/"
+      },
+      "evidence": [
+        "Skip a long or crowded wait in the lobby. Remain in your car and ask the receptionist to call or text you when an exam room opens.",
+        "skipping the hour-long frenzy in the waiting room"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "take_vet_fear_seriously",
+      "kind": "dont",
+      "topic": "vet_and_care",
+      "title": "Don't brush off your dog's fear of the vet as unimportant",
+      "why": "Dogs can link a painful, scary visit with the clinic and the people there, and vets warn that fear and stress can do lasting emotional harm.",
+      "source": {
+        "title": "Kinder, Calmer Checkups? Reducing Anxiety For Vet Visits",
+        "url": "https://www.akc.org/expert-advice/health/kinder-calmer-checkups/"
+      },
+      "evidence": [
+        "they associate a negative experience with the place and the person trying to help them",
+        "She outlined how these feelings not only affect dogs physically, but can cause severe, emotional damage"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "learn_anxiety_signs",
+      "kind": "do",
+      "topic": "body_language",
+      "title": "Learn the body signs that your dog feels anxious",
+      "why": "Panting, pacing, trembling, and heavy drooling can mean worry. Spotting them early helps you steer clear of a bad experience or use the moment for positive training.",
+      "source": {
+        "title": "Anxiety in Dogs: Signs, Symptoms, Treatment",
+        "url": "https://www.akc.org/expert-advice/health/treating-dog-anxiety/"
+      },
+      "evidence": [
+        "Common physical indicators of anxiety include:",
+        "Knowing when your dog is uncomfortable or scared can help you avoid negative experiences or use them as a positive training moment."
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "see_vet_about_anxiety",
+      "kind": "do",
+      "topic": "stress_and_fear",
+      "title": "Talk to your vet if you think your dog has anxiety",
+      "why": "A vet can tell whether the worry is tied to a situation or more serious, rule out a medical cause, and help you plan training and, if needed, medication.",
+      "source": {
+        "title": "Anxiety in Dogs: Signs, Symptoms, Treatment",
+        "url": "https://www.akc.org/expert-advice/health/treating-dog-anxiety/"
+      },
+      "evidence": [
+        "The best way to treat anxiety is to talk with your veterinarian. They can identify the type of anxiety your dog suffers from, determine whether it’s situational or more serious, and rule out any underlying medical conditions.",
+        "the best way to treat it is usually through a combination of training, preventive strategies, and, in some cases, medications"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "put_phone_away_on_walks",
+      "kind": "do",
+      "topic": "play_and_enrichment",
+      "title": "Give your dog your full attention during walks and games",
+      "why": "When your phone isn't stealing your focus, your dog learns it can count on you, which builds trust and a stronger bond.",
+      "source": {
+        "title": "Ways to Bond With Your New Puppy",
+        "url": "https://www.akc.org/expert-advice/puppy-information/bond-with-puppy/"
+      },
+      "evidence": [
+        "Try not to let your phone steal your attention during walks or games of fetch .",
+        "Your dog needs to know that they’ve got your full attention and that they can rely on you to meet their needs."
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "calm_consistent_rules_new_puppy",
+      "kind": "do",
+      "topic": "routine_and_home",
+      "title": "Gently keep the same house rules every day with a new puppy",
+      "why": "A new puppy is learning a whole new home. Calm, steady rules and routines help it understand what you want without feeling scared or confused.",
+      "source": {
+        "title": "Ways to Bond With Your New Puppy",
+        "url": "https://www.akc.org/expert-advice/puppy-information/bond-with-puppy/"
+      },
+      "evidence": [
+        "Consistency and patience are key. Calmly reinforcing house rules and sticking to routines will help your puppy understand what’s expected without fear or confusion."
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "keep_new_puppy_close_at_night",
+      "kind": "do",
+      "topic": "routine_and_home",
+      "title": "Let a new puppy sleep near you at night",
+      "why": "A crate or bed beside you helps a puppy feel secure while it settles in, and it cuts down on nighttime accidents.",
+      "source": {
+        "title": "Ways to Bond With Your New Puppy",
+        "url": "https://www.akc.org/expert-advice/puppy-information/bond-with-puppy/"
+      },
+      "evidence": [
+        "Keeping your puppy nearby can reduce anxiety and accidents. A crate or bed close to you helps them feel secure while adjusting to their new home."
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "dont_overwhelm_new_puppy",
+      "kind": "dont",
+      "topic": "socialization",
+      "title": "Don't swamp a new puppy with visitors in its first days",
+      "why": "Lots of new faces at once can be too much for a young dog. Shy puppies especially gain confidence from gentle contact and calm, predictable days.",
+      "source": {
+        "title": "Ways to Bond With Your New Puppy",
+        "url": "https://www.akc.org/expert-advice/puppy-information/bond-with-puppy/"
+      },
+      "evidence": [
+        "While you don’t want to initially overwhelm your puppy with visits from strangers",
+        "New experiences can overwhelm a young dog.",
+        "Focus on gentle interaction, consistent routines, and avoiding overwhelming situations to help build confidence."
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "dont_yell_or_confront_aggressive_dog",
+      "kind": "dont",
+      "topic": "punishment",
+      "title": "Don't yell at or physically confront a dog that's acting aggressively",
+      "why": "Shouting or getting physical makes things worse and can lead to a bite. It doesn't help your dog feel any better, so it is more likely to react next time.",
+      "source": {
+        "title": "Aggression in Dogs: Signs, Symptoms, Treatments",
+        "url": "https://www.akc.org/expert-advice/training/aggression-in-dogs/"
+      },
+      "evidence": [
+        "Yelling at or physically confronting your dog will only exacerbate the situation and can lead to further aggression such as biting.",
+        "Just as important, it won’t help your dog feel better. In fact, they’ll be more likely to react aggressively next time."
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "watch_for_low_level_warning_signals",
+      "kind": "do",
+      "topic": "body_language",
+      "title": "Watch for quiet warnings like a head turn, freezing, or lip licking",
+      "why": "These small signals often come before a growl or snap. Every dog has its own set, so learning yours lets you step in early and help it feel safe.",
+      "source": {
+        "title": "Aggression in Dogs: Signs, Symptoms, Treatments",
+        "url": "https://www.akc.org/expert-advice/training/aggression-in-dogs/"
+      },
+      "evidence": [
+        "Head turn: the dog looks away by turning their head",
+        "Freezing: the dog goes still",
+        "Early warning signs frequently appear before growling, snapping, or biting.",
+        "you need to know your own dog’s unique signs"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "get_help_at_first_sign_of_aggression",
+      "kind": "do",
+      "topic": "stress_and_fear",
+      "title": "Get professional help at the first sign of aggression",
+      "why": "The more a dog practices aggressive behavior, the more it sticks. A vet can check for pain or illness, and a qualified behavior professional can build a safe plan.",
+      "source": {
+        "title": "Aggression in Dogs: Signs, Symptoms, Treatments",
+        "url": "https://www.akc.org/expert-advice/training/aggression-in-dogs/"
+      },
+      "evidence": [
+        "Seek professional help at the first sign of aggressive behavior, especially if your dog is fearful.",
+        "the more often a dog practices aggressive behavior, the more deeply that behavior can become established",
+        "it’s important to rule out medical causes for your dog’s aggression"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "limit_chances_to_practice_aggression",
+      "kind": "do",
+      "topic": "routine_and_home",
+      "title": "Arrange daily life so your dog rarely needs to react aggressively",
+      "why": "If snapping makes a scary thing go away, your dog remembers that it worked and tries it again. Managing situations cuts down those wins while you work on it.",
+      "source": {
+        "title": "Aggression in Dogs: Signs, Symptoms, Treatments",
+        "url": "https://www.akc.org/expert-advice/training/aggression-in-dogs/"
+      },
+      "evidence": [
+        "it’s important to manage your dog and their environment to reduce opportunities to practice it",
+        "if aggression makes a scary thing go away, the dog will remember that and do it again next time"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "treats_when_trigger_far_away",
+      "kind": "do",
+      "topic": "training_approach",
+      "title": "Hand out treats whenever your dog spots its trigger from far away",
+      "why": "Seeing a worrying thing at a distance, paired with a steady flow of treats, can slowly turn your dog's bad feelings about it into good ones.",
+      "source": {
+        "title": "Aggression in Dogs: Signs, Symptoms, Treatments",
+        "url": "https://www.akc.org/expert-advice/training/aggression-in-dogs/"
+      },
+      "evidence": [
+        "desensitization involves gradually exposing a dog to their trigger at a distance and at low intensity. Counterconditioning then changes the dog’s negative association with the trigger to a positive one.",
+        "Shikashio describes the process as a “treat party” whenever the dog sees their trigger at a distance."
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "dont_force_scared_dog_on_walks",
+      "kind": "dont",
+      "topic": "stress_and_fear",
+      "title": "Don't keep dragging a scared dog on walks to toughen it up",
+      "why": "Facing stressors again and again, called trigger stacking, tends to make fear and reactivity worse, not better. A break from walks lets your dog unwind.",
+      "source": {
+        "title": "Working Through Walk Anxiety in Dogs",
+        "url": "https://www.akc.org/expert-advice/training/dog-anxiety-walks/"
+      },
+      "evidence": [
+        "Constant exposure to stressors, called trigger stacking, is actually most likely going to make your dog feel worse about them.",
+        "Fearfulness and reactivity can actually get worse when your dog is forced to face their fears constantly.",
+        "Giving your dog a break from walks allows them to decompress"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "create_distance_from_triggers_on_walks",
+      "kind": "do",
+      "topic": "stress_and_fear",
+      "title": "Make space between your dog and things that worry it on walks",
+      "why": "Crossing the street or stepping behind a parked car or tree keeps a nervous dog calm enough to cope instead of barking or lunging.",
+      "source": {
+        "title": "Working Through Walk Anxiety in Dogs",
+        "url": "https://www.akc.org/expert-advice/training/dog-anxiety-walks/"
+      },
+      "evidence": [
+        "you can create distance by crossing the street",
+        "move yourselves behind barriers or obstacles, such as parked cars or trees, to block your dog’s view of the trigger",
+        "these walks provide your dog with a chance to rehearse reactive behaviors like barking and lunging"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "walk_nervous_dog_at_quiet_times",
+      "kind": "do",
+      "topic": "routine_and_home",
+      "title": "Walk a nervous dog at quiet hours and on calm streets",
+      "why": "Early mornings, late evenings, and side streets mean fewer people and dogs around, so your dog meets fewer of the things that upset it.",
+      "source": {
+        "title": "Working Through Walk Anxiety in Dogs",
+        "url": "https://www.akc.org/expert-advice/training/dog-anxiety-walks/"
+      },
+      "evidence": [
+        "That might mean taking your dog out in the early morning or later at night, when fewer people and pets will be out.",
+        "instead of going to a busy park, maybe you can take your dog down a quiet, residential street"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "scent_games_when_walks_paused",
+      "kind": "do",
+      "topic": "play_and_enrichment",
+      "title": "Play hide-and-find games at home when walks are on hold",
+      "why": "Hiding food or toys for your dog to sniff out uses its natural drive to search and forage, keeping its body and mind busy indoors.",
+      "source": {
+        "title": "Working Through Walk Anxiety in Dogs",
+        "url": "https://www.akc.org/expert-advice/training/dog-anxiety-walks/"
+      },
+      "evidence": [
+        "You can play scent games by hiding dog food , treats , and dog toys , then encouraging your dog to go find the items.",
+        "This is a great way to channel your dog’s natural instincts to search and forage."
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "keep_daily_schedule_steady",
+      "kind": "do",
+      "topic": "routine_and_home",
+      "title": "Keep meals, walks, and bedtime on a steady schedule",
+      "why": "Dogs anticipate the day's events and like knowing what comes next. Sudden or frequent changes can unsettle them, while a regular rhythm feels secure.",
+      "source": {
+        "title": "5 Things You Do That Might Be Causing Stress for Your Dog",
+        "url": "https://www.akc.org/expert-advice/training/dog-stress-relief/"
+      },
+      "evidence": [
+        "Dogs appreciate schedules and rules. They like knowing when things happen and what’s expected of them.",
+        "Sudden or frequent changes to those routines can be unsettling."
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "one_word_per_cue",
+      "kind": "do",
+      "topic": "voice_and_words",
+      "title": "Use one word for each cue, and the same one every time",
+      "why": "Dogs link a specific word to a specific action. Several phrases for one behavior, or one word for two behaviors, leaves them confused and stressed.",
+      "source": {
+        "title": "5 Things You Do That Might Be Causing Stress for Your Dog",
+        "url": "https://www.akc.org/expert-advice/training/dog-stress-relief/"
+      },
+      "evidence": [
+        "When owners use multiple commands for the same behavior, it can create confusion and stress.",
+        "It’s also worth avoiding using the same word for different behaviors."
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "dont_stare_at_your_dog",
+      "kind": "dont",
+      "topic": "body_language",
+      "title": "Don't hold a long, hard stare at your dog",
+      "why": "A fixed stare can read as a challenge in dog language. For fearful or reactive dogs it can raise stress and even prompt a defensive reaction, so soften your gaze.",
+      "source": {
+        "title": "5 Things You Do That Might Be Causing Stress for Your Dog",
+        "url": "https://www.akc.org/expert-advice/training/dog-stress-relief/"
+      },
+      "evidence": [
+        "In canine body language, staring directly at another dog is often a sign of aggression .",
+        "For dogs that are fearful, reactive, or already struggling with behavioral issues, direct staring may increase stress and, in some cases, trigger defensive behavior."
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "dont_punish_natural_dog_behavior",
+      "kind": "dont",
+      "topic": "punishment",
+      "title": "Don't yell at or punish your dog for normal doggy instincts",
+      "why": "Rolling in smelly things or grabbing food from the counter come from instinct. Removing temptation and steering your dog to a toy or game works better.",
+      "source": {
+        "title": "5 Things You Do That Might Be Causing Stress for Your Dog",
+        "url": "https://www.akc.org/expert-advice/training/dog-stress-relief/"
+      },
+      "evidence": [
+        "A better approach than yelling or punishment is to manage the environment and reduce temptation whenever possible.",
+        "they’re often rooted in normal canine instincts",
+        "redirect them to a more appropriate activity right away, such as chewing on a toy or playing a game"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "dont_rely_on_its_okay",
+      "kind": "dont",
+      "topic": "voice_and_words",
+      "title": "Don't rely on \"it's okay\" alone when your dog is scared",
+      "why": "Dogs tie phrases to the moments they hear them, so the words can start to signal something frightening. Treats and favorite games build better feelings.",
+      "source": {
+        "title": "5 Things You Do That Might Be Causing Stress for Your Dog",
+        "url": "https://www.akc.org/expert-advice/training/dog-stress-relief/"
+      },
+      "evidence": [
+        "If your dog repeatedly hears “it’s okay” during a thunderstorm or a veterinary visit , they may begin to associate the phrase with something frightening rather than reassuring.",
+        "Offering treats , engaging in a favorite game , or using behavior modification techniques can help reduce fear over time."
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "dont_pet_a_jumping_dog",
+      "kind": "dont",
+      "topic": "training_approach",
+      "title": "Don't pet or play with your dog while it's jumping on you",
+      "why": "Attention is exactly what a jumping dog is after, so petting it then rewards the jumping. Wait until it has stopped before you say hello.",
+      "source": {
+        "title": "Dos And Don’ts For Effective Training",
+        "url": "https://www.akc.org/expert-advice/training/dos-donts-effective-training/"
+      },
+      "evidence": [
+        "Petting and playing with a puppy that jumps on you when you enter the room will more likely than not ensure that he’ll continue jumping on people because you’re giving him the attention he wants.",
+        "Instead, wait until he’s not jumping on you to pet him."
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "safe_den_during_fireworks",
+      "kind": "do",
+      "topic": "stress_and_fear",
+      "title": "Set up a quiet hideaway for your dog on fireworks nights",
+      "why": "Dogs like a den to retreat to. A quiet room away from windows, familiar toys, and a fan or TV to cover the bangs help your dog feel safer.",
+      "source": {
+        "title": "How to Keep Your Dog Calm During Fireworks",
+        "url": "https://www.akc.org/expert-advice/training/how-to-keep-your-dog-calm-during-fireworks/"
+      },
+      "evidence": [
+        "Dogs are den animals — they’re looking for that cave to get away from it all",
+        "Try setting up an area in a quiet space away from windows, such as a basement or a larger closet.",
+        "You can try leaving a fan, TV, or sound machine on to help mask the sounds of the fireworks."
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "comfort_scared_dog_calmly",
+      "kind": "do",
+      "topic": "handling",
+      "title": "Comfort a frightened dog with slow strokes and an even voice",
+      "why": "It's fine to comfort a scared dog. Long, slow, firm strokes and a soothing tone help, while frantic, high-pitched reassurance can suggest there really is danger.",
+      "source": {
+        "title": "How to Keep Your Dog Calm During Fireworks",
+        "url": "https://www.akc.org/expert-advice/training/how-to-keep-your-dog-calm-during-fireworks/"
+      },
+      "evidence": [
+        "You absolutely can and should comfort your dog if he’s afraid",
+        "long, slow, firm strokes along the length of their body are typically very soothing",
+        "in a higher-than-average pitch may make your dog think that there really is something to fear"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "keep_dog_inside_during_fireworks",
+      "kind": "dont",
+      "topic": "routine_and_home",
+      "title": "Don't leave your dog outdoors or bring it to fireworks shows",
+      "why": "Bangs, flashes, and smells can panic a dog and make it bolt. Keep it indoors and make sure its tag and microchip details are up to date.",
+      "source": {
+        "title": "How to Keep Your Dog Calm During Fireworks",
+        "url": "https://www.akc.org/expert-advice/training/how-to-keep-your-dog-calm-during-fireworks/"
+      },
+      "evidence": [
+        "“First of all, don’t take your dogs to fireworks shows,” says Morgan. “And don’t leave them outside during fireworks.”",
+        "Loud noises can trigger panic, leading dogs to escape yards, homes, or leashes.",
+        "Ensure that the information on your pet’s collar is current and make sure your dog is microchipped"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "soft_firework_sounds_with_treats",
+      "kind": "do",
+      "topic": "stress_and_fear",
+      "title": "Play quiet recordings of fireworks with treats well before the holiday",
+      "why": "Keeping the volume low enough that your dog stays relaxed, then raising it bit by bit, can teach it the noise is nothing to fear. A vet can help if fear is severe.",
+      "source": {
+        "title": "How to Keep Your Dog Calm During Fireworks",
+        "url": "https://www.akc.org/expert-advice/training/how-to-keep-your-dog-calm-during-fireworks/"
+      },
+      "evidence": [
+        "Stanley suggests pairing a video of the sounds of fireworks with a treat your dog likes.",
+        "The volume should be low enough that your dog can notice it, but does not show signs of stress like panting , pacing, leaving the area, or trying to hide",
+        "increasing the volume gradually",
+        "If your pet’s anxiety is severe, consider booking an appointment with your vet well in advance of the holiday"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "dont_train_while_dog_is_afraid",
+      "kind": "dont",
+      "topic": "training_approach",
+      "title": "Don't try to train a dog in the middle of a fright",
+      "why": "Fear shuts learning down, and a scared dog won't care about treats. Move away or change the setting, and train once your dog is calmer.",
+      "source": {
+        "title": "How to Train a Fearful Dog",
+        "url": "https://www.akc.org/expert-advice/training/how-to-train-fearful-dog/"
+      },
+      "evidence": [
+        "Fear makes dogs shut down, and training can’t happen when cognitive connections can’t form.",
+        "either remove them from the situation or modify it so your dog can cope",
+        "Training can wait until your dog is in a calmer emotional state."
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "let_fearful_dog_earn_life_rewards",
+      "kind": "do",
+      "topic": "training_approach",
+      "title": "Let a shy dog earn everyday rewards with simple cues",
+      "why": "Asking for a sit before dinner or a down before going outside, within a predictable routine, gives a fearful dog a sense of control and builds confidence.",
+      "source": {
+        "title": "How to Train a Fearful Dog",
+        "url": "https://www.akc.org/expert-advice/training/how-to-train-fearful-dog/"
+      },
+      "evidence": [
+        "provide your dog with a reliable routine so their world is more predictable",
+        "use those behaviors to ask your dog to earn life rewards so they gain a sense of control over their environment"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "yawning_is_not_boredom",
+      "kind": "dont",
+      "topic": "body_language",
+      "title": "Don't mistake a yawn or ignored treats for boredom",
+      "why": "An uneasy dog may yawn, sniff the ground, or ignore treats it usually loves. Catching these clues early lets you step in before fear grows into cowering or running.",
+      "source": {
+        "title": "How to Train a Fearful Dog",
+        "url": "https://www.akc.org/expert-advice/training/how-to-train-fearful-dog/"
+      },
+      "evidence": [
+        "Don’t mistake this signal for boredom . Dogs may yawn to express emotional discomfort.",
+        "If your dog is ignoring treats or toys they would normally want, it’s likely anxiety has taken hold.",
+        "Some of the signs of fear are obvious, like cowering, shaking , or running away ."
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "dont_punish_fearful_dog",
+      "kind": "dont",
+      "topic": "punishment",
+      "title": "Don't punish a fearful dog; ignore and redirect instead",
+      "why": "Rewards help a nervous dog link lessons with good feelings. Ignoring unwanted behavior and steering it elsewhere keeps training positive.",
+      "source": {
+        "title": "How to Train a Fearful Dog",
+        "url": "https://www.akc.org/expert-advice/training/how-to-train-fearful-dog/"
+      },
+      "evidence": [
+        "Use positive training methods only. Ignore and redirect unwanted behavior rather than punishing your dog.",
+        "Using rewards will encourage your dog to build positive associations with the training process."
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "praise_your_dog_often",
+      "kind": "do",
+      "topic": "voice_and_words",
+      "title": "Praise your dog warmly and often",
+      "why": "Brain scans show a dog's reward center responds as strongly to praise as to a hot dog, and some dogs even pick their owner over food.",
+      "source": {
+        "title": "Is the Human-Canine Bond Unique?",
+        "url": "https://www.akc.org/expert-advice/training/is-the-dog-human-bond-unique/"
+      },
+      "evidence": [
+        "He found that a dog’s reward center is as active when the dog is praised as when they’re given a hot dog.",
+        "some dogs even prefer their owners to food if they’re given the choice"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "positive_puppy_experiences_early",
+      "kind": "do",
+      "topic": "socialization",
+      "title": "Give your puppy lots of good new experiences in its first months",
+      "why": "What a puppy meets early leaves a lasting mark. Dogs that missed out often find the world overwhelming, and fear is a leading cause of aggression.",
+      "source": {
+        "title": "Preventing Aggression in Dogs: What to Know",
+        "url": "https://www.akc.org/expert-advice/training/preventing-aggression-in-dogs/"
+      },
+      "evidence": [
+        "The things your puppy is exposed to during the first three months of their life will make a permanent impression on them",
+        "Poorly socialized dogs often find the world overwhelming.",
+        "It’s essential to positively expose your dog to as many things as possible."
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "vet_check_for_behavior_change",
+      "kind": "do",
+      "topic": "vet_and_care",
+      "title": "See your vet when your dog's behavior changes",
+      "why": "Dogs often hide pain, and pain can show up as growling, for example during brushing. Ruling out a physical cause comes before behavior work.",
+      "source": {
+        "title": "Preventing Aggression in Dogs: What to Know",
+        "url": "https://www.akc.org/expert-advice/training/preventing-aggression-in-dogs/"
+      },
+      "evidence": [
+        "Since dogs tend to hide their pain , it’s easy to miss when they don’t feel well.",
+        "see your vet at the first sign of behavioral changes",
+        "your dog might be growling during grooming sessions because they’ve developed arthritis and the brushing hurts their joints"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "advocate_for_your_dogs_safety",
+      "kind": "do",
+      "topic": "stress_and_fear",
+      "title": "Step in and move your dog away when it feels unsafe",
+      "why": "Dogs mostly act aggressively because they don't feel safe. A tucked tail, pinned ears, or sudden sniffing are cues to move your dog away or reduce the threat.",
+      "source": {
+        "title": "Preventing Aggression in Dogs: What to Know",
+        "url": "https://www.akc.org/expert-advice/training/preventing-aggression-in-dogs/"
+      },
+      "evidence": [
+        "Shikashio says the primary reason dogs display aggression is because they don’t feel safe.",
+        "Watch for subtle signs of discomfort like yawning , displacement sniffing , a tucked tail, or pulled back ears.",
+        "get them away from the scary thing or do something to minimize the threat"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "match_enrichment_to_your_dog",
+      "kind": "do",
+      "topic": "play_and_enrichment",
+      "title": "Match daily activity and brain work to your own dog's needs",
+      "why": "When a dog's needs go unmet, behavior problems tend to follow. A herding dog may need a job or sport, while a small lapdog may be happy with a stroll.",
+      "source": {
+        "title": "Preventing Aggression in Dogs: What to Know",
+        "url": "https://www.akc.org/expert-advice/training/preventing-aggression-in-dogs/"
+      },
+      "evidence": [
+        "He believes that if you don’t meet your dog’s needs, behavioral issues are sure to follow.",
+        "a herding breed like a Border Collie needs a job to do",
+        "A lapdog like a Chihuahua might do fine with a daily walk around the block."
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "quiet_retreat_always_open",
+      "kind": "do",
+      "topic": "routine_and_home",
+      "title": "Give your dog a quiet retreat it can reach at any time",
+      "why": "An open crate or a calm room lets an overstimulated dog step away from people and pets. Dogs denied space can grow stressed, anxious, or aggressive.",
+      "source": {
+        "title": "How to Recognize When Dogs Need Space",
+        "url": "https://www.akc.org/expert-advice/training/some-dogs-need-space/"
+      },
+      "evidence": [
+        "This might look like a crate with an open door your dog can always access, or a quiet bedroom your dog knows they can retreat to.",
+        "Dogs who aren’t given the space they need can become stressed, anxious , or unfortunately, even aggressive"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "dont_follow_dog_that_walks_away",
+      "kind": "dont",
+      "topic": "body_language",
+      "title": "Don't follow or crowd a dog that walks off to be alone",
+      "why": "Heading to its bed or another room is your dog asking for a break. If that request is ignored, it may growl, snarl, or snap to make the point.",
+      "source": {
+        "title": "How to Recognize When Dogs Need Space",
+        "url": "https://www.akc.org/expert-advice/training/some-dogs-need-space/"
+      },
+      "evidence": [
+        "common signs a dog needs space is that they’ll walk away or separate themselves from people or animals",
+        "If you or someone else don’t read the signs that the dog needs space, the dog might let you know by growling , snarling, or snapping at you."
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ok_to_say_no_to_petting",
+      "kind": "do",
+      "topic": "greetings",
+      "title": "Feel free to say no when someone wants to pet your dog",
+      "why": "Your dog relies on you to keep it safe, and it's fine for a dog not to want to meet people. Standing between your dog and a stranger can help it relax.",
+      "source": {
+        "title": "How to Recognize When Dogs Need Space",
+        "url": "https://www.akc.org/expert-advice/training/some-dogs-need-space/"
+      },
+      "evidence": [
+        "You are under no obligation to let anyone engage with your dog. It’s perfectly OK for your dog to not want to say hi .",
+        "Your dog is looking at you for guidance and to keep them safe.",
+        "You can also put yourself physically between your dog and another dog or person to help your dog feel more comfortable."
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "dont_trap_introvert_in_crowd",
+      "kind": "dont",
+      "topic": "socialization",
+      "title": "Don't put a shy dog in a lively group it can't leave",
+      "why": "Introverted dogs need a way out. Stuck among many dogs and lots of noise, they can become overwhelmed; pulling back or refusing to join in means they've had enough.",
+      "source": {
+        "title": "How to Recognize When Dogs Need Space",
+        "url": "https://www.akc.org/expert-advice/training/some-dogs-need-space/"
+      },
+      "evidence": [
+        "Don’t put a dog who is an introvert in a high stimulation setting with many other dogs where it can’t get away",
+        "If they seem to disengage or refuse to do activities, that’s a sign they’ve had enough and need a break."
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "get_puppy_used_to_vacuum",
+      "kind": "do",
+      "topic": "socialization",
+      "title": "Help your puppy get comfortable with the vacuum and broom",
+      "why": "Many puppies bark at, flee from, or attack noisy cleaning tools. Getting them used to these early can spare you a lifelong standoff and make for a happier adult.",
+      "source": {
+        "title": "6 Things That Regularly Confuse the Heck out of Puppies",
+        "url": "https://www.akc.org/expert-advice/training/things-that-confuse-puppies/"
+      },
+      "evidence": [
+        "Most puppies will bark and growl at a vacuum. But if they don’t become desensitized, you might find yourself stuck in the middle of a lifelong battle between dog and machine.",
+        "Getting puppies used to our weird cleaning devices will definitely make for happier adult dogs."
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "supervise_ice_cube_chewing",
+      "kind": "dont",
+      "topic": "play_and_enrichment",
+      "title": "Don't leave a puppy alone with an ice cube",
+      "why": "An ice cube can be a cheap, soothing toy for a bored or teething puppy, but it can also be a choking risk, so stay and watch.",
+      "source": {
+        "title": "6 Things That Regularly Confuse the Heck out of Puppies",
+        "url": "https://www.akc.org/expert-advice/training/things-that-confuse-puppies/"
+      },
+      "evidence": [
+        "If your puppy is bored or teething , an ice cube is a cheap toy that will soothe and entertain them.",
+        "you should never let your puppy chew on an ice cube unsupervised, as they can present a choking hazard"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "dont_startle_sleeping_dog",
+      "kind": "dont",
+      "topic": "handling",
+      "title": "Don't startle a sleeping dog awake",
+      "why": "A dog jolted from sleep can be confused and bite, especially an older dog with weaker eyes or ears. Teach kids to leave sleeping dogs and dog beds alone.",
+      "source": {
+        "title": "Why Do Dogs Bite? Understanding the Reasons Why Dogs React",
+        "url": "https://www.akc.org/expert-advice/training/why-do-dogs-bite/"
+      },
+      "evidence": [
+        "Dogs can bite if they are startled, especially if they have been sleeping.",
+        "This can be particularly common with older dogs who may have decreased sight and/or hearing",
+        "teach children not to crawl into dog beds or wake up dogs who are asleep"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "dont_flood_fearful_dog",
+      "kind": "dont",
+      "topic": "stress_and_fear",
+      "title": "Don't overwhelm a nervous dog with the very thing it fears",
+      "why": "Keeping a fearful dog in a crowd or making it meet people it dislikes raises anxiety and can make problems worse. Build good experiences gradually instead.",
+      "source": {
+        "title": "Why Do Dogs Bite? Understanding the Reasons Why Dogs React",
+        "url": "https://www.akc.org/expert-advice/training/why-do-dogs-bite/"
+      },
+      "evidence": [
+        "forcing a fearful dog to remain in a crowded environment, insisting they interact with people they dislike, or repeatedly exposing them to frightening situations can increase stress rather than build confidence",
+        "This approach can increase anxiety and make problem behaviors worse.",
+        "Instead, work within your dog’s comfort zone and gradually build positive experiences over time."
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "handle_injured_dog_with_care",
+      "kind": "do",
+      "topic": "handling",
+      "title": "Move gently and carefully when you handle a hurt dog",
+      "why": "Pain can make even the most easygoing dog bite. Take extra care when lifting or moving an injured dog, and see your vet if its behavior suddenly changes.",
+      "source": {
+        "title": "Why Do Dogs Bite? Understanding the Reasons Why Dogs React",
+        "url": "https://www.akc.org/expert-advice/training/why-do-dogs-bite/"
+      },
+      "evidence": [
+        "Even the most tolerant dogs can bite when they are injured or in pain.",
+        "be particularly cautious if you need to lift or move your injured dog",
+        "If your dog’s behavior suddenly changes, it’s a good idea to schedule an appointment with your vet"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "read_the_whole_dog",
+      "kind": "do",
+      "topic": "body_language",
+      "title": "Look at your dog's whole body, not just its face",
+      "why": "Many facial signals mean more than one thing, and people often mistake fear or appeasement for happiness. Posture, tail, and sounds complete the picture.",
+      "source": {
+        "title": "Why Are They Looking at Me Like That? Reading Your Dog's Facial Expressions",
+        "url": "https://www.akc.org/expert-advice/training/dog-facial-expressions/"
+      },
+      "evidence": [
+        "The only way to be sure you’re correctly reading a dog is to look at their entire body.",
+        "Humans often mistake positive anticipation as frustration , appeasement as happiness , distress as surprise, fear as happiness, and sadness as fear."
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "back_off_at_whale_eye",
+      "kind": "dont",
+      "topic": "body_language",
+      "title": "Don't keep going when a dog shows the whites of its eyes",
+      "why": "Whale eye means a dog is stressed and pushed past its comfort zone. If you carry on instead of giving it room, it may feel it has to snap or bite.",
+      "source": {
+        "title": "Why Are They Looking at Me Like That? Reading Your Dog's Facial Expressions",
+        "url": "https://www.akc.org/expert-advice/training/dog-facial-expressions/"
+      },
+      "evidence": [
+        "When a dog shows the whites of their eyes, it means they feel stressed or anxious.",
+        "If you don’t back off, they might feel the need to snap or bite ."
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "know_your_dogs_relaxed_ears",
+      "kind": "do",
+      "topic": "body_language",
+      "title": "Learn what your dog's ears look like when it's relaxed",
+      "why": "Resting ear position differs between dogs. Knowing your dog's normal helps you notice ears pinned back in fear or pushed forward when it's aroused and alert.",
+      "source": {
+        "title": "Why Are They Looking at Me Like That? Reading Your Dog's Facial Expressions",
+        "url": "https://www.akc.org/expert-advice/training/dog-facial-expressions/"
+      },
+      "evidence": [
+        "It’s important to know what a dog’s neutral ear position looks like.",
+        "If a dog pins their ears flat against the side of their head, that is a sign of fear, anxiety , or stress .",
+        "If a dog’s ears are held upright and more forward than usual, the dog is likely aroused and alert."
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "vary_routes_and_allow_sniffing",
+      "kind": "do",
+      "topic": "play_and_enrichment",
+      "title": "Switch up walking routes and let your dog stop to sniff",
+      "why": "A quick lap of the block rarely tires a dog out. New routes and time to sniff make walks richer and help keep boredom away.",
+      "source": {
+        "title": "Bored Dogs: How to Recognize and Solve Doggy Boredom",
+        "url": "https://www.akc.org/expert-advice/training/bored-dogs-how-to-recognize-doggy-boredom-and-help/"
+      },
+      "evidence": [
+        "A 10-minute stroll around the block is unlikely to tire any dog",
+        "Take different routes and let your dog stop and sniff ."
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "make_mealtime_a_game",
+      "kind": "do",
+      "topic": "play_and_enrichment",
+      "title": "Turn mealtime into a sniffing or puzzle game",
+      "why": "Letting your dog work for its food, with a slow feeder, a food toy, or scattered kibble, turns a two-minute gulp into a long, satisfying activity.",
+      "source": {
+        "title": "Bored Dogs: How to Recognize and Solve Doggy Boredom",
+        "url": "https://www.akc.org/expert-advice/training/bored-dogs-how-to-recognize-doggy-boredom-and-help/"
+      },
+      "evidence": [
+        "Something as simple as making your dog work for their food can be incredibly fulfilling.",
+        "Mealtime will go from a two-minute gobble-fest to a half-hour game."
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "match_play_partners",
+      "kind": "dont",
+      "topic": "socialization",
+      "title": "Don't set up playdates between a rough player and a timid dog",
+      "why": "Playdates are great stimulation, but a rowdy, rough-playing dog is a poor match for a timid one. Pick a suitable, vaccinated playmate for your dog.",
+      "source": {
+        "title": "Bored Dogs: How to Recognize and Solve Doggy Boredom",
+        "url": "https://www.akc.org/expert-advice/training/bored-dogs-how-to-recognize-doggy-boredom-and-help/"
+      },
+      "evidence": [
+        "don’t match a rowdy dog who likes to roughhouse with a timid dog",
+        "Just be sure the other dog is up to date on their vaccinations and a suitable play partner for your pup."
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ask_before_your_dog_greets",
+      "kind": "do",
+      "topic": "greetings",
+      "title": "Ask first before letting your dog greet a person or another dog",
+      "why": "Strangers can't know your dog's temperament, and they may be afraid of dogs or walking a nervous one. If they say no, respect it however eager your dog is.",
+      "source": {
+        "title": "Dog Ownership Etiquette: How to Be a Good Dog Owner in Your Community",
+        "url": "https://www.akc.org/expert-advice/training/dog-ownership-etiquette/"
+      },
+      "evidence": [
+        "Always ask permission before allowing your dog to greet people or greet other dogs .",
+        "If somebody says no, respect their answer regardless of how friendly or excited your dog may be.",
+        "they might be walking a dog with reactivity or anxiety issues, or they may be afraid of dogs themselves"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "dont_leave_dog_outside_unattended",
+      "kind": "dont",
+      "topic": "routine_and_home",
+      "title": "Don't leave your dog alone in the yard for long stretches",
+      "why": "A dog left outside with nothing to do gets bored, and boredom often turns into barking that bothers the neighbors.",
+      "source": {
+        "title": "Dog Ownership Etiquette: How to Be a Good Dog Owner in Your Community",
+        "url": "https://www.akc.org/expert-advice/training/dog-ownership-etiquette/"
+      },
+      "evidence": [
+        "Don’t leave your dog outside unattended for long periods. That’s a ticket to boredom barking."
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "own_space_when_guests_visit",
+      "kind": "do",
+      "topic": "routine_and_home",
+      "title": "Give your dog something to do in its own room when guests come",
+      "why": "A crowd of visitors can bother some dogs, and some guests are uneasy around dogs. A crate or separate room with an activity keeps stress low for everyone.",
+      "source": {
+        "title": "Dog Ownership Etiquette: How to Be a Good Dog Owner in Your Community",
+        "url": "https://www.akc.org/expert-advice/training/dog-ownership-etiquette/"
+      },
+      "evidence": [
+        "some dogs are bothered by lots of visitors",
+        "When you have guests who are uncomfortable around dogs, consider crating your dog or confining them to another room.",
+        "it’s less stressful for everybody if your dog is given something to do in their own space"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "tire_dog_before_outings",
+      "kind": "do",
+      "topic": "play_and_enrichment",
+      "title": "Exercise your dog and pack a chew toy before an outing",
+      "why": "A tired dog is calmer and better behaved, and a food-stuffed chew keeps it busy, since bored dogs tend to invent their own fun.",
+      "source": {
+        "title": "Dog Ownership Etiquette: How to Be a Good Dog Owner in Your Community",
+        "url": "https://www.akc.org/expert-advice/training/dog-ownership-etiquette/"
+      },
+      "evidence": [
+        "Exercise your dog before your visit. A tired dog tends to be more relaxed and better behaved.",
+        "Bring an interactive toy like a food-stuffed chew toy to keep your dog entertained while you’re out."
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "stay_upbeat_or_pause_training",
+      "kind": "do",
+      "topic": "voice_and_words",
+      "title": "Keep your tone upbeat in training, or stop and try later",
+      "why": "Looking away, yawning, or sniffing can mean your dog is stressed, not stubborn. Frustration on either side upsets your dog, so take a break when you need one.",
+      "source": {
+        "title": "Is Your Dog Being 'Bad' or Just Being a Dog?",
+        "url": "https://www.akc.org/expert-advice/training/dog-being-bad/"
+      },
+      "evidence": [
+        "Also, be mindful of your own body language and the tone of your voice . If you can’t stay positive and upbeat, try again later. Frustration on both sides will cause your dog to feel distressed.",
+        "It may seem like your dog is ignoring you, but in dog body language , these behaviors can actually indicate that your dog is stressed ."
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "dont_allow_jumping_only_sometimes",
+      "kind": "dont",
+      "topic": "training_approach",
+      "title": "Don't allow jumping up some days and scold it on others",
+      "why": "Mixed rules confuse dogs, and even yelling or shoving counts as attention. Teach a sit or all four paws on the floor as the way to say hello.",
+      "source": {
+        "title": "Is Your Dog Being 'Bad' or Just Being a Dog?",
+        "url": "https://www.akc.org/expert-advice/training/dog-being-bad/"
+      },
+      "evidence": [
+        "You might be accidentally encouraging undesirable behaviors if you allow your dog to jump on you sometimes but not others.",
+        "Plus, even negative attention, like yelling or shoving, is better than no attention at all.",
+        "teach your dog an alternative way to say hello , such as sitting or placing all four paws on the floor"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "notice_quiet_moments",
+      "kind": "do",
+      "topic": "voice_and_words",
+      "title": "Give your dog attention when it's quiet, not only when it barks",
+      "why": "If noise is the only thing that earns attention, your dog learns to bark more. A simple acknowledgment of an alert bark is often enough.",
+      "source": {
+        "title": "Is Your Dog Being 'Bad' or Just Being a Dog?",
+        "url": "https://www.akc.org/expert-advice/training/dog-being-bad/"
+      },
+      "evidence": [
+        "And never take their quiet behavior for granted. If your dog only gets attention when they’re loud, pretty soon all you’ll hear is barking.",
+        "An alert bark might require an acknowledgment like"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "provide_safe_chews",
+      "kind": "do",
+      "topic": "play_and_enrichment",
+      "title": "Give your dog safe things it's allowed to chew",
+      "why": "Chewing isn't spite. Puppies chew to ease teething and adults to pass the time, so edible chews or stuffed toys give that urge a good outlet.",
+      "source": {
+        "title": "Is Your Dog Being 'Bad' or Just Being a Dog?",
+        "url": "https://www.akc.org/expert-advice/training/dog-being-bad/"
+      },
+      "evidence": [
+        "your shoe didn’t become a chew toy because your dog is mad at you. It happened because your dog had nothing better to do.",
+        "Chewing is a way for puppies to relieve teething pain and for adult dogs to pleasantly pass the time.",
+        "provide safe chewing alternatives, such as edible chews or food-stuffed chew toys"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "try_tracking_for_worried_dog",
+      "kind": "do",
+      "topic": "play_and_enrichment",
+      "title": "Try a quiet nose job like tracking for a worried dog",
+      "why": "Following a scent puts your dog in charge of solving the problem, and that success may help a nervous dog feel more able to cope with the world.",
+      "source": {
+        "title": "Here's How Tracking Work Can Help Build Your Dog’s Confidence",
+        "url": "https://www.akc.org/expert-advice/training/build-your-dogs-confidence/"
+      },
+      "evidence": [
+        "since he or she is in charge when it comes to finding a scent",
+        "So, if you have a worried older dog, think about the possibility that a quiet, complex job like tracking might make a difference!",
+        "His confidence in his ability to solve complex scent-problems had increased his belief that he could cope with the world around him."
+      ],
+      "status": "verified"
+    }
+  ]
+}

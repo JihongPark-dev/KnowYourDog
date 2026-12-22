@@ -1,0 +1,1544 @@
+{
+  "items": [
+    {
+      "id": "reward_within_seconds_of_behavior",
+      "kind": "do",
+      "topic": "training_approach",
+      "title": "Reward within seconds of the behavior you want",
+      "why": "A late treat gets linked to whatever your dog is doing at that moment, so a dog paid after it stands up from a sit thinks standing earned it.",
+      "evidence": [
+        "The reward must occur immediately (within seconds) of the desired behavior",
+        "if you have your dog sit but reward them after they’ve stood back up, they’ll think they’re being rewarded for standing"
+      ],
+      "source": {
+        "title": "How to reward dogs with positive reinforcement training",
+        "url": "https://www.humaneworld.org/en/resources/positive-reinforcement-training"
+      },
+      "status": "verified"
+    },
+    {
+      "id": "dont_let_dog_out_for_barking_at_noises",
+      "kind": "dont",
+      "topic": "training_approach",
+      "title": "Don't open the yard door every time your dog barks at a noise",
+      "why": "Going outside is a prize, so letting your dog out whenever it barks at sounds in the neighborhood quietly rewards the barking you want less of.",
+      "evidence": [
+        "if you let your dog outside every time they bark at a noise in the neighborhood, you're giving a reward (access to the yard) for behavior you want to discourage"
+      ],
+      "source": {
+        "title": "How to reward dogs with positive reinforcement training",
+        "url": "https://www.humaneworld.org/en/resources/positive-reinforcement-training"
+      },
+      "status": "verified"
+    },
+    {
+      "id": "pair_treats_with_upbeat_praise",
+      "kind": "do",
+      "topic": "voice_and_words",
+      "title": "Say an upbeat \"yes\" or \"good dog\" with every treat",
+      "why": "Pairing food with cheerful praise makes your voice itself rewarding, so later your dog will work for praise plus the odd treat.",
+      "evidence": [
+        "Each time you use a food reward, you should couple it with a verbal reward (praise).",
+        "Your dog will soon be working for your verbal praise"
+      ],
+      "source": {
+        "title": "How to reward dogs with positive reinforcement training",
+        "url": "https://www.humaneworld.org/en/resources/positive-reinforcement-training"
+      },
+      "status": "verified"
+    },
+    {
+      "id": "ask_for_sit_before_door_petting_meals",
+      "kind": "do",
+      "topic": "training_approach",
+      "title": "Ask for a sit before going out, petting and meals",
+      "why": "A quick sit at these everyday moments rewards good behavior and helps head off door-darting, jumping on people and pushy mealtimes.",
+      "evidence": [
+        "before letting them outside (which helps prevent door-darting)",
+        "before petting them (which helps prevent jumping on people )",
+        "before feeding them (which helps teach good mealtime manners)"
+      ],
+      "source": {
+        "title": "How to reward dogs with positive reinforcement training",
+        "url": "https://www.humaneworld.org/en/resources/positive-reinforcement-training"
+      },
+      "status": "verified"
+    },
+    {
+      "id": "dont_hand_out_food_at_the_table",
+      "kind": "dont",
+      "topic": "routine_and_home",
+      "title": "Don't feed your dog from the dinner table",
+      "why": "Table scraps teach your dog to hang around for handouts at every meal, while treats used in training sessions are understood as pay for work.",
+      "evidence": [
+        "If you’re feeding your dog from the dinner table, they’ll likely stick around for handouts",
+        "if you’re using treats during training sessions, your dog will know they’re working for a reward"
+      ],
+      "source": {
+        "title": "How to reward dogs with positive reinforcement training",
+        "url": "https://www.humaneworld.org/en/resources/positive-reinforcement-training"
+      },
+      "status": "verified"
+    },
+    {
+      "id": "close_curtains_on_window_barking",
+      "kind": "do",
+      "topic": "routine_and_home",
+      "title": "Close the curtains if your dog barks at passersby",
+      "why": "Blocking the view, or settling your dog in another room, removes the trigger so the barking habit gets less practice.",
+      "evidence": [
+        "If they bark at people or animals passing by the living room window, manage the behavior by closing the curtains or putting your dog in another room."
+      ],
+      "source": {
+        "title": "How to get your dog to stop barking",
+        "url": "https://www.humaneworld.org/en/resources/how-get-your-dog-stop-barking"
+      },
+      "status": "verified"
+    },
+    {
+      "id": "dont_open_crate_during_barking",
+      "kind": "dont",
+      "topic": "routine_and_home",
+      "title": "Don't open the crate or gate while your dog is barking",
+      "why": "Opening up mid-bark rewards the noise. Waiting for even a second of quiet teaches your dog that silence is what opens the door.",
+      "evidence": [
+        "be mindful not to let them out of the room or crate when they're barking",
+        "wait until they've stopped—even for a second—to open the crate door or gate"
+      ],
+      "source": {
+        "title": "How to get your dog to stop barking",
+        "url": "https://www.humaneworld.org/en/resources/how-get-your-dog-stop-barking"
+      },
+      "status": "verified"
+    },
+    {
+      "id": "treat_nonstop_barking_as_a_request",
+      "kind": "do",
+      "topic": "stress_and_fear",
+      "title": "Treat nonstop barking as your dog asking for help",
+      "why": "Constant barking often means a need isn't being met or your dog wants out of a scary place. Your job is to speak up for your dog and keep it out of overly stressful spots.",
+      "evidence": [
+        "If your dog is barking incessantly, they’re trying to tell you they have an unmet need or need to be removed from a scary or overwhelming situation.",
+        "your job as a pet parent is to advocate for your dog"
+      ],
+      "source": {
+        "title": "How to get your dog to stop barking",
+        "url": "https://www.humaneworld.org/en/resources/how-get-your-dog-stop-barking"
+      },
+      "status": "verified"
+    },
+    {
+      "id": "be_generous_with_treats_passing_dogs",
+      "kind": "do",
+      "topic": "socialization",
+      "title": "Feed treat after treat as you hurry past another dog",
+      "why": "A steady flow of good treats while you walk briskly by keeps your dog's attention on you, and you can stop once there is room between the dogs.",
+      "evidence": [
+        "Don't be stingy with treats.",
+        "keep some high-value treats in your hand and feed them constantly as you walk quickly by the other dog"
+      ],
+      "source": {
+        "title": "How to get your dog to stop barking",
+        "url": "https://www.humaneworld.org/en/resources/how-get-your-dog-stop-barking"
+      },
+      "status": "verified"
+    },
+    {
+      "id": "never_force_greeting_scary_person",
+      "kind": "dont",
+      "topic": "greetings",
+      "title": "Never make your dog greet someone who frightens it",
+      "why": "Greeting practice works with a helper your dog already likes and wants to meet. Someone who scares your dog should never be pushed on it.",
+      "evidence": [
+        "Your dog should never be forced to greet someone who scares them.",
+        "Your assistant must be someone your dog likes and wants to greet."
+      ],
+      "source": {
+        "title": "How to stop your dog from jumping up",
+        "url": "https://www.humaneworld.org/en/resources/how-stop-your-dog-jumping"
+      },
+      "status": "verified"
+    },
+    {
+      "id": "say_no_thanks_to_people_who_allow_jumping",
+      "kind": "do",
+      "topic": "greetings",
+      "title": "Politely decline people who say jumping is fine",
+      "why": "People may say they don't mind, especially with a small, fluffy pup, but letting jumping slide with some people muddles the rule. Staying consistent makes it stick.",
+      "evidence": [
+        "Some people will tell you they don't mind if your dog jumps on them, especially if your dog is small and fluffy or a puppy.",
+        "you can simply say no thank you when they want to greet your dog.",
+        "Remember you need to be consistent in training."
+      ],
+      "source": {
+        "title": "How to stop your dog from jumping up",
+        "url": "https://www.humaneworld.org/en/resources/how-stop-your-dog-jumping"
+      },
+      "status": "verified"
+    },
+    {
+      "id": "dont_treat_jumping_as_harmless",
+      "kind": "dont",
+      "topic": "kids_and_dogs",
+      "title": "Don't wave off jumping up as harmless",
+      "why": "A jumping dog can scratch and bruise people, and can knock down a child or frail adult and hurt them badly.",
+      "evidence": [
+        "You can end up scratched and bruised. A child or frail adult can be knocked down and seriously injured."
+      ],
+      "source": {
+        "title": "How to stop your dog from jumping up",
+        "url": "https://www.humaneworld.org/en/resources/how-stop-your-dog-jumping"
+      },
+      "status": "verified"
+    },
+    {
+      "id": "keep_homecomings_low_key",
+      "kind": "do",
+      "topic": "greetings",
+      "title": "Keep your homecomings calm and quiet",
+      "why": "Low-key arrivals keep excitement down. If your dog jumps anyway, stepping back out and trying again shows that only four paws down earns your attention.",
+      "evidence": [
+        "Keep greetings quiet and low-key.",
+        "If your dog jumps on you, ignore them. Turn and go out the door."
+      ],
+      "source": {
+        "title": "How to stop your dog from jumping up",
+        "url": "https://www.humaneworld.org/en/resources/how-stop-your-dog-jumping"
+      },
+      "status": "verified"
+    },
+    {
+      "id": "stand_up_when_dog_jumps_on_lap",
+      "kind": "do",
+      "topic": "training_approach",
+      "title": "Simply stand up if your dog jumps on you while you sit",
+      "why": "Talking or pushing gives your dog the attention it wanted. Standing and staying quiet until all paws are down shows that jumping gets nothing.",
+      "evidence": [
+        "If you are sitting and your dog jumps up on you, stand up. Don't talk to your dog or push them away."
+      ],
+      "source": {
+        "title": "How to stop your dog from jumping up",
+        "url": "https://www.humaneworld.org/en/resources/how-stop-your-dog-jumping"
+      },
+      "status": "verified"
+    },
+    {
+      "id": "ask_strangers_to_toss_treat_to_shy_dog",
+      "kind": "do",
+      "topic": "greetings",
+      "title": "Ask strangers to stay back and toss a treat to a shy dog",
+      "why": "A dog who pees when people bend over to greet it feels safer when they keep their distance and offer a treat instead.",
+      "evidence": [
+        "if your dog urinates when strangers bend over and greet them, politely ask strangers to keep their distance and toss a treat to your pup instead."
+      ],
+      "source": {
+        "title": "How to stop your dog from peeing in the house",
+        "url": "https://www.humaneworld.org/en/resources/how-stop-your-dog-peeing-house"
+      },
+      "status": "verified"
+    },
+    {
+      "id": "greet_timid_dog_low_and_from_side",
+      "kind": "do",
+      "topic": "greetings",
+      "title": "Crouch at the knees and come from the side to greet a timid dog",
+      "why": "Skipping eye contact and not looming over a nervous dog helps it feel safe. A slow chin scratch is less scary than a hand on the head.",
+      "evidence": [
+        "They should avoid direct eye contact, approach from the side rather than head on",
+        "bending at the knees rather than leaning over from the waist",
+        "slowly pet them under the chin rather than the top of their head"
+      ],
+      "source": {
+        "title": "How to stop your dog from peeing in the house",
+        "url": "https://www.humaneworld.org/en/resources/how-stop-your-dog-peeing-house"
+      },
+      "status": "verified"
+    },
+    {
+      "id": "vet_check_for_indoor_peeing",
+      "kind": "do",
+      "topic": "vet_and_care",
+      "title": "See your vet first when a house-trained dog starts peeing inside",
+      "why": "A medical cause can be behind it, so rule that out before changing training. Your vet can also help tell fear peeing from marking.",
+      "evidence": [
+        "Before doing anything else, take your dog to the veterinarian to rule out any medical causes for the behavior.",
+        "A veterinarian can also help you get to the root cause of the behavior."
+      ],
+      "source": {
+        "title": "How to stop your dog from peeing in the house",
+        "url": "https://www.humaneworld.org/en/resources/how-stop-your-dog-peeing-house"
+      },
+      "status": "verified"
+    },
+    {
+      "id": "play_and_feed_where_dog_marked",
+      "kind": "do",
+      "topic": "routine_and_home",
+      "title": "Feed and play with your dog in spots where it has marked",
+      "why": "Turning a marked spot into a place for meals, treats and games changes what that spot means to your dog.",
+      "evidence": [
+        "Feed, treat and play with your pet in the areas where they mark."
+      ],
+      "source": {
+        "title": "How to stop your dog from peeing in the house",
+        "url": "https://www.humaneworld.org/en/resources/how-stop-your-dog-peeing-house"
+      },
+      "status": "verified"
+    },
+    {
+      "id": "feed_puppy_on_set_schedule",
+      "kind": "do",
+      "topic": "routine_and_home",
+      "title": "Feed your puppy at the same times every day",
+      "why": "Puppies usually need to go soon after eating, so set mealtimes make potty breaks predictable and house training easier.",
+      "evidence": [
+        "Puppies usually need to relieve themselves soon after eating, so feeding them at the same times each day encourages predictable potty times."
+      ],
+      "source": {
+        "title": "How to Potty Train a Puppy: Essential Housebreaking Tips for Success",
+        "url": "https://www.humaneworld.org/en/resources/how-potty-train-your-dog-or-puppy"
+      },
+      "status": "verified"
+    },
+    {
+      "id": "keep_night_potty_trips_boring",
+      "kind": "do",
+      "topic": "routine_and_home",
+      "title": "Keep night-time potty trips quiet and boring",
+      "why": "Going out calmly and heading straight back to bed teaches your puppy that waking you at night isn't a chance to play.",
+      "evidence": [
+        "If your puppy wakes you up, stay calm, take them out quietly, and return them to bed without turning it into playtime."
+      ],
+      "source": {
+        "title": "How to Potty Train a Puppy: Essential Housebreaking Tips for Success",
+        "url": "https://www.humaneworld.org/en/resources/how-potty-train-your-dog-or-puppy"
+      },
+      "status": "verified"
+    },
+    {
+      "id": "watch_for_puppy_potty_signals",
+      "kind": "do",
+      "topic": "body_language",
+      "title": "Watch for circling, sniffing and restlessness indoors",
+      "why": "These signs, along with scratching at the door, often mean your puppy needs to go. Taking it out right away lets it succeed and be rewarded.",
+      "evidence": [
+        "Barking or scratching at the door",
+        "Circling or sniffing the floor",
+        "When you notice these signals, immediately take your puppy to their designated potty spot."
+      ],
+      "source": {
+        "title": "How to Potty Train a Puppy: Essential Housebreaking Tips for Success",
+        "url": "https://www.humaneworld.org/en/resources/how-potty-train-your-dog-or-puppy"
+      },
+      "status": "verified"
+    },
+    {
+      "id": "dont_leave_young_puppy_alone_all_day",
+      "kind": "dont",
+      "topic": "routine_and_home",
+      "title": "Don't leave a young puppy alone all day with no potty breaks",
+      "why": "A puppy can hold it roughly one hour per month of age. If you're out more than four or five hours, arrange a sitter or think about an older, house-trained dog.",
+      "evidence": [
+        "a puppy may be able to hold their bladder for about one hour for every month of age",
+        "If you’ll be away from home for more than four or five hours a day, consider whether this is the right time for a puppy.",
+        "Arrange for a neighbor or pet sitter to take them for bathroom breaks."
+      ],
+      "source": {
+        "title": "How to Potty Train a Puppy: Essential Housebreaking Tips for Success",
+        "url": "https://www.humaneworld.org/en/resources/how-potty-train-your-dog-or-puppy"
+      },
+      "status": "verified"
+    },
+    {
+      "id": "dont_give_old_shoes_as_toys",
+      "kind": "dont",
+      "topic": "play_and_enrichment",
+      "title": "Don't give your dog old shoes or socks to chew",
+      "why": "Your dog can't tell its old shoe from your good one. Toys that look nothing like household things make the rules clear.",
+      "evidence": [
+        "Don't confuse them by offering shoes and socks as toys and then expecting them to distinguish between their shoe and yours.",
+        "Give your dog toys that are clearly distinguishable from household goods."
+      ],
+      "source": {
+        "title": "How to stop your dog's destructive chewing",
+        "url": "https://www.humaneworld.org/en/resources/stop-your-dogs-chewing"
+      },
+      "status": "verified"
+    },
+    {
+      "id": "dont_chase_dog_with_stolen_item",
+      "kind": "dont",
+      "topic": "play_and_enrichment",
+      "title": "Don't chase a dog who runs off with something",
+      "why": "Being chased by you is a fun game, so it rewards the grab. Call your dog to you and offer a treat instead.",
+      "evidence": [
+        "If you chase them, you're only giving your dog what they want. Being chased by their human is fun!",
+        "Instead, call them to you and offer a treat."
+      ],
+      "source": {
+        "title": "How to stop your dog's destructive chewing",
+        "url": "https://www.humaneworld.org/en/resources/stop-your-dogs-chewing"
+      },
+      "status": "verified"
+    },
+    {
+      "id": "freeze_rubber_toy_for_teething",
+      "kind": "do",
+      "topic": "play_and_enrichment",
+      "title": "Freeze a rubber toy for a teething puppy",
+      "why": "Cold rubber soothes sore gums. Stay close so your puppy doesn't bite off and swallow pieces.",
+      "evidence": [
+        "If your puppy is teething, try freezing a rubber toy; the cold rubber will soothe their gums.",
+        "supervise your puppy so they don't chew and swallow any pieces."
+      ],
+      "source": {
+        "title": "How to stop your dog's destructive chewing",
+        "url": "https://www.humaneworld.org/en/resources/stop-your-dogs-chewing"
+      },
+      "status": "verified"
+    },
+    {
+      "id": "dont_punish_digging_afterward",
+      "kind": "dont",
+      "topic": "punishment",
+      "title": "Don't punish your dog for a hole it dug earlier",
+      "why": "It does nothing about the reason your dog dug and makes digging driven by fear or anxiety worse.",
+      "evidence": [
+        "Punish your dog after the fact. This won't address the cause of the behavior and will worsen any digging that's motivated by fear or anxiety."
+      ],
+      "source": {
+        "title": "How to get your dog to stop digging",
+        "url": "https://www.humaneworld.org/en/resources/stop-dogs-digging"
+      },
+      "status": "verified"
+    },
+    {
+      "id": "dont_poison_burrowing_pests",
+      "kind": "dont",
+      "topic": "routine_and_home",
+      "title": "Don't use poisons to deal with burrowing animals in the yard",
+      "why": "Poison meant for wild animals can end up harming your dog as well. Humane ways to fence pests out also take away the reason to dig.",
+      "evidence": [
+        "Anything that poisons wildlife can poison your dog too.",
+        "use safe, humane methods to fence them out, exclude them or make your yard or garden unattractive to them."
+      ],
+      "source": {
+        "title": "How to get your dog to stop digging",
+        "url": "https://www.humaneworld.org/en/resources/stop-dogs-digging"
+      },
+      "status": "verified"
+    },
+    {
+      "id": "give_outdoor_dog_shelter_and_water",
+      "kind": "do",
+      "topic": "routine_and_home",
+      "title": "Give an outdoor dog real shelter and a bowl it can't tip over",
+      "why": "Dogs dig holes to cool off or hide from wind and rain. A comfortable shelter and steady water take away that need.",
+      "evidence": [
+        "In hot weather , dogs may dig holes to lie in the cool dirt.",
+        "make sure their outdoor shelter is comfortable, protected against extreme temperatures and has access to water in an untippable bowl"
+      ],
+      "source": {
+        "title": "How to get your dog to stop digging",
+        "url": "https://www.humaneworld.org/en/resources/stop-dogs-digging"
+      },
+      "status": "verified"
+    },
+    {
+      "id": "short_daily_trick_practice",
+      "kind": "do",
+      "topic": "play_and_enrichment",
+      "title": "Practice a few tricks for five to ten minutes each day",
+      "why": "Short daily lessons, two walks a day and active play give a young or bored dog an outlet. Too little exercise is a leading cause of behavior problems.",
+      "evidence": [
+        "Teach your dog a few commands or tricks. Practice these every day for five to 10 minutes.",
+        "Walk your dog at least twice daily. Lack of exercise is a leading cause of behavioral problems."
+      ],
+      "source": {
+        "title": "How to get your dog to stop digging",
+        "url": "https://www.humaneworld.org/en/resources/stop-dogs-digging"
+      },
+      "status": "verified"
+    },
+    {
+      "id": "dig_proof_fence_base",
+      "kind": "do",
+      "topic": "routine_and_home",
+      "title": "Dig-proof the bottom of your fence",
+      "why": "Burying chicken wire with the sharp edges turned out, or sinking the fence a foot or two, keeps a dog who digs to escape safely at home.",
+      "evidence": [
+        "Bury chicken wire at the base of the fence. Be sure to roll the sharp edges away from your yard.",
+        "Bury the bottom of the fence 1 to 2 feet below the surface."
+      ],
+      "source": {
+        "title": "How to get your dog to stop digging",
+        "url": "https://www.humaneworld.org/en/resources/stop-dogs-digging"
+      },
+      "status": "verified"
+    },
+    {
+      "id": "dont_take_food_to_show_whos_boss",
+      "kind": "dont",
+      "topic": "handling",
+      "title": "Don't snatch food or toys from your puppy to show who's boss",
+      "why": "Your dog learns that a person coming near its bowl or toy means losing it, and may start guarding and reacting defensively.",
+      "evidence": [
+        "In a misguided bid to assert dominance, some owners take a puppy’s food or toy away just as the dog settles in to enjoy it.",
+        "A dog who thinks that a human approaching the food bowl mid-meal (or the squeaky toy mid-squeak) means the food or the toy will disappear—and will respond defensively."
+      ],
+      "source": {
+        "title": "Resource guarding in dogs",
+        "url": "https://www.humaneworld.org/en/resources/resource-guarding-dogs"
+      },
+      "status": "verified"
+    },
+    {
+      "id": "spot_early_guarding_signs",
+      "kind": "do",
+      "topic": "body_language",
+      "title": "Learn the early signs of guarding: stiffening, fixed stares, ears back",
+      "why": "Guarding can grow into air snaps or bites, so catching the early signs around food, toys, beds or people lets you step in in time.",
+      "evidence": [
+        "Because resource guarding can escalate to more aggressive behavior—including air snaps or even bites—it’s crucial to learn the signs so you can intervene.",
+        "A sudden and obvious stiffness in the body"
+      ],
+      "source": {
+        "title": "Resource guarding in dogs",
+        "url": "https://www.humaneworld.org/en/resources/resource-guarding-dogs"
+      },
+      "status": "verified"
+    },
+    {
+      "id": "drop_treats_in_bowl_while_dog_eats",
+      "kind": "do",
+      "topic": "training_approach",
+      "title": "Drop a tasty extra into the bowl as you pass a dog who's eating",
+      "why": "Your dog learns that a person walking up to its bowl means something good is coming, not that food will vanish.",
+      "evidence": [
+        "Try dropping tasty treats into the bowl while your pup is eating—that way, they’ll associate a human walking up to their bowl with something good happening."
+      ],
+      "source": {
+        "title": "Resource guarding in dogs",
+        "url": "https://www.humaneworld.org/en/resources/resource-guarding-dogs"
+      },
+      "status": "verified"
+    },
+    {
+      "id": "feed_dogs_in_separate_rooms",
+      "kind": "do",
+      "topic": "routine_and_home",
+      "title": "Feed your dogs in separate rooms",
+      "why": "Separate rooms at mealtime head off food squabbles while you work on guarding, which has no quick fix.",
+      "evidence": [
+        "Sequester dogs in different rooms during mealtimes to prevent food aggression.",
+        "Remember that there’s no quick fix"
+      ],
+      "source": {
+        "title": "Resource guarding in dogs",
+        "url": "https://www.humaneworld.org/en/resources/resource-guarding-dogs"
+      },
+      "status": "verified"
+    },
+    {
+      "id": "leave_toys_home_from_dog_park",
+      "kind": "dont",
+      "topic": "socialization",
+      "title": "Don't bring toys to the dog park",
+      "why": "A favorite toy among unfamiliar dogs can set off guarding. Ask daycare staff to let you know if they see guarding there too.",
+      "evidence": [
+        "Don’t bring toys to the dog park",
+        "ask the staff to tell you if they notice any guarding behavior."
+      ],
+      "source": {
+        "title": "Resource guarding in dogs",
+        "url": "https://www.humaneworld.org/en/resources/resource-guarding-dogs"
+      },
+      "status": "verified"
+    },
+    {
+      "id": "meet_new_dog_on_neutral_ground",
+      "kind": "do",
+      "topic": "socialization",
+      "title": "Introduce a new dog to yours on neutral ground outdoors",
+      "why": "Walking each dog on its own leash, far enough apart to see each other without getting worked up, lets them get used to one another calmly.",
+      "evidence": [
+        "It’s best to let dogs become familiar with each other on neutral territory: outdoors.",
+        "Each dog should be walked separately on a leash",
+        "walk the dogs at a distance where they can see each other but are not too provoked by each other’s presence"
+      ],
+      "source": {
+        "title": "Introducing your new dog to your other dogs",
+        "url": "https://www.humaneworld.org/en/resources/introducing-new-dogs"
+      },
+      "status": "verified"
+    },
+    {
+      "id": "redirect_at_raised_hackles_or_stare",
+      "kind": "do",
+      "topic": "body_language",
+      "title": "Calmly redirect at raised hackles, stiff legs or a long stare",
+      "why": "These signs, along with bared teeth or growling, mean a dog feels wary or defensive. Gently drawing its attention elsewhere heads off trouble.",
+      "evidence": [
+        "hair standing up on the dog's back, teeth baring, growling, a stiff-legged gait or a prolonged stare",
+        "immediately and calmly interrupt the interaction by interesting the dog in something else"
+      ],
+      "source": {
+        "title": "Introducing your new dog to your other dogs",
+        "url": "https://www.humaneworld.org/en/resources/introducing-new-dogs"
+      },
+      "status": "verified"
+    },
+    {
+      "id": "dont_force_dogs_to_interact",
+      "kind": "dont",
+      "topic": "socialization",
+      "title": "Don't force two dogs to interact before they're ready",
+      "why": "Some dogs are ready to play partway through the first walk; others need much longer. Letting them set the pace and slowing down at signs of stress gives the best odds of success.",
+      "evidence": [
+        "Do not force the dogs to interact.",
+        "The more patient you are, the better your chance of success.",
+        "If one or both dogs show any signs of stress or agitation, proceed more slowly with the introduction."
+      ],
+      "source": {
+        "title": "Introducing your new dog to your other dogs",
+        "url": "https://www.humaneworld.org/en/resources/introducing-new-dogs"
+      },
+      "status": "verified"
+    },
+    {
+      "id": "clear_toys_food_before_dogs_share_home",
+      "kind": "do",
+      "topic": "routine_and_home",
+      "title": "Pick up toys and food before two new dogs share the house",
+      "why": "Items left lying around can spark fights. A tall, sturdy baby gate lets the dogs get used to each other at home safely at first.",
+      "evidence": [
+        "Make sure that there are no toys, food or treats left around the home that the dogs could potentially fight over.",
+        "use a sturdy, tall baby gate to separate them"
+      ],
+      "source": {
+        "title": "Introducing your new dog to your other dogs",
+        "url": "https://www.humaneworld.org/en/resources/introducing-new-dogs"
+      },
+      "status": "verified"
+    },
+    {
+      "id": "move_food_bowl_away_from_toddler",
+      "kind": "do",
+      "topic": "kids_and_dogs",
+      "title": "Move your dog's feeding spot behind a gate before baby crawls",
+      "why": "A dog that dislikes people near its food or toys needs a quiet place to eat that a crawling baby or toddler can't reach.",
+      "evidence": [
+        "Does your dog struggle with people in their space when they’re playing with toys or eating food?",
+        "Consider moving their designated feeding area to a quieter space that can be easily blocked off from a baby or toddler with a baby gate."
+      ],
+      "source": {
+        "title": "Introducing your pet to your new baby",
+        "url": "https://www.humaneworld.org/en/resources/introducing-your-pet-your-new-baby"
+      },
+      "status": "verified"
+    },
+    {
+      "id": "dog_walker_during_newborn_weeks",
+      "kind": "do",
+      "topic": "routine_and_home",
+      "title": "Book a dog walker for the first weeks with a newborn",
+      "why": "Regular walks keep your dog's routine steady and leave it more tired, which helps it settle in around the baby.",
+      "evidence": [
+        "Booking a regular dog walker can be extremely helpful in keeping your dog’s routine the same and ensuring they’re more tired, which can help them acclimate to the baby."
+      ],
+      "source": {
+        "title": "Introducing your pet to your new baby",
+        "url": "https://www.humaneworld.org/en/resources/introducing-your-pet-your-new-baby"
+      },
+      "status": "verified"
+    },
+    {
+      "id": "pair_baby_with_treats_and_praise",
+      "kind": "do",
+      "topic": "kids_and_dogs",
+      "title": "Pair the baby's presence with treats and praise",
+      "why": "When good things show up along with the baby, your dog links the baby to pleasant moments. Keep the first meetings short and let your dog come over at its own pace.",
+      "evidence": [
+        "Pair the baby’s presence with good things, like treats, praise or affection.",
+        "Keep early interactions short and positive.",
+        "Let your pet approach at their own pace. Never force an interaction."
+      ],
+      "source": {
+        "title": "Introducing your pet to your new baby",
+        "url": "https://www.humaneworld.org/en/resources/introducing-your-pet-your-new-baby"
+      },
+      "status": "verified"
+    },
+    {
+      "id": "dont_take_new_dog_to_busy_places",
+      "kind": "dont",
+      "topic": "socialization",
+      "title": "Don't take a new dog to busy parks or stores in week one",
+      "why": "Moving into your home is already a lot for most dogs. A quiet, steady first week helps your dog learn what to expect and come to trust you.",
+      "evidence": [
+        "don’t rush your new dog into unfamiliar situations",
+        "most dogs will be overwhelmed simply by the transition to your home",
+        "keep things as quiet and consistent as possible for the first week or more"
+      ],
+      "source": {
+        "title": "How to bring your new dog home and make them feel welcome",
+        "url": "https://www.humaneworld.org/en/resources/how-bring-your-new-dog-home-and"
+      },
+      "status": "verified"
+    },
+    {
+      "id": "agree_on_house_rules_before_arrival",
+      "kind": "do",
+      "topic": "routine_and_home",
+      "title": "Agree on care and house rules before a new dog arrives",
+      "why": "Deciding ahead who walks and feeds, whether the couch is allowed and which rooms are off-limits gives your dog the same message from everyone.",
+      "evidence": [
+        "Determine your dog care regimen in advance with the human members of your household.",
+        "Will your dog be allowed on the furniture",
+        "Are there any rooms in the house that are off-limits?"
+      ],
+      "source": {
+        "title": "How to bring your new dog home and make them feel welcome",
+        "url": "https://www.humaneworld.org/en/resources/how-bring-your-new-dog-home-and"
+      },
+      "status": "verified"
+    },
+    {
+      "id": "bring_new_dog_home_on_free_days",
+      "kind": "do",
+      "topic": "routine_and_home",
+      "title": "Bring a new dog home when you can be there for a few days",
+      "why": "A weekend or a few days off gives you time to get to know each other before your dog faces long stretches alone.",
+      "evidence": [
+        "Arrange for your dog to arrive during a weekend or when you can be home for a few days."
+      ],
+      "source": {
+        "title": "How to bring your new dog home and make them feel welcome",
+        "url": "https://www.humaneworld.org/en/resources/how-bring-your-new-dog-home-and"
+      },
+      "status": "verified"
+    },
+    {
+      "id": "assume_adopted_dog_not_house_trained",
+      "kind": "do",
+      "topic": "routine_and_home",
+      "title": "Treat a newly adopted dog as not yet house-trained",
+      "why": "Even trained dogs may have accidents while they adjust to a new place. Trips outside every few hours prevent most of them.",
+      "evidence": [
+        "Assume your new dog is not house-trained and work from there.",
+        "many house-trained dogs might initially eliminate in your home while they get used to a new environment and routine"
+      ],
+      "source": {
+        "title": "How to bring your new dog home and make them feel welcome",
+        "url": "https://www.humaneworld.org/en/resources/how-bring-your-new-dog-home-and"
+      },
+      "status": "verified"
+    },
+    {
+      "id": "vet_visit_in_first_week",
+      "kind": "do",
+      "topic": "vet_and_care",
+      "title": "Take a new dog to the vet within its first week",
+      "why": "An early checkup covers vaccines and flea and tick prevention, and is a chance to set up a microchip or spay or neuter if it hasn't been done.",
+      "evidence": [
+        "Take your new dog to the veterinarian within a week for a general health check, vaccinations and a preventative flea/tick medicine."
+      ],
+      "source": {
+        "title": "How to bring your new dog home and make them feel welcome",
+        "url": "https://www.humaneworld.org/en/resources/how-bring-your-new-dog-home-and"
+      },
+      "status": "verified"
+    },
+    {
+      "id": "dont_crate_dog_with_separation_anxiety",
+      "kind": "dont",
+      "topic": "stress_and_fear",
+      "title": "Don't count on a crate for a dog with separation anxiety",
+      "why": "A panicked dog stays panicked in a crate and may soil, howl or hurt itself trying to get out. A safe room with windows, toys and your scent is a better choice.",
+      "evidence": [
+        "Your dog will still engage in anxiety responses inside a crate, and they may urinate, defecate, howl or even injure themself in an attempt to escape.",
+        "confine your dog to a safe room with windows, toys and objects with your scent on them"
+      ],
+      "source": {
+        "title": "Calm a dog with separation anxiety symptoms",
+        "url": "https://www.humaneworld.org/en/resources/calm-dog-separation-anxiety"
+      },
+      "status": "verified"
+    },
+    {
+      "id": "never_punish_separation_anxiety",
+      "kind": "dont",
+      "topic": "punishment",
+      "title": "Never punish damage or accidents caused by separation anxiety",
+      "why": "These come from fear of being alone, not disobedience. Punishment doesn't help and can make the anxiety worse.",
+      "evidence": [
+        "Never punish your dog for separation anxiety behaviors; punishment isn't effective for treating separation anxiety and can instead increase anxiety.",
+        "Separation anxiety isn’t the result of disobedience or lack of training."
+      ],
+      "source": {
+        "title": "Calm a dog with separation anxiety symptoms",
+        "url": "https://www.humaneworld.org/en/resources/calm-dog-separation-anxiety"
+      },
+      "status": "verified"
+    },
+    {
+      "id": "dont_add_pet_to_fix_separation",
+      "kind": "dont",
+      "topic": "routine_and_home",
+      "title": "Don't adopt a second pet just to cure separation anxiety",
+      "why": "Another animal is no sure fix and can make things more complicated. Midday visits from a walker, sitter or daycare are more reliable help.",
+      "evidence": [
+        "adopting another pet isn’t necessarily a silver bullet and can make the situation more complicated",
+        "a dog walker, pet sitter or neighbor checking in midday can also help"
+      ],
+      "source": {
+        "title": "Calm a dog with separation anxiety symptoms",
+        "url": "https://www.humaneworld.org/en/resources/calm-dog-separation-anxiety"
+      },
+      "status": "verified"
+    },
+    {
+      "id": "vet_meds_for_severe_separation",
+      "kind": "do",
+      "topic": "vet_and_care",
+      "title": "Ask your vet about medicine if separation panic causes harm",
+      "why": "When a dog injures itself or wrecks its surroundings, medication can lower its anxiety so behavior work has a better chance.",
+      "evidence": [
+        "where the separation anxiety is so severe that the animal is either doing damage to themselves or doing damage to their surroundings",
+        "If you can bring their anxiety baseline down, you will have more success on the behavior modification"
+      ],
+      "source": {
+        "title": "Calm a dog with separation anxiety symptoms",
+        "url": "https://www.humaneworld.org/en/resources/calm-dog-separation-anxiety"
+      },
+      "status": "verified"
+    },
+    {
+      "id": "game_at_first_rumble",
+      "kind": "do",
+      "topic": "play_and_enrichment",
+      "title": "Start a favorite game the moment your dog notices thunder",
+      "why": "Fetch, tricks or a treat puzzle at the first sign of worry can hold its attention and may push the fear back a little more each time. Stop if your dog is already too scared to play.",
+      "evidence": [
+        "This method works best when your dog is just beginning to get anxious.",
+        "it might delay the start of the fearful behavior for longer and longer each time you do it",
+        "If you can't keep their attention and they begin acting fearful, stop the process."
+      ],
+      "source": {
+        "title": "Why are dogs afraid of thunder?",
+        "url": "https://www.humaneworld.org/en/resources/pets-fear-thunder-loud-noises"
+      },
+      "status": "verified"
+    },
+    {
+      "id": "dont_crate_dog_during_storms",
+      "kind": "dont",
+      "topic": "stress_and_fear",
+      "title": "Don't shut a storm-scared dog in a crate to save your things",
+      "why": "Your dog stays just as afraid inside and may badly injure itself trying to break out.",
+      "evidence": [
+        "Don't put your dog in a crate to prevent them from being destructive during a thunderstorm.",
+        "They'll still be fearful while in the crate and likely to injure themselves, perhaps even severely, while attempting to get out."
+      ],
+      "source": {
+        "title": "Why are dogs afraid of thunder?",
+        "url": "https://www.humaneworld.org/en/resources/pets-fear-thunder-loud-noises"
+      },
+      "status": "verified"
+    },
+    {
+      "id": "watch_for_fear_spreading",
+      "kind": "do",
+      "topic": "body_language",
+      "title": "Watch for noise fear spreading to wind, clouds or the yard",
+      "why": "Dogs can link a scary sound to things that come with it, so a thunder-shy dog may start fearing wind or flashes. Untreated fear can get worse, so act early.",
+      "evidence": [
+        "dogs who are afraid of thunder may later become afraid of the wind, dark clouds and flashes of light that often precede the sound of thunder",
+        "If left untreated, however, your dog's fearful behavior can potentially become worse."
+      ],
+      "source": {
+        "title": "Why are dogs afraid of thunder?",
+        "url": "https://www.humaneworld.org/en/resources/pets-fear-thunder-loud-noises"
+      },
+      "status": "verified"
+    },
+    {
+      "id": "id_tags_on_indoor_dogs_for_fireworks",
+      "kind": "do",
+      "topic": "gear",
+      "title": "Keep a collar with ID tags on even an indoor-only dog",
+      "why": "A dog panicked by fireworks may break through a window or screen. Tags plus a microchip registered with your current details help bring it home.",
+      "evidence": [
+        "Indoor-only pets can become so frightened during fireworks displays that they may take desperate measures to escape the noise, including breaking through windows or door screens.",
+        "ensure that your pet is microchipped and that the chip is properly registered with your current contact information"
+      ],
+      "source": {
+        "title": "Fireworks: An explosion of fear for animals",
+        "url": "https://www.humaneworld.org/en/resources/fireworks-explosion-fear-animals"
+      },
+      "status": "verified"
+    },
+    {
+      "id": "dont_use_shock_fencing",
+      "kind": "dont",
+      "topic": "gear",
+      "title": "Don't contain your dog with a shock collar or invisible fence",
+      "why": "Shocks can make a dog fearful, anxious or aggressive toward you or other animals. A dog that bolts through the boundary gets shocked again coming back, so it may not return.",
+      "evidence": [
+        "Shock collars are often misused and can create fear, anxiety and aggression in your dog toward you or other animals.",
+        "they will also be shocked when they re-enter, leading to dogs who are unlikely to return home"
+      ],
+      "source": {
+        "title": "Which type of dog collar is best for your dog?",
+        "url": "https://www.humaneworld.org/en/resources/dog-collars"
+      },
+      "status": "verified"
+    },
+    {
+      "id": "vibrating_collar_for_deaf_dog",
+      "kind": "do",
+      "topic": "gear",
+      "title": "Try a vibrating collar to get a deaf dog's attention",
+      "why": "A buzz, not a shock, gives a deaf dog, who misses your voice and clicker, a cue to look at you.",
+      "evidence": [
+        "This type of collar uses vibration, not electric shock, to get your dog's attention.",
+        "Vibrating collars can be useful to train a deaf dog who can't hear your voice or a clicker."
+      ],
+      "source": {
+        "title": "Which type of dog collar is best for your dog?",
+        "url": "https://www.humaneworld.org/en/resources/dog-collars"
+      },
+      "status": "verified"
+    },
+    {
+      "id": "cone_should_allow_eating",
+      "kind": "do",
+      "topic": "vet_and_care",
+      "title": "Check that a recovery cone lets your dog eat and drink",
+      "why": "A well-sized cone blocks the wound but not the food bowl. If your dog won't tolerate it, ask about soft, round collars that don't block vision or movement.",
+      "evidence": [
+        "Your dog should be able to eat and drink with the collar in place, but not be able to reach the healing site.",
+        "soft, round collars that don’t impact your dog’s ability to move around or see clearly"
+      ],
+      "source": {
+        "title": "Which type of dog collar is best for your dog?",
+        "url": "https://www.humaneworld.org/en/resources/dog-collars"
+      },
+      "status": "verified"
+    },
+    {
+      "id": "kids_stay_away_from_tied_dogs",
+      "kind": "do",
+      "topic": "kids_and_dogs",
+      "title": "Teach children to keep away from dogs tied up in yards",
+      "why": "A tied dog can't run from what it sees as a threat, so it may attack instead. Children who walk up to one are often the ones bitten.",
+      "evidence": [
+        "A tied dog, unable to take flight, resorts to fight",
+        "the victims of such attacks are often children who approach the dog unaware of the risks"
+      ],
+      "source": {
+        "title": "Is it okay to chain or tether dogs?",
+        "url": "https://www.humaneworld.org/en/resources/it-okay-chain-or-tether-dogs"
+      },
+      "status": "verified"
+    },
+    {
+      "id": "tether_only_briefly_and_supervised",
+      "kind": "do",
+      "topic": "gear",
+      "title": "Tie your dog out only briefly, while you watch, where it can't tangle",
+      "why": "A short, supervised tie-out on a well-fitted collar can be fine. Long stretches or tying out in bad weather never are.",
+      "evidence": [
+        "Placing an animal on a restraint can be acceptable if it is done for a short period or while supervised and if the tether is secured in such a way that it cannot become entangled with other objects.",
+        "Keeping an animal tethered for long periods or during extreme weather and disasters is never acceptable."
+      ],
+      "source": {
+        "title": "Is it okay to chain or tether dogs?",
+        "url": "https://www.humaneworld.org/en/resources/it-okay-chain-or-tether-dogs"
+      },
+      "status": "verified"
+    },
+    {
+      "id": "keep_dog_indoors_with_family",
+      "kind": "do",
+      "topic": "routine_and_home",
+      "title": "Let your dog live indoors as part of the family",
+      "why": "Dogs need daily time with people, exercise, food, water and vet care. A dog that lives part-time outside needs a secure pen with proper shelter.",
+      "evidence": [
+        "We recommend that all dogs live indoors, receive regular exercise and are provided with adequate attention, food, water and veterinary care.",
+        "Dogs living outdoors part or all of the time should be provided with a safe, escape-proof enclosure with proper shelter"
+      ],
+      "source": {
+        "title": "Is it okay to chain or tether dogs?",
+        "url": "https://www.humaneworld.org/en/resources/it-okay-chain-or-tether-dogs"
+      },
+      "status": "verified"
+    },
+    {
+      "id": "dont_assume_pulley_run_is_safe",
+      "kind": "dont",
+      "topic": "gear",
+      "title": "Don't assume a pulley run makes leaving a dog tied up safe",
+      "why": "A run line gives more room than a stake, but the dog can still hang itself, be attacked or attack, and miss out on company.",
+      "evidence": [
+        "many of the same risks associated with tethering still apply, including hanging, attacks on or by other animals, lack of socialization and safety"
+      ],
+      "source": {
+        "title": "Is it okay to chain or tether dogs?",
+        "url": "https://www.humaneworld.org/en/resources/it-okay-chain-or-tether-dogs"
+      },
+      "status": "verified"
+    },
+    {
+      "id": "report_chained_dog_for_friendly_visit",
+      "kind": "do",
+      "topic": "routine_and_home",
+      "title": "Ask animal control to check on a chained dog you're worried about",
+      "why": "Officers can make a friendly visit and help the owner fix the root cause, such as escapes or behavior, which helps the dog more than a rescue attempt.",
+      "evidence": [
+        "you may want to consider asking your local animal care and control agency to pay the owner a visit",
+        "helping the owner troubleshoot and gather resources to address the problem at its root"
+      ],
+      "source": {
+        "title": "Is it okay to chain or tether dogs?",
+        "url": "https://www.humaneworld.org/en/resources/it-okay-chain-or-tether-dogs"
+      },
+      "status": "verified"
+    },
+    {
+      "id": "choose_toys_too_big_to_swallow",
+      "kind": "do",
+      "topic": "play_and_enrichment",
+      "title": "Pick toys big enough that your dog can't swallow them",
+      "why": "Toys that are too small can be swallowed or get stuck in the throat. A dog that shakes and 'kills' its toys needs one that is large and sturdy.",
+      "evidence": [
+        "Toys that are too small can easily be swallowed or become lodged in your dog's throat.",
+        "Some dogs want to shake or \"kill\" their toys, so choose one that's large enough to prevent accidental swallowing"
+      ],
+      "source": {
+        "title": "How to pick the best and safest dog toys",
+        "url": "https://www.humaneworld.org/en/resources/safe-dog-toys"
+      },
+      "status": "verified"
+    },
+    {
+      "id": "supervise_squeaky_toy_play",
+      "kind": "do",
+      "topic": "play_and_enrichment",
+      "title": "Stay nearby when your dog plays with a squeaky toy",
+      "why": "Many dogs feel driven to dig out and destroy the squeaker, and may swallow it if no one is watching.",
+      "evidence": [
+        "your dog may feel that they must find and destroy the source of the squeaking, which means they could ingest it if left unwatched"
+      ],
+      "source": {
+        "title": "How to pick the best and safest dog toys",
+        "url": "https://www.humaneworld.org/en/resources/safe-dog-toys"
+      },
+      "status": "verified"
+    },
+    {
+      "id": "toss_torn_toys_and_chewed_balls",
+      "kind": "do",
+      "topic": "play_and_enrichment",
+      "title": "Throw out toys that are torn, breaking apart or chewed through",
+      "why": "Loose pieces, eyes and strings can be bitten off and swallowed, and a chewed-through tennis ball is a choking risk.",
+      "evidence": [
+        "Discard toys when they start to break into pieces or are torn.",
+        "Discard any tennis balls that have been chewed through, as they can pose a choking hazard to your pet."
+      ],
+      "source": {
+        "title": "How to pick the best and safest dog toys",
+        "url": "https://www.humaneworld.org/en/resources/safe-dog-toys"
+      },
+      "status": "verified"
+    },
+    {
+      "id": "dont_leave_string_and_rubber_bands_out",
+      "kind": "dont",
+      "topic": "routine_and_home",
+      "title": "Don't leave string, ribbon, rubber bands or pantyhose within reach",
+      "why": "The things dogs find most tempting are often the most dangerous, and these can be swallowed.",
+      "evidence": [
+        "The things that are usually most attractive to dogs are often the very things that are the most dangerous.",
+        "Dog-proof your home by removing string, ribbon, rubber bands, children's toys, pantyhose and other inedible items that could be swallowed."
+      ],
+      "source": {
+        "title": "How to pick the best and safest dog toys",
+        "url": "https://www.humaneworld.org/en/resources/safe-dog-toys"
+      },
+      "status": "verified"
+    },
+    {
+      "id": "no_xylitol_peanut_butter_in_toys",
+      "kind": "dont",
+      "topic": "vet_and_care",
+      "title": "Don't stuff toys with peanut butter that contains xylitol",
+      "why": "Xylitol is toxic to dogs. Check with your vet that peanut butter is okay for your dog, and read the label before filling a toy.",
+      "evidence": [
+        "If your veterinarian says your dog can eat peanut butter, make sure it is not sweetened with xylitol—which is toxic to dogs"
+      ],
+      "source": {
+        "title": "How to pick the best and safest dog toys",
+        "url": "https://www.humaneworld.org/en/resources/safe-dog-toys"
+      },
+      "status": "verified"
+    },
+    {
+      "id": "rawhide_only_with_supervision",
+      "kind": "dont",
+      "topic": "play_and_enrichment",
+      "title": "Don't leave your dog alone with a rawhide chew",
+      "why": "Rawhide can be a choking risk. Ask your vet which, if any, suit your dog; very hard rubber toys are a safer, longer-lasting choice.",
+      "evidence": [
+        "These toys may pose choking hazards, so give them to your dog only when you can supervise them.",
+        "consider toys made of very hard rubber, which are safer and last longer"
+      ],
+      "source": {
+        "title": "How to pick the best and safest dog toys",
+        "url": "https://www.humaneworld.org/en/resources/safe-dog-toys"
+      },
+      "status": "verified"
+    },
+    {
+      "id": "toy_for_carry_shake_roll_comfort",
+      "kind": "do",
+      "topic": "play_and_enrichment",
+      "title": "Keep a mix of toys for carrying, shaking, rolling and comfort",
+      "why": "Different toys meet different needs. Add play you do together, like fetch, since active time with you strengthens your bond.",
+      "evidence": [
+        "give your dog at least one toy to carry, one to shake, one to roll and one for comfort",
+        "Interactive play is very important for your dog because they need active \"people time,\" which enhances the bond between you and your pet."
+      ],
+      "source": {
+        "title": "How to pick the best and safest dog toys",
+        "url": "https://www.humaneworld.org/en/resources/safe-dog-toys"
+      },
+      "status": "verified"
+    },
+    {
+      "id": "practice_class_homework_at_home",
+      "kind": "do",
+      "topic": "training_approach",
+      "title": "Do your training homework at home between classes",
+      "why": "Practicing only in class won't stick. Steady practice at home helps your dog carry new skills from the classroom into daily life.",
+      "evidence": [
+        "If you only practice during those training sessions, it's not going to stick",
+        "A consistent approach is necessary to help dogs generalize the new behavior from the classroom to the home."
+      ],
+      "source": {
+        "title": "How to find obedience classes or dog trainers",
+        "url": "https://www.humaneworld.org/en/resources/how-find-obedience-classes-or-dog"
+      },
+      "status": "verified"
+    },
+    {
+      "id": "start_blind_dog_in_small_safe_area",
+      "kind": "do",
+      "topic": "routine_and_home",
+      "title": "Start a blind dog off in one small, comfortable area",
+      "why": "A dog that can't see well may feel vulnerable. A small safe zone builds confidence before it explores the whole house; guide it back if it seems lost.",
+      "evidence": [
+        "A pet who has lost or is losing their vision may feel vulnerable and anxious",
+        "keep them confined to a comfortable, small area to help them become more confident before slowly introducing them to the rest of the house"
+      ],
+      "source": {
+        "title": "How to care for and train blind dogs or cats",
+        "url": "https://www.humaneworld.org/en/resources/how-care-and-train-blind-dogs-or"
+      },
+      "status": "verified"
+    },
+    {
+      "id": "speak_before_touching_blind_dog",
+      "kind": "do",
+      "topic": "handling",
+      "title": "Talk to a blind dog before you touch or wake it",
+      "why": "Speaking first, or gently jiggling its bed, keeps a dog that can't see you coming from being startled. A bell on your other pets helps too.",
+      "evidence": [
+        "try talking to your pet (or gently shaking their bed) before touching them or waking them from sleep to avoid startling them",
+        "if your blind pet gets startled by other pets in the house, add a bell to your other pets’ collars"
+      ],
+      "source": {
+        "title": "How to care for and train blind dogs or cats",
+        "url": "https://www.humaneworld.org/en/resources/how-care-and-train-blind-dogs-or"
+      },
+      "status": "verified"
+    },
+    {
+      "id": "textured_markers_for_blind_dog",
+      "kind": "do",
+      "topic": "routine_and_home",
+      "title": "Use rugs and textured mats as a map for a blind dog",
+      "why": "Mats under the bowls, runners along hallways and rugs by the couch let your dog feel where it is. Wind chimes by outside doors help it find the way.",
+      "evidence": [
+        "Place textured mats beneath food and water bowls",
+        "use carpet runners to guide pets through the house",
+        "Try using wind chimes by exterior doors"
+      ],
+      "source": {
+        "title": "How to care for and train blind dogs or cats",
+        "url": "https://www.humaneworld.org/en/resources/how-care-and-train-blind-dogs-or"
+      },
+      "status": "verified"
+    },
+    {
+      "id": "keep_furniture_put_for_blind_dog",
+      "kind": "do",
+      "topic": "routine_and_home",
+      "title": "Keep furniture where it is and pad sharp corners for a blind dog",
+      "why": "A blind dog learns the layout by memory, so move one piece at a time if at all, gate the stairs and keep floors clear. A bad bump can hurt it and shake its confidence.",
+      "evidence": [
+        "Cover sharp corners on furniture, block off stairs, keep furniture in the safe place (or if you do move it, move only one piece at a time), avoid clutter",
+        "a bad experience can cause injury and erode confidence"
+      ],
+      "source": {
+        "title": "How to care for and train blind dogs or cats",
+        "url": "https://www.humaneworld.org/en/resources/how-care-and-train-blind-dogs-or"
+      },
+      "status": "verified"
+    },
+    {
+      "id": "short_leash_same_route_blind_dog",
+      "kind": "do",
+      "topic": "gear",
+      "title": "Walk a blind dog on a short, rigid leash along the same route",
+      "why": "A fixed route lets your dog learn the way, and a short leash makes it easy to steer around things. A spoken cue can warn it of an obstacle.",
+      "evidence": [
+        "Follow the same path during each walk.",
+        "Use a short, rigid leash so you can more easily guide your pup around obstacles.",
+        "Try using auditory cues when there’s an obstacle in the path."
+      ],
+      "source": {
+        "title": "How to care for and train blind dogs or cats",
+        "url": "https://www.humaneworld.org/en/resources/how-care-and-train-blind-dogs-or"
+      },
+      "status": "verified"
+    },
+    {
+      "id": "never_punish_blind_dog",
+      "kind": "dont",
+      "topic": "punishment",
+      "title": "Never yell at or punish a blind dog while training",
+      "why": "Reward-based training builds a blind dog's confidence and your bond, and a well-trained dog is more likely to follow your cues when it's in danger.",
+      "evidence": [
+        "Always use positive reinforcement . Never punish, hit or yell at your pet.",
+        "The training process itself will help build confidence and strengthen the relationship between you and your pet."
+      ],
+      "source": {
+        "title": "How to care for and train blind dogs or cats",
+        "url": "https://www.humaneworld.org/en/resources/how-care-and-train-blind-dogs-or"
+      },
+      "status": "verified"
+    },
+    {
+      "id": "dont_punish_dog_after_escape",
+      "kind": "dont",
+      "topic": "punishment",
+      "title": "Don't punish your dog when it comes back from an escape",
+      "why": "Dogs link punishment to what they're doing right then, which is returning to you. It won't stop escapes, but it can make your dog afraid to come to you.",
+      "evidence": [
+        "Never correct your dog after they already left the yard.",
+        "Punishing your dog after the fact won't eliminate the escaping behavior, but will probably make them afraid to come to you."
+      ],
+      "source": {
+        "title": "Keep your dog from running away by knowing why they escape",
+        "url": "https://www.humaneworld.org/en/resources/keep-your-dog-running-away-knowing"
+      },
+      "status": "verified"
+    },
+    {
+      "id": "clear_springboards_from_fence",
+      "kind": "do",
+      "topic": "routine_and_home",
+      "title": "Move tables, chairs and doghouses away from the fence",
+      "why": "Most dogs climb rather than leap, pushing off whatever is nearby. An inward-tilting fence top also helps more than extra height.",
+      "evidence": [
+        "Some dogs jump fences, but most actually climb them, using some part of the fence to push off from.",
+        "Be certain there are no structures placed near the fence, such as a table or chair or dog house",
+        "as long as it tilts inward at about a 45-degree angle"
+      ],
+      "source": {
+        "title": "Keep your dog from running away by knowing why they escape",
+        "url": "https://www.humaneworld.org/en/resources/keep-your-dog-running-away-knowing"
+      },
+      "status": "verified"
+    },
+    {
+      "id": "find_out_why_dog_escapes",
+      "kind": "do",
+      "topic": "routine_and_home",
+      "title": "Work out why your dog escapes, not just how",
+      "why": "Boredom, loneliness, mating urges, fear and separation anxiety all drive escapes. Yard fixes work far less well until you reduce the reason to leave.",
+      "evidence": [
+        "until you know why your dog wants to escape, and you can decrease their motivation for doing so, the recommendations below won't be nearly as effective",
+        "Your dog may be escaping because they are bored and lonely"
+      ],
+      "source": {
+        "title": "Keep your dog from running away by knowing why they escape",
+        "url": "https://www.humaneworld.org/en/resources/keep-your-dog-running-away-knowing"
+      },
+      "status": "verified"
+    },
+    {
+      "id": "keep_dog_in_when_unsupervised",
+      "kind": "do",
+      "topic": "routine_and_home",
+      "title": "Bring your dog inside when no one can keep an eye on the yard",
+      "why": "A loose dog risks cars, fights and other injuries. Keeping it indoors when unsupervised also guards against theft from the yard.",
+      "evidence": [
+        "If your dog is running loose, they are in danger of being hit by a car, injured in a fight with another dog",
+        "This will also keep them safe and prevent any possibility of their being stolen from your yard."
+      ],
+      "source": {
+        "title": "Keep your dog from running away by knowing why they escape",
+        "url": "https://www.humaneworld.org/en/resources/keep-your-dog-running-away-knowing"
+      },
+      "status": "verified"
+    },
+    {
+      "id": "brush_before_bath",
+      "kind": "do",
+      "topic": "handling",
+      "title": "Brush out your dog before bath time, not after",
+      "why": "Getting the coat wet tightens tangles into worse mats, so a good brushing first makes the bath easier and more comfortable for your dog.",
+      "evidence": [
+        "Water worsens mats, so brush your dog before bath time."
+      ],
+      "source": {
+        "title": "How to groom your dog at home",
+        "url": "https://www.humaneworld.org/en/resources/how-groom-your-dog-home"
+      },
+      "status": "verified"
+    },
+    {
+      "id": "never_push_things_into_ears",
+      "kind": "dont",
+      "topic": "handling",
+      "title": "Never poke anything into your dog's ears or eyes",
+      "why": "Wipe only the outer gunk with a damp cloth or cotton ball. Floppy-eared dogs get ear infections more often, so see a vet for redness, smell or ear pawing.",
+      "evidence": [
+        "Never push anything into your dog’s eyes or ears.",
+        "use a damp cloth or cotton ball to wipe away outer eye discharge and gently clean away outer ear wax",
+        "keep an eye out for redness, discharge, odor or pawing at the ears and consult a veterinarian if needed"
+      ],
+      "source": {
+        "title": "How to groom your dog at home",
+        "url": "https://www.humaneworld.org/en/resources/how-groom-your-dog-home"
+      },
+      "status": "verified"
+    },
+    {
+      "id": "never_human_toothpaste",
+      "kind": "dont",
+      "topic": "vet_and_care",
+      "title": "Never brush your dog's teeth with human toothpaste",
+      "why": "Human toothpaste can be toxic to dogs. Use a dog toothpaste and soft brush, as often as you can, to head off gum disease.",
+      "evidence": [
+        "Never use human toothpaste, which can be toxic to dogs.",
+        "Use a soft toothbrush and toothpaste made specifically for dogs.",
+        "Brush your dog’s teeth as frequently as possible"
+      ],
+      "source": {
+        "title": "How to groom your dog at home",
+        "url": "https://www.humaneworld.org/en/resources/how-groom-your-dog-home"
+      },
+      "status": "verified"
+    },
+    {
+      "id": "dont_express_anal_glands_yourself",
+      "kind": "dont",
+      "topic": "vet_and_care",
+      "title": "Don't try to empty your dog's anal glands yourself",
+      "why": "You could hurt your dog or cause an impaction. If your dog scoots or smells foul, ask your vet for advice.",
+      "evidence": [
+        "You could injure your dog or even cause the glands to become impacted.",
+        "If you notice your is dog scooting their bottom across the carpet",
+        "seek advice from your veterinarian"
+      ],
+      "source": {
+        "title": "How to groom your dog at home",
+        "url": "https://www.humaneworld.org/en/resources/how-groom-your-dog-home"
+      },
+      "status": "verified"
+    },
+    {
+      "id": "low_heat_dryer_held_back",
+      "kind": "do",
+      "topic": "handling",
+      "title": "Use a hair dryer on low and keep it moving, away from the skin",
+      "why": "A dryer held close or set hot can burn your dog. A microfiber towel plus low, sweeping heat dries the coat safely.",
+      "evidence": [
+        "dry your dog with a microfiber towel and/or a hair dryer on a low setting, moving it in a back-and-forth motion and holding it away from your dog’s skin to prevent burns"
+      ],
+      "source": {
+        "title": "How to groom your dog at home",
+        "url": "https://www.humaneworld.org/en/resources/how-groom-your-dog-home"
+      },
+      "status": "verified"
+    },
+    {
+      "id": "brush_to_match_coat_type",
+      "kind": "do",
+      "topic": "vet_and_care",
+      "title": "Match how often you brush to your dog's coat",
+      "why": "Short or wiry coats need a weekly brush to spread skin oils, while long or curly coats need daily brushing to stop mats. Double coats also need weekly de-shedding.",
+      "evidence": [
+        "Short, smooth or wiry coat, brush them once a week with a rubber-bristled brush to distribute skin oils through the fur.",
+        "Long, silky or curly coat, brush them once a day",
+        "Double coat, gently de-shed them once a week"
+      ],
+      "source": {
+        "title": "How to groom your dog at home",
+        "url": "https://www.humaneworld.org/en/resources/how-groom-your-dog-home"
+      },
+      "status": "verified"
+    },
+    {
+      "id": "help_dog_seen_in_hot_car",
+      "kind": "do",
+      "topic": "routine_and_home",
+      "title": "If you see a dog alone in a hot car, find the owner fast",
+      "why": "Note the car's details and ask nearby managers to page the owner; many people don't know the danger. If no one comes, call police or animal control and stay by the car.",
+      "evidence": [
+        "Take down the car's make, model and license plate number.",
+        "Many people are unaware of the danger of leaving pets in hot cars and will quickly return to their vehicle once they're alerted to the situation.",
+        "call the non-emergency number of the local police or animal control and wait by the car for them to arrive"
+      ],
+      "source": {
+        "title": "What to do if you see a dog alone in a parked car",
+        "url": "https://www.humaneworld.org/en/resources/what-do-if-you-see-pet-parked-car"
+      },
+      "status": "verified"
+    },
+    {
+      "id": "avoid_still_water_with_algae",
+      "kind": "dont",
+      "topic": "vet_and_care",
+      "title": "Don't let your dog swim in or drink from still, scummy water",
+      "why": "Toxic blue-green algae can look like shimmery paint or slime and can kill a dog. It isn't always visible, so keep your dog leashed near ponds and lakes in warm months.",
+      "evidence": [
+        "Avoid water with obvious blue-green algae blooms, which can look like shimmery paint or slime sitting on the water’s surface.",
+        "They can be dangerous—even deadly—to dogs.",
+        "That means keeping them leashed when adventuring outdoors."
+      ],
+      "source": {
+        "title": "Keeping dogs safe in water",
+        "url": "https://www.humaneworld.org/en/resources/keeping-dogs-safe-water"
+      },
+      "status": "verified"
+    },
+    {
+      "id": "rinse_dog_after_lake_swim",
+      "kind": "do",
+      "topic": "vet_and_care",
+      "title": "Rinse your dog off after a swim in a lake or pond",
+      "why": "Dogs often lick their wet coats, swallowing whatever was in the water. A bath or rinse afterward washes off any algae.",
+      "evidence": [
+        "they might lick water off their wet coats",
+        "if they do go swimming, be sure to bathe or rinse them afterward"
+      ],
+      "source": {
+        "title": "Keeping dogs safe in water",
+        "url": "https://www.humaneworld.org/en/resources/keeping-dogs-safe-water"
+      },
+      "status": "verified"
+    },
+    {
+      "id": "rush_to_vet_after_algae_exposure",
+      "kind": "do",
+      "topic": "vet_and_care",
+      "title": "Get to a vet right away if your dog gets sick after lake water",
+      "why": "Vomiting, drooling, stumbling or tremors can signal algae poisoning, and some toxins kill within a day. Rinse the coat, call ahead and go immediately.",
+      "evidence": [
+        "rinse their coat off as soon as possible, call a vet to alert them to the emergency and rush your dog for medical treatment",
+        "The fastest-acting toxins attack the nervous system and can kill dogs within 24 hours."
+      ],
+      "source": {
+        "title": "Keeping dogs safe in water",
+        "url": "https://www.humaneworld.org/en/resources/keeping-dogs-safe-water"
+      },
+      "status": "verified"
+    },
+    {
+      "id": "sweater_for_short_haired_dog",
+      "kind": "do",
+      "topic": "gear",
+      "title": "Put a sweater on a short-haired dog in cold, windy weather",
+      "why": "Wind chill puts noses, ears and paw pads at risk of frostbite. Short-coated dogs are often more comfortable in a sweater, even on quick walks.",
+      "evidence": [
+        "Exposed skin on noses, ears and paw pads are at risk for frostbite and hypothermia during extreme cold snaps.",
+        "short-haired dogs often feel more comfortable wearing a sweater—even during short walks"
+      ],
+      "source": {
+        "title": "How to keep pets warm in cold winter weather",
+        "url": "https://www.humaneworld.org/en/resources/how-keep-pets-warm-cold-winter"
+      },
+      "status": "verified"
+    },
+    {
+      "id": "wipe_paws_after_winter_walks",
+      "kind": "do",
+      "topic": "vet_and_care",
+      "title": "Wipe your dog's paws after every winter walk",
+      "why": "Rock salt and de-icers sting paw pads, and dogs that lick them off risk salt poisoning. Call a vet if your dog eats rock salt.",
+      "evidence": [
+        "Rock salt and other chemicals used to melt snow and ice can irritate the pads of your pet's feet.",
+        "Dogs are at particular risk of salt poisoning in winter due to the rock salt used in many areas—often when licking it from their paws after a walk.",
+        "If your dog ingests rock salt, call a veterinarian immediately."
+      ],
+      "source": {
+        "title": "How to keep pets warm in cold winter weather",
+        "url": "https://www.humaneworld.org/en/resources/how-keep-pets-warm-cold-winter"
+      },
+      "status": "verified"
+    },
+    {
+      "id": "clean_up_antifreeze_spills",
+      "kind": "dont",
+      "topic": "vet_and_care",
+      "title": "Don't leave antifreeze spills or open jugs around",
+      "why": "Antifreeze tastes sweet but is deadly. Wipe up spills at once, store it out of reach, and consider propylene glycol types, which are less toxic.",
+      "evidence": [
+        "Antifreeze is a deadly poison, but it has a sweet taste that may attract animals and children.",
+        "Coolants and antifreeze made with propylene glycol are less toxic to pets, wildlife and family."
+      ],
+      "source": {
+        "title": "How to keep pets warm in cold winter weather",
+        "url": "https://www.humaneworld.org/en/resources/how-keep-pets-warm-cold-winter"
+      },
+      "status": "verified"
+    },
+    {
+      "id": "plastic_bowls_in_freezing_weather",
+      "kind": "do",
+      "topic": "routine_and_home",
+      "title": "Use plastic bowls outdoors when it's freezing",
+      "why": "In low temperatures a dog's tongue can stick to a metal bowl. Check often that the water is fresh and not frozen.",
+      "evidence": [
+        "Use plastic food and water bowls; when the temperature is low, your pet's tongue can stick and freeze to metal.",
+        "Routinely check your pet's water dish to make certain the water is fresh and unfrozen."
+      ],
+      "source": {
+        "title": "How to keep pets warm in cold winter weather",
+        "url": "https://www.humaneworld.org/en/resources/how-keep-pets-warm-cold-winter"
+      },
+      "status": "verified"
+    },
+    {
+      "id": "dont_leave_dog_out_in_cold",
+      "kind": "dont",
+      "topic": "routine_and_home",
+      "title": "Don't leave your dog outside as temperatures drop",
+      "why": "Dogs do best going out for walks and play, then staying inside. A dog that must be out a lot needs a dry, draft-free, raised shelter small enough to hold body heat, and extra food.",
+      "evidence": [
+        "Don't leave pets outdoors when the temperature drops.",
+        "they must be protected by a dry, draft-free shelter that is large enough to allow them to move comfortably, but small enough to hold in body heat",
+        "Pets who spend a lot of time outdoors need more food in the winter because keeping warm depletes energy."
+      ],
+      "source": {
+        "title": "How to keep pets warm in cold winter weather",
+        "url": "https://www.humaneworld.org/en/resources/how-keep-pets-warm-cold-winter"
+      },
+      "status": "verified"
+    }
+  ]
+}

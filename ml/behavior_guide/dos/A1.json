@@ -1,0 +1,818 @@
+{
+  "items": [
+    {
+      "id": "dont_turn_your_back_on_a_fearful_dog",
+      "kind": "dont",
+      "topic": "stress_and_fear",
+      "title": "Don't turn your back on a frightened dog",
+      "why": "A scared dog may back away at first and then dart in to nip from behind once the person it fears turns to leave.",
+      "source": {
+        "title": "Aggression",
+        "url": "https://www.aspca.org/pet-care/dog-care/common-dog-behavior-issues/aggression"
+      },
+      "evidence": [
+        "if the person or animal turns to leave, they come up from behind and nip",
+        "avoid turning your back on a fearful dog"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "dont_ask_whos_there",
+      "kind": "dont",
+      "topic": "voice_and_words",
+      "title": "Don't ask \"Who's there?\" or get up to look at every sound",
+      "why": "Saying \"Who's there?\" or jumping up to look out when people pass, birds land or car doors slam tells your dog those sounds are worth barking at.",
+      "source": {
+        "title": "Barking",
+        "url": "https://www.aspca.org/pet-care/dog-care/common-dog-behavior-issues/barking"
+      },
+      "evidence": [
+        "by saying “Who’s there?” or getting up and looking out the windows"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "dont_mix_barking_rules",
+      "kind": "dont",
+      "topic": "training_approach",
+      "title": "Don't allow barking at some sounds and scold it at others",
+      "why": "Mixed rules leave your dog guessing which noises are fine to bark at, so keep your response the same every time.",
+      "source": {
+        "title": "Barking",
+        "url": "https://www.aspca.org/pet-care/dog-care/common-dog-behavior-issues/barking"
+      },
+      "evidence": [
+        "Do not punish your dog for barking at certain sounds, like car doors slamming and kids playing in the street, but then encourage him to bark at other sounds"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "dont_muzzle_to_stop_barking",
+      "kind": "dont",
+      "topic": "gear",
+      "title": "Don't keep your dog muzzled for long to stop barking",
+      "why": "A muzzled dog can't eat, drink or pant to cool off, so long or unwatched muzzling is inhumane. Never tie a dog's mouth shut with cord or bands.",
+      "source": {
+        "title": "Barking",
+        "url": "https://www.aspca.org/pet-care/dog-care/common-dog-behavior-issues/barking"
+      },
+      "evidence": [
+        "Dogs can’t eat, drink or pant to cool themselves while wearing muzzles",
+        "Never tie your dog’s muzzle closed with rope, cord, rubber bands or anything else."
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "never_tape_mouth_or_tie_on_chewed_item",
+      "kind": "dont",
+      "topic": "punishment",
+      "title": "Never tape your dog's mouth or tie a chewed item to him",
+      "why": "These cruel tricks teach your dog nothing, and taping a mouth shut around an object has killed dogs.",
+      "source": {
+        "title": "Destructive Chewing",
+        "url": "https://www.aspca.org/pet-care/dog-care/common-dog-behavior-issues/destructive-chewing"
+      },
+      "evidence": [
+        "This is inhumane, will teach your dog nothing, and dogs have died from this procedure.",
+        "Do not tie a damaged object to your dog."
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "no_cooked_bones",
+      "kind": "dont",
+      "topic": "vet_and_care",
+      "title": "Don't give your dog cooked bones to chew",
+      "why": "Leftover steak bones and chicken wings can splinter and badly hurt your dog, so ask your vet what is safe for a strong chewer.",
+      "source": {
+        "title": "Destructive Chewing",
+        "url": "https://www.aspca.org/pet-care/dog-care/common-dog-behavior-issues/destructive-chewing"
+      },
+      "evidence": [
+        "Do not give him cooked bones, like leftover t-bones or chicken wings, as these can splinter and seriously injure your dog.",
+        "If you have concerns about what’s safe to give your dog, speak with his veterinarian."
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "give_frustrated_dog_a_tug_toy",
+      "kind": "do",
+      "topic": "stress_and_fear",
+      "title": "Offer a shake-and-tear toy before frustration builds",
+      "why": "A dog held back from something exciting often bites whatever is close, like his leash or the gate, so a toy ready ahead of time gives that energy a safe outlet.",
+      "source": {
+        "title": "Destructive Chewing",
+        "url": "https://www.aspca.org/pet-care/dog-care/common-dog-behavior-issues/destructive-chewing"
+      },
+      "evidence": [
+        "anticipate when frustration might happen and give your dog an appropriate toy for shaking and tearing",
+        "he grabs and chews his leash"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "dont_crate_all_day_or_muzzle_for_chewing",
+      "kind": "dont",
+      "topic": "routine_and_home",
+      "title": "Don't crate for hours on end or muzzle to stop chewing",
+      "why": "Crate stays longer than about six hours and muzzles are not the answer to chewing; when you do confine him, make up for it with lots of exercise and time together.",
+      "source": {
+        "title": "Destructive Chewing",
+        "url": "https://www.aspca.org/pet-care/dog-care/common-dog-behavior-issues/destructive-chewing"
+      },
+      "evidence": [
+        "Do not leave your dog in a crate for lengthy periods of time (more than six hours) to prevent chewing.",
+        "Do not muzzle your dog to prevent chewing.",
+        "you’ll need to give him plenty of exercise and quality time with you when he’s not confined"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "dont_dominate_a_food_guarder",
+      "kind": "dont",
+      "topic": "punishment",
+      "title": "Don't punish or try to dominate a dog guarding food",
+      "why": "Proving you can take his food away is risky and can make guarding worse and hurt your bond; changing how he feels about people coming near works better.",
+      "source": {
+        "title": "Food Guarding",
+        "url": "https://www.aspca.org/pet-care/dog-care/common-dog-behavior-issues/food-guarding"
+      },
+      "evidence": [
+        "Do not punish or intimidate your dog when he guards food.",
+        "doing so is dangerous and unnecessary. It can sometimes cause resource guarding to get worse, and it can damage your relationship with your dog"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "hand_feed_new_dog",
+      "kind": "do",
+      "topic": "handling",
+      "title": "Hand-feed a new dog some of his first meals",
+      "why": "Offering kibble bite by bite with a pleasant voice and gentle strokes, then adding tasty extras to his bowl, helps him stay relaxed when people are near his food.",
+      "source": {
+        "title": "Food Guarding",
+        "url": "https://www.aspca.org/pet-care/dog-care/common-dog-behavior-issues/food-guarding"
+      },
+      "evidence": [
+        "make sure you hand feed several meals",
+        "he should remain relaxed and unthreatened by your presence while he eats"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "let_food_guarder_eat_in_peace",
+      "kind": "do",
+      "topic": "routine_and_home",
+      "title": "Let a dog who guards food eat in peace",
+      "why": "Many owners never need treatment: feeding him alone or behind a barrier, giving enough food and never grabbing scavenged food keeps everyone safe.",
+      "source": {
+        "title": "Food Guarding",
+        "url": "https://www.aspca.org/pet-care/dog-care/common-dog-behavior-issues/food-guarding"
+      },
+      "evidence": [
+        "They leave their dogs alone while they’re eating, or they might even feed their dogs in a separate room, in a crate or behind a barrier.",
+        "They never attempt to take away stolen or scavenged food from their dogs."
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "keep_kids_away_from_food_guarder",
+      "kind": "dont",
+      "topic": "kids_and_dogs",
+      "title": "Don't let children near a dog who guards food",
+      "why": "Kids miss warning signals and act on impulse, so they are the most likely to be bitten, and no child under 18 should do guarding exercises.",
+      "source": {
+        "title": "Food Guarding",
+        "url": "https://www.aspca.org/pet-care/dog-care/common-dog-behavior-issues/food-guarding"
+      },
+      "evidence": [
+        "Children are more likely to get bitten because they’re less able to recognize a dog’s warning signals",
+        "DO NOT attempt these exercises with any child under 18 years of age"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "clear_food_when_guests_visit",
+      "kind": "do",
+      "topic": "greetings",
+      "title": "Put food away or give your dog his own space when guests come",
+      "why": "A dog who guards food may defend snacks on tables and counters too, so clearing them or confining him keeps visits safe.",
+      "source": {
+        "title": "Food Guarding",
+        "url": "https://www.aspca.org/pet-care/dog-care/common-dog-behavior-issues/food-guarding"
+      },
+      "evidence": [
+        "dogs sometimes guard food intended for people",
+        "If food is going to be present when guests visit, you’ll want to confine your dog to ensure everyone’s safety."
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "more_company_for_lonely_howler",
+      "kind": "do",
+      "topic": "routine_and_home",
+      "title": "Spend more time with a dog who howls when alone",
+      "why": "Dogs are social and may howl from loneliness after long hours alone or outside, so more indoor time, games and walks, plus toys when you go out, can help.",
+      "source": {
+        "title": "Howling",
+        "url": "https://www.aspca.org/pet-care/dog-care/common-dog-behavior-issues/howling"
+      },
+      "evidence": [
+        "Some dogs howl because they’re lonely, especially if they’re left alone or kept outside for many hours at a time.",
+        "Bring him inside more often, play games and take walks with him."
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "occasional_mounting_is_okay",
+      "kind": "do",
+      "topic": "training_approach",
+      "title": "Let occasional mounting go if it bothers no one",
+      "why": "Mounting is normal for males and females, neutered or not, and once or twice a day that troubles nobody doesn't need to be stopped.",
+      "source": {
+        "title": "Mounting and Masturbation",
+        "url": "https://www.aspca.org/pet-care/dog-care/common-dog-behavior-issues/mounting-and-masturbation"
+      },
+      "evidence": [
+        "If your dog mounts infrequently (once or twice a day at most) and it isn’t bothersome to you, other people or other dogs, it’s not necessary to stop his behavior.",
+        "Both male and female dogs mount other dogs, people and objects."
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "redirect_before_mounting",
+      "kind": "do",
+      "topic": "body_language",
+      "title": "Redirect your dog when he looks ready to mount",
+      "why": "Panting, licking, whining, pawing or rubbing often come first, and a tossed toy, a game, a chew or a favorite trick at that moment can head it off.",
+      "source": {
+        "title": "Mounting and Masturbation",
+        "url": "https://www.aspca.org/pet-care/dog-care/common-dog-behavior-issues/mounting-and-masturbation"
+      },
+      "evidence": [
+        "if your dog sidles up to something or someone and starts to pant, lick, whine, paw or rub against the person, dog or object, he may soon start to mount or hump",
+        "toss a toy, play a game, give your dog a chewie"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "vet_check_for_mounting_or_licking",
+      "kind": "do",
+      "topic": "vet_and_care",
+      "title": "See the vet if your dog keeps mounting or licking himself",
+      "why": "Urinary infections, incontinence, painful erections and skin allergies can drive mounting and genital licking, and they need medical care rather than training.",
+      "source": {
+        "title": "Mounting and Masturbation",
+        "url": "https://www.aspca.org/pet-care/dog-care/common-dog-behavior-issues/mounting-and-masturbation"
+      },
+      "evidence": [
+        "Various medical problems, including urinary tract infections, urinary incontinence, priapism (persistent, often painful erections) and skin allergies, can influence a dog’s mounting behavior."
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "dont_let_dog_hump_other_dogs",
+      "kind": "dont",
+      "topic": "socialization",
+      "title": "Don't let your dog keep humping other dogs",
+      "why": "Many dogs resent being mounted and may pick a fight, so call him off with a practiced \"Leave it\" and reward him when he listens.",
+      "source": {
+        "title": "Mounting and Masturbation",
+        "url": "https://www.aspca.org/pet-care/dog-care/common-dog-behavior-issues/mounting-and-masturbation"
+      },
+      "evidence": [
+        "Many dogs don’t like to be humped. They might take offense and start a fight",
+        "As soon as you see him preparing to mount another dog tell him to “Leave it.” Remember to reward him if he does."
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "dont_hit_puppy_for_mouthing",
+      "kind": "dont",
+      "topic": "punishment",
+      "title": "Don't slap, scruff or flick your puppy's nose for mouthing",
+      "why": "Hitting a puppy for play mouthing can make him bite harder, can make him afraid of you and may even lead to real aggression.",
+      "source": {
+        "title": "Mouthing, Nipping and Biting in Puppies",
+        "url": "https://www.aspca.org/pet-care/dog-care/common-dog-behavior-issues/mouthing-nipping-and-biting-puppies"
+      },
+      "evidence": [
+        "Slapping or hitting puppies for playful mouthing can cause them to bite harder.",
+        "Physical punishment can also make your puppy afraid of you—and it can even cause real aggression."
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "dont_jerk_hands_away_from_puppy",
+      "kind": "dont",
+      "topic": "handling",
+      "title": "Don't snatch your hand away when your puppy mouths",
+      "why": "Quick pulling looks like a game and invites a lunge, while a still, limp hand is boring to bite.",
+      "source": {
+        "title": "Mouthing, Nipping and Biting in Puppies",
+        "url": "https://www.aspca.org/pet-care/dog-care/common-dog-behavior-issues/mouthing-nipping-and-biting-puppies"
+      },
+      "evidence": [
+        "Avoid jerking your hands or feet away from your puppy when he mouths.",
+        "let your hands or feet go limp so that they aren’t much fun to play with"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "dont_wave_fingers_to_start_play",
+      "kind": "dont",
+      "topic": "play_and_enrichment",
+      "title": "Don't wave fingers or pat your puppy's face to start play",
+      "why": "Wiggling fingers or toes, or patting his cheeks to rev him up, teaches him that hands and feet are toys to bite.",
+      "source": {
+        "title": "Mouthing, Nipping and Biting in Puppies",
+        "url": "https://www.aspca.org/pet-care/dog-care/common-dog-behavior-issues/mouthing-nipping-and-biting-puppies"
+      },
+      "evidence": [
+        "Avoid waving your fingers or toes in your puppy’s face or slapping the sides of his face to entice him to play."
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "treats_while_petting_excited_puppy",
+      "kind": "do",
+      "topic": "handling",
+      "title": "Feed small treats while petting an excitable puppy",
+      "why": "Nibbling treats from one hand while the other strokes him helps a puppy get used to being touched without grabbing at you.",
+      "source": {
+        "title": "Mouthing, Nipping and Biting in Puppies",
+        "url": "https://www.aspca.org/pet-care/dog-care/common-dog-behavior-issues/mouthing-nipping-and-biting-puppies"
+      },
+      "evidence": [
+        "distract him by feeding him small treats from your other hand. This will help your puppy get used to being touched without mouthing."
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "dont_yelp_at_puppy_tantrum",
+      "kind": "dont",
+      "topic": "body_language",
+      "title": "Don't yelp at a puppy throwing a tantrum while held",
+      "why": "A stiff, growling puppy is upset, not playing, and yelping can make it worse; stay calm, let go once he is still for a moment, then get professional help.",
+      "source": {
+        "title": "Mouthing, Nipping and Biting in Puppies",
+        "url": "https://www.aspca.org/pet-care/dog-care/common-dog-behavior-issues/mouthing-nipping-and-biting-puppies"
+      },
+      "evidence": [
+        "avoid yelping like you’re hurt. Doing that might actually cause your puppy to continue or intensify his aggressive behavior",
+        "Repeated bouts of biting in frustration are not something that the puppy will simply grow out of"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "tell_play_mouthing_from_aggression",
+      "kind": "do",
+      "topic": "body_language",
+      "title": "Tell play mouthing apart from aggressive biting",
+      "why": "A playful dog keeps a loose body and face, while a stiff body, bared teeth and fast, painful bites point to fear or aggression that calls for a qualified behaviorist.",
+      "source": {
+        "title": "Mouthing, Nipping and Play Biting in Adult Dogs",
+        "url": "https://www.aspca.org/pet-care/dog-care/common-dog-behavior-issues/mouthing-nipping-and-play-biting-adult-dogs"
+      },
+      "evidence": [
+        "In most cases, a playful dog will have a relaxed body and face.",
+        "Most of the time, an aggressive dog’s body will look stiff.",
+        "If you suspect that your dog’s biting fits the description of aggressive behavior, please consult a qualified professional"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "dog_friends_for_mouthy_adult",
+      "kind": "do",
+      "topic": "socialization",
+      "title": "Let friendly dogs help tire out a mouthy dog",
+      "why": "Romping with friendly, vaccinated dogs uses up energy that he would otherwise spend roughhousing with your hands.",
+      "source": {
+        "title": "Mouthing, Nipping and Play Biting in Adult Dogs",
+        "url": "https://www.aspca.org/pet-care/dog-care/common-dog-behavior-issues/mouthing-nipping-and-play-biting-adult-dogs"
+      },
+      "evidence": [
+        "Provide plenty of opportunities for your dog to play with other friendly, vaccinated dogs. He can expend a lot of his energy playing with them"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "impulse_control_for_mouthy_adult",
+      "kind": "do",
+      "topic": "training_approach",
+      "title": "Teach a mouthy dog sit, wait and leave it",
+      "why": "Self-control cues give an excitable adult something better to do, and tug played under clear rules also helps him handle arousal.",
+      "source": {
+        "title": "Mouthing, Nipping and Play Biting in Adult Dogs",
+        "url": "https://www.aspca.org/pet-care/dog-care/common-dog-behavior-issues/mouthing-nipping-and-play-biting-adult-dogs"
+      },
+      "evidence": [
+        "Teach your dog impulse control with specific exercises such as sit, wait and leave it.",
+        "Teaching your dog to play tug-of-war prepares him for dealing with arousal and frustration."
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "fake_departure_cues",
+      "kind": "do",
+      "topic": "stress_and_fear",
+      "title": "Pick up your keys or coat and then stay home",
+      "why": "Using departure cues many times a day without leaving teaches an anxious dog they don't always mean being left alone.",
+      "source": {
+        "title": "Separation Anxiety",
+        "url": "https://www.aspca.org/pet-care/dog-care/common-dog-behavior-issues/separation-anxiety"
+      },
+      "evidence": [
+        "teach your dog that when you pick up your keys or put on your coat, it doesn’t always mean that you’re leaving",
+        "your dog must experience the fake cues many, many times a day for many weeks"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "watch_dog_in_crate_first",
+      "kind": "do",
+      "topic": "routine_and_home",
+      "title": "Watch how your dog copes in a crate before relying on it",
+      "why": "A crate feels safe to some dogs but stresses others; heavy panting, drooling, frantic escape attempts or nonstop barking mean a gated room is a better choice.",
+      "source": {
+        "title": "Separation Anxiety",
+        "url": "https://www.aspca.org/pet-care/dog-care/common-dog-behavior-issues/separation-anxiety"
+      },
+      "evidence": [
+        "for other dogs, the crate can cause added stress and anxiety",
+        "If he shows signs of distress (heavy panting, excessive salivation, frantic escape attempts, persistent howling or barking), crate confinement isn’t the best option for him."
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "exercise_before_leaving",
+      "kind": "do",
+      "topic": "play_and_enrichment",
+      "title": "Exercise your dog right before you leave him alone",
+      "why": "At least half an hour of running or swimming a day, ideally just before you go, may help him rest and relax while you are out.",
+      "source": {
+        "title": "Separation Anxiety",
+        "url": "https://www.aspca.org/pet-care/dog-care/common-dog-behavior-issues/separation-anxiety"
+      },
+      "evidence": [
+        "Give your dog at least 30 minutes of aerobic activity (for example, running and swimming) every day.",
+        "Try to exercise your dog right before you have to leave him by himself."
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "dont_intimidate_appeasing_dog",
+      "kind": "dont",
+      "topic": "stress_and_fear",
+      "title": "Don't scold or intimidate a dog who whines to appease you",
+      "why": "A crouching, tail-tucked dog who whines is trying to calm a threat she senses, and harshness lowers her confidence and can increase the whining.",
+      "source": {
+        "title": "Whining",
+        "url": "https://www.aspca.org/pet-care/dog-care/common-dog-behavior-issues/whining"
+      },
+      "evidence": [
+        "Intimidating your dog will only decrease her confidence level and may increase appeasement whining.",
+        "Avoid physical and verbal punishment."
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "build_confidence_with_games",
+      "kind": "do",
+      "topic": "play_and_enrichment",
+      "title": "Build an unsure dog's confidence with games and classes",
+      "why": "Tug, fetch, trick classes and dog sports help a timid dog feel braver, which can ease nervous, appeasing whines.",
+      "source": {
+        "title": "Whining",
+        "url": "https://www.aspca.org/pet-care/dog-care/common-dog-behavior-issues/whining"
+      },
+      "evidence": [
+        "You may be able to reduce your dog’s appeasement whining by building her confidence.",
+        "Playing fun, interactive games with your dog, like tug and fetch, can increase your dog’s confidence."
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "low_key_greetings_for_whiner",
+      "kind": "do",
+      "topic": "voice_and_words",
+      "title": "Greet an excited dog with a soft voice and slow moves",
+      "why": "Loud, excited talk and quick movements wind her up, while short, quiet hellos and waiting to pet until she settles help her stay in control.",
+      "source": {
+        "title": "Whining",
+        "url": "https://www.aspca.org/pet-care/dog-care/common-dog-behavior-issues/whining"
+      },
+      "evidence": [
+        "Avoid speaking in excited, loud tones, and keep your movements slow and calm. Wait to pet and interact with your dog until she’s less excited."
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "dont_expect_untaught_quiet",
+      "kind": "dont",
+      "topic": "voice_and_words",
+      "title": "Don't expect \"Quiet\" to work if you never taught it",
+      "why": "A dog won't know the word unless you trained it, and one who is very aroused at a greeting may not be able to control herself anyway.",
+      "source": {
+        "title": "Whining",
+        "url": "https://www.aspca.org/pet-care/dog-care/common-dog-behavior-issues/whining"
+      },
+      "evidence": [
+        "Simply telling your dog to be quiet during greetings usually isn’t effective",
+        "in an extremely aroused state, they may not have control over their behavior"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "hand_signals_for_deaf_dog",
+      "kind": "do",
+      "topic": "voice_and_words",
+      "title": "Switch to hand signals as your dog loses his hearing",
+      "why": "A trainer can help you move from spoken cues to hand signals so a hard-of-hearing dog can keep following along.",
+      "source": {
+        "title": "Behavior Problems in Older Dogs",
+        "url": "https://www.aspca.org/pet-care/dog-care/common-dog-behavior-issues/behavior-problems-older-dogs"
+      },
+      "evidence": [
+        "A CPDT can also help you change your verbal cues to hand signals if your dog has lost his hearing"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "dont_punish_senior_vocalizing",
+      "kind": "dont",
+      "topic": "punishment",
+      "title": "Don't punish an older dog for barking or whining more",
+      "why": "Showing frustration or punishing a senior who vocalizes more raises his anxiety and worsens the problem; hearing loss, pain or confusion may be behind it.",
+      "source": {
+        "title": "Behavior Problems in Older Dogs",
+        "url": "https://www.aspca.org/pet-care/dog-care/common-dog-behavior-issues/behavior-problems-older-dogs"
+      },
+      "evidence": [
+        "Showing your own frustration or punishing your dog for vocalizing can also increase his anxiety and aggravate the problem.",
+        "Loss of hearing, cognitive dysfunction, central nervous system disorders and medical conditions can all contribute to your dog’s excessive vocalization."
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "dont_suddenly_crate_senior",
+      "kind": "dont",
+      "topic": "routine_and_home",
+      "title": "Don't suddenly crate a senior dog who isn't used to it",
+      "why": "An older dog who has never been crated, or can't get comfortable or hold his bladder, can grow more anxious and try to escape.",
+      "source": {
+        "title": "Behavior Problems in Older Dogs",
+        "url": "https://www.aspca.org/pet-care/dog-care/common-dog-behavior-issues/behavior-problems-older-dogs"
+      },
+      "evidence": [
+        "confining a senior dog to a crate can raise his anxiety level if he’s never been crated or is no longer accustomed to it",
+        "he’ll be even more anxious and may attempt to escape"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "more_potty_breaks_for_seniors",
+      "kind": "do",
+      "topic": "routine_and_home",
+      "title": "Plan more frequent potty breaks for an older dog",
+      "why": "Seniors often need to go out more, and if your schedule can't stretch, a dog walker or an indoor potty spot can prevent accidents.",
+      "source": {
+        "title": "Behavior Problems in Older Dogs",
+        "url": "https://www.aspca.org/pet-care/dog-care/common-dog-behavior-issues/behavior-problems-older-dogs"
+      },
+      "evidence": [
+        "You may need to adjust your schedule to accommodate your dog’s need for more frequent elimination in his senior years.",
+        "consider hiring a dog walker or providing your dog with a place indoors to eliminate"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "mask_scary_noises_for_senior",
+      "kind": "do",
+      "topic": "stress_and_fear",
+      "title": "Shield a fearful older dog from triggers or mask noise",
+      "why": "Keeping him away from what scares him, or covering sounds with background music, eases fear, while getting frustrated with him makes phobias worse.",
+      "source": {
+        "title": "Behavior Problems in Older Dogs",
+        "url": "https://www.aspca.org/pet-care/dog-care/common-dog-behavior-issues/behavior-problems-older-dogs"
+      },
+      "evidence": [
+        "Try keeping your dog away from whatever triggers his fears or phobia, or masking the noise with background music.",
+        "Dog guardians’ own understandably frustrated reaction to their dogs’ behavior can also aggravate the problem"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "dont_scold_dog_around_baby",
+      "kind": "dont",
+      "topic": "kids_and_dogs",
+      "title": "Don't scold your dog when the baby is around",
+      "why": "If the baby's presence predicts trouble, your dog learns to dislike or fear him, when you want the baby linked to good things.",
+      "source": {
+        "title": "Dogs and Babies",
+        "url": "https://www.aspca.org/pet-care/dog-care/dogs-and-babies"
+      },
+      "evidence": [
+        "Punishment can backfire because it teaches your dog that bad things happen when your child is present",
+        "Remember, you want her to associate the baby with good things, not your displeasure."
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "dont_lavish_attention_before_baby",
+      "kind": "dont",
+      "topic": "routine_and_home",
+      "title": "Don't shower your dog with extra attention before the baby comes",
+      "why": "A burst of affection sets up a bigger letdown later, so schedule short, random play sessions and slowly taper attention at other times.",
+      "source": {
+        "title": "Dogs and Babies",
+        "url": "https://www.aspca.org/pet-care/dog-care/dogs-and-babies"
+      },
+      "evidence": [
+        "Resist the temptation to lavish your dog with extra attention in the weeks before the baby’s due date.",
+        "start scheduling short play and cuddle sessions with your dog, and gradually give her less and less attention at other times of day"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "new_rules_before_baby",
+      "kind": "do",
+      "topic": "routine_and_home",
+      "title": "Set new house rules well before the baby arrives",
+      "why": "Changes such as staying off the bed, sleeping somewhere new or keeping four paws down are easier to accept if they start early, not on the day the baby comes home.",
+      "source": {
+        "title": "Dogs and Babies",
+        "url": "https://www.aspca.org/pet-care/dog-care/dogs-and-babies"
+      },
+      "evidence": [
+        "It will be easiest for her to accept these changes if you institute new rules in advance.",
+        "If you don’t want your dog on the furniture or the bed after the baby arrives, introduce that restriction now."
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "escape_routes_and_safe_zones",
+      "kind": "do",
+      "topic": "stress_and_fear",
+      "title": "Give your dog escape routes and a raised safe spot",
+      "why": "Dogs who don't know they can walk away may growl or snap, so space behind furniture and a comfy perch out of a toddler's reach let her leave instead.",
+      "source": {
+        "title": "Dogs and Babies",
+        "url": "https://www.aspca.org/pet-care/dog-care/dogs-and-babies"
+      },
+      "evidence": [
+        "If they don’t know that retreating is an option, they sometimes resort to aggressive behavior",
+        "Pull furniture a couple of feet away from the walls to create convenient escape routes.",
+        "Comfy elevated spots usually make the best safe zones"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "teach_child_gentle_petting",
+      "kind": "do",
+      "topic": "kids_and_dogs",
+      "title": "Teach your child gentle petting and calm games",
+      "why": "Show your child how to stroke the dog's favorite spots and play fetch or hide-and-seek, and explain that teasing, riding or scaring the dog is never okay.",
+      "source": {
+        "title": "Dogs and Babies",
+        "url": "https://www.aspca.org/pet-care/dog-care/dogs-and-babies"
+      },
+      "evidence": [
+        "Show your child what gentle, enjoyable petting looks like.",
+        "riding, teasing and intentionally scaring them are NOT okay",
+        "Teach your child to play structured games with your dog, like fetch, tug-of war and hide-and-seek."
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "calm_homecoming_with_baby",
+      "kind": "do",
+      "topic": "voice_and_words",
+      "title": "Stay calm and cheerful when you first bring the baby home",
+      "why": "Dogs pick up on nerves, so a soft, happy voice, a leashed dog, a helper with treats and praise for calm interest make a good first impression.",
+      "source": {
+        "title": "Dogs and Babies",
+        "url": "https://www.aspca.org/pet-care/dog-care/dogs-and-babies"
+      },
+      "evidence": [
+        "If you seem nervous and jumpy, your dog will pick up on your feelings and may become nervous as well",
+        "speak to your dog in a soft but cheerful voice as you walk into the house",
+        "Praise your dog for any calm interest in the baby."
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "dont_trust_frail_dog_with_child",
+      "kind": "dont",
+      "topic": "kids_and_dogs",
+      "title": "Don't assume a loving older or sore dog won't snap at a child",
+      "why": "Dogs who are hurt, confused or frightened may bite when touched even if they adore adults, so a frail dog may need a separate safe area once the baby crawls.",
+      "source": {
+        "title": "Dogs and Babies",
+        "url": "https://www.aspca.org/pet-care/dog-care/dogs-and-babies"
+      },
+      "evidence": [
+        "Do not make the mistake of thinking that because your dog is good-natured and loves you that she’ll refrain from snapping or biting your child.",
+        "dogs may become aggressive when touched if they’re hurt, confused or frightened",
+        "you may need to keep your dog in a safe area when the baby starts crawling around"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "carry_small_dog_properly",
+      "kind": "dont",
+      "topic": "handling",
+      "title": "Never lift a small dog by the legs, tail or scruff",
+      "why": "Carry a puppy or small dog with one hand under the chest and your other hand or forearm holding up the hind legs and rump instead.",
+      "source": {
+        "title": "General Dog Care",
+        "url": "https://www.aspca.org/pet-care/dog-care/general-dog-care"
+      },
+      "evidence": [
+        "Never attempt to lift or grab your puppy or small dog by the forelegs, tail or back of the neck.",
+        "place one hand under the dog's chest, with either your forearm or other hand supporting the hind legs and rump"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "games_for_instinctive_urges",
+      "kind": "do",
+      "topic": "play_and_enrichment",
+      "title": "Use supervised games to satisfy chasing, digging and chewing urges",
+      "why": "Exercise keeps your dog fit and mentally busy, and heading off boredom helps prevent destructive habits.",
+      "source": {
+        "title": "General Dog Care",
+        "url": "https://www.aspca.org/pet-care/dog-care/general-dog-care"
+      },
+      "evidence": [
+        "Supervised fun and games will satisfy many of your pet's instinctual urges to dig, herd, chew, retrieve and chase.",
+        "Exercise also tends to help dogs avoid boredom, which can lead to destructive behaviors."
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "sniff_walk_at_dogs_pace",
+      "kind": "do",
+      "topic": "play_and_enrichment",
+      "title": "Let your dog stop and sniff on walks at his own pace",
+      "why": "Sniffing is both stimulating and calming, and it is how your dog finds out what is going on around him.",
+      "source": {
+        "title": "Canine DIY Enrichment",
+        "url": "https://www.aspca.org/pet-care/dog-care/canine-diy-enrichment"
+      },
+      "evidence": [
+        "Sniffing can be stimulating and calming and allows your dog to gather information on their environment.",
+        "take a walk at your dog’s pace allowing your dog to stop, sniff and take in the scents"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "foot_massage_before_nail_trims",
+      "kind": "do",
+      "topic": "handling",
+      "title": "Get your dog used to foot handling before nail trims",
+      "why": "Daily leg rubs and gentle toe presses paired with praise and treats help most dogs relax about nail care within a week or two.",
+      "source": {
+        "title": "Dog Grooming Tips",
+        "url": "https://www.aspca.org/pet-care/dog-care/dog-grooming-tips"
+      },
+      "evidence": [
+        "Rub your hand up and down the leg and then gently press each individual toe, and be sure to give her lots of praise and treats!",
+        "Within a week or two of daily foot massage, your dog should feel more comfortable with a nail trim."
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "floating_toy_for_puppy_bath",
+      "kind": "do",
+      "topic": "handling",
+      "title": "Give a wiggly puppy a floating toy at bath time",
+      "why": "Young pups often bounce around and nip in the tub, and a toy to focus on keeps their mouths off you.",
+      "source": {
+        "title": "Dog Grooming Tips",
+        "url": "https://www.aspca.org/pet-care/dog-care/dog-grooming-tips"
+      },
+      "evidence": [
+        "Young puppies especially will wiggle and bounce all over the place, and tend to nip at bath time.",
+        "put a floating toy in the tub with her so she can focus on that rather than on mouthing you"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "keep_head_inside_car",
+      "kind": "do",
+      "topic": "vet_and_care",
+      "title": "Keep your dog's head inside the car window",
+      "why": "Road debris or insects can hurt your dog's eyes and the wind dries them out, so drive with windows only partly down.",
+      "source": {
+        "title": "Dog Grooming Tips",
+        "url": "https://www.aspca.org/pet-care/dog-care/dog-grooming-tips"
+      },
+      "evidence": [
+        "It’s much safer to drive with the windows only partially down and your dog’s head inside the vehicle",
+        "The wind can also dry out your dog’s eyes, possibly causing irritation and infection."
+      ],
+      "status": "verified"
+    }
+  ]
+}
