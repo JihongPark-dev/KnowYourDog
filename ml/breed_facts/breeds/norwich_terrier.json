@@ -1,8 +1,8 @@
 {
   "id": "norwich_terrier",
   "status": "verified",
-  "reviewed_by": "JihongPark-dev (provisional: owner sign-off, not checked line by line)",
-  "reviewed_on": "2026-12-21",
+  "reviewed_by": "JihongPark-dev (owner sign-off after agent line-by-line review, D-012/D-028)",
+  "reviewed_on": "2026-12-23",
   "sources": {
     "fci": {
       "title": "FCI breed standard No. 72: Norwich Terrier",
@@ -36,16 +36,16 @@
       ]
     },
     "energy": {
-      "value": "moderate",
+      "value": "high",
       "src": [
-        "rkc"
+        "akc"
       ],
       "auto": true
     },
     "grooming": {
-      "value": "moderate",
+      "value": "low",
       "src": [
-        "rkc"
+        "akc"
       ],
       "auto": true
     },
@@ -92,12 +92,18 @@
   },
   "health": [
     {
-      "condition": "Recommended health screening",
-      "note": "Breeding dogs of this breed are recommended to have: DNA Testing Services. Ask the breeder for results.",
+      "condition": "Upper airway syndrome",
+      "note": "A breathing problem involving the larynx that the Canadian breed club page reports in Norwich; signs range from noisy breathing to real distress. How common it is is not known.",
       "src": [
-        "rkc"
-      ],
-      "auto": true
+        "ckc"
+      ]
+    },
+    {
+      "condition": "Recommended health screening",
+      "note": "The Canadian Kennel Club page says breeders x-ray hips (OFA or PennHIP), have knees checked for patellar luxation, and can DNA-test for degenerative myelopathy and primary lens luxation before breeding. Ask the breeder for results.",
+      "src": [
+        "ckc"
+      ]
     }
   ],
   "fun_facts": [
@@ -141,12 +147,6 @@
     },
     {
       "text": "These little dogs were once known as 'Cantab Terriers'.",
-      "src": [
-        "ckc"
-      ]
-    },
-    {
-      "text": "The name Norwich Terrier and a Kennel Club standard only arrived in 1923; before that the type varied a lot.",
       "src": [
         "ckc"
       ]
@@ -215,6 +215,5 @@
       "Coat": "Coat is described in words of the standard, ¿Hard, wiry, straight, lying close to the body with a definite undercoat. Traditionally a Norwich coat is hand stripped to maintain its texture and rich color.¿"
     }
   },
-  "_review_notes": "Height [25, 25] is the FCI 'ideal height' (single value, no range); decide whether to keep. RKC lifespan 'Over 10 years' is not a range. 2026-12-21: removed single-value height_cm 25 (D-011 addendum 2: one value is not a range). 2026-12-21 CKC: CKC dates the Norwich/Norfolk split to 1963, FCI/RKC to 1964 (existing fun fact keeps 1964); not added.",
-  "_provisional": true
+  "_review_notes": "Height [25, 25] is the FCI 'ideal height' (single value, no range); decide whether to keep. RKC lifespan 'Over 10 years' is not a range. 2026-12-21: removed single-value height_cm 25 (D-011 addendum 2: one value is not a range). 2026-12-21 CKC: CKC dates the Norwich/Norfolk split to 1963, FCI/RKC to 1964 (existing fun fact keeps 1964); not added. Agent review 2026-12-23: 2 fixed, 2 removed, 2 resolved conflicts. Removed bogus auto health item ('DNA Testing Services' was RKC page boilerplate; RKC has no breed screening list) and replaced it with two CKC-sourced health notes (upper airway syndrome; hip/patella/DM/lens-luxation screening). Removed CKC fun fact dating the name and KC standard to 1923: conflicts with FCI/RKC (KC register 1932), FCI wins. Split year kept at 1964 (FCI + RKC), CKC 1963 not used. D-028 2026-12-23: levels and lifespan set from AKC."
 }

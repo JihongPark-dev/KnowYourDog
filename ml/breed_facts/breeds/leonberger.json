@@ -1,8 +1,8 @@
 {
   "id": "leonberger",
   "status": "verified",
-  "reviewed_by": "JihongPark-dev (provisional: owner sign-off, not checked line by line)",
-  "reviewed_on": "2026-12-21",
+  "reviewed_by": "JihongPark-dev (owner sign-off after agent line-by-line review, D-012/D-028)",
+  "reviewed_on": "2026-12-23",
   "sources": {
     "fci": {
       "title": "FCI breed standard No. 145: Leonberger",
@@ -43,18 +43,17 @@
       "auto": true
     },
     "energy": {
-      "value": "high",
+      "value": "moderate",
       "src": [
-        "rkc"
+        "akc"
       ],
       "auto": true
     },
     "grooming": {
-      "value": "low",
+      "value": "high",
       "src": [
-        "rkc"
-      ],
-      "auto": true
+        "akc"
+      ]
     },
     "temperament": {
       "value": "Calm, confident, friendly with children and playful",
@@ -88,6 +87,12 @@
         "akc"
       ],
       "auto": true
+    },
+    "weight_kg": {
+      "value": [40.8, 77.1],
+      "src": [
+        "akc"
+      ]
     }
   },
   "health": [
@@ -164,7 +169,7 @@
       ]
     }
   ],
-  "_review_notes": "Minor history detail differs: RKC says the breed was created in 1840 with help from the St Bernard monks; FCI says late 1830s/early 1840s and first 'Leonbergers' born 1846. Fun facts follow FCI. No weight in FCI. Lifespan omitted: RKC only says 'Under 10 years'. 2026-12-21 CKC: Date conflict: CKC says Essig started in 1855 by crossing a Newfoundland with a St Bernard; FCI says late 1830s/early 1840s with first Leonbergers born 1846 (RKC: 1840). CKC dates not added.",
+  "_review_notes": "Minor history detail differs: RKC says the breed was created in 1840 with help from the St Bernard monks; FCI says late 1830s/early 1840s and first 'Leonbergers' born 1846. Fun facts follow FCI. No weight in FCI. Lifespan omitted: RKC only says 'Under 10 years'. 2026-12-21 CKC: Date conflict: CKC says Essig started in 1855 by crossing a Newfoundland with a St Bernard; FCI says late 1830s/early 1840s with first Leonbergers born 1846 (RKC: 1840). CKC dates not added. Agent review 2026-12-23: 1 fixed, 0 removed, 1 resolved conflict; weight added. Grooming low (RKC 'once a week') -> high (AKC 4/5; CKC: regular brushing, heavy seasonal shedding). Weight [40.8, 77.1] kg from AKC 90-170 lb. History dates: FCI (first Leonbergers 1846) wins over RKC 1840 / CKC 1855. D-028 2026-12-23: levels and lifespan set from AKC.",
   "_extracted": {
     "fci": {
       "brief historical summary": "At the end of the thirties, beginning of the forties of the 19th century, Heinrich Essig, town Councillor in Leonberg near Stuttgart, crossed a black and white Newfoundland bitch with a so-called “Barry” male from the monastery hospice Grand St.Bernhard. Later a Pyrenean Mountain Dog was added. This resulted in very large dogs with predominantly long, white coats. Essig’s aim was for a lion-like dog. The lion is the heraldic animal of the city of Leonberg. The first dogs really called “Leonbergers” were born in 1846. They combined the excellent qualities of the breeds from which they stemmed. Only a short time later, many of these dogs were sold as status symbols from Leonberg all over the world. At the end of the 19th century, the Leonberger was kept in Baden-Württemberg as the preferred farm dog. His watch and draft abilities were much praised. In both World Wars and the needy post war times, the numbers of breeding stock reduced dramatically. Today the Leonberger is an excellent family dog which fulfills all the demands of modern life.",
@@ -211,6 +216,5 @@
       "General Appearance": "Don't let his size and lion-like looks fool you; the Leonberger is a big bundle of love. Bred as farm dogs and family companions, Leonbergers are eager to please and, with their love of children, are wonderful family dogs. Because they respond so well to training, they also make excellent therapy dogs. Leonberger puppies grow up to be surprisingly graceful adult dogs, who will appreciate moderate exercise and some regular training. They are shedders, so you'll want to brush that double coat regularly.",
       "Coat": "Leonbergers have a medium to long, water resistant, double coat on the body and short fine hair on the muzzle and front of limbs. Outer coat is medium-soft to coarse and lies flat. It is straight, with some generalized wave permitted. Mature males carry a mane, which extends over neck and chest. The undercoat is soft and dense, although it may be less so in summer months or warmer climates. In spite of the double coat, the outline of the body is always recognizable. Leonbergers have distinct feathering on backside of forelegs and ample feathering on breeches and some ear feathering. Tail is very well furnished. Females are less likely to carry a coat as long as males and this disparity must not be a consideration when judged against the male. Natural appearance of the coat is essential to breed type."
     }
-  },
-  "_provisional": true
+  }
 }

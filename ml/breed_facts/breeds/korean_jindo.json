@@ -1,8 +1,8 @@
 {
   "id": "korean_jindo",
   "status": "verified",
-  "reviewed_by": "JihongPark-dev (provisional: owner sign-off, not checked line by line)",
-  "reviewed_on": "2026-12-21",
+  "reviewed_by": "JihongPark-dev (owner sign-off after agent line-by-line review, D-012/D-028)",
+  "reviewed_on": "2026-12-23",
   "sources": {
     "fci": {
       "title": "FCI breed standard No. 334: Korea Jindo Dog",
@@ -42,14 +42,14 @@
     "energy": {
       "value": "moderate",
       "src": [
-        "rkc"
+        "akc"
       ],
       "auto": true
     },
     "grooming": {
       "value": "moderate",
       "src": [
-        "rkc"
+        "akc"
       ],
       "auto": true
     },
@@ -140,7 +140,7 @@
       ]
     }
   ],
-  "_review_notes": "Height added from FCI (males 50–55, females 45–50 cm). Lifespan omitted: RKC only says 'Over 10 years'.",
+  "_review_notes": "Height added from FCI (males 50–55, females 45–50 cm). Lifespan omitted: RKC only says 'Over 10 years'. Agent review 2026-12-23: 0 fixed, 0 removed, 0 resolved conflicts. All items checked against FCI/RKC/AKC. D-028 2026-12-23: levels and lifespan set from AKC.",
   "_extracted": {
     "fci": {
       "brief historical summary": "There is no written record about the origin of the Korea Jindo Dog, but many authorities agree that this breed has existed for several thousands of years in the Island of Jindo, which is located at the South-West end of the Korean peninsula. About the ancient origin, however, among different theories, the main accepted is, that the Jindo Dog is indigenous to Korea; the breed has been well preserved in this island due to the transportation difficulties in those days. In Korea, Korea Jindo Dogs are called Jindo-kae or Jindo-kyon. Kae or Kyon are Korean words for dog.",
@@ -176,6 +176,5 @@
     "akc_text": {
       "Summary": "Loyal, watchful, and intelligent, the Jindo developed as a breed on an island off the coast of South Korea. Medium-sized and natural in appearance, they are valued as independent hunters, discerning guardians, and loyal companions."
     }
-  },
-  "_provisional": true
+  }
 }

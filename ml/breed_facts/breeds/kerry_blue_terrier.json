@@ -1,8 +1,8 @@
 {
   "id": "kerry_blue_terrier",
   "status": "verified",
-  "reviewed_by": "JihongPark-dev (provisional: owner sign-off, not checked line by line)",
-  "reviewed_on": "2026-12-21",
+  "reviewed_by": "JihongPark-dev (owner sign-off after agent line-by-line review, D-012/D-028)",
+  "reviewed_on": "2026-12-23",
   "sources": {
     "fci": {
       "title": "FCI breed standard No. 3: Kerry Blue Terrier",
@@ -43,31 +43,23 @@
       ],
       "auto": true
     },
-    "weight_kg": {
-      "value": [15.0, 18.0],
-      "src": [
-        "fci"
-      ],
-      "auto": true
-    },
     "energy": {
-      "value": "moderate",
+      "value": "high",
       "src": [
-        "rkc"
+        "akc"
       ],
       "auto": true
     },
     "grooming": {
-      "value": "low",
+      "value": "moderate",
       "src": [
-        "rkc"
-      ],
-      "auto": true
+        "akc"
+      ]
     },
     "shedding": {
       "value": "low",
       "src": [
-        "rkc"
+        "akc"
       ],
       "auto": true
     },
@@ -106,7 +98,15 @@
       "auto": true
     }
   },
-  "health": [],
+  "health": [
+    {
+      "condition": "Recommended health screening",
+      "note": "The Canadian Kennel Club recommends DNA tests for Factor XI deficiency, von Willebrand disease and degenerative myelopathy (unless clear by parentage), plus hip and eye testing, for breeding dogs. Ask the breeder for results.",
+      "src": [
+        "ckc"
+      ]
+    }
+  ],
   "fun_facts": [
     {
       "text": "Kerry Blue puppies are born black and gradually change to shades of blue by about 18 months old.",
@@ -169,7 +169,7 @@
       ]
     }
   ],
-  "_review_notes": "Lifespan omitted: RKC only says 'Over 10 years'.",
+  "_review_notes": "Lifespan omitted: RKC only says 'Over 10 years'. Agent review 2026-12-23: 1 fixed, 0 removed, 0 resolved conflicts; 1 health note added. Grooming low (RKC 'once a week') -> moderate (AKC 3/5; CKC: brushing 2-3 times a week plus skilled scissoring every 4-6 weeks). Added CKC screening note. Weight [15, 18] is FCI males only (bitches 'proportionately less'): human to decide. D-028 2026-12-23: levels and lifespan set from AKC. D-028 sizes: weight_kg removed.",
   "_extracted": {
     "fci": {
       "brief historical summary": "Like the other Irish Terrier breeds it is assumed that the Kerry Blue has been in the country for centuries, but, once again, because of its humble origins as a rat catcher and all-round farm dog, there are few, if any references to the breed before the 20th century. The first probable literary references to the Kerry Blue dates from 1847 the author describes a bluish slate coloured dog, marked with darker blotches and patches, and often with the tan about the legs and muzzle. This blackish-blue Irish terrier was supposed to be prevalent in Kerry but it has been developed in other counties as well. The blue didn’t make its first appearance on the show benches until 1913, and the Dublin Blue Terrier Club was formed in 1920. The Kerry Blue became quickly so popular as a sort of mascot for Irish patriots that there were actually four clubs promoting its interests for a short time, and between 1922 and 1924 these clubs sponsored no fewer than six shows and six field trials. By 1928 this impressive balanced terrier with its beautiful soft blue coat became popular worldwide and its reputation as an excellent working and companion dog agreed with the breed assessment as « well nigh perfect ». St-FCI n°3/11.05.2005",
@@ -219,6 +219,5 @@
       "General Appearance": "The typical Kerry Blue Terrier should be upstanding well knit and in good balance, showing a well-developed and muscular body with definite terrier style and character throughout. Correct coat and color are important. A low-slung Kerry is not typical.",
       "Coat": "Correct coat is important it is to be soft, dense and wavy. A harsh, wire or bristle coat should be severely penalized. In show trim the body should be well covered but tidy, with the head (except for the whiskers) and the ears and cheeks clear."
     }
-  },
-  "_provisional": true
+  }
 }

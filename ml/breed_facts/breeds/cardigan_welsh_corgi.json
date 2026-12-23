@@ -1,8 +1,8 @@
 {
   "id": "cardigan_welsh_corgi",
   "status": "verified",
-  "reviewed_by": "JihongPark-dev (provisional: owner sign-off, not checked line by line)",
-  "reviewed_on": "2026-12-21",
+  "reviewed_by": "JihongPark-dev (owner sign-off after agent line-by-line review, D-012/D-028)",
+  "reviewed_on": "2026-12-23",
   "sources": {
     "fci": {
       "title": "FCI breed standard No. 38: Welsh Corgi (Cardigan)",
@@ -37,16 +37,16 @@
       ]
     },
     "energy": {
-      "value": "moderate",
+      "value": "high",
       "src": [
-        "rkc"
+        "akc"
       ],
       "auto": true
     },
     "grooming": {
-      "value": "moderate",
+      "value": "low",
       "src": [
-        "rkc"
+        "akc"
       ],
       "auto": true
     },
@@ -89,6 +89,18 @@
         "akc"
       ],
       "auto": true
+    },
+    "height_cm": {
+      "value": [26.7, 31.8],
+      "src": [
+        "akc"
+      ]
+    },
+    "weight_kg": {
+      "value": [11.3, 17.2],
+      "src": [
+        "akc"
+      ]
     }
   },
   "health": [
@@ -99,6 +111,13 @@
         "rkc"
       ],
       "auto": true
+    },
+    {
+      "condition": "Progressive retinal atrophy (PRA-rcd3)",
+      "note": "An inherited eye condition in the breed; the Royal Kennel Club now requires imported Cardigans and overseas sires to be DNA-proven clear or carriers.",
+      "src": [
+        "rkc"
+      ]
     }
   ],
   "fun_facts": [
@@ -157,12 +176,6 @@
       "src": [
         "ckc"
       ]
-    },
-    {
-      "text": "The Canadian Kennel Club describes it as more closely related to Basset Hounds and Dachshunds.",
-      "src": [
-        "ckc"
-      ]
     }
   ],
   "_extracted": {
@@ -216,6 +229,5 @@
       "Coat": "Medium length but dense as it is double. Outer hairs slightly harsh in texture; never wiry, curly or silky. Lies relatively smooth and is weather resistant. The insulating undercoat is short, soft and thick. A correct coat has short hair on ears, head, the legs; medium hair on body; and slightly longer, thicker hair in ruff, on the backs of the thighs to form \"pants,\" and on the underside of the tail. The coat should not be so exaggerated as to appear fluffy. This breed has a shedding coat, and seasonal lack of undercoat should not be too severely penalized, providing the hair is healthy. Trimming is not allowed except to tidy feet and, if desired, remove whiskers. Soft guard hairs, uniform length, wiry, curly, silky, overly short and/or flat coats are not desired. A distinctly long or fluffy coat is an extremely serious fault."
     }
   },
-  "_review_notes": "Drafted from the FCI standard and Royal Kennel Club page. Height removed: FCI gives only an ideal of 30 cm (single value); FCI gives no weight. Lifespan omitted: RKC 'Over 12 years' is not a range. 2026-12-21: removed single-value height_cm 30 (D-011 addendum 2: one value is not a range).",
-  "_provisional": true
+  "_review_notes": "Drafted from the FCI standard and Royal Kennel Club page. Height removed: FCI gives only an ideal of 30 cm (single value); FCI gives no weight. Lifespan omitted: RKC 'Over 12 years' is not a range. 2026-12-21: removed single-value height_cm 30 (D-011 addendum 2: one value is not a range). Agent review 2026-12-23: 2 fixed, 1 removed, 0 resolved conflicts. Added AKC height 10.5-12.5 in = 26.7-31.8 cm (FCI ideal 30 cm fits) and weight 25-38 lb = 11.3-17.2 kg; removed vague CKC fun fact 'more closely related to Basset Hounds and Dachshunds' (unclear comparison, reads as an ancestry claim); added RKC PRA-rcd3 note. D-028 2026-12-23: levels and lifespan set from AKC."
 }

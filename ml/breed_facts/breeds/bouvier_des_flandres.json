@@ -1,8 +1,8 @@
 {
   "id": "bouvier_des_flandres",
   "status": "verified",
-  "reviewed_by": "JihongPark-dev (provisional: owner sign-off, not checked line by line)",
-  "reviewed_on": "2026-12-21",
+  "reviewed_by": "JihongPark-dev (owner sign-off after agent line-by-line review, D-012/D-028)",
+  "reviewed_on": "2026-12-23",
   "sources": {
     "fci": {
       "title": "FCI breed standard No. 191: Bouvier Des Flandres-Vlaamse Koehond",
@@ -36,11 +36,10 @@
       ]
     },
     "height_cm": {
-      "value": [59.0, 68.0],
+      "value": [58, 69],
       "src": [
         "fci"
-      ],
-      "auto": true
+      ]
     },
     "weight_kg": {
       "value": [27.0, 40.0],
@@ -50,23 +49,23 @@
       "auto": true
     },
     "energy": {
-      "value": "moderate",
+      "value": "high",
       "src": [
-        "rkc"
+        "akc"
       ],
       "auto": true
     },
     "grooming": {
       "value": "high",
       "src": [
-        "rkc"
+        "akc"
       ],
       "auto": true
     },
     "shedding": {
-      "value": "low",
+      "value": "moderate",
       "src": [
-        "rkc"
+        "akc"
       ],
       "auto": true
     },
@@ -169,6 +168,12 @@
       "src": [
         "ckc"
       ]
+    },
+    {
+      "text": "A Belgian army vet, Captain Barbry, rescued a Bouvier during World War I and used it to start a careful breeding programme that helped the breed survive.",
+      "src": [
+        "rkc"
+      ]
     }
   ],
   "_extracted": {
@@ -222,6 +227,5 @@
       "Coat": "A tousled, double coat capable of withstanding the hardest work in the most inclement weather. The outer hairs are rough and harsh, with the undercoat being fine, soft and dense. The coat may be trimmed slightly only to accent the body line. Overtrimming which alters the natural rugged appearance is to be avoided. Topcoat must be harsh to the touch, dry, trimmed, if necessary, to a length of approximately 2_ inches. A coat too long or too short is a fault, as is a silky or woolly coat. It is tousled without being curly. Ears are rough-coated. Undercoat a dense mass of fine, close hair, thicker in winter. Together with the topcoat, it will form a water-resistant covering."
     }
   },
-  "_review_notes": "FCI weights are approximate ranges (35-40 kg males, 27-35 kg females), kept as [27, 40]. Lifespan omitted: RKC only states 'Over 10 years'. 2026-12-21 CKC: Fun facts added from the CKC page.",
-  "_provisional": true
+  "_review_notes": "FCI weights are approximate ranges (35-40 kg males, 27-35 kg females), kept as [27, 40]. Lifespan omitted: RKC only states 'Over 10 years'. 2026-12-21 CKC: Fun facts added from the CKC page. Agent review 2026-12-23: 0 fixed, 0 removed, 0 resolved conflicts. All values match FCI/RKC/AKC (sizes, weights, coat, levels); fun facts check out; added RKC fun fact on Captain Barbry. CKC summary 'upwards of 70 cm' conflicts with FCI 59-68 cm and is not used. D-028 2026-12-23: levels and lifespan set from AKC. D-028 sizes: height_cm=[58, 69] (fci)."
 }

@@ -1,8 +1,8 @@
 {
   "id": "entlebucher",
   "status": "verified",
-  "reviewed_by": "JihongPark-dev (provisional: owner sign-off, not checked line by line)",
-  "reviewed_on": "2026-12-21",
+  "reviewed_by": "JihongPark-dev (owner sign-off after agent line-by-line review, D-012/D-028)",
+  "reviewed_on": "2026-12-23",
   "sources": {
     "fci": {
       "title": "FCI breed standard No. 47: Entlebucher Sennenhund",
@@ -37,21 +37,21 @@
       ]
     },
     "energy": {
-      "value": "moderate",
+      "value": "high",
       "src": [
-        "rkc"
+        "akc"
       ],
       "auto": true
     },
     "grooming": {
       "value": "low",
       "src": [
-        "rkc"
+        "akc"
       ],
       "auto": true
     },
     "height_cm": {
-      "value": [42, 50],
+      "value": [42, 52],
       "src": [
         "fci"
       ]
@@ -105,11 +105,18 @@
         "rkc"
       ],
       "auto": true
+    },
+    {
+      "condition": "Ectopic ureter",
+      "note": "A urinary tract defect reported in the breed; a dog that dribbles urine should be checked by a vet. Breeding dogs should also have hip, elbow, knee and eye checks.",
+      "src": [
+        "ckc"
+      ]
     }
   ],
   "fun_facts": [
     {
-      "text": "Of the four Swiss mountain dog breeds, the Entlebucher is the most compact.",
+      "text": "Of the four Swiss mountain dog breeds, the Entlebucher is the smallest.",
       "src": [
         "fci",
         "rkc",
@@ -219,6 +226,5 @@
       "Coat": "Double coat. Topcoat short, close fitting, harsh and shiny. Undercoat dense; of varying color. Wavy or soft coat tolerated but not preferred. Disqualifying fault: Single coat."
     }
   },
-  "_review_notes": "Drafted from the FCI standard and Royal Kennel Club page. Weight omitted: FCI gives no weight. Height = FCI 42-50 cm (tolerances up to 52/50 cm ignored). Lifespan omitted: RKC only states 'Over 12 years'.",
-  "_provisional": true
+  "_review_notes": "Drafted from the FCI standard and Royal Kennel Club page. Weight omitted: FCI gives no weight. Height = FCI 42-50 cm (tolerances up to 52/50 cm ignored). Lifespan omitted: RKC only states 'Over 12 years'. Agent review 2026-12-23: 1 fixed, 0 removed, 0 resolved conflicts. 'Most compact' -> 'smallest' (all three sources). Added ectopic ureter health note (CKC). D-028 2026-12-23: levels and lifespan set from AKC. D-028 sizes: height_cm=[42, 52] (fci)."
 }

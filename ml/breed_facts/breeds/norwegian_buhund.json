@@ -1,8 +1,8 @@
 {
   "id": "norwegian_buhund",
   "status": "verified",
-  "reviewed_by": "JihongPark-dev (provisional: owner sign-off, not checked line by line)",
-  "reviewed_on": "2026-12-21",
+  "reviewed_by": "JihongPark-dev (owner sign-off after agent line-by-line review, D-012/D-028)",
+  "reviewed_on": "2026-12-23",
   "sources": {
     "fci": {
       "title": "FCI breed standard No. 237: Norsk Buhund",
@@ -51,16 +51,16 @@
       "auto": true
     },
     "energy": {
-      "value": "moderate",
+      "value": "high",
       "src": [
-        "rkc"
+        "akc"
       ],
       "auto": true
     },
     "grooming": {
-      "value": "moderate",
+      "value": "low",
       "src": [
-        "rkc"
+        "akc"
       ],
       "auto": true
     },
@@ -168,7 +168,7 @@
       ]
     }
   ],
-  "_review_notes": "Weight [12, 18] uses FCI 'approximately' ranges (males 14–18, females 12–16 kg). Lifespan omitted: RKC only says 'Over 12 years'.",
+  "_review_notes": "Weight [12, 18] uses FCI 'approximately' ranges (males 14–18, females 12–16 kg). Lifespan omitted: RKC only says 'Over 12 years'. Agent review 2026-12-23: 0 fixed, 0 removed, 0 resolved conflicts. All facts, levels, health screening list and fun facts checked against FCI/RKC/CKC/AKC text; no changes needed. D-028 2026-12-23: levels and lifespan set from AKC.",
   "_extracted": {
     "fci": {
       "brief historical summary": "The Norwegian Buhund can be traced far back in Norwegian history. The breed type has probably existed since before the Viking Age, and is thus more than a thousand years old. Remnants have been found in Viking burial mounds giving evidence of a little spitz type dog living with humans. The word buhund means farmstead dog and is mentioned in The Norse King Sagas by Snorri Sturlason. One of the stories there is about when Olav Tryggvason was in Ireland and met a farmer and his very clever Buhund Vige. Olav was so impressed by the dog's herding abilities and wanted him. The farmer gave the dog to Olav, and in exchange he received a gold ring and Olav's friendship. The Buhund is a versatile all-round breed, but for the farmer it has been mostly used as a guard and herding dog. The first standard was approved by the Norwegian Kennel Club in 1926.",
@@ -218,6 +218,5 @@
       "General Appearance": "The Norwegian Buhund is a herding dog. It is a typical northern breed, a little under medium size and squarely built, with a tightly curled tail carried over the back. The head is wedge-shaped and not too heavy, with prick ears. As it is extremely intelligent by nature, consistent training is needed from early puppyhood. The Buhund has a lot of energy, strength and stamina. This self-appointed watchdog is also content lying at your feet at the end of the day. Broken teeth and honorable scars incurred in the line of herding duty are acceptable.",
       "Coat": "Outer coat is thick and hard, but rather smooth lying. The under coat is soft and dense. The coat on the head and front of the legs is comparatively short. The coat on the neck, chest and back of thighs is longer."
     }
-  },
-  "_provisional": true
+  }
 }

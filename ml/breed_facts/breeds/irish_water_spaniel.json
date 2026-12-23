@@ -1,8 +1,8 @@
 {
   "id": "irish_water_spaniel",
   "status": "verified",
-  "reviewed_by": "JihongPark-dev (provisional: owner sign-off, not checked line by line)",
-  "reviewed_on": "2026-12-21",
+  "reviewed_by": "JihongPark-dev (owner sign-off after agent line-by-line review, D-012/D-028)",
+  "reviewed_on": "2026-12-23",
   "sources": {
     "fci": {
       "title": "FCI breed standard No. 124: Irish Water Spaniel",
@@ -53,31 +53,25 @@
       ]
     },
     "energy": {
-      "value": "high",
+      "value": "moderate",
       "src": [
-        "rkc"
+        "akc"
       ],
       "auto": true
     },
     "grooming": {
       "value": "moderate",
       "src": [
-        "rkc"
+        "akc"
       ],
       "auto": true
     },
     "shedding": {
       "value": "low",
       "src": [
-        "rkc"
+        "akc"
       ],
       "auto": true
-    },
-    "lifespan_years": {
-      "value": [10, 12],
-      "src": [
-        "ckc"
-      ]
     },
     "barking": {
       "value": "low",
@@ -92,6 +86,19 @@
         "akc"
       ],
       "auto": true
+    },
+    "weight_kg": {
+      "value": [20.4, 30.8],
+      "src": [
+        "akc"
+      ]
+    },
+    "lifespan_years": {
+      "value": [12, 13],
+      "src": [
+        "akc"
+      ],
+      "auto": true
     }
   },
   "health": [
@@ -102,6 +109,13 @@
         "rkc"
       ],
       "auto": true
+    },
+    {
+      "condition": "Cancer",
+      "note": "The breed club reports cancer as the most common cause of death in the breed.",
+      "src": [
+        "ckc"
+      ]
     }
   ],
   "fun_facts": [
@@ -151,12 +165,6 @@
       "text": "Suggested ancestors include the French Barbet, the extinct English Water Spaniel and the Poodle, once a water retriever itself.",
       "src": [
         "rkc"
-      ]
-    },
-    {
-      "text": "In the late 1100s dogs in southern Ireland were known as Rat-tail, Whip-tail or Shannon Spaniels.",
-      "src": [
-        "ckc"
       ]
     },
     {
@@ -216,6 +224,5 @@
       "Coat": "Proper coat is of vital importance to protect the dog while working. The coat on the face is short and smooth framed by the distinctive topknot and ears of long, loose curls. The coat on the throat is smooth forming a V-shaped patch from the back of the lower jaw behind the beard to the breastbone. The remainder of the neck, body and base of the tail are covered with dense, tight, crisp curls. The remainder of the coat on the tail is short and smooth coated. Forelegs are covered down to the feet with curls or waves all around. The hind legs are also abundantly covered with curls or waves except that the hair is short and smooth on the front of the legs below the hocks. Feet are well clothed with hair. Dogs may be shown in natural coat or trimmed. However, no dog should be groomed or trimmed so excessively as to obscure the curl or texture of the coat."
     }
   },
-  "_review_notes": "Drafted from the FCI standard. Only the FCI standard is cited (no RKC page cached). Weight omitted: FCI gives no weight. No lifespan source. 2026-12-21 CKC: Lifespan 10-12 years added from the CKC Health section ('expected lifespan 10-12 years'); a vet source would be better. CKC dates Irish water-dog names to the late 1100s, FCI's earliest record is around 1600 (not a direct conflict).",
-  "_provisional": true
+  "_review_notes": "Drafted from the FCI standard. Only the FCI standard is cited (no RKC page cached). Weight omitted: FCI gives no weight. No lifespan source. 2026-12-21 CKC: Lifespan 10-12 years added from the CKC Health section ('expected lifespan 10-12 years'); a vet source would be better. CKC dates Irish water-dog names to the late 1100s, FCI's earliest record is around 1600 (not a direct conflict).\nAgent review 2026-12-23: 0 fixed, 2 removed, 2 resolved conflicts. Removed CKC 'late 1100s Rat-tail/Shannon Spaniel names' fun fact: it contradicts FCI, which dates the first Irish reference to water dogs to 1600. Lifespan removed: CKC 10-12, AKC 12-13 and RKC 'Under 10 years' disagree. Added weight 20.4-30.8 kg from AKC (45-68 lb) and a CKC cancer note. D-028 2026-12-23: levels and lifespan set from AKC."
 }

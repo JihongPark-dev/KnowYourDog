@@ -1,8 +1,8 @@
 {
   "id": "silky_terrier",
   "status": "verified",
-  "reviewed_by": "JihongPark-dev (provisional: owner sign-off, not checked line by line)",
-  "reviewed_on": "2026-12-21",
+  "reviewed_by": "JihongPark-dev (owner sign-off after agent line-by-line review, D-012/D-028)",
+  "reviewed_on": "2026-12-23",
   "sources": {
     "fci": {
       "title": "FCI breed standard No. 236: Australian Silky Terrier",
@@ -37,23 +37,22 @@
       ]
     },
     "height_cm": {
-      "value": [23.0, 26.0],
+      "value": [22.9, 25.4],
       "src": [
-        "fci"
-      ],
-      "auto": true
+        "akc"
+      ]
     },
     "energy": {
-      "value": "low",
+      "value": "moderate",
       "src": [
-        "rkc"
+        "akc"
       ],
       "auto": true
     },
     "grooming": {
-      "value": "high",
+      "value": "moderate",
       "src": [
-        "rkc"
+        "akc"
       ],
       "auto": true
     },
@@ -98,7 +97,15 @@
       "auto": true
     }
   },
-  "health": [],
+  "health": [
+    {
+      "condition": "Recommended health screening",
+      "note": "The Canadian breed club suggests a yearly eye exam by a canine eye specialist and a kneecap (patella) check by your vet. Ask the breeder for results.",
+      "src": [
+        "ckc"
+      ]
+    }
+  ],
   "fun_facts": [
     {
       "text": "It was developed mainly from the Australian Terrier and the Yorkshire Terrier.",
@@ -205,6 +212,5 @@
       "General Appearance": "The Silky Terrier is a true \"toy terrier\". He is moderately low set, slightly longer than tall, of refined bone structure, but of sufficient substance to suggest the ability to hunt and kill domestic rodents. His coat is silky in texture, parted from the stop to the tail and presents a well groomed but not sculptured appearance. His inquisitive nature and joy of life make him an ideal companion."
     }
   },
-  "_review_notes": "Height [23, 26] is the FCI male range; females 'can be slightly less' (no figure). No weight figure given. RKC lifespan 'Over 12 years' is not a range.",
-  "_provisional": true
+  "_review_notes": "Height [23, 26] is the FCI male range; females 'can be slightly less' (no figure). No weight figure given. RKC lifespan 'Over 12 years' is not a range. Agent review 2026-12-23: 0 fixed, 0 removed, 0 resolved conflicts. All items checked; height kept as the FCI male range (females 'slightly less', no figure). Added a CKC screening note (eyes, patellas). D-028 2026-12-23: levels and lifespan set from AKC. D-028 sizes: height_cm=[22.9, 25.4] (akc)."
 }

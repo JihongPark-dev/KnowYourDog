@@ -1,8 +1,8 @@
 {
   "id": "chihuahua",
   "status": "verified",
-  "reviewed_by": "JihongPark-dev (provisional: owner sign-off, not checked line by line)",
-  "reviewed_on": "2026-12-20",
+  "reviewed_by": "JihongPark-dev (owner sign-off after agent line-by-line review, D-012/D-028)",
+  "reviewed_on": "2026-12-23",
   "sources": {
     "fci": {
       "title": "FCI breed standard No. 218: Chihuahueño",
@@ -56,16 +56,16 @@
       ]
     },
     "energy": {
-      "value": "low",
+      "value": "high",
       "src": [
-        "rkc"
+        "akc"
       ],
       "auto": true
     },
     "grooming": {
       "value": "low",
       "src": [
-        "rkc"
+        "akc"
       ],
       "auto": true
     },
@@ -96,16 +96,21 @@
         "akc"
       ],
       "auto": true
+    },
+    "height_cm": {
+      "value": [12.7, 20.3],
+      "src": [
+        "akc"
+      ]
     }
   },
   "health": [
     {
       "condition": "Recommended health screening",
-      "note": "Breeding dogs of this breed are recommended to have: Breathing testing (for brachycephalic obstructive airway syndrome (BOAS)) using the KC Respiratory Function Grading scheme.; Eye testing using the BVA/KC/ISDS Eye Scheme. Ask the breeder for results.",
+      "note": "Breeding dogs of this breed are recommended to have: Breathing testing (for brachycephalic obstructive airway syndrome (BOAS)) using the KC Respiratory Function Grading scheme; Eye testing using the BVA/KC/ISDS Eye Scheme. Ask the breeder for results.",
       "src": [
         "rkc"
-      ],
-      "auto": true
+      ]
     }
   ],
   "fun_facts": [
@@ -174,7 +179,7 @@
   "_review_links": [
     "https://en.wikipedia.org/wiki/Chihuahua_(dog_breed)"
   ],
-  "_review_notes": "Drafted from the FCI standard (no RKC page cached). Height omitted: the FCI standard judges this breed by weight only. Lifespan, energy, shedding and grooming need a trusted source (e.g. RKC page / vet source). 2026-12-21: RKC page is the smooth coat variety; only breed-wide facts used. 2026-12-21 CKC: Fun facts added from the CKC page.",
+  "_review_notes": "Drafted from the FCI standard (no RKC page cached). Height omitted: the FCI standard judges this breed by weight only. Lifespan, energy, shedding and grooming need a trusted source (e.g. RKC page / vet source). 2026-12-21: RKC page is the smooth coat variety; only breed-wide facts used. 2026-12-21 CKC: Fun facts added from the CKC page. Agent review 2026-12-23: 1 fixed, 0 removed, 0 resolved conflicts. Screening note punctuation. D-028 2026-12-23: levels and lifespan set from AKC. D-028 sizes: height_cm=[12.7, 20.3] (akc).",
   "_extracted": {
     "fci": {
       "brief historical summary": "The Chihuahua is regarded as the smallest pedigree dog in the world and carries the name of the largest state of the Mexican Republic (Chihuahua). One assumes that these dogs used to live in the wild and, at the time of the Toltec civilization, were captured and domesticated by the natives. Representations of a Toy dog called « Techichi » which lived in Tula, were used as decorations on town architecture. These statues are very similar to the present-day Chihuahua.",
@@ -225,6 +230,5 @@
       "General Appearance": "A graceful, alert, swift-moving compact little dog with saucy expression, and with terrier-like qualities of temperament.",
       "Coat": "In the Smooth Coats, the coat should be of soft texture, close and glossy. (Heavier coats with undercoats permissible.) Coat placed well over body with ruff on neck preferred, and more scanty on head and ears. Hair on tail preferred furry. In Long Coats, the coat should be of a soft texture, either flat or slightly wavy, with undercoat preferred. Ears - Fringed. Tail - Full and long (as a plume). Feathering on feet and legs, pants on hind legs and large ruff on the neck desired and preferred. (The Chihuahua should be groomed only to create a neat appearance.) Disqualification - In Long Coats, too thin coat that resembles bareness."
     }
-  },
-  "_provisional": true
+  }
 }

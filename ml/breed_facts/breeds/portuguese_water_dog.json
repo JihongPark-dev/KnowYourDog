@@ -1,8 +1,8 @@
 {
   "id": "portuguese_water_dog",
   "status": "verified",
-  "reviewed_by": "JihongPark-dev (provisional: owner sign-off, not checked line by line)",
-  "reviewed_on": "2026-12-21",
+  "reviewed_by": "JihongPark-dev (owner sign-off after agent line-by-line review, D-012/D-028)",
+  "reviewed_on": "2026-12-23",
   "sources": {
     "fci": {
       "title": "FCI breed standard No. 37: Cão De Água Português",
@@ -37,23 +37,23 @@
       ]
     },
     "energy": {
-      "value": "moderate",
+      "value": "high",
       "src": [
-        "rkc"
+        "akc"
       ],
       "auto": true
     },
     "grooming": {
       "value": "high",
       "src": [
-        "rkc"
+        "akc"
       ],
       "auto": true
     },
     "shedding": {
       "value": "low",
       "src": [
-        "rkc"
+        "akc"
       ],
       "auto": true
     },
@@ -106,11 +106,10 @@
   "health": [
     {
       "condition": "Recommended health screening",
-      "note": "Breeding dogs of this breed are recommended to have: DNA test for Gangliosidosis (GM1); DNA test for Progressive -  retinal atrophy (EOPRA); DNA test for progressive retinal atrophy (prcd-PRA); Elbow testing (for elbow dysplasia) using the BVA/KC Elbow Dysplasia Scheme; Hip testing (for hip dysplasia) using the BVA/KC Hip Dysplasia Scheme. Ask the breeder for results.",
+      "note": "Breeding dogs of this breed are recommended to have: DNA test for Gangliosidosis (GM1); DNA test for early-onset progressive retinal atrophy (EOPRA); DNA test for progressive retinal atrophy (prcd-PRA); Elbow testing (for elbow dysplasia) using the BVA/KC Elbow Dysplasia Scheme; Hip testing (for hip dysplasia) using the BVA/KC Hip Dysplasia Scheme. Ask the breeder for results.",
       "src": [
         "rkc"
-      ],
-      "auto": true
+      ]
     }
   ],
   "fun_facts": [
@@ -172,9 +171,10 @@
       ]
     },
     {
-      "text": "Its coat doesn't shed, and many dog-allergy sufferers find they can tolerate it.",
+      "text": "Its coat hardly sheds, and many people with dog allergies find they can tolerate it.",
       "src": [
-        "ckc"
+        "ckc",
+        "akc"
       ]
     }
   ],
@@ -226,6 +226,5 @@
       "Coat": "A profuse, thickly planted coat of strong, healthy hair, covering the whole body evenly, except where the forearm meets the brisket and in the groin area, where it is thinner. No undercoat, mane or ruff. There are two varieties of coat: Curly - Compact, cylindrical curls, somewhat lusterless. The hair on the ears is sometimes wavy. Wavy - Falling gently in waves, not curls, and with a slight sheen."
     }
   },
-  "_review_notes": "RKC lifespan 'Over 10 years' is not a range. 2026-12-21 CKC: CKC dates the breed's decline to the early 1900s (saved in the 1930s), whereas RKC says numbers fell sharply in the 1950s-60s; both kept, reviewer to check.",
-  "_provisional": true
+  "_review_notes": "RKC lifespan 'Over 10 years' is not a range. 2026-12-21 CKC: CKC dates the breed's decline to the early 1900s (saved in the 1930s), whereas RKC says numbers fell sharply in the 1950s-60s; both kept, reviewer to check. Agent review 2026-12-23: 3 fixed, 0 removed, 2 resolved conflicts. Energy: RKC 'up to 1 hour' band read as moderate conflicted with AKC 5/5, CKC 'robust and tireless' and FCI 'resistant to fatigue'; set high (AKC + CKC). Cleaned garbled EOPRA test name in the screening note. Coat fun fact softened from 'doesn't shed' to 'hardly sheds' (AKC: low-shedding). Decline dates: CKC (early 1900s, saved in the 1930s) and RKC (sharp fall in the 1950s-60s) describe two separate declines, so both fun facts kept. D-028 2026-12-23: levels and lifespan set from AKC."
 }

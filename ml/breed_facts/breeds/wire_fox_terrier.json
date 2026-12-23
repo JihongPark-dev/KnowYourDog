@@ -1,8 +1,8 @@
 {
   "id": "wire_fox_terrier",
   "status": "verified",
-  "reviewed_by": "JihongPark-dev (provisional: owner sign-off, not checked line by line)",
-  "reviewed_on": "2026-12-21",
+  "reviewed_by": "JihongPark-dev (owner sign-off after agent line-by-line review, D-012/D-028)",
+  "reviewed_on": "2026-12-23",
   "sources": {
     "fci": {
       "title": "FCI breed standard No. 169: Fox Terrier (Wire)",
@@ -30,23 +30,23 @@
       "auto": true
     },
     "bred_for": {
-      "value": "Terrier descended from the hunt terriers",
+      "value": "Hunt terrier that drove foxes out of hiding during foxhunts",
       "src": [
-        "fci",
-        "rkc"
+        "rkc",
+        "ckc"
       ]
     },
     "energy": {
-      "value": "moderate",
+      "value": "high",
       "src": [
-        "rkc"
+        "akc"
       ],
       "auto": true
     },
     "grooming": {
       "value": "moderate",
       "src": [
-        "rkc"
+        "akc"
       ],
       "auto": true
     },
@@ -89,6 +89,12 @@
         "akc"
       ],
       "auto": true
+    },
+    "weight_kg": {
+      "value": [6.8, 8.2],
+      "src": [
+        "akc"
+      ]
     }
   },
   "health": [
@@ -109,7 +115,7 @@
       ]
     },
     {
-      "text": "The Smooth Fox Terrier was established first, but from about 1900 the Wire surged ahead to become the more popular of the two.",
+      "text": "The Smooth Fox Terrier came first and stayed the more popular coat until about 1920, when the Wire overtook it.",
       "src": [
         "rkc"
       ]
@@ -211,6 +217,5 @@
       "Coat": "The best coats appear to be broken, the hairs having a tendency to twist, and are of dense, wiry texture - like coconut matting - the hairs growing so closely and strongly together that, when parted with the fingers, the skin cannot be seen. At the base of these stiff hairs is a shorter growth of finer and softer hair - termed the undercoat. The coat on the sides is never quite so hard as that on the back and quarters. Some of the hardest coats are \"crinkly\" or slightly waved, but a curly coat is very objectionable."
     }
   },
-  "_review_notes": "Drafted from FCI No. 169 and the Royal Kennel Club page. Height removed: FCI gives only 'not exceeding 39 cm'. Weight removed: FCI gives only an ideal 8.25 kg for males. Lifespan omitted: RKC only says 'Over 12 years'. 2026-12-21: removed single-value height_cm 39, weight_kg 8.25 (D-011 addendum 2: one value is not a range). 2026-12-21 CKC: CKC says the two Fox Terrier coats 'were classified as separate breeds until 1878' (wording unclear); RKC says all coats were shown together until Wires got their own classes in the 1870s. Not used.",
-  "_provisional": true
+  "_review_notes": "Drafted from FCI No. 169 and the Royal Kennel Club page. Height removed: FCI gives only 'not exceeding 39 cm'. Weight removed: FCI gives only an ideal 8.25 kg for males. Lifespan omitted: RKC only says 'Over 12 years'. 2026-12-21: removed single-value height_cm 39, weight_kg 8.25 (D-011 addendum 2: one value is not a range). 2026-12-21 CKC: CKC says the two Fox Terrier coats 'were classified as separate breeds until 1878' (wording unclear); RKC says all coats were shown together until Wires got their own classes in the 1870s. Not used. Agent review 2026-12-23: 3 fixed, 0 removed, 0 resolved conflicts. Popularity fun fact was wrong ('from about 1900 the Wire surged ahead'); RKC says the Smooth was more popular until 1920. bred_for rewritten (was 'Terrier descended from the hunt terriers'); added weight 6.8-8.2 kg from AKC (15-18 lb; fits FCI's 8.25 kg ideal for males). Earlier CKC/RKC show-class wording conflict stays unused. D-028 2026-12-23: levels and lifespan set from AKC."
 }

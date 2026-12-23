@@ -1,8 +1,8 @@
 {
   "id": "toy_poodle",
   "status": "verified",
-  "reviewed_by": "JihongPark-dev (provisional: owner sign-off, not checked line by line)",
-  "reviewed_on": "2026-12-20",
+  "reviewed_by": "JihongPark-dev (owner sign-off after agent line-by-line review, D-012/D-028)",
+  "reviewed_on": "2026-12-23",
   "sources": {
     "fci": {
       "title": "FCI breed standard No. 172: Caniche",
@@ -35,7 +35,7 @@
       ]
     },
     "height_cm": {
-      "value": [24, 28],
+      "value": [23, 28],
       "src": [
         "fci"
       ]
@@ -55,26 +55,29 @@
     "trainability": {
       "value": "high",
       "src": [
-        "fci"
+        "akc"
       ]
     },
     "energy": {
-      "value": "moderate",
+      "value": "high",
       "src": [
-        "rkc"
-      ]
+        "akc"
+      ],
+      "auto": true
     },
     "shedding": {
       "value": "low",
       "src": [
-        "rkc"
-      ]
+        "akc"
+      ],
+      "auto": true
     },
     "grooming": {
       "value": "high",
       "src": [
-        "rkc"
-      ]
+        "akc"
+      ],
+      "auto": true
     },
     "lifespan_years": {
       "value": [10, 18],
@@ -89,6 +92,12 @@
         "akc"
       ],
       "auto": true
+    },
+    "weight_kg": {
+      "value": [1.8, 2.7],
+      "src": [
+        "akc"
+      ]
     }
   },
   "health": [
@@ -164,7 +173,7 @@
       ]
     }
   ],
-  "_review_notes": "Drafted from the FCI standard and Royal Kennel Club page. Height from the FCI Toy variety only (24-28 cm; -1 cm tolerance ignored). FCI (standard No. 172) gives France as country of origin, but the RKC page says the Poodle originates in Germany; origin kept as France (FCI), reviewer to decide. FCI gives no weight for any variety. Lifespan omitted: RKC only states 'over 12 years' (not a range); add from a vet source (e.g. VetCompass) if available. 2026-12-21 CKC: CKC gives water-retrieving origins in France, Germany and Russia (adds to the FCI France vs RKC Germany conflict). CKC size: at or under 10 in (25.4 cm), vs FCI 24-28 cm.",
+  "_review_notes": "Drafted from the FCI standard and Royal Kennel Club page. Height from the FCI Toy variety only (24-28 cm; -1 cm tolerance ignored). FCI (standard No. 172) gives France as country of origin, but the RKC page says the Poodle originates in Germany; origin kept as France (FCI), reviewer to decide. FCI gives no weight for any variety. Lifespan omitted: RKC only states 'over 12 years' (not a range); add from a vet source (e.g. VetCompass) if available. 2026-12-21 CKC: CKC gives water-retrieving origins in France, Germany and Russia (adds to the FCI France vs RKC Germany conflict). CKC size: at or under 10 in (25.4 cm), vs FCI 24-28 cm. Agent review 2026-12-23: 2 fixed, 0 removed, 2 resolved conflicts. trainability re-cited to AKC (score 5; FCI gives no rating); added weight 1.8-2.7 kg from AKC (4-6 lb); origin conflict settled as France (FCI wins; RKC Germany / CKC France-Germany-Russia not used); height kept from FCI 24-28 cm over CKC 'at or under 10 in'. D-028 2026-12-23: levels and lifespan set from AKC. D-028 sizes: height_cm=[23, 28] (fci).",
   "_extracted": {
     "fci": {
       "brief historical summary": "Etymologically, the French word “ caniche ” (Poodle) comes from “ cane ”, the French word for a female duck. In other countries, the name of the breed is associated with splashing around in water. Originally, this dog was used for wildfowling. It descends from the Barbet of which it has conserved many characteristics. In 1743, it was called the “ caniche ”: the female of the barbet in French. Thereafter the Barbet and the Caniche (Poodle) were gradually separated. Breeders worked hard to obtain original subjects. The Poodle became very popular as a companion dog because of its friendly, joyful and loyal character and also because of its four sizes and different colours which everyone can choose according to preference.",
@@ -213,6 +222,5 @@
       "General Appearance": "That of a very active, intelligent and elegant-appearing dog, squarely built, well proportioned, moving soundly and carrying himself proudly. Properly clipped in the traditional fashion and carefully groomed, the Poodle has about him an air of distinction and dignity peculiar to himself.",
       "Coat": "Curly: of naturally harsh texture, dense throughout. (2) Corded: hanging in tight even cords of varying length; longer on mane or body coat, head, and ears; shorter on puffs, bracelets, and pompons. (b) Clip - A Poodle under 12 months may be shown in the \"Puppy\" clip."
     }
-  },
-  "_provisional": true
+  }
 }

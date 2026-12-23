@@ -1,8 +1,8 @@
 {
   "id": "bedlington_terrier",
   "status": "verified",
-  "reviewed_by": "JihongPark-dev (provisional: owner sign-off, not checked line by line)",
-  "reviewed_on": "2026-12-21",
+  "reviewed_by": "JihongPark-dev (owner sign-off after agent line-by-line review, D-012/D-028)",
+  "reviewed_on": "2026-12-23",
   "sources": {
     "fci": {
       "title": "FCI breed standard No. 9: Bedlington Terrier",
@@ -43,23 +43,23 @@
       "auto": true
     },
     "energy": {
-      "value": "moderate",
+      "value": "high",
       "src": [
-        "rkc"
+        "akc"
       ],
       "auto": true
     },
     "grooming": {
-      "value": "low",
+      "value": "moderate",
       "src": [
-        "rkc"
+        "akc"
       ],
       "auto": true
     },
     "shedding": {
       "value": "low",
       "src": [
-        "rkc"
+        "akc"
       ],
       "auto": true
     },
@@ -95,6 +95,12 @@
         "akc"
       ],
       "auto": true
+    },
+    "height_cm": {
+      "value": [38.1, 44.5],
+      "src": [
+        "akc"
+      ]
     }
   },
   "health": [
@@ -219,6 +225,5 @@
       "Coat": "A very distinctive mixture of hard and soft hair standing well out from the skin. Crisp to the touch but not wiry, having a tendency to curl, especially on the head and face. When in show trim must not exceed 1 inch on body; hair on legs is slightly longer."
     }
   },
-  "_review_notes": "Height removed: FCI gives only 'about 41 cm' (bitches slightly less, dogs slightly more). Lifespan omitted: RKC only states 'Over 10 years'. 2026-12-21: removed single-value height_cm 41 (D-011 addendum 2: one value is not a range).",
-  "_provisional": true
+  "_review_notes": "Height removed: FCI gives only 'about 41 cm' (bitches slightly less, dogs slightly more). Lifespan omitted: RKC only states 'Over 10 years'. 2026-12-21: removed single-value height_cm 41 (D-011 addendum 2: one value is not a range). Agent review 2026-12-23: 0 fixed, 0 removed, 0 resolved conflicts. All items match FCI/RKC/CKC/AKC (weight 8-10 kg FCI). D-028 2026-12-23: levels and lifespan set from AKC. D-028 sizes: height_cm=[38.1, 44.5] (akc)."
 }

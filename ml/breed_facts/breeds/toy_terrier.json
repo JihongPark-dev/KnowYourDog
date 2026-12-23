@@ -1,8 +1,8 @@
 {
   "id": "toy_terrier",
   "status": "verified",
-  "reviewed_by": "JihongPark-dev (provisional: owner sign-off, not checked line by line)",
-  "reviewed_on": "2026-12-21",
+  "reviewed_by": "JihongPark-dev (owner sign-off after agent line-by-line review, D-012/D-028)",
+  "reviewed_on": "2026-12-23",
   "sources": {
     "fci": {
       "title": "FCI breed standard No. 13: English Toy Terrier",
@@ -24,7 +24,8 @@
     "bred_for": {
       "value": "Toy companion with terrier roots in rat catching",
       "src": [
-        "fci"
+        "fci",
+        "rkc"
       ]
     },
     "height_cm": {
@@ -96,7 +97,7 @@
       ]
     },
     {
-      "text": "The two middle toes of the front feet are noticeably longer than the others.",
+      "text": "The two middle toes of its front feet are a little longer than the others.",
       "src": [
         "fci"
       ]
@@ -153,6 +154,5 @@
       "At Royal Kennel Club Pet Insurance, we want you to focus on getting the best possible treatment for your dog without worrying about the cost."
     ]
   },
-  "_review_notes": "Thin sources: FCI No. 13 (English Toy Terrier, Black & Tan) only; no RKC page cached. Check that our 'toy_terrier' class really means the English Toy Terrier (the ImageNet 'toy terrier' label may cover other toy terriers). Sizes are FCI's ideal ranges. FCI gives no utilisation line: bred_for is from the temperament section (rat pit). No lifespan or health source yet.",
-  "_provisional": true
+  "_review_notes": "Thin sources: FCI No. 13 (English Toy Terrier, Black & Tan) only; no RKC page cached. Check that our 'toy_terrier' class really means the English Toy Terrier (the ImageNet 'toy terrier' label may cover other toy terriers). Sizes are FCI's ideal ranges. FCI gives no utilisation line: bred_for is from the temperament section (rat pit). No lifespan or health source yet. Agent review 2026-12-23: 2 fixed, 0 removed, 0 resolved conflicts. Toe fun fact toned down ('noticeably' -> 'a little'; FCI says 'rather longer'); bred_for also cites RKC (rat pits). RKC page is now cached (earlier 'no RKC page' note is outdated); RKC lifespan is only 'over 12 years', so still no lifespan."
 }

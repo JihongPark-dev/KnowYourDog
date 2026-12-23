@@ -1,8 +1,8 @@
 {
   "id": "kuvasz",
   "status": "verified",
-  "reviewed_by": "JihongPark-dev (provisional: owner sign-off, not checked line by line)",
-  "reviewed_on": "2026-12-21",
+  "reviewed_by": "JihongPark-dev (owner sign-off after agent line-by-line review, D-012/D-028)",
+  "reviewed_on": "2026-12-23",
   "sources": {
     "fci": {
       "title": "FCI breed standard No. 54: Kuvasz",
@@ -63,14 +63,14 @@
     "energy": {
       "value": "moderate",
       "src": [
-        "rkc"
+        "akc"
       ],
       "auto": true
     },
     "grooming": {
-      "value": "moderate",
+      "value": "low",
       "src": [
-        "rkc"
+        "akc"
       ],
       "auto": true
     },
@@ -103,7 +103,15 @@
       "auto": true
     }
   },
-  "health": [],
+  "health": [
+    {
+      "condition": "Hip dysplasia",
+      "note": "The Canadian Kennel Club calls the breed generally healthy but notes hip dysplasia can occur; it says ethical breeders hip-test breeding dogs. Ask the breeder for results.",
+      "src": [
+        "ckc"
+      ]
+    }
+  ],
   "fun_facts": [
     {
       "text": "Its ancestors arrived in the Carpathian basin with the Magyars, guarding their flocks against predators and thieves.",
@@ -168,7 +176,7 @@
       ]
     }
   ],
-  "_review_notes": "FCI only (no RKC page). Weight added from FCI (males 48–62, females 37–50 kg). No lifespan source.",
+  "_review_notes": "FCI only (no RKC page). Weight added from FCI (males 48–62, females 37–50 kg). No lifespan source. Agent review 2026-12-23: 0 fixed, 0 removed, 0 resolved conflicts; 1 health note added (CKC hip dysplasia). Earlier 'no RKC page' note is outdated (RKC energy/grooming are cited). All items checked. D-028 2026-12-23: levels and lifespan set from AKC.",
   "_extracted": {
     "fci": {
       "brief historical summary": "The Kuvasz is a long established, ancient Hungarian Shepherd Dog. His ancestors came into the Carpathian basin at the time of occupation by the Magyars. These dogs were needed to watch and guard their flocks against beasts of prey and thieves. Because of his hunting instinct, the Kuvasz was the preferred hunting dog at the time of King Matthias Corvinus. Since the decline in stock-herding, he has much less been used for his original duties and he has settled in villages and later even in towns.",
@@ -219,6 +227,5 @@
       "General Appearance": "A working dog of larger size, sturdily built, well balanced, neither lanky nor cobby. White in color with no markings. Medium boned, well muscled, without the slightest hint of bulkiness or lethargy. Impresses the eye with strength and activity combined with light-footedness, moves freely on strong legs.",
       "Coat": "The Kuvasz has a double coat, formed by guard hair and fine undercoat. The texture of the coat is medium coarse. The coat ranges from quite wavy to straight. Distribution follows a definite pattern over the body regardless of coat type. The head, muzzle, ears and paws are covered with short, smooth hair. The neck has a mane that extends to and covers the chest. Coat on the front of the forelegs up to the elbows and the hind legs below the thighs is short and smooth. The backs of the forelegs are feathered to the pastern with hair 2 to 3 inches long. The body and sides of the thighs are covered with a medium length coat. The back of the thighs and the entire tail are covered with hair 4 to 6 inches long. It is natural for the Kuvasz to lose most of the long coat during hot weather. Full luxuriant coat comes in seasonally, depending on climate."
     }
-  },
-  "_provisional": true
+  }
 }

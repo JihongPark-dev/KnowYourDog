@@ -1,8 +1,8 @@
 {
   "id": "rhodesian_ridgeback",
   "status": "verified",
-  "reviewed_by": "JihongPark-dev (provisional: owner sign-off, not checked line by line)",
-  "reviewed_on": "2026-12-21",
+  "reviewed_by": "JihongPark-dev (owner sign-off after agent line-by-line review, D-012/D-028)",
+  "reviewed_on": "2026-12-23",
   "sources": {
     "fci": {
       "title": "FCI breed standard No. 146: Rhodesian Ridgeback",
@@ -36,23 +36,22 @@
       ]
     },
     "weight_kg": {
-      "value": [32.0, 36.5],
+      "value": [31.8, 38.6],
       "src": [
-        "fci"
-      ],
-      "auto": true
+        "akc"
+      ]
     },
     "energy": {
-      "value": "high",
+      "value": "moderate",
       "src": [
-        "rkc"
+        "akc"
       ],
       "auto": true
     },
     "grooming": {
       "value": "low",
       "src": [
-        "rkc"
+        "akc"
       ],
       "auto": true
     },
@@ -111,6 +110,13 @@
         "rkc"
       ],
       "auto": true
+    },
+    {
+      "condition": "Dermoid sinus",
+      "note": "A genetic defect present from birth that is reported in the breed. The Canadian Kennel Club says breeders should check every puppy for it, because it can cause harm unless it is surgically removed.",
+      "src": [
+        "ckc"
+      ]
     }
   ],
   "fun_facts": [
@@ -135,7 +141,7 @@
       ]
     },
     {
-      "text": "It is the only registered breed native to southern Africa.",
+      "text": "It is currently the only registered breed native to southern Africa.",
       "src": [
         "fci",
         "ckc"
@@ -228,6 +234,5 @@
       "Coat": "The hallmark of this breed is the ridge on the back which is formed by the hair growing in the opposite direction to the rest of the coat. The ridge must be regarded as the characteristic feature of the breed. The ridge should be clearly defined, tapering and symmetrical. It should start immediately behind the shoulders and continue to a point between the prominence of the hips and should contain two identical crowns (whorls) directly opposite each other."
     }
   },
-  "_review_notes": "FCI weight is a single value per sex (males 36.5 kg, females 32 kg), used as [32, 36.5]. FCI calls the ancestral dogs 'Hottentot', RKC 'Khoikhoi'; fun fact uses Khoikhoi. RKC lifespan 'Over 10 years' is not a range. 2026-12-21 CKC: Fun facts added from the CKC page.",
-  "_provisional": true
+  "_review_notes": "FCI weight is a single value per sex (males 36.5 kg, females 32 kg), used as [32, 36.5]. FCI calls the ancestral dogs 'Hottentot', RKC 'Khoikhoi'; fun fact uses Khoikhoi. RKC lifespan 'Over 10 years' is not a range. 2026-12-21 CKC: Fun facts added from the CKC page. Agent review 2026-12-23: 1 fixed, 0 removed, 0 resolved conflicts. 'Only registered breed native to southern Africa' now says 'currently', as FCI ('presently') and CKC do. Added CKC-sourced dermoid sinus note (breeder puppy check). Sizes, levels, screening list and other fun facts match FCI/RKC/CKC/AKC. D-028 2026-12-23: levels and lifespan set from AKC. D-028 sizes: weight_kg=[31.8, 38.6] (akc)."
 }

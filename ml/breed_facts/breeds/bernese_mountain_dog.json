@@ -1,8 +1,8 @@
 {
   "id": "bernese_mountain_dog",
   "status": "verified",
-  "reviewed_by": "JihongPark-dev (provisional: owner sign-off, not checked line by line)",
-  "reviewed_on": "2026-12-20",
+  "reviewed_by": "JihongPark-dev (owner sign-off after agent line-by-line review, D-012/D-028)",
+  "reviewed_on": "2026-12-23",
   "sources": {
     "fci": {
       "title": "FCI breed standard No. 45: Berner Sennenhund",
@@ -42,16 +42,16 @@
       ]
     },
     "energy": {
-      "value": "moderate",
+      "value": "high",
       "src": [
-        "rkc"
+        "akc"
       ],
       "auto": true
     },
     "grooming": {
       "value": "moderate",
       "src": [
-        "rkc"
+        "akc"
       ],
       "auto": true
     },
@@ -94,6 +94,12 @@
         "akc"
       ],
       "auto": true
+    },
+    "weight_kg": {
+      "value": [31.8, 52.2],
+      "src": [
+        "akc"
+      ]
     }
   },
   "health": [
@@ -104,6 +110,13 @@
         "rkc"
       ],
       "auto": true
+    },
+    {
+      "condition": "Cancer",
+      "note": "The Canadian Kennel Club calls cancer a serious concern in this breed.",
+      "src": [
+        "ckc"
+      ]
     }
   ],
   "fun_facts": [
@@ -114,7 +127,7 @@
       ]
     },
     {
-      "text": "Bernese pulled carts for local weavers and carried milk and cheese for farmers.",
+      "text": "Bernese pulled carts for local weavers and hauled milk and cheese carts for farmers.",
       "src": [
         "rkc"
       ]
@@ -154,12 +167,18 @@
       "src": [
         "ckc"
       ]
+    },
+    {
+      "text": "Some say the white mark on its chest stands for the cross on the Swiss flag.",
+      "src": [
+        "rkc"
+      ]
     }
   ],
   "_review_links": [
     "https://en.wikipedia.org/wiki/Bernese_Mountain_Dog"
   ],
-  "_review_notes": "Drafted from the FCI standard and Royal Kennel Club page. Weight omitted: FCI gives no weight. Lifespan omitted: RKC only states 'Under 10 years' (not a range); add from a vet source.",
+  "_review_notes": "Drafted from the FCI standard and Royal Kennel Club page. Weight omitted: FCI gives no weight. Lifespan omitted: RKC only states 'Under 10 years' (not a range); add from a vet source. Agent review 2026-12-23: 1 fixed, 0 removed, 0 resolved conflicts; 1 health item (CKC: cancer) and 1 fun fact (RKC: Swiss-cross chest mark) added. Fun fact said Bernese 'carried' milk and cheese; RKC says they pulled milk and cheese carts. Lifespan 7-10 from AKC. D-028 2026-12-23: levels and lifespan set from AKC. D-028 sizes: weight_kg=[31.8, 52.2] (akc).",
   "_extracted": {
     "fci": {
       "brief historical summary": "The Bernese Mountain Dog is a farm dog of ancestral origin which was used as a guard and draught dog and for driving cattle in the prealpine regions and in the midland areas around Bern. Originally, he was named “Dürrbächler” according to the name of the hamlet and of the inn of Dürrbach, near Riggisberg in the Canton Bern where these long-haired tricoloured farm dogs were especially numerous. In 1902, 1904 and 1907 specimen of this breed had already been exhibited at dog shows, and in 1907 some breeders of the region of Burgdorf decided to promote the pure breeding of these dogs by founding the “Schweizerischer Dürrbach-Klub”, and fixing the characteristic traits of the breed. In 1910, at a show in Burgdorf where many farmers of that region brought their Dürrbächler dogs to, already 107 specimens were shown. From that day onward this dog, renamed “Bernese Mountain Dog” following the example of the other breeds of Swiss Mountain Dogs, became rapidly appreciated all over Switzerland and in the neighbouring parts of Germany. Today the Bernese Mountain Dog is well known and appreciated all over the world as a family dog thanks to its striking tricoloured coat and its great adaptability.",
@@ -207,6 +226,5 @@
       "General Appearance": "The Bernese Mountain Dog is a striking. tri-colored, large dog. He is sturdy and balanced. He is intelligent, strong and agile enough to do the draft and droving work for which he was used in the mountainous regions of his origin. Male dogs appear masculine, while bitches are distinctly feminine.",
       "Coat": "The coat is thick, moderately long and slightly wavy or straight. It has a bright natural sheen. Extremely curly or extremely dull-looking coats are undesirable. The Bernese Mountain Dog is shown in natural coat and undue trimming is to be discouraged."
     }
-  },
-  "_provisional": true
+  }
 }

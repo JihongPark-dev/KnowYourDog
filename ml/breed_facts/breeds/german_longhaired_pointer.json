@@ -1,8 +1,8 @@
 {
   "id": "german_longhaired_pointer",
   "status": "verified",
-  "reviewed_by": "JihongPark-dev (provisional: owner sign-off, not checked line by line)",
-  "reviewed_on": "2026-12-21",
+  "reviewed_by": "JihongPark-dev (owner sign-off after agent line-by-line review, D-012/D-028)",
+  "reviewed_on": "2026-12-23",
   "sources": {
     "fci": {
       "title": "FCI breed standard No. 117: Deutsch Langhaar",
@@ -38,14 +38,14 @@
     "energy": {
       "value": "high",
       "src": [
-        "rkc"
+        "akc"
       ],
       "auto": true
     },
     "grooming": {
-      "value": "moderate",
+      "value": "low",
       "src": [
-        "rkc"
+        "akc"
       ],
       "auto": true
     },
@@ -94,6 +94,12 @@
         "akc"
       ],
       "auto": true
+    },
+    "weight_kg": {
+      "value": [24.9, 36.3],
+      "src": [
+        "akc"
+      ]
     }
   },
   "health": [
@@ -122,7 +128,8 @@
     {
       "text": "No German pointing breed is rarer; Setter and Spaniel blood is thought to have given it its long coat.",
       "src": [
-        "rkc"
+        "rkc",
+        "ckc"
       ]
     },
     {
@@ -214,6 +221,5 @@
       "Summary": "A good way to describe the German Longhaired Pointer is that, in appearance, it’s Continental Europe’s version of a Setter: a pointing dog with full tail and a long coat with dense guard hairs and a moderate undercoat. One noteworthy difference is the GLP’s affection for swimming and, therefore, waterfowl hunting. Coat color reflects the […]"
     }
   },
-  "_review_notes": "Drafted from the FCI standard and Royal Kennel Club page. Weight removed: FCI only gives an average of 30 kg (auto value was [30, 30]). Height added from FCI limits (60-70 males, 58-66 females). Lifespan omitted: RKC only states 'Over 10 years'. 2026-12-21: removed single-value weight_kg 30 (D-011 addendum 2: one value is not a range).",
-  "_provisional": true
+  "_review_notes": "Drafted from the FCI standard and Royal Kennel Club page. Weight removed: FCI only gives an average of 30 kg (auto value was [30, 30]). Height added from FCI limits (60-70 males, 58-66 females). Lifespan omitted: RKC only states 'Over 10 years'. 2026-12-21: removed single-value weight_kg 30 (D-011 addendum 2: one value is not a range).\nAgent review 2026-12-23: 1 fixed, 0 removed, 0 resolved conflicts. Rarest-pointer fun fact now also cites CKC (which says 'rarest'); added weight 24.9-36.3 kg from AKC (55-80 lb), as FCI gives only an average. D-028 2026-12-23: levels and lifespan set from AKC."
 }

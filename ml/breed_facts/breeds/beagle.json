@@ -1,8 +1,8 @@
 {
   "id": "beagle",
   "status": "verified",
-  "reviewed_by": "JihongPark-dev (provisional: owner sign-off, not checked line by line)",
-  "reviewed_on": "2026-12-20",
+  "reviewed_by": "JihongPark-dev (owner sign-off after agent line-by-line review, D-012/D-028)",
+  "reviewed_on": "2026-12-23",
   "sources": {
     "fci": {
       "title": "FCI breed standard No. 161: Beagle",
@@ -44,16 +44,16 @@
       ]
     },
     "energy": {
-      "value": "moderate",
+      "value": "high",
       "src": [
-        "rkc"
+        "akc"
       ],
       "auto": true
     },
     "grooming": {
       "value": "low",
       "src": [
-        "rkc"
+        "akc"
       ],
       "auto": true
     },
@@ -64,7 +64,7 @@
       ]
     },
     "coat": {
-      "value": "Short, dense, weatherproof coat in many hound colours, often tricolour; tail tip is white",
+      "value": "Short, dense, weatherproof coat; tricolour or other hound colours such as lemon and white or red and white; tail tip is white",
       "src": [
         "fci"
       ]
@@ -167,7 +167,7 @@
   "_review_links": [
     "https://en.wikipedia.org/wiki/Beagle"
   ],
-  "_review_notes": "Drafted from the FCI standard and Royal Kennel Club page. Wikidata weight removed: FCI gives no weight. Lifespan omitted: RKC only states 'Over 12 years' (not a range); add from a vet source (e.g. VetCompass).",
+  "_review_notes": "Drafted from the FCI standard and Royal Kennel Club page. Wikidata weight removed: FCI gives no weight. Lifespan omitted: RKC only states 'Over 12 years' (not a range); add from a vet source (e.g. VetCompass). Agent review 2026-12-23: 1 fixed, 0 removed, 0 resolved conflicts. coat reworded to the FCI colour list ('often tricolour' was not stated). Other items match FCI/RKC/CKC/AKC. D-028 2026-12-23: levels and lifespan set from AKC.",
   "_extracted": {
     "fci": {
       "brief historical summary": "The Beagle, said to have been bred down from the larger Foxhound to hunt with men on foot, preferably after the hare. He is still used in packs, very often organised by institutions, including colleges and schools. A bustling, eager little dog, full of enthusiasm and vigour, ever ready for any activity which involves him. Everything about the breed gives the impression of athleticism and there is no better sight than a Beagle pack in full pursuit, their heads down to the scent, their sterns up in rigid order as they concentrate on the chase. During the reigns of King Henry VIII and Queen Elizabeth I there were wirehaired Beagles, some of which were small enough to be carried in the pocket of a hunting jacket. Size has increased over the years but smaller versions of the breed, called ‘pocket Beagles’, are sometimes born.",
@@ -214,6 +214,5 @@
       "General Appearance": "A miniature Foxhound, solid and big for his inches, with the wear-and-tear look of the hound that can last in the chase and follow his quarry to the death.",
       "Coat": "A close, hard, hound coat of medium length. Defects-A short, thin coat, or of a soft quality."
     }
-  },
-  "_provisional": true
+  }
 }

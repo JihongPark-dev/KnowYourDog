@@ -1,8 +1,8 @@
 {
   "id": "bearded_collie",
   "status": "verified",
-  "reviewed_by": "JihongPark-dev (provisional: owner sign-off, not checked line by line)",
-  "reviewed_on": "2026-12-21",
+  "reviewed_by": "JihongPark-dev (owner sign-off after agent line-by-line review, D-012/D-028)",
+  "reviewed_on": "2026-12-23",
   "sources": {
     "fci": {
       "title": "FCI breed standard No. 271: Bearded Collie",
@@ -43,16 +43,16 @@
       ]
     },
     "energy": {
-      "value": "moderate",
+      "value": "high",
       "src": [
-        "rkc"
+        "akc"
       ],
       "auto": true
     },
     "grooming": {
       "value": "high",
       "src": [
-        "rkc"
+        "akc"
       ],
       "auto": true
     },
@@ -95,6 +95,12 @@
         "akc"
       ],
       "auto": true
+    },
+    "weight_kg": {
+      "value": [20.4, 24.9],
+      "src": [
+        "akc"
+      ]
     }
   },
   "health": [
@@ -123,15 +129,16 @@
       ]
     },
     {
-      "text": "The modern Beardie largely traces back to G. Olive Willison, whose puppy Jeannie was paired with a dog called Bailey in the 1940s.",
+      "text": "The modern Beardie largely traces back to G. Olive Willison's Bothkennar kennels, founded on her bitch Jeannie and a dog called Bailey in the 1940s.",
       "src": [
-        "fci"
+        "fci",
+        "rkc"
       ]
     },
     {
-      "text": "Mrs Willison's Bothkennar kennels set the mould for the modern Bearded Collie.",
+      "text": "The 1940s revival began by accident: Mrs Willison asked a Scottish farmer for a working Shetland Sheepdog, and the puppy she got turned out to be a Bearded Collie.",
       "src": [
-        "fci"
+        "rkc"
       ]
     },
     {
@@ -221,6 +228,5 @@
       "Coat": "The coat is double with the undercoat soft, furry and close. The outercoat is flat, harsh, strong and shaggy, free from wooliness and curl, although a slight wave is permissible. The coat falls naturally to either side but must never be artificially parted. The length and density of the hair are sufficient to provide a protective coat and to enhance the shape of the dog, but not so profuse as to obscure the natural lines of the body. The dog should be shown as naturally as is consistent with good grooming but the coat must not be trimmed in any way. On the head, the bridge of the nose is sparsely covered with hair which is slightly longer on the sides to cover the lips. From the cheeks, the lower lips and under the chin, the coat increases in length towards the chest, forming the typical beard. An excessively long, silky coat or one which has been trimmed in any way must be severely penalized."
     }
   },
-  "_review_notes": "No weight in FCI. Lifespan omitted: RKC only states 'Over 12 years'.",
-  "_provisional": true
+  "_review_notes": "No weight in FCI. Lifespan omitted: RKC only states 'Over 12 years'. Agent review 2026-12-23: 2 fixed, 0 removed, 0 resolved conflicts. Merged the two Bothkennar fun facts (duplicates) and replaced one with the RKC story of how Jeannie arrived by mistake. D-028 2026-12-23: levels and lifespan set from AKC. D-028 sizes: weight_kg=[20.4, 24.9] (akc)."
 }

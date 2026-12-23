@@ -1,8 +1,8 @@
 {
   "id": "briard",
   "status": "verified",
-  "reviewed_by": "JihongPark-dev (provisional: owner sign-off, not checked line by line)",
-  "reviewed_on": "2026-12-21",
+  "reviewed_by": "JihongPark-dev (owner sign-off after agent line-by-line review, D-012/D-028)",
+  "reviewed_on": "2026-12-23",
   "sources": {
     "fci": {
       "title": "FCI breed standard No. 113: Berger De Brie",
@@ -44,16 +44,16 @@
       "auto": true
     },
     "energy": {
-      "value": "high",
+      "value": "moderate",
       "src": [
-        "rkc"
+        "akc"
       ],
       "auto": true
     },
     "grooming": {
       "value": "high",
       "src": [
-        "rkc"
+        "akc"
       ],
       "auto": true
     },
@@ -89,16 +89,29 @@
         "akc"
       ],
       "auto": true
+    },
+    "weight_kg": {
+      "value": [24.9, 45.4],
+      "src": [
+        "akc"
+      ]
     }
   },
   "health": [
     {
       "condition": "Recommended health screening",
-      "note": "Breeding dogs of this breed are recommended to have: DNA test for congenital sensory night blindness (CSNB); Hip testing (for hip dysplasia) using the BVA/KC Hip Dysplasia Scheme. Ask the breeder for results.",
+      "note": "Breeding dogs of this breed are recommended to have: DNA test for congenital stationary night blindness (CSNB); Hip testing (for hip dysplasia) using the BVA/KC Hip Dysplasia Scheme. Ask the breeder for results.",
       "src": [
         "rkc"
       ],
       "auto": true
+    },
+    {
+      "condition": "Congenital stationary night blindness (CSNB)",
+      "note": "An inherited eye condition in the breed; the Royal Kennel Club now requires imported Briards and overseas sires to be DNA-proven clear or carriers.",
+      "src": [
+        "rkc"
+      ]
     }
   ],
   "fun_facts": [
@@ -216,6 +229,5 @@
       "Coat": "The outer coat is coarse, hard and dry (making a dry rasping sound between the fingers). It lies down flat, falling naturally in long, slightly waving locks, having the sheen of good health. On the shoulders the length of the hair is generally six inches or more. The undercoat is fine and tight on all the body. The head is well covered with hair which lies down, forming a natural part in the center. The eyebrows do not lie flat but, instead, arch up and out in a curve that lightly veils the eyes. The hair is never so abundant that it masks the form of the head or completely covers the eyes."
     }
   },
-  "_review_notes": "Drafted from the FCI standard and Royal Kennel Club page. Lifespan omitted: RKC only states 'Over 10 years' (not a range). FCI gives no weight.",
-  "_provisional": true
+  "_review_notes": "Drafted from the FCI standard and Royal Kennel Club page. Lifespan omitted: RKC only states 'Over 10 years' (not a range). FCI gives no weight. Agent review 2026-12-23: 3 fixed, 0 removed, 0 resolved conflicts. Added AKC weight 55-100 lb = 24.9-45.4 kg; corrected CSNB name to 'congenital stationary night blindness' (RKC page has both, 'stationary' is correct); added RKC CSNB registration-rule note. Other values and fun facts check out. D-028 2026-12-23: levels and lifespan set from AKC."
 }

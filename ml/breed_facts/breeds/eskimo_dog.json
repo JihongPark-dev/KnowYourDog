@@ -1,8 +1,8 @@
 {
   "id": "eskimo_dog",
   "status": "verified",
-  "reviewed_by": "JihongPark-dev (provisional: owner sign-off, not checked line by line)",
-  "reviewed_on": "2026-12-21",
+  "reviewed_by": "JihongPark-dev (owner sign-off after agent line-by-line review, D-012/D-028)",
+  "reviewed_on": "2026-12-23",
   "sources": {
     "fci": {
       "title": "FCI breed standard No. 211: Canadian Eskimo Dog",
@@ -53,19 +53,19 @@
     "energy": {
       "value": "high",
       "src": [
-        "rkc"
+        "akc"
       ],
       "auto": true
     },
     "grooming": {
-      "value": "low",
+      "value": "high",
       "src": [
-        "rkc"
+        "akc"
       ],
       "auto": true
     },
     "temperament": {
-      "value": "Tough and hard-working; quietly friendly with adults and strongly pack-minded",
+      "value": "Tough and hard-working; gentle and affectionate, quietly friendly even with strangers; strongly pack-minded",
       "src": [
         "fci"
       ]
@@ -136,7 +136,8 @@
     {
       "text": "Faster Siberian Huskies for sled racing, then snowmobiles in the 1960s, pushed it toward extinction until the Canadian Kennel Club and others stepped in.",
       "src": [
-        "rkc"
+        "rkc",
+        "ckc"
       ]
     },
     {
@@ -216,6 +217,5 @@
       "Summary": "The AKC is the recognized and trusted expert in breed, health and training information for dogs."
     }
   },
-  "_review_notes": "Drafted from the FCI standard and Royal Kennel Club page. Lifespan omitted: RKC only states 'Over 10 years'. RKC lists coat length 'Short' while FCI describes a 7-15 cm outer coat; coat text follows FCI.",
-  "_provisional": true
+  "_review_notes": "Drafted from the FCI standard and Royal Kennel Club page. Lifespan omitted: RKC only states 'Over 10 years'. RKC lists coat length 'Short' while FCI describes a 7-15 cm outer coat; coat text follows FCI.\nAgent review 2026-12-23: 2 fixed, 0 removed, 0 resolved conflicts. Temperament reworded to match FCI (friendly with people generally, not only adults); added CKC citation to the decline/rescue fun fact. D-028 2026-12-23: levels and lifespan set from AKC."
 }

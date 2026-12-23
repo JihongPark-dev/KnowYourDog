@@ -1,8 +1,8 @@
 {
   "id": "havanese",
   "status": "verified",
-  "reviewed_by": "JihongPark-dev (provisional: owner sign-off, not checked line by line)",
-  "reviewed_on": "2026-12-20",
+  "reviewed_by": "JihongPark-dev (owner sign-off after agent line-by-line review, D-012/D-028)",
+  "reviewed_on": "2026-12-23",
   "sources": {
     "fci": {
       "title": "FCI breed standard No. 250: Bichon Havanais",
@@ -35,7 +35,7 @@
       ]
     },
     "height_cm": {
-      "value": [23, 27],
+      "value": [21, 29],
       "src": [
         "fci"
       ]
@@ -55,26 +55,30 @@
     "trainability": {
       "value": "high",
       "src": [
-        "fci"
-      ]
+        "akc"
+      ],
+      "auto": true
     },
     "energy": {
-      "value": "low",
+      "value": "moderate",
       "src": [
-        "rkc"
-      ]
+        "akc"
+      ],
+      "auto": true
     },
     "shedding": {
       "value": "low",
       "src": [
-        "rkc"
-      ]
+        "akc"
+      ],
+      "auto": true
     },
     "grooming": {
-      "value": "high",
+      "value": "moderate",
       "src": [
-        "rkc"
-      ]
+        "akc"
+      ],
+      "auto": true
     },
     "lifespan_years": {
       "value": [14, 16],
@@ -89,6 +93,12 @@
         "akc"
       ],
       "auto": true
+    },
+    "weight_kg": {
+      "value": [3.2, 5.9],
+      "src": [
+        "akc"
+      ]
     }
   },
   "health": [
@@ -158,7 +168,7 @@
       ]
     }
   ],
-  "_review_notes": "Drafted from the FCI standard and Royal Kennel Club page. Lifespan omitted: RKC only states 'over 12 years' (not a range); add from a vet source (e.g. VetCompass) if available.",
+  "_review_notes": "Drafted from the FCI standard and Royal Kennel Club page. Lifespan omitted: RKC only states 'over 12 years' (not a range); add from a vet source (e.g. VetCompass) if available.\nAgent review 2026-12-23: 1 fixed, 0 removed, 0 resolved conflicts. Trainability now also cites AKC (score 4/5) alongside FCI's 'easy to train'. Added weight 3.2-5.9 kg from AKC (7-13 lb). D-028 2026-12-23: levels and lifespan set from AKC. D-028 sizes: height_cm=[21, 29] (fci).",
   "_extracted": {
     "fci": {
       "brief historical summary": "The breed comes from the Western Mediterranean region and has developed along the Spanish and Italian coastal region. It would seem that these dogs were imported early in Cuba by ocean navigating Italian captains. Erroneously, the most frequent brown colour of these dogs (tobacco) gave birth to the legend which would mean it to be a breed originating from Havana, capital of Cuba. The political events however have led to the total disappearance of the old blood lines of the Havanese in Cuba; apparently a few dogs could be successfully smuggled out from Cuba; their descendants have survived in the U.S.A.",
@@ -206,6 +216,5 @@
       "General Appearance": "The Havanese is a small, sturdy dog of immense charm. The native dog of Cuba, he is beloved as a friendly, intelligent and playful companion. He is slightly longer than tall, with a long, untrimmed, double coat. The Havanese has a short upper arm with moderate shoulder layback and a straight topline that rises slightly from the withers to the croup. The plumed tail is carried arched forward up over the back. The unique springy gait is a result of the breed's structure and playful, spirited personality. These characteristics of temperament, coat, structure and gait are essential to type.",
       "Coat": "Silky to the touch, the coat is soft and light in texture in both outer and undercoat, although the outer coat carries slightly more weight. The coat is long, abundant and wavy. It stands off the body slightly, but flows with movement. An ideal coat will permit the natural lines of the dog to be seen. Puppy coat may be shorter and have a softer texture than adult coat. The coat may be corded. Corded coats will naturally separate into wavy sections in young dogs and will in time develop into cords. Adult corded dogs will be completely covered with a full coat of tassel-like cords."
     }
-  },
-  "_provisional": true
+  }
 }

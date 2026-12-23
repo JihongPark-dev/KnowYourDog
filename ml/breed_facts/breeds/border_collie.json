@@ -1,8 +1,8 @@
 {
   "id": "border_collie",
   "status": "verified",
-  "reviewed_by": "JihongPark-dev (provisional: owner sign-off, not checked line by line)",
-  "reviewed_on": "2026-12-20",
+  "reviewed_by": "JihongPark-dev (owner sign-off after agent line-by-line review, D-012/D-028)",
+  "reviewed_on": "2026-12-23",
   "sources": {
     "fci": {
       "title": "FCI breed standard No. 297: Border Collie",
@@ -34,14 +34,14 @@
     "energy": {
       "value": "high",
       "src": [
-        "rkc"
+        "akc"
       ],
       "auto": true
     },
     "grooming": {
       "value": "moderate",
       "src": [
-        "rkc"
+        "akc"
       ],
       "auto": true
     },
@@ -84,6 +84,18 @@
         "akc"
       ],
       "auto": true
+    },
+    "height_cm": {
+      "value": [45.7, 55.9],
+      "src": [
+        "akc"
+      ]
+    },
+    "weight_kg": {
+      "value": [13.6, 24.9],
+      "src": [
+        "akc"
+      ]
     }
   },
   "health": [
@@ -94,6 +106,13 @@
         "rkc"
       ],
       "auto": true
+    },
+    {
+      "condition": "Merle-to-merle breeding",
+      "note": "Two merle parents raise the risk of impaired vision and hearing in puppies; since 2013 the Royal Kennel Club no longer registers puppies from such matings.",
+      "src": [
+        "rkc"
+      ]
     }
   ],
   "fun_facts": [
@@ -131,7 +150,7 @@
   "_review_links": [
     "https://en.wikipedia.org/wiki/Border_Collie"
   ],
-  "_review_notes": "Drafted from the FCI standard and Royal Kennel Club page. Height removed: FCI gives only an ideal 53 cm for males and 'slightly less' for females (not a range). Weight omitted: FCI gives none. Lifespan omitted: RKC only states 'Over 12 years' (not a range); add from a vet source (e.g. VetCompass).",
+  "_review_notes": "Drafted from the FCI standard and Royal Kennel Club page. Height removed: FCI gives only an ideal 53 cm for males and 'slightly less' for females (not a range). Weight omitted: FCI gives none. Lifespan omitted: RKC only states 'Over 12 years' (not a range); add from a vet source (e.g. VetCompass). Agent review 2026-12-23: 2 fixed, 0 removed, 0 resolved conflicts. Added AKC height 18-22 in = 45.7-55.9 cm and weight 30-55 lb = 13.6-24.9 kg (FCI gives only an ideal 53 cm, which fits); added RKC merle-to-merle health note. Other values and fun facts check out. D-028 2026-12-23: levels and lifespan set from AKC.",
   "_extracted": {
     "fci": {
       "general appearance": "Well proportioned, smooth outline showing quality, gracefulness and perfect balance, combined with sufficient substance to give impression of endurance. Any tendency to coarseness or weediness undesirable.",
@@ -168,6 +187,5 @@
       "General Appearance": "The Border Collie is a well balanced, medium-sized dog of athletic appearance, displaying style and agility in equal measure with soundness and strength. Its hard, muscular body conveys the impression of effortless movement and endless endurance. The Border Collie is extremely intelligent, with its keen, alert expression being a very important characteristic of the breed. Any aspect of structure or temperament that would impede the dog's ability to function as a herding dog should be severely faulted. The Border Collie is, and should remain, a natural and unspoiled true working sheepdog whose conformation is described herein. Honorable scars and broken teeth incurred in the line of duty are acceptable.",
       "Coat": "Two varieties are permissible, both having close-fitting, dense, weather resistant double coats with the top coat either straight or wavy and coarser in texture than the undercoat which is soft, short and dense. The rough variety is medium in length without being excessive. Forelegs, haunches, chest and underside are feathered and the coat on face, ears, feet, fronts of legs is short and smooth. The smooth variety is short over entire body, is usually coarser in texture than the rough variety and may have slight feathering on forelegs, haunches, chest and ruff. Neither coat type is preferred over the other. Seasonal shedding is normal and should not be penalized. The Border Collie's purpose as an actively working herding dog shall be clearly evident in its presentation."
     }
-  },
-  "_provisional": true
+  }
 }

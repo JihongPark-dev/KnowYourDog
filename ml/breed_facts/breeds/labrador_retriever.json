@@ -1,8 +1,8 @@
 {
   "id": "labrador_retriever",
   "status": "verified",
-  "reviewed_by": "JihongPark-dev (provisional: owner sign-off, not checked line by line)",
-  "reviewed_on": "2026-12-20",
+  "reviewed_by": "JihongPark-dev (owner sign-off after agent line-by-line review, D-012/D-028)",
+  "reviewed_on": "2026-12-23",
   "sources": {
     "fci": {
       "title": "FCI breed standard No. 122: Labrador Retriever",
@@ -57,14 +57,14 @@
     "energy": {
       "value": "high",
       "src": [
-        "rkc"
+        "akc"
       ],
       "auto": true
     },
     "grooming": {
       "value": "low",
       "src": [
-        "rkc"
+        "akc"
       ],
       "auto": true
     },
@@ -95,6 +95,12 @@
         "akc"
       ],
       "auto": true
+    },
+    "weight_kg": {
+      "value": [24.9, 36.3],
+      "src": [
+        "akc"
+      ]
     }
   },
   "health": [
@@ -128,7 +134,7 @@
       ]
     },
     {
-      "text": "No pedigree breed is more popular, thanks to its versatility: it works as a guide dog, service dog and gundog as well as a family pet.",
+      "text": "The Royal Kennel Club calls it the most popular of all pedigree breeds, thanks to its versatility as a guide dog, service dog, gundog and family pet.",
       "src": [
         "rkc"
       ]
@@ -174,7 +180,7 @@
   "_review_links": [
     "https://en.wikipedia.org/wiki/Labrador_Retriever"
   ],
-  "_review_notes": "Drafted from the FCI standard and/or Royal Kennel Club page. No RKC data cached for this breed (energy/grooming/shedding/lifespan missing). FCI gives no weight; Wikidata lifespan removed (single value, untrusted). No health screening source yet.",
+  "_review_notes": "Drafted from the FCI standard and/or Royal Kennel Club page. No RKC data cached for this breed (energy/grooming/shedding/lifespan missing). FCI gives no weight; Wikidata lifespan removed (single value, untrusted). No health screening source yet. Agent review 2026-12-23: 1 fixed, 0 removed, 0 resolved conflicts; weight added. Popularity fun fact now attributed to RKC (was an unattributed superlative). Weight [24.9, 36.3] kg from AKC 55-80 lb (both sexes). Earlier note is outdated: RKC data and health tests are now cited. D-028 2026-12-23: levels and lifespan set from AKC.",
   "_extracted": {
     "fci": {
       "brief historical summary": "It is popularly thought that the Labrador Retriever originated on the coast of Newfoundland where fishermen were seen to use a dog of similar appearance to retrieve fish. An excellent water dog, his weather-resistant coat and unique tail, likened to that of an otter because of its shape, emphasise this trait. Comparatively speaking, the Labrador is not a very old breed, its breed club having been formed in 1916 and the Yellow Labrador Club having been founded in 1925. It was in field trialling that the Labrador found early fame, having been originally introduced to these shores in the late 1800s by Col Peter Hawker and the Earl of Malmesbury. It was a dog called Malmesbury Tramp which was described by Lorna, Countess Howe as one of the ‘tap roots’ of the modern Labrador.",
@@ -227,6 +233,5 @@
       "General Appearance": "The Labrador Retriever is a strongly built, medium-sized, short-coupled, dog possessing a sound, athletic, well-balanced conformation that enables it to function as a retrieving gun dog; the substance and soundness to hunt waterfowl or upland game for long hours under difficult conditions; the character and quality to win in the show ring; and the temperament to be a family companion. Physical features and mental characteristics should denote a dog bred to perform as an efficient Retriever of game with a stable temperament suitable for a variety of pursuits beyond the hunting environment. The most distinguishing characteristics of the Labrador Retriever are its short, dense, weather resistant coat; an \"otter\" tail; a clean-cut head with broad back skull and moderate stop; powerful jaws; and its \"kind,\" friendly eyes, expressing character, intelligence and good temperament.",
       "Coat": "The coat is a distinctive feature of the Labrador Retriever. It should be short, straight and very dense, giving a fairly hard feeling to the hand. The Labrador should have a soft, weather-resistant undercoat that provides protection from water, cold and all types of ground cover. A slight wave down the back is permissible."
     }
-  },
-  "_provisional": true
+  }
 }

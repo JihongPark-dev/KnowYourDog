@@ -1,8 +1,8 @@
 {
   "id": "cairn_terrier",
   "status": "verified",
-  "reviewed_by": "JihongPark-dev (provisional: owner sign-off, not checked line by line)",
-  "reviewed_on": "2026-12-21",
+  "reviewed_by": "JihongPark-dev (owner sign-off after agent line-by-line review, D-012/D-028)",
+  "reviewed_on": "2026-12-23",
   "sources": {
     "fci": {
       "title": "FCI breed standard No. 4: Cairn Terrier",
@@ -53,14 +53,14 @@
     "energy": {
       "value": "moderate",
       "src": [
-        "rkc"
+        "akc"
       ],
       "auto": true
     },
     "grooming": {
-      "value": "moderate",
+      "value": "low",
       "src": [
-        "rkc"
+        "akc"
       ],
       "auto": true
     },
@@ -71,7 +71,7 @@
       ]
     },
     "coat": {
-      "value": "Weather-resistant double coat: harsh outer coat, soft short undercoat; cream, wheaten, red, grey or brindle",
+      "value": "Weather-resistant double coat: harsh outer coat, soft short undercoat; cream, wheaten, red, grey or nearly black, often brindled",
       "src": [
         "fci"
       ]
@@ -177,6 +177,12 @@
       "src": [
         "ckc"
       ]
+    },
+    {
+      "text": "Its standard calls for a head shorter and wider than that of any other terrier, giving it a foxy look.",
+      "src": [
+        "akc"
+      ]
     }
   ],
   "_extracted": {
@@ -227,6 +233,5 @@
       "Coat": "Hard and weather-resistant. Must be double-coated with profuse harsh outer coat and short, soft, close furry undercoat."
     }
   },
-  "_review_notes": "Drafted from the FCI standard and Royal Kennel Club page. FCI sizes are 'approximately' 28-31 cm and 'ideally' 6-7.5 kg (kept as ranges). Lifespan omitted: RKC 'Over 10 years' is not a range.",
-  "_provisional": true
+  "_review_notes": "Drafted from the FCI standard and Royal Kennel Club page. FCI sizes are 'approximately' 28-31 cm and 'ideally' 6-7.5 kg (kept as ranges). Lifespan omitted: RKC 'Over 10 years' is not a range. Agent review 2026-12-23: 1 fixed, 0 removed, 0 resolved conflicts. Coat colours corrected to FCI (cream, wheaten, red, grey or nearly black; brindling allowed - 'brindle' alone was imprecise and 'nearly black' was missing); added AKC head-shape fun fact. Sizes and levels check out. D-028 2026-12-23: levels and lifespan set from AKC."
 }

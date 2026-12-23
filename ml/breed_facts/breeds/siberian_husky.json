@@ -1,8 +1,8 @@
 {
   "id": "siberian_husky",
   "status": "verified",
-  "reviewed_by": "JihongPark-dev (provisional: owner sign-off, not checked line by line)",
-  "reviewed_on": "2026-12-20",
+  "reviewed_by": "JihongPark-dev (owner sign-off after agent line-by-line review, D-012/D-028)",
+  "reviewed_on": "2026-12-23",
   "sources": {
     "fci": {
       "title": "FCI breed standard No. 270: Siberian Husky",
@@ -40,7 +40,8 @@
       "value": "Northeast Siberia (FCI breed country: U.S.A.)",
       "src": [
         "fci",
-        "rkc"
+        "rkc",
+        "ckc"
       ]
     },
     "bred_for": {
@@ -53,14 +54,14 @@
     "energy": {
       "value": "high",
       "src": [
-        "rkc"
+        "akc"
       ],
       "auto": true
     },
     "grooming": {
-      "value": "moderate",
+      "value": "low",
       "src": [
-        "rkc"
+        "akc"
       ],
       "auto": true
     },
@@ -181,7 +182,7 @@
   "_review_links": [
     "https://en.wikipedia.org/wiki/Siberian_Husky"
   ],
-  "_review_notes": "Drafted from the FCI standard and Royal Kennel Club page. FCI lists the U.S.A. as breed country while RKC places the breed's origin in Northeast Siberia; origin wording combines both, reviewer to confirm. Lifespan omitted: RKC only states 'over 10 years' (not a range); add from a vet source (e.g. VetCompass) if available.",
+  "_review_notes": "Drafted from the FCI standard and Royal Kennel Club page. FCI lists the U.S.A. as breed country while RKC places the breed's origin in Northeast Siberia; origin wording combines both, reviewer to confirm. Lifespan omitted: RKC only states 'over 10 years' (not a range); add from a vet source (e.g. VetCompass) if available. Agent review 2026-12-23: 0 fixed, 0 removed, 1 resolved conflicts. Origin conflict (FCI breed country U.S.A. vs RKC/CKC northeast Siberia) settled: the existing wording states both, now also citing CKC. All other items checked; no changes needed. D-028 2026-12-23: levels and lifespan set from AKC.",
   "_extracted": {
     "fci": {
       "temperament": "The characteristic temperament of the Siberian Husky is friendly and gentle, but also alert and outgoing. He does not display the possessive qualities of the guard dog, nor is he overly suspicious of strangers or aggressive with other dogs. Some measure of reserve and dignity may be expected in the mature dog. His intelligence, tractability, and eager disposition make him an agreeable companion and willing worker.",
@@ -229,6 +230,5 @@
       "General Appearance": "The Siberian Husky is a medium-sized working dog, quick and light on his feet and free and graceful in action. His moderately compact and well furred body, erect ears and brush tail suggest his Northern heritage. His characteristic gait is smooth and seemingly effortless. He performs his original function in harness most capably, carrying a light load at a moderate speed over great distances. His body proportions and form reflect this basic balance of power, speed and endurance.",
       "Coat": "The coat of the Siberian Husky is double and medium in length, giving a well furred appearance, but is never so long as to obscure the clean-cut outline of the dog. The undercoat is soft and dense and of sufficient length to support the outer coat. The guard hairs of the outer coat are straight and somewhat smooth lying, never harsh nor standing straight off from the body. It should be noted that the absence of the undercoat during the shedding season is normal. Trimming of whiskers and fur between the toes and around the feet to present a neater appearance is permissible."
     }
-  },
-  "_provisional": true
+  }
 }

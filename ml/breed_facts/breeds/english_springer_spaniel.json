@@ -1,8 +1,8 @@
 {
   "id": "english_springer_spaniel",
   "status": "verified",
-  "reviewed_by": "JihongPark-dev (provisional: owner sign-off, not checked line by line)",
-  "reviewed_on": "2026-12-20",
+  "reviewed_by": "JihongPark-dev (owner sign-off after agent line-by-line review, D-012/D-028)",
+  "reviewed_on": "2026-12-23",
   "sources": {
     "fci": {
       "title": "FCI breed standard No. 125: English Springer Spaniel",
@@ -50,14 +50,14 @@
     "energy": {
       "value": "high",
       "src": [
-        "rkc"
+        "akc"
       ],
       "auto": true
     },
     "grooming": {
-      "value": "moderate",
+      "value": "low",
       "src": [
-        "rkc"
+        "akc"
       ],
       "auto": true
     },
@@ -88,6 +88,18 @@
         "akc"
       ],
       "auto": true
+    },
+    "height_cm": {
+      "value": [48.3, 50.8],
+      "src": [
+        "akc"
+      ]
+    },
+    "weight_kg": {
+      "value": [18.1, 22.7],
+      "src": [
+        "akc"
+      ]
     }
   },
   "health": [
@@ -98,6 +110,13 @@
         "rkc"
       ],
       "auto": true
+    },
+    {
+      "condition": "Ear infections",
+      "note": "Commonly reported because of the long, hanging ear flaps; weekly ear cleaning helps. Seizure disorders and allergies are also reported in the breed.",
+      "src": [
+        "ckc"
+      ]
     }
   ],
   "fun_facts": [
@@ -108,16 +127,17 @@
       ]
     },
     {
-      "text": "It is the tallest and raciest of all the British land spaniels.",
+      "text": "It stands highest on the leg and is the raciest in build of all the British land spaniels.",
       "src": [
         "fci",
         "ckc"
       ]
     },
     {
-      "text": "It was once called the Norfolk Spaniel, because the Duke of Norfolk was said to have developed it.",
+      "text": "It was once known as the Norfolk Spaniel, a name linked either to the Duke of Norfolk or to the county where the type was developed.",
       "src": [
-        "rkc"
+        "rkc",
+        "ckc"
       ]
     },
     {
@@ -163,8 +183,7 @@
       ]
     }
   ],
-  "_review_notes": "2026-12-21: file restored from the built assets/data/breed_facts.json after an accidental truncation; original review notes were lost. RKC page added (spaniel-english-springer). FCI gives only 'approximately 51 cm': height left out (rule: single approximate value). 2026-12-21 CKC: RKC fact says the old name 'Norfolk Spaniel' came from the Duke of Norfolk; CKC instead says the type was developed in the counties of Norfolk and Shropshire. Not added as a conflict-free fact; human may want to soften the Duke wording.",
-  "_provisional": true,
+  "_review_notes": "2026-12-21: file restored from the built assets/data/breed_facts.json after an accidental truncation; original review notes were lost. RKC page added (spaniel-english-springer). FCI gives only 'approximately 51 cm': height left out (rule: single approximate value). 2026-12-21 CKC: RKC fact says the old name 'Norfolk Spaniel' came from the Duke of Norfolk; CKC instead says the type was developed in the counties of Norfolk and Shropshire. Not added as a conflict-free fact; human may want to soften the Duke wording. Agent review 2026-12-23: 2 fixed, 0 removed, 1 resolved conflicts. 'Tallest' reworded to the sources' 'highest on the leg'. Norfolk Spaniel name: RKC (Duke) vs CKC (county); fun fact now gives both. Added ear-infection health note (CKC). D-028 2026-12-23: levels and lifespan set from AKC. D-028 sizes: height_cm=[48.3, 50.8] (akc); weight_kg=[18.1, 22.7] (akc).",
   "_extracted": {
     "fci": {
       "brief historical summary": "Breed is of ancient and pure origins, oldest of sporting gundogs; original purpose was finding and springing game for net, falcon or greyhound. Now used to find, flush and retrieve game for gun.",

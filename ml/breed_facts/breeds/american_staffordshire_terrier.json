@@ -1,8 +1,8 @@
 {
   "id": "american_staffordshire_terrier",
   "status": "verified",
-  "reviewed_by": "JihongPark-dev (provisional: owner sign-off, not checked line by line)",
-  "reviewed_on": "2026-12-20",
+  "reviewed_by": "JihongPark-dev (owner sign-off after agent line-by-line review, D-012/D-028)",
+  "reviewed_on": "2026-12-23",
   "sources": {
     "fci": {
       "title": "FCI breed standard No. 286: American Staffordshire Terrier",
@@ -84,9 +84,23 @@
         "akc"
       ],
       "auto": true
+    },
+    "weight_kg": {
+      "value": [18.1, 31.8],
+      "src": [
+        "akc"
+      ]
     }
   },
-  "health": [],
+  "health": [
+    {
+      "condition": "Recommended health screening",
+      "note": "The Canadian Kennel Club says responsible breeders should health-test for hip dysplasia, heart disease, hypothyroidism and cerebellar ataxia, and consider skin problems. Ask the breeder for results.",
+      "src": [
+        "ckc"
+      ]
+    }
+  ],
   "fun_facts": [
     {
       "text": "The AmStaff descends from the bull-and-terrier fighting crosses of the 1800s, which breeders refined into a more peaceable dog.",
@@ -134,7 +148,7 @@
   "_review_links": [
     "https://en.wikipedia.org/wiki/American_Staffordshire_Terrier"
   ],
-  "_review_notes": "FCI standard only (no RKC page; breed not recognised by the RKC). FCI has no history or temperament section, so temperament is from 'general appearance' and no fun facts were added: needs a manual source. Weight omitted: FCI says only 'in proportion to height'. Lifespan and bred_for need a source. 2026-12-21 CKC: Fun facts added from the CKC page.",
+  "_review_notes": "FCI standard only (no RKC page; breed not recognised by the RKC). FCI has no history or temperament section, so temperament is from 'general appearance' and no fun facts were added: needs a manual source. Weight omitted: FCI says only 'in proportion to height'. Lifespan and bred_for need a source. 2026-12-21 CKC: Fun facts added from the CKC page. Agent review 2026-12-23: 1 fixed, 0 removed, 0 resolved conflicts. Added a screening note from the CKC health section (health was empty). Facts and fun facts match FCI/CKC/AKC; the note above about missing fun facts is outdated. D-028 sizes: weight_kg=[18.1, 31.8] (akc).",
   "_extracted": {
     "fci": {
       "general appearance": "The Staffordshire Terrier should give the impression of great strength for his size; a well put together dog, muscular, but agile and graceful, keenly alive to his surroundings. He should be stocky, not long-legged or racy in outline. His courage is proverbial.",
@@ -155,6 +169,5 @@
       "Summary": "The American Staffordshire Terrier, known to their fans as AmStaffs, are smart, confident, good-natured companions. Their courage is proverbial. A responsibly bred, well-socialized AmStaff is a loyal, trustworthy friend to the end.",
       "Coat": "Short, close, stiff to the touch, and glossy."
     }
-  },
-  "_provisional": true
+  }
 }

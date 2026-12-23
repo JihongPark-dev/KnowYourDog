@@ -1,8 +1,8 @@
 {
   "id": "collie",
   "status": "verified",
-  "reviewed_by": "JihongPark-dev (provisional: owner sign-off, not checked line by line)",
-  "reviewed_on": "2026-12-20",
+  "reviewed_by": "JihongPark-dev (owner sign-off after agent line-by-line review, D-012/D-028)",
+  "reviewed_on": "2026-12-23",
   "sources": {
     "fci": {
       "title": "FCI breed standard No. 156: Collie Rough",
@@ -45,14 +45,14 @@
     "energy": {
       "value": "moderate",
       "src": [
-        "rkc"
+        "akc"
       ],
       "auto": true
     },
     "grooming": {
-      "value": "high",
+      "value": "moderate",
       "src": [
-        "rkc"
+        "akc"
       ],
       "auto": true
     },
@@ -95,6 +95,12 @@
         "akc"
       ],
       "auto": true
+    },
+    "weight_kg": {
+      "value": [22.7, 34.0],
+      "src": [
+        "akc"
+      ]
     }
   },
   "health": [
@@ -105,6 +111,22 @@
         "rkc"
       ],
       "auto": true
+    },
+    {
+      "condition": "MDR1 drug sensitivity",
+      "note": "Many Collies carry the MDR1 gene change, which makes them sensitive to some common medicines. A simple DNA test shows whether your dog carries it; share the result with your vet.",
+      "src": [
+        "ckc",
+        "rkc"
+      ]
+    },
+    {
+      "condition": "Collie eye anomaly (CEA)",
+      "note": "An inherited eye condition reported in the breed. Clubs recommend eye-testing puppies and DNA-testing breeding dogs.",
+      "src": [
+        "ckc",
+        "rkc"
+      ]
     }
   ],
   "fun_facts": [
@@ -156,7 +178,7 @@
   "_review_links": [
     "https://en.wikipedia.org/wiki/Collie"
   ],
-  "_review_notes": "Collie (Rough), FCI No. 156. Weight removed (was Wikidata; FCI gives none). Lifespan omitted: RKC only states 'over 12 years' (not a range); add from a vet source. RKC: merle-to-merle puppies not registered (hearing/vision risk) - consider a health note.",
+  "_review_notes": "Collie (Rough), FCI No. 156. Weight removed (was Wikidata; FCI gives none). Lifespan omitted: RKC only states 'over 12 years' (not a range); add from a vet source. RKC: merle-to-merle puppies not registered (hearing/vision risk) - consider a health note. Agent review 2026-12-23: 0 fixed, 0 removed, 0 resolved conflicts. Added 2 health notes (MDR1, CEA) from CKC + RKC screening list. D-028 2026-12-23: levels and lifespan set from AKC. D-028 sizes: weight_kg=[22.7, 34.0] (akc).",
   "_extracted": {
     "fci": {
       "brief historical summary": "The rough and the smooth Collie is the same with the exception of coat length. The breed is thought to have evolved from dogs brought originally to Scotland by the Romans which then mated with native types. Purists may point to subtle differences which have appeared as individual breeders selected stock for future breeding, but the fact remains that the two breeds derived very recently from the same stock and, in truth, share lines which can be found in common to this day. The Rough Collie is the somewhat refined version of the original working collie of the Scottish shepherd, from which it has been selected over at least a hundred years. Many of the dogs can still perform satisfactorily at work, offered the chance. The basic message is that for all his beauty, the Collie is a worker.",
@@ -209,6 +231,5 @@
       "General Appearance": "The Collie is a lithe, strong, responsive, active dog, carrying no useless timber, standing naturally straight and firm. The deep, moderately wide chest shows strength, the sloping shoulders and well-bent hocks indicate speed and grace, and the face shows high intelligence. The Collie presents an impressive, proud picture of true balance, each part being in harmonious proportion to every other part and to the whole. Except for the technical description that is essential to this Standard and without which no Standard for the guidance of breeders and judges is adequate, it could be stated simply that no part of the Collie ever seems to be out of proportion to any other part. Timidity, frailness, sullenness, viciousness, lack of animation, cumbersome appearance and lack of over-all balance impair the general character.",
       "Coat": "The well-fitting, proper-textured coat is the crowning glory of the Rough variety of Collie. It is abundant except on the head and legs. The outer coat is straight and harsh to the touch. A soft, open outer coat or a curly outer coat, regardless of quantity, is penalized. The undercoat, however, is soft, furry and so close together that it is difficult to see the skin when the hair is parted. The coat is very abundant on the mane and frill. The face or mask is smooth. The forelegs are smooth and well feathered to the back of the pasterns. The hind legs are smooth below the hock joints. Any feathering below the hocks is removed for the show ring. The hair on the tail is very profuse and on the hips it is long and bushy. The texture, quantity and the extent to which the coat \"fits the dog\" are important points."
     }
-  },
-  "_provisional": true
+  }
 }

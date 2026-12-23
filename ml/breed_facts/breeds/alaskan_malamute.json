@@ -1,8 +1,8 @@
 {
   "id": "alaskan_malamute",
   "status": "verified",
-  "reviewed_by": "JihongPark-dev (provisional: owner sign-off, not checked line by line)",
-  "reviewed_on": "2026-12-21",
+  "reviewed_by": "JihongPark-dev (owner sign-off after agent line-by-line review, D-012/D-028)",
+  "reviewed_on": "2026-12-23",
   "sources": {
     "fci": {
       "title": "FCI breed standard No. 243: Alaskan Malamute",
@@ -32,14 +32,14 @@
     "energy": {
       "value": "high",
       "src": [
-        "rkc"
+        "akc"
       ],
       "auto": true
     },
     "grooming": {
-      "value": "high",
+      "value": "moderate",
       "src": [
-        "rkc"
+        "akc"
       ],
       "auto": true
     },
@@ -50,15 +50,15 @@
       ]
     },
     "height_cm": {
-      "value": [58.5, 63.5],
+      "value": [58.4, 63.5],
       "src": [
-        "fci"
+        "akc"
       ]
     },
     "weight_kg": {
-      "value": [34, 38],
+      "value": [34.0, 38.6],
       "src": [
-        "fci"
+        "akc"
       ]
     },
     "temperament": {
@@ -223,6 +223,5 @@
       "General Appearance": "The Alaskan Malamute, one of the oldest Arctic sled dogs, is a powerful and substantially built dog with a deep chest and strong, well-muscled body. The Malamute stands well over the pads, and this stance gives the appearance of much activity and a proud carriage, with head erect and eyes alert showing interest and curiosity. The head is broad. Ears are triangular and erect when alerted. The muzzle is bulky, only slight diminishing in width from root to nose. The muzzle is not pointed or long, yet not stubby. The coat is thick with a coarse guard coat of sufficient length to protect a woolly undercoat. Malamutes are of various colors. Face markings are a distinguishing feature. These consist of a cap over the head, the face either all white or marked with a bar and/or mask. The tail is well furred, carried over the back, and has the appearance of a waving plume."
     }
   },
-  "_review_notes": "FCI gives 'desirable freighting sizes' (males 63.5 cm / 38 kg, females 58.5 cm / 34 kg) and says there is a natural size range; ranges here span those two ideals. Origin per FCI is USA (Alaska not named). Lifespan omitted: RKC only states 'Over 10 years'.",
-  "_provisional": true
+  "_review_notes": "FCI gives 'desirable freighting sizes' (males 63.5 cm / 38 kg, females 58.5 cm / 34 kg) and says there is a natural size range; ranges here span those two ideals. Origin per FCI is USA (Alaska not named). Lifespan omitted: RKC only states 'Over 10 years'. Agent review 2026-12-23: 0 fixed, 0 removed, 0 resolved conflicts. Sizes (63.5 cm/38 kg males, 58.5 cm/34 kg females), coat, levels and fun facts match FCI/RKC/CKC/AKC. D-028 2026-12-23: levels and lifespan set from AKC. D-028 sizes: height_cm=[58.4, 63.5] (akc); weight_kg=[34.0, 38.6] (akc)."
 }

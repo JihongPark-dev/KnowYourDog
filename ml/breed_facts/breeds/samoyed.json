@@ -1,8 +1,8 @@
 {
   "id": "samoyed",
   "status": "verified",
-  "reviewed_by": "JihongPark-dev (provisional: owner sign-off, not checked line by line)",
-  "reviewed_on": "2026-12-20",
+  "reviewed_by": "JihongPark-dev (owner sign-off after agent line-by-line review, D-012/D-028)",
+  "reviewed_on": "2026-12-23",
   "sources": {
     "fci": {
       "title": "FCI breed standard No. 212: Samoiedskaïa Sabaka",
@@ -23,7 +23,7 @@
   },
   "facts": {
     "height_cm": {
-      "value": [53, 57],
+      "value": [50, 60],
       "src": [
         "fci"
       ]
@@ -44,14 +44,14 @@
     "energy": {
       "value": "high",
       "src": [
-        "rkc"
+        "akc"
       ],
       "auto": true
     },
     "grooming": {
-      "value": "high",
+      "value": "moderate",
       "src": [
-        "rkc"
+        "akc"
       ],
       "auto": true
     },
@@ -62,7 +62,7 @@
       ]
     },
     "coat": {
-      "value": "Thick white double coat: soft dense undercoat, harsher straight outer coat and a ruff around the neck",
+      "value": "Thick double coat (pure white, cream or white with biscuit): soft dense undercoat, harsher straight outer coat and a ruff around the neck",
       "src": [
         "fci"
       ]
@@ -94,6 +94,12 @@
         "akc"
       ],
       "auto": true
+    },
+    "weight_kg": {
+      "value": [15.9, 29.5],
+      "src": [
+        "akc"
+      ]
     }
   },
   "health": [
@@ -165,7 +171,7 @@
   "_review_links": [
     "https://en.wikipedia.org/wiki/Samoyed_dog"
   ],
-  "_review_notes": "Drafted from the FCI standard and/or Royal Kennel Club page. Height = FCI ideal heights (females 53, males 57; tolerance ignored). FCI gives no weight. Lifespan: RKC says 'over 10 years'.",
+  "_review_notes": "Drafted from the FCI standard and/or Royal Kennel Club page. Height = FCI ideal heights (females 53, males 57; tolerance ignored). FCI gives no weight. Lifespan: RKC says 'over 10 years'. Agent review 2026-12-23: 2 fixed, 0 removed, 0 resolved conflicts. height_cm [53, 57] -> [50, 60] (FCI ideal 57/53 cm each with 3 cm tolerance); coat colours per FCI (white, cream or white with biscuit). D-028 2026-12-23: levels and lifespan set from AKC. D-028 sizes: weight_kg=[15.9, 29.5] (akc).",
   "_extracted": {
     "fci": {
       "brief historical summary": "The name Samoyed derives from the Samoyed Tribes in Northern Russia and Siberia. In Southern parts of the area they used white, black and brown parti- coloured dogs as reindeer herders; in the northern parts the dogs were pure white, had a mild temperament and were used as hunting- and sledge dogs. The Samoyed dogs lived close to their owners, they even slept within the shelters and were used as heaters. The British zoologist Ernest Kilburn Scott spent three months among Samoyed Tribes in 1889. Returning to England he brought with him a brown male puppy called « Sabarka ». Later he imported a cream coloured bitch called « Whitey Petchora » from the western side of the Urals and a snow white male called « Musti » from Siberia. These few dogs and those brought by the explorers are the base for the western Samoyed. The first standard was written in England in 1909.",
@@ -215,6 +221,5 @@
       "General Appearance": "The Samoyed, being essentially a working dog, should present a picture of beauty, alertness and strength, with agility, dignity and grace. As his work lies in cold climates, his coat should be heavy and weather-resistant, well groomed, and of good quality rather than quantity. Males should be masculine in appearance and deportment without unwarranted aggressiveness; bitches should be feminine without weakness of structure or apparent softness of temperament. Bitches may be slightly longer in back than males. They should both give the appearance of being capable of great endurance but be free from coarseness. Because of the depth of chest required, the legs should be moderately long. General appearance should include movement and general conformation, indicating balance and good substance.",
       "Coat": "The Samoyed is a doublecoated dog. The body should be well covered with an undercoat of soft, short, thick, close wool with longer and harsh hair growing through it to form the outer coat, which stands straight out from the body and should be free from curl. The coat should form a ruff around the neck and shoulders, framing the head (more on males than on females). Quality of coat should be weather resistant and considered more than quantity. A droopy coat is undesirable. The coat should glisten with a silver sheen. The female does not usually carry as long a coat as most males and it is softer in texture."
     }
-  },
-  "_provisional": true
+  }
 }

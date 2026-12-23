@@ -1,8 +1,8 @@
 {
   "id": "irish_wolfhound",
   "status": "verified",
-  "reviewed_by": "JihongPark-dev (provisional: owner sign-off, not checked line by line)",
-  "reviewed_on": "2026-12-21",
+  "reviewed_by": "JihongPark-dev (owner sign-off after agent line-by-line review, D-012/D-028)",
+  "reviewed_on": "2026-12-23",
   "sources": {
     "fci": {
       "title": "FCI breed standard No. 160: Irish Wolfhound",
@@ -36,16 +36,16 @@
       ]
     },
     "energy": {
-      "value": "high",
+      "value": "moderate",
       "src": [
-        "rkc"
+        "akc"
       ],
       "auto": true
     },
     "grooming": {
-      "value": "moderate",
+      "value": "low",
       "src": [
-        "rkc"
+        "akc"
       ],
       "auto": true
     },
@@ -60,20 +60,6 @@
       "src": [
         "fci"
       ]
-    },
-    "height_cm": {
-      "value": [71.0, 79.0],
-      "src": [
-        "fci"
-      ],
-      "auto": true
-    },
-    "weight_kg": {
-      "value": [40.5, 54.5],
-      "src": [
-        "fci"
-      ],
-      "auto": true
     },
     "lifespan_years": {
       "value": [6, 8],
@@ -178,7 +164,7 @@
       ]
     }
   ],
-  "_review_notes": "FCI gives only a desired minimum height (79 cm males, 71 cm females) and a minimum expected weight (54.5 / 40.5 kg), so height and weight were left out (lone bounds). RKC calls it the tallest hound and 'biggest of all breeds'; not used as a fact. Lifespan omitted: RKC only says 'Under 10 years'. 2026-12-21 CKC: CKC calls it the world's tallest breed; not used (existing fact says tallest sighthound).",
+  "_review_notes": "FCI gives only a desired minimum height (79 cm males, 71 cm females) and a minimum expected weight (54.5 / 40.5 kg), so height and weight were left out (lone bounds). RKC calls it the tallest hound and 'biggest of all breeds'; not used as a fact. Lifespan omitted: RKC only says 'Under 10 years'. 2026-12-21 CKC: CKC calls it the world's tallest breed; not used (existing fact says tallest sighthound). Agent review 2026-12-23: 0 fixed, 2 removed, 0 resolved conflicts. Removed height_cm [71, 79] and weight_kg [40.5, 54.5]: FCI (and AKC) give only per-sex minimums, so a range would mislead; matches the earlier note. D-028 2026-12-23: levels and lifespan set from AKC.",
   "_extracted": {
     "fci": {
       "brief historical summary": "Irish Wolfhounds were already well established in Ireland in the first century A.D. The first written account of the breed appears in 391 AD. Irish Wolfhounds are mentioned throughout history intertwined with the great kings of Ireland. The first breed standard was written in 1885 and a breed club formed. In Dublin at the kennel club show in 1879 the first classes were given to the Irish Wolfhound. The Irish Wolfhound is a living symbol of Irish culture and is one of the five official symbols of Ireland and has been granted heritage status by the Government of Ireland.",
@@ -228,6 +214,5 @@
       "General Appearance": "Of great size and commanding appearance, the Irish Wolfhound is remarkable in combining power and swiftness with keen sight. The largest and tallest of the galloping hounds, in general type he is a rough-coated, Greyhound-like breed; very muscular, strong though gracefully built; movements easy and active; head and neck carried high, the tail carried with an upward sweep with a slight curve towards the extremity. The minimum height and weight of dogs should be 32 inches and 120 pounds; of bitches, 30 inches and 105 pounds; these to apply only to hounds over 18 months of age. Anything below this should be debarred from competition. Great size, including height at shoulder and proportionate length of body, is the desideratum to be aimed at, and it is desired to firmly establish a race that shall average from 32 to 34 inches in dogs, showing the requisite power, activity, courage and symmetry.",
       "Coat": "Rough and hard on body, legs and head; especially wiry and long over eyes and underjaw."
     }
-  },
-  "_provisional": true
+  }
 }

@@ -1,8 +1,8 @@
 {
   "id": "german_shorthaired_pointer",
   "status": "verified",
-  "reviewed_by": "JihongPark-dev (provisional: owner sign-off, not checked line by line)",
-  "reviewed_on": "2026-12-20",
+  "reviewed_by": "JihongPark-dev (owner sign-off after agent line-by-line review, D-012/D-028)",
+  "reviewed_on": "2026-12-23",
   "sources": {
     "fci": {
       "title": "FCI breed standard No. 119: Deutsch Kurzhaar",
@@ -46,14 +46,14 @@
     "energy": {
       "value": "high",
       "src": [
-        "rkc"
+        "akc"
       ],
       "auto": true
     },
     "grooming": {
       "value": "low",
       "src": [
-        "rkc"
+        "akc"
       ],
       "auto": true
     },
@@ -96,6 +96,12 @@
         "akc"
       ],
       "auto": true
+    },
+    "weight_kg": {
+      "value": [20.4, 31.8],
+      "src": [
+        "akc"
+      ]
     }
   },
   "health": [
@@ -116,7 +122,7 @@
       ]
     },
     {
-      "text": "The double-barrelled gun (around 1750) turned it from a pure pointer into an all-round gundog that also retrieves.",
+      "text": "The first double-barrelled gun (1750) started its shift from a pure pointing dog to a versatile gundog.",
       "src": [
         "fci"
       ]
@@ -151,12 +157,18 @@
       "src": [
         "ckc"
       ]
+    },
+    {
+      "text": "Its studbook, the 'Zuchtbuch Deutsch-Kurzhaar', has been published since 1897.",
+      "src": [
+        "fci"
+      ]
     }
   ],
   "_review_links": [
     "https://en.wikipedia.org/wiki/German_Shorthaired_Pointer"
   ],
-  "_review_notes": "FCI gives no weight. Lifespan omitted: RKC only states 'over 10 years'; add from a vet source.",
+  "_review_notes": "FCI gives no weight. Lifespan omitted: RKC only states 'over 10 years'; add from a vet source.\nAgent review 2026-12-23: 1 fixed, 0 removed, 0 resolved conflicts. Double-barrelled gun fun fact trimmed to what FCI says (start of the transition; 'also retrieves' was not in the source). Added weight 20.4-31.8 kg from AKC (45-70 lb) and a studbook fun fact from FCI. D-028 2026-12-23: levels and lifespan set from AKC.",
   "_extracted": {
     "fci": {
       "brief historical summary": "The history of the German Shorthaired Pointing Dog starts with the dogs which were used for the hunt with nets on feathered game, especially in the Mediterranean countries, and in combination with falconry. Via France, Spain and Flanders the Pointers came to the German courts. The most important distinctive feature of these dogs was their pointing performance. After the first double-barreled gun was made (1750), a pointing dog was even more required. In full sight of the dog « game birds in flight » were shot. That was the beginning of the transition from a mere pointer to a versatile gundog. As a fundamental basis for the structure and development of the breed the « Zuchtbuch Deutsch-Kurzhaar » (Studbook) has been published since 1897. It was Prince Albrecht zu Solms-Braunfeld who compiled breed characteristics, judging rules for conformation and finally also simple trial regulations for hunting dogs. Today the German Shorthaired Pointing Dog still passes through the filter of elaborated breeding- and trial regulations. The standard stipulates the consitution of the German Shorthaired Pointing Dog, as a versatile hunting dog, which enables him to perform all requirements in connection with hunting activities, even when advanced in age.",
@@ -202,6 +214,5 @@
       "General Appearance": "The German Shorthaired Pointer is a versatile hunter, an all-purpose gun dog capable of high performance in field and water. The judgment of Shorthairs in the show ring reflects this basic characteristic. The overall picture which is created in the observer's eye is that of an aristocratic, well balanced, symmetrical animal with conformation indicating power, endurance and agility and a look of intelligence and animation. The dog is neither unduly small nor conspicuously large. It gives the impression of medium size, but is like the proper hunter, \"with a short back, but standing over plenty of ground.\" Symmetry and field quality are most essential.",
       "Coat": "The hair is short and thick and feels tough to the hand; it is somewhat longer on the underside of the tail and the back edges of the haunches. The hair is softer, thinner and shorter on the ears and the head. Any dog with long hair in the body coat is to be severely penalized."
     }
-  },
-  "_provisional": true
+  }
 }

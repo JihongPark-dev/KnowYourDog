@@ -1,8 +1,8 @@
 {
   "id": "australian_shepherd",
   "status": "verified",
-  "reviewed_by": "JihongPark-dev (provisional: owner sign-off, not checked line by line)",
-  "reviewed_on": "2026-12-20",
+  "reviewed_by": "JihongPark-dev (owner sign-off after agent line-by-line review, D-012/D-028)",
+  "reviewed_on": "2026-12-23",
   "sources": {
     "fci": {
       "title": "FCI breed standard No. 342: Australian Shepherd",
@@ -44,14 +44,14 @@
     "energy": {
       "value": "high",
       "src": [
-        "rkc"
+        "akc"
       ],
       "auto": true
     },
     "grooming": {
-      "value": "moderate",
+      "value": "low",
       "src": [
-        "rkc"
+        "akc"
       ],
       "auto": true
     },
@@ -94,6 +94,12 @@
         "akc"
       ],
       "auto": true
+    },
+    "weight_kg": {
+      "value": [18.1, 29.5],
+      "src": [
+        "akc"
+      ]
     }
   },
   "health": [
@@ -143,12 +149,18 @@
       "src": [
         "ckc"
       ]
+    },
+    {
+      "text": "Some Aussies are born with a naturally short, bobbed tail, and the Royal Kennel Club records this on registration papers to help breeders track the gene.",
+      "src": [
+        "rkc"
+      ]
     }
   ],
   "_review_links": [
     "https://en.wikipedia.org/wiki/Australian_Shepherd"
   ],
-  "_review_notes": "Drafted from the FCI standard and Royal Kennel Club page. Weight omitted: FCI gives no weight. Lifespan omitted: RKC only states 'Over 10 years' (not a range); add from a vet source (e.g. VetCompass).",
+  "_review_notes": "Drafted from the FCI standard and Royal Kennel Club page. Weight omitted: FCI gives no weight. Lifespan omitted: RKC only states 'Over 10 years' (not a range); add from a vet source (e.g. VetCompass). Agent review 2026-12-23: 0 fixed, 0 removed, 0 resolved conflicts; 1 fun fact added (RKC: natural bobtails recorded on registration). All existing items match FCI/RKC/CKC/AKC. D-028 2026-12-23: levels and lifespan set from AKC. D-028 sizes: weight_kg=[18.1, 29.5] (akc).",
   "_extracted": {
     "fci": {
       "brief historical summary": "While there are many theories as to the origin of the Australian Shepherd, the breed as we know it today developed exclusively in the United States. The Australian Shepherd was given its name because of the association with Basque Sheepherders who came to the United States from Australia in the 1800’s. The Australian Shepherd’s popularity rose steadily with the boom of western horseback riding after World War II, which became known to the general public via rodeos, horse shows, movies, and television shows. Their inherent versatile and trainable personality made them assets to American farms and ranches. The American stockman continued the development of the breed, maintaining its versatility, keen intelligence, strong herding instincts, and eye-catching appearance that originally won their admiration. Although each individual is unique in colour and markings, all Australian Shepherds show an unsurpassed devotion to their families. Their many attributes have guaranteed the Australian Shepherd’s continued popularity.",
@@ -199,6 +211,5 @@
       "General Appearance": "The Australian Shepherd is an intelligent working dog of strong herding and guarding instincts. He is a loyal companion and has the stamina to work all day. He is well balanced, slightly longer than tall, of medium size and bone, with coloring that offers variety and individuality. He is attentive and animated, lithe and agile, solid and muscular without cloddiness. He has a coat of moderate length and coarseness. He has a docked or natural bobbed tail.",
       "Coat": "Hair is of medium texture, straight to wavy, weather resistant and of medium length. The undercoat varies in quantity with variations in climate. Hair is short and smooth on the head, ears, front of forelegs and below the hocks. Backs of forelegs and britches are moderately feathered. There is a moderate mane and frill, more pronounced in dogs than in bitches. Non-typical coats are severe faults."
     }
-  },
-  "_provisional": true
+  }
 }

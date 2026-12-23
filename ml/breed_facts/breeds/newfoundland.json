@@ -1,8 +1,8 @@
 {
   "id": "newfoundland",
   "status": "verified",
-  "reviewed_by": "JihongPark-dev (provisional: owner sign-off, not checked line by line)",
-  "reviewed_on": "2026-12-20",
+  "reviewed_by": "JihongPark-dev (owner sign-off after agent line-by-line review, D-012/D-028)",
+  "reviewed_on": "2026-12-23",
   "sources": {
     "fci": {
       "title": "FCI breed standard No. 50: Newfoundland",
@@ -23,18 +23,16 @@
   },
   "facts": {
     "weight_kg": {
-      "value": [54.0, 68.0],
+      "value": [45.4, 68.0],
       "src": [
-        "fci"
-      ],
-      "auto": true
+        "akc"
+      ]
     },
     "height_cm": {
-      "value": [66.0, 71.0],
+      "value": [66.0, 71.1],
       "src": [
-        "fci"
-      ],
-      "auto": true
+        "akc"
+      ]
     },
     "origin": {
       "value": "Canada (island of Newfoundland)",
@@ -53,14 +51,14 @@
     "energy": {
       "value": "moderate",
       "src": [
-        "rkc"
+        "akc"
       ],
       "auto": true
     },
     "grooming": {
-      "value": "high",
+      "value": "low",
       "src": [
-        "rkc"
+        "akc"
       ],
       "auto": true
     },
@@ -174,7 +172,7 @@
   "_review_links": [
     "https://en.wikipedia.org/wiki/Newfoundland_dog"
   ],
-  "_review_notes": "Drafted from the FCI standard and/or Royal Kennel Club page. Sizes are FCI averages (males 71 cm/68 kg, females 66 cm/54 kg), not ranges; reviewer to confirm presenting them as a range. RKC lifespan 'under 10 years' (no range). 2026-12-21 CKC: Viking theory dates differ: FCI fact says the bear dog came 'after 1100'; CKC says Leif Ericsson arrived in AD 1001. Not added; human to decide.",
+  "_review_notes": "Drafted from the FCI standard and/or Royal Kennel Club page. Sizes are FCI averages (males 71 cm/68 kg, females 66 cm/54 kg), not ranges; reviewer to confirm presenting them as a range. RKC lifespan 'under 10 years' (no range). 2026-12-21 CKC: Viking theory dates differ: FCI fact says the bear dog came 'after 1100'; CKC says Leif Ericsson arrived in AD 1001. Not added; human to decide. Agent review 2026-12-23: 1 fixed, 0 removed, 2 resolved conflicts. Weight: FCI gives only averages (54/68 kg), so the range now uses AKC's sex ranges 100-150 lb = 45.4-68.0 kg; height kept as FCI averages 66-71 cm (matches AKC 26/28 in). Viking date: FCI 'after 1100' kept (FCI wins), CKC's AD 1001 not used. D-028 2026-12-23: levels and lifespan set from AKC. D-028 sizes: height_cm=[66.0, 71.1] (akc).",
   "_extracted": {
     "fci": {
       "temperament": "The Newfoundland’s expression reflects benevolence and softness. Dignified, joyful and creative, he is known for his sterling gentleness and serenity.",
@@ -220,6 +218,5 @@
       "General Appearance": "The Newfoundland is a sweet-dispositioned dog that acts neither dull nor ill-tempered. He is a devoted companion. The Newfoundland is a large, heavily coated, well balanced dog that is deep-bodied, heavily boned, muscular, and strong. A good specimen of the breed has dignity and proud head carriage.",
       "Coat": "The adult Newfoundland has a flat, water-resistant, double coat that tends to fall back into place when rubbed against the nap. The outer coat is coarse, moderately long, and full, either straight or with a wave. The undercoat is soft and dense, although it is often less dense during the summer months or in warmer climates. Hair on the face and muzzle is short and fine. The backs of the legs are feathered all the way down. The tail is covered with long dense hair. Excess hair may be trimmed for neatness. Whiskers need not be trimmed."
     }
-  },
-  "_provisional": true
+  }
 }

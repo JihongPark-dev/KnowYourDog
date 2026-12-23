@@ -1,8 +1,8 @@
 {
   "id": "japanese_spitz",
   "status": "verified",
-  "reviewed_by": "JihongPark-dev (provisional: owner sign-off, not checked line by line)",
-  "reviewed_on": "2026-12-21",
+  "reviewed_by": "JihongPark-dev (owner sign-off after agent line-by-line review, D-012/D-028)",
+  "reviewed_on": "2026-12-23",
   "sources": {
     "fci": {
       "title": "FCI breed standard No. 262: Nihon Supittsu",
@@ -37,23 +37,22 @@
       "auto": true
     },
     "height_cm": {
-      "value": [30.0, 38.0],
+      "value": [30.5, 38.1],
       "src": [
-        "fci"
-      ],
-      "auto": true
+        "akc"
+      ]
     },
     "energy": {
       "value": "moderate",
       "src": [
-        "rkc"
+        "akc"
       ],
       "auto": true
     },
     "grooming": {
-      "value": "high",
+      "value": "moderate",
       "src": [
-        "rkc"
+        "akc"
       ],
       "auto": true
     },
@@ -96,6 +95,12 @@
         "akc"
       ],
       "auto": true
+    },
+    "weight_kg": {
+      "value": [4.5, 11.3],
+      "src": [
+        "akc"
+      ]
     }
   },
   "health": [],
@@ -162,7 +167,7 @@
       ]
     }
   ],
-  "_review_notes": "Height [30, 38] is the FCI range for males; females are only 'slightly smaller', so the true lower bound for females is unstated. No weight in FCI. Lifespan omitted: RKC only says 'Over 12 years'. 2026-12-21 CKC: Ancestry: CKC says early Japanese white spitz were probably Samoyed descendants; FCI says large white German Spitz via Siberia. Not added; reviewer to decide.",
+  "_review_notes": "Height [30, 38] is the FCI range for males; females are only 'slightly smaller', so the true lower bound for females is unstated. No weight in FCI. Lifespan omitted: RKC only says 'Over 12 years'. 2026-12-21 CKC: Ancestry: CKC says early Japanese white spitz were probably Samoyed descendants; FCI says large white German Spitz via Siberia. Not added; reviewer to decide. Agent review 2026-12-23: 0 fixed, 0 removed, 1 resolved conflict. Ancestry: FCI (white German Spitz via Siberia) wins; Samoyed only appears as a look-alike fun fact. Height [30, 38] kept: AKC gives 12-15 in (30.5-38.1 cm) for both sexes, so the FCI male range is a fair breed range. D-028 2026-12-23: levels and lifespan set from AKC. D-028 sizes: height_cm=[30.5, 38.1] (akc); weight_kg=[4.5, 11.3] (akc).",
   "_extracted": {
     "fci": {
       "brief historical summary": "The origin of the Japanese Spitz is said to be the large-sized white German Spitz brought to Japan around 1920 via the continent of Siberia and northeast part of China. Around the year 1921 the breed was first exhibited at a dog show in Tokyo. Subsequently, in 1925, two pairs of white Spitz were imported from Canada, and until around 1936, imports came from Canada, the U.S., Australia and China. Eventually their offspring were crossbred to produce a better breed. After the 2nd World War, the unified breed standard was established by the Japan Kennel Club in 1948 to be valid to the present.",
@@ -205,6 +210,5 @@
     "akc_text": {
       "Summary": "The Japanese Spitz are little comedians who want to make you happy and laugh. They are very loyal and smart and make wonderful companions. Game for adventures, they will tag along on a hike, a car ride, or a trip to the beach or lake. They love their humans and just enjoy being with them."
     }
-  },
-  "_provisional": true
+  }
 }

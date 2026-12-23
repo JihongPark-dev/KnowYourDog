@@ -1,8 +1,8 @@
 {
   "id": "groenendael",
   "status": "verified",
-  "reviewed_by": "JihongPark-dev (provisional: owner sign-off, not checked line by line)",
-  "reviewed_on": "2026-12-21",
+  "reviewed_by": "JihongPark-dev (owner sign-off after agent line-by-line review, D-012/D-028)",
+  "reviewed_on": "2026-12-23",
   "sources": {
     "fci": {
       "title": "FCI breed standard No. 15: Chien De Berger Belge",
@@ -39,19 +39,19 @@
     "energy": {
       "value": "high",
       "src": [
-        "rkc"
+        "akc"
       ],
       "auto": true
     },
     "grooming": {
-      "value": "moderate",
+      "value": "low",
       "src": [
-        "rkc"
+        "akc"
       ],
       "auto": true
     },
     "height_cm": {
-      "value": [58, 62],
+      "value": [56, 66],
       "src": [
         "fci"
       ]
@@ -112,6 +112,13 @@
         "rkc"
       ],
       "auto": true
+    },
+    {
+      "condition": "Epilepsy and stomach cancer",
+      "note": "The breed club lists epilepsy and, particularly in the long-coated varieties like the Groenendael, stomach cancer as health issues.",
+      "src": [
+        "ckc"
+      ]
     }
   ],
   "fun_facts": [
@@ -224,6 +231,5 @@
       "Coat": "The guard hairs of the coat must be long, well fitting, straight and abundant. They should not be silky or wiry. The texture should be a medium harshness. The undercoat should be extremely dense, commensurate, however, with climatic conditions. The Belgian Sheepdog is particularly adaptable to extremes of temperature or climate. The hair is shorter on the head, outside of the ears, and lower part of the legs. The opening of the ear is protected by tufts of hair."
     }
   },
-  "_review_notes": "Drafted from the FCI standard and Royal Kennel Club page. FCI No. 15 covers all four Belgian Shepherd varieties; facts here use only the Groenendael parts. Height = FCI ideal averages (males 62 cm, females 58 cm; limits -2/+4 cm ignored). Weight = FCI 'about' ranges (males 25-30, females 20-25 kg). Lifespan omitted: RKC only states 'Over 10 years'. 2026-12-21 CKC: CKC page is shared by all four Belgian Shepherd varieties; only facts true for the whole breed were used.",
-  "_provisional": true
+  "_review_notes": "Drafted from the FCI standard and Royal Kennel Club page. FCI No. 15 covers all four Belgian Shepherd varieties; facts here use only the Groenendael parts. Height = FCI ideal averages (males 62 cm, females 58 cm; limits -2/+4 cm ignored). Weight = FCI 'about' ranges (males 25-30, females 20-25 kg). Lifespan omitted: RKC only states 'Over 10 years'. 2026-12-21 CKC: CKC page is shared by all four Belgian Shepherd varieties; only facts true for the whole breed were used.\nAgent review 2026-12-23: 0 fixed, 0 removed, 0 resolved conflicts. All items checked against FCI (Groenendael: only uniform black), RKC and CKC; no errors found. Added CKC health note (epilepsy, stomach cancer). D-028 2026-12-23: levels and lifespan set from AKC. D-028 sizes: height_cm=[56, 66] (fci)."
 }

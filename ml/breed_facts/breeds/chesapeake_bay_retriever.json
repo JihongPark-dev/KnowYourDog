@@ -1,8 +1,8 @@
 {
   "id": "chesapeake_bay_retriever",
   "status": "verified",
-  "reviewed_by": "JihongPark-dev (provisional: owner sign-off, not checked line by line)",
-  "reviewed_on": "2026-12-21",
+  "reviewed_by": "JihongPark-dev (owner sign-off after agent line-by-line review, D-012/D-028)",
+  "reviewed_on": "2026-12-23",
   "sources": {
     "fci": {
       "title": "FCI breed standard No. 263: Chesapeake Bay Retriever",
@@ -63,14 +63,14 @@
     "energy": {
       "value": "high",
       "src": [
-        "rkc"
+        "akc"
       ],
       "auto": true
     },
     "grooming": {
-      "value": "low",
+      "value": "moderate",
       "src": [
-        "rkc"
+        "akc"
       ],
       "auto": true
     },
@@ -225,6 +225,5 @@
       "Coat": "Coat should be thick and short, nowhere over 1_ inches long, with a dense fine wooly undercoat. Hair on the face and legs should be very short and straight with a tendency to wave on the shoulders, neck, back and loins only. Moderate feathering on rear of hindquarters and tail is permissible. The texture of the Chesapeake's coat is very important, as the Chesapeake is used for hunting under all sorts of adverse weather conditions, often working in ice and snow. The oil in the harsh outer coat and wooly undercoat is of extreme value in preventing the cold water from reaching the Chesapeake's skin and aids in quick drying. A Chesapeake's coat should resist the water in the same way that a duck's feathers do. When the Chesapeake leaves the water and shakes, the coat should not hold water at all, being merely moist. Disqualifications: A coat that is curly or has a tendency to curl all over the body must be disqualified. Feathering on the tail or legs over 1_ inches long must be disqualified."
     }
   },
-  "_review_notes": "Drafted from the FCI standard. No RKC source; no lifespan source.",
-  "_provisional": true
+  "_review_notes": "Drafted from the FCI standard. No RKC source; no lifespan source. Agent review 2026-12-23: 0 fixed, 0 removed, 0 resolved conflicts. All values, levels, screening and fun facts match FCI/RKC/CKC/AKC; earlier note about missing RKC/lifespan sources is outdated (both now present). D-028 2026-12-23: levels and lifespan set from AKC."
 }

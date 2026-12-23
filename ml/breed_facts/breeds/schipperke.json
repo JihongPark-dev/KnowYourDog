@@ -1,8 +1,8 @@
 {
   "id": "schipperke",
   "status": "verified",
-  "reviewed_by": "JihongPark-dev (provisional: owner sign-off, not checked line by line)",
-  "reviewed_on": "2026-12-21",
+  "reviewed_by": "JihongPark-dev (owner sign-off after agent line-by-line review, D-012/D-028)",
+  "reviewed_on": "2026-12-23",
   "sources": {
     "fci": {
       "title": "FCI breed standard No. 83: Schipperke",
@@ -46,14 +46,14 @@
     "energy": {
       "value": "moderate",
       "src": [
-        "rkc"
+        "akc"
       ],
       "auto": true
     },
     "grooming": {
-      "value": "moderate",
+      "value": "low",
       "src": [
-        "rkc"
+        "akc"
       ],
       "auto": true
     },
@@ -96,6 +96,12 @@
         "akc"
       ],
       "auto": true
+    },
+    "height_cm": {
+      "value": [25.4, 33.0],
+      "src": [
+        "akc"
+      ]
     }
   },
   "health": [
@@ -120,8 +126,7 @@
       "text": "Around 1690, Brussels workers and cobblers held contests to show off their dogs' ornate brass collars.",
       "src": [
         "fci",
-        "rkc",
-        "ckc"
+        "rkc"
       ]
     },
     {
@@ -223,6 +228,5 @@
       "Coat": "Coat: Pattern¿- The adult coat is highly characteristic and must include several distinct lengths growing naturally in a specific pattern. The coat is short on the face, ears, front of the forelegs and on the hocks; it is medium length on the body, and longer in the ruff, cape, jabot and culottes. The ruff begins in back of the ears and extends completely around the neck; the cape forms an additional distinct layer extending beyond the ruff; the jabot extends across the chest and down between the front legs. The hair down the middle of the back, starting just behind the cape and continuing over the rump, lies flat. It is slightly shorter than the cape but longer than the hair on the sides of the body and sides of the legs. The coat on the rear of the thighs forms culottes, which should be as long as the ruff. Lack of differentiation in coat lengths should be heavily penalized, as it is an essential breed characteristic."
     }
   },
-  "_review_notes": "Name meaning conflicts: FCI 'little shepherd' vs RKC 'little skipper/boatman' (fun fact states both). No height given. RKC lifespan 'Over 12 years' is not a range.",
-  "_provisional": true
+  "_review_notes": "Name meaning conflicts: FCI 'little shepherd' vs RKC 'little skipper/boatman' (fun fact states both). No height given. RKC lifespan 'Over 12 years' is not a range. Agent review 2026-12-23: 1 fixed, 0 removed, 1 resolved conflicts. Dropped ckc from the 1690 collar-contest fun fact (CKC only says first exhibited 1690). Name-meaning conflict kept as a both-sources fun fact. Coat 'all-black' confirmed by FCI ('totally black'; CKC's cream/gold not used). D-028 2026-12-23: levels and lifespan set from AKC. D-028 sizes: height_cm=[25.4, 33.0] (akc)."
 }

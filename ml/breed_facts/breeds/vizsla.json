@@ -1,8 +1,8 @@
 {
   "id": "vizsla",
   "status": "verified",
-  "reviewed_by": "JihongPark-dev (provisional: owner sign-off, not checked line by line)",
-  "reviewed_on": "2026-12-20",
+  "reviewed_by": "JihongPark-dev (owner sign-off after agent line-by-line review, D-012/D-028)",
+  "reviewed_on": "2026-12-23",
   "sources": {
     "fci": {
       "title": "FCI breed standard No. 57: Rövidszörü Magyar Vizsla",
@@ -56,14 +56,14 @@
     "energy": {
       "value": "high",
       "src": [
-        "rkc"
+        "akc"
       ],
       "auto": true
     },
     "grooming": {
       "value": "low",
       "src": [
-        "rkc"
+        "akc"
       ],
       "auto": true
     },
@@ -94,6 +94,12 @@
         "akc"
       ],
       "auto": true
+    },
+    "weight_kg": {
+      "value": [20.0, 27.2],
+      "src": [
+        "akc"
+      ]
     }
   },
   "health": [
@@ -171,7 +177,7 @@
   "_review_links": [
     "https://en.wikipedia.org/wiki/Vizsla"
   ],
-  "_review_notes": "Drafted from the FCI standard only (no RKC page cached for this breed). Height from FCI (dogs 58-64, bitches 54-60 cm), replacing the Wikidata value. FCI gives no weight. No lifespan, energy, grooming or health data from a trusted source yet: add from RKC/vet sources if available.",
+  "_review_notes": "Drafted from the FCI standard only (no RKC page cached for this breed). Height from FCI (dogs 58-64, bitches 54-60 cm), replacing the Wikidata value. FCI gives no weight. No lifespan, energy, grooming or health data from a trusted source yet: add from RKC/vet sources if available. Agent review 2026-12-23: 1 fixed, 0 removed, 0 resolved conflicts. Added weight 20.0-27.2 kg from AKC (44-60 lb, both sexes). All other values and fun facts check out against FCI/RKC/CKC/AKC. Earlier note ('no RKC page', 'no lifespan/energy') is outdated. D-028 2026-12-23: levels and lifespan set from AKC.",
   "_extracted": {
     "fci": {
       "brief historical summary": "The ancestors of the Hungarian Vizsla came into the Carpathian Basin with the nomadic Hungarian tribes. Written descriptions and graphic illustrations are found in documents of the 14th century already. From the 18th century, his importance as a hunting dog has been increasing steadily. As early as the end of the 19th century, competitions for pointing dogs were organised in Hungary, in which Hungarian Vizslas (among others) participated with great success. In those days, other Gundog breeds most likely played an important part in the development of the breed. The specific modern breeding started in 1920, as a result of which, the Short-Haired Hungarian Vizsla received recognition by the FCI in 1936.",
@@ -219,6 +225,5 @@
       "General Appearance": "That of a medium-sized, short-coated, hunting dog of distinguished appearance and bearing. Robust but rather lightly built, the coat is an attractive shaded golden rust. Originating in Hungary, the Vizsla was bred to work in field, forest and water. Agile and energetic, this is a versatile dog of power, drive and endurancein the field yet a tractable and affectionate companion in the home. It is strongly emphasized that field conditioned coats, as well as brawny or sinewy muscular condition and honorable scars indicating a working and hunting dog are never to be penalized in this dog. The requisite instincts and abilities to maintain a \"dual dog\" are always to be fostered and appreciated, never deprecated.",
       "Coat": "Short, smooth, dense and close-lying, without woolly undercoat. A distinctly long coat is a disqualification."
     }
-  },
-  "_provisional": true
+  }
 }

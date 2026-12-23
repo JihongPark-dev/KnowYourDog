@@ -1,8 +1,8 @@
 {
   "id": "english_cocker_spaniel",
   "status": "verified",
-  "reviewed_by": "JihongPark-dev (provisional: owner sign-off, not checked line by line)",
-  "reviewed_on": "2026-12-20",
+  "reviewed_by": "JihongPark-dev (owner sign-off after agent line-by-line review, D-012/D-028)",
+  "reviewed_on": "2026-12-23",
   "sources": {
     "fci": {
       "title": "FCI breed standard No. 5: English Cocker Spaniel",
@@ -64,22 +64,23 @@
     "energy": {
       "value": "moderate",
       "src": [
-        "rkc"
+        "akc"
       ],
       "auto": true
     },
     "grooming": {
-      "value": "high",
+      "value": "moderate",
       "src": [
-        "rkc"
+        "akc"
       ],
       "auto": true
     },
     "lifespan_years": {
-      "value": [12, 16],
+      "value": [12, 14],
       "src": [
-        "ckc"
-      ]
+        "akc"
+      ],
+      "auto": true
     },
     "barking": {
       "value": "moderate",
@@ -157,7 +158,7 @@
       ]
     },
     {
-      "text": "Brought to North America in the 1880s, it was reshaped there into the more compact American Cocker; the two became separate breeds in 1946.",
+      "text": "Brought to North America in the 1880s, it was reshaped there into the more compact American Cocker; by the mid-1940s the two were separate breeds.",
       "src": [
         "ckc"
       ]
@@ -178,7 +179,7 @@
   "_review_links": [
     "https://en.wikipedia.org/wiki/English_Cocker_Spaniel"
   ],
-  "_review_notes": "Drafted from the FCI standard (sizes are 'approximately'). No RKC page cached: lifespan, energy, shedding, grooming and health need a trusted source. 2026-12-21: FCI says it was recognised as separate 'soon after' the Kennel Club's 1873 founding; RKC gives 1893 (RKC date used in fun fact). 2026-12-21 CKC: Lifespan 12-16 years added from CKC (only source giving a range); confirm with a vet source.",
+  "_review_notes": "Drafted from the FCI standard (sizes are 'approximately'). No RKC page cached: lifespan, energy, shedding, grooming and health need a trusted source. 2026-12-21: FCI says it was recognised as separate 'soon after' the Kennel Club's 1873 founding; RKC gives 1893 (RKC date used in fun fact). 2026-12-21 CKC: Lifespan 12-16 years added from CKC (only source giving a range); confirm with a vet source. Agent review 2026-12-23: 1 fixed, 0 removed, 2 resolved conflicts. Split year: CKC 1946 vs RKC 1945 (American Cocker file); now 'mid-1940s' in both files. FCI 'soon after 1873' vs RKC 1893 recognition are compatible; RKC date kept in fun fact. D-028 2026-12-23: levels and lifespan set from AKC.",
   "_extracted": {
     "fci": {
       "brief historical summary": "Cocker Spaniels were recognized as a separate breed from Field and Springer Spaniels soon after the formation of the Kennel Club in 1873. He originated as the ‘cocking spaniel’, and derived this name from flushing woodcock. As with a number of gundog breeds there is nowadays a difference between those used for work and those used for show: the show Cocker is a sturdier, heavier version of his working counterpart.",
@@ -228,6 +229,5 @@
       "General Appearance": "The English Cocker Spaniel is an active, merry sporting dog, standing well up at the withers and compactly built. He is alive with energy; his gait is powerful and frictionless, capable both of covering ground effortlessly and penetrating dense cover to flush and retrieve game. His enthusiasm in the field and the incessant action of his tail while at work indicate how much he enjoys the hunting for which he was bred. His head is especially characteristic. He is, above all, a dog of balance, both standing and moving, without exaggeration in any part, the whole worth more than the sum of its parts.",
       "Coat": "On head, short and fine; of medium length on body; flat or slightly wavy; silky in texture. The English Cocker is well-feathered, but not so profusely as to interfere with field work. Trimming is permitted to remove overabundant hair and to enhance the dogs true lines. It should be done so as to appear as natural as possible."
     }
-  },
-  "_provisional": true
+  }
 }

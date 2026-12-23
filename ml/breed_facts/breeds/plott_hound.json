@@ -1,8 +1,8 @@
 {
   "id": "plott_hound",
   "status": "verified",
-  "reviewed_by": "JihongPark-dev (provisional: owner sign-off, not checked line by line)",
-  "reviewed_on": "2026-12-21",
+  "reviewed_by": "JihongPark-dev (owner sign-off after agent line-by-line review, D-012/D-028)",
+  "reviewed_on": "2026-12-23",
   "sources": {
     "akc": {
       "title": "American Kennel Club: Plott Hound breed information",
@@ -98,12 +98,6 @@
       "src": [
         "akc"
       ]
-    },
-    {
-      "text": "Its stamina, agility and determination on the trail come in a streamlined but powerful build.",
-      "src": [
-        "akc"
-      ]
     }
   ],
   "_extracted": {
@@ -113,6 +107,5 @@
       "Coat": "Smooth, fine, glossy, but thick enough to provide protection from wind and water. Rare specimens are double coated, with a short, soft, thick inner coat concealed by a longer, smoother and stiffer outer coat."
     }
   },
-  "_review_notes": "2026-12-21: written from the AKC breed page only (no FCI/RKC/CKC page). AKC gives a short summary + standard excerpts; history needs another source (UKC by hand).",
-  "_provisional": true
+  "_review_notes": "2026-12-21: written from the AKC breed page only (no FCI/RKC/CKC page). AKC gives a short summary + standard excerpts; history needs another source (UKC by hand). Agent review 2026-12-23: 0 fixed, 1 removed, 0 resolved conflicts. All AKC numbers and conversions checked (20-25 in, 40-60 lb, 12-14 y; trait scores). Removed generic fun fact about its build (not an owner-interesting fact). Still AKC-only; history needs a second source."
 }

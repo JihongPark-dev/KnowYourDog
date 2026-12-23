@@ -1,8 +1,8 @@
 {
   "id": "standard_poodle",
   "status": "verified",
-  "reviewed_by": "JihongPark-dev (provisional: owner sign-off, not checked line by line)",
-  "reviewed_on": "2026-12-20",
+  "reviewed_by": "JihongPark-dev (owner sign-off after agent line-by-line review, D-012/D-028)",
+  "reviewed_on": "2026-12-23",
   "sources": {
     "fci": {
       "title": "FCI breed standard No. 172: Caniche",
@@ -36,28 +36,28 @@
       ]
     },
     "energy": {
-      "value": "moderate",
+      "value": "high",
       "src": [
-        "rkc"
+        "akc"
       ],
       "auto": true
     },
     "grooming": {
       "value": "high",
       "src": [
-        "rkc"
+        "akc"
       ],
       "auto": true
     },
     "shedding": {
       "value": "low",
       "src": [
-        "rkc"
+        "akc"
       ],
       "auto": true
     },
     "height_cm": {
-      "value": [45, 60],
+      "value": [45, 62],
       "src": [
         "fci"
       ]
@@ -104,6 +104,20 @@
         "rkc"
       ],
       "auto": true
+    },
+    {
+      "condition": "Immune-related conditions",
+      "note": "Commonly reported in Standard Poodles, including Addison's disease, sebaceous adenitis (a skin condition) and allergies.",
+      "src": [
+        "ckc"
+      ]
+    },
+    {
+      "condition": "Bloat (gastric dilatation-volvulus)",
+      "note": "Common enough in the variety that the Canadian club suggests owners ask their vet and breeder about a preventive gastropexy. Bloat is an emergency.",
+      "src": [
+        "ckc"
+      ]
     }
   ],
   "fun_facts": [
@@ -151,7 +165,7 @@
       ]
     }
   ],
-  "_review_notes": "Drafted from the FCI standard and Royal Kennel Club page. Height from the FCI Standard variety only ('over 45 cm up to 60 cm'; +2 cm tolerance ignored). FCI (standard No. 172) gives France as country of origin, but the RKC page says the Poodle originates in Germany; origin kept as France (FCI), reviewer to decide. FCI gives no weight for any variety. Lifespan omitted: RKC only states 'over 12 years' (not a range); add from a vet source (e.g. VetCompass) if available. 2026-12-21 CKC: CKC says the origin is disputed between France and Germany (France claims it), which supports flagging the FCI vs RKC origin conflict.",
+  "_review_notes": "Drafted from the FCI standard and Royal Kennel Club page. Height from the FCI Standard variety only ('over 45 cm up to 60 cm'; +2 cm tolerance ignored). FCI (standard No. 172) gives France as country of origin, but the RKC page says the Poodle originates in Germany; origin kept as France (FCI), reviewer to decide. FCI gives no weight for any variety. Lifespan omitted: RKC only states 'over 12 years' (not a range); add from a vet source (e.g. VetCompass) if available. 2026-12-21 CKC: CKC says the origin is disputed between France and Germany (France claims it), which supports flagging the FCI vs RKC origin conflict. Agent review 2026-12-23: 1 fixed, 0 removed, 1 resolved conflicts. Origin conflict (FCI France vs RKC Germany; CKC says disputed) settled for FCI: France. height_cm [45, 60] -> [45, 62] (FCI allows +2 cm tolerance). Added 2 CKC health notes (immune conditions, bloat). D-028 2026-12-23: levels and lifespan set from AKC.",
   "_extracted": {
     "fci": {
       "brief historical summary": "Etymologically, the French word “ caniche ” (Poodle) comes from “ cane ”, the French word for a female duck. In other countries, the name of the breed is associated with splashing around in water. Originally, this dog was used for wildfowling. It descends from the Barbet of which it has conserved many characteristics. In 1743, it was called the “ caniche ”: the female of the barbet in French. Thereafter the Barbet and the Caniche (Poodle) were gradually separated. Breeders worked hard to obtain original subjects. The Poodle became very popular as a companion dog because of its friendly, joyful and loyal character and also because of its four sizes and different colours which everyone can choose according to preference.",
@@ -207,6 +221,5 @@
       "General Appearance": "That of a very active, intelligent and elegant-appearing dog, squarely built, well proportioned, moving soundly and carrying himself proudly. Properly clipped in the traditional fashion and carefully groomed, the Poodle has about him an air of distinction and dignity peculiar to himself.",
       "Coat": "Curly: of naturally harsh texture, dense throughout. (2) Corded: hanging in tight even cords of varying length; longer on mane or body coat, head, and ears; shorter on puffs, bracelets, and pompons."
     }
-  },
-  "_provisional": true
+  }
 }

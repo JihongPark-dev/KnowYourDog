@@ -1,8 +1,8 @@
 {
   "id": "shetland_sheepdog",
   "status": "verified",
-  "reviewed_by": "JihongPark-dev (provisional: owner sign-off, not checked line by line)",
-  "reviewed_on": "2026-12-20",
+  "reviewed_by": "JihongPark-dev (owner sign-off after agent line-by-line review, D-012/D-028)",
+  "reviewed_on": "2026-12-23",
   "sources": {
     "fci": {
       "title": "FCI breed standard No. 88: Shetland Sheepdog",
@@ -23,7 +23,7 @@
   },
   "facts": {
     "height_cm": {
-      "value": [35.5, 37],
+      "value": [33, 39.5],
       "src": [
         "fci"
       ]
@@ -42,16 +42,16 @@
       ]
     },
     "energy": {
-      "value": "moderate",
+      "value": "high",
       "src": [
-        "rkc"
+        "akc"
       ],
       "auto": true
     },
     "grooming": {
-      "value": "high",
+      "value": "moderate",
       "src": [
-        "rkc"
+        "akc"
       ],
       "auto": true
     },
@@ -94,6 +94,12 @@
         "akc"
       ],
       "auto": true
+    },
+    "weight_kg": {
+      "value": [6.8, 11.3],
+      "src": [
+        "akc"
+      ]
     }
   },
   "health": [
@@ -165,7 +171,7 @@
   "_review_links": [
     "https://en.wikipedia.org/wiki/Shetland_Sheepdog"
   ],
-  "_review_notes": "Drafted from the FCI standard and/or Royal Kennel Club page. Height = FCI ideal heights (females 35.5, males 37 cm). FCI gives no weight. Lifespan: RKC says 'over 10 years'. 2026-12-21 CKC: CKC says it was first shown at Crufts in 1906 as the 'Shetland Collie'; existing RKC fact says entered as a miniature Collie - not changed.",
+  "_review_notes": "Drafted from the FCI standard and/or Royal Kennel Club page. Height = FCI ideal heights (females 35.5, males 37 cm). FCI gives no weight. Lifespan: RKC says 'over 10 years'. 2026-12-21 CKC: CKC says it was first shown at Crufts in 1906 as the 'Shetland Collie'; existing RKC fact says entered as a miniature Collie - not changed. Agent review 2026-12-23: 1 fixed, 0 removed, 0 resolved conflicts. height_cm [35.5, 37] -> [33, 39.5] (FCI ideal 37/35.5 cm; more than 2.5 cm off is 'highly undesirable'). D-028 2026-12-23: levels and lifespan set from AKC. D-028 sizes: weight_kg=[6.8, 11.3] (akc).",
   "_extracted": {
     "fci": {
       "temperament": "Alert, gentle, intelligent, strong and active. Affectionate and responsive to his owner, reserved towards strangers, never nervous.",
@@ -214,6 +220,5 @@
       "General Appearance": "The Shetland Sheepdog is a small, alert, rough-coated, longhaired working dog. He must be sound, agile and sturdy. The outline should be so symmetrical that no part appears out of proportion to the whole. Dogs should appear masculine; bitches feminine.",
       "Coat": "The coat should be double, the outer coat consisting of long, straight, harsh hair; the undercoat short, furry, and so dense as to give the entire coat its \"standoff\" quality. The hair on face, tips of ears and feet should be smooth. Mane and frill should be abundant, and particularly impressive in males. The forelegs well feathered, the hind legs heavily so, but smooth below the hock joint. Hair on tail profuse."
     }
-  },
-  "_provisional": true
+  }
 }

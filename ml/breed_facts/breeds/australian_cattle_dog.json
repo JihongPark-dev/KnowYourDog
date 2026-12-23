@@ -1,8 +1,8 @@
 {
   "id": "australian_cattle_dog",
   "status": "verified",
-  "reviewed_by": "JihongPark-dev (provisional: owner sign-off, not checked line by line)",
-  "reviewed_on": "2026-12-20",
+  "reviewed_by": "JihongPark-dev (owner sign-off after agent line-by-line review, D-012/D-028)",
+  "reviewed_on": "2026-12-23",
   "sources": {
     "fci": {
       "title": "FCI breed standard No. 287: Australian Cattle Dog",
@@ -45,14 +45,14 @@
     "energy": {
       "value": "high",
       "src": [
-        "rkc"
+        "akc"
       ],
       "auto": true
     },
     "grooming": {
       "value": "low",
       "src": [
-        "rkc"
+        "akc"
       ],
       "auto": true
     },
@@ -95,12 +95,18 @@
         "akc"
       ],
       "auto": true
+    },
+    "weight_kg": {
+      "value": [15.9, 22.7],
+      "src": [
+        "akc"
+      ]
     }
   },
   "health": [
     {
       "condition": "Recommended health screening",
-      "note": "Breeding dogs of this breed are recommended to have: DNA test for progressive retinal atrophy (prcd-PRA); Elbow testing (for elbow dysplasia) using the BVA/KC Elbow Dysplasia Scheme; Eye testing using the BVA/KC/ISDS Eye Scheme; Hearing testing (for deafness) using the KC BAER Scheme (including litter screening).; Hip testing (for hip dysplasia) using the BVA/KC Hip Dysplasia Scheme. Ask the breeder for results.",
+      "note": "Breeding dogs of this breed are recommended to have: DNA test for progressive retinal atrophy (prcd-PRA); Elbow testing (for elbow dysplasia) using the BVA/KC Elbow Dysplasia Scheme; Eye testing using the BVA/KC/ISDS Eye Scheme; Hearing testing (for deafness) using the KC BAER Scheme (including litter screening); Hip testing (for hip dysplasia) using the BVA/KC Hip Dysplasia Scheme. Ask the breeder for results.",
       "src": [
         "rkc"
       ],
@@ -155,7 +161,7 @@
   "_review_links": [
     "https://en.wikipedia.org/wiki/Australian_Cattle_Dog"
   ],
-  "_review_notes": "Drafted from the FCI standard and Royal Kennel Club page. Weight omitted: FCI gives no weight. Lifespan omitted: RKC only states 'Over 10 years' (not a range); add from a vet source (e.g. VetCompass).",
+  "_review_notes": "Drafted from the FCI standard and Royal Kennel Club page. Weight omitted: FCI gives no weight. Lifespan omitted: RKC only states 'Over 10 years' (not a range); add from a vet source (e.g. VetCompass). Agent review 2026-12-23: 1 fixed, 0 removed, 0 resolved conflicts. Fixed stray punctuation in the screening note. Facts and fun facts match FCI/RKC/CKC/AKC; lifespan now from AKC (12-16), so the 'Lifespan omitted' note above is outdated. D-028 2026-12-23: levels and lifespan set from AKC. D-028 sizes: weight_kg=[15.9, 22.7] (akc).",
   "_extracted": {
     "fci": {
       "brief historical summary": "The Australian Cattle Dog was developed to assist with establishing the cattle industry in early Australian conditions. The principal requirement was a strong, biting dog, possessing great stamina and capable of mustering and moving wild cattle. Early imported breeds of working dogs did not possess these requirements. The first settlers had a limited availability of labour, this created problems in the control of their herds of cattle and flocks of sheep. Most properties were unfenced and the scrub country had not been cleared. To facilitate the efficient handling of sheep and cattle, they set about creating breeds of dogs to do this work for them. A great deal of research has been undertaken to ascertain the origin of the Australian Cattle Dog, but as early breeders kept very little recorded information, there is a marked divergence of opinion as to the breeds used to develop the purebred dog we see today. It is generally recognised though, that it resulted from the crossing of blue merle, smooth haired Collies with the Dingo, with a later injection of Dalmatian and black and tan Kelpie blood. Other cross breeding was tried, such as a Bull Terrier cross, but all these other crosses proved to be unsuccessful for the working of cattle. St-FCI n°287- 05.12.2012",
@@ -204,6 +210,5 @@
       "General Appearance": "The general appearance is that of a strong compact, symmetrically built working dog, with the ability and willingness to carry out his allotted task however arduous. Its combination of substance, power, balance and hard muscular condition must convey the impression of great agility, strength and endurance. Any tendency to grossness or weediness is a serious fault.",
       "Coat": "The coat is smooth, a double coat with a short dense undercoat. The outer-coat is close, each hair straight, hard, and lying flat, so that it is rain-resisting. Under the body, to behind the legs, the coat is longer and forms near the thigh a mild form of breeching. On the head (including the inside of the ears), to the front of the legs and feet, the hair is short. Along the neck it is longer and thicker. A coat either too long or too short is a fault. As an average, the hairs on the body should be from 2_ to 4 centimeters (approximately 1 to 1_ inches) in length."
     }
-  },
-  "_provisional": true
+  }
 }

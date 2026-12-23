@@ -514,3 +514,21 @@ and spay/neuter timing need vet sources and vary by country).
 - **Explicit table grants** (addendum, same day): the live project gave `authenticated` no table privileges by
   default, so `20261222010000_grants.sql` grants exactly select/insert/update (no delete) on synced tables,
   select/delete on members, select on entitlements. Verified live with `supabase/tests/rls_check.mjs` (24/24).
+
+## D-028: One rule per breed fact: levels, sizes, lifespan (2026-12-23)
+**Context:** The line-by-line review of the 153 provisional breed files (D-012) found the reviewers handling the same
+facts differently, and the autofill mapping disagreeing with AKC: energy and grooming from the Royal Kennel Club's
+coarse bands ("up to 1 hour", "once a week") differed from AKC's 1–5 ratings for 59/150 and 64/152 breeds; sizes mixed
+sources, showed FCI *minimums* or single ideal values as ranges, and treated tolerances differently; lifespans
+conflicted between AKC and RKC bands. The AKC parser also read "& up" / "slightly smaller (female)" as ranges.
+**Decision (owner, the three recommended options):**
+- **Levels** (energy, shedding, grooming, trainability, barking): AKC 1–5 ratings (1–2 low, 3 moderate, 4–5 high)
+  for every breed that has them; RKC bands only where AKC has none. Autofill follows the same priority.
+- **Sizes** (height, weight): one source per range, never mixed. FCI when it gives a real range covering both sexes,
+  including stated limits and tolerances (e.g. Akita 67/61 cm ± 3 → 58–70); otherwise AKC's both-sex figures; if
+  neither gives a usable range (minimums only, "up to", one sex only), the size is left out.
+- **Lifespan:** AKC range; replace with vet data (VetCompass) when that source is added.
+**Consequences:** 135 energy and 137 grooming values now cite AKC (about 60 changed value), 76 files had sizes
+corrected or removed, AKC parser fixed (`parse_akc_measure`), `_review_notes` record each change.
+**Sign-off:** owner approved the reviewed files the same day (`_provisional` removed); open items are tracked in
+PROGRESS "Known issues".

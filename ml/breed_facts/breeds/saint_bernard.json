@@ -1,8 +1,8 @@
 {
   "id": "saint_bernard",
   "status": "verified",
-  "reviewed_by": "JihongPark-dev (provisional: owner sign-off, not checked line by line)",
-  "reviewed_on": "2026-12-21",
+  "reviewed_by": "JihongPark-dev (owner sign-off after agent line-by-line review, D-012/D-028)",
+  "reviewed_on": "2026-12-23",
   "sources": {
     "fci": {
       "title": "FCI breed standard No. 61: St.Bernhardshund - Bernhardiner",
@@ -46,14 +46,14 @@
     "energy": {
       "value": "moderate",
       "src": [
-        "rkc"
+        "akc"
       ],
       "auto": true
     },
     "grooming": {
-      "value": "moderate",
+      "value": "low",
       "src": [
-        "rkc"
+        "akc"
       ],
       "auto": true
     },
@@ -96,6 +96,12 @@
         "akc"
       ],
       "auto": true
+    },
+    "weight_kg": {
+      "value": [54.4, 81.6],
+      "src": [
+        "akc"
+      ]
     }
   },
   "health": [
@@ -221,6 +227,5 @@
       "Coat": "Very dense, short-haired (stockhaarig), lying smooth, tough, without however feeling rough to the touch. The thighs are slightly bushy. The tail at the root has longer and denser hair which gradually becomes shorter toward the tip. The tail appears bushy, not forming a flag."
     }
   },
-  "_review_notes": "FCI says the hospice was founded in the 11th century; RKC says the 10th (century left out of fun facts). FCI notes dogs above the maximum height are not penalised. No weight given. RKC lifespan 'Under 10 years' is not a range.",
-  "_provisional": true
+  "_review_notes": "FCI says the hospice was founded in the 11th century; RKC says the 10th (century left out of fun facts). FCI notes dogs above the maximum height are not penalised. No weight given. RKC lifespan 'Under 10 years' is not a range. Agent review 2026-12-23: 0 fixed, 0 removed, 0 resolved conflicts. All items checked against FCI/RKC/CKC/AKC; no changes needed (FCI full standard confirms 'Swiss national dog'). D-028 2026-12-23: levels and lifespan set from AKC. D-028 sizes: weight_kg=[54.4, 81.6] (akc)."
 }

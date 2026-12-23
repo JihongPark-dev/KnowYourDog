@@ -1,8 +1,8 @@
 {
   "id": "brittany",
   "status": "verified",
-  "reviewed_by": "JihongPark-dev (provisional: owner sign-off, not checked line by line)",
-  "reviewed_on": "2026-12-20",
+  "reviewed_by": "JihongPark-dev (owner sign-off after agent line-by-line review, D-012/D-028)",
+  "reviewed_on": "2026-12-23",
   "sources": {
     "fci": {
       "title": "FCI breed standard No. 95: Epagneul Breton",
@@ -23,7 +23,7 @@
   },
   "facts": {
     "height_cm": {
-      "value": [47, 51],
+      "value": [46, 52],
       "src": [
         "fci"
       ]
@@ -45,14 +45,14 @@
     "energy": {
       "value": "high",
       "src": [
-        "rkc"
+        "akc"
       ],
       "auto": true
     },
     "grooming": {
       "value": "moderate",
       "src": [
-        "rkc"
+        "akc"
       ],
       "auto": true
     },
@@ -95,16 +95,21 @@
         "akc"
       ],
       "auto": true
+    },
+    "weight_kg": {
+      "value": [13.6, 18.1],
+      "src": [
+        "akc"
+      ]
     }
   },
   "health": [
     {
       "condition": "Recommended health screening",
-      "note": "Breeding dogs of this breed are recommended to have: DNA testing services; Hip testing (for hip dysplasia) using the BVA/KC Hip Dysplasia. Ask the breeder for results.",
+      "note": "Breeding dogs of this breed are recommended to have hip testing (for hip dysplasia) using the BVA/KC Hip Dysplasia Scheme. Ask the breeder for results.",
       "src": [
         "rkc"
-      ],
-      "auto": true
+      ]
     }
   ],
   "fun_facts": [
@@ -150,12 +155,18 @@
       "src": [
         "ckc"
       ]
+    },
+    {
+      "text": "It is the most numerous of France's sporting dog breeds.",
+      "src": [
+        "fci"
+      ]
     }
   ],
   "_review_links": [
     "https://en.wikipedia.org/wiki/Brittany_Spaniel"
   ],
-  "_review_notes": "Drafted from the FCI standard and Royal Kennel Club page. Height corrected from auto [48, 50] to [47, 51] (males 48-51, females 47-50). Weight omitted: FCI gives none. Lifespan omitted: RKC only states 'Over 10 years' (not a range); add from a vet source (e.g. VetCompass).",
+  "_review_notes": "Drafted from the FCI standard and Royal Kennel Club page. Height corrected from auto [48, 50] to [47, 51] (males 48-51, females 47-50). Weight omitted: FCI gives none. Lifespan omitted: RKC only states 'Over 10 years' (not a range); add from a vet source (e.g. VetCompass). Agent review 2026-12-23: 3 fixed, 0 removed, 0 resolved conflicts. Added AKC weight 30-40 lb = 13.6-18.1 kg; screening note cleaned (parser picked up a 'DNA testing services' page link, and the scheme name was cut off); added FCI fun fact (most numerous French sporting breed). Ancestry in RKC and CKC agrees (English Setter x French spaniel). D-028 2026-12-23: levels and lifespan set from AKC. D-028 sizes: height_cm=[46, 52] (fci).",
   "_extracted": {
     "fci": {
       "brief historical summary": "Of French origin and more precisely, from the centre of Brittany. At present, in first place numerically among French sporting breeds. Probably one of the oldest of the spaniel type dogs, improved at the beginning of the 20th century by diverse outcrosses and selections. A draft of a breed standard drawn up in Nantes in 1907 was presented and adopted at the first General Assembly held in Loudéac (in former Côtes du Nord department, now Côtes d’Armor), June 7, 1908. This was the first standard of the « Naturally Short-Tailed Brittany Spaniel Club ».",
@@ -202,6 +213,5 @@
       "General Appearance": "A compact, closely knit dog of medium size, a leggy dog having the appearance, as well as the agility, of a great ground coverer. Strong, vigorous, energetic and quick of movement. Ruggedness, without clumsiness, is a characteristic of the breed. He can be tailless or has a tail docked to approximately four inches.",
       "Coat": "Dense, flat or wavy, never curly. Texture neither wiry nor silky. Ears should carry little fringe. The front and hind legs should have some feathering, but too little is definitely preferable to too much. Dogs with long or profuse feathering or furnishings shall be so severely penalized as to effectively eliminate them from competition. Skin - Fine and fairly loose. A loose skin rolls with briars and sticks, thus diminishing punctures or tearing. A skin so loose as to form pouches is undesirable."
     }
-  },
-  "_provisional": true
+  }
 }

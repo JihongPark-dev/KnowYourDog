@@ -1,8 +1,8 @@
 {
   "id": "dandie_dinmont_terrier",
   "status": "verified",
-  "reviewed_by": "JihongPark-dev (provisional: owner sign-off, not checked line by line)",
-  "reviewed_on": "2026-12-21",
+  "reviewed_by": "JihongPark-dev (owner sign-off after agent line-by-line review, D-012/D-028)",
+  "reviewed_on": "2026-12-23",
   "sources": {
     "fci": {
       "title": "FCI breed standard No. 168: Dandie Dinmont Terrier",
@@ -44,21 +44,21 @@
     "energy": {
       "value": "moderate",
       "src": [
-        "rkc"
+        "akc"
       ],
       "auto": true
     },
     "grooming": {
       "value": "moderate",
       "src": [
-        "rkc"
+        "akc"
       ],
       "auto": true
     },
     "shedding": {
       "value": "low",
       "src": [
-        "rkc"
+        "akc"
       ],
       "auto": true
     },
@@ -105,9 +105,10 @@
   "health": [],
   "fun_facts": [
     {
-      "text": "The breed is named after a character in Sir Walter Scott's novel 'Guy Mannering'.",
+      "text": "It is said to be the only breed named after a fictional character: Dandie Dinmont, from Sir Walter Scott's 1815 novel 'Guy Mannering'.",
       "src": [
-        "rkc"
+        "rkc",
+        "ckc"
       ]
     },
     {
@@ -145,12 +146,6 @@
       "text": "Its harder hairs poke through the soft undercoat so the coat lies in 'pencils'.",
       "src": [
         "fci"
-      ]
-    },
-    {
-      "text": "It is said to be the only breed named after a fictional character; the 1815 novel was an instant bestseller.",
-      "src": [
-        "ckc"
       ]
     },
     {
@@ -214,6 +209,5 @@
       "Coat": "This is a very important point: The hair should be about two inches long; the body coat is a mixture of about 2/3 hardish hair with about 1/3 soft hair, giving a sort of crisp texture. The hard is not wiry. The body coat is shortened by plucking. The coat is termed pily or pencilled, the effect of the natural intermingling of the two types of hair. The hair on the underpart of the body is softer than on the top."
     }
   },
-  "_review_notes": "Drafted from the FCI standard and Royal Kennel Club page. Height corrected from auto [2.5, 28] to FCI 20-28 cm; weight 8-11 kg added from FCI. Lifespan omitted: RKC 'Over 12 years' is not a range.",
-  "_provisional": true
+  "_review_notes": "Drafted from the FCI standard and Royal Kennel Club page. Height corrected from auto [2.5, 28] to FCI 20-28 cm; weight 8-11 kg added from FCI. Lifespan omitted: RKC 'Over 12 years' is not a range. Agent review 2026-12-23: 1 fixed, 1 removed, 0 resolved conflicts. Merged the two 'named after Scott's character' fun facts. D-028 2026-12-23: levels and lifespan set from AKC."
 }

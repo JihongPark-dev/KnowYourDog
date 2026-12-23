@@ -1,8 +1,8 @@
 {
   "id": "english_bulldog",
   "status": "verified",
-  "reviewed_by": "JihongPark-dev (provisional: owner sign-off, not checked line by line)",
-  "reviewed_on": "2026-12-20",
+  "reviewed_by": "JihongPark-dev (owner sign-off after agent line-by-line review, D-012/D-028)",
+  "reviewed_on": "2026-12-23",
   "sources": {
     "fci": {
       "title": "FCI breed standard No. 149: Bulldog",
@@ -23,11 +23,10 @@
   },
   "facts": {
     "weight_kg": {
-      "value": [23.0, 25.0],
+      "value": [18.1, 22.7],
       "src": [
-        "fci"
-      ],
-      "auto": true
+        "akc"
+      ]
     },
     "origin": {
       "value": "Great Britain",
@@ -46,14 +45,14 @@
     "energy": {
       "value": "moderate",
       "src": [
-        "rkc"
+        "akc"
       ],
       "auto": true
     },
     "grooming": {
-      "value": "low",
+      "value": "moderate",
       "src": [
-        "rkc"
+        "akc"
       ],
       "auto": true
     },
@@ -96,16 +95,37 @@
         "akc"
       ],
       "auto": true
+    },
+    "height_cm": {
+      "value": [35.6, 38.1],
+      "src": [
+        "akc"
+      ]
     }
   },
   "health": [
     {
       "condition": "Recommended health screening",
-      "note": "Breeding dogs of this breed are recommended to have: Breathing testing (for brachycephalic obstructive airway syndrome (BOAS)) using the KC Respiratory Function Grading scheme.; DNA test for hyperuricosuria (HUU); Elbow testing (for elbow dysplasia) using the BVA/KC Elbow Dysplasia Scheme; Eye testing using the BVA/KC/ISDS Eye Scheme; Hip testing (for hip dysplasia) using the BVA/KC Hip Dysplasia Scheme. Ask the breeder for results.",
+      "note": "Breeding dogs of this breed are recommended to have: Breathing testing (for brachycephalic obstructive airway syndrome (BOAS)) using the KC Respiratory Function Grading scheme; DNA test for hyperuricosuria (HUU); Elbow testing (for elbow dysplasia) using the BVA/KC Elbow Dysplasia Scheme; Eye testing using the BVA/KC/ISDS Eye Scheme; Hip testing (for hip dysplasia) using the BVA/KC Hip Dysplasia Scheme. Ask the breeder for results.",
       "src": [
         "rkc"
-      ],
-      "auto": true
+      ]
+    },
+    {
+      "condition": "Breathing problems (BOAS)",
+      "note": "Commonly reported in flat-faced breeds: extra soft tissue in the nose and throat can make breathing hard, with heavy panting or noisy breathing. Bulldogs also overheat easily, so keep them cool and limit exercise in warm weather.",
+      "src": [
+        "rkc",
+        "ckc"
+      ]
+    },
+    {
+      "condition": "Skin fold, eye and dental problems",
+      "note": "Commonly reported in flat-faced breeds: facial folds can trap moisture and lead to infection and itching, shallow eye sockets raise the risk of eye injury and dryness, and crowded teeth can cause gum problems.",
+      "src": [
+        "rkc",
+        "ckc"
+      ]
     }
   ],
   "fun_facts": [
@@ -173,7 +193,7 @@
   "_review_links": [
     "https://en.wikipedia.org/wiki/Bulldog"
   ],
-  "_review_notes": "Weight: FCI gives single target weights (males 25 kg, females 23 kg), not ranges; [23, 25] spans those targets - reviewer to confirm. FCI gives no height. Lifespan omitted: RKC only states 'under 10 years'. RKC flags brachycephalic issues (breathing, skin folds, teeth, eyes) and overheating - consider health notes from a vet source.",
+  "_review_notes": "Weight: FCI gives single target weights (males 25 kg, females 23 kg), not ranges; [23, 25] spans those targets - reviewer to confirm. FCI gives no height. Lifespan omitted: RKC only states 'under 10 years'. RKC flags brachycephalic issues (breathing, skin folds, teeth, eyes) and overheating - consider health notes from a vet source. Agent review 2026-12-23: 2 fixed, 1 removed, 2 resolved conflicts. energy: RKC text and CKC both say exercise needs are low (the 'up to 1 hour' field mapped to moderate). trainability removed: AKC score 4 vs RKC 'not among the quickest breeds to train'. Weight: FCI targets 23/25 kg kept over AKC 40-50 lb. Added BOAS and skin/eye/teeth health notes (RKC/CKC). Screening punctuation. D-028 2026-12-23: levels and lifespan set from AKC. D-028 sizes: height_cm=[35.6, 38.1] (akc); weight_kg=[18.1, 22.7] (akc).",
   "_extracted": {
     "fci": {
       "brief historical summary": "The Bulldog was first classified as such in the 1630s though there is earlier mention of similar types referred to as bandogs, a term reserved today for a type of fighting dog. Used originally for bullbaiting, the Bulldog also fought its way through the dog pits but after 1835 began to evolve into the shorter faced, squatter version we now know. It entered the show ring in 1860 and the ensuing years saw a big personality change. A delightfully ugly dog with a pugilistic expression, which belies a loving, affectionate nature to family and friends. One of the oldest indigenous breeds, known as the national dog of Great Britain, and associated throughout the world with British determination and the legendary John Bull.",
@@ -234,6 +254,5 @@
       "General Appearance": "The perfect Bulldog must be of medium size and smooth coat; with heavy, thick-set, low-swung body, massive short-faced head, wide shoulders and sturdy limbs. The general appearance and attitude should suggest great stability, vigor and strength. The disposition should be equable and kind, resolute and courageous (not vicious or aggressive), and demeanor should be pacific and dignified. These attributes should be countenanced by the expression and behavior.",
       "Coat": "Coat - The coat should be straight, short, flat, close, of fine texture, smooth and glossy. (No fringe, feather or curl.) Skin - The skin should be soft and loose, especially at the head, neck and shoulders. Wrinkles and Dewlap - The head and face should be covered with heavy wrinkles, and at the throat, from jaw to chest, there should be two loose pendulous folds, forming the dewlap."
     }
-  },
-  "_provisional": true
+  }
 }

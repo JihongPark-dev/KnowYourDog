@@ -1,8 +1,8 @@
 {
   "id": "shar_pei",
   "status": "verified",
-  "reviewed_by": "JihongPark-dev (provisional: owner sign-off, not checked line by line)",
-  "reviewed_on": "2026-12-21",
+  "reviewed_by": "JihongPark-dev (owner sign-off after agent line-by-line review, D-012/D-028)",
+  "reviewed_on": "2026-12-23",
   "sources": {
     "fci": {
       "title": "FCI breed standard No. 309: Shar Pei",
@@ -45,14 +45,14 @@
     "energy": {
       "value": "moderate",
       "src": [
-        "rkc"
+        "akc"
       ],
       "auto": true
     },
     "grooming": {
       "value": "low",
       "src": [
-        "rkc"
+        "akc"
       ],
       "auto": true
     },
@@ -95,16 +95,36 @@
         "akc"
       ],
       "auto": true
+    },
+    "weight_kg": {
+      "value": [20.4, 27.2],
+      "src": [
+        "akc"
+      ]
     }
   },
   "health": [
     {
       "condition": "Recommended health screening",
-      "note": "Breeding dogs of this breed are recommended to have: DNA test for primary open angle glaucoma/ primary lens luxation (POAG/PLL); Elbow testing (for elbow dysplasia) using the BVA/KC Elbow Dysplasia Scheme; Eye testing using the BVA/KC/ISDS Eye Scheme; Hip testing (for hip dysplasia) using the BVA/KC Hip Dysplasia Sheme. Ask the breeder for results.",
+      "note": "Breeding dogs of this breed are recommended to have: DNA test for primary open angle glaucoma/ primary lens luxation (POAG/PLL); Elbow testing (for elbow dysplasia) using the BVA/KC Elbow Dysplasia Scheme; Eye testing using the BVA/KC/ISDS Eye Scheme; Hip testing (for hip dysplasia) using the BVA/KC Hip Dysplasia Scheme. Ask the breeder for results.",
       "src": [
         "rkc"
       ],
       "auto": true
+    },
+    {
+      "condition": "Shar-Pei autoinflammatory disease (SPAID)",
+      "note": "An inherited inflammatory condition reported in the breed; the Canadian breed club recommends a DNA cheek-swab test before breeding.",
+      "src": [
+        "ckc"
+      ]
+    },
+    {
+      "condition": "Skin-fold problems",
+      "note": "Commonly reported in heavily wrinkled dogs; keep the skin folds clean and dry.",
+      "src": [
+        "ckc"
+      ]
     }
   ],
   "fun_facts": [
@@ -217,6 +237,5 @@
       "Coat": "The extremely harsh coat is one of the distinguishing features of the breed. The coat is absolutely straight and off standing on the main trunk of the body but generally lies somewhat flatter on the limbs. The coat appears healthy without being shiny or lustrous. Acceptable coat lengths may range from extremely short \"horse coat\" up to the \"brush coat,\" not to exceed 1 inch in length at the withers. A soft coat, a wavy coat, a coat in excess of one inch at the withers or a coat that has been trimmed is a major fault. The Shar-Pei is shown in its natural state."
     }
   },
-  "_review_notes": "No weight given. RKC lifespan 'Over 10 years' is not a range.",
-  "_provisional": true
+  "_review_notes": "No weight given. RKC lifespan 'Over 10 years' is not a range. Agent review 2026-12-23: 1 fixed, 0 removed, 0 resolved conflicts. Fixed 'Sheme' typo in the RKC screening note. Added SPAID and skin-fold notes from the CKC page. D-028 2026-12-23: levels and lifespan set from AKC. D-028 sizes: weight_kg=[20.4, 27.2] (akc)."
 }

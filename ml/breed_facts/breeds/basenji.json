@@ -1,8 +1,8 @@
 {
   "id": "basenji",
   "status": "verified",
-  "reviewed_by": "JihongPark-dev (provisional: owner sign-off, not checked line by line)",
-  "reviewed_on": "2026-12-21",
+  "reviewed_by": "JihongPark-dev (owner sign-off after agent line-by-line review, D-012/D-028)",
+  "reviewed_on": "2026-12-23",
   "sources": {
     "fci": {
       "title": "FCI breed standard No. 43: Basenji",
@@ -37,29 +37,28 @@
       ]
     },
     "height_cm": {
-      "value": [40.0, 43.0],
+      "value": [40.6, 43.2],
       "src": [
-        "fci"
-      ],
-      "auto": true
+        "akc"
+      ]
     },
     "weight_kg": {
-      "value": [9.5, 11],
+      "value": [10.0, 10.9],
       "src": [
-        "fci"
+        "akc"
       ]
     },
     "energy": {
-      "value": "moderate",
+      "value": "high",
       "src": [
-        "rkc"
+        "akc"
       ],
       "auto": true
     },
     "grooming": {
       "value": "low",
       "src": [
-        "rkc"
+        "akc"
       ],
       "auto": true
     },
@@ -70,7 +69,7 @@
       ]
     },
     "coat": {
-      "value": "Short, sleek, very fine coat; black, red, tan or brindle with white feet, chest and tail tip",
+      "value": "Short, sleek, very fine coat; red, black, black and tan, or brindle, always with white on the feet, chest and tail tip",
       "src": [
         "fci"
       ]
@@ -120,12 +119,6 @@
       "src": [
         "fci",
         "ckc"
-      ]
-    },
-    {
-      "text": "The breed is noted for being remarkably clean in every way.",
-      "src": [
-        "fci"
       ]
     },
     {
@@ -213,6 +206,5 @@
       "Coat": "Coat short and fine. Skin very pliant. Color-Chestnut red; pure black; tricolor (pure black and chestnut red); or brindle (black stripes on a background of chestnut red); all with white feet, chest and tail tip. White legs, blaze and collar optional. The amount of white should never predominate over primary color. Color and markings should be rich, clear and well-defined, with a distinct line of demarcation between the black and red of tricolors and the stripes of brindles."
     }
   },
-  "_review_notes": "FCI sizes are ideals (males 43 cm / 11 kg, females 40 cm / 9.5 kg); auto weight [11, 11] corrected to [9.5, 11]. Lifespan omitted: RKC only states 'Over 12 years'.",
-  "_provisional": true
+  "_review_notes": "FCI sizes are ideals (males 43 cm / 11 kg, females 40 cm / 9.5 kg); auto weight [11, 11] corrected to [9.5, 11]. Lifespan omitted: RKC only states 'Over 12 years'. Agent review 2026-12-23: 1 fixed, 1 removed, 0 resolved conflicts. coat colours reworded to FCI (it listed plain 'tan', which FCI does not allow alone); removed fun fact 'remarkably clean' (duplicate of the cat-like grooming fact). D-028 2026-12-23: levels and lifespan set from AKC. D-028 sizes: height_cm=[40.6, 43.2] (akc); weight_kg=[10.0, 10.9] (akc)."
 }

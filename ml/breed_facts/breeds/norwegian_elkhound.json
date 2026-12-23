@@ -1,8 +1,8 @@
 {
   "id": "norwegian_elkhound",
   "status": "verified",
-  "reviewed_by": "JihongPark-dev (provisional: owner sign-off, not checked line by line)",
-  "reviewed_on": "2026-12-21",
+  "reviewed_by": "JihongPark-dev (owner sign-off after agent line-by-line review, D-012/D-028)",
+  "reviewed_on": "2026-12-23",
   "sources": {
     "fci": {
       "title": "FCI breed standard No. 242: Norsk Elghund Grå",
@@ -37,23 +37,22 @@
       ]
     },
     "height_cm": {
-      "value": [49.0, 52.0],
+      "value": [49.5, 52.1],
       "src": [
-        "fci"
-      ],
-      "auto": true
+        "akc"
+      ]
     },
     "energy": {
-      "value": "moderate",
+      "value": "high",
       "src": [
-        "rkc"
+        "akc"
       ],
       "auto": true
     },
     "grooming": {
-      "value": "moderate",
+      "value": "low",
       "src": [
-        "rkc"
+        "akc"
       ],
       "auto": true
     },
@@ -96,6 +95,12 @@
         "akc"
       ],
       "auto": true
+    },
+    "weight_kg": {
+      "value": [21.8, 24.9],
+      "src": [
+        "akc"
+      ]
     }
   },
   "health": [
@@ -135,7 +140,7 @@
       ]
     },
     {
-      "text": "In the Nordic countries it can still take part in working trials for hunting dogs.",
+      "text": "In Sweden, Norway and Finland it can enter working trials for hunting dogs.",
       "src": [
         "fci"
       ]
@@ -171,7 +176,7 @@
       ]
     }
   ],
-  "_review_notes": "Height [49, 52] uses the FCI ideal heights (females 49, males 52 cm); FCI gives no range. No weight in FCI. Lifespan omitted: RKC only says 'Over 10 years'. 2026-12-21 CKC: Fun facts added from the CKC page.",
+  "_review_notes": "Height [49, 52] uses the FCI ideal heights (females 49, males 52 cm); FCI gives no range. No weight in FCI. Lifespan omitted: RKC only says 'Over 10 years'. 2026-12-21 CKC: Fun facts added from the CKC page. Agent review 2026-12-23: 1 fixed, 0 removed, 0 resolved conflicts. Added AKC typical weights (48/55 lb = 21.8-24.9 kg); height ideals confirmed by AKC (19.5/20.5 in). Working-trial fun fact: dropped the unsupported 'still' and named the three Nordic countries the FCI standard lists. D-028 2026-12-23: levels and lifespan set from AKC. D-028 sizes: height_cm=[49.5, 52.1] (akc).",
   "_extracted": {
     "fci": {
       "temperament": "Fearless, energetic, brave.",
@@ -217,6 +222,5 @@
       "General Appearance": "The Norwegian Elkhound is a hardy gray hunting dog. In appearance, a typical northern dog of medium size and substance, square in profile, close coupled and balanced in proportions. The head is broad with prick ears, and the tail is tightly curled and carried over the back. The distinctive gray coat is dense and smooth lying. As a hunter, the Norwegian Elkhound has the courage, agility and stamina to hold moose and other big game at bay by barking and dodging attack, and the endurance to track for long hours in all weather over rough and varied terrain.",
       "Coat": "Thick, hard, weather resisting and smooth lying; made up of soft, dense, woolly undercoat and coarse, straight covering hairs. Short and even on head, ears, and front of legs; longest on back of neck, buttocks and underside of tail. The coat is not altered by trimming, clipping or artificial treatment. Trimming of whiskers is optional. In the show ring, presentation in a natural, unaltered condition is essential."
     }
-  },
-  "_provisional": true
+  }
 }

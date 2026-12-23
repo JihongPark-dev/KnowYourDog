@@ -1,8 +1,8 @@
 {
   "id": "irish_terrier",
   "status": "verified",
-  "reviewed_by": "JihongPark-dev (provisional: owner sign-off, not checked line by line)",
-  "reviewed_on": "2026-12-21",
+  "reviewed_by": "JihongPark-dev (owner sign-off after agent line-by-line review, D-012/D-028)",
+  "reviewed_on": "2026-12-23",
   "sources": {
     "fci": {
       "title": "FCI breed standard No. 139: Irish Terrier",
@@ -29,23 +29,22 @@
       ]
     },
     "weight_kg": {
-      "value": [11.4, 12.25],
+      "value": [11.3, 12.2],
       "src": [
-        "fci"
-      ],
-      "auto": true
+        "akc"
+      ]
     },
     "energy": {
       "value": "moderate",
       "src": [
-        "rkc"
+        "akc"
       ],
       "auto": true
     },
     "grooming": {
-      "value": "moderate",
+      "value": "low",
       "src": [
-        "rkc"
+        "akc"
       ],
       "auto": true
     },
@@ -104,6 +103,13 @@
         "rkc"
       ],
       "auto": true
+    },
+    {
+      "condition": "Cystinuria (bladder stones)",
+      "note": "The breed club names this as the main disease of concern; in Irish Terriers it is reported only in intact adult males. Ask your vet about diet and neutering.",
+      "src": [
+        "ckc"
+      ]
     }
   ],
   "fun_facts": [
@@ -219,6 +225,5 @@
       "Coat": "Should be dense and wiry in texture, rich in quality, having a broken appearance, but still lying fairly close to the body, the hairs growing so closely and strongly together that when parted with the fingers the skin is hardly visible; free of softness or silkiness, and not so long as to alter the outline of the body, particularly in the hindquarters. On the sides of the body the coat is never as harsh as on the back and quarters, but it should be plentiful and of good texture. At the base of the stiff outer coat there should be a growth of finer and softer hair, lighter in color, termed the undercoat. Single coats, which are without any undercoat, and wavy coats are undesirable; the curly and the kinky coats are most objectionable."
     }
   },
-  "_review_notes": "Drafted from the FCI standard and Royal Kennel Club page. Height removed: FCI gives only 'approximately 45.5 cm'. Weight range spans FCI single values (bitches 11.4 kg, dogs 12.25 kg). Lifespan omitted: RKC only states 'Over 12 years'. 2026-12-21: removed single-value height_cm 45.5 (D-011 addendum 2: one value is not a range).",
-  "_provisional": true
+  "_review_notes": "Drafted from the FCI standard and Royal Kennel Club page. Height removed: FCI gives only 'approximately 45.5 cm'. Weight range spans FCI single values (bitches 11.4 kg, dogs 12.25 kg). Lifespan omitted: RKC only states 'Over 12 years'. 2026-12-21: removed single-value height_cm 45.5 (D-011 addendum 2: one value is not a range).\nAgent review 2026-12-23: 0 fixed, 0 removed, 0 resolved conflicts. All items checked against FCI/RKC/CKC; no errors found. Added CKC cystinuria health note. D-028 2026-12-23: levels and lifespan set from AKC. D-028 sizes: weight_kg=[11.3, 12.2] (akc)."
 }

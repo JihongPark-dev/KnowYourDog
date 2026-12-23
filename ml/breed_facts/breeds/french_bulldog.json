@@ -1,8 +1,8 @@
 {
   "id": "french_bulldog",
   "status": "verified",
-  "reviewed_by": "JihongPark-dev (provisional: owner sign-off, not checked line by line)",
-  "reviewed_on": "2026-12-20",
+  "reviewed_by": "JihongPark-dev (owner sign-off after agent line-by-line review, D-012/D-028)",
+  "reviewed_on": "2026-12-23",
   "sources": {
     "fci": {
       "title": "FCI breed standard No. 101: Bouledogue Français",
@@ -23,18 +23,16 @@
   },
   "facts": {
     "weight_kg": {
-      "value": [8.0, 14.0],
+      "value": [8, 14.5],
       "src": [
         "fci"
-      ],
-      "auto": true
+      ]
     },
     "height_cm": {
-      "value": [24.0, 35.0],
+      "value": [23, 36],
       "src": [
         "fci"
-      ],
-      "auto": true
+      ]
     },
     "origin": {
       "value": "France",
@@ -52,14 +50,14 @@
     "energy": {
       "value": "moderate",
       "src": [
-        "rkc"
+        "akc"
       ],
       "auto": true
     },
     "grooming": {
       "value": "low",
       "src": [
-        "rkc"
+        "akc"
       ],
       "auto": true
     },
@@ -112,11 +110,34 @@
         "rkc"
       ],
       "auto": true
+    },
+    {
+      "condition": "Breathing problems (BOAS)",
+      "note": "Brachycephalic obstructive airway syndrome and heat sensitivity are commonly reported in this flat-faced breed; noisy breathing or heavy panting are typical signs.",
+      "src": [
+        "ckc",
+        "rkc"
+      ]
+    },
+    {
+      "condition": "Back problems (IVDD)",
+      "note": "Intervertebral disc disease is commonly reported; the breed club suggests not letting Frenchies jump down from high surfaces.",
+      "src": [
+        "ckc"
+      ]
+    },
+    {
+      "condition": "Skin-fold, eye and dental issues",
+      "note": "Facial skin folds, prominent eyes and crowded teeth are commonly reported concerns in flat-faced dogs; keep folds clean and dry.",
+      "src": [
+        "rkc",
+        "ckc"
+      ]
     }
   ],
   "fun_facts": [
     {
-      "text": "Nottingham lace makers who moved to northern France took their little Toy Bulldogs along; over a few decades these became the French Bulldog.",
+      "text": "Nottingham lace makers who moved to northern France took their little Toy Bulldogs along; about three decades later these had become the French Bulldog.",
       "src": [
         "rkc"
       ]
@@ -161,7 +182,7 @@
   "_review_links": [
     "https://en.wikipedia.org/wiki/French_Bulldog"
   ],
-  "_review_notes": "Lifespan removed (was Wikidata); RKC only states 'over 10 years'. RKC flags brachycephalic issues (breathing, skin folds, teeth, eyes) and refuses merle registration (hearing/sight risk) - consider health notes from a vet source.",
+  "_review_notes": "Lifespan removed (was Wikidata); RKC only states 'over 10 years'. RKC flags brachycephalic issues (breathing, skin folds, teeth, eyes) and refuses merle registration (hearing/sight risk) - consider health notes from a vet source.\nAgent review 2026-12-23: 1 fixed, 0 removed, 0 resolved conflicts. Lace-maker fun fact: 'over a few decades' -> 'about three decades' per RKC. Added BOAS, IVDD and skin-fold/eye/teeth health notes from RKC and CKC (as the earlier note suggested). D-028 2026-12-23: levels and lifespan set from AKC. D-028 sizes: height_cm=[23, 36] (fci); weight_kg=[8, 14.5] (fci).",
   "_extracted": {
     "fci": {
       "brief historical summary": "Probably de scending, like all mastiffs, from the Epirus and the Roman Empire molossers, relative of the Bulldog of Great Britain, the Alaunts (tribe of the Middle Ages), the mastiffs and small-type mastiffs of France. The bulldog we know is the product of different crossings done by enthusiastic breeders in the popular quarters of Paris in the 1880s. During that period, the Bulldog was a dog belonging to Parisian market porters, butchers and coachmen, it soon won over high society and the artistic world by its particular appearance and character. It rapidly became popular. The first breed club was founded in 1880 in Paris. The first registration dates from 1885 and the first standard was established in 1898, the year in which the French Kennel Club recognized the French Bulldog breed. The first dog of this breed was shown at an exhibition as early as 1887. The standard, modified in 1931-1932 and 1948, was reformulated in 1986 by H.F. Reant with the collaboration of R. Triquet (F.C.I. publication 1987), then in 1994 by Violette Guillon (F.C.I. publication 1995) and in 2012 by the French Bulldog Club committee.",
@@ -218,6 +239,5 @@
       "General Appearance": "The French Bulldog has the appearance of an active, intelligent, muscular dog of heavy bone, smooth coat, compactly built, and of medium or small structure. Expression alert, curious, and interested. Any alteration other than removal of dewclaws is considered mutilation and is a disqualification. Proportion and Symmetry - All points are well distributed and bear good relation one to the other; no feature being in such prominence from either excess or lack of quality that the animal appears poorly proportioned.",
       "Coat": "Coat is moderately fine, brilliant, short and smooth. Skin is soft and loose, especially at the head and shoulders, forming wrinkles."
     }
-  },
-  "_provisional": true
+  }
 }

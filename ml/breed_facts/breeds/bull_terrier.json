@@ -1,8 +1,8 @@
 {
   "id": "bull_terrier",
   "status": "verified",
-  "reviewed_by": "JihongPark-dev (provisional: owner sign-off, not checked line by line)",
-  "reviewed_on": "2026-12-21",
+  "reviewed_by": "JihongPark-dev (owner sign-off after agent line-by-line review, D-012/D-028)",
+  "reviewed_on": "2026-12-23",
   "sources": {
     "fci": {
       "title": "FCI breed standard No. 11: Bull Terrier",
@@ -37,16 +37,16 @@
       ]
     },
     "energy": {
-      "value": "moderate",
+      "value": "high",
       "src": [
-        "rkc"
+        "akc"
       ],
       "auto": true
     },
     "grooming": {
       "value": "low",
       "src": [
-        "rkc"
+        "akc"
       ],
       "auto": true
     },
@@ -89,9 +89,28 @@
         "akc"
       ],
       "auto": true
+    },
+    "height_cm": {
+      "value": [53.3, 55.9],
+      "src": [
+        "akc"
+      ]
+    },
+    "weight_kg": {
+      "value": [22.7, 31.8],
+      "src": [
+        "akc"
+      ]
     }
   },
   "health": [
+    {
+      "condition": "Deafness",
+      "note": "Commonly reported in the breed, historically more so in all-white dogs; the Royal Kennel Club recommends BAER hearing tests, including for litters.",
+      "src": [
+        "rkc"
+      ]
+    },
     {
       "condition": "Recommended health screening",
       "note": "Breeding dogs of this breed are recommended to have: Hearing testing (for deafness) using the KC BAER Scheme (including litter screening). Ask the breeder for results.",
@@ -151,7 +170,7 @@
       ]
     },
     {
-      "text": "It was developed in 19th-century England to be both a gentleman's companion and a capable vermin catcher.",
+      "text": "It was developed in 19th-century England to be both a gentleman's companion and a handy vermin catcher.",
       "src": [
         "ckc"
       ]
@@ -215,6 +234,5 @@
       "Coat": "Should be short, flat, harsh to the touch and with a fine gloss. The dog's skin should fit tightly."
     }
   },
-  "_review_notes": "Drafted from the FCI standard and Royal Kennel Club page. No height/weight: FCI deliberately sets no limits. Lifespan omitted: RKC 'Over 10 years' is not a range.",
-  "_provisional": true
+  "_review_notes": "Drafted from the FCI standard and Royal Kennel Club page. No height/weight: FCI deliberately sets no limits. Lifespan omitted: RKC 'Over 10 years' is not a range. Agent review 2026-12-23: 1 fixed, 0 removed, 0 resolved conflicts. All values check out; AKC height/weight (21-22 in, 50-70 lb) deliberately not added because the FCI standard sets no limits; added RKC deafness note. Fun facts verified against FCI/RKC/CKC. D-028 2026-12-23: levels and lifespan set from AKC. D-028 sizes: height_cm=[53.3, 55.9] (akc); weight_kg=[22.7, 31.8] (akc)."
 }

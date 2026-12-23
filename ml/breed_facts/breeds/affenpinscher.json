@@ -1,8 +1,8 @@
 {
   "id": "affenpinscher",
   "status": "verified",
-  "reviewed_by": "JihongPark-dev (provisional: owner sign-off, not checked line by line)",
-  "reviewed_on": "2026-12-21",
+  "reviewed_by": "JihongPark-dev (owner sign-off after agent line-by-line review, D-012/D-028)",
+  "reviewed_on": "2026-12-23",
   "sources": {
     "rkc": {
       "title": "The Royal Kennel Club: Affenpinscher breed information",
@@ -25,14 +25,14 @@
     "energy": {
       "value": "moderate",
       "src": [
-        "rkc"
+        "akc"
       ],
       "auto": true
     },
     "grooming": {
       "value": "moderate",
       "src": [
-        "rkc"
+        "akc"
       ],
       "auto": true
     },
@@ -205,6 +205,5 @@
       "Coat": "Dense hair, rough, harsh, and about 1 inch in length on the shoulders and body. May be shorter on the rear and tail. Head, neck, chest, stomach and legs have longer, less harsh coat. The mature Affenpinscher has a mane or cape of strong hair which blends into the back coat at the withers area. The longer hair on the head, eyebrows and beard stands off and frames the face to emphasize the monkey-like expression. Hair on the ears is cut very short. A correct coat needs little grooming to blend the various lengths of hair to maintain a neat but shaggy appearance. Color: Black, gray, silver, red, black and tan, or belge are all acceptable. Blacks may have a rusty cast or a few white or silver hairs mixed with the black. Reds may vary from a brownish red to an orangey tan. Belge has black, brown, and/or white hairs mixed with the red. With various colors, the furnishings may be a bit lighter. Some dogs may have black masks. A small white spot on the chest is not penalized, but large white patches are undesirable. Color is not a major consideration."
     }
   },
-  "_review_notes": "Lifespan omitted: RKC only states 'Over 12 years'. FCI weight is 'approximately 4 to 6 kg' (kept as a range). 2026-12-21 CKC: Fun facts added from the CKC page.",
-  "_provisional": true
+  "_review_notes": "Lifespan omitted: RKC only states 'Over 12 years'. FCI weight is 'approximately 4 to 6 kg' (kept as a range). 2026-12-21 CKC: Fun facts added from the CKC page. Agent review 2026-12-23: 0 fixed, 0 removed, 0 resolved conflicts. All facts, levels and fun facts match FCI/RKC/CKC/AKC; lifespan now from AKC (12-15), so the 'Lifespan omitted' note above is outdated. D-028 2026-12-23: levels and lifespan set from AKC."
 }

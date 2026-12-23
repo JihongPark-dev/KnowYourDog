@@ -1,8 +1,8 @@
 {
   "id": "spanish_water_dog",
   "status": "verified",
-  "reviewed_by": "JihongPark-dev (provisional: owner sign-off, not checked line by line)",
-  "reviewed_on": "2026-12-21",
+  "reviewed_by": "JihongPark-dev (owner sign-off after agent line-by-line review, D-012/D-028)",
+  "reviewed_on": "2026-12-23",
   "sources": {
     "fci": {
       "title": "FCI breed standard No. 336: Perro De Agua Español",
@@ -37,11 +37,10 @@
       ]
     },
     "height_cm": {
-      "value": [40.0, 50.0],
+      "value": [38, 52],
       "src": [
         "fci"
-      ],
-      "auto": true
+      ]
     },
     "weight_kg": {
       "value": [14.0, 22.0],
@@ -51,23 +50,23 @@
       "auto": true
     },
     "energy": {
-      "value": "moderate",
+      "value": "high",
       "src": [
-        "rkc"
+        "akc"
       ],
       "auto": true
     },
     "grooming": {
-      "value": "moderate",
+      "value": "high",
       "src": [
-        "rkc"
+        "akc"
       ],
       "auto": true
     },
     "shedding": {
       "value": "low",
       "src": [
-        "rkc"
+        "akc"
       ],
       "auto": true
     },
@@ -228,6 +227,5 @@
       "Coat": "The hair is a single coat, always curly and of a wooly texture. It is never brushed or combed and is shown either in natural curls or in rustic cords with tapered tips. The ends of the cords usually show a curl. The entire body, including the head, should be well covered with hair. In full coat, the hair will cover the eyes. Clipped subjects are allowed, the clipping always complete and even, never to become an \"aesthetic\" grooming. Minimal hygienic trimming is allowed but should not be noticeable on presentation. For shows, the recommended extended length of the coat is between 1 inch and 5 inches to demonstrate the quality of the curl or cord. Any brushing, aesthetic trimming, or sculpting of the coat that alters natural appearance is to be severely penalized. Traditionally, the Spanish Water Dog was sheared one time per year (with the sheep), the same length all over. Disqualification - Smooth or wavy coat."
     }
   },
-  "_review_notes": "Drafted from FCI No. 336 and the Royal Kennel Club page. Sizes from FCI (males 44-50 cm, 18-22 kg; females 40-46 cm, 14-18 kg). Lifespan omitted: RKC only says 'Over 10 years'.",
-  "_provisional": true
+  "_review_notes": "Drafted from FCI No. 336 and the Royal Kennel Club page. Sizes from FCI (males 44-50 cm, 18-22 kg; females 40-46 cm, 14-18 kg). Lifespan omitted: RKC only says 'Over 10 years'. Agent review 2026-12-23: 0 fixed, 0 removed, 0 resolved conflicts. All items checked against FCI/RKC/CKC/AKC; no changes needed. D-028 2026-12-23: levels and lifespan set from AKC. D-028 sizes: height_cm=[38, 52] (fci)."
 }

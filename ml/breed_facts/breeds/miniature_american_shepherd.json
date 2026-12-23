@@ -1,8 +1,8 @@
 {
   "id": "miniature_american_shepherd",
   "status": "verified",
-  "reviewed_by": "JihongPark-dev (provisional: owner sign-off, not checked line by line)",
-  "reviewed_on": "2026-12-20",
+  "reviewed_by": "JihongPark-dev (owner sign-off after agent line-by-line review, D-012/D-028)",
+  "reviewed_on": "2026-12-23",
   "sources": {
     "fci": {
       "title": "FCI breed standard No. 367: Miniature American Shepherd",
@@ -44,7 +44,7 @@
     "grooming": {
       "value": "moderate",
       "src": [
-        "rkc"
+        "akc"
       ],
       "auto": true
     },
@@ -94,6 +94,12 @@
         "akc"
       ],
       "auto": true
+    },
+    "weight_kg": {
+      "value": [9.1, 18.1],
+      "src": [
+        "akc"
+      ]
     }
   },
   "health": [],
@@ -105,7 +111,7 @@
       ]
     },
     {
-      "text": "It became a favourite of horse-show travellers, whose small size, loyalty and smarts made it an easy travel companion.",
+      "text": "It became a favourite of riders travelling to horse shows, thanks to its small size, loyalty and intelligence.",
       "src": [
         "fci",
         "rkc"
@@ -133,7 +139,7 @@
   "_review_links": [
     "https://en.wikipedia.org/wiki/Miniature_American_Shepherd"
   ],
-  "_review_notes": "Drafted from the FCI standard and/or Royal Kennel Club page. Height corrected to cover females (33-43.5 cm) and males (35.5-46 cm). FCI gives no weight range. Lifespan omitted: RKC says 'over 12 years'.",
+  "_review_notes": "Drafted from the FCI standard and/or Royal Kennel Club page. Height corrected to cover females (33-43.5 cm) and males (35.5-46 cm). FCI gives no weight range. Lifespan omitted: RKC says 'over 12 years'. Agent review 2026-12-23: 1 fixed, 0 removed, 0 resolved conflicts; weight added. Horse-show fun fact reworded (said the travellers, not the dog, were small and loyal). Weight [9.1, 18.1] kg from AKC 20-40 lb. D-028 2026-12-23: levels and lifespan set from AKC.",
   "_extracted": {
     "fci": {
       "brief historical summary": "The Miniature American Shepherd was developed in California during the late 1960's with the breeding of small Australian Shepherds. These dogs were bred with a goal of maintaining their small size, active character and intelligence. The breed was first registered with the National Stock Dog Registry in 1980 and was originally called the Miniature Australian Shepherd. By the early 1990's, they had attained nationwide popularity and were shown in various rare-breed organizations. The first parent breed club and registry, MASCUSA, was formed in 1990 and incorporated in 1993. The breed entered the AKC Foundation Stock Service as the Miniature American Shepherd in May 2011. The Miniature American Shepherd Club of the USA (MASCUSA) is the designated national parent club of the American Kennel Club. The breed has been used for herding smaller stock such as sheep and goats, although they have the heart to tackle larger stock as well. Their small size was looked upon with favor, as they could more easily double as a household pet. They became especially popular with equestrians traveling to horse shows, as their intelligence, loyalty, and size made them an excellent travel companion. In this way their popularity spread across the country. Today, the Miniature American Shepherd is established across the U.S. and internationally. It is a breed with a unique identity - an eye catching, versatile little herding dog, equally at home on a ranch or in the city.",
@@ -185,6 +191,5 @@
       "General Appearance": "The Miniature American Shepherd is a small size herding dog that originated in the United States. He is slightly longer than tall with bone that is moderate and in proportion to body size and height without extremes. Movement is smooth, easy, and balanced. Exceptional agility combined with strength and stamina allows for working over a variety of terrain. This highly versatile, energetic dog makes an excellent athlete with superior intelligence and a willingness to please those to whom he is devoted. He is both a loyal companion and a biddable worker, which is evident in his watchful expression. The double coat of medium length and coarseness may be solid in color or merled, with or without white and/or tan (copper) markings. He traditionally has a docked or natural bobtail.",
       "Coat": "Moderation is the overall impression of the coat. Hair is of medium texture, straight to wavy, weather resistant, and of medium length. The undercoat varies in quantity with variations in climate. Hair is short and smooth on the head and front of the legs. The backs of forelegs and breeches are moderately feathered. There is a moderate mane and frill, more pronounced in dogs than in bitches. Hair may be trimmed on the ears, feet, back of hocks, pasterns, and tail, otherwise he is to be shown in a natural coat."
     }
-  },
-  "_provisional": true
+  }
 }

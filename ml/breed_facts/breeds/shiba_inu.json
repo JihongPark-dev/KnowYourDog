@@ -1,8 +1,8 @@
 {
   "id": "shiba_inu",
   "status": "verified",
-  "reviewed_by": "JihongPark-dev (provisional: owner sign-off, not checked line by line)",
-  "reviewed_on": "2026-12-20",
+  "reviewed_by": "JihongPark-dev (owner sign-off after agent line-by-line review, D-012/D-028)",
+  "reviewed_on": "2026-12-23",
   "sources": {
     "fci": {
       "title": "FCI breed standard No. 257: Shiba",
@@ -23,7 +23,7 @@
   },
   "facts": {
     "height_cm": {
-      "value": [36.5, 39.5],
+      "value": [35, 41],
       "src": [
         "fci"
       ],
@@ -57,14 +57,14 @@
     "energy": {
       "value": "moderate",
       "src": [
-        "rkc"
+        "akc"
       ],
       "auto": true
     },
     "grooming": {
       "value": "low",
       "src": [
-        "rkc"
+        "akc"
       ],
       "auto": true
     },
@@ -95,6 +95,12 @@
         "akc"
       ],
       "auto": true
+    },
+    "weight_kg": {
+      "value": [7.7, 10.4],
+      "src": [
+        "akc"
+      ]
     }
   },
   "health": [
@@ -172,7 +178,7 @@
   "_review_links": [
     "https://en.wikipedia.org/wiki/Shiba_Inu"
   ],
-  "_review_notes": "Drafted from the FCI standard and/or Royal Kennel Club page. Height = FCI ideal heights (females 36.5, males 39.5 cm; tolerance ignored). No RKC data cached; FCI gives no weight. No health/lifespan source yet. 2026-12-21: date conflict: FCI says the Shiba was designated a 'natural monument' in 1937; RKC says 'National Monument' in 1936. Kept FCI's 1937.",
+  "_review_notes": "Drafted from the FCI standard and/or Royal Kennel Club page. Height = FCI ideal heights (females 36.5, males 39.5 cm; tolerance ignored). No RKC data cached; FCI gives no weight. No health/lifespan source yet. 2026-12-21: date conflict: FCI says the Shiba was designated a 'natural monument' in 1937; RKC says 'National Monument' in 1936. Kept FCI's 1937. Agent review 2026-12-23: 1 fixed, 0 removed, 0 resolved conflicts. height_cm [36.5, 39.5] -> [35, 41] (FCI ideal 39.5/36.5 cm with 1.5 cm tolerance). 1936/1937 monument-date conflict already settled for FCI's 1937. D-028 2026-12-23: levels and lifespan set from AKC. D-028 sizes: weight_kg=[7.7, 10.4] (akc).",
   "_extracted": {
     "fci": {
       "brief historical summary": "The Shiba has been a native breed to Japan since the primitive ages. The word « Shiba » originally refers to something « small », a « small dog ». The Shiba’s habitat was in the mountainous area facing the Sea of Japan and was used as a hunting dog for small animals and birds. There were slight differences in the breeds according to the areas where they were raised. As dogs like English Setters and English Pointers were imported from England during the period of 1868-1912, hunting became a sport in Japan and crossbreeding of the Shiba with those English dogs became prevalent and a pure Shiba became rare so that by 1912-1926 pure Shibas confined to these areas became exceedingly scarce. Hunters and other educated persons became concerned with the preservation of the pure Shibas from around 1928 and the preservation of the limited number of pure strains began seriously, and the breed standard was finally unified in 1934. In 1937 the Shiba was designated as a « natural monument » after which the breed was bred and improved to become the breed known today.",
@@ -219,6 +225,5 @@
       "General Appearance": "The Shiba is the smallest of the Japanese native breeds of dog and was originally developed for hunting by sight and scent in the dense undergrowth of Japan's mountainous areas. Alert and agile with keen senses, he is also an excellent watchdog and companion. His frame is compact with well-developed muscles. Males and females are distinctly different in appearance: males are masculine without coarseness, females are feminine without weakness of structure.",
       "Coat": "Double coated with the outer coat being stiff and straight and the undercoat soft and thick. Fur is short and even on face, ears, and legs. Guard hairs stand off the body are about 1_ to 2 inches in length at the withers. Tail hair is slightly longer and stands open in a brush. It is preferred that the Shiba be presented in a natural state."
     }
-  },
-  "_provisional": true
+  }
 }

@@ -1,8 +1,8 @@
 {
   "id": "clumber_spaniel",
   "status": "verified",
-  "reviewed_by": "JihongPark-dev (provisional: owner sign-off, not checked line by line)",
-  "reviewed_on": "2026-12-21",
+  "reviewed_by": "JihongPark-dev (owner sign-off after agent line-by-line review, D-012/D-028)",
+  "reviewed_on": "2026-12-23",
   "sources": {
     "fci": {
       "title": "FCI breed standard No. 109: Clumber Spaniel",
@@ -49,7 +49,7 @@
       ]
     },
     "coat": {
-      "value": "Abundant, close, silky, straight coat; white with lemon or orange markings",
+      "value": "Abundant, close, silky, straight coat; white, with or without lemon (or orange) markings",
       "src": [
         "fci"
       ]
@@ -57,14 +57,14 @@
     "energy": {
       "value": "moderate",
       "src": [
-        "rkc"
+        "akc"
       ],
       "auto": true
     },
     "grooming": {
-      "value": "moderate",
+      "value": "low",
       "src": [
-        "rkc"
+        "akc"
       ],
       "auto": true
     },
@@ -95,6 +95,12 @@
         "akc"
       ],
       "auto": true
+    },
+    "height_cm": {
+      "value": [43.2, 50.8],
+      "src": [
+        "akc"
+      ]
     }
   },
   "health": [
@@ -157,8 +163,9 @@
       ]
     },
     {
-      "text": "Its creation is credited to the French Duc de Noailles, who sent his dogs to Clumber Park for safety during the French Revolution.",
+      "text": "Its founder, the 2nd Duke of Newcastle, is said to have received his first dogs of this type from his French friend, the Duc de Noailles, around 1770.",
       "src": [
+        "rkc",
         "ckc"
       ]
     },
@@ -219,6 +226,5 @@
       "Coat": "The body coat is dense, straight and flat. It is of good weather resistant texture, which is soft to the touch, not harsh. Ears are slightly feathered with straight hair. Feathering on the legs and belly is moderate. The Clumber has a good neck frill and on no condition should his throat be shaved. Evidence of shaving is to be penalized. The hair on the feet should be trimmed neatly to show their natural outline and for utility in the field. The rear legs may be trimmed up to the point of the hock. Tail feathering may be tidied. Trimming of whiskers is optional."
     }
   },
-  "_review_notes": "Drafted from the FCI standard. No RKC source; FCI gives no height; no lifespan source. 2026-12-21 CKC: CKC credits the Duc de Noailles, who sent his dogs to the Duke of Newcastle; existing FCI fact says the Duke brought it to Britain. Compatible but worth a look.",
-  "_provisional": true
+  "_review_notes": "Drafted from the FCI standard. No RKC source; FCI gives no height; no lifespan source. 2026-12-21 CKC: CKC credits the Duc de Noailles, who sent his dogs to the Duke of Newcastle; existing FCI fact says the Duke brought it to Britain. Compatible but worth a look. Agent review 2026-12-23: 2 fixed, 0 removed, 1 resolved conflicts. coat: FCI allows plain white too. Noailles fact: CKC's 'sent for safety during the French Revolution' clashes with RKC (dogs given c. 1770, painted 1788); rewritten to what both support. D-028 2026-12-23: levels and lifespan set from AKC. D-028 sizes: height_cm=[43.2, 50.8] (akc)."
 }

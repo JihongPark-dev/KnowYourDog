@@ -1,8 +1,8 @@
 {
   "id": "staffordshire_bull_terrier",
   "status": "verified",
-  "reviewed_by": "JihongPark-dev (provisional: owner sign-off, not checked line by line)",
-  "reviewed_on": "2026-12-20",
+  "reviewed_by": "JihongPark-dev (owner sign-off after agent line-by-line review, D-012/D-028)",
+  "reviewed_on": "2026-12-23",
   "sources": {
     "fci": {
       "title": "FCI breed standard No. 76: Staffordshire Bull Terrier",
@@ -51,16 +51,16 @@
       ]
     },
     "energy": {
-      "value": "moderate",
+      "value": "high",
       "src": [
-        "rkc"
+        "akc"
       ],
       "auto": true
     },
     "grooming": {
       "value": "low",
       "src": [
-        "rkc"
+        "akc"
       ],
       "auto": true
     },
@@ -71,7 +71,7 @@
       ]
     },
     "coat": {
-      "value": "Smooth, short, close coat in red, fawn, black, blue or brindle, with or without white",
+      "value": "Smooth, short, close coat; white, or red, fawn, black, blue or brindle, each with or without white",
       "src": [
         "fci"
       ]
@@ -169,7 +169,7 @@
   "_review_links": [
     "https://en.wikipedia.org/wiki/Staffordshire_Bull_Terrier"
   ],
-  "_review_notes": "Drafted from the FCI standard and Royal Kennel Club page. FCI height is a single 'desirable' range for both sexes (35.5-40.5 cm). Lifespan omitted: RKC only states 'over 12 years' (not a range); add from a vet source (e.g. VetCompass) if available.",
+  "_review_notes": "Drafted from the FCI standard and Royal Kennel Club page. FCI height is a single 'desirable' range for both sexes (35.5-40.5 cm). Lifespan omitted: RKC only states 'over 12 years' (not a range); add from a vet source (e.g. VetCompass) if available. Agent review 2026-12-23: 1 fixed, 0 removed, 0 resolved conflicts. Coat colours: added solid white, which the FCI standard lists first. D-028 2026-12-23: levels and lifespan set from AKC.",
   "_extracted": {
     "fci": {
       "temperament": "Traditionally of indomitable courage and tenacity. Highly intelligent and affectionate especially with children. Bold, fearless and totally reliable.",
@@ -220,6 +220,5 @@
       "General Appearance": "The Staffordshire Bull Terrier is a smooth-coated dog. It should be of great strength for its size and, although muscular, should be active and agile.",
       "Coat": "Smooth, short and close to the skin, not to be trimmed or de-whiskered."
     }
-  },
-  "_provisional": true
+  }
 }

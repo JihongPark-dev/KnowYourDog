@@ -1,8 +1,8 @@
 {
   "id": "border_terrier",
   "status": "verified",
-  "reviewed_by": "JihongPark-dev (provisional: owner sign-off, not checked line by line)",
-  "reviewed_on": "2026-12-21",
+  "reviewed_by": "JihongPark-dev (owner sign-off after agent line-by-line review, D-012/D-028)",
+  "reviewed_on": "2026-12-23",
   "sources": {
     "fci": {
       "title": "FCI breed standard No. 10: Border Terrier",
@@ -46,14 +46,14 @@
     "energy": {
       "value": "moderate",
       "src": [
-        "rkc"
+        "akc"
       ],
       "auto": true
     },
     "grooming": {
-      "value": "moderate",
+      "value": "low",
       "src": [
-        "rkc"
+        "akc"
       ],
       "auto": true
     },
@@ -97,12 +97,18 @@
         "akc"
       ],
       "auto": true
+    },
+    "height_cm": {
+      "value": [30.5, 38.1],
+      "src": [
+        "akc"
+      ]
     }
   },
   "health": [
     {
       "condition": "Recommended health screening",
-      "note": "Breeding dogs of this breed are recommended to have: DNA test for spongiform leucoencephalomyelopathy (SLEM).. Ask the breeder for results.",
+      "note": "Breeding dogs of this breed are recommended to have: DNA test for spongiform leucoencephalomyelopathy (SLEM). Ask the breeder for results.",
       "src": [
         "rkc"
       ],
@@ -156,6 +162,7 @@
     {
       "text": "Its head is traditionally described as otter-like, after the British river otter.",
       "src": [
+        "fci",
         "ckc"
       ]
     },
@@ -169,6 +176,18 @@
       "text": "It's described as obedient and easy to train, by terrier standards at least.",
       "src": [
         "ckc"
+      ]
+    },
+    {
+      "text": "The standard says you should be able to span its chest with both hands just behind the shoulders.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "Black Border Terriers are sometimes advertised, but black is not a recognised colour for the breed.",
+      "src": [
+        "rkc"
       ]
     }
   ],
@@ -230,6 +249,5 @@
       "General Appearance": "He is an active terrier of medium bone, strongly put together, suggesting endurance and agility, but rather narrow in shoulder, body and quarter. The body is covered with a somewhat broken though close-fitting and intensely wiry jacket. The characteristic \"otter\" head with its keen eye, combined with a body poise which is \"at the alert,\" gives a look of fearless and implacable determination characteristic of the breed. Since the Border Terrier is a working terrier of a size to go to ground and able, within reason, to follow a horse, his conformation should be such that he be ideally built to do his job. No deviations from this ideal conformation should be permitted, which would impair his usefulness in running his quarry to earth and in bolting it therefrom. For this work he must be alert, active and agile, and capable of squeezing through narrow apertures and rapidly traversing any kind of terrain. His head, \"like that of an otter,\" is distinctive, and his temperament ideally exemplifies that of a terrier."
     }
   },
-  "_review_notes": "FCI standard is very brief (no history, no height). Lifespan omitted: RKC only states 'Over 12 years'.",
-  "_provisional": true
+  "_review_notes": "FCI standard is very brief (no history, no height). Lifespan omitted: RKC only states 'Over 12 years'. Agent review 2026-12-23: 2 fixed, 0 removed, 0 resolved conflicts. Added AKC height 12-15 in = 30.5-38.1 cm; fixed double period in health note; otter-head fun fact also cites FCI; added two FCI/RKC fun facts. D-028 2026-12-23: levels and lifespan set from AKC."
 }

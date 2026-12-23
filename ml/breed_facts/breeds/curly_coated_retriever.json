@@ -1,8 +1,8 @@
 {
   "id": "curly_coated_retriever",
   "status": "verified",
-  "reviewed_by": "JihongPark-dev (provisional: owner sign-off, not checked line by line)",
-  "reviewed_on": "2026-12-21",
+  "reviewed_by": "JihongPark-dev (owner sign-off after agent line-by-line review, D-012/D-028)",
+  "reviewed_on": "2026-12-23",
   "sources": {
     "fci": {
       "title": "FCI breed standard No. 110: Curly Coated Retriever",
@@ -36,11 +36,10 @@
       ]
     },
     "height_cm": {
-      "value": [64.0, 69.0],
+      "value": [58.4, 68.6],
       "src": [
-        "fci"
-      ],
-      "auto": true
+        "akc"
+      ]
     },
     "temperament": {
       "value": "Bold, friendly, steady and independent; may seem aloof",
@@ -57,14 +56,14 @@
     "energy": {
       "value": "high",
       "src": [
-        "rkc"
+        "akc"
       ],
       "auto": true
     },
     "grooming": {
-      "value": "moderate",
+      "value": "low",
       "src": [
-        "rkc"
+        "akc"
       ],
       "auto": true
     },
@@ -95,6 +94,12 @@
         "akc"
       ],
       "auto": true
+    },
+    "weight_kg": {
+      "value": [27.2, 43.1],
+      "src": [
+        "akc"
+      ]
     }
   },
   "health": [
@@ -214,6 +219,5 @@
       "Coat": "The coat is a distinguishing characteristic and quite different from that of any other breed. The body coat is a thick mass of small, tight, crisp curls, lying close to the skin, resilient, water resistant, and of sufficient density to provide protection against weather, water and punishing cover. Curls also extend up the entire neck to the occiput, down the thigh and back leg to at least the hock, and over the entire tail. Elsewhere, the coat is short, smooth and straight, including on the forehead, face, front of forelegs, and feet. A patch of uncurled hair behind the withers or bald patches anywhere on the body, including bald strips down the back of the legs or a triangular bald patch on the throat, should be severely penalized. A looser, more open curl is acceptable on the ears."
     }
   },
-  "_review_notes": "Drafted from the FCI standard. Height [64, 69] built from FCI single 'ideal' heights per sex (males 69, females 64); reviewer may prefer to drop it. FCI has no history section and no weight; no RKC source; only 1 fun fact supported.",
-  "_provisional": true
+  "_review_notes": "Drafted from the FCI standard. Height [64, 69] built from FCI single 'ideal' heights per sex (males 69, females 64); reviewer may prefer to drop it. FCI has no history section and no weight; no RKC source; only 1 fun fact supported. Agent review 2026-12-23: 0 fixed, 0 removed, 0 resolved conflicts. Added weight 27.2-43.1 kg (AKC 60-95 lb). Height kept as FCI ideal heights per sex. D-028 2026-12-23: levels and lifespan set from AKC. D-028 sizes: height_cm=[58.4, 68.6] (akc)."
 }

@@ -1,8 +1,8 @@
 {
   "id": "pembroke_welsh_corgi",
   "status": "verified",
-  "reviewed_by": "JihongPark-dev (provisional: owner sign-off, not checked line by line)",
-  "reviewed_on": "2026-12-20",
+  "reviewed_by": "JihongPark-dev (owner sign-off after agent line-by-line review, D-012/D-028)",
+  "reviewed_on": "2026-12-23",
   "sources": {
     "fci": {
       "title": "FCI breed standard No. 39: Welsh Corgi (Pembroke)",
@@ -50,16 +50,16 @@
       ]
     },
     "energy": {
-      "value": "moderate",
+      "value": "high",
       "src": [
-        "rkc"
+        "akc"
       ],
       "auto": true
     },
     "grooming": {
-      "value": "moderate",
+      "value": "low",
       "src": [
-        "rkc"
+        "akc"
       ],
       "auto": true
     },
@@ -167,7 +167,7 @@
   "_review_links": [
     "https://en.wikipedia.org/wiki/Pembroke_Welsh_Corgi"
   ],
-  "_review_notes": "Drafted from the FCI standard and/or Royal Kennel Club page. Wikidata lifespan removed; RKC says 'over 12 years'.",
+  "_review_notes": "Drafted from the FCI standard and/or Royal Kennel Club page. Wikidata lifespan removed; RKC says 'over 12 years'. Agent review 2026-12-23: 0 fixed, 0 removed, 0 resolved conflicts. All facts, levels, screening note and fun facts checked against FCI/RKC/CKC/AKC text; no changes needed. D-028 2026-12-23: levels and lifespan set from AKC.",
   "_extracted": {
     "fci": {
       "temperament": "Bold in outlook, workmanlike. Outgoing and friendly never nervous or aggressive. HEAD Head foxy in shape and appearance, with alert, intelligent expression CRANIAL REGION: Skull: Fairly wide and flat between ears. Stop: Moderate. FACIAL REGION: Nose: Black. Muzzle: Slightly tapering. St-FCI N° 39 / 06.10.2026 Jaws/Teeth: Strong with perfect, regular and complete scissor bite, i.e. upper teeth closely overlapping the lower teeth and set square to the jaws. EYES : Well set, round, medium size, brown, blending with colour of coat. EARS : Pricked, medium sized, slightly rounded. Line drawn from tip of nose through eye should, if extended, pass through, or close to tip of ear.",
@@ -215,6 +215,5 @@
       "General Appearance": "Low-set, strong, sturdily built and active, giving an impression of substance and stamina in a small space. Should not be so low and heavy-boned as to appear coarse or overdone, nor so light-boned as to appear racy. Outlook bold, but kindly. Expression intelligent and interested. Never shy nor vicious.",
       "Coat": "Medium length; short, thick, weather- resistant undercoat with a coarser, longer outer coat. Over-all length varies, with slightly thicker and longer ruff around the neck, chest and on the shoulders. The body coat lies flat. Hair is slightly longer on back of forelegs and underparts and somewhat fuller and longer on rear of hindquarters. The coat is preferably straight, but some waviness is permitted. This breed has a shedding coat, and seasonal lack of undercoat should not be too severely penalized, providing the hair is glossy, healthy and well groomed. A wiry, tightly marcelled coat is very faulty, as is an overly short, smooth and thin coat. Very Serious Fault - Fluffies - a coat of extreme length with exaggerated feathering on ears, chest, legs and feet, underparts and hindquarters. Trimming such a coat does not make it any more acceptable. The Corgi should be shown in its natural condition, with no trimming permitted except to tidy the feet, and, if desired, remove the whiskers."
     }
-  },
-  "_provisional": true
+  }
 }

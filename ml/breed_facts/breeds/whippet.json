@@ -1,8 +1,8 @@
 {
   "id": "whippet",
   "status": "verified",
-  "reviewed_by": "JihongPark-dev (provisional: owner sign-off, not checked line by line)",
-  "reviewed_on": "2026-12-20",
+  "reviewed_by": "JihongPark-dev (owner sign-off after agent line-by-line review, D-012/D-028)",
+  "reviewed_on": "2026-12-23",
   "sources": {
     "fci": {
       "title": "FCI breed standard No. 162: Whippet",
@@ -44,16 +44,16 @@
       ]
     },
     "energy": {
-      "value": "moderate",
+      "value": "high",
       "src": [
-        "rkc"
+        "akc"
       ],
       "auto": true
     },
     "grooming": {
       "value": "low",
       "src": [
-        "rkc"
+        "akc"
       ],
       "auto": true
     },
@@ -96,9 +96,23 @@
         "akc"
       ],
       "auto": true
+    },
+    "weight_kg": {
+      "value": [11.3, 18.1],
+      "src": [
+        "akc"
+      ]
     }
   },
-  "health": [],
+  "health": [
+    {
+      "condition": "Recommended health screening",
+      "note": "The Canadian Kennel Club recommends heart (echocardiogram), eye and hearing (BAER) tests for breeding dogs. Ask the breeder for results.",
+      "src": [
+        "ckc"
+      ]
+    }
+  ],
   "fun_facts": [
     {
       "text": "Whippet racing was once popular in the mining areas of northern England and Wales, as well as in London and the Midlands.",
@@ -153,7 +167,7 @@
   "_review_links": [
     "https://en.wikipedia.org/wiki/Whippet"
   ],
-  "_review_notes": "Drafted from the FCI standard and Royal Kennel Club page. FCI gives only 'desirable' heights and no weight. Lifespan omitted: RKC only states 'over 12 years' (not a range); add from a vet source (e.g. VetCompass) if available.",
+  "_review_notes": "Drafted from the FCI standard and Royal Kennel Club page. FCI gives only 'desirable' heights and no weight. Lifespan omitted: RKC only states 'over 12 years' (not a range); add from a vet source (e.g. VetCompass) if available. Agent review 2026-12-23: 2 fixed, 0 removed, 0 resolved conflicts. Added weight 11.3-18.1 kg from AKC (25-40 lb); added CKC pre-breeding screening (heart, eyes, BAER). Facts and fun facts check out. D-028 2026-12-23: levels and lifespan set from AKC.",
   "_extracted": {
     "fci": {
       "temperament": "An ideal companion. Highly adaptable in domestic and sporting surroundings. Gentle, affectionate, even disposition.",
@@ -200,6 +214,5 @@
       "Summary": "The sleek, sweet-faced Whippet, the “Poor Man’s Racehorse,” is lightning quick. He is an amiable, dignified, and gentle soul, but give him something to chase and he’s all business. The name Whippet is synonymous with streamlined grace.",
       "Coat": "Short, close, smooth and firm in texture. Any other coat shall be a disqualification. Old scars and injuries, the result of work or accident, should not be allowed to prejudice the dog's chance in the show ring."
     }
-  },
-  "_provisional": true
+  }
 }

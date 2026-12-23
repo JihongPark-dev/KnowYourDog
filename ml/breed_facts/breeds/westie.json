@@ -1,8 +1,8 @@
 {
   "id": "westie",
   "status": "verified",
-  "reviewed_by": "JihongPark-dev (provisional: owner sign-off, not checked line by line)",
-  "reviewed_on": "2026-12-20",
+  "reviewed_by": "JihongPark-dev (owner sign-off after agent line-by-line review, D-012/D-028)",
+  "reviewed_on": "2026-12-23",
   "sources": {
     "fci": {
       "title": "FCI breed standard No. 85: West Highland White Terrier",
@@ -30,23 +30,22 @@
       "auto": true
     },
     "bred_for": {
-      "value": "Terrier",
+      "value": "Working terrier that hunted quarry such as foxes among rocks",
       "src": [
-        "fci"
-      ],
-      "auto": true
+        "ckc"
+      ]
     },
     "energy": {
-      "value": "moderate",
+      "value": "high",
       "src": [
-        "rkc"
+        "akc"
       ],
       "auto": true
     },
     "grooming": {
       "value": "moderate",
       "src": [
-        "rkc"
+        "akc"
       ],
       "auto": true
     },
@@ -89,9 +88,29 @@
         "akc"
       ],
       "auto": true
+    },
+    "weight_kg": {
+      "value": [6.8, 9.1],
+      "src": [
+        "akc"
+      ]
+    },
+    "height_cm": {
+      "value": [25.4, 27.9],
+      "src": [
+        "akc"
+      ]
     }
   },
-  "health": [],
+  "health": [
+    {
+      "condition": "Allergies (food and environmental)",
+      "note": "Commonly reported in the breed by the Canadian Kennel Club; they can lead to skin and digestive problems.",
+      "src": [
+        "ckc"
+      ]
+    }
+  ],
   "fun_facts": [
     {
       "text": "Westies descend from Cairn terriers: the Malcolms of Poltalloch bred a white strain because white dogs were easier to spot on the moors.",
@@ -126,7 +145,8 @@
     {
       "text": "A breed club formed in 1905, and two years later The Kennel Club recognised it as the West Highland White Terrier.",
       "src": [
-        "ckc"
+        "ckc",
+        "rkc"
       ]
     },
     {
@@ -145,7 +165,7 @@
   "_review_links": [
     "https://en.wikipedia.org/wiki/West_Highland_White_Terrier"
   ],
-  "_review_notes": "Drafted from the FCI standard and Royal Kennel Club page. Height omitted: FCI gives only 'approximately 28 cm' (not a range); no weight given. Lifespan omitted: RKC only states 'over 12 years' (not a range); add from a vet source (e.g. VetCompass) if available.",
+  "_review_notes": "Drafted from the FCI standard and Royal Kennel Club page. Height omitted: FCI gives only 'approximately 28 cm' (not a range); no weight given. Lifespan omitted: RKC only states 'over 12 years' (not a range); add from a vet source (e.g. VetCompass) if available. Agent review 2026-12-23: 4 fixed, 0 removed, 0 resolved conflicts. bred_for was just 'Terrier' (FCI utilisation), rewritten from CKC; added weight 6.8-9.1 kg from AKC (15-20 lb); 1907 recognition fun fact also cites RKC; added CKC allergy health note. Fun facts 3-5 checked against the full CKC page (Origin section missing from _extracted). D-028 2026-12-23: levels and lifespan set from AKC. D-028 sizes: height_cm=[25.4, 27.9] (akc).",
   "_extracted": {
     "fci": {
       "temperament": "Small, active, game, hardly, possessed of no small amount of self-esteem with a varminty appearance. Alert, gay, courageous, self-reliant but friendly.",
@@ -195,6 +215,5 @@
       "General Appearance": "The West Highland White Terrier is a small, game, well-balanced hardy looking terrier, exhibiting good showmanship, possessed with no small amount of self-esteem, strongly built, deep in chest and back ribs, with a straight back and powerful hindquarters on muscular legs, and exhibiting in marked degree a great combination of strength and activity. The coat is about two inches long, white in color, hard, with plenty of soft undercoat. The dog should be neatly presented, the longer coat on the back and sides, trimmed to blend into the shorter neck and shoulder coat. Considerable hair is left around the head to act as a frame for the face to yield a typical Westie expression.",
       "Coat": "Very important and seldom seen to perfection. Must be double-coated. The head is shaped by plucking the hair, to present the round appearance. The outer coat consists of straight hard white hair, about two inches long, with shorter coat on neck and shoulders, properly blended and trimmed to blend shorter areas into furnishings, which are longer on stomach and legs. The ideal coat is hard, straight and white, but a hard straight coat which may have some wheaten tipping is preferable to a white fluffy or soft coat. Furnishings may be somewhat softer and longer but should never give the appearance of fluff. Faults - Soft coat. Any silkiness or tendency to curl. Any open or single coat, or one which is too short."
     }
-  },
-  "_provisional": true
+  }
 }

@@ -1,8 +1,8 @@
 {
   "id": "japanese_chin",
   "status": "verified",
-  "reviewed_by": "JihongPark-dev (provisional: owner sign-off, not checked line by line)",
-  "reviewed_on": "2026-12-21",
+  "reviewed_by": "JihongPark-dev (owner sign-off after agent line-by-line review, D-012/D-028)",
+  "reviewed_on": "2026-12-23",
   "sources": {
     "fci": {
       "title": "FCI breed standard No. 206: Chin",
@@ -30,16 +30,16 @@
       "auto": true
     },
     "energy": {
-      "value": "low",
+      "value": "moderate",
       "src": [
-        "rkc"
+        "akc"
       ],
       "auto": true
     },
     "grooming": {
-      "value": "moderate",
+      "value": "low",
       "src": [
-        "rkc"
+        "akc"
       ],
       "auto": true
     },
@@ -89,6 +89,18 @@
         "akc"
       ],
       "auto": true
+    },
+    "height_cm": {
+      "value": [20.3, 27.9],
+      "src": [
+        "akc"
+      ]
+    },
+    "weight_kg": {
+      "value": [3.2, 5.0],
+      "src": [
+        "akc"
+      ]
     }
   },
   "health": [
@@ -163,7 +175,7 @@
       ]
     }
   ],
-  "_review_notes": "Origin conflict: FCI gives no ORIGIN line and says the ancestors came from Korea (and envoys brought dogs back from China and North Korea); RKC says the origins lie in China. Written as 'Japan, from ancestors brought over from mainland Asia'; please confirm. Height left out: FCI only gives males 'approximately 25 cm', females slightly smaller. RKC page has brachycephalic (BOAS) and dental crowding advice that could become a sourced health note. Lifespan omitted: RKC only says 'Over 10 years'. 2026-12-21 CKC: CKC says small dogs reached Japan around 500 BC as gifts to the Mikado, conflicting with FCI (ancestors arrived in 732 from Korea) - not added. CKC: Perry was given a pair in 1853 and presented them to Queen Victoria (existing FCI fact says he brought several to the USA and two went to the Queen).",
+  "_review_notes": "Origin conflict: FCI gives no ORIGIN line and says the ancestors came from Korea (and envoys brought dogs back from China and North Korea); RKC says the origins lie in China. Written as 'Japan, from ancestors brought over from mainland Asia'; please confirm. Height left out: FCI only gives males 'approximately 25 cm', females slightly smaller. RKC page has brachycephalic (BOAS) and dental crowding advice that could become a sourced health note. Lifespan omitted: RKC only says 'Over 10 years'. 2026-12-21 CKC: CKC says small dogs reached Japan around 500 BC as gifts to the Mikado, conflicting with FCI (ancestors arrived in 732 from Korea) - not added. CKC: Perry was given a pair in 1853 and presented them to Queen Victoria (existing FCI fact says he brought several to the USA and two went to the Queen). Agent review 2026-12-23: 0 fixed, 0 removed, 2 resolved conflicts. Origin kept as 'Japan, from ancestors brought over from mainland Asia': FCI history names Korea and China, RKC names China, both agree it was developed in Japan. CKC's 500 BC date stays out (FCI wins). D-028 2026-12-23: levels and lifespan set from AKC. D-028 sizes: height_cm=[20.3, 27.9] (akc); weight_kg=[3.2, 5.0] (akc).",
   "_extracted": {
     "fci": {
       "brief historical summary": "According to ancient documents it is assumed that the ancestors of the Chin were presented as a gift from the rulers of Korea (during the Silla Dynasty age 377–935) to the Japanese court in 732. For a successive 100 years, there appears to have been a large number of Chins coming into Japan. Historical records also indicate that envoys sent to China (during the Tung Dynasty age 618–910) and North Korea (during the Po H’ai Dynasty age 698–926) brought back dogs of this breed directly. During the reign of the Shogunate Tsunayoshi Tokugawa (1680–1709) the breed was raised as an indoor toy dog in the Castle of Edo. In 1613 a British Captain, named Searles brought a Chin to England and in 1853 Commodore Perry from the U.S. brought several to the U.S. of which two were presented to Queen Victoria of England. Since 1868, the Chin has been favored as a lapdog by ladies of the upper classes, and currently is being widely spread as a companion dog.",
@@ -215,6 +227,5 @@
       "General Appearance": "The Japanese Chin is a small, well balanced, lively, aristocratic toy dog with a distinctive Oriental expression. It is light and stylish in action. The plumed tail is carried over the back, curving to either side. The coat is profuse, silky, soft and straight. The dog's outline presents a square appearance.",
       "Coat": "Abundant, straight, single, and silky. Has a resilient texture and a tendency to stand out from the body, especially on neck, shoulders, and chest areas where the hair forms a thick mane or ruff. The tail is profusely coated and forms a plume. The rump area is heavily coated and forms culottes or pants. The head and muzzle are covered with short hair except for the heavily feathered ears. The forelegs have short hair blending into profuse feathering on the backs of the legs. The rear legs have the previously described culottes, and in mature dogs, light feathering from hock joint to the foot."
     }
-  },
-  "_provisional": true
+  }
 }

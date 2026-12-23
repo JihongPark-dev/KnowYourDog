@@ -1,8 +1,8 @@
 {
   "id": "giant_schnauzer",
   "status": "verified",
-  "reviewed_by": "JihongPark-dev (provisional: owner sign-off, not checked line by line)",
-  "reviewed_on": "2026-12-21",
+  "reviewed_by": "JihongPark-dev (owner sign-off after agent line-by-line review, D-012/D-028)",
+  "reviewed_on": "2026-12-23",
   "sources": {
     "fci": {
       "title": "FCI breed standard No. 181: Riesenschnauzer",
@@ -53,21 +53,21 @@
     "energy": {
       "value": "high",
       "src": [
-        "rkc"
+        "akc"
       ],
       "auto": true
     },
     "grooming": {
       "value": "high",
       "src": [
-        "rkc"
+        "akc"
       ],
       "auto": true
     },
     "shedding": {
       "value": "low",
       "src": [
-        "rkc"
+        "akc"
       ],
       "auto": true
     },
@@ -123,9 +123,10 @@
       ]
     },
     {
-      "text": "Farmers built it on the Standard Schnauzer, adding Rottweiler, Great Dane, sheepdogs and perhaps Bouvier.",
+      "text": "Farmers combined the Standard Schnauzer with bigger dogs such as the Rottweiler, Great Dane, sheepdogs and perhaps the Bouvier.",
       "src": [
-        "rkc"
+        "rkc",
+        "ckc"
       ]
     },
     {
@@ -216,6 +217,5 @@
       "General Appearance": "The Giant Schnauzer should resemble, as nearly as possible, in general appearance, a larger and more powerful version of the Standard Schnauzer, on the whole a bold and valiant figure of a dog. Robust, strongly built, nearly square in proportion of body length to height at withers, active, sturdy, and well muscled. Temperament which combines spirit and alertness with intelligence and reliability. Composed, watchful, courageous, easily trained, deeply loyal to family, playful, amiable in repose, and a commanding figure when aroused. The sound, reliable temperament, rugged build, and dense weather-resistant wiry coat make for one of the most useful, powerful, and enduring working breeds."
     }
   },
-  "_review_notes": "Drafted from the FCI standard and Royal Kennel Club page. Lifespan omitted: RKC only states 'Over 12 years'. 2026-12-21 CKC: Fun facts added from the CKC page.",
-  "_provisional": true
+  "_review_notes": "Drafted from the FCI standard and Royal Kennel Club page. Lifespan omitted: RKC only states 'Over 12 years'. 2026-12-21 CKC: Fun facts added from the CKC page.\nAgent review 2026-12-23: 1 fixed, 0 removed, 1 resolved conflicts. Ancestry fun fact reworded: RKC says the Standard Schnauzer was the foundation, CKC says it was crossed in later; now states only the mix both sources support. D-028 2026-12-23: levels and lifespan set from AKC."
 }

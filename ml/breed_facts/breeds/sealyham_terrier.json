@@ -1,8 +1,8 @@
 {
   "id": "sealyham_terrier",
   "status": "verified",
-  "reviewed_by": "JihongPark-dev (provisional: owner sign-off, not checked line by line)",
-  "reviewed_on": "2026-12-21",
+  "reviewed_by": "JihongPark-dev (owner sign-off after agent line-by-line review, D-012/D-028)",
+  "reviewed_on": "2026-12-23",
   "sources": {
     "fci": {
       "title": "FCI breed standard No. 74: Sealyham Terrier",
@@ -35,31 +35,24 @@
         "rkc"
       ]
     },
-    "weight_kg": {
-      "value": [8.2, 9.0],
-      "src": [
-        "fci"
-      ],
-      "auto": true
-    },
     "energy": {
       "value": "moderate",
       "src": [
-        "rkc"
+        "akc"
       ],
       "auto": true
     },
     "grooming": {
-      "value": "high",
+      "value": "moderate",
       "src": [
-        "rkc"
+        "akc"
       ],
       "auto": true
     },
     "shedding": {
-      "value": "low",
+      "value": "moderate",
       "src": [
-        "rkc"
+        "akc"
       ],
       "auto": true
     },
@@ -217,6 +210,5 @@
       "Coat": "Weather-resisting, comprised of soft, dense undercoat and hard, wiry top coat. Silky or curly coat bad fault."
     }
   },
-  "_review_notes": "Height removed: FCI gives only an upper limit (not exceeding 31 cm). Weight [8.2, 9] from FCI 'approximately' ideal weights per sex; confirm. RKC lifespan 'Over 10 years' is not a range. 2026-12-21: removed single-value height_cm 31 (D-011 addendum 2: one value is not a range). 2026-12-21 CKC: CKC's list of founding breeds (Corgi, Dandie Dinmont, Flanders Basset, Westie, Wire Fox, Old English White, Bull Terrier) differs from RKC's (adds Jack Russell-type); both are presented as guesses.",
-  "_provisional": true
+  "_review_notes": "Height removed: FCI gives only an upper limit (not exceeding 31 cm). Weight [8.2, 9] from FCI 'approximately' ideal weights per sex; confirm. RKC lifespan 'Over 10 years' is not a range. 2026-12-21: removed single-value height_cm 31 (D-011 addendum 2: one value is not a range). 2026-12-21 CKC: CKC's list of founding breeds (Corgi, Dandie Dinmont, Flanders Basset, Westie, Wire Fox, Old English White, Bull Terrier) differs from RKC's (adds Jack Russell-type); both are presented as guesses. Agent review 2026-12-23: 0 fixed, 0 removed, 0 resolved conflicts. All items checked against FCI/RKC/CKC/AKC; no changes needed. D-028 2026-12-23: levels and lifespan set from AKC. D-028 sizes: weight_kg removed."
 }

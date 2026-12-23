@@ -1,8 +1,8 @@
 {
   "id": "english_setter",
   "status": "verified",
-  "reviewed_by": "JihongPark-dev (provisional: owner sign-off, not checked line by line)",
-  "reviewed_on": "2026-12-21",
+  "reviewed_by": "JihongPark-dev (owner sign-off after agent line-by-line review, D-012/D-028)",
+  "reviewed_on": "2026-12-23",
   "sources": {
     "fci": {
       "title": "FCI breed standard No. 2: English Setter",
@@ -44,16 +44,16 @@
       "auto": true
     },
     "energy": {
-      "value": "high",
+      "value": "moderate",
       "src": [
-        "rkc"
+        "akc"
       ],
       "auto": true
     },
     "grooming": {
       "value": "moderate",
       "src": [
-        "rkc"
+        "akc"
       ],
       "auto": true
     },
@@ -89,6 +89,12 @@
         "akc"
       ],
       "auto": true
+    },
+    "weight_kg": {
+      "value": [20.4, 36.3],
+      "src": [
+        "akc"
+      ]
     }
   },
   "health": [
@@ -99,6 +105,13 @@
         "rkc"
       ],
       "auto": true
+    },
+    {
+      "condition": "Ear infections and thyroid problems",
+      "note": "Commonly reported in the breed. Clubs also recommend screening breeding dogs for hip and elbow dysplasia, thyroid disorders and congenital deafness.",
+      "src": [
+        "ckc"
+      ]
     }
   ],
   "fun_facts": [
@@ -193,6 +206,5 @@
       "Coat": "Flat without curl or wooliness. Feathering on ears, chest, abdomen, underside of thighs, back of all legs and on the tail of good length but not so excessive as to hide true lines and movement or to affect the dog's appearance or function as a sporting dog."
     }
   },
-  "_review_notes": "Drafted from the FCI standard and Royal Kennel Club page. Weight omitted: FCI gives no weight. Lifespan omitted: RKC only states 'Over 10 years'.",
-  "_provisional": true
+  "_review_notes": "Drafted from the FCI standard and Royal Kennel Club page. Weight omitted: FCI gives no weight. Lifespan omitted: RKC only states 'Over 10 years'. Agent review 2026-12-23: 0 fixed, 0 removed, 0 resolved conflicts. Added weight 20.4-36.3 kg (AKC 45-80 lb) and an ear/thyroid health note (CKC). D-028 2026-12-23: levels and lifespan set from AKC."
 }

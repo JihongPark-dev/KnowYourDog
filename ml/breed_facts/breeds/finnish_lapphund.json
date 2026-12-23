@@ -1,8 +1,8 @@
 {
   "id": "finnish_lapphund",
   "status": "verified",
-  "reviewed_by": "JihongPark-dev (provisional: owner sign-off, not checked line by line)",
-  "reviewed_on": "2026-12-21",
+  "reviewed_by": "JihongPark-dev (owner sign-off after agent line-by-line review, D-012/D-028)",
+  "reviewed_on": "2026-12-23",
   "sources": {
     "fci": {
       "title": "FCI breed standard No. 189: Suomenlapinkoira",
@@ -39,19 +39,19 @@
     "energy": {
       "value": "moderate",
       "src": [
-        "rkc"
+        "akc"
       ],
       "auto": true
     },
     "grooming": {
       "value": "low",
       "src": [
-        "rkc"
+        "akc"
       ],
       "auto": true
     },
     "height_cm": {
-      "value": [44, 49],
+      "value": [41, 52],
       "src": [
         "fci"
       ]
@@ -95,6 +95,12 @@
         "akc"
       ],
       "auto": true
+    },
+    "weight_kg": {
+      "value": [15.0, 24.0],
+      "src": [
+        "akc"
+      ]
     }
   },
   "health": [
@@ -116,7 +122,7 @@
       ]
     },
     {
-      "text": "Its name has changed three times: Lapponian Herder (1945), Lapponian Dog (1967) and Finnish Lapponian Dog (1993).",
+      "text": "It has gone by three official names: Lapponian Herder (1945), Lapponian Dog (1967) and Finnish Lapponian Dog (1993).",
       "src": [
         "fci"
       ]
@@ -214,6 +220,5 @@
       "Coat": "Double coat. Outer coat-straight, harsh, flat-lying. Outer coat of medium length on body, shorter on front part of the legs and head; longer on ruff, tail, top of withers and back of thigh. Ruff more pronounced on males. Thick brush tail tapering to a pointed tip. Undercoat - soft and short with density varying with climate. Excessively long outer coat that masks the clean outline of the dog is undesirable as is any trimming that alters the natural appearance of the dog."
     }
   },
-  "_review_notes": "Drafted from the FCI standard and Royal Kennel Club page. Height = FCI ideal heights (males 49 cm, females 44 cm; tolerance of 3 cm ignored). Weight omitted: FCI gives no weight. Lifespan omitted: RKC only states 'Over 12 years'. 2026-12-21 CKC: Fun facts added from the CKC page.",
-  "_provisional": true
+  "_review_notes": "Drafted from the FCI standard and Royal Kennel Club page. Height = FCI ideal heights (males 49 cm, females 44 cm; tolerance of 3 cm ignored). Weight omitted: FCI gives no weight. Lifespan omitted: RKC only states 'Over 12 years'. 2026-12-21 CKC: Fun facts added from the CKC page.\nAgent review 2026-12-23: 2 fixed, 0 removed, 0 resolved conflicts. Name-history fun fact corrected (three names = two changes, not three); added weight 15-24 kg from AKC (33-53 lb), as FCI gives none. D-028 2026-12-23: levels and lifespan set from AKC. D-028 sizes: height_cm=[41, 52] (fci)."
 }

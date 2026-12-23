@@ -402,7 +402,9 @@ def akc_match(index: dict[str, dict], known: dict[str, dict]) -> dict[str, str]:
 
 def parse_akc_measure(text: str, unit: str, factor: float) -> list[float] | None:
     """'20-25 inches (male), 20-23 inches (female)' → metric [min, max]; open bounds ('up to') → None."""
-    if re.search(r"up to|under|over|at least|maximum|minimum", text, re.I):
+    # Open bounds and one-sex / per-variety figures are not a both-sex range (D-028).
+    if re.search(r"up to|under|over|at least|maximum|minimum|& up|and up|slightly|proportionately|considerably"
+                 r"|not exceeding|\((?:standard|miniature|toy)\)", text, re.I):
         return None
     nums = [float(x) for x in re.findall(r"\d+(?:\.\d+)?", text)]
     if not nums or unit not in text.lower() or min(nums) == max(nums):
@@ -487,9 +489,13 @@ def autofill_doc(doc: dict, fci: dict | None, rkc: dict | None, title: str, fill
     if rkc:
         sources["rkc"] = {"title": f"The Royal Kennel Club: {title} breed information", "url": rkc["url"]}
         f = rkc["fields"]
-        put("energy", EXERCISE_LEVEL.get(f.get("Exercise", "").lower()), "rkc")
-        put("grooming", GROOMING_LEVEL.get(f.get("Grooming", "").lower()), "rkc")
-        if f.get("Sheds", "").lower() == "no":  # "Yes" is too coarse to map to a level; left for the reviewer
+        # D-028: AKC 1–5 ratings set the levels; RKC bands only where AKC has no rating.
+        akc_lv = (akc or {}).get("levels", {})
+        if "energy" not in akc_lv:
+            put("energy", EXERCISE_LEVEL.get(f.get("Exercise", "").lower()), "rkc")
+        if "grooming" not in akc_lv:
+            put("grooming", GROOMING_LEVEL.get(f.get("Grooming", "").lower()), "rkc")
+        if f.get("Sheds", "").lower() == "no" and "shedding" not in akc_lv:  # "Yes" is too coarse to map
             put("shedding", "low", "rkc")
         if not fill_only and all(h.get("auto") for h in doc.get("health", [])):
             doc["health"] = []  # machine entries are rebuilt from scratch (drops stale ones)

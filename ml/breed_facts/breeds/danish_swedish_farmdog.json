@@ -1,8 +1,8 @@
 {
   "id": "danish_swedish_farmdog",
   "status": "verified",
-  "reviewed_by": "JihongPark-dev (provisional: owner sign-off, not checked line by line)",
-  "reviewed_on": "2026-12-21",
+  "reviewed_by": "JihongPark-dev (owner sign-off after agent line-by-line review, D-012/D-028)",
+  "reviewed_on": "2026-12-23",
   "sources": {
     "fci": {
       "title": "FCI breed standard No. 356: Dansk-Svensk Gårdshund",
@@ -28,11 +28,10 @@
       ]
     },
     "height_cm": {
-      "value": [32.0, 37.0],
+      "value": [30, 39],
       "src": [
         "fci"
-      ],
-      "auto": true
+      ]
     },
     "temperament": {
       "value": "Alert, attentive and lively",
@@ -87,6 +86,12 @@
         "akc"
       ],
       "auto": true
+    },
+    "weight_kg": {
+      "value": [6.8, 9.1],
+      "src": [
+        "akc"
+      ]
     }
   },
   "health": [],
@@ -98,9 +103,9 @@
       ]
     },
     {
-      "text": "On the farm it traditionally earned its keep as a watchdog and ratter.",
+      "text": "It is known as the 'Little Big Dog'.",
       "src": [
-        "fci"
+        "akc"
       ]
     },
     {
@@ -128,6 +133,5 @@
       "Summary": "Known as the Little Big Dog, the Danish-Swedish Farmdog is a companion dog that loves to work and enjoys a challenge. They are a small, compact and slightly rectangular dog, known to mature late."
     }
   },
-  "_review_notes": "Drafted from the FCI standard. No RKC source; FCI gives no weight; no lifespan source.",
-  "_provisional": true
+  "_review_notes": "Drafted from the FCI standard. No RKC source; FCI gives no weight; no lifespan source. Agent review 2026-12-23: 1 fixed, 0 removed, 0 resolved conflicts. Replaced a fun fact that repeated bred_for with the AKC nickname. D-028 sizes: height_cm=[30, 39] (fci); weight_kg=[6.8, 9.1] (akc)."
 }

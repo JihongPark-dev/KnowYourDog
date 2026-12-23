@@ -1,8 +1,8 @@
 {
   "id": "gordon_setter",
   "status": "verified",
-  "reviewed_by": "JihongPark-dev (provisional: owner sign-off, not checked line by line)",
-  "reviewed_on": "2026-12-21",
+  "reviewed_by": "JihongPark-dev (owner sign-off after agent line-by-line review, D-012/D-028)",
+  "reviewed_on": "2026-12-23",
   "sources": {
     "fci": {
       "title": "FCI breed standard No. 6: Gordon Setter",
@@ -36,30 +36,28 @@
       ]
     },
     "height_cm": {
-      "value": [62.0, 66.0],
+      "value": [58.4, 68.6],
       "src": [
-        "fci"
-      ],
-      "auto": true
+        "akc"
+      ]
     },
     "weight_kg": {
-      "value": [25.5, 29.5],
+      "value": [20.4, 36.3],
       "src": [
-        "fci"
-      ],
-      "auto": true
+        "akc"
+      ]
     },
     "energy": {
       "value": "high",
       "src": [
-        "rkc"
+        "akc"
       ],
       "auto": true
     },
     "grooming": {
-      "value": "moderate",
+      "value": "low",
       "src": [
-        "rkc"
+        "akc"
       ],
       "auto": true
     },
@@ -112,13 +110,21 @@
         "rkc"
       ],
       "auto": true
+    },
+    {
+      "condition": "Bloat (gastric dilatation)",
+      "note": "Like many large, deep-chested breeds, Gordons are reported to have a slightly higher risk of bloat; know the warning signs.",
+      "src": [
+        "ckc"
+      ]
     }
   ],
   "fun_facts": [
     {
-      "text": "It is named after the Duke of Gordon, who bred setters seriously at Gordon Castle in Scotland between 1800 and 1820.",
+      "text": "It is named after the Duke of Gordon, who developed setters at Gordon Castle in Scotland in the decades up to 1820.",
       "src": [
-        "rkc"
+        "rkc",
+        "ckc"
       ]
     },
     {
@@ -217,6 +223,5 @@
       "Coat": "Soft and shining, straight or slightly waved, but not curly, with long hair on ears, under stomach and on chest, on back of the fore and hind legs, and on the tail. The feather which starts near the root of the tail is slightly waved or straight, having a triangular appearance, growing shorter uniformly toward the end."
     }
   },
-  "_review_notes": "Drafted from the FCI standard and Royal Kennel Club page. Height/weight ranges span FCI single values per sex (males 66 cm / 29.5 kg, females 62 cm / 25.5 kg). Lifespan omitted: RKC only states 'Over 10 years'. 2026-12-21 CKC: CKC dates the 4th Duke of Gordon's work to 1770-1820, RKC to 1800-1820 (existing fun fact uses RKC); not added.",
-  "_provisional": true
+  "_review_notes": "Drafted from the FCI standard and Royal Kennel Club page. Height/weight ranges span FCI single values per sex (males 66 cm / 29.5 kg, females 62 cm / 25.5 kg). Lifespan omitted: RKC only states 'Over 10 years'. 2026-12-21 CKC: CKC dates the 4th Duke of Gordon's work to 1770-1820, RKC to 1800-1820 (existing fun fact uses RKC); not added.\nAgent review 2026-12-23: 1 fixed, 0 removed, 1 resolved conflicts. Duke of Gordon dates: RKC 1800-1820 vs CKC 1770-1820, fun fact now says 'in the decades up to 1820' (both agree). Added CKC bloat health note. D-028 2026-12-23: levels and lifespan set from AKC. D-028 sizes: height_cm=[58.4, 68.6] (akc); weight_kg=[20.4, 36.3] (akc)."
 }

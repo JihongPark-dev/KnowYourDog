@@ -1,8 +1,8 @@
 {
   "id": "australian_terrier",
   "status": "verified",
-  "reviewed_by": "JihongPark-dev (provisional: owner sign-off, not checked line by line)",
-  "reviewed_on": "2026-12-21",
+  "reviewed_by": "JihongPark-dev (owner sign-off after agent line-by-line review, D-012/D-028)",
+  "reviewed_on": "2026-12-23",
   "sources": {
     "fci": {
       "title": "FCI breed standard No. 8: Australian Terrier",
@@ -39,14 +39,14 @@
     "energy": {
       "value": "moderate",
       "src": [
-        "rkc"
+        "akc"
       ],
       "auto": true
     },
     "grooming": {
-      "value": "moderate",
+      "value": "low",
       "src": [
-        "rkc"
+        "akc"
       ],
       "auto": true
     },
@@ -89,6 +89,18 @@
         "akc"
       ],
       "auto": true
+    },
+    "height_cm": {
+      "value": [25.4, 27.9],
+      "src": [
+        "akc"
+      ]
+    },
+    "weight_kg": {
+      "value": [6.8, 9.1],
+      "src": [
+        "akc"
+      ]
     }
   },
   "health": [],
@@ -204,6 +216,5 @@
       "Coat": "Outer Coat - Harsh and straight; 2_ inches all over the body except the tail, pasterns, rear legs from the hocks down, and the feet which are kept free of long hair. Hair on the ears is kept very short. Undercoat - Short and soft. Furnishings - Softer than body coat. The neck is well furnished with hair, which forms a protective ruff blending into the apron. The forelegs are slightly feathered to the pasterns. Topknot - Covering only the top of the skull; of finer and softer texture than the rest of the coat."
     }
   },
-  "_review_notes": "Height and weight removed: FCI gives only 'approximately 25 cm' and 'approximately 6.5 kg' for dogs, bitches slightly less (no range). FCI and RKC differ slightly on ancestry (FCI: Skye, Scottish, Dandie Dinmont, Yorkshire; RKC: Scottish, Skye, Cairn). Lifespan omitted: RKC only states 'Over 12 years'. 2026-12-21: removed single-value height_cm 25, weight_kg 6.5 (D-011 addendum 2: one value is not a range). 2026-12-21 CKC: CKC calls it the ONLY terrier developed outside the British Isles (existing fact says 'one of few', per FCI); CKC also names Black and Tan (Manchester), Irish and Cairn among ancestors.",
-  "_provisional": true
+  "_review_notes": "Height and weight removed: FCI gives only 'approximately 25 cm' and 'approximately 6.5 kg' for dogs, bitches slightly less (no range). FCI and RKC differ slightly on ancestry (FCI: Skye, Scottish, Dandie Dinmont, Yorkshire; RKC: Scottish, Skye, Cairn). Lifespan omitted: RKC only states 'Over 12 years'. 2026-12-21: removed single-value height_cm 25, weight_kg 6.5 (D-011 addendum 2: one value is not a range). 2026-12-21 CKC: CKC calls it the ONLY terrier developed outside the British Isles (existing fact says 'one of few', per FCI); CKC also names Black and Tan (Manchester), Irish and Cairn among ancestors. Agent review 2026-12-23: 0 fixed, 0 removed, 2 resolved conflicts. CKC 'only terrier developed outside the British Isles' vs FCI 'one of the few': FCI wins, fun fact keeps 'one of few'. Ancestry differs by source: the fun facts name each club's list as 'thought to be' and cite both. D-028 2026-12-23: levels and lifespan set from AKC. D-028 sizes: height_cm=[25.4, 27.9] (akc); weight_kg=[6.8, 9.1] (akc)."
 }

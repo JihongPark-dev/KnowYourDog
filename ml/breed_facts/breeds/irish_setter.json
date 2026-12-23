@@ -1,8 +1,8 @@
 {
   "id": "irish_setter",
   "status": "verified",
-  "reviewed_by": "JihongPark-dev (provisional: owner sign-off, not checked line by line)",
-  "reviewed_on": "2026-12-21",
+  "reviewed_by": "JihongPark-dev (owner sign-off after agent line-by-line review, D-012/D-028)",
+  "reviewed_on": "2026-12-23",
   "sources": {
     "fci": {
       "title": "FCI breed standard No. 120: Irish Red Setter",
@@ -38,14 +38,14 @@
     "energy": {
       "value": "high",
       "src": [
-        "rkc"
+        "akc"
       ],
       "auto": true
     },
     "grooming": {
       "value": "moderate",
       "src": [
-        "rkc"
+        "akc"
       ],
       "auto": true
     },
@@ -94,6 +94,12 @@
         "akc"
       ],
       "auto": true
+    },
+    "weight_kg": {
+      "value": [27.2, 31.8],
+      "src": [
+        "akc"
+      ]
     }
   },
   "health": [
@@ -104,6 +110,13 @@
         "rkc"
       ],
       "auto": true
+    },
+    {
+      "condition": "Entropion",
+      "note": "An eyelid that rolls inward is reported in the breed; the breed club advises against breeding affected dogs.",
+      "src": [
+        "ckc"
+      ]
     }
   ],
   "fun_facts": [
@@ -132,7 +145,7 @@
       ]
     },
     {
-      "text": "Long before it starred in the film 'Big Red', the Irish Setter was a headliner in the field and in the show ring.",
+      "text": "Long before the film 'Big Red' made one famous, the Irish Setter was already a star in the field and the show ring.",
       "src": [
         "ckc"
       ]
@@ -219,6 +232,5 @@
       "Coat": "Short and fine on head and forelegs. On all other parts of moderate length and flat. Feathering long and silky on ears; on back of forelegs and thighs long and fine, with a pleasing fringe of hair on belly and brisket extending onto the chest. Fringe on tail moderately long and tapering. All coat and feathering as straight and free as possible from curl or wave. The Irish Setter is trimmed for the show ring to emphasize the lean head and clean neck. The top third of the ears and the throat nearly to the breastbone are trimmed. Excess feathering is removed to show the natural outline of the foot. All trimming is done to preserve the natural appearance of the dog."
     }
   },
-  "_review_notes": "Drafted from the FCI standard and Royal Kennel Club page. Weight omitted: FCI gives no weight. Lifespan omitted: RKC only states 'Over 10 years'. RKC page notes UK import rules for CLAD and PRA (rcd1) DNA status; left for a health reviewer.",
-  "_provisional": true
+  "_review_notes": "Drafted from the FCI standard and Royal Kennel Club page. Weight omitted: FCI gives no weight. Lifespan omitted: RKC only states 'Over 10 years'. RKC page notes UK import rules for CLAD and PRA (rcd1) DNA status; left for a health reviewer.\nAgent review 2026-12-23: 1 fixed, 0 removed, 0 resolved conflicts. 'Big Red' fun fact reworded (the breed did not star in the film; a dog of the breed did). Added weight 27.2-31.8 kg from AKC (60 lb females, 70 lb males) and a CKC entropion note. D-028 2026-12-23: levels and lifespan set from AKC."
 }

@@ -1,8 +1,8 @@
 {
   "id": "rottweiler",
   "status": "verified",
-  "reviewed_by": "JihongPark-dev (provisional: owner sign-off, not checked line by line)",
-  "reviewed_on": "2026-12-20",
+  "reviewed_by": "JihongPark-dev (owner sign-off after agent line-by-line review, D-012/D-028)",
+  "reviewed_on": "2026-12-23",
   "sources": {
     "fci": {
       "title": "FCI breed standard No. 147: Rottweiler",
@@ -23,14 +23,13 @@
   },
   "facts": {
     "weight_kg": {
-      "value": [42.0, 50.0],
+      "value": [36.3, 61.2],
       "src": [
-        "fci"
-      ],
-      "auto": true
+        "akc"
+      ]
     },
     "height_cm": {
-      "value": [56, 68],
+      "value": [56.0, 68.0],
       "src": [
         "fci"
       ]
@@ -49,16 +48,16 @@
       ]
     },
     "energy": {
-      "value": "high",
+      "value": "moderate",
       "src": [
-        "rkc"
+        "akc"
       ],
       "auto": true
     },
     "grooming": {
       "value": "low",
       "src": [
-        "rkc"
+        "akc"
       ],
       "auto": true
     },
@@ -162,7 +161,7 @@
   "_review_links": [
     "https://en.wikipedia.org/wiki/Rottweiler"
   ],
-  "_review_notes": "Drafted from the FCI standard and/or Royal Kennel Club page. Weight from FCI is one value per sex (males 50 kg, females ~42 kg), shown as a range. Lifespan: RKC says 'under 10 years'.",
+  "_review_notes": "Drafted from the FCI standard and/or Royal Kennel Club page. Weight from FCI is one value per sex (males 50 kg, females ~42 kg), shown as a range. Lifespan: RKC says 'under 10 years'. Agent review 2026-12-23: 1 fixed, 0 removed, 1 resolved conflicts. Weight: FCI gives only one value per sex (50 / about 42 kg), so the range now uses AKC's sex ranges 80-135 lb = 36.3-61.2 kg (same approach as Newfoundland). Height kept from FCI (bitches 56-63, males 61-68 cm). Fun facts, levels and screening list match sources. D-028 2026-12-23: levels and lifespan set from AKC.",
   "_extracted": {
     "fci": {
       "brief historical summary": "The Rottweiler is considered to be one of the oldest dog breeds. Its origin goes back to Roman times. These dogs were kept as herder or driving dogs. They marched over the Alps with the Roman legions, protecting the humans and driving their cattle. In the region of Rottweil, these dogs met and mixed with the native dogs in a natural crossing. The main task of the Rottweiler now became the driving and guarding of the herds of cattle and the defense of their masters and their property. This breed acquired its name from the old free city of Rottweil and was known as the « Rottweil butcher’s dog’ ». The butchers bred this type of dog purely for performance and usefulness. In due course, a first rate watch and driving dog evolved which could also be used as a draught dog. When, at the beginning of the twentieth century, various breeds were needed for police service, the Rottweiler was amongst those tested. It soon became evident that the breed was highly suitable for the tasks set by police service and therefore they were officially recognized as police dogs in 1910. Rottweiler breeders aim at a dog of abundant strength, black coated with clearly defined rich tan markings, whose powerful appearance does not lack nobility, and which is exceptionally well suited to being a companion, service, rescue and working dog.",
@@ -212,6 +211,5 @@
       "General Appearance": "The ideal Rottweiler is a medium large, robust and powerful dog, black with clearly defined rust markings. His compact and substantial build denotes great strength, agility and endurance. Dogs are characteristically more massive throughout with larger frame and heavier bone than bitches. Bitches are distinctly feminine, but without weakness of substance or structure.",
       "Coat": "Outer coat is straight, coarse, dense, of medium length and lying flat. Undercoat should be present on neck and thighs, but the amount is influenced by climatic conditions. Undercoat should not show through outer coat. The coat is shortest on head, ears and legs, longest on breeching. The Rottweiler is to be exhibited in the natural condition with no trimming."
     }
-  },
-  "_provisional": true
+  }
 }

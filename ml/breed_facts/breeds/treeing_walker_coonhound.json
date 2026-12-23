@@ -1,8 +1,8 @@
 {
   "id": "treeing_walker_coonhound",
   "status": "verified",
-  "reviewed_by": "JihongPark-dev (provisional: owner sign-off, not checked line by line)",
-  "reviewed_on": "2026-12-21",
+  "reviewed_by": "JihongPark-dev (owner sign-off after agent line-by-line review, D-012/D-028)",
+  "reviewed_on": "2026-12-23",
   "sources": {
     "akc": {
       "title": "American Kennel Club: Treeing Walker Coonhound breed information",
@@ -113,6 +113,5 @@
       "Coat": "Smooth hair that is glossy and short, yet dense enough for protection while being a close and hard hound coat. Fault - too short or thin or too soft."
     }
   },
-  "_review_notes": "2026-12-21: written from the AKC breed page only (no FCI/RKC/CKC page). AKC gives a short summary + standard excerpts; history needs another source (UKC by hand).",
-  "_provisional": true
+  "_review_notes": "2026-12-21: written from the AKC breed page only (no FCI/RKC/CKC page). AKC gives a short summary + standard excerpts; history needs another source (UKC by hand). Agent review 2026-12-23: 0 fixed, 0 removed, 0 resolved conflicts. All values match the AKC page (22-27 in / 50-70 lb converted correctly; trait scores mapped correctly). Single-source breed: needs a second source (UKC) for origin, history and health."
 }

@@ -1,8 +1,8 @@
 {
   "id": "boxer",
   "status": "verified",
-  "reviewed_by": "JihongPark-dev (provisional: owner sign-off, not checked line by line)",
-  "reviewed_on": "2026-12-20",
+  "reviewed_by": "JihongPark-dev (owner sign-off after agent line-by-line review, D-012/D-028)",
+  "reviewed_on": "2026-12-23",
   "sources": {
     "fci": {
       "title": "FCI breed standard No. 144: Deutscher Boxer",
@@ -45,14 +45,14 @@
     "energy": {
       "value": "high",
       "src": [
-        "rkc"
+        "akc"
       ],
       "auto": true
     },
     "grooming": {
       "value": "low",
       "src": [
-        "rkc"
+        "akc"
       ],
       "auto": true
     },
@@ -95,9 +95,22 @@
         "akc"
       ],
       "auto": true
+    },
+    "weight_kg": {
+      "value": [22.7, 36.3],
+      "src": [
+        "akc"
+      ]
     }
   },
   "health": [
+    {
+      "condition": "Breathing problems (BOAS)",
+      "note": "Commonly reported in short-muzzled breeds: extra soft tissue in the nose and throat can cause noisy breathing or heavy panting, especially in heat.",
+      "src": [
+        "rkc"
+      ]
+    },
     {
       "condition": "Recommended health screening",
       "note": "Breeding dogs of this breed are recommended to have: Elbow testing (for elbow dysplasia) using the BVA/KC Elbow Dysplasia Scheme; Eye testing using the BVA/KC/ISDS Eye Scheme; Hip testing (for hip dysplasia) using the BVA/KC Hip Dysplasia Scheme. Ask the breeder for results.",
@@ -150,12 +163,18 @@
       "src": [
         "ckc"
       ]
+    },
+    {
+      "text": "Some Boxers are born with a naturally short 'bobtail'; since 2008 the Royal Kennel Club records this on registration papers to track the gene.",
+      "src": [
+        "rkc"
+      ]
     }
   ],
   "_review_links": [
     "https://en.wikipedia.org/wiki/Boxer_(dog_breed)"
   ],
-  "_review_notes": "Drafted from the FCI standard and Royal Kennel Club page. Weight removed: FCI gives only guide figures (dogs over 30 kg at ca. 60 cm, bitches about 25 kg at ca. 56 cm), not a range; the auto [25, 30] understated males. Lifespan omitted: RKC only states 'Over 10 years' (not a range); add from a vet source (e.g. VetCompass).",
+  "_review_notes": "Drafted from the FCI standard and Royal Kennel Club page. Weight removed: FCI gives only guide figures (dogs over 30 kg at ca. 60 cm, bitches about 25 kg at ca. 56 cm), not a range; the auto [25, 30] understated males. Lifespan omitted: RKC only states 'Over 10 years' (not a range); add from a vet source (e.g. VetCompass). Agent review 2026-12-23: 2 fixed, 0 removed, 0 resolved conflicts. Added AKC weight (males 65-80 lb, females ~15 lb less) = 22.7-36.3 kg, which fits FCI guide figures; added RKC flat-face breathing note and natural-bobtail fun fact. Other values and fun facts check out. D-028 2026-12-23: levels and lifespan set from AKC.",
   "_extracted": {
     "fci": {
       "brief historical summary": "The small, so called Brabant Bullenbeisser is regarded as the immediate ancestor of the Boxer. In the past, the breeding of these Bullenbeissers was in the hands of the huntsmen, whom they assisted during the hunt. Their task was to seize the game put up by the hounds and hold it firmly until the huntsman arrived and put an end to the prey. For this job the dog had to have jaws as wide as possible with widely spaced teeth, in order to bite firmly and hold on tightly. A Bullenbeisser which had these characteristics was best suited to this job and was used for breeding. Previously, only the ability to work and utilization were considered. Selective breeding was carried out which produced a dog with a wide muzzle and an upturned nose.",
@@ -209,6 +228,5 @@
       "General Appearance": "The ideal Boxer is a medium-sized, square-built dog of good substance with short back, strong limbs, and short, tight-fitting coat. His well-developed muscles are clean, hard, and appear smooth under taut skin. His movements denote energy. The gait is firm yet elastic, the stride free and ground-covering, the carriage proud. Developed to serve as guard, working, and companion dog, he combines strength and agility with elegance and style. His expression is alert and his temperament steadfast and tractable. The chiseled head imparts to the Boxer a unique individual stamp. It must be in correct proportion to the body. The broad, blunt muzzle is the distinctive feature, and great value is placed upon its being of proper form and balance with the skull.",
       "Coat": "Short, shiny, lying smooth and tight to the body."
     }
-  },
-  "_provisional": true
+  }
 }

@@ -1,8 +1,8 @@
 {
   "id": "norfolk_terrier",
   "status": "verified",
-  "reviewed_by": "JihongPark-dev (provisional: owner sign-off, not checked line by line)",
-  "reviewed_on": "2026-12-21",
+  "reviewed_by": "JihongPark-dev (owner sign-off after agent line-by-line review, D-012/D-028)",
+  "reviewed_on": "2026-12-23",
   "sources": {
     "fci": {
       "title": "FCI breed standard No. 272: Norfolk Terrier",
@@ -36,16 +36,16 @@
       ]
     },
     "energy": {
-      "value": "moderate",
+      "value": "high",
       "src": [
-        "rkc"
+        "akc"
       ],
       "auto": true
     },
     "grooming": {
-      "value": "moderate",
+      "value": "low",
       "src": [
-        "rkc"
+        "akc"
       ],
       "auto": true
     },
@@ -88,6 +88,18 @@
         "akc"
       ],
       "auto": true
+    },
+    "height_cm": {
+      "value": [22.9, 25.4],
+      "src": [
+        "akc"
+      ]
+    },
+    "weight_kg": {
+      "value": [5.0, 5.4],
+      "src": [
+        "akc"
+      ]
     }
   },
   "health": [],
@@ -150,7 +162,7 @@
       ]
     }
   ],
-  "_review_notes": "Height left out: FCI gives only an ideal of 25 cm (single value). No weight in FCI. Lifespan omitted: RKC only says 'Over 10 years'. 2026-12-21: removed single-value height_cm 25 (D-011 addendum 2: one value is not a range). 2026-12-21 CKC: CKC says The Kennel Club granted separate breed status in 1963; existing fact (FCI/RKC) says shown as one breed until 1964. CKC ancestry (small Irish Terriers x Border and Cairn) differs from FCI (Glen of Imaal, red Cairn, Dandie Dinmont) - not added.",
+  "_review_notes": "Height left out: FCI gives only an ideal of 25 cm (single value). No weight in FCI. Lifespan omitted: RKC only says 'Over 10 years'. 2026-12-21: removed single-value height_cm 25 (D-011 addendum 2: one value is not a range). 2026-12-21 CKC: CKC says The Kennel Club granted separate breed status in 1963; existing fact (FCI/RKC) says shown as one breed until 1964. CKC ancestry (small Irish Terriers x Border and Cairn) differs from FCI (Glen of Imaal, red Cairn, Dandie Dinmont) - not added. Agent review 2026-12-23: 0 fixed, 0 removed, 2 resolved conflicts. Added AKC size ranges (9-10 in = 22.9-25.4 cm, 11-12 lb = 5.0-5.4 kg; FCI ideal 25 cm falls inside). Conflicts: separation year kept as 1964 (FCI + RKC agree; CKC's 1963 not used); ancestry kept per FCI (Glen of Imaal, red Cairn, Dandie Dinmont), CKC version not used. All other items match their sources. D-028 2026-12-23: levels and lifespan set from AKC.",
   "_extracted": {
     "fci": {
       "brief historical summary": "The Norfolk and Norwich Terrier take their names, obviously, from the county and the city, though turning the clock back to the early and mid-1800s there was no such distinction, this being just a general farm dog. Glen of Imaals, red Cairn Terriers and Dandie Dinmonts are among the breeds behind these East Anglian terriers and from the resultant red progeny emerged the present Norwich and Norfolk Terrier. A typical short-legged terrier with a sound, compact body which has been used not only on fox and badger, but on rats as well. He has a delightful disposition, is totally fearless but is not one to start a fight. As a worker he does not give up in the face of a fierce adversary underground, and his standard’s reference to the acceptability of ‘honourable scars from fair wear and tear’ is a good indication of the type of. The Norwich Terrier was accepted on the Kennel Club Breed Register in 1932, and were known as the drop- eared Norwich Terrier (now known as the Norfolk Terrier) and prick- eared Norwich Terrier. The breeds were separated in 1964 and the drop-eared variety gained the name Norfolk Terrier.",
@@ -198,6 +210,5 @@
       "General Appearance": "The Norfolk Terrier, game and hardy, with expressive dropped ears, is one of the smallest of the working terriers. It is active and compact, free-moving, with good substance and bone. With its natural, weather-resistant coat and short legs, it is a \"perfect demon\" in the field. This versatile, agreeable breed can go to ground, bolt a fox and tackle or dispatch other small vermin, working alone or with a pack. Honorable scars from wear and tear are acceptable in the ring.",
       "Coat": "The protective coat is hard, wiry and straight, about 1_ to 2 inches long, lying close to the body, with a definite undercoat. The mane on neck and shoulders is longer and also forms a ruff at the base of the ears and the throat. Moderate furnishings of harsh texture on legs. Hair on the head and ears is short and smooth, except for slight eyebrows and whiskers. Some tidying is necessary to keep the dog neat, but shaping should be heavily penalized."
     }
-  },
-  "_provisional": true
+  }
 }

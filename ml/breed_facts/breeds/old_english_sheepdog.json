@@ -1,8 +1,8 @@
 {
   "id": "old_english_sheepdog",
   "status": "verified",
-  "reviewed_by": "JihongPark-dev (provisional: owner sign-off, not checked line by line)",
-  "reviewed_on": "2026-12-21",
+  "reviewed_by": "JihongPark-dev (owner sign-off after agent line-by-line review, D-012/D-028)",
+  "reviewed_on": "2026-12-23",
   "sources": {
     "fci": {
       "title": "FCI breed standard No. 16: Old English Sheepdog",
@@ -37,16 +37,16 @@
       ]
     },
     "energy": {
-      "value": "high",
+      "value": "moderate",
       "src": [
-        "rkc"
+        "akc"
       ],
       "auto": true
     },
     "grooming": {
       "value": "high",
       "src": [
-        "rkc"
+        "akc"
       ],
       "auto": true
     },
@@ -61,13 +61,6 @@
       "src": [
         "fci"
       ]
-    },
-    "height_cm": {
-      "value": [56.0, 61.0],
-      "src": [
-        "fci"
-      ],
-      "auto": true
     },
     "lifespan_years": {
       "value": [10, 12],
@@ -96,6 +89,12 @@
         "akc"
       ],
       "auto": true
+    },
+    "weight_kg": {
+      "value": [27.2, 45.4],
+      "src": [
+        "akc"
+      ]
     }
   },
   "health": [
@@ -110,7 +109,7 @@
   ],
   "fun_facts": [
     {
-      "text": "It has long been nicknamed the 'Bobtail' after its traditionally docked tail, a name that fits less now that docking is no longer allowed.",
+      "text": "It has long been nicknamed the 'Bobtail' after its traditionally docked tail, a name that fits less now that docking is no longer allowed in the UK.",
       "src": [
         "fci",
         "rkc"
@@ -224,6 +223,5 @@
       "Coat": "Profuse, but not so excessive as to give the impression of the dog being overly fat, and of a good hard texture; not straight, but shaggy and free from curl. Quality and texture of coat to be considered above mere profuseness. Softness or flatness of coat to be considered a fault. The undercoat is a waterproof pile when not removed by grooming or season. Ears coated moderately. The whole skull well covered with hair. The neck well coated with hair. The forelegs well coated all around. The hams densely coated with a thick, long jacket in excess of any other part. Neither the natural outline nor the natural texture of the coat may be changed by any artificial means except that the feet and rear may be trimmed for cleanliness."
     }
   },
-  "_review_notes": "Height removed: FCI gives only lower bounds (males 61 cm and upwards, females 56 cm and upwards); no weight given. RKC lifespan 'Over 10 years' is not a range.",
-  "_provisional": true
+  "_review_notes": "Height removed: FCI gives only lower bounds (males 61 cm and upwards, females 56 cm and upwards); no weight given. RKC lifespan 'Over 10 years' is not a range. Agent review 2026-12-23: 2 fixed, 1 removed, 0 resolved conflicts. Removed height [56, 61]: FCI gives only minimums ('61 cm and upwards', '56 cm and upwards'), so it is not a range. Added AKC weight 60-100 lb = 27.2-45.4 kg. Bobtail fun fact now says docking is banned 'in the UK' (RKC context), not everywhere. D-028 2026-12-23: levels and lifespan set from AKC."
 }

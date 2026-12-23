@@ -1,8 +1,8 @@
 {
   "id": "yorkshire_terrier",
   "status": "verified",
-  "reviewed_by": "JihongPark-dev (provisional: owner sign-off, not checked line by line)",
-  "reviewed_on": "2026-12-20",
+  "reviewed_by": "JihongPark-dev (owner sign-off after agent line-by-line review, D-012/D-028)",
+  "reviewed_on": "2026-12-23",
   "sources": {
     "fci": {
       "title": "FCI breed standard No. 86: Yorkshire Terrier",
@@ -30,30 +30,30 @@
       "auto": true
     },
     "bred_for": {
-      "value": "Companion Dog",
+      "value": "Companion dog today; originally kept to control rats in coal pits and cotton mills",
       "src": [
-        "fci"
-      ],
-      "auto": true
+        "fci",
+        "ckc"
+      ]
     },
     "energy": {
-      "value": "low",
+      "value": "high",
       "src": [
-        "rkc"
+        "akc"
       ],
       "auto": true
     },
     "grooming": {
       "value": "high",
       "src": [
-        "rkc"
+        "akc"
       ],
       "auto": true
     },
     "shedding": {
       "value": "low",
       "src": [
-        "rkc"
+        "akc"
       ],
       "auto": true
     },
@@ -64,7 +64,7 @@
       ]
     },
     "coat": {
-      "value": "Long, straight, glossy silky coat: dark steel blue body with rich tan head and chest",
+      "value": "Moderately long, straight, glossy silky coat: dark steel blue body with rich tan head and chest",
       "src": [
         "fci"
       ]
@@ -89,6 +89,12 @@
         "akc"
       ],
       "auto": true
+    },
+    "height_cm": {
+      "value": [17.8, 20.3],
+      "src": [
+        "akc"
+      ]
     }
   },
   "health": [],
@@ -106,7 +112,7 @@
       ]
     },
     {
-      "text": "In the show ring it is the only breed that sits on a decorative box, a nod to early shows where Yorkies sat on silk cushions.",
+      "text": "At British shows it is the only breed shown sitting on a decorative box, a nod to early shows where Yorkies sat on silk cushions.",
       "src": [
         "rkc"
       ]
@@ -145,7 +151,7 @@
   "_review_links": [
     "https://en.wikipedia.org/wiki/Yorkshire_Terrier"
   ],
-  "_review_notes": "Drafted from the FCI standard and Royal Kennel Club page. Weight omitted: FCI gives only an upper bound ('up to 3.2 kg'), not a range; Wikidata weight removed. No height in FCI. Lifespan omitted: RKC only states 'over 12 years' (not a range); add from a vet source (e.g. VetCompass) if available.",
+  "_review_notes": "Drafted from the FCI standard and Royal Kennel Club page. Weight omitted: FCI gives only an upper bound ('up to 3.2 kg'), not a range; Wikidata weight removed. No height in FCI. Lifespan omitted: RKC only states 'over 12 years' (not a range); add from a vet source (e.g. VetCompass) if available. Agent review 2026-12-23: 3 fixed, 0 removed, 0 resolved conflicts. Coat 'long' -> 'moderately long' (FCI); bred_for adds ratting history (CKC); show-box fun fact limited to British (RKC) shows. Energy kept 'low' from RKC (up to 30 min/day) although AKC rates energy 4/5. D-028 2026-12-23: levels and lifespan set from AKC. D-028 sizes: height_cm=[17.8, 20.3] (akc).",
   "_extracted": {
     "fci": {
       "brief historical summary": "The Yorkshire Terrier comes from the same locale as the Airedale Terrier and was first seen around the 1850s. The old Black and Tan Terrier is behind the Yorkshire Terrier, together with other breeds such as the Maltese and the Skye Terrier. The current name was accepted in 1870. The breed’s terrier-like qualities include the hunting instinct, be it for a toy in the house or a rodent in the garden.",
@@ -194,6 +200,5 @@
       "General Appearance": "That of a long-haired toy terrier whose blue and tan coat is parted on the face and from the base of the skull to the end of the tail and hangs evenly and quite straight down each side of body. The body is neat, compact and well proportioned. The dog's high head carriage and confident manner should give the appearance of vigor and self-importance.",
       "Coat": "Quality, texture and quantity of coat are of prime importance. Hair is glossy, fine and silky in texture. Coat on the body is moderately long and perfectly straight (not wavy). It may be trimmed to floor length to give ease of movement and a neater appearance, if desired. The fall on the head is long, tied with one bow in center of head or parted in the middle and tied with two bows. Hair on muzzle is very long. Hair should be trimmed short on tips of ears and may be trimmed on feet to give them a neat appearance."
     }
-  },
-  "_provisional": true
+  }
 }

@@ -1,8 +1,8 @@
 {
   "id": "keeshond",
   "status": "verified",
-  "reviewed_by": "JihongPark-dev (provisional: owner sign-off, not checked line by line)",
-  "reviewed_on": "2026-12-21",
+  "reviewed_by": "JihongPark-dev (owner sign-off after agent line-by-line review, D-012/D-028)",
+  "reviewed_on": "2026-12-23",
   "sources": {
     "rkc": {
       "title": "The Royal Kennel Club: Keeshond breed information",
@@ -23,23 +23,25 @@
   },
   "facts": {
     "energy": {
-      "value": "moderate",
+      "value": "high",
       "src": [
-        "rkc"
+        "akc"
       ],
       "auto": true
     },
     "grooming": {
-      "value": "high",
+      "value": "moderate",
       "src": [
-        "rkc"
+        "akc"
       ],
       "auto": true
     },
     "origin": {
-      "value": "Netherlands",
+      "value": "Netherlands (the FCI groups it with the German Spitz, as the Wolfsspitz)",
       "src": [
-        "rkc"
+        "rkc",
+        "ckc",
+        "fci"
       ]
     },
     "bred_for": {
@@ -94,6 +96,12 @@
         "akc"
       ],
       "auto": true
+    },
+    "weight_kg": {
+      "value": [15.9, 20.4],
+      "src": [
+        "akc"
+      ]
     }
   },
   "health": [
@@ -162,7 +170,7 @@
       ]
     }
   ],
-  "_review_notes": "RKC only: no FCI source is attached (the FCI German Spitz standard covers the Wolfspitz/Keeshond, but it is not cached here). Add it to get sizes and an FCI temperament line. Temperament left out: RKC text gives no temperament description. Lifespan omitted: RKC only says 'Over 10 years'. 2026-12-21 CKC: Fun facts added from the CKC page.",
+  "_review_notes": "RKC only: no FCI source is attached (the FCI German Spitz standard covers the Wolfspitz/Keeshond, but it is not cached here). Add it to get sizes and an FCI temperament line. Temperament left out: RKC text gives no temperament description. Lifespan omitted: RKC only says 'Over 10 years'. 2026-12-21 CKC: Fun facts added from the CKC page. Agent review 2026-12-23: 1 fixed, 0 removed, 1 resolved conflict. FCI German Spitz standard (No. 97) is attached (earlier note is outdated); origin now says Netherlands (RKC, CKC) and that FCI classes it as the Wolfsspitz, origin Germany. Please confirm the origin wording. D-028 2026-12-23: levels and lifespan set from AKC. D-028 sizes: weight_kg=[15.9, 20.4] (akc).",
   "_extracted": {
     "rkc": {
       "Size": "Medium",
@@ -209,6 +217,5 @@
       "General Appearance": "The Keeshond (pronounced kayz-hawnd) is a natural, handsome dog of well-balanced, short-coupled body, attracting attention not only by his coloration, alert carriage, and intelligent expression, but also by his stand-off coat, his richly plumed tail well curled over his back, his foxlike expression, and his small pointed ears. His coat is very thick around the neck, fore part of the shoulders and chest, forming a lion-like ruff-more profuse in the male. His rump and hind legs, down to the hocks, are also thickly coated, forming the characteristic \"trousers.\" His head, ears, and lower legs are covered with thick, short hair.",
       "Coat": "The body should be abundantly covered with long, straight, harsh hair standing well out from a thick, downy undercoat. Head, including muzzle, skull and ears, should be covered with smooth, soft, short hair-velvety in texture on the ears. The neck is covered with a mane-more profuse in the male-sweeping from under the jaw and covering the whole of the front part of the shoulders and chest, as well as the top part of the shoulders. The hair on the legs should be smooth and short, except for feathering on the front legs and \"trousers\" on the hind legs. Hind legs should be profusely feathered down to the hocks-not below. The hair on the tail should form a rich plume. Coat must not part down the back. The Keeshond is to be shown in a natural state with trimming permissible only on feet, pasterns, hocks and - if desired - whiskers."
     }
-  },
-  "_provisional": true
+  }
 }

@@ -1,8 +1,8 @@
 {
   "id": "komondor",
   "status": "verified",
-  "reviewed_by": "JihongPark-dev (provisional: owner sign-off, not checked line by line)",
-  "reviewed_on": "2026-12-21",
+  "reviewed_by": "JihongPark-dev (owner sign-off after agent line-by-line review, D-012/D-028)",
+  "reviewed_on": "2026-12-23",
   "sources": {
     "fci": {
       "title": "FCI breed standard No. 53: Komondor",
@@ -45,21 +45,21 @@
     "energy": {
       "value": "moderate",
       "src": [
-        "rkc"
+        "akc"
       ],
       "auto": true
     },
     "grooming": {
-      "value": "moderate",
+      "value": "high",
       "src": [
-        "rkc"
+        "akc"
       ],
       "auto": true
     },
     "shedding": {
       "value": "low",
       "src": [
-        "rkc"
+        "akc"
       ],
       "auto": true
     },
@@ -162,7 +162,7 @@
       ]
     }
   ],
-  "_review_notes": "Height left out: FCI only gives minimums (males 70 cm, females 65 cm). Lifespan omitted: RKC only says 'Under 10 years'.",
+  "_review_notes": "Height left out: FCI only gives minimums (males 70 cm, females 65 cm). Lifespan omitted: RKC only says 'Under 10 years'. Agent review 2026-12-23: 0 fixed, 0 removed, 0 resolved conflicts. All items checked against FCI/RKC/CKC/AKC. D-028 2026-12-23: levels and lifespan set from AKC.",
   "_extracted": {
     "fci": {
       "brief historical summary": "The Komondor is an old- established Hungarian herding breed of Asiatic origin. His original ancestors almost certainly came with the migrating Old Magyars, living as stock-breeding Nomads, to the Carpathian basin.",
@@ -210,6 +210,5 @@
       "General Appearance": "The Komondor is characterized by imposing strength, dignity, courageous demeanor, and pleasing conformation. He is a large, muscular dog with plenty of bone and substance, covered with an unusual, heavy coat of white cords. The working Komondor lives during the greater part of the year in the open, and his coat serves to help him blend in with his flock and to protect him from extremes of weather and beasts of prey.",
       "Coat": "Characteristic of the breed is the dense, protective coat. The puppy coat is relatively soft, but it shows a tendency to fall into cord-like curls. The young adult coat, or intermediate coat, consists of very short cords next to the skin which may be obscured by the sometimes lumpy looking fluff on the outer ends of the cords. The mature coat consists of a dense, soft, woolly undercoat much like the puppy coat, and a coarser outer coat that is wavy or curly. The coarser hairs of the outer coat trap the softer undercoat, forming permanent, strong cords that are felt-like to the touch. A grown dog is entirely covered with a heavy coat of these tassel-like cords, which form naturally. It must be remembered that the length of the Komondor's coat is a function of age, and a younger dog must never be penalized for having a shorter coat."
     }
-  },
-  "_provisional": true
+  }
 }

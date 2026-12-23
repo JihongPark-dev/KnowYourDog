@@ -1,8 +1,8 @@
 {
   "id": "lakeland_terrier",
   "status": "verified",
-  "reviewed_by": "JihongPark-dev (provisional: owner sign-off, not checked line by line)",
-  "reviewed_on": "2026-12-21",
+  "reviewed_by": "JihongPark-dev (owner sign-off after agent line-by-line review, D-012/D-028)",
+  "reviewed_on": "2026-12-23",
   "sources": {
     "fci": {
       "title": "FCI breed standard No. 70: Lakeland Terrier",
@@ -36,31 +36,24 @@
         "rkc"
       ]
     },
-    "weight_kg": {
-      "value": [6.8, 7.7],
-      "src": [
-        "fci"
-      ],
-      "auto": true
-    },
     "energy": {
       "value": "moderate",
       "src": [
-        "rkc"
+        "akc"
       ],
       "auto": true
     },
     "grooming": {
-      "value": "moderate",
+      "value": "low",
       "src": [
-        "rkc"
+        "akc"
       ],
       "auto": true
     },
     "shedding": {
       "value": "low",
       "src": [
-        "rkc"
+        "akc"
       ],
       "auto": true
     },
@@ -170,7 +163,7 @@
       ]
     }
   ],
-  "_review_notes": "Height left out: FCI only says 'not exceeding 37 cm' (lone bound). Weight [6.8, 7.7] uses the single FCI weights for bitches and dogs. Lifespan omitted: RKC only says 'Over 12 years'. 2026-12-21: removed single-value height_cm 37 (D-011 addendum 2: one value is not a range). 2026-12-21 CKC: CKC says the breed association was organized in 1921; RKC says a breed club was set up in 1912 and Kennel Club recognition came in 1921. Date left out of the Lord Lonsdale fact.",
+  "_review_notes": "Height left out: FCI only says 'not exceeding 37 cm' (lone bound). Weight [6.8, 7.7] uses the single FCI weights for bitches and dogs. Lifespan omitted: RKC only says 'Over 12 years'. 2026-12-21: removed single-value height_cm 37 (D-011 addendum 2: one value is not a range). 2026-12-21 CKC: CKC says the breed association was organized in 1921; RKC says a breed club was set up in 1912 and Kennel Club recognition came in 1921. Date left out of the Lord Lonsdale fact. Agent review 2026-12-23: 0 fixed, 0 removed, 0 resolved conflicts (club-date conflict already handled). All items checked. D-028 2026-12-23: levels and lifespan set from AKC. D-028 sizes: weight_kg removed.",
   "_extracted": {
     "fci": {
       "temperament": "Gay, fearless demeanour, keen of expression, quick of movement, on the tip-toe of expectation. Bold, friendly and self-confident.",
@@ -220,6 +213,5 @@
       "General Appearance": "The Lakeland Terrier is a small, workmanlike dog of square, sturdy build. His body is deep and relatively narrow, which allows him to squeeze into rocky dens. He has sufficient length of leg under him to cover rough ground easily. His neck is long, leading smoothly into high withers and a short topline ending in a high tail set. His attitude is gay, friendly, and self-confident, but not overly aggressive. He is alert and ready to go. His movement is lithe and graceful, with a straight-ahead, free stride of good length. His head is rectangular, jaws are powerful, and ears are V-shaped. A dense, wiry coat is finished off with longer furnishings on muzzle and legs.",
       "Coat": "Two-ply or double, the outer coat is hard and wiry in texture, the undercoat is close to the skin and soft and should never overpower the wiry outer coat. The Lakeland is hand stripped to show his outline. (Clipping is inappropriate for the show ring.) The appearance should be neat and workmanlike. The coat on the skull, ears, forechest, shoulders and behind the tail is trimmed short and smooth. The coat on the body is longer (about one-half to one inch) and may be slightly wavy or straight. The furnishings on the legs and foreface are plentiful as opposed to profuse and should be tidy. They are crisp in texture. The legs should appear cylindrical. The face is traditionally trimmed, with the hair left longer over the eyes to give the head a rectangular appearance from all angles, with the eyes covered from above. From the front, the eyes are quite apparent, giving the Lakeland his own unique mischievous expression."
     }
-  },
-  "_provisional": true
+  }
 }

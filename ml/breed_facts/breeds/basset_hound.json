@@ -1,8 +1,8 @@
 {
   "id": "basset_hound",
   "status": "verified",
-  "reviewed_by": "JihongPark-dev (provisional: owner sign-off, not checked line by line)",
-  "reviewed_on": "2026-12-20",
+  "reviewed_by": "JihongPark-dev (owner sign-off after agent line-by-line review, D-012/D-028)",
+  "reviewed_on": "2026-12-23",
   "sources": {
     "fci": {
       "title": "FCI breed standard No. 163: Basset Hound",
@@ -44,16 +44,16 @@
       "auto": true
     },
     "energy": {
-      "value": "moderate",
+      "value": "low",
       "src": [
-        "rkc"
+        "akc"
       ],
       "auto": true
     },
     "grooming": {
-      "value": "low",
+      "value": "moderate",
       "src": [
-        "rkc"
+        "akc"
       ],
       "auto": true
     },
@@ -96,6 +96,12 @@
         "akc"
       ],
       "auto": true
+    },
+    "weight_kg": {
+      "value": [18.1, 29.5],
+      "src": [
+        "akc"
+      ]
     }
   },
   "health": [
@@ -106,6 +112,13 @@
         "rkc"
       ],
       "auto": true
+    },
+    {
+      "condition": "Panosteitis",
+      "note": "A painful bone inflammation in growing dogs. The Canadian Kennel Club names it as a concern in Bassets and advises not over-exercising young dogs.",
+      "src": [
+        "ckc"
+      ]
     }
   ],
   "fun_facts": [
@@ -167,7 +180,7 @@
   "_review_links": [
     "https://en.wikipedia.org/wiki/Basset"
   ],
-  "_review_notes": "Drafted from the FCI standard and Royal Kennel Club page. Weight omitted: FCI gives no weight. Lifespan omitted: RKC only states 'Over 10 years' (not a range); add from a vet source (e.g. VetCompass). 2026-12-21 CKC: Fun facts added from the CKC page.",
+  "_review_notes": "Drafted from the FCI standard and Royal Kennel Club page. Weight omitted: FCI gives no weight. Lifespan omitted: RKC only states 'Over 10 years' (not a range); add from a vet source (e.g. VetCompass). 2026-12-21 CKC: Fun facts added from the CKC page. Agent review 2026-12-23: 0 fixed, 0 removed, 0 resolved conflicts; 1 health item added (CKC: panosteitis). All existing items match FCI/RKC/CKC/AKC. D-028 2026-12-23: levels and lifespan set from AKC. D-028 sizes: weight_kg=[18.1, 29.5] (akc).",
   "_extracted": {
     "fci": {
       "brief historical summary": "The Basset was reputedly bred by monks in France in the Middle Ages to hunt in heavy cover and is able to hold its nose close to the ground. Though closely related to the entire family of French Bassets the breed was developed to perfection in Britain. He is a dog capable of hunting his natural prey, the hare, persistently at a relatively slow pace over prodigious distances.",
@@ -218,6 +231,5 @@
       "General Appearance": "The Basset Hound possesses in marked degree those characteristics which equip it admirably to follow a trail over and through difficult terrain. It is a short-legged dog, heavier in bone, size considered, than any other breed of dog, and while its movement is deliberate, it is in no sense clumsy. In temperament it is mild, never sharp or timid. It is capable of great endurance in the field and is extreme in its devotion.",
       "Coat": "The coat is hard, smooth, and short, with sufficient density to be of use in all weather. The skin is loose and elastic. A distinctly long coat is a disqualification."
     }
-  },
-  "_provisional": true
+  }
 }

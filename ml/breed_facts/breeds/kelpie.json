@@ -1,8 +1,8 @@
 {
   "id": "kelpie",
   "status": "verified",
-  "reviewed_by": "JihongPark-dev (provisional: owner sign-off, not checked line by line)",
-  "reviewed_on": "2026-12-21",
+  "reviewed_by": "JihongPark-dev (owner sign-off after agent line-by-line review, D-012/D-028)",
+  "reviewed_on": "2026-12-23",
   "sources": {
     "fci": {
       "title": "FCI breed standard No. 293: Australian Kelpie",
@@ -126,7 +126,7 @@
       ]
     },
     {
-      "text": "The first Kelpie was a pup whose parents were two black-and-tan Smooth Collies brought over to Australia.",
+      "text": "The original 'Kelpie' was a pup born to two black-and-tan Smooth Collies imported to Australia.",
       "src": [
         "ckc"
       ]
@@ -138,7 +138,7 @@
       ]
     },
     {
-      "text": "A female named Kelpie became famous after an impressive win at the first Australian sheepdog trials in 1872.",
+      "text": "Her daughter, also named Kelpie, became famous after an impressive win at the first Australian sheepdog trials in 1872.",
       "src": [
         "ckc"
       ]
@@ -156,7 +156,7 @@
       ]
     }
   ],
-  "_review_notes": "FCI only (no RKC page). No weight in FCI. No lifespan source. 2026-12-21 CKC: CKC names imported Smooth Collies as founders; FCI fun fact says Collie-type dogs from Scotland (compatible, ckc not added to it).",
+  "_review_notes": "FCI only (no RKC page). No weight in FCI. No lifespan source. 2026-12-21 CKC: CKC names imported Smooth Collies as founders; FCI fun fact says Collie-type dogs from Scotland (compatible, ckc not added to it). Agent review 2026-12-23: 2 fixed, 0 removed, 0 resolved conflicts. Fun facts on the two dogs named Kelpie corrected: per CKC the 1872 trial winner was the daughter of the first Kelpie, not the same dog.",
   "_extracted": {
     "fci": {
       "brief historical summary": "Following the opening of vast areas of land in the Australian States of New South Wales and Victoria, the sheep numbers increased so dramatically that some properties were over two million acres and ran over a quarter of a million sheep. In areas as extensive as these, herding (originally carried out by convicts) was impractical, wire fences were erected and sheep were left to run free. It was then necessary to have dogs to handle sheep in such large areas. A dog had to be developed to work in the conditions present in Australia. These conditions included heat, rough terrain, dust storms and vast distances. The Kelpie being able to perform the work of several men. Tireless workers in the hottest and dustiest of climates. Like so many breeds, the origin of the Kelpie is disputed. There is no doubt, however, that the origin of the breed came from dogs imported from Scotland. These dogs were black and tan, long- haired with semi- pricked ears, medium sized and of Collie type. Others were smooth haired with erect ears but still of Collie type. Litters from these dogs also produced red (liverbrown) puppies. St-FCI n°293/ 11.12.2012",
@@ -178,6 +178,5 @@
       "General Appearance": "The general appearance shall be that of a lithe, active dog of great quality, showing hard muscular condition combined with great suppleness of limb and conveying the capability of untiring work. It must be free from any suggestion of weediness. Important Proportions: The length of the dog from the forechest, in a straight line to the buttocks, is greater than the height at the withers, as 10 is to 9.",
       "Coat": "Hair: The coat is a double coat with a short dense undercoat. The outer coat is close, each hair straight, hard and lying flat, so that it is rain-resisting. Under the body, to behind the legs, the coat is longer and forms near the thigh a mild form of breeching. On the head (including the inside of the ears), to the front of the legs and feet, the hair is short. Along the neck it is longer and thicker forming a ruff. The tail should be furnished with a good brush. A coat either too long or too short is a fault. As an average, the hairs on the body should be from 2 to 3 cms in length. Color: Black, black and tan, red, red and tan, fawn, chocolate, and smoke blue."
     }
-  },
-  "_provisional": true
+  }
 }

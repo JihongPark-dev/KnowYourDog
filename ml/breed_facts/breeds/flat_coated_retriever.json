@@ -1,8 +1,8 @@
 {
   "id": "flat_coated_retriever",
   "status": "verified",
-  "reviewed_by": "JihongPark-dev (provisional: owner sign-off, not checked line by line)",
-  "reviewed_on": "2026-12-21",
+  "reviewed_by": "JihongPark-dev (owner sign-off after agent line-by-line review, D-012/D-028)",
+  "reviewed_on": "2026-12-23",
   "sources": {
     "fci": {
       "title": "FCI breed standard No. 121: Flat Coated Retriever",
@@ -64,14 +64,14 @@
     "energy": {
       "value": "high",
       "src": [
-        "rkc"
+        "akc"
       ],
       "auto": true
     },
     "grooming": {
-      "value": "moderate",
+      "value": "low",
       "src": [
-        "rkc"
+        "akc"
       ],
       "auto": true
     },
@@ -112,6 +112,13 @@
         "rkc"
       ],
       "auto": true
+    },
+    {
+      "condition": "Cancer (histiocytic sarcoma)",
+      "note": "Commonly reported as the breed's main health concern; the breed club notes it can appear as early as 7-9 years of age.",
+      "src": [
+        "ckc"
+      ]
     }
   ],
   "fun_facts": [
@@ -224,6 +231,5 @@
       "Coat": "Coat is of moderate length density and fullness, with a high lustre. The ideal coat is straight and flat lying. A slight waviness is permissible but the coat is not curly, wooly, short, silky or fluffy. The Flat-Coat is a working retriever and the coat must provide protection from all types of weather, water and ground cover. This requires a coat of sufficient texture, length and fullness to allow for adequate insulation. When the dog is in full coat the ears, front, chest, back of forelegs, thighs and underside of tail are thickly feathered without being bushy, stringy or silky. Mane of longer heavier coat on the neck extending over the withers and shoulders is considered typical, especially in the male dog, and can cause the neck to appear thicker and the withers higher, sometimes causing the appearance of a dip behind the withers. Since the Flat-Coat is a hunting retriever, the feathering is not excessively long."
     }
   },
-  "_review_notes": "Drafted from the FCI standard. Thin sources: only the FCI standard is cited (no RKC page cached, and the FCI text has no history section), so only 2 fun facts. No lifespan source. 2026-12-21 CKC: CKC suggests ancestry from continental water dogs, Newfoundland, land spaniels and Border Collie; RKC mentions Setter. Not treated as a conflict, not added. Earlier note about FCI-only sources is outdated.",
-  "_provisional": true
+  "_review_notes": "Drafted from the FCI standard. Thin sources: only the FCI standard is cited (no RKC page cached, and the FCI text has no history section), so only 2 fun facts. No lifespan source. 2026-12-21 CKC: CKC suggests ancestry from continental water dogs, Newfoundland, land spaniels and Border Collie; RKC mentions Setter. Not treated as a conflict, not added. Earlier note about FCI-only sources is outdated.\nAgent review 2026-12-23: 0 fixed, 0 removed, 0 resolved conflicts. All items checked against FCI/RKC/CKC/AKC text; no errors found. Added CKC-sourced cancer (histiocytic sarcoma) health note. D-028 2026-12-23: levels and lifespan set from AKC."
 }

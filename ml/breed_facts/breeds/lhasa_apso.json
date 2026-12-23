@@ -1,8 +1,8 @@
 {
   "id": "lhasa_apso",
   "status": "verified",
-  "reviewed_by": "JihongPark-dev (provisional: owner sign-off, not checked line by line)",
-  "reviewed_on": "2026-12-20",
+  "reviewed_by": "JihongPark-dev (owner sign-off after agent line-by-line review, D-012/D-028)",
+  "reviewed_on": "2026-12-23",
   "sources": {
     "fci": {
       "title": "FCI breed standard No. 227: Lhasa Apso",
@@ -38,21 +38,21 @@
     "energy": {
       "value": "moderate",
       "src": [
-        "rkc"
+        "akc"
       ],
       "auto": true
     },
     "grooming": {
-      "value": "high",
+      "value": "moderate",
       "src": [
-        "rkc"
+        "akc"
       ],
       "auto": true
     },
     "shedding": {
       "value": "low",
       "src": [
-        "rkc"
+        "akc"
       ],
       "auto": true
     },
@@ -88,6 +88,12 @@
         "akc"
       ],
       "auto": true
+    },
+    "weight_kg": {
+      "value": [5.4, 8.2],
+      "src": [
+        "akc"
+      ]
     }
   },
   "health": [
@@ -114,7 +120,7 @@
       ]
     },
     {
-      "text": "In Britain, Apsos were first grouped with other shaggy Tibetan dogs as 'Lhasa Terriers'; they were only split from the Tibetan Terrier in 1934.",
+      "text": "In Britain the Apso was first classed together with the Tibetan Terrier as the 'Lhasa Terrier'; the two breeds were only separated in 1934.",
       "src": [
         "rkc"
       ]
@@ -159,7 +165,7 @@
   "_review_links": [
     "https://en.wikipedia.org/wiki/Lhasa_Apso"
   ],
-  "_review_notes": "Drafted from the FCI standard and/or Royal Kennel Club page. Height omitted: FCI only gives males ~25 cm, 'females slightly smaller' (no range); no weight given. Lifespan omitted: RKC says 'over 12 years'. Doubtful: FCI says the first Apsos arrived in Britain in the early 1920s, but RKC says the Kennel Club recognised them in 1908.",
+  "_review_notes": "Drafted from the FCI standard and/or Royal Kennel Club page. Height omitted: FCI only gives males ~25 cm, 'females slightly smaller' (no range); no weight given. Lifespan omitted: RKC says 'over 12 years'. Doubtful: FCI says the first Apsos arrived in Britain in the early 1920s, but RKC says the Kennel Club recognised them in 1908. Agent review 2026-12-23: 1 fixed, 0 removed, 1 resolved conflict; weight added. 'Lhasa Terriers' fun fact now matches RKC (grouped with the Tibetan Terrier, split 1934). Arrival-date conflict (RKC 1908 vs FCI early 1920s) settled by stating neither date. Weight [5.4, 8.2] kg from AKC 12-18 lb. D-028 2026-12-23: levels and lifespan set from AKC.",
   "_extracted": {
     "fci": {
       "brief historical summary": "The Lhasa Apso comes from Tibet where many live at high altitudes and the climate can be severe. He has to be a hardy little dog to withstand these conditions, and this has had a great influence on his development. His long, hard coat with its dense undercoat acts as insulation during winter, and the fall of hair over his eyes protects them from the wind, dust and glare. The Apso is one of several Eastern breeds to come to the West. The first Apsos arrived in Britain in the early 1920s and were being shown in London soon after. When they were first seen in Britain they were confused with other shaggy Oriental dogs and all were labelled ‘Lhasa Terriers’. Later a distinction was made, especially between the Apso and the Tibetan Terrier which is thought to have been behind the early Apsos. A breed club for the Lhasa Apso was established in Britain in 1933.",
@@ -207,6 +213,5 @@
       "Summary": "The lavishly coated Lhasa Apso is a thousand-year-old breed who served as sentinels at palaces and monasteries isolated high in the Himalayas. Smart, confident, and complex, Lhasas are family comedians but regally aloof with strangers.",
       "Coat": "Heavy, straight, hard, not woolly nor silky, of good length, and very dense."
     }
-  },
-  "_provisional": true
+  }
 }

@@ -1,8 +1,8 @@
 {
   "id": "italian_greyhound",
   "status": "verified",
-  "reviewed_by": "JihongPark-dev (provisional: owner sign-off, not checked line by line)",
-  "reviewed_on": "2026-12-20",
+  "reviewed_by": "JihongPark-dev (owner sign-off after agent line-by-line review, D-012/D-028)",
+  "reviewed_on": "2026-12-23",
   "sources": {
     "fci": {
       "title": "FCI breed standard No. 200: Piccolo Levriero Italiano",
@@ -46,26 +46,25 @@
     "energy": {
       "value": "moderate",
       "src": [
-        "rkc"
+        "akc"
       ],
       "auto": true
     },
     "grooming": {
       "value": "low",
       "src": [
-        "rkc"
+        "akc"
       ],
       "auto": true
     },
     "shedding": {
-      "value": "low",
+      "value": "moderate",
       "src": [
-        "rkc"
-      ],
-      "auto": true
+        "akc"
+      ]
     },
     "temperament": {
-      "value": "Lively, affectionate and gentle-natured",
+      "value": "Lively, affectionate and docile",
       "src": [
         "fci"
       ]
@@ -96,6 +95,12 @@
         "akc"
       ],
       "auto": true
+    },
+    "weight_kg": {
+      "value": [3.2, 6.4],
+      "src": [
+        "akc"
+      ]
     }
   },
   "health": [
@@ -167,7 +172,7 @@
   "_review_links": [
     "https://en.wikipedia.org/wiki/Italian_Greyhound"
   ],
-  "_review_notes": "Weight removed (was Wikidata 5 kg): FCI gives only a maximum of 5 kg, not a range. Lifespan omitted: RKC only states 'over 12 years'. 2026-12-21 CKC: CKC says Roman soldiers brought the breed to Italy, FCI says it reached Italy around the 5th century BC; Roman-soldier fact not added.",
+  "_review_notes": "Weight removed (was Wikidata 5 kg): FCI gives only a maximum of 5 kg, not a range. Lifespan omitted: RKC only states 'over 12 years'. 2026-12-21 CKC: CKC says Roman soldiers brought the breed to Italy, FCI says it reached Italy around the 5th century BC; Roman-soldier fact not added. Agent review 2026-12-23: 2 fixed, 0 removed, 1 resolved conflict. Shedding low (RKC 'Sheds: No') -> moderate (AKC 3/5; CKC says it sheds noticeably, as the fun fact states). Temperament uses FCI's 'docile' instead of 'gentle-natured'. D-028 2026-12-23: levels and lifespan set from AKC. D-028 sizes: weight_kg=[3.2, 6.4] (akc).",
   "_extracted": {
     "fci": {
       "brief historical summary": "The little Italian Sighthound descends from small-sized sighthounds that already existed in ancient Egypt at the court of the Pharaohs. Passing through Laconie (Greece), where numerous representations on vases and bowls confirm this, the breed arrived in Italy at the outset of the 5th century BC. Its greatest development occurred during the era of the Renaissance at the court of the nobles. It is not rare to find the Italian Sighthound represented in the paintings of the greatest Italian and foreign masters.",
@@ -216,6 +221,5 @@
       "Coat": "Skin fine and supple, hair short, glossy like satin and soft to the touch.",
       "General Appearance": "The Italian Greyhound is very similar to the Greyhound, but much smaller and more slender in all proportions and of ideal elegance and grace."
     }
-  },
-  "_provisional": true
+  }
 }

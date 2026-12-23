@@ -1,8 +1,8 @@
 {
   "id": "chow_chow",
   "status": "verified",
-  "reviewed_by": "JihongPark-dev (provisional: owner sign-off, not checked line by line)",
-  "reviewed_on": "2026-12-21",
+  "reviewed_by": "JihongPark-dev (owner sign-off after agent line-by-line review, D-012/D-028)",
+  "reviewed_on": "2026-12-23",
   "sources": {
     "fci": {
       "title": "FCI breed standard No. 205: Chow Chow",
@@ -30,7 +30,7 @@
       "auto": true
     },
     "bred_for": {
-      "value": "Guard and hunting dog; today mainly a companion",
+      "value": "Guard and hunting dog; today a guard dog and companion",
       "src": [
         "fci",
         "rkc"
@@ -46,14 +46,14 @@
     "energy": {
       "value": "moderate",
       "src": [
-        "rkc"
+        "akc"
       ],
       "auto": true
     },
     "grooming": {
-      "value": "high",
+      "value": "moderate",
       "src": [
-        "rkc"
+        "akc"
       ],
       "auto": true
     },
@@ -96,6 +96,12 @@
         "akc"
       ],
       "auto": true
+    },
+    "weight_kg": {
+      "value": [20.4, 31.8],
+      "src": [
+        "akc"
+      ]
     }
   },
   "health": [
@@ -226,6 +232,5 @@
       "Coat": "There are two types of coat; rough and smooth. Both are double coated. Rough - In the rough coat, the outer coat is abundant, dense, straight and offstanding, rather coarse in texture; the undercoat soft, thick and wooly. Puppy coat soft, thick and wooly overall. The coat forms a profuse ruff around the head and neck, framing the head. The coat and ruff generally longer in dogs than in bitches. Tail well feathered. The coat length varies markedly on different Chows and thickness, texture and condition should be given greater emphasis than length. Obvious trimming or shaping is undesirable. Trimming of the whiskers, feet and metatarsals optional. Smooth - The smooth coated Chow is judged by the same standard as the rough coated Chow except that references to the quantity and distribution of the outer coat are not applicable to the smooth coated Chow, which has a hard, dense, smooth outer coat with a definite undercoat. There should be no obvious ruff or feathering on the legs or tail."
     }
   },
-  "_review_notes": "Drafted from the FCI standard and Royal Kennel Club page. Lifespan omitted: RKC only states 'Under 10 years' (not a range). FCI gives no weight. Minor framing difference: RKC dates British recognition to 1894; FCI says the breed was not really noticed in Britain until the 1920s.",
-  "_provisional": true
+  "_review_notes": "Drafted from the FCI standard and Royal Kennel Club page. Lifespan omitted: RKC only states 'Under 10 years' (not a range). FCI gives no weight. Minor framing difference: RKC dates British recognition to 1894; FCI says the breed was not really noticed in Britain until the 1920s. Agent review 2026-12-23: 1 fixed, 0 removed, 1 resolved conflicts. bred_for: FCI utilisation is guard dog + companion ('mainly a companion' unsupported). RKC 1894 recognition vs FCI 'not noticed until the 1920s' are compatible; both kept as stated. D-028 2026-12-23: levels and lifespan set from AKC. D-028 sizes: weight_kg=[20.4, 31.8] (akc)."
 }

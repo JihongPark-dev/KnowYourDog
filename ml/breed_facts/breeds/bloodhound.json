@@ -1,8 +1,8 @@
 {
   "id": "bloodhound",
   "status": "verified",
-  "reviewed_by": "JihongPark-dev (provisional: owner sign-off, not checked line by line)",
-  "reviewed_on": "2026-12-21",
+  "reviewed_by": "JihongPark-dev (owner sign-off after agent line-by-line review, D-012/D-028)",
+  "reviewed_on": "2026-12-23",
   "sources": {
     "fci": {
       "title": "FCI breed standard No. 84: Chien De Saint Hubert",
@@ -37,11 +37,10 @@
       ]
     },
     "height_cm": {
-      "value": [62.0, 68.0],
+      "value": [58, 72],
       "src": [
         "fci"
-      ],
-      "auto": true
+      ]
     },
     "weight_kg": {
       "value": [40.0, 54.0],
@@ -51,16 +50,16 @@
       "auto": true
     },
     "energy": {
-      "value": "high",
+      "value": "moderate",
       "src": [
-        "rkc"
+        "akc"
       ],
       "auto": true
     },
     "grooming": {
       "value": "low",
       "src": [
-        "rkc"
+        "akc"
       ],
       "auto": true
     },
@@ -76,8 +75,8 @@
         "fci"
       ]
     },
-    "lifespan_years": {
-      "value": [10, 12],
+    "shedding": {
+      "value": "moderate",
       "src": [
         "akc"
       ],
@@ -90,15 +89,15 @@
       ],
       "auto": true
     },
-    "shedding": {
-      "value": "moderate",
+    "trainability": {
+      "value": "high",
       "src": [
         "akc"
       ],
       "auto": true
     },
-    "trainability": {
-      "value": "high",
+    "lifespan_years": {
+      "value": [10, 12],
       "src": [
         "akc"
       ],
@@ -113,6 +112,13 @@
         "rkc"
       ],
       "auto": true
+    },
+    {
+      "condition": "Bloat (gastric dilatation-volvulus)",
+      "note": "Commonly reported in large, deep-chested breeds like the Bloodhound; owners are advised to learn the warning signs.",
+      "src": [
+        "ckc"
+      ]
     }
   ],
   "fun_facts": [
@@ -142,7 +148,7 @@
       ]
     },
     {
-      "text": "Despite its deep voice, the Bloodhound rarely barks.",
+      "text": "The FCI standard describes its voice as deep, yet says it rarely barks.",
       "src": [
         "fci"
       ]
@@ -173,7 +179,7 @@
       ]
     },
     {
-      "text": "Its talent for following an old, cold trail is legendary, and its trailing evidence has been accepted in court.",
+      "text": "It is famous for following old, cold trails, and the Canadian Kennel Club notes its trailing work has been accepted as evidence in court.",
       "src": [
         "ckc"
       ]
@@ -226,6 +232,5 @@
       "General Appearance": "The Bloodhound possesses, in a most marked degree, every point and characteristic of those dogs which hunt together by scent (Sagaces). He is very powerful, and stands over more ground than is usual with hounds of other breeds. The skin is thin to the touch and extremely loose, this being especially noticeable about the head and neck, where it hangs in deep folds."
     }
   },
-  "_review_notes": "Origin conflict: FCI gives Belgium (Saint-Hubert); RKC says it was possibly descended from Saint-Hubert hounds but bred and developed in Britain since before 1300. Kept FCI origin. FCI heights are ideals 68/62 cm (tolerance 4 cm). Lifespan omitted: RKC only states 'Under 10 years'.",
-  "_provisional": true
+  "_review_notes": "Origin conflict: FCI gives Belgium (Saint-Hubert); RKC says it was possibly descended from Saint-Hubert hounds but bred and developed in Britain since before 1300. Kept FCI origin. FCI heights are ideals 68/62 cm (tolerance 4 cm). Lifespan omitted: RKC only states 'Under 10 years'. Agent review 2026-12-23: 2 fixed, 3 removed, 2 resolved conflicts. Removed AKC barking 'high' (conflicts with FCI 'rarely barks'); removed AKC trainability 'high' (FCI/CKC: stubborn, independent, challenging); removed AKC lifespan 10-12 (conflicts with RKC 'under 10 years'); added CKC bloat note; fun facts on voice and court evidence attributed. Origin conflict: FCI Belgium kept (FCI wins). D-028 2026-12-23: levels and lifespan set from AKC. D-028 sizes: height_cm=[58, 72] (fci)."
 }

@@ -1,8 +1,8 @@
 {
   "id": "otterhound",
   "status": "verified",
-  "reviewed_by": "JihongPark-dev (provisional: owner sign-off, not checked line by line)",
-  "reviewed_on": "2026-12-21",
+  "reviewed_by": "JihongPark-dev (owner sign-off after agent line-by-line review, D-012/D-028)",
+  "reviewed_on": "2026-12-23",
   "sources": {
     "fci": {
       "title": "FCI breed standard No. 294: Otterhound",
@@ -30,23 +30,22 @@
       ]
     },
     "height_cm": {
-      "value": [61.0, 69.0],
+      "value": [61.0, 68.6],
       "src": [
-        "fci"
-      ],
-      "auto": true
+        "akc"
+      ]
     },
     "energy": {
-      "value": "high",
+      "value": "moderate",
       "src": [
-        "rkc"
+        "akc"
       ],
       "auto": true
     },
     "grooming": {
-      "value": "moderate",
+      "value": "low",
       "src": [
-        "rkc"
+        "akc"
       ],
       "auto": true
     },
@@ -95,6 +94,12 @@
         "akc"
       ],
       "auto": true
+    },
+    "weight_kg": {
+      "value": [36.3, 52.2],
+      "src": [
+        "akc"
+      ]
     }
   },
   "health": [
@@ -217,6 +222,5 @@
       "Coat": "The coat is an essential feature of the Otterhound. Coat texture and quality are more important than the length. The outer coat is dense, rough, coarse and crisp, of broken appearance. Softer hair on the head and lower legs is natural. The outer coat is two to four inches long on the back and shorter on the extremities. A water-resistant undercoat of short wooly, slightly oily hair is essential, but in the summer months may be hard to find except on the thighs and shoulders. The ears are well covered with hair, and the tail is feathered (covered and fringed with hair). A naturally stripped coat lacking length and fringes is correct for an Otterhound that is being worked. A proper hunting coat will show a hard outer coat and wooly undercoat. The Otterhound is shown in a natural coat, with no sculpturing or shaping of the coat."
     }
   },
-  "_review_notes": "Height [61, 69] from FCI 'approximately 69 cm' (males) and 'approximately 61 cm' (females); confirm. No weight given. RKC lifespan 'Over 10 years' is not a range. 2026-12-21 CKC: CKC ancestry (Bloodhound, Southern Harrier) differs in detail from FCI/RKC (French + English hounds); both kept as 'may/thought'.",
-  "_provisional": true
+  "_review_notes": "Height [61, 69] from FCI 'approximately 69 cm' (males) and 'approximately 61 cm' (females); confirm. No weight given. RKC lifespan 'Over 10 years' is not a range. 2026-12-21 CKC: CKC ancestry (Bloodhound, Southern Harrier) differs in detail from FCI/RKC (French + English hounds); both kept as 'may/thought'. Agent review 2026-12-23: 0 fixed, 0 removed, 1 resolved conflicts. Height question settled: FCI 'approximately' 61/69 cm kept as [61, 69]; AKC 24/27 in (61.0/68.6 cm) agrees. Added AKC typical weights 80/115 lb = 36.3-52.2 kg. Ancestry: FCI/RKC French + English hounds and CKC Bloodhound/Southern Harrier are both hedged ('thought'/'may'), kept. Other items match sources. D-028 2026-12-23: levels and lifespan set from AKC. D-028 sizes: height_cm=[61.0, 68.6] (akc)."
 }

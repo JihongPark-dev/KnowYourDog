@@ -1,8 +1,8 @@
 {
   "id": "standard_schnauzer",
   "status": "verified",
-  "reviewed_by": "JihongPark-dev (provisional: owner sign-off, not checked line by line)",
-  "reviewed_on": "2026-12-21",
+  "reviewed_by": "JihongPark-dev (owner sign-off after agent line-by-line review, D-012/D-028)",
+  "reviewed_on": "2026-12-23",
   "sources": {
     "fci": {
       "title": "FCI breed standard No. 182: Schnauzer",
@@ -46,14 +46,14 @@
     "energy": {
       "value": "moderate",
       "src": [
-        "rkc"
+        "akc"
       ],
       "auto": true
     },
     "grooming": {
       "value": "moderate",
       "src": [
-        "rkc"
+        "akc"
       ],
       "auto": true
     },
@@ -127,12 +127,6 @@
       "src": [
         "rkc",
         "ckc"
-      ]
-    },
-    {
-      "text": "A painting by Rembrandt shows a Schnauzer belonging to the German artist Albrecht Dürer.",
-      "src": [
-        "rkc"
       ]
     },
     {
@@ -226,6 +220,5 @@
       "Coat": "Tight, hard, wiry and as thick as possible, composed of a soft, close undercoat and a harsh outer coat which, when seen against the grain, stands up off the back, lying neither smooth nor flat. The outer coat (body coat) is trimmed (by plucking) only to accent the body outline.As coat texture is of the greatest importance, a dog may be considered in show coat with back hair measuring from 3/4 to 2 inches in length. Coat on the ears, head, neck, chest, belly and under the tail may be closely trimmed to give the desired typical appearance of the breed. On the muzzle and over the eyes the coat lengthens to form the beard and eyebrows; the hair on the legs is longer than that on the body. These \"furnishings\" should be of harsh texture and should not be so profuse as to detract from the neat appearance or working capabilities of the dog."
     }
   },
-  "_review_notes": "Drafted from FCI No. 182 (Schnauzer, medium size) and the Royal Kennel Club page. Origin added from FCI. Lifespan omitted: RKC only says 'Over 10 years'. Minor naming difference: FCI says the 1895 Pinscher-Schnauzer-Club listed it as 'rough haired Pinscher', RKC says 'Wirehaired Pinscher'. 2026-12-21 CKC: Fun facts added from the CKC page.",
-  "_provisional": true
+  "_review_notes": "Drafted from FCI No. 182 (Schnauzer, medium size) and the Royal Kennel Club page. Origin added from FCI. Lifespan omitted: RKC only says 'Over 10 years'. Minor naming difference: FCI says the 1895 Pinscher-Schnauzer-Club listed it as 'rough haired Pinscher', RKC says 'Wirehaired Pinscher'. 2026-12-21 CKC: Fun facts added from the CKC page. Agent review 2026-12-23: 0 fixed, 1 removed, 0 resolved conflicts. Removed the 'Rembrandt painted Duerer's Schnauzer' fun fact: RKC states it, but Duerer (d. 1528) died long before Rembrandt (b. 1606), so it is misleading. 'Wirehaired' vs 'rough haired Pinscher' naming difference is minor; fun fact follows RKC/CKC. D-028 2026-12-23: levels and lifespan set from AKC."
 }

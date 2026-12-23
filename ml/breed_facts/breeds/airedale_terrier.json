@@ -1,8 +1,8 @@
 {
   "id": "airedale_terrier",
   "status": "verified",
-  "reviewed_by": "JihongPark-dev (provisional: owner sign-off, not checked line by line)",
-  "reviewed_on": "2026-12-21",
+  "reviewed_by": "JihongPark-dev (owner sign-off after agent line-by-line review, D-012/D-028)",
+  "reviewed_on": "2026-12-23",
   "sources": {
     "fci": {
       "title": "FCI breed standard No. 7: Airedale Terrier",
@@ -45,21 +45,21 @@
     "energy": {
       "value": "moderate",
       "src": [
-        "rkc"
+        "akc"
       ],
       "auto": true
     },
     "grooming": {
-      "value": "high",
+      "value": "moderate",
       "src": [
-        "rkc"
+        "akc"
       ],
       "auto": true
     },
     "shedding": {
       "value": "low",
       "src": [
-        "rkc"
+        "akc"
       ],
       "auto": true
     },
@@ -95,6 +95,12 @@
         "akc"
       ],
       "auto": true
+    },
+    "weight_kg": {
+      "value": [22.7, 31.8],
+      "src": [
+        "akc"
+      ]
     }
   },
   "health": [
@@ -220,6 +226,5 @@
       "Coat": "Should be hard, dense and wiry, lying straight and close, covering the dog well over the body and legs. Some of the hardest are crinkling or just slightly waved. At the base of the hard very stiff hair should be a shorter growth of softer hair termed the undercoat."
     }
   },
-  "_review_notes": "No weight in FCI. Lifespan omitted: RKC only states 'Over 10 years'.",
-  "_provisional": true
+  "_review_notes": "No weight in FCI. Lifespan omitted: RKC only states 'Over 10 years'. Agent review 2026-12-23: 0 fixed, 0 removed, 0 resolved conflicts. All items match FCI/RKC/CKC/AKC; lifespan now from AKC (11-14), so the 'Lifespan omitted' note above is outdated. D-028 2026-12-23: levels and lifespan set from AKC. D-028 sizes: weight_kg=[22.7, 31.8] (akc)."
 }

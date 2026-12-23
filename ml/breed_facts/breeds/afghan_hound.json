@@ -1,8 +1,8 @@
 {
   "id": "afghan_hound",
   "status": "verified",
-  "reviewed_by": "JihongPark-dev (provisional: owner sign-off, not checked line by line)",
-  "reviewed_on": "2026-12-21",
+  "reviewed_by": "JihongPark-dev (owner sign-off after agent line-by-line review, D-012/D-028)",
+  "reviewed_on": "2026-12-23",
   "sources": {
     "rkc": {
       "title": "The Royal Kennel Club: Afghan Hound breed information",
@@ -25,14 +25,14 @@
     "energy": {
       "value": "high",
       "src": [
-        "rkc"
+        "akc"
       ],
       "auto": true
     },
     "grooming": {
       "value": "high",
       "src": [
-        "rkc"
+        "akc"
       ],
       "auto": true
     },
@@ -96,6 +96,12 @@
         "akc"
       ],
       "auto": true
+    },
+    "weight_kg": {
+      "value": [22.7, 27.2],
+      "src": [
+        "akc"
+      ]
     }
   },
   "health": [
@@ -219,6 +225,5 @@
       "Coat": "Hindquarters, flanks, ribs, forequarters, and legs well covered with thick, silky hair, very fine in texture; ears and all four feet well feathered; from in front of the shoulders; and also backwards from the shoulders along the saddle from the flanks and the ribs upwards, the hair is short and close, forming a smooth back in mature dogs - this is a traditional characteristic of the Afghan Hound. The Afghan Hound should be shown in its natural state; the coat is not clipped or trimmed; the head is surmounted (in the full sense of the word) with a topknot of long, silky hair - that is also an outstanding characteristic of the Afghan Hound. Showing of short hair on cuffs on either front or back legs is permissible. Fault-Lack of shorthaired saddle in mature dogs."
     }
   },
-  "_review_notes": "No weight in FCI. Lifespan omitted: RKC only states 'Over 10 years'.",
-  "_provisional": true
+  "_review_notes": "No weight in FCI. Lifespan omitted: RKC only states 'Over 10 years'. Agent review 2026-12-23: 0 fixed, 0 removed, 0 resolved conflicts. All items match FCI/RKC/CKC/AKC; lifespan now from AKC (12-18), so the 'Lifespan omitted' note above is outdated. D-028 2026-12-23: levels and lifespan set from AKC. D-028 sizes: weight_kg=[22.7, 27.2] (akc)."
 }

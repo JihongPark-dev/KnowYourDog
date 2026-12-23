@@ -1,8 +1,8 @@
 {
   "id": "cane_corso",
   "status": "verified",
-  "reviewed_by": "JihongPark-dev (provisional: owner sign-off, not checked line by line)",
-  "reviewed_on": "2026-12-20",
+  "reviewed_by": "JihongPark-dev (owner sign-off after agent line-by-line review, D-012/D-028)",
+  "reviewed_on": "2026-12-23",
   "sources": {
     "fci": {
       "title": "FCI breed standard No. 343: Cane Corso Italiano",
@@ -26,7 +26,7 @@
       "auto": true
     },
     "height_cm": {
-      "value": [60, 68],
+      "value": [58, 70],
       "src": [
         "fci"
       ]
@@ -51,7 +51,7 @@
       ]
     },
     "coat": {
-      "value": "Short, shiny, very dense coat with a light undercoat; black, grey, fawn or brindle",
+      "value": "Short, shiny, very dense coat with a light undercoat; black, grey, fawn, stag red or brindle",
       "src": [
         "fci"
       ]
@@ -133,9 +133,9 @@
       ]
     },
     {
-      "text": "Despite its powerful look, it is classed as a medium-sized mastiff.",
+      "text": "Though a mastiff-type dog, it is built for work: the standard calls it medium to large and extremely agile.",
       "src": [
-        "ckc"
+        "fci"
       ]
     },
     {
@@ -148,7 +148,7 @@
   "_review_links": [
     "https://en.wikipedia.org/wiki/Cane_Corso"
   ],
-  "_review_notes": "FCI standard only (no cached RKC page). Lifespan, energy and grooming need a trusted source.",
+  "_review_notes": "FCI standard only (no cached RKC page). Lifespan, energy and grooming need a trusted source. Agent review 2026-12-23: 2 fixed, 0 removed, 1 resolved conflicts. Coat colours: added stag red (FCI); size conflict (CKC 'medium-sized mastiff' vs FCI 'medium to large') settled for FCI in the fun fact. Sizes, weights and levels check out. D-028 sizes: height_cm=[58, 70] (fci).",
   "_extracted": {
     "fci": {
       "brief historical summary": "Its direct ancestor is the old Roman Molossian. Formerly scattered all over Italy, in the recent past, the breed was only prevalent in the province of Apulia and in the adjacent regions of Southern Italy. His name derives from the Latin “cohors”, which means “protector, guardian of the farmyard”.",
@@ -170,6 +170,5 @@
       "General Appearance": "Ancient Italian breed medium-large size Molossus Dog. Sturdy, with a strong skeleton. Muscular and athletic, it moves with considerable ease and elegance. It has always been a property watchdog and hunter of difficult game such as the wild boar.",
       "Coat": "The coat is short, stiff, shiny, adherent and dense with a light undercoat that becomes thicker in cold weather."
     }
-  },
-  "_provisional": true
+  }
 }

@@ -68,6 +68,14 @@ await new SyncEngine(p2.s, api()).sync();
 await new SyncEngine(p1.s, api()).sync();
 ok((await p1.s.get('dogs', p1.ids.dogId))?.row.name === `${name} newer` && (await p2.s.get('dogs', p1.ids.dogId))?.row.name === `${name} newer`,
   'conflicting dog edits: newer edit wins on both phones');
+// Server-side guard: a stale upload sent straight to the server (no pull first) must not overwrite the newer row.
+const cur = (await p1.s.get('dogs', p1.ids.dogId))!.row;
+const stale = { ...cur, name: `${name} stale`, updated_at: new Date(t0 - 3_600_000).toISOString() };
+delete (stale as Record<string, unknown>).server_updated_at;
+delete (stale as Record<string, unknown>).updated_by;
+delete (stale as Record<string, unknown>).created_at;
+const back = await api().upsert('dogs', [stale]);
+ok(back[0]?.name === `${name} newer`, 'server refuses a stale edit and returns the newer row', JSON.stringify(back[0]?.name));
 const again = await new SyncEngine(p2.s, api()).sync();
 ok(again.pushed === 0, 'nothing left to send after convergence', JSON.stringify(again));
 

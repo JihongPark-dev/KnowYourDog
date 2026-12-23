@@ -1,8 +1,8 @@
 {
   "id": "dalmatian",
   "status": "verified",
-  "reviewed_by": "JihongPark-dev (provisional: owner sign-off, not checked line by line)",
-  "reviewed_on": "2026-12-21",
+  "reviewed_by": "JihongPark-dev (owner sign-off after agent line-by-line review, D-012/D-028)",
+  "reviewed_on": "2026-12-23",
   "sources": {
     "fci": {
       "title": "FCI breed standard No. 153: Dalmatinski Pas",
@@ -46,14 +46,14 @@
     "energy": {
       "value": "high",
       "src": [
-        "rkc"
+        "akc"
       ],
       "auto": true
     },
     "grooming": {
       "value": "low",
       "src": [
-        "rkc"
+        "akc"
       ],
       "auto": true
     },
@@ -96,16 +96,29 @@
         "akc"
       ],
       "auto": true
+    },
+    "weight_kg": {
+      "value": [20.4, 31.8],
+      "src": [
+        "akc"
+      ]
     }
   },
   "health": [
     {
       "condition": "Recommended health screening",
-      "note": "Breeding dogs of this breed are recommended to have: DNA Test –; DNA test for hyperuricosuria (HUU); Elbow testing (for elbow dysplasia) using the BVA/KC Elbow Dysplasia Scheme; Hearing testing (for deafness) using the KC BAER Scheme (including litter screening).; Hip testing (for hip dysplasia) using the BVA/KC Hip Dysplasia Scheme. Ask the breeder for results.",
+      "note": "Breeding dogs of this breed are recommended to have: DNA test for disproportional dwarfism (DD-PRKG2); DNA test for hyperuricosuria (HUU); Elbow testing (for elbow dysplasia) using the BVA/KC Elbow Dysplasia Scheme; Hearing testing (for deafness) using the KC BAER Scheme (including litter screening); Hip testing (for hip dysplasia) using the BVA/KC Hip Dysplasia Scheme. Ask the breeder for results.",
       "src": [
         "rkc"
-      ],
-      "auto": true
+      ]
+    },
+    {
+      "condition": "Deafness and urinary stones",
+      "note": "Deafness and urinary (bladder) stones are commonly reported in the breed, along with allergies. UK breeders hearing-test puppies (BAER) and DNA-test for hyperuricosuria (HUU).",
+      "src": [
+        "ckc",
+        "rkc"
+      ]
     }
   ],
   "fun_facts": [
@@ -159,7 +172,7 @@
       ]
     },
     {
-      "text": "The Dalmatian is the only dog breed with distinct spots.",
+      "text": "The Canadian Kennel Club calls it the only dog breed with distinct spots.",
       "src": [
         "ckc"
       ]
@@ -218,6 +231,5 @@
       "Coat": "The coat is short, dense, fine and close fitting. It is neither woolly nor silky. It is sleek, glossy and healthy in appearance."
     }
   },
-  "_review_notes": "Drafted from the FCI standard and Royal Kennel Club page. Origin conflict: FCI gives Croatia; RKC says there is little evidence it came from the Dalmatian coast. Naming date: FCI credits Pennant (1771) and Bewick (1790); RKC credits Bewick in 1791. FCI gives no weight. Lifespan omitted: RKC 'Over 12 years' is not a range.",
-  "_provisional": true
+  "_review_notes": "Drafted from the FCI standard and Royal Kennel Club page. Origin conflict: FCI gives Croatia; RKC says there is little evidence it came from the Dalmatian coast. Naming date: FCI credits Pennant (1771) and Bewick (1790); RKC credits Bewick in 1791. FCI gives no weight. Lifespan omitted: RKC 'Over 12 years' is not a range. Agent review 2026-12-23: 2 fixed, 0 removed, 2 resolved conflicts. Screening note had a broken 'DNA Test –' item (it is DD-PRKG2 dwarfism on the RKC page). 'Only spotted breed' now attributed to CKC. Added deafness/urinary stones note (CKC). Origin: FCI (Croatia) wins over RKC doubt. Naming: FCI (Pennant 1771, Bewick 1790) wins over RKC (Bewick 1791). D-028 2026-12-23: levels and lifespan set from AKC. D-028 sizes: weight_kg=[20.4, 31.8] (akc)."
 }

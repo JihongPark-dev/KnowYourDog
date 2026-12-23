@@ -1,8 +1,8 @@
 {
   "id": "miniature_pinscher",
   "status": "verified",
-  "reviewed_by": "JihongPark-dev (provisional: owner sign-off, not checked line by line)",
-  "reviewed_on": "2026-12-21",
+  "reviewed_by": "JihongPark-dev (owner sign-off after agent line-by-line review, D-012/D-028)",
+  "reviewed_on": "2026-12-23",
   "sources": {
     "fci": {
       "title": "FCI breed standard No. 185: Zwergpinscher",
@@ -30,16 +30,16 @@
       ]
     },
     "energy": {
-      "value": "low",
+      "value": "high",
       "src": [
-        "rkc"
+        "akc"
       ],
       "auto": true
     },
     "grooming": {
       "value": "low",
       "src": [
-        "rkc"
+        "akc"
       ],
       "auto": true
     },
@@ -168,7 +168,7 @@
       ]
     }
   ],
-  "_review_notes": "Lifespan omitted: RKC only says 'Over 12 years'. 2026-12-21 CKC: Fun facts added from the CKC page.",
+  "_review_notes": "Lifespan omitted: RKC only says 'Over 12 years'. 2026-12-21 CKC: Fun facts added from the CKC page. Agent review 2026-12-23: 0 fixed, 0 removed, 0 resolved conflicts. All items checked against FCI/RKC/CKC/AKC. D-028 2026-12-23: levels and lifespan set from AKC.",
   "_extracted": {
     "fci": {
       "brief historical summary": "Miniature Pinschers were kept in large numbers around the turn of the century already and the Stud Book for 1925 records no less than 1300 entries. Like with the German Pinscher, from the numerous colour variations, only the colours black with lighter markings and solid red to red-brown were thorough-bred.",
@@ -216,6 +216,5 @@
       "General Appearance": "The Miniature Pinscher is structurally a well balanced, sturdy, compact, short-coupled, smooth-coated dog. He naturally is well groomed, proud, vigorous and alert. Characteristic traits are his hackney-like action, fearless animation, complete self-possession, and his spirited presence.",
       "Coat": "Smooth, hard and short, straight and lustrous, closely adhering to and uniformly covering the body."
     }
-  },
-  "_provisional": true
+  }
 }

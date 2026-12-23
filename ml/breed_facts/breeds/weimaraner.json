@@ -1,8 +1,8 @@
 {
   "id": "weimaraner",
   "status": "verified",
-  "reviewed_by": "JihongPark-dev (provisional: owner sign-off, not checked line by line)",
-  "reviewed_on": "2026-12-20",
+  "reviewed_by": "JihongPark-dev (owner sign-off after agent line-by-line review, D-012/D-028)",
+  "reviewed_on": "2026-12-23",
   "sources": {
     "fci": {
       "title": "FCI breed standard No. 99: Weimaraner",
@@ -52,14 +52,14 @@
     "energy": {
       "value": "high",
       "src": [
-        "rkc"
+        "akc"
       ],
       "auto": true
     },
     "grooming": {
       "value": "low",
       "src": [
-        "rkc"
+        "akc"
       ],
       "auto": true
     },
@@ -129,7 +129,7 @@
       ]
     },
     {
-      "text": "It is probably the oldest German pointing breed, bred pure since around 1900 without crosses to Pointers.",
+      "text": "It is probably the oldest German pointing breed, bred pure since about 1900 and kept mostly free of crosses with other breeds such as Pointers.",
       "src": [
         "fci"
       ]
@@ -180,7 +180,7 @@
   "_review_links": [
     "https://en.wikipedia.org/wiki/Weimaraner"
   ],
-  "_review_notes": "Drafted from the FCI standard and Royal Kennel Club page. Coat taken from the full FCI PDF (std_99; not in the cached excerpt). FCI weights are 'about' 25-40 kg. Lifespan omitted: RKC only states 'over 10 years' (not a range); add from a vet source (e.g. VetCompass) if available. 2026-12-21 CKC: Fun facts added from the CKC page.",
+  "_review_notes": "Drafted from the FCI standard and Royal Kennel Club page. Coat taken from the full FCI PDF (std_99; not in the cached excerpt). FCI weights are 'about' 25-40 kg. Lifespan omitted: RKC only states 'over 10 years' (not a range); add from a vet source (e.g. VetCompass) if available. 2026-12-21 CKC: Fun facts added from the CKC page. Agent review 2026-12-23: 1 fixed, 0 removed, 0 resolved conflicts. 'Oldest pointing breed' fun fact said 'without crosses'; FCI says 'mostly free from crosses', reworded. D-028 2026-12-23: levels and lifespan set from AKC.",
   "_extracted": {
     "fci": {
       "brief historical summary": "There are numerous theories regarding the origin of the Weimaraner Pointing Dog. Only so much is certain: That the Weimaraner, which at that time still contained a great deal of liam hound blood (« Leithund ») was already kept at the Weimar court in the first third of the 19th century. In the middle of the 19th century, before pure breeding was started, breeding was mainly in the hands of professional hunters and gamekeepers in central Germany, mostly in the regions round Weimar and in Thuringia. As the days of the lima hounds passed, the dogs were crossed with the « Hühnerhund » and breeding was continued with this cross. From about 1890 on, the breed was produced according to a plan and regarded as suitable for registration in a stud book. Apart from the shorthaired Weimaraner, a longhaired variety occurred, if only singly, since the turn of the 20th century. Since being admitted to the studbook, the Weimaraner has been pure bred, remaining mostly free from crosses with any other breeds, in particular, Pointers. Therefore the Weimaraner is likely to be the oldest German « pointing » breed, which has been pure bred since 1900.",
@@ -227,6 +227,5 @@
       "General Appearance": "A medium-sized gray dog, with fine aristocratic features. He should present a picture of grace, speed, stamina, alertness and balance. Above all, the dog's conformation must indicate the ability to work with great speed and endurance in the field.",
       "Coat": "Short, smooth and sleek, solid color, in shades of mouse-gray to silver-gray, usually blending to lighter shades on the head and ears. A small white marking on the chest is permitted, but should be penalized on any other portion of the body. White spots resulting from injury should not be penalized. A distinctly long coat is a disqualification. A distinctly blue or black coat is a disqualification."
     }
-  },
-  "_provisional": true
+  }
 }

@@ -549,3 +549,21 @@ photo-quality check; Petfinder (API terms unverified).
   sign-in (test user deleted). npm 62 pass, tsc 0. Known gap: the server accepts any upsert (no updated_at check),
   so a phone that pushes without pulling first could overwrite a newer edit; the engine always pulls first.
 - **Live sync test passed 8/8**: household created, second phone joins + downloads dog/routine, blank placeholder not uploaded, offline checklist merge, newer dog edit wins on both, nothing left to send.
+- **Stale-edit guard** `supabase/migrations/20261223000000_reject_stale.sql` (server keeps the newer row when an
+  upload's updated_at is older; returns it so the phone adopts it; checklist days excluded). Parsed OK; owner to
+  apply; `sync_live.mts` gained a direct stale-upload check.
+- **Breed facts line-by-line review started (D-012).** 8 reviewer agents (R1–R8, 153 provisional files) check every
+  fact / health note / fun fact against the cached FCI/RKC/CKC/AKC text, fix or remove, settle `_review_notes`
+  conflicts, and log changes in `_review_notes`. They don't remove `_provisional` (owner sign-off).
+- **Breed facts line-by-line review done (8 agents, 153 files).** ~150 fixes, ~25 removals, ~75 source conflicts
+  settled, plus sourced additions (AKC weights for ~40 breeds, ~60 CKC/RKC health notes). Notable: false fun facts
+  removed (Rembrandt/Dürer Schnauzer, 1100s Irish Water Spaniel), FCI *minimum* sizes shown as ranges (Irish
+  Wolfhound, OES, Deerhound, Tibetan Mastiff, Caucasian weight), broken auto health notes ("DNA testing services"
+  link, cut-off test names), wrong coat colours (Basenji, Staffy, Samoyed, Griffon). check OK, build OK, npm 62 pass.
+  Consistency issues found across batches: energy/grooming from RKC bands disagree with AKC 1–5 scores for 59/150
+  and 64/152 breeds; size rules differ (FCI tolerance, single per-sex values, mixed sources); lifespan conflicts.
+  Proposed rules → owner. `_provisional` kept until owner sign-off.
+- **D-028 applied.** Owner chose AKC levels, FCI-range-else-AKC sizes (one source, tolerances included, minimums dropped), AKC lifespan. 76 files' sizes fixed; ~270 level citations moved to AKC (~60 value changes); AKC parser no longer reads '& up' / one-sex / per-variety text as ranges; autofill prefers AKC levels. check/build OK, npm 62 pass, ML tests OK. Waiting on owner sign-off to clear `_provisional`.
+- **Owner sign-off: breed facts.** `_provisional` removed from 153 files (reviewed_by: owner sign-off after the agent
+  review, reviewed_on 2026-12-23); flagged items kept as a tracked list in PROGRESS "Known issues". Stale-edit
+  migration applied by owner; live sync test 9/9 (incl. server refusing a stale edit).

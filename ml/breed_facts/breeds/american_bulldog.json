@@ -1,8 +1,8 @@
 {
   "id": "american_bulldog",
   "status": "verified",
-  "reviewed_by": "JihongPark-dev (provisional: owner sign-off, not checked line by line)",
-  "reviewed_on": "2026-12-21",
+  "reviewed_by": "JihongPark-dev (owner sign-off after agent line-by-line review, D-012/D-028)",
+  "reviewed_on": "2026-12-23",
   "sources": {
     "akc": {
       "title": "American Kennel Club: American Bulldog breed information",
@@ -73,7 +73,7 @@
       ]
     },
     "temperament": {
-      "value": "Friendly, strong and athletic",
+      "value": "Friendly, athletic and agile",
       "src": [
         "akc"
       ]
@@ -101,6 +101,5 @@
       "Coat": ""
     }
   },
-  "_review_notes": "2026-12-21: written from the AKC breed page only (no FCI/RKC/CKC page). AKC gives a short summary + standard excerpts; history needs another source (UKC by hand).",
-  "_provisional": true
+  "_review_notes": "2026-12-21: written from the AKC breed page only (no FCI/RKC/CKC page). AKC gives a short summary + standard excerpts; history needs another source (UKC by hand). Agent review 2026-12-23: 1 fixed, 0 removed, 0 resolved conflicts. temperament reworded to what AKC states (friendly attitude, athletic, agile). AKC sizes verified: 22-25 in / 20-23 in = 50.8-63.5 cm, 60-100 lb = 27.2-45.4 kg. Only an AKC summary exists: needs a second source (UKC by hand) for history and more fun facts."
 }

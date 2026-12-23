@@ -1,8 +1,8 @@
 {
   "id": "sussex_spaniel",
   "status": "verified",
-  "reviewed_by": "JihongPark-dev (provisional: owner sign-off, not checked line by line)",
-  "reviewed_on": "2026-12-21",
+  "reviewed_by": "JihongPark-dev (owner sign-off after agent line-by-line review, D-012/D-028)",
+  "reviewed_on": "2026-12-23",
   "sources": {
     "fci": {
       "title": "FCI breed standard No. 127: Sussex Spaniel",
@@ -55,16 +55,16 @@
       ]
     },
     "energy": {
-      "value": "high",
+      "value": "moderate",
       "src": [
-        "rkc"
+        "akc"
       ],
       "auto": true
     },
     "grooming": {
       "value": "moderate",
       "src": [
-        "rkc"
+        "akc"
       ],
       "auto": true
     },
@@ -95,6 +95,12 @@
         "akc"
       ],
       "auto": true
+    },
+    "weight_kg": {
+      "value": [15.9, 20.4],
+      "src": [
+        "akc"
+      ]
     }
   },
   "health": [
@@ -216,6 +222,5 @@
       "Coat": "The body coat is abundant, flat or slightly waved, with no tendency to curl. The legs are moderately well-feathered, but clean below the hocks. The ears are furnished with soft, wavy hair. The neck has a well-marked frill in the coat. The tail is thickly covered with moderately long feather. No trimming is acceptable except to shape foot feather, or to remove feather between the pads or between the hock and the feet. The feather between the toes must be left in sufficient length to cover the nails."
     }
   },
-  "_review_notes": "Thin sources: FCI No. 127 only (no RKC page cached). Weight removed: FCI gives only 'approximately 23 kg'. Height 38-41 cm is FCI's ideal range. No lifespan or health source yet. 2026-12-21: auto weight [23, 23] removed again (FCI 'approximately 23 kg' only).",
-  "_provisional": true
+  "_review_notes": "Thin sources: FCI No. 127 only (no RKC page cached). Weight removed: FCI gives only 'approximately 23 kg'. Height 38-41 cm is FCI's ideal range. No lifespan or health source yet. 2026-12-21: auto weight [23, 23] removed again (FCI 'approximately 23 kg' only). Agent review 2026-12-23: 0 fixed, 0 removed, 0 resolved conflicts. All items checked; RKC page confirms 'Vulnerable native breed: Yes'; FCI confirms lively tail action. No changes needed. D-028 2026-12-23: levels and lifespan set from AKC. D-028 sizes: weight_kg=[15.9, 20.4] (akc)."
 }

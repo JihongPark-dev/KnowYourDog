@@ -1,8 +1,8 @@
 {
   "id": "american_akita",
   "status": "verified",
-  "reviewed_by": "JihongPark-dev (provisional: owner sign-off, not checked line by line)",
-  "reviewed_on": "2026-12-21",
+  "reviewed_by": "JihongPark-dev (owner sign-off after agent line-by-line review, D-012/D-028)",
+  "reviewed_on": "2026-12-23",
   "sources": {
     "fci": {
       "title": "FCI breed standard No. 344: American Akita",
@@ -56,14 +56,14 @@
     "energy": {
       "value": "high",
       "src": [
-        "rkc"
+        "akc"
       ],
       "auto": true
     },
     "grooming": {
-      "value": "low",
+      "value": "moderate",
       "src": [
-        "rkc"
+        "akc"
       ],
       "auto": true
     },
@@ -94,6 +94,12 @@
         "akc"
       ],
       "auto": true
+    },
+    "weight_kg": {
+      "value": [31.8, 59.0],
+      "src": [
+        "akc"
+      ]
     }
   },
   "health": [
@@ -214,6 +220,5 @@
       "Coat": "Double-coated. Undercoat thick, soft, dense and shorter than outer coat. Outer coat straight, harsh and standing somewhat off body. Hair on head, legs and ears short. Length of hair at withers and rump approximately two inches, which is slightly longer than on rest of body, except tail, where coat is longest and most profuse. Fault-Any indication of ruff or feathering"
     }
   },
-  "_review_notes": "No RKC source. FCI gives no weight. Temperament note in FCI: may react strongly to other dogs, especially of the same sex (consider for app wording). No lifespan source.",
-  "_provisional": true
+  "_review_notes": "No RKC source. FCI gives no weight. Temperament note in FCI: may react strongly to other dogs, especially of the same sex (consider for app wording). No lifespan source. Agent review 2026-12-23: 0 fixed, 0 removed, 0 resolved conflicts. All items match FCI/RKC/CKC/AKC. Notes above saying 'No RKC source' and 'No lifespan source' are outdated (RKC Akita page and AKC lifespan 10-14 are now cited). D-028 2026-12-23: levels and lifespan set from AKC. D-028 sizes: weight_kg=[31.8, 59.0] (akc)."
 }

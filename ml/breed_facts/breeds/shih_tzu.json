@@ -1,8 +1,8 @@
 {
   "id": "shih_tzu",
   "status": "verified",
-  "reviewed_by": "JihongPark-dev (provisional: owner sign-off, not checked line by line)",
-  "reviewed_on": "2026-12-20",
+  "reviewed_by": "JihongPark-dev (owner sign-off after agent line-by-line review, D-012/D-028)",
+  "reviewed_on": "2026-12-23",
   "sources": {
     "fci": {
       "title": "FCI breed standard No. 208: Shih Tzu",
@@ -44,21 +44,21 @@
     "energy": {
       "value": "moderate",
       "src": [
-        "rkc"
+        "akc"
       ],
       "auto": true
     },
     "grooming": {
       "value": "high",
       "src": [
-        "rkc"
+        "akc"
       ],
       "auto": true
     },
     "shedding": {
       "value": "low",
       "src": [
-        "rkc"
+        "akc"
       ],
       "auto": true
     },
@@ -94,6 +94,12 @@
         "akc"
       ],
       "auto": true
+    },
+    "height_cm": {
+      "value": [22.9, 26.7],
+      "src": [
+        "akc"
+      ]
     }
   },
   "health": [
@@ -104,6 +110,27 @@
         "rkc"
       ],
       "auto": true
+    },
+    {
+      "condition": "Breathing problems (BOAS)",
+      "note": "Commonly reported in flat-faced breeds: extra soft tissue or narrow nostrils can cause noisy breathing and heavy panting.",
+      "src": [
+        "rkc"
+      ]
+    },
+    {
+      "condition": "Eye injuries and dry eye",
+      "note": "Commonly reported in flat-faced breeds, whose prominent eyes are more exposed to damage and ulcers.",
+      "src": [
+        "rkc"
+      ]
+    },
+    {
+      "condition": "Dental crowding",
+      "note": "Commonly reported in short-skulled dogs; crowded teeth can lead to dental and gum problems.",
+      "src": [
+        "rkc"
+      ]
     }
   ],
   "fun_facts": [
@@ -145,9 +172,9 @@
       ]
     },
     {
-      "text": "General Sir Douglas and Lady Brownrigg spotted the breed in China in 1920 and took a pair back to Britain.",
+      "text": "The first recorded Shih Tzu import to Britain was in 1931, and the Kennel Club gave the breed its own register in 1940.",
       "src": [
-        "ckc"
+        "fci"
       ]
     },
     {
@@ -166,7 +193,7 @@
   "_review_links": [
     "https://en.wikipedia.org/wiki/Shih_Tzu"
   ],
-  "_review_notes": "Drafted from the FCI standard and Royal Kennel Club page. Height omitted: FCI gives only an upper bound ('not more than 27 cm'), not a range; Wikidata height removed. Lifespan omitted: RKC only states 'over 10 years' (not a range); add from a vet source (e.g. VetCompass) if available. 2026-12-21 CKC: Fun facts added from the CKC page.",
+  "_review_notes": "Drafted from the FCI standard and Royal Kennel Club page. Height omitted: FCI gives only an upper bound ('not more than 27 cm'), not a range; Wikidata height removed. Lifespan omitted: RKC only states 'over 10 years' (not a range); add from a vet source (e.g. VetCompass) if available. 2026-12-21 CKC: Fun facts added from the CKC page. Agent review 2026-12-23: 1 fixed, 0 removed, 1 resolved conflicts. Brownrigg fun fact (CKC: pair brought to Britain after a 1920 visit) conflicted with FCI (first recorded import 1931); replaced with the FCI fact. Added 3 brachycephalic health notes from the RKC page. D-028 2026-12-23: levels and lifespan set from AKC. D-028 sizes: height_cm=[22.9, 26.7] (akc).",
   "_extracted": {
     "fci": {
       "brief historical summary": "People tend to get confused between the Apso and the Shih Tzu, but there are a number of very distinct differences. Roots of this breed are in Tibet but it was developed in China, where dogs like these lived in the imperial palaces. China became a republic in 1912 after which examples of the breed found their way to the West, though the first recorded importation to Britain was not until 1931. It was recognised as a breed separate from other Oriental breeds in 1934 and granted a separate register by the Kennel Club in 1940, with challenge certificates on offer from 1949. The chrysanthemum look to the Shih Tzu’s head is most appealing, and this is caused by the hair growing upwards on the bridge of the nose.",
@@ -218,6 +245,5 @@
       "General Appearance": "The Shih Tzu is a sturdy, lively, alert toy dog with long flowing double coat. Befitting his noble Chinese ancestry as a highly valued, prized companion and palace pet, the Shih Tzu is proud of bearing, has a distinctively arrogant carriage with head well up and tail curved over the back. Although there has always been considerable size variation, the Shih Tzu must be compact, solid, carrying good weight and substance. Even though a toy dog, the Shih Tzu must be subject to the same requirements of soundness and structure prescribed for all breeds, and any deviation from the ideal described in the standard should be penalized to the extent of the deviation.",
       "Coat": "Luxurious, double-coated, dense, long, and flowing. Slight wave permissible. Hair on top of head is tied up. Fault: Sparse coat, single coat, curly coat. Trimming - Feet, bottom of coat, and anus may be done for neatness and to facilitate movement. Fault - Excessive trimming."
     }
-  },
-  "_provisional": true
+  }
 }

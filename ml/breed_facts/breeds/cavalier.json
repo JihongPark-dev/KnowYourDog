@@ -1,8 +1,8 @@
 {
   "id": "cavalier",
   "status": "verified",
-  "reviewed_by": "JihongPark-dev (provisional: owner sign-off, not checked line by line)",
-  "reviewed_on": "2026-12-20",
+  "reviewed_by": "JihongPark-dev (owner sign-off after agent line-by-line review, D-012/D-028)",
+  "reviewed_on": "2026-12-23",
   "sources": {
     "fci": {
       "title": "FCI breed standard No. 136: Cavalier King Charles Spaniel",
@@ -45,14 +45,14 @@
     "energy": {
       "value": "moderate",
       "src": [
-        "rkc"
+        "akc"
       ],
       "auto": true
     },
     "grooming": {
-      "value": "moderate",
+      "value": "low",
       "src": [
-        "rkc"
+        "akc"
       ],
       "auto": true
     },
@@ -95,12 +95,32 @@
         "akc"
       ],
       "auto": true
+    },
+    "height_cm": {
+      "value": [30.5, 33.0],
+      "src": [
+        "akc"
+      ]
     }
   },
   "health": [
     {
+      "condition": "Mitral valve disease (MVD)",
+      "note": "Commonly reported in the breed, often starting earlier than in other breeds and first heard as a heart murmur. The Royal Kennel Club asks for heart grading of all breeding Cavaliers.",
+      "src": [
+        "rkc"
+      ]
+    },
+    {
+      "condition": "Syringomyelia",
+      "note": "Fluid-filled cavities in the spinal cord, commonly reported in the breed; signs can include scratching in the air near the neck. Some dogs show mild or no signs; diagnosis is by MRI.",
+      "src": [
+        "rkc"
+      ]
+    },
+    {
       "condition": "Recommended health screening",
-      "note": "Breeding dogs of this breed are recommended to have: DNA test for Curly coat/ dry eye (CC/DE); DNA test for Episodic falling (EF); Eye testing using the BVA/KC/ISDS Eye Scheme; Heart screening (for mitral valve disease (MVD)) using the KC heart scheme for Cavalier King Charles Spaniels (supported by the VCS. Ask the breeder for results.",
+      "note": "Breeding dogs of this breed are recommended to have: DNA test for Curly coat/ dry eye (CC/DE); DNA test for Episodic falling (EF); Eye testing using the BVA/KC/ISDS Eye Scheme; Heart screening (for mitral valve disease (MVD)) using the KC heart scheme for Cavalier King Charles Spaniels (supported by the VCS). Ask the breeder for results.",
       "src": [
         "rkc"
       ],
@@ -127,7 +147,7 @@
       ]
     },
     {
-      "text": "It is the largest of the toy breeds, yet small enough for apartment life.",
+      "text": "The Canadian Kennel Club calls it the largest of the toy breeds, yet it is small enough for apartment life.",
       "src": [
         "ckc"
       ]
@@ -167,12 +187,18 @@
       "src": [
         "ckc"
       ]
+    },
+    {
+      "text": "Toy spaniels go back centuries: when Mary, Queen of Scots was executed, her little spaniel was found hidden in her petticoats.",
+      "src": [
+        "rkc"
+      ]
     }
   ],
   "_review_links": [
     "https://en.wikipedia.org/wiki/Cavalier_King_Charles_Spaniel"
   ],
-  "_review_notes": "Drafted from the FCI standard and Royal Kennel Club page. Wikidata height removed: FCI gives weight only. Lifespan omitted: RKC only states 'Over 12 years' (not a range); add from a vet source (e.g. VetCompass).",
+  "_review_notes": "Drafted from the FCI standard and Royal Kennel Club page. Wikidata height removed: FCI gives weight only. Lifespan omitted: RKC only states 'Over 12 years' (not a range); add from a vet source (e.g. VetCompass). Agent review 2026-12-23: 4 fixed, 0 removed, 0 resolved conflicts. Added AKC height 12-13 in = 30.5-33.0 cm; fixed cut-off bracket in screening note; added RKC heart (MVD) and syringomyelia notes; 'largest toy breed' fun fact now attributed to CKC; added RKC history fun fact. D-028 2026-12-23: levels and lifespan set from AKC.",
   "_extracted": {
     "fci": {
       "temperament": "Sporting, affectionate, absolutely fearless. Gay, friendly, non-aggressive; no tendency towards nervousness.",
@@ -225,6 +251,5 @@
       "General Appearance": "The Cavalier King Charles Spaniel is an active, graceful, well-balanced toy spaniel, very gay and free in action; fearless and sporting in character, yet at the same time gentle and affectionate. It is this typical gay temperament, combined with true elegance and royal appearance which are of paramount importance in the breed. Natural appearance with no trimming, sculpting or artificial alteration is essential to breed type.",
       "Coat": "Of moderate length, silky, free from curl. Slight wave permissible. Feathering on ears, chest, legs and tail should be long, and the feathering on the feet is a feature of the breed. No trimming of the dog is permitted. Specimens where the coat has been altered by trimming, clipping, or by artificial means shall be so severely penalized as to be effectively eliminated from competition. Hair growing between the pads on the underside of the feet may be trimmed."
     }
-  },
-  "_provisional": true
+  }
 }

@@ -1,8 +1,8 @@
 {
   "id": "malinois",
   "status": "verified",
-  "reviewed_by": "JihongPark-dev (provisional: owner sign-off, not checked line by line)",
-  "reviewed_on": "2026-12-21",
+  "reviewed_by": "JihongPark-dev (owner sign-off after agent line-by-line review, D-012/D-028)",
+  "reviewed_on": "2026-12-23",
   "sources": {
     "fci": {
       "title": "FCI breed standard No. 15: Chien De Berger Belge",
@@ -38,19 +38,19 @@
     "energy": {
       "value": "high",
       "src": [
-        "rkc"
+        "akc"
       ],
       "auto": true
     },
     "grooming": {
-      "value": "moderate",
+      "value": "low",
       "src": [
-        "rkc"
+        "akc"
       ],
       "auto": true
     },
     "height_cm": {
-      "value": [58, 62],
+      "value": [56, 66],
       "src": [
         "fci"
       ]
@@ -165,7 +165,7 @@
       ]
     }
   ],
-  "_review_notes": "Shared FCI standard No. 15 (Belgian Shepherd Dog); only Malinois-specific coat/colour used. Height [58, 62] is the FCI ideal average (58 females, 62 males), ignoring the -2/+4 cm limits (full allowed range would be 56–66). Weight from FCI 'about' ranges. Lifespan omitted: RKC only says 'Over 10 years'. 2026-12-21 CKC: CKC page is the shared Belgian Shepherd page; only facts true for all varieties used.",
+  "_review_notes": "Shared FCI standard No. 15 (Belgian Shepherd Dog); only Malinois-specific coat/colour used. Height [58, 62] is the FCI ideal average (58 females, 62 males), ignoring the -2/+4 cm limits (full allowed range would be 56–66). Weight from FCI 'about' ranges. Lifespan omitted: RKC only says 'Over 10 years'. 2026-12-21 CKC: CKC page is the shared Belgian Shepherd page; only facts true for all varieties used. Agent review 2026-12-23: 1 fixed, 0 removed, 0 resolved conflicts. Height [58, 62] (ideal averages only) -> [56, 66]: FCI ideal 58 cm females / 62 cm males with limits 2 cm less, 4 cm more. D-028 2026-12-23: levels and lifespan set from AKC.",
   "_extracted": {
     "fci": {
       "brief historical summary": "In Belgium, at the end of the 1800s, there were a great many herding dogs, whose type was varied and whose coats were extremely dissimilar. In order to rationalise this state of affairs, some enthusiastic dog fanciers formed a group and sought guidance from Prof. A. Reul of the Cureghem Veterinary Medical School, whom one must consider to have been the real pioneer and founder of the breed. The breed was officially born between 1891 and 1897. On September 29th, 1891, the Belgian Shepherd Dog Club (Club du Chien de Berger Belge) was founded in Brussels and in the same year on November 15th in Cureghem, Professor A. Reul organised a gathering of 117 dogs, which allowed him to carry out a return and choose the best specimens. In the following years they began a real programme of selection, carrying out some very close interbreeding involving a few stud dogs. By April 3rd, 1892, a first detailed breed standard had already been drawn up by the Belgian Shepherd Dog Club. One single breed was allowed, with three coat varieties. However, as was said at the time, the Belgian Shepherd only belonged to ordinary people and therefore the breed still lacked status. St-FCI n°15/ 19.04.2002 As a result, it wasn’t until 1901 that the first Belgian Shepherds were registered with the Royal Saint-Hubert Society Stud Book (L.O.S.H.). During the following years, the prime movers among the Belgian Shepherd enthusiasts set to work with great determination to unify the type and correct the faults. It",
@@ -216,6 +216,5 @@
       "General Appearance": "The Belgian Malinois is a well balanced, square dog, elegant in appearance with an exceedingly proud carriage of the head and neck. The dog is strong, agile, well muscled, alert, and full of life. He stands squarely on all fours and viewed from the side, the topline, forelegs, and hind legs closely approximate a square. The whole conformation gives the impression of depth and solidity without bulkiness. The male is usually somewhat more impressive and grand than his female counterpart, which has a distinctly feminine look.",
       "Coat": "The coat should be comparatively short, straight, hard enough to be weather resistant, with dense undercoat. It should be very short on the head, ears, and lower legs. The hair is somewhat longer around the neck where it forms a collarette, and on the tail and backs of the thighs. The coat should conform to the body without standing out or hanging down."
     }
-  },
-  "_provisional": true
+  }
 }
