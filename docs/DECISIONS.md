@@ -425,3 +425,89 @@ This changes D-002 (no backend) and confirms the plans in D-017/D-018. Full desi
 **Consequences:** Needs a privacy policy, store privacy labels, and account deletion before P2 ships. Free-tier
 limits (e.g. paused inactive projects) must be checked when the project is created. P0 (publish script, content
 loader, schema) costs nothing and needs no accounts.
+
+## D-023: Plant safety list from ASPCA Animal Poison Control (2026-12-22)
+**Context:** Data queue item 3. Dogs chew house and garden plants; owners need a fast "is this plant safe?" check.
+ASPCA's Animal Poison Control Center publishes a toxic / non-toxic plant list for dogs (~985 plants) with a page
+per plant. It is free safety content (never paywalled, D-009) that sits beside the food safety guide.
+**Decision:**
+- New dataset `ml/plants/` → `python -m kyd_ml.plants fetch|check|build` → `assets/data/plants.json` → `lib/plants/`.
+- **Parsed, not written:** all fields come mechanically from ASPCA's labeled fields and stay as written (short
+  factual records: names, scientific name, family, toxicity per species, toxic principles, clinical signs), each
+  with a link to its ASPCA page. Unlike D-020/D-021 there is no paraphrasing step, so there is nothing to drift.
+- `check` refuses a plant whose page disagrees with the list about dogs, or whose page is missing.
+- Extras derived in the open: `serious` (ASPCA's signs include e.g. death, seizures, organ failure; a display
+  hint, not an ASPCA grade); `terms` (plain meanings of medical words found in the signs, from an editorial `glossary.json`; the signs text
+  itself is shown unchanged); `also_toxic_to`
+  so plants that are only toxic to cats (true lilies) can warn homes with cats.
+- Fetching honors robots.txt `Crawl-delay: 10` (about 3 hours for the full list, resumable).
+- Always shown with ASPCA Poison Control (888) 426-4435 (fee may apply) and "contact your vet".
+**Open:** UI (the Food tab could become a general Safety guide); ASPCA's plant photos are not used (copyright).
+
+## D-024: Breed health watchlist from AKC breed pages (2026-12-22)
+**Context:** Data queue item 4. Owners (especially of mixed breeds) want to know what to watch for. The owner asked
+why vet sites were needed; AKC (already allowed) covers every AKC breed, so AKC goes first and vet sources later.
+**Decision:**
+- New dataset `ml/breed_health/` → `python -m kyd_ml.breed_health fetch|check|build` →
+  `assets/data/breed_health.json` → `lib/health/`. Covers all 297 AKC breeds (not only the model's classes).
+- **Recommended tests:** the national breed club's list as AKC shows it, plus an editorial plain explanation
+  (`tests_glossary.json`).
+- **Watchlist:** conditions in our own words, each with evidence quotes checked word for word against the breed's
+  AKC/club health text (same method as D-020/D-021); shared `key`s so a mix can be merged.
+- **Mix watchlist** (`mixWatchlist`): combines the conditions of the breeds a scan resembles (≥ 10% share), weighted
+  by share. Wording must say "breeds your dog resembles can be prone to…", never a risk for this dog (D-006);
+  always "ask your vet". Free or premium: decide with the UI (D-009 lists breed health reminders as premium; the
+  watchlist itself is safety-adjacent, lean free).
+**Limits:** AKC/breed-club text says what a breed "can be prone to"; it gives no prevalence. Add OFA / RVC VetCompass
+/ Merck later (need those domains allowed) to confirm and quantify.
+
+## D-025: Breed care tips from AKC breed pages (2026-12-22)
+**Context:** Data queue item 7 (care guides). The AKC breed health fetch (D-024) also cached each breed's nutrition,
+grooming, exercise and training paragraphs, so per-breed care needs no new fetch or domain.
+**Decision:**
+- New dataset `ml/breed_care/` → `python -m kyd_ml.breed_care check|build` → `assets/data/breed_care.json` →
+  `lib/care/` (`careFor`, `mixCareTips` for mixes: tips per resembled breed, labeled with the breed, D-006).
+- Same grounding as D-020/D-021/D-024: our words + word-for-word evidence from the same topic's paragraph.
+- Skip AKC boilerplate shared by most pages (nutrition is ~80% boilerplate); nutrition tips only when
+  breed-specific. Training tips reward-based only (aversive rule from D-021).
+- **Nutrition tips stay vet-safe:** the checker rejects raw feeding, grain-free / grain / corn / soy advice, fish or
+  lamb diets, low-carb, supplements and protein/fat levels (unless negated). AKC breed pages repeat breeders' diet
+  preferences (e.g. raw diet for the Czechoslovakian Vlciak, grain-free for the Hamiltonstovare); these conflict with
+  our FDA-sourced food content (raw food risks; grain-free diets under FDA review for DCM). Kept: weight tendency,
+  slow growth for big puppies, small meals / bloat, picky or eager eaters, no cooked bones, table scraps.
+- General care guides (puppy milestones, exercise by size/age, seasonal safety) come next from AKC / ASPCA /
+  RSPCA / Humane World pages, once, instead of per breed.
+
+## D-026: Seasonal safety guide (2026-12-22)
+**Context:** The owner asked whether general care guides are worth having. Recommendation accepted: seasonal safety
+yes (nothing covered it; real safety content; date-driven, so it feeds daily tips and notifications), exercise by
+size/age no (covered by D-025 breed care + D-021), puppy milestones later (needs the profile/age UI first; vaccine
+and spay/neuter timing need vet sources and vary by country).
+**Decision:**
+- New dataset `ml/seasonal/` (94 pages: AKC, ASPCA, RSPCA, Humane World) → `python -m kyd_ml.seasonal` →
+  `assets/data/seasonal.json` → `lib/seasonal/` (`itemsForDate`, `nearOccasion`, `occasionDate` incl. Easter and
+  US Thanksgiving).
+- Items: do / don't / warning sign (`urgent` when the page says to see a vet right away), category, occasion,
+  months (Northern Hemisphere; the app shifts weather months by 6 for the Southern Hemisphere).
+- Same evidence rules as D-020/D-021. Free safety content (D-009).
+- `urgent` only when the page says to see a vet right away / immediately ("as soon as possible" is not urgent).
+  When sources disagree (RSPCA says twist a tick off; AKC/ASPCA say don't twist), we keep the majority advice and
+  drop the conflicting item, so the app never gives opposite instructions.
+- Result: 402 items (544 drafted, 142 removed in review as cross-source repeats, generic or overreaching).
+
+## D-027: Content delivery and user-data schema details (P0 of D-022) (2026-12-22)
+**Context:** Building P0 of the system design raised a few choices the design left open.
+**Decision:**
+- **Plain `.json` files**, not `.json.gz`: the CDN compresses in transit, React Native's fetch decodes it, and the
+  app checks the sha256 of exactly the bytes it stores. Version = first 12 hex of sha256.
+- **One shared list of datasets** in `lib/content/formats.json` (`file`, `format`, `min_app`), read by both
+  `kyd_ml.publish` and the app. Bump `format` when an old app couldn't read the new shape.
+- **Publish refuses** if any dataset's `check` or `build` fails; it records the git commit and warns when content
+  files are uncommitted. Upload (manifest last) is P1.
+- **App update drops downloaded content** (the new build's bundled data is the baseline); the next check downloads
+  anything newer. Simpler than tracking bundled versions; costs one re-download per app update at most.
+- **sha256 in plain TypeScript** (no new native module); manifest URLs restricted to `content/<dataset>/<hex>.json`.
+- **Schema:** household-owned rows; RLS via `is_member()` (security definer); soft deletes only (no client delete
+  policy); `server_updated_at` set by a trigger is the sync cursor; `household_id` can't change; checklist days
+  keyed (dog_id, day) and merged by a trigger (union of checked slots, earliest time; unchecking doesn't sync);
+  entitlements read-only to the app; no anon access.

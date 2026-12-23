@@ -1,0 +1,1319 @@
+{
+ "items": [
+  {
+   "id": "garden_treated_lawn_wait",
+   "kind": "dont",
+   "category": "garden",
+   "months": [
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+   ],
+   "title": "Keep your dog off a freshly sprayed or fertilized lawn",
+   "why": "After using weed killers, bug sprays or fertilizer, keep your dog away until the area is dry or watered in, and store the products out of reach.",
+   "source": {
+    "title": "Hot Weather Safety Tips",
+    "url": "https://www.aspca.org/pet-care/general-pet-care/hot-weather-safety-tips"
+   },
+   "evidence": [
+    "When applying these products to your yard it is best to keep your pet away from the area being treated, follow directions on the packaging and prevent your pet from accessing the area until it is dry or has been appropriately watered."
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "garden_citronella_tiki",
+   "kind": "dont",
+   "category": "garden",
+   "months": [
+    5,
+    6,
+    7,
+    8,
+    9
+   ],
+   "title": "Keep citronella candles and tiki torch fuel away from your dog",
+   "why": "Bug-repelling candles, torch fuel and insect coils are summer backyard items that belong well out of a curious dog's reach.",
+   "source": {
+    "title": "Hot Weather Safety Tips",
+    "url": "https://www.aspca.org/pet-care/general-pet-care/hot-weather-safety-tips"
+   },
+   "evidence": [
+    "Additionally, keep citronella candles, tiki torch products and insect coils of out pets"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "cold_paw_protectant",
+   "kind": "do",
+   "category": "cold",
+   "months": [
+    11,
+    12,
+    1,
+    2,
+    3
+   ],
+   "title": "Rub a vet-approved paw protectant into pads before winter walks",
+   "why": "A layer of petroleum jelly or another paw protectant helps shield your dog's pads from road salt and de-icing chemicals.",
+   "source": {
+    "title": "Cold Weather Safety Tips",
+    "url": "https://www.aspca.org/pet-care/general-pet-care/cold-weather-safety-tips"
+   },
+   "evidence": [
+    "Massage petroleum jelly or other vet-approved paw protectants into paw pads before going outside to protect from salt and chemical agents"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "cold_no_shave_coat_sweater",
+   "kind": "dont",
+   "category": "cold",
+   "months": [
+    11,
+    12,
+    1,
+    2,
+    3
+   ],
+   "title": "Don't clip your dog to the skin in winter",
+   "why": "A longer coat keeps your dog warmer. Just tidy long fur to limit ice balls, and consider a sweater with good belly coverage for short-haired dogs.",
+   "source": {
+    "title": "Cold Weather Safety Tips",
+    "url": "https://www.aspca.org/pet-care/general-pet-care/cold-weather-safety-tips"
+   },
+   "evidence": [
+    "Never shave your dog down to the skin in winter. A longer coat will provide more warmth."
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "cold_bathe_less",
+   "kind": "do",
+   "category": "cold",
+   "months": [
+    11,
+    12,
+    1,
+    2,
+    3
+   ],
+   "title": "Bathe your dog less often during cold snaps",
+   "why": "Frequent baths strip natural oils and leave skin dry and flaky. If a bath can't wait, ask your vet about a moisturizing shampoo.",
+   "source": {
+    "title": "Cold Weather Safety Tips",
+    "url": "https://www.aspca.org/pet-care/general-pet-care/cold-weather-safety-tips"
+   },
+   "evidence": [
+    "Bathe your pets as little as possible during cold spells. Washing too often can remove essential oils and increase the chance of developing dry, flaky skin."
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "cold_feed_a_bit_more",
+   "kind": "do",
+   "category": "cold",
+   "months": [
+    11,
+    12,
+    1,
+    2,
+    3
+   ],
+   "title": "Feed a little extra and keep water topped up in winter",
+   "why": "Staying warm burns energy, so a slightly bigger ration helps. Plenty of drinking water keeps your dog hydrated and their skin less dry.",
+   "source": {
+    "title": "Cold Weather Safety Tips",
+    "url": "https://www.aspca.org/pet-care/general-pet-care/cold-weather-safety-tips"
+   },
+   "evidence": [
+    "Pets burn extra energy by trying to stay warm in wintertime."
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "cold_warm_bed_no_drafts",
+   "kind": "do",
+   "category": "cold",
+   "months": [
+    11,
+    12,
+    1,
+    2,
+    3
+   ],
+   "title": "Give your dog a cozy bed off the floor and out of drafts",
+   "why": "A raised bed with a warm blanket or pillow, placed away from cold air, gives your dog a snug place to sleep through winter nights.",
+   "source": {
+    "title": "Cold Weather Safety Tips",
+    "url": "https://www.aspca.org/pet-care/general-pet-care/cold-weather-safety-tips"
+   },
+   "evidence": [
+    "Make sure your companion animal has a warm place to sleep, off the floor and away from all drafts ."
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "cold_leash_on_snow",
+   "kind": "dont",
+   "category": "cold",
+   "months": [
+    11,
+    12,
+    1,
+    2,
+    3
+   ],
+   "title": "Keep your dog leashed on snowy or icy ground",
+   "why": "Snow can hide familiar scents, so dogs get lost easily, and more go missing in winter than in any other season. Keep an ID tag on them.",
+   "source": {
+    "title": "Cold Weather Safety Tips",
+    "url": "https://www.aspca.org/pet-care/general-pet-care/cold-weather-safety-tips"
+   },
+   "evidence": [
+    "Never let your dog off leash on snow or ice, especially during a snowstorm.",
+    "More dogs are lost during the winter than during any other season, so make sure your dog always wears an ID tag."
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "garden_home_projects_safe_room",
+   "kind": "do",
+   "category": "garden",
+   "months": [
+    3,
+    4,
+    5,
+    6
+   ],
+   "title": "Keep your dog in a closed room during home projects",
+   "why": "Paint, solvents and loose nails, staples or power tools can hurt a curious dog. A pet-friendly room keeps them out of the work zone.",
+   "source": {
+    "title": "Springtime Safety Tips",
+    "url": "https://www.aspca.org/pet-care/general-pet-care/springtime-safety-tips"
+   },
+   "evidence": [
+    "Products such as paints, mineral spirits and solvents can be toxic to your pets and cause severe irritation or chemical burns.",
+    "It may be wise to confine your dog or cat to a designated pet-friendly room during home improvement projects."
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "garden_azalea_rhododendron",
+   "kind": "dont",
+   "category": "garden",
+   "months": [
+    3,
+    4,
+    5,
+    6
+   ],
+   "title": "Don't plant azaleas or rhododendrons where your dog roams",
+   "why": "These popular spring shrubs are highly toxic to pets and can be fatal if eaten. Check a toxic plant list before you plant.",
+   "source": {
+    "title": "Springtime Safety Tips",
+    "url": "https://www.aspca.org/pet-care/general-pet-care/springtime-safety-tips"
+   },
+   "evidence": [
+    "Many popular springtime plants — including rhododendron and azaleas — are also highly toxic to pets and can prove fatal if eaten."
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "garden_spring_allergy_signs",
+   "kind": "sign",
+   "category": "garden",
+   "months": [
+    3,
+    4,
+    5,
+    6
+   ],
+   "title": "Itching, sniffling or sneezing in spring can mean an allergy",
+   "why": "Dogs can be allergic to pollen, plants, dust or foods. Most reactions are mild, but insect stings can cause a severe one. See your vet soon if you suspect an allergy.",
+   "source": {
+    "title": "Springtime Safety Tips",
+    "url": "https://www.aspca.org/pet-care/general-pet-care/springtime-safety-tips"
+   },
+   "evidence": [
+    "Allergic reactions in dogs and cats can cause itching, minor sniffling and sneezing or life-threatening anaphylactic shock to insect bites and stings.",
+    "If you suspect your pet has a springtime allergy, please visit your veterinarian as soon as possible."
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "holiday_winter_rich_food_bones",
+   "kind": "dont",
+   "category": "holiday",
+   "occasion": "winter_holidays",
+   "months": [
+    12
+   ],
+   "title": "Skip fatty, sweet or spicy treats and poultry bones",
+   "why": "Keep your dog's diet the same over the holidays. Rich foods and turkey or chicken bones can be dangerous, and drinks should never be left unattended.",
+   "source": {
+    "title": "Holiday Safety Tips",
+    "url": "https://www.aspca.org/pet-care/general-pet-care/holiday-safety-tips"
+   },
+   "evidence": [
+    "Fatty, sweet and spicy foods as well as turkey or chicken bones can all be dangerous to our pets."
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "holiday_winter_batteries",
+   "kind": "do",
+   "category": "holiday",
+   "occasion": "winter_holidays",
+   "months": [
+    12
+   ],
+   "title": "Keep batteries from decorations and gifts out of your dog's reach",
+   "why": "A battery that gets bitten and punctured can burn your dog's mouth and throat, so store spares and loose ones away from chewers.",
+   "source": {
+    "title": "Holiday Safety Tips",
+    "url": "https://www.aspca.org/pet-care/general-pet-care/holiday-safety-tips"
+   },
+   "evidence": [
+    "a punctured battery can cause burns to the mouth and esophagus"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "holiday_winter_snow_globes",
+   "kind": "dont",
+   "category": "holiday",
+   "occasion": "winter_holidays",
+   "months": [
+    12
+   ],
+   "title": "Keep snow globes where your dog can't knock them down",
+   "why": "Many contain the same toxic chemical as antifreeze. The liquid smells sweet, so a broken globe can tempt a dog; clean any spill thoroughly.",
+   "source": {
+    "title": "Holiday Safety Tips",
+    "url": "https://www.aspca.org/pet-care/general-pet-care/holiday-safety-tips"
+   },
+   "evidence": [
+    "Snow globes are made with ethylene glycol, the same chemical used in antifreeze, which is highly toxic to all pets."
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "holiday_winter_salt_dough",
+   "kind": "dont",
+   "category": "holiday",
+   "occasion": "winter_holidays",
+   "months": [
+    12
+   ],
+   "title": "Don't hang salt-dough ornaments within your dog's reach",
+   "why": "Even dried, these homemade ornaments can tempt dogs and upset the body's salt balance in a life-threatening way.",
+   "source": {
+    "title": "Holiday Safety Tips",
+    "url": "https://www.aspca.org/pet-care/general-pet-care/holiday-safety-tips"
+   },
+   "evidence": [
+    "Ice melt and salt-dough ornaments — even when dry — may be enticing to pets but can cause life-threatening imbalances in electrolytes."
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "holiday_winter_guest_medicine",
+   "kind": "do",
+   "category": "holiday",
+   "occasion": "winter_holidays",
+   "months": [
+    11,
+    12
+   ],
+   "title": "Ask overnight guests to keep their medicines shut away",
+   "why": "Visitors may not know how nosy dogs can be. A closed cabinet is safer than a bag or suitcase left on the floor.",
+   "source": {
+    "title": "Holiday Safety Tips",
+    "url": "https://www.aspca.org/pet-care/general-pet-care/holiday-safety-tips"
+   },
+   "evidence": [
+    "have houseguests leave their medication in a closed cabinet rather than a bag or suitcase."
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "noise_new_year_quiet_retreat",
+   "kind": "do",
+   "category": "noise",
+   "occasion": "new_year",
+   "months": [
+    12,
+    1
+   ],
+   "title": "Set up a quiet retreat for loud New Year's parties",
+   "why": "Music, poppers, noisemakers and fireworks can frighten dogs. An inner room they can slip away to gives them a calm place to rest.",
+   "source": {
+    "title": "Holiday Safety Tips",
+    "url": "https://www.aspca.org/pet-care/general-pet-care/holiday-safety-tips"
+   },
+   "evidence": [
+    "Loud music, fireworks, celebratory poppers or noisemakers can scare our furry companions."
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "holiday_thanksgiving_bouillon_gravy",
+   "kind": "dont",
+   "category": "holiday",
+   "occasion": "thanksgiving",
+   "months": [
+    11
+   ],
+   "title": "Keep stock cubes and salty gravy base away from your dog",
+   "why": "Bouillon cubes are very high in sodium and can cause stomach trouble and even seizures in dogs.",
+   "source": {
+    "title": "Thanksgiving Safety Tips",
+    "url": "https://www.aspca.org/pet-care/general-pet-care/thanksgiving-safety-tips"
+   },
+   "evidence": [
+    "Bouillon cubes used for making stocks and gravy contain high amounts of sodium which can lead to gastrointestinal problems and even seizures."
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "holiday_thanksgiving_raw_batter",
+   "kind": "dont",
+   "category": "holiday",
+   "occasion": "thanksgiving",
+   "months": [
+    11
+   ],
+   "title": "Keep your dog's nose out of raw cake batter",
+   "why": "Batter made with raw eggs may carry salmonella and cause food poisoning. Desserts sweetened with xylitol are dangerous too.",
+   "source": {
+    "title": "Thanksgiving Safety Tips",
+    "url": "https://www.aspca.org/pet-care/general-pet-care/thanksgiving-safety-tips"
+   },
+   "evidence": [
+    "be sure your pets keep their noses out of the batter, especially if it includes raw eggs",
+    "Desserts containing artificial sweeteners, like xylitol , can cause low blood sugar, liver damage or even death."
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "holiday_halloween_costume_accessories",
+   "kind": "dont",
+   "category": "holiday",
+   "occasion": "halloween",
+   "months": [
+    10
+   ],
+   "title": "Keep your own costume props away from your dog",
+   "why": "Small toys and accessories from human costumes can be swallowed and choke a dog, and some plastics are toxic.",
+   "source": {
+    "title": "Halloween Safety Tips",
+    "url": "https://www.aspca.org/pet-care/general-pet-care/halloween-safety-tips"
+   },
+   "evidence": [
+    "Small toys or costume accessories pose a choking hazard to our four-legged friends and the plastic can be toxic."
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "holiday_halloween_reflective_collar",
+   "kind": "do",
+   "category": "holiday",
+   "occasion": "halloween",
+   "months": [
+    10
+   ],
+   "title": "Use a reflective collar, leash and ID on walks after dark",
+   "why": "Crowds and odd costumes can spook a dog into bolting. Being visible, leashed and tagged makes them safer and easier to find.",
+   "source": {
+    "title": "Halloween Safety Tips",
+    "url": "https://www.aspca.org/pet-care/general-pet-care/halloween-safety-tips"
+   },
+   "evidence": [
+    "If you take your pet out after dark, make sure he or she wears a reflective collar, is securely leashed and has proper identification attached."
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "holiday_halloween_skip_trick_or_treat",
+   "kind": "dont",
+   "category": "holiday",
+   "occasion": "halloween",
+   "months": [
+    10
+   ],
+   "title": "Leave your dog at home when you go trick-or-treating",
+   "why": "The commotion can overexcite a dog, and a bite or a runaway would end the night badly.",
+   "source": {
+    "title": "Halloween safety tips for pets",
+    "url": "https://www.humaneworld.org/en/resources/halloween-safety-tips-pets"
+   },
+   "evidence": [
+    "When going out trick-or-treating, leave your dog at home."
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "holiday_halloween_sit_outside",
+   "kind": "do",
+   "category": "holiday",
+   "occasion": "halloween",
+   "months": [
+    10
+   ],
+   "title": "Greet trick-or-treaters outside to stop the doorbell",
+   "why": "Sitting out front means fewer knocks and rings, which can be very stressful for a dog guarding the home.",
+   "source": {
+    "title": "Halloween safety tips for pets",
+    "url": "https://www.humaneworld.org/en/resources/halloween-safety-tips-pets"
+   },
+   "evidence": [
+    "Minimize noise by sitting outside to keep trick-or-treaters from knocking on the door or ringing the bell."
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "holiday_halloween_kids_no_sharing",
+   "kind": "do",
+   "category": "holiday",
+   "occasion": "halloween",
+   "months": [
+    10
+   ],
+   "title": "Remind kids that their candy is not a dog treat",
+   "why": "Children may try to share their haul. Explain the difference and keep candy in a high, latched cabinet.",
+   "source": {
+    "title": "Halloween safety tips for pets",
+    "url": "https://www.humaneworld.org/en/resources/halloween-safety-tips-pets"
+   },
+   "evidence": [
+    "Children may make the harmful mistake of sharing their loot."
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "holiday_halloween_risky_decor",
+   "kind": "dont",
+   "category": "holiday",
+   "occasion": "halloween",
+   "months": [
+    10
+   ],
+   "title": "Keep fake cobwebs, fake blood and rubber eyeballs out of reach",
+   "why": "Rubber eyeballs can choke a dog, fake blood and glow sticks may be poisonous, and fake cobwebs can choke or tangle them.",
+   "source": {
+    "title": "Halloween safety tips for pets",
+    "url": "https://www.humaneworld.org/en/resources/halloween-safety-tips-pets"
+   },
+   "evidence": [
+    "Other potentially dangerous decorations include rubber eyeballs (choking risk), glow sticks and fake blood (possible poisons), fake cobwebs (can choke or entangle pets and wildlife)"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "holiday_halloween_rotting_pumpkin",
+   "kind": "dont",
+   "category": "holiday",
+   "occasion": "halloween",
+   "months": [
+    10,
+    11
+   ],
+   "title": "Don't let your dog snack on an old jack-o'-lantern",
+   "why": "Plain pumpkin is fine in small amounts, but too much upsets digestion and a rotting carved pumpkin can carry harmful bacteria.",
+   "source": {
+    "title": "Halloween safety tips for pets",
+    "url": "https://www.humaneworld.org/en/resources/halloween-safety-tips-pets"
+   },
+   "evidence": [
+    "Rotting pumpkin may harbor bad bacteria"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "holiday_halloween_costume_stress_signs",
+   "kind": "sign",
+   "category": "holiday",
+   "occasion": "halloween",
+   "months": [
+    10
+   ],
+   "title": "Folded ears or a tucked tail mean the costume should come off",
+   "why": "Other cues that your dog is uncomfortable include rolling or sideways glances and a hunched posture. Take the outfit off if you see them.",
+   "source": {
+    "title": "Halloween safety tips for pets",
+    "url": "https://www.humaneworld.org/en/resources/halloween-safety-tips-pets"
+   },
+   "evidence": [
+    "If your pet appears uncomfortable, take off the costume.",
+    "Signs of discomfort include folded down ears, eyes rolling back or looking sideways, a tucked tail or hunching over."
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "holiday_halloween_recent_photo",
+   "kind": "do",
+   "category": "holiday",
+   "occasion": "halloween",
+   "months": [
+    10
+   ],
+   "title": "Check tags and microchip details and take a fresh photo",
+   "why": "With the door opening all night, a dog can slip out. Current ID and a recent picture for flyers help you find them fast.",
+   "source": {
+    "title": "Halloween safety tips for pets",
+    "url": "https://www.humaneworld.org/en/resources/halloween-safety-tips-pets"
+   },
+   "evidence": [
+    "Opening the door repeatedly for trick-or-treaters creates plenty of opportunities for a pet to slip outside and disappear into the night.",
+    "Also take a recent picture of your pet that can be used for lost flyers just in case."
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "disaster_indoors_first_warning",
+   "kind": "do",
+   "category": "disaster",
+   "months": [
+    6,
+    7,
+    8,
+    9,
+    10,
+    11
+   ],
+   "title": "Bring your dog inside at the first storm warning",
+   "why": "Frightened dogs can get confused and roam away from home during a crisis, so get them in before conditions turn.",
+   "source": {
+    "title": "Disaster Preparedness",
+    "url": "https://www.aspca.org/pet-care/general-pet-care/disaster-preparedness"
+   },
+   "evidence": [
+    "Always bring pets indoors at the first sign or warning of a storm or disaster. Pets can become disoriented and wander away from home in a crisis."
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "disaster_tag_medical_needs",
+   "kind": "do",
+   "category": "disaster",
+   "months": [
+    6,
+    7,
+    8,
+    9,
+    10,
+    11
+   ],
+   "title": "Put your phone number and any medical needs on your dog's tag",
+   "why": "Up-to-date tags help others return your dog in a crisis. Write your dog's name and your contact details on the carrier too.",
+   "source": {
+    "title": "Disaster Preparedness",
+    "url": "https://www.aspca.org/pet-care/general-pet-care/disaster-preparedness"
+   },
+   "evidence": [
+    "ID tag should contain his name, telephone number and any urgent medical needs."
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "disaster_flood_go_high",
+   "kind": "do",
+   "category": "disaster",
+   "months": [
+    6,
+    7,
+    8,
+    9,
+    10,
+    11
+   ],
+   "title": "In a flood, move your dog to the highest spot in the house",
+   "why": "Head upstairs, or to a room with raised counters or tall shelving, so your dog can stay up out of the water.",
+   "source": {
+    "title": "Disaster Preparedness",
+    "url": "https://www.aspca.org/pet-care/general-pet-care/disaster-preparedness"
+   },
+   "evidence": [
+    "In the event of flooding, go to the highest location in your home, or a room that has access to counters or high shelves where your animals can take shelter."
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "disaster_fill_tubs_before_outage",
+   "kind": "do",
+   "category": "disaster",
+   "months": [
+    6,
+    7,
+    8,
+    9,
+    10,
+    11
+   ],
+   "title": "Fill bathtubs and sinks if the power might go out",
+   "why": "Fresh water matters for you and your dog. Filling tubs and sinks ahead of time gives you a supply if a storm knocks out the power.",
+   "source": {
+    "title": "Disaster Preparedness",
+    "url": "https://www.aspca.org/pet-care/general-pet-care/disaster-preparedness"
+   },
+   "evidence": [
+    "fill up bathtubs and sinks ahead of time to ensure that you have access to water during a power outage or other crises."
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "disaster_evacuate_early",
+   "kind": "do",
+   "category": "disaster",
+   "months": [
+    6,
+    7,
+    8,
+    9,
+    10,
+    11
+   ],
+   "title": "Leave early instead of waiting for an evacuation order",
+   "why": "Getting out before conditions worsen is safer and calmer for everyone, and pet-friendly rooms fill up fast.",
+   "source": {
+    "title": "Pet emergency plan and disaster preparedness",
+    "url": "https://www.humaneworld.org/en/resources/pet-disaster-preparedness"
+   },
+   "evidence": [
+    "Evacuating before conditions become severe will keep everyone safer and make the process less stressful.",
+    "The longer you wait, the less likely there will be vacancies at nearby locations."
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "disaster_extra_rinse_water",
+   "kind": "do",
+   "category": "disaster",
+   "months": [
+    6,
+    7,
+    8,
+    9,
+    10,
+    11
+   ],
+   "title": "Pack an extra jug of water for rinsing your dog",
+   "why": "If your dog gets into chemicals or flood water, you will want clean water to wash them off, on top of what they drink.",
+   "source": {
+    "title": "Pet emergency plan and disaster preparedness",
+    "url": "https://www.humaneworld.org/en/resources/pet-disaster-preparedness"
+   },
+   "evidence": [
+    "keep an extra gallon on hand to use if your pet has been exposed to chemicals or flood waters and needs to be rinsed."
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "disaster_no_unheated_house",
+   "kind": "dont",
+   "category": "disaster",
+   "months": [
+    1,
+    2,
+    6,
+    7,
+    8,
+    12
+   ],
+   "title": "Don't leave your dog in a home without power in heat or cold",
+   "why": "An hour or two in summer heat can be dangerous, and fur alone won't keep a dog safe in an unheated house. Take them with you.",
+   "source": {
+    "title": "Pet emergency plan and disaster preparedness",
+    "url": "https://www.humaneworld.org/en/resources/pet-disaster-preparedness"
+   },
+   "evidence": [
+    "even just an hour or two in the sweltering heat can be dangerous.",
+    "If it's winter, don't be fooled by your pets' fur coats; it isn't safe to leave them in an unheated house."
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "disaster_shelter_one_room",
+   "kind": "do",
+   "category": "disaster",
+   "months": [
+    6,
+    7,
+    8,
+    9,
+    10,
+    11
+   ],
+   "title": "Pick one safe room to ride out a storm together",
+   "why": "Stock it ahead of time with your dog's crate, food, water and medicine in watertight containers, and seal off vents or pet doors.",
+   "source": {
+    "title": "Pet emergency plan and disaster preparedness",
+    "url": "https://www.humaneworld.org/en/resources/pet-disaster-preparedness"
+   },
+   "evidence": [
+    "If your family and pets must wait out a storm or other disaster at home, identify a safe area of your home where you can all stay together ."
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "disaster_after_keep_leashed",
+   "kind": "do",
+   "category": "disaster",
+   "months": [
+    6,
+    7,
+    8,
+    9,
+    10,
+    11
+   ],
+   "title": "Keep your dog leashed after a disaster, even at home",
+   "why": "Landmarks and smells may be gone, so dogs get lost easily, and debris like nails and glass can injure paws. A damaged house may let them escape.",
+   "source": {
+    "title": "Pet emergency plan and disaster preparedness",
+    "url": "https://www.humaneworld.org/en/resources/pet-disaster-preparedness"
+   },
+   "evidence": [
+    "Familiar landmarks and smells might be gone, and your pet will probably be disoriented.",
+    "There could also be a lot of debris, such as roofing nails and broken glass, that could cause injuries."
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "pests_flea_treat_home_all_pets",
+   "kind": "do",
+   "category": "pests",
+   "months": [
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11
+   ],
+   "title": "Treat every pet and the house when fleas show up",
+   "why": "See your vet first. Fleas live in the home as well as on the dog, so rugs, bedding and furniture need a thorough clean too.",
+   "source": {
+    "title": "Fleas and Ticks",
+    "url": "https://www.aspca.org/pet-care/general-pet-care/fleas-and-ticks"
+   },
+   "evidence": [
+    "It is important that all of your pets are treated for fleas , including indoor and outdoor cats, and that the environment is treated as well."
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "pests_tick_no_twist_crush",
+   "kind": "dont",
+   "category": "pests",
+   "months": [
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11
+   ],
+   "title": "Don't twist, jerk or squash a tick while removing it",
+   "why": "Twisting can leave mouthparts in the skin or make the tick release infected fluid, and crushing it can spread germs.",
+   "source": {
+    "title": "Fleas and Ticks",
+    "url": "https://www.aspca.org/pet-care/general-pet-care/fleas-and-ticks"
+   },
+   "evidence": [
+    "Do not twist or jerk the tick. This may leave the mouth-parts embedded in your pet, or cause the tick to regurgitate infective fluids."
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "pests_tick_save_in_jar",
+   "kind": "do",
+   "category": "pests",
+   "months": [
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11
+   ],
+   "title": "Keep a removed tick in a sealed jar of rubbing alcohol",
+   "why": "Flushing or binning a tick won't kill it. A jar lets your vet test it later if the bite gets infected.",
+   "source": {
+    "title": "Fleas and Ticks",
+    "url": "https://www.aspca.org/pet-care/general-pet-care/fleas-and-ticks"
+   },
+   "evidence": [
+    "Because throwing a tick in the trash or flushing it down the toilet will not kill it, you should prepare a screw-top jar containing rubbing alcohol to put a tick in after removal."
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "pests_lint_roller",
+   "kind": "do",
+   "category": "pests",
+   "months": [
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11
+   ],
+   "title": "Roll a lint roller over your dog right after walks",
+   "why": "Doing it as soon as you come in can pick up ticks that are still crawling and haven't bitten yet.",
+   "source": {
+    "title": "How to check for and remove ticks on dogs",
+    "url": "https://www.humaneworld.org/en/resources/how-check-and-remove-ticks-dogs"
+   },
+   "evidence": [
+    "Try using a lint roller immediately after coming inside"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "pests_city_ticks",
+   "kind": "dont",
+   "category": "pests",
+   "months": [
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11
+   ],
+   "title": "Don't assume city dogs are safe from ticks",
+   "why": "Ticks can turn up almost anywhere and at almost any time, urban areas included, so keep up checks and prevention.",
+   "source": {
+    "title": "How to check for and remove ticks on dogs",
+    "url": "https://www.humaneworld.org/en/resources/how-check-and-remove-ticks-dogs"
+   },
+   "evidence": [
+    "if you live in an urban area",
+    "ticks can be present nearly anytime, anywhere."
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "cold_outdoor_shelter",
+   "kind": "do",
+   "category": "cold",
+   "months": [
+    11,
+    12,
+    1,
+    2,
+    3
+   ],
+   "title": "Give a dog who stays outdoors a dry, draft-free shelter",
+   "why": "It should be roomy enough to move but small enough to hold heat, with a raised floor, straw bedding and a flap over the door.",
+   "source": {
+    "title": "How to keep pets warm in cold winter weather",
+    "url": "https://www.humaneworld.org/en/resources/how-keep-pets-warm-cold-winter"
+   },
+   "evidence": [
+    "If your dog is outdoors much of the day for any reason, they must be protected by a dry, draft-free shelter"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "cold_plastic_bowls_unfrozen",
+   "kind": "do",
+   "category": "cold",
+   "months": [
+    11,
+    12,
+    1,
+    2,
+    3
+   ],
+   "title": "Use plastic bowls and check the water hasn't frozen",
+   "why": "In the cold a tongue can stick to a metal bowl. Check often that outdoor water is fresh and liquid.",
+   "source": {
+    "title": "How to keep pets warm in cold winter weather",
+    "url": "https://www.humaneworld.org/en/resources/how-keep-pets-warm-cold-winter"
+   },
+   "evidence": [
+    "Use plastic food and water bowls; when the temperature is low, your pet's tongue can stick and freeze to metal."
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "cold_speak_up_neglect",
+   "kind": "do",
+   "category": "cold",
+   "months": [
+    11,
+    12,
+    1,
+    2,
+    3
+   ],
+   "title": "Kindly speak up if you see a dog left out in the cold",
+   "why": "Some owners simply don't realize the risk and will fix it. If nothing changes, report it, as leaving pets out in extreme cold can be a crime.",
+   "source": {
+    "title": "How to keep pets warm in cold winter weather",
+    "url": "https://www.humaneworld.org/en/resources/how-keep-pets-warm-cold-winter"
+   },
+   "evidence": [
+    "If you encounter a pet left in the cold, politely let the owner know you're concerned."
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "noise_july_4_lost_dog_call",
+   "kind": "do",
+   "category": "noise",
+   "occasion": "july_4",
+   "months": [
+    6,
+    7
+   ],
+   "title": "If your dog goes missing, call local shelters right away",
+   "why": "Frightened dogs may break out to escape fireworks. If yours goes missing, contact animal control and nearby shelters straight away.",
+   "source": {
+    "title": "Fireworks: An explosion of fear for animals",
+    "url": "https://www.humaneworld.org/en/resources/fireworks-explosion-fear-animals"
+   },
+   "evidence": [
+    "If your pet becomes lost, contact your local animal care and control agency and surrounding shelters immediately"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "noise_close_curtains_exits",
+   "kind": "do",
+   "category": "noise",
+   "months": [
+    6,
+    7,
+    10,
+    11,
+    12,
+    1
+   ],
+   "title": "Close windows, doors and curtains on fireworks nights",
+   "why": "Shutting everything keeps your dog from escaping, and drawn curtains or blinds cut down the flashes and bangs from outside.",
+   "source": {
+    "title": "Fireworks: How to keep animals safe",
+    "url": "https://www.humaneworld.org/en/fireworks-how-keep-animals-safe"
+   },
+   "evidence": [
+    "As well as closing windows, draw your curtains or blinds to reduce the lights and noise coming in from outside."
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "noise_thunder_play_distract",
+   "kind": "do",
+   "category": "noise",
+   "months": [
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+   ],
+   "title": "Start a favorite game as soon as your dog notices a storm",
+   "why": "Fetch, tricks or a treat puzzle can hold their attention early on. If fear takes over anyway, stop and let them settle.",
+   "source": {
+    "title": "Why are dogs afraid of thunder?",
+    "url": "https://www.humaneworld.org/en/resources/pets-fear-thunder-loud-noises"
+   },
+   "evidence": [
+    "This method works best when your dog is just beginning to get anxious."
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "noise_thunder_no_crate_lockup",
+   "kind": "dont",
+   "category": "noise",
+   "months": [
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+   ],
+   "title": "Don't lock a frightened dog in a crate during a storm",
+   "why": "They stay scared inside and may hurt themselves badly trying to break out.",
+   "source": {
+    "title": "Why are dogs afraid of thunder?",
+    "url": "https://www.humaneworld.org/en/resources/pets-fear-thunder-loud-noises"
+   },
+   "evidence": [
+    "Don't put your dog in a crate to prevent them from being destructive during a thunderstorm."
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "noise_thunder_no_forcing",
+   "kind": "dont",
+   "category": "noise",
+   "months": [
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+   ],
+   "title": "Don't make your dog stay close to a noise that scares them",
+   "why": "Forcing exposure, like keeping them near people setting off firecrackers, deepens fear. Letting them walk away helps them cope.",
+   "source": {
+    "title": "Why are dogs afraid of thunder?",
+    "url": "https://www.humaneworld.org/en/resources/pets-fear-thunder-loud-noises"
+   },
+   "evidence": [
+    "Providing your dog with the choice to leave a situation is one of the best ways to help them cope with their fear."
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "noise_thunder_no_human_meds",
+   "kind": "dont",
+   "category": "noise",
+   "months": [
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+   ],
+   "title": "Don't give your dog any medicine for fear without your vet",
+   "why": "Dogs react to drugs differently than people, and a human medicine can be fatal to them. Only a vet can prescribe the right help.",
+   "source": {
+    "title": "Why are dogs afraid of thunder?",
+    "url": "https://www.humaneworld.org/en/resources/pets-fear-thunder-loud-noises"
+   },
+   "evidence": [
+    "Animals don't respond to drugs the same way people do, and a medication that may be safe for humans could be fatal to your dog."
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "noise_thunder_fear_spreads",
+   "kind": "sign",
+   "category": "noise",
+   "months": [
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+   ],
+   "title": "A dog afraid of thunder may start fearing wind and dark skies",
+   "why": "Fear can spread to things that come before the bang, like clouds and flashes, so early, gentle help keeps it from growing.",
+   "source": {
+    "title": "Why are dogs afraid of thunder?",
+    "url": "https://www.humaneworld.org/en/resources/pets-fear-thunder-loud-noises"
+   },
+   "evidence": [
+    "dogs who are afraid of thunder may later become afraid of the wind, dark clouds and flashes of light that often precede the sound of thunder."
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "holiday_winter_guests_watch_door",
+   "kind": "do",
+   "category": "holiday",
+   "occasion": "winter_holidays",
+   "months": [
+    12
+   ],
+   "title": "Ask party guests to watch the door so your dog can't slip out",
+   "why": "If your dog is loose during a gathering, people coming and going should check that no pet sneaks past them.",
+   "source": {
+    "title": "Holiday safety tips for pets",
+    "url": "https://www.humaneworld.org/en/resources/holiday-safety-tips-pets"
+   },
+   "evidence": [
+    "If your pets will not be confined during the party, be sure guests know to take care when entering and exiting your home so that none of your pets slip outside."
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "holiday_winter_no_table_feeding",
+   "kind": "do",
+   "category": "holiday",
+   "occasion": "winter_holidays",
+   "months": [
+    12
+   ],
+   "title": "Ask guests not to slip your dog food from the table",
+   "why": "Stay alert while cooking and serving. High-fat foods especially can make dogs ill.",
+   "source": {
+    "title": "Holiday safety tips for pets",
+    "url": "https://www.humaneworld.org/en/resources/holiday-safety-tips-pets"
+   },
+   "evidence": [
+    "Ask guests to refrain from feeding food from the table to your pets."
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "holiday_winter_grapes_raisins",
+   "kind": "dont",
+   "category": "holiday",
+   "occasion": "winter_holidays",
+   "months": [
+    12
+   ],
+   "title": "Keep grapes and raisins off your dog's menu",
+   "why": "These common holiday ingredients can cause serious kidney problems in dogs.",
+   "source": {
+    "title": "Holiday safety tips for pets",
+    "url": "https://www.humaneworld.org/en/resources/holiday-safety-tips-pets"
+   },
+   "evidence": [
+    "Grapes and raisins: These can cause serious kidney problems."
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "holiday_winter_fruit_pits",
+   "kind": "dont",
+   "category": "holiday",
+   "occasion": "winter_holidays",
+   "months": [
+    12
+   ],
+   "title": "Don't let your dog eat fruit pits, seeds or coffee",
+   "why": "Cherry and peach pits, apple seeds and avocado pits can cause blockages or worse. Coffee grounds and espresso beans are dangerous too.",
+   "source": {
+    "title": "Holiday safety tips for pets",
+    "url": "https://www.humaneworld.org/en/resources/holiday-safety-tips-pets"
+   },
+   "evidence": [
+    "Avocado pits are also toxic to pets.",
+    "Coffee: Grounds, beans and chocolate-covered espresso beans."
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "holiday_winter_pine_needles",
+   "kind": "dont",
+   "category": "holiday",
+   "occasion": "winter_holidays",
+   "months": [
+    12
+   ],
+   "title": "Don't let your dog chew tree branches or fallen needles",
+   "why": "Swallowed needles can lodge in or pierce the intestines, or clump into a blockage.",
+   "source": {
+    "title": "Holiday safety tips for pets",
+    "url": "https://www.humaneworld.org/en/resources/holiday-safety-tips-pets"
+   },
+   "evidence": [
+    "Ingested pine needles could get lodged in the intestinal tract, puncturing the lining or bunching together and causing an intestinal obstruction."
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "holiday_winter_firestarter_logs",
+   "kind": "dont",
+   "category": "holiday",
+   "occasion": "winter_holidays",
+   "months": [
+    12
+   ],
+   "title": "Keep firestarter logs away from dogs who like to chew",
+   "why": "Made of sawdust and wax, they can upset the stomach or block the intestines if eaten.",
+   "source": {
+    "title": "Holiday safety tips for pets",
+    "url": "https://www.humaneworld.org/en/resources/holiday-safety-tips-pets"
+   },
+   "evidence": [
+    "Firestarter logs: Dogs who enjoy chewing should steer clear; these logs contain sawdust and paraffin which can cause an irritated stomach or even intestinal blockage when ingested."
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "holiday_winter_emergency_vet_hours",
+   "kind": "do",
+   "category": "holiday",
+   "occasion": "winter_holidays",
+   "months": [
+    12
+   ],
+   "title": "Find your nearest 24-hour emergency vet before the holidays",
+   "why": "Check your clinic's holiday hours and save the numbers for your vet and a pet poison hotline where everyone can find them.",
+   "source": {
+    "title": "Holiday safety tips for pets",
+    "url": "https://www.humaneworld.org/en/resources/holiday-safety-tips-pets"
+   },
+   "evidence": [
+    "Identify your closest 24/7 emergency veterinary clinic before an emergency occurs.",
+    "Research your pet hospital or clinic's holiday hours."
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "holiday_winter_tell_visitors",
+   "kind": "do",
+   "category": "holiday",
+   "occasion": "winter_holidays",
+   "months": [
+    12
+   ],
+   "title": "Let visitors know ahead of time that you have a dog",
+   "why": "Some guests have allergies or are nervous around dogs. Tell them whether your dog will be shut away and if they may bring their own pets.",
+   "source": {
+    "title": "Holiday safety tips for pets",
+    "url": "https://www.humaneworld.org/en/resources/holiday-safety-tips-pets"
+   },
+   "evidence": [
+    "Inform your visitors ahead of time that you have a pet. They may have allergies."
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "water_pool_escape_ledge",
+   "kind": "do",
+   "category": "water",
+   "months": [
+    5,
+    6,
+    7,
+    8,
+    9
+   ],
+   "title": "Give your pool an easy way out, like a ramp or shallow ledge",
+   "why": "Animals, pets included, can end up in a pool with no way out. A shallow ledge or a floating exit ramp along the edge lets them climb out alone.",
+   "source": {
+    "title": "Keep animals out of the pool for their safety",
+    "url": "https://www.humaneworld.org/en/resources/keep-animals-out-pool-their-safety"
+   },
+   "evidence": [
+    "providing shallow areas from which animals can easily escape",
+    "Place these buoyant devices in the water along the pool's edge to allow animals to get out on their own."
+   ],
+   "status": "verified"
+  }
+ ]
+}

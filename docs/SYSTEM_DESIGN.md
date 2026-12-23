@@ -53,15 +53,19 @@ Content is the same for every user and read-only, so **static files on a CDN** a
 code, almost no cost. "Our database" for content is git plus the pipelines. That fits a single editor, and every
 change gets the evidence checks and a reviewable diff.
 
-**Publish step (new `python -m kyd_ml.publish`):**
+**Publish step (`python -m kyd_ml.publish`, built in P0):**
 - Runs every dataset's `check` and `build`; refuses to publish if any check fails.
-- Writes `content/<dataset>/<version>.json.gz` (immutable, version = content sha256 prefix) and `manifest.json`:
+- Datasets and their `format` / `min_app` live in `lib/content/formats.json` (shared by the app and the publisher).
+- Writes `content/<dataset>/<version>.json` (immutable, version = first 12 hex of the file's sha256) and
+  `manifest.json` to `ml/dist/content/` (dry run; upload in P1). Plain JSON: the CDN compresses in transit, and the
+  app checks the sha256 of exactly the bytes it stores. The manifest is rewritten only when something changed and
+  records the git commit (and whether content files were uncommitted):
   ```json
   {
     "schema": 1,
     "published_at": "2026-12-21T00:00:00Z",
     "datasets": {
-      "recipes": {"version": "a1b2c3d4", "url": "content/recipes/a1b2c3d4.json.gz",
+      "recipes": {"version": "a1b2c3d4e5f6", "url": "content/recipes/a1b2c3d4e5f6.json",
                   "sha256": "…", "bytes": 123456, "min_app": "1.0.0", "format": 1}
     }
   }
@@ -69,7 +73,7 @@ change gets the evidence checks and a reviewable diff.
 - Uploads changed files, then the manifest last, so a reader never sees a manifest pointing at a missing file.
 - Recipe images: `images/recipes/<id>-<w>.webp` in a few sizes, immutable names, long cache headers.
 
-**App side (`lib/content/`):**
+**App side (`lib/content/`, pure logic built in P0; wiring to expo-file-system in P1):**
 - The app bundles a baseline of every dataset (today's `assets/data/*.json`), so first launch and offline work.
 - On launch (at most every ~6 h) and on pull-to-refresh, fetch `manifest.json` with `If-None-Match`.
   For each dataset whose version changed and whose `min_app` ≤ app version: download, check sha256, write to a
@@ -78,6 +82,9 @@ change gets the evidence checks and a reviewable diff.
   small ones are read as JSON.
 - `format` lets the data shape change: an old app ignores a dataset whose format it does not know and keeps its
   bundled copy.
+- After an app update, downloaded copies are dropped (the new build's bundled data is the baseline) and the next
+  check downloads whatever is newer. sha256 is plain TypeScript (no native module). Manifest URLs must be
+  `content/<dataset>/<hex>.json` under the same base URL, so a bad manifest can't point the app elsewhere.
 
 **If other editors join later:** first option is still git (a pull request per change, run `check` in CI).
 If non-technical editors need a UI, move content into Postgres tables and edit them in Supabase Studio (or a small
@@ -113,9 +120,10 @@ The phone stays the primary copy (local-first); Postgres is the backup and the l
 
 - Data belongs to a **household**, not a user, so family sharing later is a membership row, not a migration.
   Row-level security: a user may read and write rows whose `household_id` is in their memberships.
+- **Schema:** `supabase/migrations/20261222000000_init.sql` (P0: parsed with the Postgres 18 parser, not applied yet).
 - **Sync:** each table has a local copy plus a "dirty" flag. Push dirty rows (upsert), then pull rows with
   `server_updated_at > last_cursor` (cursor set by the server, not the phone clock). Conflicts: last write wins
-  per row; checklist days merge by OR-ing done items, because "done" never needs to be undone remotely.
+  per row; checklist days merge by OR-ing done items (a server trigger keeps the union of slots with the earliest time), because "done" never needs to be undone remotely.
   Deletes are soft (`deleted_at`) so they sync. Runs on app foreground, after a change (debounced), and on sign-in.
 - **Photos:** dog profile photos upload only if the user turns on "back up photos"; EXIF/GPS stripped first;
   private bucket, path `<household_id>/<dog_id>.jpg`, signed URLs. Scan photos are never uploaded except under the
@@ -161,7 +169,7 @@ an Edge Function via Expo Push (needs an FCM credential for Android; see D-018) 
 
 | Phase | What | Needs from the owner |
 |---|---|---|
-| **P0** (now, $0) | `kyd_ml.publish` (manifest + versioned files, dry-run to a local folder); `lib/content` loader with bundled baseline and tests; SQL schema + RLS policies in `supabase/migrations/` | nothing |
+| **P0** (done 2026-12-22, $0) | `kyd_ml.publish` (manifest + versioned files, dry-run to a local folder); `lib/content` loader with bundled baseline and tests; SQL schema + RLS policies in `supabase/migrations/` | nothing |
 | **P1** | Create the Supabase project; content bucket; app checks the manifest; EAS Update | Supabase account |
 | **P2** | Auth (Apple, Google, magic link), kv → SQLite migration, sync for dogs/routine/checklist/scans, account deletion, privacy policy | Apple + Google developer accounts, bundle ids |
 | **P3** | RevenueCat + entitlements, households / family sharing, photo backup, remote push | store products, prices |

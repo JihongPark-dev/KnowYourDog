@@ -62,11 +62,22 @@ lib/facts/               Daily dog fact picker (D-020); data = assets/data/dog_f
                         ml/dog_facts/ by `python -m kyd_ml.dog_facts build` (never hand-edit; see ml/dog_facts/README.md)
 lib/behavior/             Do & don't + training tips (D-021); data = assets/data/behavior_guide.json, generated from
                         ml/behavior_guide/ by `python -m kyd_ml.behavior_guide build` (never hand-edit; see its README)
+lib/plants/              Plant safety for dogs (D-023); data = assets/data/plants.json, generated from the ASPCA list by
+                        `python -m kyd_ml.plants build` (never hand-edit; see ml/plants/README.md)
+lib/health/              Breed health watchlist + recommended tests (D-024); data = assets/data/breed_health.json, generated
+                        from AKC breed pages by `python -m kyd_ml.breed_health build` (never hand-edit; see ml/breed_health/README.md)
+lib/care/                Breed care tips (D-025); data = assets/data/breed_care.json, generated from AKC breed pages by
+                        `python -m kyd_ml.breed_care build` (never hand-edit; see ml/breed_care/README.md)
+lib/seasonal/            Seasonal safety (D-026); data = assets/data/seasonal.json, generated from ml/seasonal/ by
+                        `python -m kyd_ml.seasonal build` (never hand-edit; see ml/seasonal/README.md)
+lib/content/             Over-the-air content (D-022/D-027): manifest checks, ContentStore (download, sha256, bundled
+                        fallback); datasets + formats in lib/content/formats.json; files made by `python -m kyd_ml.publish`
 lib/dog.ts              Dog profile model (pure: breed from scan/manual, age, life stage) + lib/dogPhoto.ts
 lib/routine.ts          Checklist model
 lib/storage.ts          Local persistence + keys (versioned `kyd.v1.*`)
 assets/models/          .tflite model + ImageNet labels
 tests/                  node:test unit tests (pure logic only)
+supabase/migrations/     Postgres schema + row-level security for accounts/sync (D-022), not applied yet
 ml/                     Python breed-model pipeline: datasets → train → TFLite (see ml/README.md)
 docs/                   Progress, decisions, session log, ML design
 ```

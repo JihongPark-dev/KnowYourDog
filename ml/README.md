@@ -70,3 +70,8 @@ and `train_state.json` (classes, settings, epochs done). In Colab, `export/` is 
 - Pass `model.compile(optimizer=…, loss=…, metrics=…)` as keywords; the third positional arg is `loss_weights`.
 - dog.ceo re-hosts Stanford Dogs photos. De-duplication runs *before* splitting so test photos don't leak into training.
 - Wikimedia rate-limits aggressively; the fetcher backs off automatically, so a full run takes a while.
+
+## Publishing content (D-022 / D-027)
+`.venv/bin/python -m kyd_ml.publish` runs every dataset's `check` and `build` (stops if any fails), then writes
+versioned files and `manifest.json` to `ml/dist/content/` (git-ignored). Upload to the CDN comes in P1. The dataset
+list and formats are in `lib/content/formats.json`; add a dataset there when you add one to `assets/data/`.

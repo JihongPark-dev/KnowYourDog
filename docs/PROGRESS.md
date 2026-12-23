@@ -28,7 +28,7 @@ _Last updated: 2026-12-21 (session 8, system design D-022)_
 |---|---|---|
 | Dataset pipeline (5 sources, unified taxonomy, dedupe, license manifest) | ✅ | `ml/`; verified on a sample |
 | Wikimedia fetcher for missing breeds (Coton, Havanese, doodles…) | ✅ | Category lookup with dog-category check; rate-limited |
-| Training script + Colab notebook (EfficientNetV2-B0, class-balanced) | 🟡 | Smoke-tested locally; **full run on Colab pending**. Survives disconnects (session 7): saved every epoch, `--resume`, `--export-only` (PARTIAL label), `--mixed-precision`, imports old `best.keras`. No GitHub needed: `kyd_ml.pack_colab` plain-text `KnowYourDog-colab.json` on Drive (zip uploads blocked; `--zip` still available) + notebook Setup cell (run every time) |
+| Training script + Colab notebook (EfficientNetV2-B0, class-balanced) | 🟡 | Smoke-tested locally; **full Colab run started 2026-12-22 (code from GitHub, `GH_TOKEN`); disconnected at the GPU limit, resume with Step 1 → Step 3**. Survives disconnects (session 7): saved every epoch, `--resume`, `--export-only` (PARTIAL label), `--mixed-precision`, imports old `best.keras`. No GitHub needed: `kyd_ml.pack_colab` plain-text `KnowYourDog-colab.json` on Drive (zip uploads blocked; `--zip` still available) + notebook Setup cell (run every time) |
 | App support for a fine-tuned model (ImageNet gate + custom model, designer crosses) | 🟡 | Bundles with a model installed; on-device check pending |
 | Breed profiles (group/size/energy/blurb) for non-ImageNet breeds | ⬜ | New breeds show only their name for now |
 | Photo-quality check (blur, darkness, dog too small) | ⬜ | Suggested after owner testing |
@@ -83,9 +83,9 @@ Never paywall: food safety guide, poison-control info, the scan disclaimer.
 | Item | Status | Notes |
 |---|---|---|
 | System design agreed | ✅ | Supabase; content = static versioned files + manifest; optional accounts; local-first sync |
-| P0: `kyd_ml.publish` (check all → versioned .json.gz + manifest, local dry-run) | ⬜ | $0, no accounts needed |
-| P0: `lib/content` loader (bundled baseline → manifest → sha256 → swap) + tests | ⬜ | |
-| P0: SQL schema + RLS policies (`supabase/migrations/`) | ⬜ | households, dogs, routine, checklist_days, scans… |
+| P0: `kyd_ml.publish` (check + build all → versioned .json + manifest in `ml/dist/content/`) | ✅ | D-027; 8 datasets, 2.4 MB; rebuilds are byte-identical |
+| P0: `lib/content` loader (bundled baseline → manifest → sha256 → swap) + tests | ✅ | Pure TS + 6 tests; wiring to expo-file-system and screens in P1 |
+| P0: SQL schema + RLS policies (`supabase/migrations/`) | ✅ | Parsed with the Postgres 18 parser; apply + RLS test with a 2nd account in P1 |
 | P1: Supabase project + content bucket + EAS Update | ⬜ | Needs owner's Supabase account |
 | P2: Auth (Apple/Google/magic link), kv → SQLite migration, sync, account deletion, privacy policy | ⬜ | Needs developer accounts, bundle ids |
 | P3: RevenueCat entitlements, family sharing, photo backup, remote push | ⬜ | |
@@ -95,11 +95,18 @@ Owner: data first, all UI provisional. In order:
 1. ~~Commit the session's work~~ done: `1ea772a` (owner).
 2. ~~Do & don't + training tips~~ done: 506 + 114 from AKC, Merck, Humane World, RSPCA, ASPCA, AVSAB (dacvb.org
    blocks bots; cite by hand).
-3. ASPCA toxic / non-toxic plants list (free safety content; large, trusted).
-4. Breed health watchlist from vet sources (RVC VetCompass, OFA, Merck; needs those domains allowed).
+3. ~~ASPCA toxic / non-toxic plants list~~ done (D-023): 985 plants (416 toxic, 174 with serious signs; 569 non-toxic,
+   10 of them toxic to cats). Data only; UI to come (Food tab → Safety guide?).
+4. ~~Breed health watchlist~~ done (D-024, AKC): 297 breeds, 241 with a watchlist (1,089 conditions, evidence-checked
+   + reviewed), club-recommended tests for 202 breeds (all explained). Vet sources (OFA, RVC VetCompass, Merck) later
+   to confirm and add how common each condition is; need those domains allowed.
 5. Breed facts at scale for the next model's ~392 classes (drafts from FCI/RKC/CKC/AKC standards).
 6. Widen daily dog fact sources beyond AKC (Merck, vet schools, papers).
-7. Care guides: puppy milestones, exercise/grooming by size and type, seasonal safety.
+7. Care guides: ~~per-breed care tips~~ done (D-025): 1,989 tips for 296 breeds (grooming 678, exercise 615,
+   training 582 reward-based, nutrition 114 vet-safe). Seasonal safety (D-026): 402 items (heat 43, cold 61, water 37, pests 30,
+   garden 19, noise 25, disaster 34, outdoors 30, holidays 123; 16 urgent signs), every month covered, Southern
+   Hemisphere shift + Easter/Thanksgiving dates in `lib/seasonal/`.
+   Exercise by size/age dropped (covered); puppy milestones after the profile UI.
 
 Blocked on the owner: USDA `FDC_API_KEY` (31 ingredient calories → all 405 recipes); recipe image route
 (leaning AI illustrations; 405 prompts ready); vet reviewer for recipes; APBT + Patterdale via UKC by hand.

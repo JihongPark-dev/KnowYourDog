@@ -1,0 +1,1507 @@
+{
+ "breeds": {
+  "akita": [
+   {
+    "key": "bloat_gdv",
+    "condition": "Bloat (GDV)",
+    "area": "digestion",
+    "note": "Akitas are especially prone to a twisting stomach. It is an emergency, so learn the warning signs and get to a vet right away if you see them.",
+    "evidence": [
+     "Akita dogs are particularly susceptible to this condition, when the stomach twists due to a variety of reasons.",
+     "Bloat is a medical emergency, and Akita owners should learn to recognize the signs."
+    ]
+   },
+   {
+    "key": "progressive_retinal_atrophy",
+    "condition": "Progressive retinal atrophy (PRA)",
+    "area": "eyes",
+    "note": "An adult-onset disease of the retina that gradually leads to blindness; ask the breeder about the parents' screening.",
+    "evidence": [
+     "Akitas may have progressive retinal atrophy (PRA). This adult-onset condition gradually leads to the degeneration of the retina causing blindness and cataracts."
+    ]
+   },
+   {
+    "key": "hip_dysplasia",
+    "condition": "Hip dysplasia",
+    "area": "joints_bones",
+    "note": "Poorly formed hip joints can lead to soreness and arthritis. Ask the breeder about the parents' hip screening.",
+    "evidence": [
+     "hip dysplasia, a malformation of the hip joints that can cause pain and arthritis"
+    ]
+   },
+   {
+    "key": "hypothyroidism",
+    "condition": "Thyroid problems",
+    "area": "hormones",
+    "note": "Thyroid disorders are among the concerns breeders test for in Akitas; your vet can test thyroid function if you have concerns.",
+    "evidence": [
+     "tests his or her breeding stock for health concerns such as eye and thyroid disorders"
+    ]
+   }
+  ],
+  "american-foxhound": [
+   {
+    "key": "hip_dysplasia",
+    "condition": "Hip dysplasia",
+    "area": "joints_bones",
+    "note": "Seen in some Foxhounds, though not a widespread problem. Breeders screen parents for it.",
+    "evidence": [
+     "Some American Foxhounds have been know to have hip dysplasia and ear infections but not enough to call it a chronic problem in the breed."
+    ]
+   },
+   {
+    "key": "bleeding_disorder",
+    "condition": "Platelet bleeding disorder (thrombocytopathy)",
+    "area": "blood",
+    "note": "Occasionally the blood platelets don't work well, so small scrapes may bleed more or longer than expected. Mention it to your vet before surgery.",
+    "evidence": [
+     "some have occasionally suffered from thrombocytopathy which is caused by poorly functioning platelets and results in abnormal or excessive bleeding from minor scrapes"
+    ]
+   },
+   {
+    "key": "ear_infections",
+    "condition": "Ear infections",
+    "area": "ears",
+    "note": "Long ears trap debris and wax. Check them often and keep them clean to help head off infections.",
+    "evidence": [
+     "Long-eared breeds can develop ear infections, and a Foxhound's ears should be checked regularly to remove foreign matter and avoid a buildup of wax."
+    ]
+   }
+  ],
+  "appenzeller-sennenhund": [],
+  "azawakh": [
+   {
+    "key": "hypothyroidism",
+    "condition": "Underactive thyroid (hypothyroidism)",
+    "area": "hormones",
+    "note": "One of the conditions breeders screen for in this breed; your vet can test thyroid function if you have concerns.",
+    "evidence": [
+     "a responsible breeder will screen breeding stock for health issues such as hypothyroidism, seizures, cardiac problems, and autoimmune-mediated disease"
+    ]
+   },
+   {
+    "key": "epilepsy",
+    "condition": "Seizures",
+    "area": "brain_nerves",
+    "note": "Seizures are on the breed's screening list. If your dog ever has one, note what happened and contact your vet.",
+    "evidence": [
+     "a responsible breeder will screen breeding stock for health issues such as hypothyroidism, seizures, cardiac problems, and autoimmune-mediated disease"
+    ]
+   },
+   {
+    "key": "heart_disease",
+    "condition": "Heart problems",
+    "area": "heart",
+    "note": "Cardiac issues are among the concerns breeders check for; routine vet checkups help catch changes early.",
+    "evidence": [
+     "a responsible breeder will screen breeding stock for health issues such as hypothyroidism, seizures, cardiac problems, and autoimmune-mediated disease"
+    ]
+   },
+   {
+    "key": "autoimmune_disease",
+    "condition": "Autoimmune disease",
+    "area": "immune",
+    "note": "Immune-system disorders are on the breed's screening list. Ask the breeder about the parents' health history.",
+    "evidence": [
+     "a responsible breeder will screen breeding stock for health issues such as hypothyroidism, seizures, cardiac problems, and autoimmune-mediated disease"
+    ]
+   }
+  ],
+  "bavarian-mountain-scent-hound": [
+   {
+    "key": "hip_dysplasia",
+    "condition": "Hip dysplasia",
+    "area": "joints_bones",
+    "note": "Breeders screen for loose or malformed hips in this otherwise healthy breed. Ask about the parents' results.",
+    "evidence": [
+     "Responsible breeders screen their stock for health concerns such as hip dysplasia and epilepsy."
+    ]
+   },
+   {
+    "key": "epilepsy",
+    "condition": "Epilepsy",
+    "area": "brain_nerves",
+    "note": "Epilepsy is a screening concern for the breed; ask about the parents and call your vet if you ever see a seizure.",
+    "evidence": [
+     "Responsible breeders screen their stock for health concerns such as hip dysplasia and epilepsy."
+    ]
+   }
+  ],
+  "belgian-malinois": [
+   {
+    "key": "hip_dysplasia",
+    "condition": "Hip dysplasia",
+    "area": "joints_bones",
+    "note": "Breeders screen the parents' hips; ask the breeder for the results.",
+    "evidence": [
+     "a responsible breeder will screen breeding stock for health conditions such as hip and elbow dysplasia and certain eye problems"
+    ]
+   },
+   {
+    "key": "elbow_dysplasia",
+    "condition": "Elbow dysplasia",
+    "area": "joints_bones",
+    "note": "Elbows are screened along with hips; ask the breeder for the results.",
+    "evidence": [
+     "a responsible breeder will screen breeding stock for health conditions such as hip and elbow dysplasia and certain eye problems"
+    ]
+   },
+   {
+    "key": "eye_disease",
+    "condition": "Eye problems",
+    "area": "eyes",
+    "note": "Certain eye conditions are on the breed's screening list; ask about the parents' eye results.",
+    "evidence": [
+     "a responsible breeder will screen breeding stock for health conditions such as hip and elbow dysplasia and certain eye problems"
+    ]
+   }
+  ],
+  "bichon-frise": [
+   {
+    "key": "dental_disease",
+    "condition": "Early tooth loss and gum infection",
+    "area": "teeth_mouth",
+    "note": "Bichons can lose teeth early when dental care slips. Daily brushing and vet dental checks help keep gums healthy.",
+    "evidence": [
+     "Bichons may experience early tooth loss or complications from gum infection if dental care and regular tooth brushing are not a priority."
+    ]
+   },
+   {
+    "key": "allergies",
+    "condition": "Allergies (skin and flea)",
+    "area": "skin_coat",
+    "note": "Allergies, including skin reactions and flea allergy, can occur; ask your vet if you have concerns.",
+    "evidence": [
+     "Other health problems are allergies, including skin reactions and flea allergy"
+    ]
+   },
+   {
+    "key": "bladder_infections",
+    "condition": "Bladder infections",
+    "area": "kidney_urinary",
+    "note": "Bladder infections are among the conditions breeders screen for; ask your vet if you have concerns.",
+    "evidence": [
+     "a responsible breeder will screen breeding stock for health conditions such as allergies, bladder infections, luxating patella, and cataracts and other eye diseases"
+    ]
+   },
+   {
+    "key": "ear_infections",
+    "condition": "Ear infections",
+    "area": "ears",
+    "note": "Hair in the ear canal can hold dirt and moisture. Regular cleaning helps prevent infections.",
+    "evidence": [
+     "ear infections if the ear canal is not kept clean and free of hair",
+     "To avoid ear infections, regular ear cleaning is recommended."
+    ]
+   },
+   {
+    "key": "luxating_patella",
+    "condition": "Slipping kneecaps (luxating patella)",
+    "area": "joints_bones",
+    "note": "Weak knee joints can let the kneecap slip; breeders screen for it, so ask for the parents' results.",
+    "evidence": [
+     "weakness in knee joints (patellar luxation)"
+    ]
+   },
+   {
+    "key": "cataracts",
+    "condition": "Cataracts and other eye disease",
+    "area": "eyes",
+    "note": "Inherited cataracts and other eye diseases can occur; ask about the parents' eye results.",
+    "evidence": [
+     "genetic cataracts and other eye disease"
+    ]
+   }
+  ],
+  "bluetick-coonhound": [
+   {
+    "key": "bloat_gdv",
+    "condition": "Bloat (GDV)",
+    "area": "digestion",
+    "note": "Deep-chested dogs like this one can suffer a swollen, twisting stomach. Learn the signs and treat it as an emergency.",
+    "evidence": [
+     "Any deep-chested dog may be susceptible to bloat, a sudden and life-threatening condition where the stomach distends and can also twist, cutting off blood supply to organs."
+    ]
+   },
+   {
+    "key": "ear_infections",
+    "condition": "Ear infections",
+    "area": "ears",
+    "note": "The low-hanging ears should get a daily check for signs of infection.",
+    "evidence": [
+     "The Bluetick's low-hanging ears should be checked daily for any signs of infection."
+    ]
+   }
+  ],
+  "borzoi": [
+   {
+    "key": "bloat_gdv",
+    "condition": "Bloat (GDV)",
+    "area": "digestion",
+    "note": "As a large, deep-chested breed, the Borzoi can get a swollen, twisted stomach. Know the signs and act fast.",
+    "evidence": [
+     "Like other large and deep-chested dogs, they can experience bloat, a sudden and life-threatening stomach condition.",
+     "Bloat and torsion are also seen in any large, deep-chested breed."
+    ]
+   },
+   {
+    "key": "anesthesia_sensitivity",
+    "condition": "Anesthesia sensitivity",
+    "area": "other",
+    "note": "With so little body fat, Borzoi handle some anesthetics differently. Remind your vet before any surgery.",
+    "evidence": [
+     "Sighthounds, including Borzoi, are more sensitive to anesthesia than other breeds.",
+     "Some Borzoi are very sensitive to certain types of anesthesia, and if your Borzoi has to have surgery, your vet needs to be aware of this."
+    ]
+   },
+   {
+    "key": "osteosarcoma",
+    "condition": "Bone cancer (osteosarcoma)",
+    "area": "cancer",
+    "note": "Giant breeds can develop bone cancer; regular checkups give your vet a chance to spot problems early.",
+    "evidence": [
+     "Being a giant breed, they can develop osteosarcoma (bone cancer) or heart problems."
+    ]
+   },
+   {
+    "key": "heart_disease",
+    "condition": "Heart problems",
+    "area": "heart",
+    "note": "Heart issues can show up in this giant breed; regular vet checkups help spot them.",
+    "evidence": [
+     "Being a giant breed, they can develop osteosarcoma (bone cancer) or heart problems."
+    ]
+   },
+   {
+    "key": "hip_dysplasia",
+    "condition": "Hip dysplasia",
+    "area": "joints_bones",
+    "note": "Breeders screen hips; ask about the parents' results.",
+    "evidence": [
+     "a responsible breeder will screen breeding stock for health conditions such as elbow and hip dysplasia, osteochondritis dissecans, and progressive retinal atrophy"
+    ]
+   },
+   {
+    "key": "osteochondritis_dissecans",
+    "condition": "Joint cartilage defect (OCD)",
+    "area": "joints_bones",
+    "note": "A joint cartilage problem that breeders screen for; ask about the parents' results.",
+    "evidence": [
+     "a responsible breeder will screen breeding stock for health conditions such as elbow and hip dysplasia, osteochondritis dissecans, and progressive retinal atrophy"
+    ]
+   },
+   {
+    "key": "progressive_retinal_atrophy",
+    "condition": "Progressive retinal atrophy (PRA)",
+    "area": "eyes",
+    "note": "An inherited eye disease breeders screen for; ask about the parents' eye results.",
+    "evidence": [
+     "a responsible breeder will screen breeding stock for health conditions such as elbow and hip dysplasia, osteochondritis dissecans, and progressive retinal atrophy"
+    ]
+   },
+   {
+    "key": "elbow_dysplasia",
+    "condition": "Elbow dysplasia",
+    "area": "joints_bones",
+    "note": "Elbow joint problems are screened for in the breed; ask about the parents' results.",
+    "evidence": [
+     "a responsible breeder will screen breeding stock for health conditions such as elbow and hip dysplasia"
+    ]
+   }
+  ],
+  "bracco-italiano": [
+   {
+    "key": "hip_dysplasia",
+    "condition": "Hip dysplasia",
+    "area": "joints_bones",
+    "note": "Hips are screened by breeders. Puppies grow fast: balanced food and no hard-surface running or repeated jumping until about a year old help.",
+    "evidence": [
+     "responsible breeders screen their stock for health conditions such as hip and elbow dysplasia",
+     "should not be run on hard surfaces such as on concrete or perform repeated high-impact exercises until at least one year of age"
+    ]
+   },
+   {
+    "key": "entropion",
+    "condition": "Inward-rolling eyelids (entropion)",
+    "area": "eyes",
+    "note": "Eyelids that turn inward are on the breed's eye screening list; ask about the parents' eye results.",
+    "evidence": [
+     "eye anomalies such as entropion, ectropion, and cataracts"
+    ]
+   },
+   {
+    "key": "ectropion",
+    "condition": "Outward-drooping eyelids (ectropion)",
+    "area": "eyes",
+    "note": "Eyelids that droop outward are on the breed's eye screening list; ask about the parents' eye results.",
+    "evidence": [
+     "eye anomalies such as entropion, ectropion, and cataracts"
+    ]
+   },
+   {
+    "key": "cataracts",
+    "condition": "Cataracts",
+    "area": "eyes",
+    "note": "Cataracts are on the breed's eye screening list; ask about the parents' eye results.",
+    "evidence": [
+     "eye anomalies such as entropion, ectropion, and cataracts"
+    ]
+   },
+   {
+    "key": "kidney_disease",
+    "condition": "Kidney disease (renal amyloidosis)",
+    "area": "kidney_urinary",
+    "note": "A kidney disorder breeders screen for; ask about the parents' results and your vet if you have concerns.",
+    "evidence": [
+     "kidney disorders such as renal amyloidosis"
+    ]
+   },
+   {
+    "key": "ear_infections",
+    "condition": "Ear infections",
+    "area": "ears",
+    "note": "Long, hanging ears need checking for infection; clean them once or twice a week with a cleaner your vet recommends.",
+    "evidence": [
+     "Check the Bracco's long, pendulous ears for ear infections, and use a veterinarian-recommended ear cleaner once or twice weekly to keep the ear clean and dry to prevent infections."
+    ]
+   },
+   {
+    "key": "elbow_dysplasia",
+    "condition": "Elbow dysplasia",
+    "area": "joints_bones",
+    "note": "Elbow joint problems are screened for in the breed; ask about the parents' results.",
+    "evidence": [
+     "responsible breeders screen their stock for health conditions such as hip and elbow dysplasia"
+    ]
+   }
+  ],
+  "brittany": [
+   {
+    "key": "hip_dysplasia",
+    "condition": "Hip dysplasia",
+    "area": "joints_bones",
+    "note": "One of the few health concerns in this hardy breed. Ask the breeder about hip screening of the parents.",
+    "evidence": [
+     "A responsible breeder will screen breeding stock for health concerns such as hip dysplasia and eye disease."
+    ]
+   },
+   {
+    "key": "eye_disease",
+    "condition": "Eye disease",
+    "area": "eyes",
+    "note": "Eye disease is a concern breeders screen for; ask about the parents' eye results.",
+    "evidence": [
+     "Like all breeds there may be some health issues, like hip dysplasia or eye diseases."
+    ]
+   }
+  ],
+  "cairn-terrier": [
+   {
+    "key": "luxating_patella",
+    "condition": "Slipping kneecaps (luxating patella)",
+    "area": "joints_bones",
+    "note": "The kneecap can slide out of place; ask your vet if you have concerns.",
+    "evidence": [
+     "But like all breeds there may be some health issues, like patellar luxation, eye and cardiac disease."
+    ]
+   },
+   {
+    "key": "eye_disease",
+    "condition": "Eye disease",
+    "area": "eyes",
+    "note": "Eye problems can appear in Cairns; ask your vet about any changes in the eyes.",
+    "evidence": [
+     "But like all breeds there may be some health issues, like patellar luxation, eye and cardiac disease."
+    ]
+   },
+   {
+    "key": "heart_disease",
+    "condition": "Heart disease",
+    "area": "heart",
+    "note": "Heart issues are listed among breed concerns; routine checkups help catch them early.",
+    "evidence": [
+     "But like all breeds there may be some health issues, like patellar luxation, eye and cardiac disease."
+    ]
+   }
+  ],
+  "carolina-dog": [
+   {
+    "key": "mdr1_drug_sensitivity",
+    "condition": "Sensitivity to some parasite medicines",
+    "area": "other",
+    "note": "Some Carolina Dogs react badly to certain antiparasitic medicines. Talk with your vet before giving any.",
+    "evidence": [
+     "Recent studies have shown that some are ivermectin sensitive, so discuss this with your veterinarian before administering any antiparasitic medications."
+    ]
+   }
+  ],
+  "chesapeake-bay-retriever": [
+   {
+    "key": "hip_dysplasia",
+    "condition": "Hip dysplasia",
+    "area": "joints_bones",
+    "note": "A main concern in this large breed. Ask the breeder for hip X-ray results on both parents.",
+    "evidence": [
+     "As in most large breeds, hip dysplasia is a health concern in the Chesapeake."
+    ]
+   },
+   {
+    "key": "progressive_retinal_atrophy",
+    "condition": "Progressive retinal atrophy (PRA)",
+    "area": "eyes",
+    "note": "PRCD is the most common form of this inherited eye disease in the breed; ask whether the parents had the genetic test.",
+    "evidence": [
+     "Genetic testing of breeding stock should also be done for Progressive Rod-Cone Degeneration (PRCD), which is the most common form of Progressive Retinal Atrophy (PRA) in the Chesapeake."
+    ]
+   },
+   {
+    "key": "eye_disease",
+    "condition": "Inherited eye problems",
+    "area": "eyes",
+    "note": "Other inherited eye issues are reduced by eye exams on breeding dogs; ask about the parents' exams.",
+    "evidence": [
+     "The possibility of inherited eye problems is minimized by examinations by certified veterinarian ophthalmologists."
+    ]
+   }
+  ],
+  "cirneco-delletna": [],
+  "curly-coated-retriever": [
+   {
+    "key": "bloat_gdv",
+    "condition": "Bloat (GDV)",
+    "area": "digestion",
+    "note": "Curlies can get a swollen, twisted stomach. Learn the signs and get to a vet quickly if it happens.",
+    "evidence": [
+     "The breed is also susceptible to gastric dilatation volvulus (GDV), a life-threatening stomach condition also known as bloat."
+    ]
+   },
+   {
+    "key": "cancer",
+    "condition": "Cancer",
+    "area": "cancer",
+    "note": "Cancer is noted as a concern in the breed; regular checkups give your vet a chance to spot problems early.",
+    "evidence": [
+     "There are some cancer concerns."
+    ]
+   },
+   {
+    "key": "hip_dysplasia",
+    "condition": "Hip dysplasia",
+    "area": "joints_bones",
+    "note": "Breeders screen hips carefully; ask about the parents' results.",
+    "evidence": [
+     "Like all breeds there may be some health issues, like hip dysplasia, cardiac and eye disease."
+    ]
+   },
+   {
+    "key": "heart_disease",
+    "condition": "Heart disease",
+    "area": "heart",
+    "note": "Hearts are among what breeders screen; regular checkups help spot any change.",
+    "evidence": [
+     "Like all breeds there may be some health issues, like hip dysplasia, cardiac and eye disease."
+    ]
+   },
+   {
+    "key": "eye_disease",
+    "condition": "Eye disease",
+    "area": "eyes",
+    "note": "Eyes are screened in breeding dogs; ask about the parents' eye results.",
+    "evidence": [
+     "Like all breeds there may be some health issues, like hip dysplasia, cardiac and eye disease."
+    ]
+   }
+  ],
+  "deutscher-wachtelhund": [],
+  "dutch-shepherd": [
+   {
+    "key": "hip_dysplasia",
+    "condition": "Hip dysplasia",
+    "area": "joints_bones",
+    "note": "Hips should be screened in every coat type; ask the breeder for results.",
+    "evidence": [
+     "Breeders should screen for hip dysplasia in all coat types."
+    ]
+   },
+   {
+    "key": "hypothyroidism",
+    "condition": "Thyroid problems (long-haired)",
+    "area": "hormones",
+    "note": "Long-haired Dutch Shepherds are screened for thyroid issues; your vet can test thyroid function if you have concerns.",
+    "evidence": [
+     "The long-haired types should also be screened for thyroid issues, and the rough-haired for goniodysplasia."
+    ]
+   },
+   {
+    "key": "goniodysplasia",
+    "condition": "Eye drainage defect (goniodysplasia)",
+    "area": "eyes",
+    "note": "Rough-haired dogs are screened for a drainage-angle defect in the eye. Ask about the parents' eye tests.",
+    "evidence": [
+     "The long-haired types should also be screened for thyroid issues, and the rough-haired for goniodysplasia."
+    ]
+   }
+  ],
+  "entlebucher-mountain-dog": [
+   {
+    "key": "entlebucher_urinary_syndrome",
+    "condition": "Misplaced ureter (Entlebucher urinary syndrome)",
+    "area": "kidney_urinary",
+    "note": "A breed-linked problem where the tube from kidney to bladder sits in the wrong place; ask the breeder and your vet about it.",
+    "evidence": [
+     "One issue found in the breed is Entlebucher urinary syndrome, a condition involving the misplacement of the ureter."
+    ]
+   },
+   {
+    "key": "hip_dysplasia",
+    "condition": "Hip dysplasia",
+    "area": "joints_bones",
+    "note": "Has been seen in the breed. Ask the breeder about hip screening of the parents.",
+    "evidence": [
+     "Other conditions that have occurred in the breed include hip dysplasia, luxating patellas, and some eye disorders."
+    ]
+   },
+   {
+    "key": "luxating_patella",
+    "condition": "Slipping kneecaps (luxating patella)",
+    "area": "joints_bones",
+    "note": "The kneecap can slip out of place; ask the breeder about the parents' screening.",
+    "evidence": [
+     "Other conditions that have occurred in the breed include hip dysplasia, luxating patellas, and some eye disorders."
+    ]
+   },
+   {
+    "key": "eye_disease",
+    "condition": "Eye disorders",
+    "area": "eyes",
+    "note": "Some eye problems have occurred in the breed; ask about the parents' eye screening.",
+    "evidence": [
+     "Other conditions that have occurred in the breed include hip dysplasia, luxating patellas, and some eye disorders."
+    ]
+   }
+  ],
+  "flat-coated-retriever": [
+   {
+    "key": "hip_dysplasia",
+    "condition": "Hip dysplasia",
+    "area": "joints_bones",
+    "note": "Can occur in the breed. Ask the breeder about the parents' hip screening.",
+    "evidence": [
+     "Like all breeds there may be some health issues, like hip dysplasia and eye disease."
+    ]
+   },
+   {
+    "key": "eye_disease",
+    "condition": "Eye disease",
+    "area": "eyes",
+    "note": "Eye problems can appear; ask your vet about any changes in the eyes.",
+    "evidence": [
+     "Like all breeds there may be some health issues, like hip dysplasia and eye disease."
+    ]
+   }
+  ],
+  "german-shorthaired-pointer": [
+   {
+    "key": "bloat_gdv",
+    "condition": "Bloat (GDV)",
+    "area": "digestion",
+    "note": "GSPs can get a sudden swollen, twisted stomach. Learn the signs and treat it as an emergency.",
+    "evidence": [
+     "GSPs can also be affected by bloat, a life-threatening condition where the stomach suddenly distends and often twists as well."
+    ]
+   },
+   {
+    "key": "hip_dysplasia",
+    "condition": "Hip dysplasia",
+    "area": "joints_bones",
+    "note": "A known concern in the breed; ask about the parents' hip screening.",
+    "evidence": [
+     "Among these are hip dysplasia, eye conditions such as progressive retinal atrophy, and certain heart diseases."
+    ]
+   },
+   {
+    "key": "progressive_retinal_atrophy",
+    "condition": "Progressive retinal atrophy (PRA)",
+    "area": "eyes",
+    "note": "An inherited eye disease that GSPs can be prone to; ask about the parents' eye screening.",
+    "evidence": [
+     "Among these are hip dysplasia, eye conditions such as progressive retinal atrophy, and certain heart diseases."
+    ]
+   },
+   {
+    "key": "heart_disease",
+    "condition": "Heart disease (incl. congenital)",
+    "area": "heart",
+    "note": "Some heart conditions, including ones present from birth, occur in GSPs. Regular vet checks help find them.",
+    "evidence": [
+     "Like all breeds there may be some health issues, like hip dysplasia, eye disease and congenital cardiac disease."
+    ]
+   }
+  ],
+  "gordon-setter": [
+   {
+    "key": "bloat_gdv",
+    "condition": "Bloat (GDV)",
+    "area": "digestion",
+    "note": "A sudden stomach emergency that can happen in Gordons. Know the signs and what to do.",
+    "evidence": [
+     "bloat, a sudden, life-threatening stomach condition, can occur in the breed",
+     "Gordon owners should learn the signs of bloat and what to do should they occur."
+    ]
+   },
+   {
+    "key": "hip_dysplasia",
+    "condition": "Hip dysplasia",
+    "area": "joints_bones",
+    "note": "Hips are screened by breeders; ask about the parents' results.",
+    "evidence": [
+     "Like all breeds there may be some health issues, like hip and elbow dysplasia and eye disease."
+    ]
+   },
+   {
+    "key": "elbow_dysplasia",
+    "condition": "Elbow dysplasia",
+    "area": "joints_bones",
+    "note": "Elbows are screened too; ask about the parents' results.",
+    "evidence": [
+     "Like all breeds there may be some health issues, like hip and elbow dysplasia and eye disease."
+    ]
+   },
+   {
+    "key": "eye_disease",
+    "condition": "Eye disease",
+    "area": "eyes",
+    "note": "Eye conditions can occur; ask your vet about any changes in the eyes or vision.",
+    "evidence": [
+     "Like all breeds there may be some health issues, like hip and elbow dysplasia and eye disease."
+    ]
+   }
+  ],
+  "hamiltonstovare": [
+   {
+    "key": "heat_sensitivity",
+    "condition": "Heat sensitivity",
+    "area": "heat",
+    "note": "Hamiltonstovare don't cope well with heat. Keep outdoor time short on warm days above about 80 degrees F.",
+    "evidence": [
+     "They are also sensitive to heat and cannot be outside for long periods of time in temperatures over 80 degrees."
+    ]
+   },
+   {
+    "key": "hip_dysplasia",
+    "condition": "Hip dysplasia",
+    "area": "joints_bones",
+    "note": "Rare in the breed. Avoid heavy exercise in puppies until the growth plates close.",
+    "evidence": [
+     "Hamiltonstovare can get hip dysplasia and epilepsy, but it rarely happens.",
+     "Care should be taken to not over-exercise them before their growth plates have closed."
+    ]
+   },
+   {
+    "key": "epilepsy",
+    "condition": "Epilepsy",
+    "area": "brain_nerves",
+    "note": "Rarely seen, but possible; call your vet if you ever see a seizure.",
+    "evidence": [
+     "Hamiltonstovare can get hip dysplasia and epilepsy, but it rarely happens."
+    ]
+   }
+  ],
+  "ibizan-hound": [
+   {
+    "key": "hip_dysplasia",
+    "condition": "Hip dysplasia",
+    "area": "joints_bones",
+    "note": "One of the breed's known concerns; ask the breeder about hip screening.",
+    "evidence": [
+     "These include hip dysplasia, eye disease, autoimmune thyroiditis, and congenital deafness."
+    ]
+   },
+   {
+    "key": "eye_disease",
+    "condition": "Eye disease",
+    "area": "eyes",
+    "note": "Eye problems can occur; ask your vet about any changes in the eyes.",
+    "evidence": [
+     "These include hip dysplasia, eye disease, autoimmune thyroiditis, and congenital deafness."
+    ]
+   },
+   {
+    "key": "hypothyroidism",
+    "condition": "Autoimmune thyroiditis",
+    "area": "hormones",
+    "note": "The immune system can attack the thyroid; your vet can test thyroid function if you have concerns.",
+    "evidence": [
+     "These include hip dysplasia, eye disease, autoimmune thyroiditis, and congenital deafness."
+    ]
+   },
+   {
+    "key": "deafness",
+    "condition": "Deafness from birth",
+    "area": "ears",
+    "note": "Some puppies are born deaf; ask the breeder about the parents and the puppy's hearing.",
+    "evidence": [
+     "These include hip dysplasia, eye disease, autoimmune thyroiditis, and congenital deafness."
+    ]
+   }
+  ],
+  "irish-wolfhound": [
+   {
+    "key": "bloat_gdv",
+    "condition": "Bloat (GDV)",
+    "area": "digestion",
+    "note": "Large, deep-chested dogs can suffer a sudden swollen belly. Learn the signs and act fast.",
+    "evidence": [
+     "Like other large and deep-chested breeds, Wolfhounds can experience bloat, a sudden and life-threatening swelling of the abdomen"
+    ]
+   },
+   {
+    "key": "heart_disease",
+    "condition": "Heart disease",
+    "area": "heart",
+    "note": "Heart problems are a breed concern; a yearly exam that includes an EKG is suggested.",
+    "evidence": [
+     "Responsible breeders will screen their breeding stock for health and genetic conditions such as pneumonia, heart disease, certain cancers and liver shunt.",
+     "An annual examination, preferably by a veterinarian familiar with sighthounds, is recommended and should include an EKG."
+    ]
+   },
+   {
+    "key": "pneumonia",
+    "condition": "Pneumonia",
+    "area": "breathing",
+    "note": "Pneumonia is among the breed's listed concerns; ask your vet if you have concerns.",
+    "evidence": [
+     "Responsible breeders will screen their breeding stock for health and genetic conditions such as pneumonia, heart disease, certain cancers and liver shunt."
+    ]
+   },
+   {
+    "key": "cancer",
+    "condition": "Certain cancers",
+    "area": "cancer",
+    "note": "Some cancers are a breed concern; regular checkups give your vet a chance to spot problems early.",
+    "evidence": [
+     "Responsible breeders will screen their breeding stock for health and genetic conditions such as pneumonia, heart disease, certain cancers and liver shunt."
+    ]
+   },
+   {
+    "key": "liver_shunt",
+    "condition": "Liver shunt",
+    "area": "liver",
+    "note": "A blood vessel problem that bypasses the liver; breeders screen for it, so ask about the parents.",
+    "evidence": [
+     "Responsible breeders will screen their breeding stock for health and genetic conditions such as pneumonia, heart disease, certain cancers and liver shunt."
+    ]
+   },
+   {
+    "key": "hip_dysplasia",
+    "condition": "Hip dysplasia",
+    "area": "joints_bones",
+    "note": "Hip joint problems can occur in the breed; ask about the parents' screening.",
+    "evidence": [
+     "Like all breeds there may be some health issues, like hip and elbow dysplasia, eye disease and cardiac disease."
+    ]
+   },
+   {
+    "key": "elbow_dysplasia",
+    "condition": "Elbow dysplasia",
+    "area": "joints_bones",
+    "note": "Elbow joint problems are listed among the breed's possible issues; ask about the parents' screening.",
+    "evidence": [
+     "Like all breeds there may be some health issues, like hip and elbow dysplasia, eye disease and cardiac disease."
+    ]
+   },
+   {
+    "key": "eye_disease",
+    "condition": "Eye disease",
+    "area": "eyes",
+    "note": "Eye disease is listed among the breed's possible issues; ask your vet about any changes in the eyes.",
+    "evidence": [
+     "Like all breeds there may be some health issues, like hip and elbow dysplasia, eye disease and cardiac disease."
+    ]
+   }
+  ],
+  "japanese-terrier": [
+   {
+    "key": "luxating_patella",
+    "condition": "Slipping kneecaps (luxating patella)",
+    "area": "joints_bones",
+    "note": "Kneecaps that slip are a screening concern; ask about the parents' results.",
+    "evidence": [
+     "responsible breeders test their stock for health conditions such as patellar luxation and Legg-Calve-Perthes disease"
+    ]
+   },
+   {
+    "key": "legg_calve_perthes",
+    "condition": "Hip bone degeneration (Legg-Calve-Perthes)",
+    "area": "joints_bones",
+    "note": "A hip condition breeders test for; ask about the parents' results and your vet if you have concerns.",
+    "evidence": [
+     "responsible breeders test their stock for health conditions such as patellar luxation and Legg-Calve-Perthes disease"
+    ]
+   }
+  ],
+  "komondor": [
+   {
+    "key": "bloat_gdv",
+    "condition": "Bloat (GDV)",
+    "area": "digestion",
+    "note": "Like many large dogs, the Komondor can get a swollen, sometimes twisted stomach. Know the signs and move quickly.",
+    "evidence": [
+     "As with many large dogs, the Komondor can develop bloat, a sudden, life-threatening enlargement of the stomach sometimes accompanied by twisting."
+    ]
+   },
+   {
+    "key": "hip_dysplasia",
+    "condition": "Hip dysplasia",
+    "area": "joints_bones",
+    "note": "Breeding dogs should be certified free of it; ask the breeder for proof.",
+    "evidence": [
+     "Responsible breeders have breeding stock certified by the Orthopedic Foundation for Animals (OFA) as being free of hip dysplasia."
+    ]
+   },
+   {
+    "key": "eye_disease",
+    "condition": "Eye disease",
+    "area": "eyes",
+    "note": "Eye health is certified in breeding dogs; ask your vet about any eye changes.",
+    "evidence": [
+     "Like all breeds there may be some health issues, like hip dysplasia and eye disease."
+    ]
+   }
+  ],
+  "lakeland-terrier": [],
+  "lowchen": [
+   {
+    "key": "hip_dysplasia",
+    "condition": "Hip dysplasia",
+    "area": "joints_bones",
+    "note": "Hips are among the breed's screening concerns; ask for the parents' certificates.",
+    "evidence": [
+     "Responsible breeders screen their stock for health conditions such as hip dysplasia, patellar luxation (slipped stifle), cataracts, and progressive retinal atrophy."
+    ]
+   },
+   {
+    "key": "luxating_patella",
+    "condition": "Slipping kneecaps (luxating patella)",
+    "area": "joints_bones",
+    "note": "The kneecap can slip out of place; ask for the parents' certificates.",
+    "evidence": [
+     "Responsible breeders screen their stock for health conditions such as hip dysplasia, patellar luxation (slipped stifle), cataracts, and progressive retinal atrophy."
+    ]
+   },
+   {
+    "key": "cataracts",
+    "condition": "Cataracts",
+    "area": "eyes",
+    "note": "Cataracts are among the breed's screening concerns; ask for the parents' certificates.",
+    "evidence": [
+     "Responsible breeders screen their stock for health conditions such as hip dysplasia, patellar luxation (slipped stifle), cataracts, and progressive retinal atrophy."
+    ]
+   },
+   {
+    "key": "progressive_retinal_atrophy",
+    "condition": "Progressive retinal atrophy (PRA)",
+    "area": "eyes",
+    "note": "An inherited eye disease breeders screen for; ask for the parents' certificates.",
+    "evidence": [
+     "Responsible breeders screen their stock for health conditions such as hip dysplasia, patellar luxation (slipped stifle), cataracts, and progressive retinal atrophy."
+    ]
+   }
+  ],
+  "miniature-american-shepherd": [],
+  "neapolitan-mastiff": [
+   {
+    "key": "cherry_eye",
+    "condition": "Cherry eye",
+    "area": "eyes",
+    "note": "Red, swollen tissue may pop up in the eye's inner corner. It looks alarming but usually leaves no lasting harm; a vet can fix it.",
+    "evidence": [
+     "One minor problem that often occurs is \"cherry eye,\" where tissue in the corner of the eye becomes red and inflamed.",
+     "In the vast majority of cases, there is no permanent damage."
+    ]
+   },
+   {
+    "key": "bloat_gdv",
+    "condition": "Bloat (GDV)",
+    "area": "digestion",
+    "note": "Deep-chested giants can get a sudden stomach emergency. Learn the signs and what to do.",
+    "evidence": [
+     "Bloat is a sudden, life-threatening condition that can affect all deep-chested dogs."
+    ]
+   },
+   {
+    "key": "hip_dysplasia",
+    "condition": "Hip dysplasia",
+    "area": "joints_bones",
+    "note": "Hip joint problems can occur; ask about the parents' screening.",
+    "evidence": [
+     "Like all breeds there may be some health issues, like hip and elbow dysplasia, eye disease, and cardiac disease."
+    ]
+   },
+   {
+    "key": "panosteitis",
+    "condition": "Growing pains (panosteitis)",
+    "area": "joints_bones",
+    "note": "Mastini grow very fast in their first year and can have temporary growing pains; ask your vet if you have concerns.",
+    "evidence": [
+     "Young Mastini grow very rapidly for the first year or so, and they can develop temporary problems related to this rapid growth, such as panosteitis (growing pains)."
+    ]
+   },
+   {
+    "key": "heart_disease",
+    "condition": "Heart disease",
+    "area": "heart",
+    "note": "Cardiac problems are listed among breed concerns; regular checkups help.",
+    "evidence": [
+     "Like all breeds there may be some health issues, like hip and elbow dysplasia, eye disease, and cardiac disease."
+    ]
+   },
+   {
+    "key": "elbow_dysplasia",
+    "condition": "Elbow dysplasia",
+    "area": "joints_bones",
+    "note": "Elbow joint problems are listed among the breed's possible issues; ask about the parents' screening.",
+    "evidence": [
+     "Like all breeds there may be some health issues, like hip and elbow dysplasia, eye disease, and cardiac disease."
+    ]
+   },
+   {
+    "key": "eye_disease",
+    "condition": "Eye disease",
+    "area": "eyes",
+    "note": "Eye disease is listed among the breed's possible issues; ask your vet about any changes in the eyes.",
+    "evidence": [
+     "Like all breeds there may be some health issues, like hip and elbow dysplasia, eye disease, and cardiac disease."
+    ]
+   }
+  ],
+  "norwegian-buhund": [
+   {
+    "key": "hip_dysplasia",
+    "condition": "Hip dysplasia",
+    "area": "joints_bones",
+    "note": "Breeders screen for it; ask to see the parents' hip results.",
+    "evidence": [
+     "Responsible breeders screen their breeding stock for health conditions such as hip dysplasia, von Willebrand's disease, and eye disease."
+    ]
+   },
+   {
+    "key": "von_willebrand_disease",
+    "condition": "Bleeding disorder (von Willebrand's)",
+    "area": "blood",
+    "note": "An inherited clotting problem that can cause extra bleeding. Let your vet know before any surgery.",
+    "evidence": [
+     "Responsible breeders screen their breeding stock for health conditions such as hip dysplasia, von Willebrand's disease, and eye disease."
+    ]
+   },
+   {
+    "key": "eye_disease",
+    "condition": "Eye disease",
+    "area": "eyes",
+    "note": "Eye conditions are on the screening list; ask your vet about any eye changes.",
+    "evidence": [
+     "Responsible breeders screen their breeding stock for health conditions such as hip dysplasia, von Willebrand's disease, and eye disease."
+    ]
+   }
+  ],
+  "old-english-sheepdog": [
+   {
+    "key": "hip_dysplasia",
+    "condition": "Hip dysplasia",
+    "area": "joints_bones",
+    "note": "A screening concern in the breed; ask about the parents' hip results.",
+    "evidence": [
+     "Responsible breeders screen their stock for health conditions such as hip dysplasia, eye conditions (PRA and hereditary cataracts), autoimmune thyroiditis, cardiac anomalies, and hereditary deafness."
+    ]
+   },
+   {
+    "key": "eye_disease",
+    "condition": "PRA and inherited cataracts",
+    "area": "eyes",
+    "note": "PRA and inherited cataracts are screened for in the breed; ask about the parents' eye exams.",
+    "evidence": [
+     "eye conditions (PRA and hereditary cataracts)"
+    ]
+   },
+   {
+    "key": "hypothyroidism",
+    "condition": "Autoimmune thyroiditis",
+    "area": "hormones",
+    "note": "The thyroid can be attacked by the immune system; your vet can test thyroid function if you have concerns.",
+    "evidence": [
+     "Like all breeds there may be some health issues, like eye disease, auto-immune thyroiditis and hip dysplasia."
+    ]
+   },
+   {
+    "key": "heart_disease",
+    "condition": "Heart defects",
+    "area": "heart",
+    "note": "Cardiac anomalies are on the breed's screening list; routine checkups help.",
+    "evidence": [
+     "cardiac anomalies, and hereditary deafness"
+    ]
+   },
+   {
+    "key": "deafness",
+    "condition": "Inherited deafness",
+    "area": "ears",
+    "note": "Some dogs inherit hearing loss. Ask the breeder about hearing tests.",
+    "evidence": [
+     "cardiac anomalies, and hereditary deafness"
+    ]
+   },
+   {
+    "key": "mdr1_drug_sensitivity",
+    "condition": "Drug sensitivity (MDR1)",
+    "area": "other",
+    "note": "A DNA test can show whether your dog reacts badly to some common medicines; ask your vet about it.",
+    "evidence": [
+     "DNA tests are also available for drug sensitivity and exercise-induced collapse."
+    ]
+   },
+   {
+    "key": "exercise_induced_collapse",
+    "condition": "Exercise-induced collapse",
+    "area": "brain_nerves",
+    "note": "A DNA test exists for this condition; ask whether the parents were tested and talk with your vet about activity.",
+    "evidence": [
+     "DNA tests are also available for drug sensitivity and exercise-induced collapse."
+    ]
+   },
+   {
+    "key": "cerebellar_ataxia",
+    "condition": "Cerebellar ataxia",
+    "area": "brain_nerves",
+    "note": "A serious inherited nerve disease affecting balance. Breeders can avoid it with a DNA test; ask about the parents.",
+    "evidence": [
+     "Fortunately, DNA tests now exist for cerebellar ataxia and primary ciliary dyskinesia, two deadly diseases that breeders can avoid producing simply by identifying carriers and not breeding them to other carriers."
+    ]
+   }
+  ],
+  "peruvian-inca-orchid": [],
+  "pomeranian": [
+   {
+    "key": "luxating_patella",
+    "condition": "Slipping kneecaps (luxating patella)",
+    "area": "joints_bones",
+    "note": "Like other toy dogs, Poms can have knee trouble. Discourage jumps off couches and high places.",
+    "evidence": [
+     "As with other toy dogs, Pomeranians can be prone to trouble with the knees in their hind legs (patella luxation).",
+     "Try to avoid this and possible broken legs by discouraging their jumping from extraordinary heights."
+    ]
+   },
+   {
+    "key": "collapsing_trachea",
+    "condition": "Collapsing windpipe (trachea)",
+    "area": "breathing",
+    "note": "A weak windpipe is among the conditions breeders screen for; ask your vet if you have concerns.",
+    "evidence": [
+     "luxating patellas (kneecaps that slip out of place), hypothyroidism, collapsing tracheas, congestive heart failure, seizures, and alopecia X (black skin disease)"
+    ]
+   },
+   {
+    "key": "alopecia_x",
+    "condition": "Hair loss (alopecia X)",
+    "area": "skin_coat",
+    "note": "Poms can have hair loss with an unknown cause (also called black skin disease); mention any coat loss to your vet.",
+    "evidence": [
+     "This breed is also noted to have alopecia (abnormal hair loss) with unknown cause."
+    ]
+   },
+   {
+    "key": "hypothyroidism",
+    "condition": "Underactive thyroid (hypothyroidism)",
+    "area": "hormones",
+    "note": "A screening concern; your vet can test thyroid function if you have concerns.",
+    "evidence": [
+     "luxating patellas (kneecaps that slip out of place), hypothyroidism, collapsing tracheas, congestive heart failure, seizures, and alopecia X (black skin disease)"
+    ]
+   },
+   {
+    "key": "heart_disease",
+    "condition": "Congestive heart failure",
+    "area": "heart",
+    "note": "Heart failure is on the breed's screening list; your vet can check the heart at routine visits.",
+    "evidence": [
+     "luxating patellas (kneecaps that slip out of place), hypothyroidism, collapsing tracheas, congestive heart failure, seizures, and alopecia X (black skin disease)"
+    ]
+   },
+   {
+    "key": "epilepsy",
+    "condition": "Seizures",
+    "area": "brain_nerves",
+    "note": "Seizures are on the breed's screening list; call your vet if you ever see one.",
+    "evidence": [
+     "luxating patellas (kneecaps that slip out of place), hypothyroidism, collapsing tracheas, congestive heart failure, seizures, and alopecia X (black skin disease)"
+    ]
+   }
+  ],
+  "portuguese-podengo": [
+   {
+    "key": "allergies",
+    "condition": "Food and contact allergies",
+    "area": "skin_coat",
+    "note": "Podengos are screened for food and contact allergies; ask your vet if you have concerns.",
+    "evidence": [
+     "Responsible breeders screen their stock for health conditions such as food and contact allergies, hypothyroidism, and deafness."
+    ]
+   },
+   {
+    "key": "hypothyroidism",
+    "condition": "Underactive thyroid (hypothyroidism)",
+    "area": "hormones",
+    "note": "A screening concern; your vet can test thyroid function if you have concerns.",
+    "evidence": [
+     "Responsible breeders screen their stock for health conditions such as food and contact allergies, hypothyroidism, and deafness."
+    ]
+   },
+   {
+    "key": "deafness",
+    "condition": "Deafness",
+    "area": "ears",
+    "note": "Deafness is on the breed's screening list; ask the breeder about the parents' results.",
+    "evidence": [
+     "Responsible breeders screen their stock for health conditions such as food and contact allergies, hypothyroidism, and deafness."
+    ]
+   }
+  ],
+  "pudelpointer": [
+   {
+    "key": "hip_dysplasia",
+    "condition": "Hip dysplasia",
+    "area": "joints_bones",
+    "note": "Preventing hip problems is a top breeding priority in Germany; ask about the parents' hip results.",
+    "evidence": [
+     "with special emphasis on the prevention of hip dysplasia (HD) and epilepsy in the breed"
+    ]
+   },
+   {
+    "key": "epilepsy",
+    "condition": "Epilepsy",
+    "area": "brain_nerves",
+    "note": "Breeders work to prevent epilepsy; call your vet if you ever see a seizure.",
+    "evidence": [
+     "with special emphasis on the prevention of hip dysplasia (HD) and epilepsy in the breed"
+    ]
+   }
+  ],
+  "rafeiro-do-alentejo": [],
+  "rottweiler": [
+   {
+    "key": "hip_dysplasia",
+    "condition": "Hip dysplasia",
+    "area": "joints_bones",
+    "note": "Malformed hip joints can be crippling; ask for the parents' X-ray results.",
+    "evidence": [
+     "hip dysplasia, a malformation of the hip joint that can be detected via X-ray",
+     "Such defects include hip and elbow dysplasia (a malformation of the joint that can be crippling)"
+    ]
+   },
+   {
+    "key": "cancer",
+    "condition": "Cancer",
+    "area": "cancer",
+    "note": "Cancer is among the genetic problems listed for Rottweilers; regular checkups give your vet a chance to spot problems early.",
+    "evidence": [
+     "several eye problems, bleeding disorders, heart defects and cancer"
+    ]
+   },
+   {
+    "key": "eye_disease",
+    "condition": "Eye problems",
+    "area": "eyes",
+    "note": "Several eye problems can be inherited; ask your vet about any eye changes.",
+    "evidence": [
+     "several eye problems, bleeding disorders, heart defects and cancer"
+    ]
+   },
+   {
+    "key": "bleeding_disorder",
+    "condition": "Bleeding disorders",
+    "area": "blood",
+    "note": "Inherited bleeding disorders can occur; tell your vet about the breed before any surgery.",
+    "evidence": [
+     "several eye problems, bleeding disorders, heart defects and cancer"
+    ]
+   },
+   {
+    "key": "heart_disease",
+    "condition": "Heart defects",
+    "area": "heart",
+    "note": "Heart conditions are tested for in breeding dogs; regular checkups help.",
+    "evidence": [
+     "several eye problems, bleeding disorders, heart defects and cancer"
+    ]
+   },
+   {
+    "key": "elbow_dysplasia",
+    "condition": "Elbow dysplasia",
+    "area": "joints_bones",
+    "note": "Malformed elbow joints are among the breed's listed genetic defects; ask for the parents' results.",
+    "evidence": [
+     "Such defects include hip and elbow dysplasia (a malformation of the joint that can be crippling)"
+    ]
+   }
+  ],
+  "samoyed": [
+   {
+    "key": "hip_dysplasia",
+    "condition": "Hip dysplasia",
+    "area": "joints_bones",
+    "note": "A breed screening concern; ask about the parents' hip results.",
+    "evidence": [
+     "responsible breeders test their stock for health conditions such as hip dysplasia and eye and cardiac disorders"
+    ]
+   },
+   {
+    "key": "progressive_retinal_atrophy",
+    "condition": "Progressive retinal atrophy (PRA)",
+    "area": "eyes",
+    "note": "An inherited eye disease listed among the breed's possible issues; ask about the parents' eye screening.",
+    "evidence": [
+     "Like all breeds there may be some health issues, like hip dysplasia, PRA, RD/OSD, cardiac and eye disease."
+    ]
+   },
+   {
+    "key": "retinal_dysplasia_osd",
+    "condition": "Retinal dysplasia with skeletal dysplasia (RD/OSD)",
+    "area": "eyes",
+    "note": "An inherited condition affecting the eyes and bone growth; ask the breeder about the parents' testing.",
+    "evidence": [
+     "Like all breeds there may be some health issues, like hip dysplasia, PRA, RD/OSD, cardiac and eye disease."
+    ]
+   },
+   {
+    "key": "heart_disease",
+    "condition": "Heart disease",
+    "area": "heart",
+    "note": "Cardiac disorders are screened in breeding dogs; regular checkups help.",
+    "evidence": [
+     "responsible breeders test their stock for health conditions such as hip dysplasia and eye and cardiac disorders"
+    ]
+   }
+  ],
+  "segugio-italiano": [],
+  "silken-windhound": [
+   {
+    "key": "mdr1_drug_sensitivity",
+    "condition": "Drug sensitivity (MDR1)",
+    "area": "other",
+    "note": "Breeders screen for this sensitivity to certain medicines; ask your vet about it before new medications.",
+    "evidence": [
+     "Responsible breeders screen their dogs for health conditions such as cardiac disease, eye disorders, thyroid level irregularities, and multi-drug sensitivity."
+    ]
+   },
+   {
+    "key": "heart_disease",
+    "condition": "Heart disease",
+    "area": "heart",
+    "note": "Cardiac disease is screened in breeding dogs; routine checkups help.",
+    "evidence": [
+     "Responsible breeders screen their dogs for health conditions such as cardiac disease, eye disorders, thyroid level irregularities, and multi-drug sensitivity."
+    ]
+   },
+   {
+    "key": "eye_disease",
+    "condition": "Eye disorders",
+    "area": "eyes",
+    "note": "Eye problems are on the screening list; ask your vet about any eye changes.",
+    "evidence": [
+     "Responsible breeders screen their dogs for health conditions such as cardiac disease, eye disorders, thyroid level irregularities, and multi-drug sensitivity."
+    ]
+   },
+   {
+    "key": "hypothyroidism",
+    "condition": "Thyroid irregularities",
+    "area": "hormones",
+    "note": "Thyroid levels are checked in breeding dogs; your vet can test thyroid function if you have concerns.",
+    "evidence": [
+     "Responsible breeders screen their dogs for health conditions such as cardiac disease, eye disorders, thyroid level irregularities, and multi-drug sensitivity."
+    ]
+   }
+  ],
+  "slovensky-kopov": [],
+  "spinone-italiano": [
+   {
+    "key": "hip_dysplasia",
+    "condition": "Hip dysplasia",
+    "area": "joints_bones",
+    "note": "Screened by breeders; ask about the parents' hip results.",
+    "evidence": [
+     "Like all breeds there may be some health issues, like hip and elbow dysplasia and eye disease."
+    ]
+   },
+   {
+    "key": "elbow_dysplasia",
+    "condition": "Elbow dysplasia",
+    "area": "joints_bones",
+    "note": "Elbows are screened too; ask about the parents' results.",
+    "evidence": [
+     "Like all breeds there may be some health issues, like hip and elbow dysplasia and eye disease."
+    ]
+   },
+   {
+    "key": "eye_disease",
+    "condition": "Eye disease",
+    "area": "eyes",
+    "note": "Eye anomalies are on the screening list; ask your vet about any changes.",
+    "evidence": [
+     "Responsible breeders will screen their stock for health conditions such as hip and elbow dysplasia and eye anomalies."
+    ]
+   }
+  ],
+  "swedish-lapphund": [
+   {
+    "key": "hip_dysplasia",
+    "condition": "Hip dysplasia",
+    "area": "joints_bones",
+    "note": "Breeders test for it; ask to see the parents' results.",
+    "evidence": [
+     "Responsible breeders will test for hip dysplasia and PRA and will have health information readily available on their dogs."
+    ]
+   },
+   {
+    "key": "progressive_retinal_atrophy",
+    "condition": "Progressive retinal atrophy (PRA)",
+    "area": "eyes",
+    "note": "An inherited eye disease that breeders test for; ask to see the parents' results.",
+    "evidence": [
+     "Responsible breeders will test for hip dysplasia and PRA and will have health information readily available on their dogs."
+    ]
+   }
+  ],
+  "tibetan-mastiff": [
+   {
+    "key": "hip_dysplasia",
+    "condition": "Hip dysplasia",
+    "area": "joints_bones",
+    "note": "Hip joint problems can occur; ask about the parents' screening.",
+    "evidence": [
+     "These problems include hip and elbow dysplasia, low thyroid and seizure disorder."
+    ]
+   },
+   {
+    "key": "hypothyroidism",
+    "condition": "Low thyroid (hypothyroidism)",
+    "area": "hormones",
+    "note": "An underactive thyroid can occur; your vet can test thyroid function if you have concerns.",
+    "evidence": [
+     "These problems include hip and elbow dysplasia, low thyroid and seizure disorder."
+    ]
+   },
+   {
+    "key": "epilepsy",
+    "condition": "Seizures",
+    "area": "brain_nerves",
+    "note": "Seizures have been reported but are not common in the breed; call your vet if you ever see one.",
+    "evidence": [
+     "Seizures have been reported, but the issue is not prevalent in the breed."
+    ]
+   },
+   {
+    "key": "entropion",
+    "condition": "Inward-rolling eyelids (entropion)",
+    "area": "eyes",
+    "note": "Eyelids that roll inward are among the eye anomalies breeders screen for; ask about the parents' results.",
+    "evidence": [
+     "eye anomalies including entropion and ectropion"
+    ]
+   },
+   {
+    "key": "elbow_dysplasia",
+    "condition": "Elbow dysplasia",
+    "area": "joints_bones",
+    "note": "Elbow joint problems are screened for in the breed; ask about the parents' results.",
+    "evidence": [
+     "responsible breeders will screen their stock for health conditions such as elbow and hip dysplasia"
+    ]
+   },
+   {
+    "key": "ectropion",
+    "condition": "Outward-drooping eyelids (ectropion)",
+    "area": "eyes",
+    "note": "Eyelids that droop outward are among the eye anomalies breeders screen for; ask about the parents' results.",
+    "evidence": [
+     "eye anomalies including entropion and ectropion"
+    ]
+   }
+  ],
+  "transylvanian-hound": [],
+  "welsh-springer-spaniel": [
+   {
+    "key": "hip_dysplasia",
+    "condition": "Hip dysplasia",
+    "area": "joints_bones",
+    "note": "A screening concern; ask about the parents' hip results.",
+    "evidence": [
+     "Like all breeds there may be some health issues, like hip and elbow dysplasia, autoimmune thyroiditis and eye disease."
+    ]
+   },
+   {
+    "key": "elbow_dysplasia",
+    "condition": "Elbow dysplasia",
+    "area": "joints_bones",
+    "note": "Elbows are screened too; ask about the parents' results.",
+    "evidence": [
+     "Like all breeds there may be some health issues, like hip and elbow dysplasia, autoimmune thyroiditis and eye disease."
+    ]
+   },
+   {
+    "key": "hypothyroidism",
+    "condition": "Autoimmune thyroiditis",
+    "area": "hormones",
+    "note": "The immune system can attack the thyroid; your vet can test thyroid function if you have concerns.",
+    "evidence": [
+     "Like all breeds there may be some health issues, like hip and elbow dysplasia, autoimmune thyroiditis and eye disease."
+    ]
+   },
+   {
+    "key": "eye_disease",
+    "condition": "Eye disease",
+    "area": "eyes",
+    "note": "Eye disease is screened for in the breed; ask about the parents' eye results.",
+    "evidence": [
+     "Like all breeds there may be some health issues, like hip and elbow dysplasia, autoimmune thyroiditis and eye disease."
+    ]
+   }
+  ],
+  "wirehaired-pointing-griffon": [
+   {
+    "key": "ear_infections",
+    "condition": "Ear infections",
+    "area": "ears",
+    "note": "Drop ears trap moisture. Regular cleaning and removing hair from the ear canal help.",
+    "evidence": [
+     "ears are susceptible to ear infections so regular cleaning and plucking of ear canal hair is recommended"
+    ]
+   },
+   {
+    "key": "hip_dysplasia",
+    "condition": "Hip dysplasia",
+    "area": "joints_bones",
+    "note": "Fairly uncommon in Griffons, but parents should still have hip clearances.",
+    "evidence": [
+     "While the occurrence of hip dysplasia in the Griffon is relatively low, it is still important that dams and sires obtain either OFA or PennHIP clearances."
+    ]
+   },
+   {
+    "key": "elbow_dysplasia",
+    "condition": "Elbow dysplasia",
+    "area": "joints_bones",
+    "note": "Elbow problems can occur; some breeders get elbow clearances, so ask about the parents.",
+    "evidence": [
+     "Like all breeds there may be some health issues, like hip and elbow dysplasia and eye disease."
+    ]
+   },
+   {
+    "key": "eye_disease",
+    "condition": "Eye disease",
+    "area": "eyes",
+    "note": "Eye conditions can occur; some breeders get eye clearances, so ask about the parents.",
+    "evidence": [
+     "Like all breeds there may be some health issues, like hip and elbow dysplasia and eye disease."
+    ]
+   }
+  ]
+ }
+}

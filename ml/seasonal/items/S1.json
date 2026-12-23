@@ -1,0 +1,2297 @@
+{
+  "items": [
+    {
+      "id": "heat_sign_early_overheating",
+      "kind": "sign",
+      "category": "heat",
+      "months": [
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "title": "Heavy panting, drooling and bright red gums can mean heatstroke",
+      "why": "These are early warning signs that your dog's body is getting too hot. Move them to a cool, airy spot and start cooling right away.",
+      "source": {
+        "title": "Heatstroke in Dogs: Signs, Symptoms, Treatments",
+        "url": "https://www.akc.org/expert-advice/health/heatstroke-in-dogs/"
+      },
+      "evidence": [
+        "Early symptoms include panting, drooling, and red gums; severe signs include collapse and shock",
+        "Bright red gums and tongue"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "heat_sign_severe_heatstroke",
+      "kind": "sign",
+      "category": "heat",
+      "months": [
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "title": "Pale or bluish gums, tremors or collapse mean severe heatstroke",
+      "why": "Heatstroke is getting worse and can be life-threatening. Keep cooling your dog with water on the way and get to a vet immediately.",
+      "source": {
+        "title": "Heatstroke in Dogs: Signs, Symptoms, Treatments",
+        "url": "https://www.akc.org/expert-advice/health/heatstroke-in-dogs/"
+      },
+      "evidence": [
+        "As heatstroke progresses, symptoms can become severe:",
+        "Hyperventilation, dilated pupils, and muscle tremors",
+        "keep spritzing them and get them to a veterinarian right away"
+      ],
+      "status": "verified",
+      "urgent": true
+    },
+    {
+      "id": "heat_do_cool_with_cool_not_icy_water",
+      "kind": "do",
+      "category": "heat",
+      "months": [
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "title": "Cool an overheated dog with cool water, never ice",
+      "why": "Wet the belly and thin-haired areas with lukewarm to cool water. Icy water can send a hot dog into shock and make things worse.",
+      "source": {
+        "title": "Heatstroke in Dogs: Signs, Symptoms, Treatments",
+        "url": "https://www.akc.org/expert-advice/health/heatstroke-in-dogs/"
+      },
+      "evidence": [
+        "Spray or sponge them with tepid or cool (not cold) water, especially on their underside or where fur is close to the skin",
+        "No. Use tepid or cool water instead. Extremely cold water can cause shock and worsen the situation."
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "heat_do_fan_and_shade_first_aid",
+      "kind": "do",
+      "category": "heat",
+      "months": [
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "title": "Move an overheated dog to a cool, airy spot in front of a fan",
+      "why": "Getting out of the heat and adding moving air helps the body shed heat. Offer water at room temperature only if your dog is alert enough to drink.",
+      "source": {
+        "title": "Heatstroke in Dogs: Signs, Symptoms, Treatments",
+        "url": "https://www.akc.org/expert-advice/health/heatstroke-in-dogs/"
+      },
+      "evidence": [
+        "Move your dog to a cool, well-ventilated or air-conditioned space",
+        "Place your dog in front of a fan to promote evaporative cooling",
+        "Offer room-temperature water, if your dog is alert and able to drink"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "heat_do_vet_visit_after_overheating",
+      "kind": "do",
+      "category": "heat",
+      "months": [
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "title": "See a vet after overheating, even if your dog seems fine",
+      "why": "Heat can harm organs in ways you cannot see from the outside. A checkup helps catch hidden damage early.",
+      "source": {
+        "title": "Heatstroke in Dogs: Signs, Symptoms, Treatments",
+        "url": "https://www.akc.org/expert-advice/health/heatstroke-in-dogs/"
+      },
+      "evidence": [
+        "Even if your dog appears to recover after cooling down, a veterinary visit is essential.",
+        "Heatstroke can cause internal damage"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "heat_do_extra_care_vulnerable_dogs",
+      "kind": "do",
+      "category": "heat",
+      "months": [
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "title": "Take extra care with puppies, seniors and flat-faced dogs in the heat",
+      "why": "Young, old, overweight and short-nosed dogs, plus dogs with heart or breathing problems, get into trouble in warm weather faster than others.",
+      "source": {
+        "title": "Heatstroke in Dogs: Signs, Symptoms, Treatments",
+        "url": "https://www.akc.org/expert-advice/health/heatstroke-in-dogs/"
+      },
+      "evidence": [
+        "Puppies, senior dogs, overweight dogs, and those with underlying health issues face increased risk.",
+        "Breeds with short snouts, as well as dogs with conditions like hypothyroidism , cardiac disease, or laryngeal paralysis, also require extra caution in warm weather."
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "heat_dont_let_dog_set_the_pace",
+      "kind": "dont",
+      "category": "heat",
+      "months": [
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "title": "Don't count on your dog to stop on its own when it's hot",
+      "why": "Many dogs will keep running, fetching or hiking happily long past a safe point. Plan breaks and bring enough water for every outing.",
+      "source": {
+        "title": "Heatstroke in Dogs: Signs, Symptoms, Treatments",
+        "url": "https://www.akc.org/expert-advice/health/heatstroke-in-dogs/"
+      },
+      "evidence": [
+        "If we ask them to jog, hike, or play catch, they’ll do it with enthusiasm — even when temperatures soar into the triple digits.",
+        "Always bring enough water for your dog’s size and activity level, and plan breaks during outdoor activities."
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "heat_dont_leave_in_parked_car",
+      "kind": "dont",
+      "category": "heat",
+      "months": [
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "title": "Never leave your dog waiting in a parked car, even briefly",
+      "why": "A closed vehicle turns into an oven quickly, and heatstroke can set in within minutes. Take your dog with you or leave them home.",
+      "source": {
+        "title": "Heatstroke in Dogs: Signs, Symptoms, Treatments",
+        "url": "https://www.akc.org/expert-advice/health/heatstroke-in-dogs/"
+      },
+      "evidence": [
+        "Never leave your dog in a parked car, even for a short time.",
+        "Temperatures inside vehicles can rise rapidly to dangerous levels"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "heat_sign_weakness_vomiting_thick_saliva",
+      "kind": "sign",
+      "category": "heat",
+      "months": [
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "title": "Weakness, vomiting or thick, ropey saliva can signal overheating",
+      "why": "Besides panting hard, an overheating dog may drool heavily, struggle to stand or have stomach upset. Move them somewhere cool and start cooling.",
+      "source": {
+        "title": "Overheating in Dogs: Signs, Symptoms, Prevention",
+        "url": "https://www.akc.org/expert-advice/health/overheating-in-dogs/"
+      },
+      "evidence": [
+        "Extreme salivation or thick saliva",
+        "Weakness or inability to stand"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "heat_do_acclimate_gradually",
+      "kind": "do",
+      "category": "heat",
+      "months": [
+        4,
+        5,
+        6,
+        7
+      ],
+      "title": "Let your dog get used to warmer weather a little at a time",
+      "why": "Build up outdoor time slowly as spring turns to summer, and cut back on exercise on hot days instead of keeping the usual routine.",
+      "source": {
+        "title": "Overheating in Dogs: Signs, Symptoms, Prevention",
+        "url": "https://www.akc.org/expert-advice/health/overheating-in-dogs/"
+      },
+      "evidence": [
+        "Gradually acclimating your dog to warmer temperatures",
+        "Limiting exercise and time spent outside during hot weather"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "heat_dont_crate_in_stuffy_spot",
+      "kind": "dont",
+      "category": "heat",
+      "months": [
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "title": "Don't put a crated dog in a stuffy, poorly ventilated spot",
+      "why": "A dog in a crate can't move away from the heat. Pick a spot with good airflow, away from still, warm air.",
+      "source": {
+        "title": "Overheating in Dogs: Signs, Symptoms, Prevention",
+        "url": "https://www.akc.org/expert-advice/health/overheating-in-dogs/"
+      },
+      "evidence": [
+        "Avoid placing crated dogs in areas that have poor or inadequate ventilation or warm, stagnant air"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "heat_do_home_temperature_alarm",
+      "kind": "do",
+      "category": "heat",
+      "months": [
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "title": "Set up a temperature alert at home in case the AC fails",
+      "why": "Power cuts and broken air conditioners can turn a house dangerously hot while you're out. An alert on your phone lets you act fast.",
+      "source": {
+        "title": "Overheating in Dogs: Signs, Symptoms, Prevention",
+        "url": "https://www.akc.org/expert-advice/health/overheating-in-dogs/"
+      },
+      "evidence": [
+        "Install a temperature alarm in your house, motor home, or van that contacts your cell phone automatically.",
+        "If air conditioners and electricity fail and owners aren’t aware, dogs may be in danger."
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "heat_do_watch_thick_or_dark_coats",
+      "kind": "do",
+      "category": "heat",
+      "months": [
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "title": "Watch double-coated, dark-coated and heavy dogs closely in summer",
+      "why": "Thick fur holds in heat, dark coats soak up sunlight and extra body fat acts like insulation, so these dogs heat up sooner.",
+      "source": {
+        "title": "Overheating in Dogs: Signs, Symptoms, Prevention",
+        "url": "https://www.akc.org/expert-advice/health/overheating-in-dogs/"
+      },
+      "evidence": [
+        "Other dogs at higher risk include those with thick or double coats , as these can trap heat despite offering some insulation.",
+        "Dark-colored coats also absorb more sunlight, increasing heat exposure.",
+        "Extra body fat acts as insulation, trapping heat inside the body and causing them to overheat more quickly."
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "heat_do_extra_caution_humid_days",
+      "kind": "do",
+      "category": "heat",
+      "months": [
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "title": "Be extra careful on humid days",
+      "why": "Dogs cool off mainly by panting, and panting works poorly in damp, muggy air. Shorten walks and keep water and shade close.",
+      "source": {
+        "title": "Overheating in Dogs: Signs, Symptoms, Prevention",
+        "url": "https://www.akc.org/expert-advice/health/overheating-in-dogs/"
+      },
+      "evidence": [
+        "Humidity reduces the effectiveness of panting because less evaporation occurs.",
+        "Panting works best when the surrounding air is dry."
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "heat_dont_rely_on_fan_alone",
+      "kind": "dont",
+      "category": "heat",
+      "months": [
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "title": "Don't rely on a fan alone to keep your dog cool",
+      "why": "Moving air helps, but in real heat your dog also needs shade, plenty of water and a cool room or surface to lie on.",
+      "source": {
+        "title": "Overheating in Dogs: Signs, Symptoms, Prevention",
+        "url": "https://www.akc.org/expert-advice/health/overheating-in-dogs/"
+      },
+      "evidence": [
+        "Fans can help circulate air, but they are often not enough on their own in high heat or humidity.",
+        "Dogs still need access to shade, water, and a cool environment."
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "outdoors_sign_embedded_grass_seed",
+      "kind": "sign",
+      "category": "outdoors",
+      "months": [
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "title": "Limping, head shaking or sudden sneezing can mean a stuck grass seed",
+      "why": "Barbed seeds like foxtails can work into paws, ears, eyes and noses. Embedded seeds are painful and need a vet to remove them.",
+      "source": {
+        "title": "Hidden Hot Weather Dangers Every Dog Owner Should Know About",
+        "url": "https://www.akc.org/expert-advice/health/dog-hot-weather/"
+      },
+      "evidence": [
+        "Swelling between the toes, limping, or licking one area of the foot",
+        "Scratching at an ear and/or tilting or shaking their head",
+        "Frequent sneezing and nasal discharge, as well as repetitive sneezing and coughing"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "outdoors_do_check_for_grass_awns",
+      "kind": "do",
+      "category": "outdoors",
+      "months": [
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "title": "Check toes, ears and coat for grass seeds after walks",
+      "why": "Comb through the fur and look between the toes, in the ears and around the face after walking through grassy areas, and pull seeds out before they burrow in.",
+      "source": {
+        "title": "Hidden Hot Weather Dangers Every Dog Owner Should Know About",
+        "url": "https://www.akc.org/expert-advice/health/dog-hot-weather/"
+      },
+      "evidence": [
+        "check your dog for visible seeds, especially between the toes.",
+        "Run a fine-toothed comb through their coat and look for awns in their fur. Also, check the ears, face, and mouth."
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "outdoors_dont_walk_through_foxtails",
+      "kind": "dont",
+      "category": "outdoors",
+      "months": [
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "title": "Avoid fields and trails overgrown with foxtails and tall grass",
+      "why": "Barbed grass seeds catch easily, especially on dogs with long ears and coats. Trimming the coat during foxtail season helps too.",
+      "source": {
+        "title": "Hidden Hot Weather Dangers Every Dog Owner Should Know About",
+        "url": "https://www.akc.org/expert-advice/health/dog-hot-weather/"
+      },
+      "evidence": [
+        "Avoid taking your dog to areas or hiking trails where you see foxtails or any overgrown fields of tall grasses.",
+        "Trim your dog’s hair during foxtail season.",
+        "Dogs with long ears and coats may be more likely to pick up the barbs."
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "water_dont_swim_in_algae_bloom",
+      "kind": "dont",
+      "category": "water",
+      "months": [
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "title": "Keep your dog out of water that looks like green paint or pea soup",
+      "why": "Some blue-green algae are toxic and often deadly to dogs. Even wading and then licking the paws can poison them, so stay out when in doubt.",
+      "source": {
+        "title": "Hidden Hot Weather Dangers Every Dog Owner Should Know About",
+        "url": "https://www.akc.org/expert-advice/health/dog-hot-weather/"
+      },
+      "evidence": [
+        "Blooms will have a horrible odor and a distinctive appearance , looking most often like green paint or pea soup.",
+        "Licking their paws after just walking in the algae can even poison dogs.",
+        "If you see suspicious-looking algae in the water, keep your dog out."
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "water_sign_algae_poisoning",
+      "kind": "sign",
+      "category": "water",
+      "months": [
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "title": "Vomiting, drooling, tremors or seizures after a swim can mean algae poisoning",
+      "why": "Toxic algae can make a dog sick within minutes and there is no antidote. Go to a vet immediately if your dog swam in or near a bloom.",
+      "source": {
+        "title": "Hidden Hot Weather Dangers Every Dog Owner Should Know About",
+        "url": "https://www.akc.org/expert-advice/health/dog-hot-weather/"
+      },
+      "evidence": [
+        "Symptoms of blue-green algae toxicity can occur within a few minutes to a few hours of exposure, and dogs can die within one hour.",
+        "if your dog does swim in an infected area, seek immediate veterinary care."
+      ],
+      "status": "verified",
+      "urgent": true
+    },
+    {
+      "id": "water_do_rinse_after_algae_contact",
+      "kind": "do",
+      "category": "water",
+      "months": [
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "title": "Rinse your dog with clean water after any contact with algae",
+      "why": "Wash the coat and paws right away so your dog can't lick the toxins off. Protect your own hands, then head to the vet.",
+      "source": {
+        "title": "Hidden Hot Weather Dangers Every Dog Owner Should Know About",
+        "url": "https://www.akc.org/expert-advice/health/dog-hot-weather/"
+      },
+      "evidence": [
+        "Rinse the dog off with fresh water if they come in contact with blue-green algae (wash your hands or use gloves) and take them to the veterinarian immediately."
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "water_do_check_algae_warnings",
+      "kind": "do",
+      "category": "water",
+      "months": [
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "title": "Look up local algae warnings before heading to a lake",
+      "why": "State agencies often post where harmful blooms have been found. Checking first helps you pick a safe spot and keep your dog leashed by the water.",
+      "source": {
+        "title": "Hidden Hot Weather Dangers Every Dog Owner Should Know About",
+        "url": "https://www.akc.org/expert-advice/health/dog-hot-weather/"
+      },
+      "evidence": [
+        "check the website of your state’s natural resources agency to find out where blue-green algae is a problem",
+        "Keep your dog leashed around bodies of water."
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "water_dont_drink_from_ponds",
+      "kind": "dont",
+      "category": "water",
+      "months": [
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "title": "Don't let your dog drink from ponds and lakes",
+      "why": "Toxic algae prefer warmer water. Bring fresh drinking water on outings so your dog isn't tempted to lap from the shore.",
+      "source": {
+        "title": "Hidden Hot Weather Dangers Every Dog Owner Should Know About",
+        "url": "https://www.akc.org/expert-advice/health/dog-hot-weather/"
+      },
+      "evidence": [
+        "Don’t let your dog drink out of ponds and lakes.",
+        "Toxic blue-green algae prefer warmer water"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "pests_do_protect_dogs_from_fly_strike",
+      "kind": "do",
+      "category": "pests",
+      "months": [
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "title": "Keep dogs with wounds or soiled coats indoors during fly season",
+      "why": "Flies lay eggs on wounds and dirty fur, and maggots can hatch within two days. Keep wounds clean, keep older or incontinent dogs tidy and shoo flies away.",
+      "source": {
+        "title": "Hidden Hot Weather Dangers Every Dog Owner Should Know About",
+        "url": "https://www.akc.org/expert-advice/health/dog-hot-weather/"
+      },
+      "evidence": [
+        "Prevention is the wisest route, and it entails keeping a dog indoors if they have wounds or other obvious conditions that might attract flies.",
+        "If your dog is old or incontinent , keep them inside and keep their coat clean of urine and feces."
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "pests_sign_maggot_infestation",
+      "kind": "sign",
+      "category": "pests",
+      "months": [
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "title": "Tiny larvae in a wound or dirty patch of fur mean a maggot infestation",
+      "why": "Maggots feed on the skin and cause serious sores. A vet needs to remove them and treat the area as soon as possible.",
+      "source": {
+        "title": "Hidden Hot Weather Dangers Every Dog Owner Should Know About",
+        "url": "https://www.akc.org/expert-advice/health/dog-hot-weather/"
+      },
+      "evidence": [
+        "Myiasis may appear as a wound or skin lesion containing small larvae.",
+        "If you suspect myiasis, get to a veterinarian as soon as possible"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "heat_dont_walk_on_hot_pavement",
+      "kind": "dont",
+      "category": "heat",
+      "months": [
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "title": "Avoid hot pavement and driveways on summer walks",
+      "why": "Paw pads burn on surfaces you don't feel through your shoes. Touch the ground with your hand: if it's too hot for you, it's too hot for paws.",
+      "source": {
+        "title": "Hidden Hot Weather Dangers Every Dog Owner Should Know About",
+        "url": "https://www.akc.org/expert-advice/health/dog-hot-weather/"
+      },
+      "evidence": [
+        "When you take your dog for a walk in the summer, avoid surfaces that quickly get hot, like driveways.",
+        "If surfaces feel uncomfortably hot to touch, they may be hot enough to burn your dog’s paw pads."
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "heat_do_walk_early_or_late",
+      "kind": "do",
+      "category": "heat",
+      "months": [
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "title": "Walk early in the morning or in the evening on hot days",
+      "why": "The ground and air are cooler at the start and end of the day, and grassy routes are easier on paws than hot pavement.",
+      "source": {
+        "title": "Hidden Hot Weather Dangers Every Dog Owner Should Know About",
+        "url": "https://www.akc.org/expert-advice/health/dog-hot-weather/"
+      },
+      "evidence": [
+        "Walking your dog in the early mornings or evenings when it’s cooler is also a better idea.",
+        "Walking during cooler hours and choosing grassy routes can reduce risk."
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "heat_do_power_outage_plan",
+      "kind": "do",
+      "category": "heat",
+      "months": [
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "title": "If the power or AC goes out, move to the coolest room or a friend's home",
+      "why": "A basement or other cool spot buys time on very hot days. If the outage drags on, stay somewhere with working cooling until power returns.",
+      "source": {
+        "title": "How to Keep Your Dog Cool in Extreme Heat Without Air Conditioning",
+        "url": "https://www.akc.org/expert-advice/health/keep-dog-cool-summer-heat/"
+      },
+      "evidence": [
+        "go to the coolest area of the house you can, such as the basement.",
+        "If possible, stay at a friend’s house until your air conditioning is restored."
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "heat_do_shade_and_cool_water",
+      "kind": "do",
+      "category": "heat",
+      "months": [
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "title": "Keep your dog indoors or in the shade with cool water on hot days",
+      "why": "Staying out of the sun and drinking enough is the single best way to prevent overheating.",
+      "source": {
+        "title": "How to Keep Your Dog Cool in Extreme Heat Without Air Conditioning",
+        "url": "https://www.akc.org/expert-advice/health/keep-dog-cool-summer-heat/"
+      },
+      "evidence": [
+        "Along with plenty of cool water , the most important thing to do to keep a dog cool is to stay indoors or in the shade.",
+        "Staying in shaded or cooler indoor spaces is the most effective prevention."
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "heat_do_stock_cooling_supplies",
+      "kind": "do",
+      "category": "heat",
+      "months": [
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "title": "Keep cooling supplies ready for heat waves",
+      "why": "A battery fan and a damp towel or cooling pad to lie on help a lot when the house gets hot and the power is out.",
+      "source": {
+        "title": "How to Keep Your Dog Cool in Extreme Heat Without Air Conditioning",
+        "url": "https://www.akc.org/expert-advice/health/keep-dog-cool-summer-heat/"
+      },
+      "evidence": [
+        "A cooling crate pad or a cold, damp towel spread on the ground. Your dog can lie or stand on it to help release heat through their paw pads."
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "heat_sign_dehydration_skin_pinch",
+      "kind": "sign",
+      "category": "heat",
+      "months": [
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "title": "Skin that doesn't spring back when pinched can mean dehydration",
+      "why": "Gently lift the skin at the neck. If it stays tented, or the gums feel dry, move your dog somewhere cool, offer water and check in with your vet.",
+      "source": {
+        "title": "How to Keep Your Dog Cool in Extreme Heat Without Air Conditioning",
+        "url": "https://www.akc.org/expert-advice/health/keep-dog-cool-summer-heat/"
+      },
+      "evidence": [
+        "if the skin doesn’t quickly return to place when gently pinched, your dog may be dehydrated.",
+        "Dry gums and excessive panting can also be indicators."
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "heat_do_part_fur_when_cooling",
+      "kind": "do",
+      "category": "heat",
+      "months": [
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "title": "Part the fur so cool air and water reach the skin",
+      "why": "Water sitting on top of a thick coat does little. Spread the fur with your fingers and let cool water run over the head and body.",
+      "source": {
+        "title": "How to Keep Your Dog Cool in Extreme Heat Without Air Conditioning",
+        "url": "https://www.akc.org/expert-advice/health/keep-dog-cool-summer-heat/"
+      },
+      "evidence": [
+        "separate their fur with your fingers so cool air can reach the skin.",
+        "pour cool water over their head and body"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "heat_dont_trust_cracked_windows",
+      "kind": "dont",
+      "category": "heat",
+      "months": [
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "title": "Don't think a cracked window makes a parked car safe",
+      "why": "Studies show a car with open windows warms almost as fast as a closed one. Mild or cloudy days are not safe either.",
+      "source": {
+        "title": "Can I Leave My Dog in the Car If I Crack a Window?",
+        "url": "https://www.akc.org/expert-advice/health/dogs-in-hot-cars/"
+      },
+      "evidence": [
+        "A parked car with the windows cracked heats up at almost the exact same rate as a car with the windows rolled up",
+        "Cars can still heat up quickly in moderate weather. Cloud cover does not make a parked car safe."
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "heat_dont_leave_engine_running",
+      "kind": "dont",
+      "category": "heat",
+      "months": [
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "title": "Don't leave your dog alone in a car with the engine and AC running",
+      "why": "Engines stall and air conditioners quit, and an unattended car can be stolen. Keep an adult with your dog or don't stop.",
+      "source": {
+        "title": "Can I Leave My Dog in the Car If I Crack a Window?",
+        "url": "https://www.akc.org/expert-advice/health/dogs-in-hot-cars/"
+      },
+      "evidence": [
+        "Engines can fail, air conditioning can shut off, and theft is a concern.",
+        "Bring another adult who can stay with your dog while the air conditioner runs"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "outdoors_do_restrain_dog_in_car",
+      "kind": "do",
+      "category": "outdoors",
+      "months": [
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "title": "Secure your dog with a harness, carrier or crate in the car",
+      "why": "A loose dog can distract the driver, get under the pedals or be badly hurt in a sudden stop. Crash-tested gear is the safest choice.",
+      "source": {
+        "title": "Can I Leave My Dog in the Car If I Crack a Window?",
+        "url": "https://www.akc.org/expert-advice/health/dogs-in-hot-cars/"
+      },
+      "evidence": [
+        "The best way to keep your dog safe in a moving vehicle is to use a harness , carrier , or crate ."
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "outdoors_dont_head_out_of_window",
+      "kind": "dont",
+      "category": "outdoors",
+      "months": [
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "title": "Don't let your dog ride with its head out the window",
+      "why": "Flying debris and branches can injure eyes, ears and face, and a dog can fall or jump out on a sharp turn. Truck beds carry the same risks.",
+      "source": {
+        "title": "Can I Leave My Dog in the Car If I Crack a Window?",
+        "url": "https://www.akc.org/expert-advice/health/dogs-in-hot-cars/"
+      },
+      "evidence": [
+        "Eye, ear, face, and mouth injuries from airborne objects or shrubs and branches can happen this way.",
+        "A dog riding in the bed of a pickup truck is also at risk of being hit by airborne objects, falling from the truck, or jumping out."
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "heat_do_call_authorities_for_dog_in_car",
+      "kind": "do",
+      "category": "heat",
+      "months": [
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "title": "Call the police or emergency services if a dog in a hot car looks in danger",
+      "why": "Rescue laws differ from place to place. Calling for help first protects the dog and you, and responders can tell you what to do next.",
+      "source": {
+        "title": "What to Do If You See a Dog in a Hot Car",
+        "url": "https://www.akc.org/expert-advice/health/what-to-do-dog-in-hot-car/"
+      },
+      "evidence": [
+        "Good Samaritan laws in many jurisdictions require you to call law enforcement and follow instructions.",
+        "If you don’t know whom to call, dial 911."
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "heat_do_quickly_assess_dog_in_car",
+      "kind": "do",
+      "category": "heat",
+      "months": [
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "title": "Take a quick look before acting on a dog left in a car",
+      "why": "Check whether the dog seems distressed, whether the car is running with air or in shade, and whether the owner or help is already nearby.",
+      "source": {
+        "title": "What to Do If You See a Dog in a Hot Car",
+        "url": "https://www.akc.org/expert-advice/health/what-to-do-dog-in-hot-car/"
+      },
+      "evidence": [
+        "Does the dog show physical signs of being in immediate danger?",
+        "Is the air-conditioning on or is the vehicle otherwise ventilated?",
+        "Is there a law enforcement official on the scene or did another concerned person already call for help?"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "heat_dont_smash_window_without_checking",
+      "kind": "dont",
+      "category": "heat",
+      "months": [
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "title": "Don't break into a car to free a dog without checking local rules",
+      "why": "Breaking a window may be against the law where you are, and a frightened dog let loose can bite or run into traffic. Get authorities involved.",
+      "source": {
+        "title": "What to Do If You See a Dog in a Hot Car",
+        "url": "https://www.akc.org/expert-advice/health/what-to-do-dog-in-hot-car/"
+      },
+      "evidence": [
+        "By breaking that window, you may be breaking a law.",
+        "What if the dog escapes, runs into traffic, and is hit by a car or causes a wreck?"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "heat_do_stay_with_rescued_dog",
+      "kind": "do",
+      "category": "heat",
+      "months": [
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "title": "After a car rescue, stay with the dog and leave a note",
+      "why": "Keep the dog safe until officials arrive. If you take it to a vet, leave your name, number and where you went on the car.",
+      "source": {
+        "title": "What to Do If You See a Dog in a Hot Car",
+        "url": "https://www.akc.org/expert-advice/health/what-to-do-dog-in-hot-car/"
+      },
+      "evidence": [
+        "After you free the dog, be responsible for their safety until authorities arrive.",
+        "leave a note on the vehicle with your name, contact information, and specifically where you are taking the dog."
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "heat_do_brush_out_mats",
+      "kind": "do",
+      "category": "heat",
+      "months": [
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "title": "Brush regularly in summer to get rid of mats",
+      "why": "Matted fur holds damp air against the skin and irritates it. Regular brushing also clears dead hair and helps your dog stay cooler.",
+      "source": {
+        "title": "Summer Grooming Tips to Keep Dogs Cool",
+        "url": "https://www.akc.org/expert-advice/health/at-home-grooming-tips-summer/"
+      },
+      "evidence": [
+        "Mats are troublesome in the summer, as they trap moisture from the humidity and irritate your dog’s skin.",
+        "it’s a great way to keep a dog cool"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "heat_dont_shave_to_skin",
+      "kind": "dont",
+      "category": "heat",
+      "months": [
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "title": "Don't shave off your dog's whole coat for summer",
+      "why": "The coat insulates against heat as well as cold. Shaving it off removes that layer, raises the risk of heatstroke and leaves the skin open to sunburn.",
+      "source": {
+        "title": "Summer Grooming Tips to Keep Dogs Cool",
+        "url": "https://www.akc.org/expert-advice/health/at-home-grooming-tips-summer/"
+      },
+      "evidence": [
+        "Without the insulating layer, dogs are susceptible to heat stroke, so don’t shave your dog down to the skin.",
+        "you are making them more susceptible to sunburn"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "water_do_check_beach_dog_rules",
+      "kind": "do",
+      "category": "water",
+      "months": [
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "title": "Check that the beach allows dogs and follow its leash rules",
+      "why": "Many beaches ban dogs or allow them only on some days or hours, and off-leash zones vary. Look it up before you go.",
+      "source": {
+        "title": "Taking Your Dog to the Beach: Tips & Safety",
+        "url": "https://www.akc.org/expert-advice/health/tips-for-taking-dog-to-beach/"
+      },
+      "evidence": [
+        "Not all beaches and swimming areas allow dogs. And some locations only allow them on certain days or at certain times.",
+        "It’s also important to follow the leash regulations."
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "water_do_fresh_water_at_beach",
+      "kind": "do",
+      "category": "water",
+      "months": [
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "title": "Bring fresh drinking water so your dog doesn't drink seawater",
+      "why": "Salt water can make dogs sick. Offer cool fresh water often, especially after play, and steer your dog away if they try to drink from the sea.",
+      "source": {
+        "title": "Taking Your Dog to the Beach: Tips & Safety",
+        "url": "https://www.akc.org/expert-advice/health/tips-for-taking-dog-to-beach/"
+      },
+      "evidence": [
+        "Try to limit the amount of salt water your dog may drink as it can make them sick.",
+        "Bring plenty of fresh water and offer it frequently, especially after activity."
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "water_dont_eat_sand_or_seaweed",
+      "kind": "dont",
+      "category": "water",
+      "months": [
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "title": "Don't let your dog eat sand or seaweed",
+      "why": "Swallowed sand can block the intestines, and seaweed is also dangerous to eat. Keep a close eye on your dog while they dig and play.",
+      "source": {
+        "title": "Taking Your Dog to the Beach: Tips & Safety",
+        "url": "https://www.akc.org/expert-advice/health/tips-for-taking-dog-to-beach/"
+      },
+      "evidence": [
+        "Prevent your dog from eating sand. It can block your dog’s intestines, causing an impaction .",
+        "But don’t let your dog eat the seaweed or sand, both of which are dangerous for dogs to consume."
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "water_dont_hot_sand_midday",
+      "kind": "dont",
+      "category": "water",
+      "months": [
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "title": "Skip scorching midday sand; stick to the wet edge of the shore",
+      "why": "Dry sand in the middle of the day can burn paw pads badly. Visit early or late, or keep to damp sand by the waves.",
+      "source": {
+        "title": "Taking Your Dog to the Beach: Tips & Safety",
+        "url": "https://www.akc.org/expert-advice/health/tips-for-taking-dog-to-beach/"
+      },
+      "evidence": [
+        "Especially midday, sand can get blisteringly hot and can burn your dog’s paw pads.",
+        "Consider booties to protect their feet or stick to walking along the water’s edge."
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "heat_do_dog_safe_sunscreen",
+      "kind": "do",
+      "category": "heat",
+      "months": [
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "title": "Put pet-safe sunscreen on your dog's nose and ears",
+      "why": "Dogs sunburn too, especially where the fur is thin. Shade and plenty of rest breaks help on long sunny days as well.",
+      "source": {
+        "title": "Taking Your Dog to the Beach: Tips & Safety",
+        "url": "https://www.akc.org/expert-advice/health/tips-for-taking-dog-to-beach/"
+      },
+      "evidence": [
+        "Dogs can suffer from sunburn, so use pet-safe sunscreen on your dog’s nose, ears, and any other areas with sparse fur.",
+        "Provide your dog with shade and plenty of chances to rest."
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "water_do_ask_lifeguard_conditions",
+      "kind": "do",
+      "category": "water",
+      "months": [
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "title": "Ask a lifeguard about waves and currents before your dog swims",
+      "why": "Rough surf or a strong current can overwhelm even a good swimmer. If conditions are bad, keep play on the sand.",
+      "source": {
+        "title": "Taking Your Dog to the Beach: Tips & Safety",
+        "url": "https://www.akc.org/expert-advice/health/tips-for-taking-dog-to-beach/"
+      },
+      "evidence": [
+        "Speak to a lifeguard about the water conditions. Situations such as rough waves or strong currents can make the water too dangerous for your dog."
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "water_do_watch_for_jellyfish_stingrays",
+      "kind": "do",
+      "category": "water",
+      "months": [
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "title": "Watch for jellyfish and stingrays near the shore",
+      "why": "Dangerous sea animals can be in shallow water near the shore. Keep your dog close and steer them away.",
+      "source": {
+        "title": "Taking Your Dog to the Beach: Tips & Safety",
+        "url": "https://www.akc.org/expert-advice/health/tips-for-taking-dog-to-beach/"
+      },
+      "evidence": [
+        "Be on the lookout for dangerous sea animals, like stingrays and jellyfish, that could be near the shore."
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "water_do_recall_before_beach",
+      "kind": "do",
+      "category": "water",
+      "months": [
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "title": "Make sure your dog comes when called before going off-leash at the beach",
+      "why": "A reliable recall and a solid leave-it keep your dog out of trouble with waves, dead fish and picnics. If they're not ready, keep the leash on.",
+      "source": {
+        "title": "Taking Your Dog to the Beach: Tips & Safety",
+        "url": "https://www.akc.org/expert-advice/health/tips-for-taking-dog-to-beach/"
+      },
+      "evidence": [
+        "Before going to the beach, your dog should have a reliable recall .",
+        "If your dog isn’t ready for that kind of freedom, stick to on-leash pursuits like walks along the shore."
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "water_do_fetch_in_shallows",
+      "kind": "do",
+      "category": "water",
+      "months": [
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "title": "Keep water fetch in the shallows and stay close by",
+      "why": "A bad throw can carry your dog away from shore, and playing in waves is tiring. Use a bright floating toy and never leave your dog's side.",
+      "source": {
+        "title": "Taking Your Dog to the Beach: Tips & Safety",
+        "url": "https://www.akc.org/expert-advice/health/tips-for-taking-dog-to-beach/"
+      },
+      "evidence": [
+        "Be sure to stick to relatively shallow water, as a bad throw can send your dog too far out from the shoreline.",
+        "So, stay close to shore and don’t leave your dog’s side."
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "water_do_lock_up_chlorine_tablets",
+      "kind": "do",
+      "category": "water",
+      "months": [
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "title": "Store pool chlorine tablets where your dog can't get them",
+      "why": "The tablets are a much bigger poisoning risk than the pool water itself. Keep them shut away like any other chemical.",
+      "source": {
+        "title": "Dogs Drinking Pool Water: Dangers of Chlorine",
+        "url": "https://www.akc.org/expert-advice/health/dogs-drinking-pool-water-dangers-chlorine/"
+      },
+      "evidence": [
+        "The biggest toxic concerns are with chlorine tablets themselves. Make sure to store these in a safe place where your dog cannot access them."
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "water_dont_swim_after_pool_shock",
+      "kind": "dont",
+      "category": "water",
+      "months": [
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "title": "Keep your dog out of the pool after a shock treatment",
+      "why": "Right after a chemical shock the water is too harsh. Wait until it is balanced again before letting your dog swim or drink near it.",
+      "source": {
+        "title": "Dogs Drinking Pool Water: Dangers of Chlorine",
+        "url": "https://www.akc.org/expert-advice/health/dogs-drinking-pool-water-dangers-chlorine/"
+      },
+      "evidence": [
+        "If you find you need to do a chemical shock to rebalance the pool, make sure to keep your dog away until the balance is safe."
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "water_sign_water_intoxication",
+      "kind": "sign",
+      "category": "water",
+      "months": [
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "title": "Vomiting, bloating or stumbling after a swim can mean water intoxication",
+      "why": "Swallowing too much water too fast is rare but serious, whatever the source. Call your vet and go in as soon as you can.",
+      "source": {
+        "title": "Dogs Drinking Pool Water: Dangers of Chlorine",
+        "url": "https://www.akc.org/expert-advice/health/dogs-drinking-pool-water-dangers-chlorine/"
+      },
+      "evidence": [
+        "Loss of coordination (including stumbling, falling, or staggering)",
+        "If your dog is showing any of these signs, call your veterinarian and take your dog in as soon as possible."
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "water_sign_saltwater_poisoning",
+      "kind": "sign",
+      "category": "water",
+      "months": [
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "title": "Vomiting, weakness or seizures after a beach day can mean salt poisoning",
+      "why": "Gulping seawater can be dangerous and even fatal. Call a vet right away if your dog acts strangely after a day by the ocean.",
+      "source": {
+        "title": "Dogs Drinking Pool Water: Dangers of Chlorine",
+        "url": "https://www.akc.org/expert-advice/health/dogs-drinking-pool-water-dangers-chlorine/"
+      },
+      "evidence": [
+        "Symptoms of saltwater poisoning include diarrhea, vomiting, weakness, and seizures .",
+        "If you notice any odd behaviors after a day at the beach, call your vet immediately."
+      ],
+      "status": "verified",
+      "urgent": true
+    },
+    {
+      "id": "water_do_rinse_and_dry_ears_after_pool",
+      "kind": "do",
+      "category": "water",
+      "months": [
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "title": "Rinse your dog and dry the ears after a pool swim",
+      "why": "Washing off pool chemicals protects the skin, and drying the ears helps prevent infections, especially in dogs with floppy ears.",
+      "source": {
+        "title": "Are Chlorine Pools Safe for Dogs? Swimming and Safety Tips",
+        "url": "https://www.akc.org/expert-advice/health/can-dogs-swim-in-chlorine-pools/"
+      },
+      "evidence": [
+        "After your dog swims, rinse their coat with fresh water to remove residual pool chemicals and gently dry their ears with a towel to help prevent moisture-related infections."
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "water_do_bowl_by_the_pool",
+      "kind": "do",
+      "category": "water",
+      "months": [
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "title": "Set a bowl of fresh water by the pool so your dog drinks from that",
+      "why": "Drinking lots of pool water can upset the stomach. If your dog keeps lapping it up, take a break indoors or redirect with a toy.",
+      "source": {
+        "title": "Are Chlorine Pools Safe for Dogs? Swimming and Safety Tips",
+        "url": "https://www.akc.org/expert-advice/health/can-dogs-swim-in-chlorine-pools/"
+      },
+      "evidence": [
+        "Keep a bowl of fresh drinking water nearby and easily accessible",
+        "Bring your dog inside for a break if they continue drinking pool water"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "water_dont_throw_dog_in_pool",
+      "kind": "dont",
+      "category": "water",
+      "months": [
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "title": "Never throw or force your dog into the water",
+      "why": "A dog that isn't used to water can panic. Let them approach at their own pace, praise them, and accept that some dogs prefer not to swim.",
+      "source": {
+        "title": "Are Chlorine Pools Safe for Dogs? Swimming and Safety Tips",
+        "url": "https://www.akc.org/expert-advice/health/can-dogs-swim-in-chlorine-pools/"
+      },
+      "evidence": [
+        "Never throw a dog into a pool. Dogs that are unfamiliar with water may become frightened and panic.",
+        "Allow your dog to approach the pool at their own pace and praise them throughout the experience."
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "water_do_teach_pool_exit",
+      "kind": "do",
+      "category": "water",
+      "months": [
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "title": "Show your dog where the pool steps are",
+      "why": "Dogs don't know how to use pool steps by instinct, and a thrashing dog wears out fast. Practice exits with treats or toys.",
+      "source": {
+        "title": "Are Chlorine Pools Safe for Dogs? Swimming and Safety Tips",
+        "url": "https://www.akc.org/expert-advice/health/can-dogs-swim-in-chlorine-pools/"
+      },
+      "evidence": [
+        "First-time swimmers often struggle to find their way out of a pool.",
+        "Teach your dog where the pool steps or ladders are located"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "water_do_fence_and_supervise_pool",
+      "kind": "do",
+      "category": "water",
+      "months": [
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "title": "Fence your pool and supervise your dog around it at all times",
+      "why": "Fencing and constant supervision help prevent accidents and drowning, so your dog can't slip into the pool when you're not there.",
+      "source": {
+        "title": "Are Chlorine Pools Safe for Dogs? Swimming and Safety Tips",
+        "url": "https://www.akc.org/expert-advice/health/can-dogs-swim-in-chlorine-pools/"
+      },
+      "evidence": [
+        "Supervise dogs around pools at all times",
+        "Install a secure fence around the pool to help prevent accidents"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "water_do_life_jacket",
+      "kind": "do",
+      "category": "water",
+      "months": [
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "title": "Put a well-fitting life jacket on new swimmers and on boat trips",
+      "why": "A flotation vest keeps your dog afloat while they find their feet, and with a sturdy handle you can lift them out. It is a must on a boat.",
+      "source": {
+        "title": "Can All Dogs Swim? How to Teach a Dog to Swim",
+        "url": "https://www.akc.org/expert-advice/training/training-dogs-for-swimming-pool-safety/"
+      },
+      "evidence": [
+        "Dogs in a life vest will simply float while they get their bearings and realize they can paddle their feet.",
+        "a doggie flotation device is essential for boating"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "water_sign_cold_water_tail",
+      "kind": "sign",
+      "category": "water",
+      "months": [
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "title": "Shivering or a limp tail after a swim in cold water",
+      "why": "Water that is too cold can cause a painful limp tail or even hypothermia, and puppies are most at risk. See a vet right away.",
+      "source": {
+        "title": "Can All Dogs Swim? How to Teach a Dog to Swim",
+        "url": "https://www.akc.org/expert-advice/training/training-dogs-for-swimming-pool-safety/"
+      },
+      "evidence": [
+        "When the water temperature is too cold, you risk your dog suffering from cold tail, also known as limber tail or swimmer’s tail.",
+        "If your dog jumps into water that is too cold and begins to shiver or not use his tail, please see a veterinarian immediately."
+      ],
+      "status": "verified",
+      "urgent": true
+    },
+    {
+      "id": "water_do_keep_swims_short",
+      "kind": "do",
+      "category": "water",
+      "months": [
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "title": "Keep swim sessions short so your dog doesn't swallow too much water",
+      "why": "Long sessions mean more gulped water, and throwing up after swimming is a common warning. Small, flat toys are easier to carry than big ones.",
+      "source": {
+        "title": "Can All Dogs Swim? How to Teach a Dog to Swim",
+        "url": "https://www.akc.org/expert-advice/training/training-dogs-for-swimming-pool-safety/"
+      },
+      "evidence": [
+        "Water toxicity is another issue Godlevski advises watching out for. This is when a dog swallows too much water while swimming.",
+        "A common sign is throwing up after swimming."
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "water_sign_swallowed_fish_hook",
+      "kind": "sign",
+      "category": "water",
+      "months": [
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "title": "A swallowed fishing hook or bait is an emergency",
+      "why": "Dogs often grab baited hooks at lakes and docks before you notice. Head to an emergency vet straight away.",
+      "source": {
+        "title": "Can All Dogs Swim? How to Teach a Dog to Swim",
+        "url": "https://www.akc.org/expert-advice/training/training-dogs-for-swimming-pool-safety/"
+      },
+      "evidence": [
+        "If this happens, get to the emergency vet as soon as possible.",
+        "fish hooks with bait on them are another risk in natural bodies of water."
+      ],
+      "status": "verified",
+      "urgent": true
+    },
+    {
+      "id": "water_do_wear_your_own_vest",
+      "kind": "do",
+      "category": "water",
+      "months": [
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "title": "Wear a life vest yourself when teaching your dog to swim",
+      "why": "A frightened dog may try to climb onto you, which can put you in danger, especially with a big dog.",
+      "source": {
+        "title": "Can All Dogs Swim? How to Teach a Dog to Swim",
+        "url": "https://www.akc.org/expert-advice/training/training-dogs-for-swimming-pool-safety/"
+      },
+      "evidence": [
+        "Also, be sure to wear a life vest of your own. If your dog panics, they might climb on you to escape."
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "water_do_start_in_shallows",
+      "kind": "do",
+      "category": "water",
+      "months": [
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "title": "Start swimming lessons in shallow water with lots of praise",
+      "why": "Let your dog get comfortable with wet feet first, then move deeper slowly. If they seem overwhelmed, go back to the shallows.",
+      "source": {
+        "title": "Can All Dogs Swim? How to Teach a Dog to Swim",
+        "url": "https://www.akc.org/expert-advice/training/training-dogs-for-swimming-pool-safety/"
+      },
+      "evidence": [
+        "If possible, start in shallow water and be close to your dog. Let your dog get used to simply having wet feet.",
+        "Anytime your dog seems overwhelmed, move to shallower water or the dry land and let your dog calm down before trying again."
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "water_do_watch_for_lake_critters",
+      "kind": "do",
+      "category": "water",
+      "months": [
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "title": "Watch for snakes and snapping turtles in lakes and rivers",
+      "why": "Natural water has wildlife that can hurt a dog. Always keep an eye on your dog while swimming.",
+      "source": {
+        "title": "Can All Dogs Swim? How to Teach a Dog to Swim",
+        "url": "https://www.akc.org/expert-advice/training/training-dogs-for-swimming-pool-safety/"
+      },
+      "evidence": [
+        "if your dog is swimming in a natural body of water, Godlevski says to be cautious of other critters such as water snakes or snapping turtles.",
+        "Never leave your dog unsupervised in or near the water"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "water_dont_long_cold_early_season_swims",
+      "kind": "dont",
+      "category": "water",
+      "months": [
+        4,
+        5,
+        6
+      ],
+      "title": "Avoid long swims in cold water early in the season",
+      "why": "An out-of-shape dog swimming in chilly water can strain the tail muscles. Build up activity slowly and don't overdo it.",
+      "source": {
+        "title": "Swimmer’s Tail in Dogs: Signs, Symptoms, Treatments",
+        "url": "https://www.akc.org/expert-advice/health/swimmers-tail-what-to-know/"
+      },
+      "evidence": [
+        "Swimming, especially early in the season when water is cold and a dog is not fully conditioned, is the more common cause",
+        "build up activity levels slowly, gradually exercising your dog."
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "water_dont_give_human_pain_meds",
+      "kind": "dont",
+      "category": "water",
+      "months": [
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "title": "Don't give a dog with a sore, limp tail human pain medicine",
+      "why": "Many human pain relievers are toxic to dogs. A limp tail can also hide other problems, so let a vet examine it and advise on rest.",
+      "source": {
+        "title": "Swimmer’s Tail in Dogs: Signs, Symptoms, Treatments",
+        "url": "https://www.akc.org/expert-advice/health/swimmers-tail-what-to-know/"
+      },
+      "evidence": [
+        "Dr. Klein warns owners to never treat or medicate their dogs on their own, especially since human anti-inflammatory medications are toxic to dogs.",
+        "Other conditions can mimic swimmer’s tail and must be ruled out."
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "water_do_vet_ok_before_swimming",
+      "kind": "do",
+      "category": "water",
+      "months": [
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "title": "Ask your vet before swimming after surgery, injury or illness",
+      "why": "Swimming can be gentle therapy, but wounds and incisions need to heal first. Start slowly and watch for soreness afterwards.",
+      "source": {
+        "title": "Is Swimming Therapeutic for Senior Dogs?",
+        "url": "https://www.akc.org/expert-advice/health/swimming-senior-dogs/"
+      },
+      "evidence": [
+        "if your dog is healing from an injury or illness, you should definitely check with your vet to make sure it’s safe for them to swim.",
+        "you can see soreness after swimming, so monitor your pet and adjust the duration of the exercise as needed."
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "water_dont_swim_with_ear_infection",
+      "kind": "dont",
+      "category": "water",
+      "months": [
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "title": "Skip swimming while your dog is being treated for an ear infection",
+      "why": "Water in sore ears can slow healing. Dogs with open skin sores may also need to stay out of public water.",
+      "source": {
+        "title": "Is Swimming Therapeutic for Senior Dogs?",
+        "url": "https://www.akc.org/expert-advice/health/swimming-senior-dogs/"
+      },
+      "evidence": [
+        "Also, dogs with ear infections should not swim while being treated.",
+        "Many pets with a dermatologic disease should avoid public water sources"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "water_dont_public_water_weak_immunity",
+      "kind": "dont",
+      "category": "water",
+      "months": [
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "title": "Keep dogs with weak immune systems out of lakes and rivers",
+      "why": "Public water can spread infections such as giardia. A clean, controlled pool is a safer choice for these dogs.",
+      "source": {
+        "title": "Is Swimming Therapeutic for Senior Dogs?",
+        "url": "https://www.akc.org/expert-advice/health/swimming-senior-dogs/"
+      },
+      "evidence": [
+        "If your dog has a compromised immune system, it might be best to avoid letting them swim in public bodies of water.",
+        "safety is maximized by a controlled environment"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "outdoors_do_check_trail_dog_rules",
+      "kind": "do",
+      "category": "outdoors",
+      "months": [
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "title": "Check whether dogs are allowed on the trail before you go",
+      "why": "Many parks limit where dogs can walk, and breaking the rules can mean a fine. Each park may set its own extra rules.",
+      "source": {
+        "title": "Hiking With Dogs: Tips for Hitting the Trail",
+        "url": "https://www.akc.org/expert-advice/lifestyle/tips-for-hiking-with-your-dog/"
+      },
+      "evidence": [
+        "Always check if your dog is allowed to accompany you before you set out on a hike.",
+        "When it comes to National Parks, there are general pet rules , but each park may have its own additional rules as well."
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "outdoors_do_short_leash_on_trail",
+      "kind": "do",
+      "category": "outdoors",
+      "months": [
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "title": "Keep your dog on a short leash on the trail",
+      "why": "A leashed dog can't vanish into the brush to meet a skunk or eat something harmful, and other hikers and dogs stay comfortable.",
+      "source": {
+        "title": "Hiking With Dogs: Tips for Hitting the Trail",
+        "url": "https://www.akc.org/expert-advice/lifestyle/tips-for-hiking-with-your-dog/"
+      },
+      "evidence": [
+        "Keeping your dog on a short leash is important for safety, courtesy, and control.",
+        "an off-leash dog can disappear out of sight, and if you can’t see what your dog is doing, you can’t prevent them from getting into trouble"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "outdoors_dont_hike_in_heat",
+      "kind": "dont",
+      "category": "outdoors",
+      "months": [
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "title": "Don't take your dog hiking in very hot weather",
+      "why": "Dogs handle heat much worse than people, and a long trail gives them little chance to cool off. Pick cooler days or shorter routes.",
+      "source": {
+        "title": "Hiking With Dogs: Tips for Hitting the Trail",
+        "url": "https://www.akc.org/expert-advice/lifestyle/tips-for-hiking-with-your-dog/"
+      },
+      "evidence": [
+        "Hiking in overly hot weather should be avoided, as dogs are much more susceptible to the dangers of excessive heat than humans."
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "outdoors_dont_drink_from_streams",
+      "kind": "dont",
+      "category": "outdoors",
+      "months": [
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "title": "Carry water so your dog doesn't drink from streams and puddles",
+      "why": "Unknown water can carry parasites and bacteria that make dogs very sick. Pack enough for both of you and a travel bowl.",
+      "source": {
+        "title": "Hiking With Dogs: Tips for Hitting the Trail",
+        "url": "https://www.akc.org/expert-advice/lifestyle/tips-for-hiking-with-your-dog/"
+      },
+      "evidence": [
+        "Unknown water may be contaminated with parasites, bacteria like leptospirosis , or other pathogens that can make your dog very ill.",
+        "Water supply and a travel water bowl"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "pests_do_tick_check_after_hike",
+      "kind": "do",
+      "category": "pests",
+      "months": [
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "title": "Check your dog carefully for ticks after every hike",
+      "why": "Woods and tall grass are tick country. Removing ticks early lowers the risk of illness, and a post-hike brush also finds burrs and seeds.",
+      "source": {
+        "title": "Hiking With Dogs: Tips for Hitting the Trail",
+        "url": "https://www.akc.org/expert-advice/lifestyle/tips-for-hiking-with-your-dog/"
+      },
+      "evidence": [
+        "be sure to examine your dog for ticks carefully when you get off the trail.",
+        "early removal reduces the risk of secondary illness."
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "outdoors_do_ask_vet_about_fitness",
+      "kind": "do",
+      "category": "outdoors",
+      "months": [
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "title": "Ask your vet how much hiking your dog can handle",
+      "why": "Puppies' growing bones and older dogs' stamina both have limits. Start with shorter trails and build up.",
+      "source": {
+        "title": "Hiking With Dogs: Tips for Hitting the Trail",
+        "url": "https://www.akc.org/expert-advice/lifestyle/tips-for-hiking-with-your-dog/"
+      },
+      "evidence": [
+        "Check with your vet to learn what your dog can handle",
+        "Be particularly cautious with young and old dogs, as they might not be able to keep up with you on long, challenging hikes"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "outdoors_do_pack_hiking_gear",
+      "kind": "do",
+      "category": "outdoors",
+      "months": [
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "title": "Pack an ID-tagged collar, sturdy leash, first-aid kit and booties",
+      "why": "Basic gear covers the most common trail problems: getting separated, small injuries and rough ground that is hard on paws.",
+      "source": {
+        "title": "Hiking With Dogs: Tips for Hitting the Trail",
+        "url": "https://www.akc.org/expert-advice/lifestyle/tips-for-hiking-with-your-dog/"
+      },
+      "evidence": [
+        "Dog collar with ID tags and a sturdy 6-foot leash",
+        "Dog booties for hiking in rough terrain"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "outdoors_do_update_id_and_microchip",
+      "kind": "do",
+      "category": "outdoors",
+      "months": [
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "title": "Update your dog's ID tag and microchip details before a trip",
+      "why": "If your dog gets lost far from home, current contact details are what bring them back. Check both the tag and the chip registry.",
+      "source": {
+        "title": "Camping With Dogs: A Guide to Keeping Your Dogs Comfortable and Safe",
+        "url": "https://www.akc.org/expert-advice/travel/camping-with-dogs/"
+      },
+      "evidence": [
+        "In addition to making sure the phone number on your dog’s ID tag is current, check with your microchip recovery service provider to ensure that your contact information is still accurate."
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "outdoors_do_vaccines_and_records",
+      "kind": "do",
+      "category": "outdoors",
+      "months": [
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "title": "See the vet and pack vaccination records before camping",
+      "why": "Make sure shots are current and bring copies of the records, plus your vet's and a poison control number, in case of an emergency away from home.",
+      "source": {
+        "title": "Camping With Dogs: A Guide to Keeping Your Dogs Comfortable and Safe",
+        "url": "https://www.akc.org/expert-advice/travel/camping-with-dogs/"
+      },
+      "evidence": [
+        "Make sure your dog’s vaccinations are all up-to-date, and take a copy of the vaccination records in case of an emergency.",
+        "You will also need to carry emergency telephone numbers for your veterinarian, a nearby emergency veterinary clinic, and a poison control center hotline."
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "outdoors_do_locate_nearest_vet",
+      "kind": "do",
+      "category": "outdoors",
+      "months": [
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "title": "Find the closest vet clinic before you set up camp",
+      "why": "Knowing where to go saves precious time if your dog gets hurt or sick. Bring a pet first-aid kit too.",
+      "source": {
+        "title": "Camping With Dogs: A Guide to Keeping Your Dogs Comfortable and Safe",
+        "url": "https://www.akc.org/expert-advice/travel/camping-with-dogs/"
+      },
+      "evidence": [
+        "It’s also a good idea to find out where the closest veterinary clinic is located.",
+        "Pack a pet first-aid kit to take with you."
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "outdoors_do_keep_dog_close_at_camp",
+      "kind": "do",
+      "category": "outdoors",
+      "months": [
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "title": "Keep your dog with you day and night when camping",
+      "why": "Your dog should come along when you leave the site and sleep in the tent with you, never shut in a car.",
+      "source": {
+        "title": "Camping With Dogs: A Guide to Keeping Your Dogs Comfortable and Safe",
+        "url": "https://www.akc.org/expert-advice/travel/camping-with-dogs/"
+      },
+      "evidence": [
+        "Keep your dog with you at all times, day and night .",
+        "When you leave the campsite, they go with you."
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "outdoors_dont_camp_in_extreme_weather",
+      "kind": "dont",
+      "category": "outdoors",
+      "months": [
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "title": "Leave your dog home if the forecast is very hot or very cold",
+      "why": "Camping in extreme weather is hard on dogs. A dog that is anxious or barks a lot may also be happier staying behind.",
+      "source": {
+        "title": "Camping With Dogs: A Guide to Keeping Your Dogs Comfortable and Safe",
+        "url": "https://www.akc.org/expert-advice/travel/camping-with-dogs/"
+      },
+      "evidence": [
+        "If the weather is extreme – too hot or too cold – your dog may also be safer and happier staying home.",
+        "A dog that barks a lot, has no obedience skills, is afraid of strangers, or is anxious may not be ready to go camping."
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "pests_do_prevention_before_camping",
+      "kind": "do",
+      "category": "pests",
+      "months": [
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "title": "Ask your vet about flea and tick prevention before a camping trip",
+      "why": "Wooded campsites are full of insects. Start prevention ahead of time and look your dog over from nose to tail each evening.",
+      "source": {
+        "title": "Camping With Dogs: A Guide to Keeping Your Dogs Comfortable and Safe",
+        "url": "https://www.akc.org/expert-advice/travel/camping-with-dogs/"
+      },
+      "evidence": [
+        "Give your dog flea and tick prevention treatments before your trip.",
+        "Inspect your dog from nose to tail at the end of each day."
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "outdoors_do_carry_water_on_road",
+      "kind": "do",
+      "category": "outdoors",
+      "months": [
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "title": "Carry water and bowls in the car in case you get stranded",
+      "why": "Breakdowns and delays happen. Bringing water from home also helps picky dogs keep drinking on the road.",
+      "source": {
+        "title": "Essentials for a Fun and Safe Car Trip With Your Dog",
+        "url": "https://www.akc.org/expert-advice/health/dog-road-trip-safety/"
+      },
+      "evidence": [
+        "It’s also good to have water if you get stranded.",
+        "If your dog is particular about what water they’ll drink, consider bringing some from home."
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "disaster_do_keep_indoors_in_smoke",
+      "kind": "do",
+      "category": "disaster",
+      "months": [
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "title": "Keep your dog inside with the windows shut when wildfire smoke is heavy",
+      "why": "Smoky air harms dogs as well as people. Keep potty trips short, skip long walks and outdoor play, and use indoor games instead.",
+      "source": {
+        "title": "Wildfire Safety for Dogs: What Every Owner Needs to Know",
+        "url": "https://www.akc.org/expert-advice/health/wildfires-smoke-dogs/"
+      },
+      "evidence": [
+        "keep them indoors with windows closed during poor air quality.",
+        "When bathroom breaks are necessary, take your dog outside only briefly and avoid outdoor play or long walks."
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "disaster_sign_smoke_exposure",
+      "kind": "sign",
+      "category": "disaster",
+      "months": [
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "title": "Coughing, wheezing or red, watery eyes in smoky weather",
+      "why": "These can mean smoke is affecting your dog, especially puppies and seniors. Call your vet promptly.",
+      "source": {
+        "title": "Wildfire Safety for Dogs: What Every Owner Needs to Know",
+        "url": "https://www.akc.org/expert-advice/health/wildfires-smoke-dogs/"
+      },
+      "evidence": [
+        "If your dog shows any of the following signs, contact your veterinarian promptly:",
+        "Wheezing or loud breathing",
+        "Red eyes, excessive tearing or blinking, or pawing at the eyes, which could indicate cornea trauma"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "disaster_dont_rely_on_dog_mask",
+      "kind": "dont",
+      "category": "disaster",
+      "months": [
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "title": "Don't rely on a face mask to protect your dog from smoke",
+      "why": "There is no proof masks block the harmful gases in wildfire smoke or work for pets. Keeping your dog indoors is the safer option.",
+      "source": {
+        "title": "Wildfire Safety for Dogs: What Every Owner Needs to Know",
+        "url": "https://www.akc.org/expert-advice/health/wildfires-smoke-dogs/"
+      },
+      "evidence": [
+        "There is no evidence that masks protect against harmful gases such as carbon monoxide, carbon dioxide, or cyanide, which are present in wildfire smoke.",
+        "Keeping your dog indoors as much as possible remains the safest and most effective approach."
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "disaster_do_plan_evacuation_early",
+      "kind": "do",
+      "category": "disaster",
+      "months": [
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "title": "Make an evacuation plan for your dog before fire season",
+      "why": "Evacuations can come with little warning. Check that the microchip details are current and your dog wears a collar with up-to-date tags.",
+      "source": {
+        "title": "Wildfire Safety for Dogs: What Every Owner Needs to Know",
+        "url": "https://www.akc.org/expert-advice/health/wildfires-smoke-dogs/"
+      },
+      "evidence": [
+        "Because evacuations can happen with little warning, it’s important to have an evacuation plan ready before you even think you may need it.",
+        "Start by ensuring your dog is microchipped and that your contact information is current."
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "disaster_do_pack_dog_go_bag",
+      "kind": "do",
+      "category": "disaster",
+      "months": [
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "title": "Pack a waterproof go-bag with your dog's food, water and medicines",
+      "why": "A ready kit with food, water, bowls, medicines, first-aid supplies, poop bags and a familiar blanket makes a sudden departure much easier.",
+      "source": {
+        "title": "Wildfire Safety for Dogs: What Every Owner Needs to Know",
+        "url": "https://www.akc.org/expert-advice/health/wildfires-smoke-dogs/"
+      },
+      "evidence": [
+        "Store supplies in a waterproof, easy-to-carry container that you can access quickly.",
+        "Prescription medications and health supplies, including flea, tick and heartworm preventatives"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "disaster_do_evacuate_with_your_dog",
+      "kind": "do",
+      "category": "disaster",
+      "months": [
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "title": "Always take your dog with you if you have to evacuate",
+      "why": "Never leave your dog behind. Head for a pet-friendly place such as family, friends, a shelter or a hotel that accepts dogs.",
+      "source": {
+        "title": "Wildfire Safety for Dogs: What Every Owner Needs to Know",
+        "url": "https://www.akc.org/expert-advice/health/wildfires-smoke-dogs/"
+      },
+      "evidence": [
+        "If evacuation becomes necessary, bring your dog with you without exception.",
+        "Options may include staying with family or friends, relocating to an emergency shelter, or booking a stay at a pet-friendly hotel ."
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "disaster_do_keep_records_and_photo",
+      "kind": "do",
+      "category": "disaster",
+      "months": [
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "title": "Keep copies of vet records and a photo of you with your dog",
+      "why": "Vaccine records, health notes, your vet's contact and a recent photo prove ownership and help if you and your dog are separated.",
+      "source": {
+        "title": "Wildfire Safety for Dogs: What Every Owner Needs to Know",
+        "url": "https://www.akc.org/expert-advice/health/wildfires-smoke-dogs/"
+      },
+      "evidence": [
+        "Identification information, including proof of ownership and a current photo of you with your dog",
+        "Vaccination certificates and most recent heartworm test results"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "outdoors_dont_alcohol_coffee_at_cookouts",
+      "kind": "dont",
+      "category": "outdoors",
+      "months": [
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "title": "Keep alcohol and coffee away from your dog at summer parties",
+      "why": "Barbecues and picnics are full of drinks and food left within reach. Both alcohol and coffee can harm a dog, so keep an eye on yours.",
+      "source": {
+        "title": "Quiz: Can Dogs Eat These Summer Foods?",
+        "url": "https://www.akc.org/expert-advice/lifestyle/quiz-can-dogs-eat-these-summer-foods/"
+      },
+      "evidence": [
+        "While no one would intentionally give their dog alcohol or coffee, both can be dangerous if ingested by a dog.",
+        "you need to be extra cautious of where he is and what he’s doing"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "heat_dont_share_xylitol_frozen_treats",
+      "kind": "dont",
+      "category": "heat",
+      "months": [
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "title": "Don't share ice cream or popsicles that might contain xylitol",
+      "why": "This sweetener is highly toxic to dogs and turns up in many frozen desserts. Ask about artificial sweeteners or skip it.",
+      "source": {
+        "title": "Vet-Approved Frozen Summer Treats For Dogs",
+        "url": "https://www.akc.org/expert-advice/vets-corner/frozen-summer-treats-dogs/"
+      },
+      "evidence": [
+        "Many ice creams, frozen yogurts, and popsicles contain this highly toxic and potentially deadly ingredient.",
+        "You should ask if there are any artificial sweeteners in the ice cream before offering it to your dog"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "heat_dont_chocolate_macadamia_ice_cream",
+      "kind": "dont",
+      "category": "heat",
+      "months": [
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "title": "Never give your dog chocolate or macadamia nut ice cream",
+      "why": "Both are toxic to dogs. If you share at all, stick to a small taste of plain vanilla or fruit flavor.",
+      "source": {
+        "title": "Vet-Approved Frozen Summer Treats For Dogs",
+        "url": "https://www.akc.org/expert-advice/vets-corner/frozen-summer-treats-dogs/"
+      },
+      "evidence": [
+        "keep in mind that chocolate and macadamia nuts are toxic to dogs, so only plain vanilla or fruit flavors should ever be considered."
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "heat_dont_popsicle_sticks",
+      "kind": "dont",
+      "category": "heat",
+      "months": [
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "title": "Don't let your dog chew popsicle sticks",
+      "why": "Sticks can splinter, wedge in the mouth or cause trouble in the gut. Throw them away where your dog can't reach.",
+      "source": {
+        "title": "Vet-Approved Frozen Summer Treats For Dogs",
+        "url": "https://www.akc.org/expert-advice/vets-corner/frozen-summer-treats-dogs/"
+      },
+      "evidence": [
+        "popsicle sticks can become lodged in a dog’s mouth and possibly cause severe splintering or intestinal dangers."
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "heat_do_simple_frozen_treats",
+      "kind": "do",
+      "category": "heat",
+      "months": [
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "title": "Offer simple frozen snacks like green beans or a few berries",
+      "why": "Plain frozen veggies or fruit, or pureed melon frozen in an ice tray, make a cooling treat. Check packaged foods for added seasoning.",
+      "source": {
+        "title": "Vet-Approved Frozen Summer Treats For Dogs",
+        "url": "https://www.akc.org/expert-advice/vets-corner/frozen-summer-treats-dogs/"
+      },
+      "evidence": [
+        "Frozen green beans or fruits (such as a few blueberries or small chunks of banana, strawberries , or peaches ) are a quick treat.",
+        "be sure to read the labels to ensure there is no added seasoning."
+      ],
+      "status": "verified"
+    }
+  ]
+}

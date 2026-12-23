@@ -440,3 +440,77 @@ photo-quality check; Petfinder (API terms unverified).
   `--zip` keeps the old zip. The notebook Setup cell takes the newest `.json` or `.zip` from Drive or the Files
   panel, checks the sha256 and refuses paths outside `KnowYourDog/`. Unpacking was simulated locally (train.py
   present); the setup cell compiles. Not yet run in Colab.
+- **Colab via GitHub (owner on a second device; this device can't upload files).** First run: "Could not get the
+  code" with no detail. Setup now says whether `GH_TOKEN` was found (prefix + length only) and prints git's error
+  with the token masked, with a hint for each case (no token vs. refused token).
+- **Full Colab training run started** (second device, code cloned from GitHub). Steps 1–2 done; Step 3 (Train) ran
+  until the free GPU limit disconnected it. Progress is on Drive (`know-your-dog/export/train_state.json`).
+  Next: Step 1 → Step 3 again (`--resume` continues at the next epoch), then Step 5 → `install_model` → device test.
+- **Plant safety list (D-023), in progress.** `ml/kyd_ml/plants.py` (fetch/check/build/stats) parses ASPCA's
+  dogs plant list (985 plants: 416 toxic, 569 non-toxic) and each plant page's labeled fields; list vs. page must
+  agree about dogs. `lib/plants/` (search: name > other names > scientific; toxic first on ties), 6 Python + 4 app
+  tests. Full fetch started (10 s Crawl-delay → ~164 min, resumable). Signs kept as ASPCA wrote them (splitting broke phrases like "mouth, tongue and lips"); a 60-term glossary adds
+  plain meanings for medical words found in them. Next: finish fetch, extend glossary, build, review.
+- **Plant safety list done (D-023): `assets/data/plants.json`, 985 plants, 482 KB.** Fetch: 985/985 pages, 0
+  failures (10 s Crawl-delay). Fixes found by `check`: 72 pages keep dog status in a separate "Non-Toxicity" field
+  (parser read only "Toxicity") → now both; 0 list/page conflicts. 416 toxic (174 flagged serious after widening the
+  rule to shock, multi-organ damage, bone marrow suppression, anemia…), 569 non-toxic (10 toxic to cats, e.g. tiger
+  and Easter lily). Glossary 83 terms (incl. ASPCA's "salvation" typo for salivation). Spot check vs. known plants
+  (sago palm, lily of the valley, azalea, oleander, foxglove, yew, aloe, pothos, spider plant, Boston fern) correct.
+  5 toxic plants have no signs on ASPCA (app should say "no specific signs listed"). 7 Python + 4 app plant tests;
+  38 app tests pass; typecheck ok.
+- **Breed health watchlist (D-024), in progress.** Owner: start from AKC (already allowed). AKC breed pages embed a
+  health record (AKC + breed club health paragraphs, club-recommended tests, health statement PDF). Cached pages from
+  12-21 lacked it (AKC sometimes serves empty breed data) → new `kyd_ml.breed_health` fetches all 297 AKC breeds
+  (fields only; empty data = retry). 152 map to taxonomy ids. 156 distinct test names → `tests_glossary.json` (exact
+  + patterns), all explained. 6 writer agents drafting `conditions/H1–H6.json` (evidence-checked). `lib/health/`
+  (healthFor, mixWatchlist) + tests; 7 Python tests pass.
+- **Breed health watchlist done (D-024): `assets/data/breed_health.json`, 297 AKC breeds, 470 KB.**
+  - 6 writers → 1,087 conditions; 13 duplicate keys unified across batches (e.g. scotty/scottie cramp).
+  - 3 reviewers re-read every breed's full AKC + club text: ~770 notes reworded (mostly removing warning signs and
+    advice the text never gives), 9 generic items removed ("as in all breeds": Vizsla cancer, Welsh Terrier glaucoma,
+    weekly ear checks…), combined "hip and elbow" entries split so elbow dysplasia merges in mixes, 7 weak evidence
+    quotes fixed. 56 breeds confirmed to name no specific condition.
+  - Result: 241 breeds with a watchlist, 1,089 conditions, 158 → ~145 keys; top: hip dysplasia 164, eye disease 96,
+    luxating patella 75, elbow dysplasia 59, heart disease 55, PRA 52, hypothyroidism 50, bloat 45, epilepsy 42.
+  - Source quirks noted (not fixed in quotes): Border Collie "progressive renal atrophy" (= retinal), Polish Lowland
+    "hip dyspepsia", "¿" for apostrophes on many pages, Hokkaido club text "add something!".
+  - 8 Python tests + 3 app tests (healthFor, mixWatchlist, data shape); 41 app tests pass; typecheck ok; ML tests OK.
+- **Breed care tips (D-025), in progress.** AKC care paragraphs (cached in the D-024 fetch) for 295 breeds:
+  nutrition is mostly boilerplate (~200 pages share the same 4 sentences), grooming/exercise/training are
+  breed-specific. `kyd_ml.breed_care` (check/build/stats; evidence from the same topic's paragraph, 8-word copy rule,
+  aversive rule, near-duplicate check), `lib/care/` (careFor, mixCareTips) + tests. 6 writers drafting C1–C6.
+  - 6 writers done: 2,014 tips (grooming 678, exercise 615, training 584, nutrition 137); 0 errors. Writers kept only
+    the reward-based parts of AKC training text that says "firm", "pack leader", "dominant", "correct immediately".
+  - Nutrition repeated breeders' diet advice (raw diet for Czechoslovakian Vlciak, grain-free for Hamiltonstovare,
+    "avoid corn and soy", protein %, fish-based, supplements) → new `DIET_FLAG` rule in `kyd_ml.breed_care` (23 tips
+    flagged); 3 reviewers fixing those + an accuracy pass like D-024.
+  - AKC page errors found: Sussex Spaniel nutrition says "The Yorkshire Terrier should do well…", Hokkaido training
+    "add something!", Drentsche training = copy of its exercise text, "LÃ¶wchen" encoding, hidden \x9d after quotes.
+- **Breed care tips done (D-025): `assets/data/breed_care.json`, 1,989 tips, 296 breeds, 261 KB.**
+  - 3 reviewers: 25 tips removed (all diet advice / boilerplate / Sealyham "correct" food guarding), ~60 reworded
+    (overreach, invented details like "curly coat", brand name, "firm leadership" paraphrases), ~100 evidence quotes
+    fixed (incl. hidden \x9d characters), numbers aligned with AKC (Malamute baths every 6–8 weeks).
+  - Nutrition 137 → 114 vet-safe tips; raw / grain-free / protein-% / supplement advice gone.
+  - Saarloos Wolfhond has no tips (all 4 AKC paragraphs empty). 4 Python + 3 app tests; 44 app tests pass;
+    typecheck ok; ML tests OK.
+- **Seasonal safety (D-026), in progress.** Owner asked whether general care guides are worth it → seasonal safety
+  yes, exercise by size/age no (covered), puppy milestones later. Reading list from the AKC / ASPCA / RSPCA / Humane
+  World sitemaps: 95 pages (1 AKC page redirects to a 404 → dropped), 94 cached. `kyd_ml.seasonal` (reuses the
+  behavior guide's grounding + aversive rule), `lib/seasonal/` (itemsForDate, Easter/Thanksgiving dates, hemisphere
+  shift) + 4 app tests, 5 Python tests. 5 writers drafting S1–S5.
+- **Seasonal safety (D-026), done.** 5 writers drafted 544 items (S1 AKC heat/water/outdoors, S2 AKC cold/spring/
+  ticks/storms/school, S3 AKC holidays, S4 ASPCA + Humane World, S5 RSPCA); 5 reviewers checked each item against
+  its page and removed repeats from lower-numbered files → 402 items (S1 98, S2 116, S3 92, S4 61, S5 35), 16 urgent,
+  0 errors. Notable: urgent removed where pages only say "as soon as possible"; RSPCA's "twist the tick off" dropped
+  (conflicts with AKC/ASPCA); UK wording made general. `assets/data/seasonal.json` 209 KB. Checked Dec 22 north
+  (144 items: antifreeze, frostbite, holidays) vs south (239: summer heat). npm test 48 pass, tsc 0, ML tests OK.
+- **System design P0 (D-027), done.** `python -m kyd_ml.publish`: runs every dataset's check + build (refuses on
+  failure), writes `ml/dist/content/content/<ds>/<sha12>.json` + `manifest.json` (git commit, dirty flag); unchanged
+  runs keep the manifest. Datasets/formats shared with the app in `lib/content/formats.json`. `lib/content/`:
+  `manifest.ts` (parse/validate incl. safe URLs, semver, planUpdates), `sha256.ts` (pure TS, matches node:crypto),
+  `store.ts` (ContentStore: throttle, ETag/304, download → size + sha256 + JSON check → write → switch, removal,
+  corrupt-copy and app-update fallback to bundled). `supabase/migrations/20261222000000_init.sql`: households +
+  members, dogs, routine_settings, checklist_days (merge trigger), scans, health_events, reminders, favorites,
+  entitlements; RLS; server cursor trigger. Parsed with libpg-query (PG 18) from npm in a temp folder (PyPI blocked).
+  Tests: npm 54 pass, tsc 0, ML tests OK (+5 publish, +5 seasonal).

@@ -1,0 +1,743 @@
+{
+ "items": [
+  {
+   "id": "heat_rspca_no_running_or_cycling",
+   "kind": "dont",
+   "category": "heat",
+   "months": [
+    5,
+    6,
+    7,
+    8,
+    9
+   ],
+   "title": "Skip runs and bike rides with your dog in hot weather",
+   "why": "Dogs cool off mainly by panting and are at high risk of heatstroke. On hot days, walk in the early morning or late evening instead.",
+   "source": {
+    "title": "Keeping Your Dog Safe in Summer - RSPCA - rspca.org.uk",
+    "url": "https://www.rspca.org.uk/adviceandwelfare/seasonal/summer/dogs"
+   },
+   "evidence": [
+    "don’t run or cycle with your dog when it’s hot",
+    "go out in the early morning or late evening when it’s cooler"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "heat_rspca_burnt_paw_signs",
+   "kind": "sign",
+   "category": "heat",
+   "months": [
+    5,
+    6,
+    7,
+    8,
+    9
+   ],
+   "title": "Limping, paw licking or darker pads can mean burnt paws",
+   "why": "After a walk on hot ground, watch for a dog that refuses to walk, chews its feet, or has blistered, red or damaged pads.",
+   "source": {
+    "title": "Keeping Your Dog Safe in Summer - RSPCA - rspca.org.uk",
+    "url": "https://www.rspca.org.uk/adviceandwelfare/seasonal/summer/dogs"
+   },
+   "evidence": [
+    "Also look out for: limping or refusing to walk",
+    "licking or chewing at their feet"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "heat_rspca_caravans_conservatories",
+   "kind": "dont",
+   "category": "heat",
+   "months": [
+    5,
+    6,
+    7,
+    8,
+    9
+   ],
+   "title": "Don't leave your dog in a camper, sunroom or shed when it's warm",
+   "why": "Like cars, these spaces trap heat and can get hot enough to kill a dog in warm weather, even if you only plan to be gone a short time.",
+   "source": {
+    "title": "Keeping Your Dog Safe in Summer - RSPCA - rspca.org.uk",
+    "url": "https://www.rspca.org.uk/adviceandwelfare/seasonal/summer/dogs"
+   },
+   "evidence": [
+    "Never leave dogs in cars or other vehicles, caravans, conservatories or outbuildings in warm weather, even if only for a short while."
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "heat_rspca_cooling_fun",
+   "kind": "do",
+   "category": "heat",
+   "months": [
+    5,
+    6,
+    7,
+    8,
+    9
+   ],
+   "title": "Offer frozen treats, a paddling pool or a damp towel to lie on",
+   "why": "Ice cubes in the bowl, frozen toys and a cool towel underneath help dogs beat the heat. Let your dog choose; not every dog enjoys water.",
+   "source": {
+    "title": "Keeping Your Dog Safe in Summer - RSPCA - rspca.org.uk",
+    "url": "https://www.rspca.org.uk/adviceandwelfare/seasonal/summer/dogs"
+   },
+   "evidence": [
+    "put ice cubes into your dog's water bowl or make some tasty ice cube treats.",
+    "But remember not all dogs like water, so don’t force them if they don't want to!"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "outdoors_rspca_check_dog_friendly_venues",
+   "kind": "do",
+   "category": "outdoors",
+   "months": [
+    5,
+    6,
+    7,
+    8,
+    9
+   ],
+   "title": "Check that dogs are welcome before a summer day out",
+   "why": "If your dog can't come inside, book a sitter or pick a dog-friendly place, so you never have to leave them waiting in a hot car or tethered outside.",
+   "source": {
+    "title": "Keeping Your Dog Safe in Summer - RSPCA - rspca.org.uk",
+    "url": "https://www.rspca.org.uk/adviceandwelfare/seasonal/summer/dogs"
+   },
+   "evidence": [
+    "if you're planning a day out with your dog, check before leaving home whether dogs are allowed."
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "pests_rspca_flystrike_checks",
+   "kind": "do",
+   "category": "pests",
+   "months": [
+    5,
+    6,
+    7,
+    8,
+    9
+   ],
+   "title": "Check your dog's rear end for flies in warm weather",
+   "why": "Flies can lay eggs on an animal, and the hatching maggots eat flesh. Look your dog over, especially around the tail, twice a day when it is warm.",
+   "source": {
+    "title": "Keeping Your Dog Safe in Summer - RSPCA - rspca.org.uk",
+    "url": "https://www.rspca.org.uk/adviceandwelfare/seasonal/summer/dogs"
+   },
+   "evidence": [
+    "In warm weather, check your pet all over their body, especially around their rear end and tail area, at least twice a day."
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "heat_rspca_cool_first_then_vet",
+   "kind": "do",
+   "category": "heat",
+   "months": [
+    5,
+    6,
+    7,
+    8,
+    9
+   ],
+   "title": "Cool an overheated dog first, then drive to the vet",
+   "why": "Stop exercise, move them into shade and start cooling straight away. Once they are cooler, travel to the vet in a ventilated car and phone ahead.",
+   "source": {
+    "title": "How to Recognise & Treat Heatstroke in Dogs - RSPCA - rspca.org.uk",
+    "url": "https://www.rspca.org.uk/adviceandwelfare/pets/dogs/health/heatstroke"
+   },
+   "evidence": [
+    "The best thing to do when your dog is overheating is cool first, transport second.",
+    "Call ahead to inform your vet about the urgency of the situation."
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "heat_rspca_where_to_pour_water",
+   "kind": "do",
+   "category": "heat",
+   "months": [
+    5,
+    6,
+    7,
+    8,
+    9
+   ],
+   "title": "Pour cool water over the neck, belly and thighs, not the head",
+   "why": "A dog with heatstroke is already struggling to breathe, so keep water off the head. Fanning your dog adds a cooling breeze.",
+   "source": {
+    "title": "How to Recognise & Treat Heatstroke in Dogs - RSPCA - rspca.org.uk",
+    "url": "https://www.rspca.org.uk/adviceandwelfare/pets/dogs/health/heatstroke"
+   },
+   "evidence": [
+    "Focus on their neck, stomach and thighs.",
+    "Create a breeze by fanning the dog."
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "heat_rspca_no_damp_towel_on_top",
+   "kind": "dont",
+   "category": "heat",
+   "months": [
+    5,
+    6,
+    7,
+    8,
+    9
+   ],
+   "title": "Don't drape a wet towel over a hot dog",
+   "why": "A towel laid on top holds heat in and can make things worse. A damp towel placed underneath the dog is fine if you keep re-wetting it.",
+   "source": {
+    "title": "How to Recognise & Treat Heatstroke in Dogs - RSPCA - rspca.org.uk",
+    "url": "https://www.rspca.org.uk/adviceandwelfare/pets/dogs/health/heatstroke"
+   },
+   "evidence": [
+    "Don’t place damp towels directly over the dog’s body, as this can trap heat and worsen their condition."
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "heat_rspca_confusion_collapse",
+   "kind": "sign",
+   "category": "heat",
+   "months": [
+    5,
+    6,
+    7,
+    8,
+    9
+   ],
+   "urgent": true,
+   "title": "Wobbliness, confusion or collapse in the heat is an emergency",
+   "why": "A hot dog that seems dizzy, can't stand, or collapses needs cooling at once and a vet straight after. The longer it lasts, the more harm it does.",
+   "source": {
+    "title": "How to Recognise & Treat Heatstroke in Dogs - RSPCA - rspca.org.uk",
+    "url": "https://www.rspca.org.uk/adviceandwelfare/pets/dogs/health/heatstroke"
+   },
+   "evidence": [
+    "Confusion or disorientation: dehydration might make the dog lightheaded or dizzy, affecting their movements.",
+    "Collapse: heat exhaustion, when severe, could cause the dog to collapse."
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "cold_rspca_snow_hides_hazards",
+   "kind": "do",
+   "category": "cold",
+   "months": [
+    12,
+    1,
+    2,
+    3
+   ],
+   "title": "Think twice before letting your dog off lead in snow",
+   "why": "Snow can cover dangers you can't see. Keep a close eye on your dog, or keep them on lead, after fresh snowfall.",
+   "source": {
+    "title": "Keep Pets Safe in Cold Weather - RSPCA - rspca.org.uk",
+    "url": "https://www.rspca.org.uk/adviceandwelfare/seasonal/winter/pets"
+   },
+   "evidence": [
+    "Snow – snow can hide hazards. Be cautious when letting pets off leads after snowfall and supervise them closely."
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "cold_rspca_arthritis_heart",
+   "kind": "do",
+   "category": "cold",
+   "months": [
+    11,
+    12,
+    1,
+    2,
+    3
+   ],
+   "title": "Ask your vet about winter care for older or unwell dogs",
+   "why": "Cold weather can make arthritis more painful and puts extra strain on the heart, and flat-faced dogs may breathe less easily in the cold.",
+   "source": {
+    "title": "Keep Pets Safe in Cold Weather - RSPCA - rspca.org.uk",
+    "url": "https://www.rspca.org.uk/adviceandwelfare/seasonal/winter/pets"
+   },
+   "evidence": [
+    "Animals with arthritis — like in humans, cold weather can make animals’ joint pain worse.",
+    "speak to your vet about how to best protect and care for them."
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "garden_rspca_spring_lilies",
+   "kind": "dont",
+   "category": "garden",
+   "months": [
+    3,
+    4,
+    5
+   ],
+   "title": "Keep spring lilies away from your dog",
+   "why": "Spring brings some seasonal plants that are highly toxic to pets, and lilies are one of them. Keep them where your dog can't get at them.",
+   "source": {
+    "title": "Animal Welfare Advice in Spring - RSPCA - rspca.org.uk",
+    "url": "https://www.rspca.org.uk/adviceandwelfare/seasonal/spring"
+   },
+   "evidence": [
+    "Spring can also bring hidden risks for pets. Some seasonal plants, like lilies, are highly toxic."
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "garden_rspca_acorns",
+   "kind": "do",
+   "category": "garden",
+   "months": [
+    9,
+    10,
+    11
+   ],
+   "title": "Walk somewhere else if your dog keeps eating acorns",
+   "why": "Acorns are poisonous to dogs. If yours is drawn to them, choose a different route and carry a toy or treat to call them away.",
+   "source": {
+    "title": "Animal Welfare Advice for Autumn - RSPCA - rspca.org.uk",
+    "url": "https://www.rspca.org.uk/adviceandwelfare/seasonal/autumn"
+   },
+   "evidence": [
+    "if owners think their dog will show interest in or eat acorns, they should find a safer place to take their dog.",
+    "Owners can also bring a toy or tasty treat so their pet can be easily distracted and recalled."
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "garden_rspca_acorn_poisoning_signs",
+   "kind": "sign",
+   "category": "garden",
+   "months": [
+    9,
+    10,
+    11
+   ],
+   "urgent": true,
+   "title": "Vomiting, belly pain or weakness after eating acorns",
+   "why": "Signs can appear within hours or days. If you think your dog ate acorns, don't wait for symptoms; call your vet right away.",
+   "source": {
+    "title": "Animal Welfare Advice for Autumn - RSPCA - rspca.org.uk",
+    "url": "https://www.rspca.org.uk/adviceandwelfare/seasonal/autumn"
+   },
+   "evidence": [
+    "If you're concerned about poisoning - don't wait for symptoms to appear - consult your vet immediately."
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "outdoors_rspca_reflective_collar",
+   "kind": "do",
+   "category": "outdoors",
+   "months": [
+    9,
+    10,
+    11
+   ],
+   "title": "Fit your dog with a reflective collar as nights draw in",
+   "why": "Autumn evenings get dark early. A reflective collar helps drivers spot your dog when you walk near roads.",
+   "source": {
+    "title": "Animal Welfare Advice for Autumn - RSPCA - rspca.org.uk",
+    "url": "https://www.rspca.org.uk/adviceandwelfare/seasonal/autumn"
+   },
+   "evidence": [
+    "Fit your dog and cat with a reflective collar - but make sure you only use a quick release collar for a cat."
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "water_rspca_seal_pups",
+   "kind": "dont",
+   "category": "water",
+   "months": [
+    9,
+    10,
+    11,
+    12
+   ],
+   "title": "Keep your dog away from seal pups on the beach",
+   "why": "Grey seal pups rest alone on beaches from autumn into early winter. They can bite, and a scared pup that flees into the sea may be washed away and lost.",
+   "source": {
+    "title": "Animal Welfare Advice for Autumn - RSPCA - rspca.org.uk",
+    "url": "https://www.rspca.org.uk/adviceandwelfare/seasonal/autumn"
+   },
+   "evidence": [
+    "Don't approach a seal pup on its own, or allow dogs or other animals to harass them, as they can give a nasty bite"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "holiday_winter_holidays_rspca_bones_outside_bin",
+   "kind": "do",
+   "category": "holiday",
+   "months": [
+    12
+   ],
+   "occasion": "winter_holidays",
+   "title": "Put turkey bones straight into the outdoor bin",
+   "why": "Cooked bones can choke a dog, splinter, or block and tear the gut. Binning them outside stops your dog raiding the kitchen bin.",
+   "source": {
+    "title": "Christmas dangers for pets - RSPCA - rspca.org.uk",
+    "url": "https://www.rspca.org.uk/adviceandwelfare/seasonal/christmas/food"
+   },
+   "evidence": [
+    "Throw any bones straight into your outside bins to prevent your pets from rummaging through the one inside."
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "holiday_winter_holidays_rspca_onion_family",
+   "kind": "dont",
+   "category": "holiday",
+   "months": [
+    12
+   ],
+   "occasion": "winter_holidays",
+   "title": "Don't share gravy, stuffing or sauces made with onion or garlic",
+   "why": "Onions, garlic, leeks, shallots and chives harm a dog's red blood cells even when cooked, and gravy is also high in salt and fat.",
+   "source": {
+    "title": "Christmas dangers for pets - RSPCA - rspca.org.uk",
+    "url": "https://www.rspca.org.uk/adviceandwelfare/seasonal/christmas/food"
+   },
+   "evidence": [
+    "They’re toxic to pets, even when cooked.",
+    "Gravy can contain high levels of salt and fat, which can be dangerous for pets."
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "holiday_winter_holidays_rspca_chocolate",
+   "kind": "dont",
+   "category": "holiday",
+   "months": [
+    12
+   ],
+   "occasion": "winter_holidays",
+   "title": "Keep Christmas chocolate well out of reach",
+   "why": "Chocolate is one of the most common pet poisons at Christmas, and dark chocolate is the most toxic. Take your dog to the vet if you think they ate some.",
+   "source": {
+    "title": "Christmas dangers for pets - RSPCA - rspca.org.uk",
+    "url": "https://www.rspca.org.uk/adviceandwelfare/seasonal/christmas/food"
+   },
+   "evidence": [
+    "Chocolate is one of the most common causes of poisoning in pets, especially over Christmas.",
+    "Take them to the vet immediately if you think they’ve eaten some."
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "holiday_winter_holidays_rspca_xylitol",
+   "kind": "dont",
+   "category": "holiday",
+   "months": [
+    12
+   ],
+   "occasion": "winter_holidays",
+   "title": "Never give your dog sugar-free sweets, gum or desserts",
+   "why": "Many sugar-free foods contain xylitol, which is very toxic to dogs. Vomiting, wobbliness, collapse or seizures can follow, so see a vet fast.",
+   "source": {
+    "title": "Christmas dangers for pets - RSPCA - rspca.org.uk",
+    "url": "https://www.rspca.org.uk/adviceandwelfare/seasonal/christmas/food"
+   },
+   "evidence": [
+    "Never feed your pets any foods that contain xylitol – such as sugar-free chewing gum, breath mints, baked goods, cough syrup, nut butters and sugar-free desserts, etc – as it’s extremely toxic."
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "holiday_winter_holidays_rspca_blue_cheese_macadamia",
+   "kind": "dont",
+   "category": "holiday",
+   "months": [
+    12
+   ],
+   "occasion": "winter_holidays",
+   "title": "Keep the cheeseboard and nut bowl away from your dog",
+   "why": "Blue cheese can cause tremors and seizures, and macadamia nuts are toxic to dogs. If your dog eats either, take them to the vet.",
+   "source": {
+    "title": "Christmas dangers for pets - RSPCA - rspca.org.uk",
+    "url": "https://www.rspca.org.uk/adviceandwelfare/seasonal/christmas/food"
+   },
+   "evidence": [
+    "Blue cheese contains a substance called Roquefortine C that’s toxic for pets.",
+    "Macadamia nuts, however, are toxic to cats, dogs and other animals."
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "holiday_winter_holidays_rspca_drinks_unattended",
+   "kind": "dont",
+   "category": "holiday",
+   "months": [
+    12
+   ],
+   "occasion": "winter_holidays",
+   "title": "Don't leave drinks where your dog can reach them",
+   "why": "Alcohol can make a dog drowsy and wobbly, drop their body temperature and blood sugar, and even cause seizures.",
+   "source": {
+    "title": "Christmas dangers for pets - RSPCA - rspca.org.uk",
+    "url": "https://www.rspca.org.uk/adviceandwelfare/seasonal/christmas/food"
+   },
+   "evidence": [
+    "Try not to leave your tipples unattended and within reach of your pets."
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "holiday_winter_holidays_rspca_turkey_string",
+   "kind": "dont",
+   "category": "holiday",
+   "months": [
+    12
+   ],
+   "occasion": "winter_holidays",
+   "title": "Bin turkey string and cocktail sticks where your dog can't get them",
+   "why": "Dogs may swallow cooking twine, string or sticks that smell of food, and these can cause serious internal damage.",
+   "source": {
+    "title": "Christmas dangers for pets - RSPCA - rspca.org.uk",
+    "url": "https://www.rspca.org.uk/adviceandwelfare/seasonal/christmas/food"
+   },
+   "evidence": [
+    "Your dog may accidentally eat the turkey string or cooking twine"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "holiday_winter_holidays_rspca_safe_turkey",
+   "kind": "do",
+   "category": "holiday",
+   "months": [
+    12
+   ],
+   "occasion": "winter_holidays",
+   "title": "Offer only plain, skinless, boneless turkey as a festive treat",
+   "why": "A little plain white meat is fine for most dogs if it has no skin, bones, seasoning, fat or gravy. Their normal food should stay the main meal.",
+   "source": {
+    "title": "Christmas dangers for pets - RSPCA - rspca.org.uk",
+    "url": "https://www.rspca.org.uk/adviceandwelfare/seasonal/christmas/food"
+   },
+   "evidence": [
+    "Skinless and boneless white meat such as turkey is okay for dogs and cats, but be careful that it's not covered in fat, salt or gravy."
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "holiday_winter_holidays_rspca_lilies",
+   "kind": "dont",
+   "category": "holiday",
+   "months": [
+    12
+   ],
+   "occasion": "winter_holidays",
+   "title": "Leave lilies out of Christmas flowers and bouquets",
+   "why": "Every part of a lily is highly toxic to dogs and can cause kidney failure. If your dog touches or eats any part, even the pollen, see a vet at once.",
+   "source": {
+    "title": "Christmas dangers for pets - RSPCA - rspca.org.uk",
+    "url": "https://www.rspca.org.uk/adviceandwelfare/seasonal/christmas/petsafe"
+   },
+   "evidence": [
+    "All parts of lily plants are highly toxic to cats and dogs, and can cause life-threatening kidney failure.",
+    "Take your pet to the vet immediately if you think they’ve been exposed to a lily, even if only the pollen."
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "holiday_winter_holidays_rspca_choking_signs",
+   "kind": "sign",
+   "category": "holiday",
+   "months": [
+    12
+   ],
+   "occasion": "winter_holidays",
+   "urgent": true,
+   "title": "Gagging, gulping or pawing at the face can mean something is stuck",
+   "why": "A dog with an object in the throat may retch, drool, try to vomit with nothing coming up, or breathe noisily. Get to a vet right away.",
+   "source": {
+    "title": "Christmas dangers for pets - RSPCA - rspca.org.uk",
+    "url": "https://www.rspca.org.uk/adviceandwelfare/seasonal/christmas/petsafe"
+   },
+   "evidence": [
+    "Attempting to vomit but nothing happens",
+    "If you notice any of the above signs, take your pet to a vet immediately."
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "holiday_winter_holidays_rspca_poisoning_steps",
+   "kind": "do",
+   "category": "holiday",
+   "months": [
+    12
+   ],
+   "occasion": "winter_holidays",
+   "title": "If your dog eats something toxic, bring the packaging to the vet",
+   "why": "Move your dog away from the source and go to the vet straight away. Don't try to make them sick or give salt water; not every poison shows signs at once.",
+   "source": {
+    "title": "Christmas dangers for pets - RSPCA - rspca.org.uk",
+    "url": "https://www.rspca.org.uk/adviceandwelfare/seasonal/christmas/petsafe"
+   },
+   "evidence": [
+    "Do collect what they’ve ingested and take a sample to the vet (including any packaging).",
+    "Do not try to make your pet vomit."
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "holiday_winter_holidays_rspca_bring_bed_visiting",
+   "kind": "do",
+   "category": "holiday",
+   "months": [
+    12
+   ],
+   "occasion": "winter_holidays",
+   "title": "Pack your dog's bed and toys when visiting family",
+   "why": "Familiar smells help a dog settle in someone else's home, and favourite chews keep them busy during the celebrations.",
+   "source": {
+    "title": "Christmas dangers for pets - RSPCA - rspca.org.uk",
+    "url": "https://www.rspca.org.uk/adviceandwelfare/seasonal/christmas/calm"
+   },
+   "evidence": [
+    "take something that smells familiar, like their bed, to help them feel secure."
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "holiday_winter_holidays_rspca_stock_up_meds",
+   "kind": "do",
+   "category": "holiday",
+   "months": [
+    12
+   ],
+   "occasion": "winter_holidays",
+   "title": "Refill your dog's regular medicine before the holidays",
+   "why": "If your dog takes medication, make sure you have enough to last through the festive break so you don't run short.",
+   "source": {
+    "title": "Christmas dangers for pets - RSPCA - rspca.org.uk",
+    "url": "https://www.rspca.org.uk/adviceandwelfare/seasonal/christmas/calm"
+   },
+   "evidence": [
+    "If your pet is on medication, stock up before the holidays so you don't get caught out."
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "noise_rspca_quiet_alternatives",
+   "kind": "do",
+   "category": "noise",
+   "months": [
+    10,
+    11
+   ],
+   "title": "Choose quiet alternatives to fireworks for home celebrations",
+   "why": "Drone shows and laser displays give the spectacle without the bangs, sparing your own dog and others nearby a stressful night.",
+   "source": {
+    "title": "Fireworks - RSPCA - rspca.org.uk",
+    "url": "https://www.rspca.org.uk/adviceandwelfare/pets/general/fireworks/safety"
+   },
+   "evidence": [
+    "From drone displays to laser light shows, there are plenty of quiet firework alternatives that reduce the stressful impact on animals."
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "pests_rspca_no_burning_ticks",
+   "kind": "dont",
+   "category": "pests",
+   "months": [
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+   ],
+   "title": "Don't burn ticks or smother them in lotion",
+   "why": "These old tricks don't stop your dog from catching a disease from the tick. Remove it promptly with a proper tool instead.",
+   "source": {
+    "title": "Ticks on Dogs and Cats - RSPCA - rspca.org.uk",
+    "url": "https://www.rspca.org.uk/adviceandwelfare/pets/general/ticks"
+   },
+   "evidence": [
+    "Don't try to burn them off or use lotion to suffocate them, as this won't prevent your pet from picking up a disease."
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "outdoors_rspca_travel_abroad_parasites",
+   "kind": "do",
+   "category": "outdoors",
+   "months": [
+    5,
+    6,
+    7,
+    8
+   ],
+   "title": "See your vet well before taking your dog abroad",
+   "why": "Other countries have parasite-borne diseases not found at home, and some preventives must start before you leave.",
+   "source": {
+    "title": "Ticks on Dogs and Cats - RSPCA - rspca.org.uk",
+    "url": "https://www.rspca.org.uk/adviceandwelfare/pets/general/ticks"
+   },
+   "evidence": [
+    "Treatments may be different depending on where you're going, so it's best to talk to your vet well before going on holiday."
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "disaster_rspca_flood_no_self_rescue",
+   "kind": "dont",
+   "category": "disaster",
+   "months": [
+    10,
+    11,
+    12,
+    1,
+    2,
+    3
+   ],
+   "title": "Don't try to rescue stranded animals from floodwater yourself",
+   "why": "Call the emergency services or an animal rescue team instead. Never risk your own life or someone else's.",
+   "source": {
+    "title": "Keeping Animals Safe During Floods - RSPCA - rspca.org.uk",
+    "url": "https://www.rspca.org.uk/adviceandwelfare/seasonal/floods"
+   },
+   "evidence": [
+    "If animals are stranded or in danger, don’t try to rescue them yourself."
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "disaster_rspca_flood_dry_quickly",
+   "kind": "do",
+   "category": "disaster",
+   "months": [
+    10,
+    11,
+    12,
+    1,
+    2,
+    3
+   ],
+   "title": "Dry your dog quickly if they get soaked in floodwater",
+   "why": "Getting dry fast matters most in cold weather and for puppies, older, pregnant or sick dogs.",
+   "source": {
+    "title": "Keeping Animals Safe During Floods - RSPCA - rspca.org.uk",
+    "url": "https://www.rspca.org.uk/adviceandwelfare/seasonal/floods"
+   },
+   "evidence": [
+    "Make sure that any animals that do get wet are dried up quickly, with towels for example."
+   ],
+   "status": "verified"
+  }
+ ]
+}

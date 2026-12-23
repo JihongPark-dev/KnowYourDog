@@ -1,0 +1,2775 @@
+{
+ "items": [
+  {
+   "id": "cold_keep_inside_extreme_cold",
+   "kind": "do",
+   "category": "cold",
+   "months": [
+    11,
+    12,
+    1,
+    2,
+    3
+   ],
+   "title": "Bring your dog indoors when the cold turns extreme",
+   "why": "Ear flaps and tail tips are prone to frostbite, so most dogs are safer inside during harsh cold. Only heavy-coated northern breeds really thrive in it.",
+   "source": {
+    "title": "How to Keep Your Dog Warm and Safe This Winter",
+    "url": "https://www.akc.org/expert-advice/lifestyle/10-winter-safety-steps-for-dog-owners/"
+   },
+   "evidence": [
+    "In extreme cold, it's a good idea to keep dogs inside, with the exception of the heavy-coated northern breeds that thrive in low temperatures."
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "cold_coat_small_short_haired",
+   "kind": "do",
+   "category": "cold",
+   "months": [
+    11,
+    12,
+    1,
+    2,
+    3
+   ],
+   "title": "Dress small and short-haired dogs warmly for winter",
+   "why": "Little, delicate and short-coated dogs, even big ones like Greyhounds, benefit from a sturdy coat or a snug sweater when they head out in the cold.",
+   "source": {
+    "title": "How to Keep Your Dog Warm and Safe This Winter",
+    "url": "https://www.akc.org/expert-advice/lifestyle/10-winter-safety-steps-for-dog-owners/"
+   },
+   "evidence": [
+    "Make sure that small, delicate, and short-haired dogs (even large ones like Greyhounds ), have an appropriate winter wardrobe, including a sturdy winter coat and a fitted sweater"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "cold_puppies_seniors_indoors",
+   "kind": "do",
+   "category": "cold",
+   "months": [
+    11,
+    12,
+    1,
+    2,
+    3
+   ],
+   "title": "Keep puppies and senior dogs inside more in winter",
+   "why": "The youngest and oldest dogs struggle to control their body temperature, so long romps in the snow can be too much for them.",
+   "source": {
+    "title": "How to Keep Your Dog Warm and Safe This Winter",
+    "url": "https://www.akc.org/expert-advice/lifestyle/10-winter-safety-steps-for-dog-owners/"
+   },
+   "evidence": [
+    "Like humans, very young and very old dogs have a hard time regulating body temperature.",
+    "Keep the older dogs and the puppies indoors as much as possible."
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "cold_trim_paw_fur",
+   "kind": "do",
+   "category": "cold",
+   "months": [
+    11,
+    12,
+    1,
+    2,
+    3
+   ],
+   "title": "Trim the fur between your dog's paw pads",
+   "why": "On long-haired dogs, fur on the feet can collect ice balls between toes and pads. Keeping it short and level with the pad helps.",
+   "source": {
+    "title": "How to Keep Your Dog Warm and Safe This Winter",
+    "url": "https://www.akc.org/expert-advice/lifestyle/10-winter-safety-steps-for-dog-owners/"
+   },
+   "evidence": [
+    "Hair on the feet of long-haired dogs can form ice balls between pads and toes."
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "cold_avoid_thin_ice",
+   "kind": "dont",
+   "category": "cold",
+   "months": [
+    11,
+    12,
+    1,
+    2,
+    3
+   ],
+   "title": "Keep your dog off frozen ponds and thin ice",
+   "why": "Ice can crack without warning and drop you both into freezing water, and slipping on ice can also strain muscles.",
+   "source": {
+    "title": "How to Keep Your Dog Warm and Safe This Winter",
+    "url": "https://www.akc.org/expert-advice/lifestyle/10-winter-safety-steps-for-dog-owners/"
+   },
+   "evidence": [
+    "However, ice can easily crack, and you and your dog could fall in.",
+    "Slipping on ice can also lead to muscle strains and other injuries."
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "cold_antifreeze_warning_signs",
+   "kind": "sign",
+   "category": "cold",
+   "months": [
+    11,
+    12,
+    1,
+    2,
+    3
+   ],
+   "urgent": true,
+   "title": "Drooling, vomiting and a drunken wobble can mean antifreeze poisoning",
+   "why": "Seizures, unusual thirst and lethargy are warning signs too. A tiny amount can harm the kidneys, so get to a vet as fast as you can if you suspect it.",
+   "source": {
+    "title": "How to Keep Your Dog Warm and Safe This Winter",
+    "url": "https://www.akc.org/expert-advice/lifestyle/10-winter-safety-steps-for-dog-owners/"
+   },
+   "evidence": [
+    "Symptoms include drooling , vomiting , seizures , excessive thirst, panting , lethargy , and a drunken appearance.",
+    "If you think your dog has ingested antifreeze, it's important to get to a vet as soon as possible."
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "cold_rinse_paws_deicer",
+   "kind": "do",
+   "category": "cold",
+   "months": [
+    11,
+    12,
+    1,
+    2,
+    3
+   ],
+   "title": "Rinse your dog's paws after walks on salted streets",
+   "why": "Rock salt and other de-icers on sidewalks can hurt paw pads. Wash the feet with warm water when you come in, reaching between the toes.",
+   "source": {
+    "title": "How to Keep Your Dog Warm and Safe This Winter",
+    "url": "https://www.akc.org/expert-advice/health/keep-dog-warm-winter-safety-tips/"
+   },
+   "evidence": [
+    "These substances make sidewalks safe for pedestrians, but can damage paw pads.",
+    "Use warm water and make sure to reach spots between the toes and pads."
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "cold_boots_for_ice",
+   "kind": "do",
+   "category": "cold",
+   "months": [
+    11,
+    12,
+    1,
+    2,
+    3
+   ],
+   "title": "Consider booties to protect paws from ice",
+   "why": "Running on ice can scrape and injure feet, which is why sled dogs wear booties. Dog boots or paw protectors can keep feet safe on winter ground.",
+   "source": {
+    "title": "How to Keep Your Dog Warm and Safe This Winter",
+    "url": "https://www.akc.org/expert-advice/health/keep-dog-warm-winter-safety-tips/"
+   },
+   "evidence": [
+    "Mushers know that the race may be lost because of injuries and abrasions from running on ice."
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "cold_power_outage_plan",
+   "kind": "do",
+   "category": "cold",
+   "months": [
+    11,
+    12,
+    1,
+    2,
+    3
+   ],
+   "title": "Plan how to keep your dog warm if the power fails",
+   "why": "Winter storms can freeze power lines and cut electricity, so decide ahead of time how you will keep your dog warm without heat.",
+   "source": {
+    "title": "How to Keep Your Dog Warm and Safe This Winter",
+    "url": "https://www.akc.org/expert-advice/health/keep-dog-warm-winter-safety-tips/"
+   },
+   "evidence": [
+    "With freezing temperatures and snowstorms, sometimes power lines freeze and go out.",
+    "If you lose power this winter , have a plan in place to keep your dog warm."
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "cold_acclimate_gradually",
+   "kind": "do",
+   "category": "cold",
+   "months": [
+    11,
+    12,
+    1,
+    2,
+    3
+   ],
+   "title": "Let your dog adjust to the cold with short outings",
+   "why": "Even a large, fluffy indoor dog needs time to get used to freezing weather. Brief trips outside help, and indoor games fill the gap.",
+   "source": {
+    "title": "How to Keep Your Dog Warm and Safe This Winter",
+    "url": "https://www.akc.org/expert-advice/health/keep-dog-warm-winter-safety-tips/"
+   },
+   "evidence": [
+    "Even a big, fuzzy dog that lives indoors will need some time to acclimate to freezing temperatures.",
+    "Short romps outside will help your dog's body get used to the change in the weather."
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "cold_hypothermia_early_signs",
+   "kind": "sign",
+   "category": "cold",
+   "months": [
+    11,
+    12,
+    1,
+    2,
+    3
+   ],
+   "urgent": true,
+   "title": "Shivering and curling up tight are early signs of hypothermia",
+   "why": "These are often the first clues a dog is getting dangerously cold. Move your dog somewhere warm and call your vet right away.",
+   "source": {
+    "title": "Hypothermia in Dogs: How Cold Is Too Cold?",
+    "url": "https://www.akc.org/expert-advice/health/hypothermia-in-dogs-how-cold-is-too-cold/"
+   },
+   "evidence": [
+    "Shivering and curling up for warmth are some of the first signs of mild hypothermia in dogs.",
+    "If you suspect your dog may be suffering from hypothermia, bring your dog somewhere warm if possible and contact your vet immediately."
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "cold_hypothermia_late_signs",
+   "kind": "sign",
+   "category": "cold",
+   "months": [
+    11,
+    12,
+    1,
+    2,
+    3
+   ],
+   "urgent": true,
+   "title": "Sluggishness, paleness and slowing breath can signal severe chill",
+   "why": "As hypothermia deepens, breathing and heart rate may speed up and then slow, reflexes dull and pupils widen. Get veterinary help immediately.",
+   "source": {
+    "title": "Hypothermia in Dogs: How Cold Is Too Cold?",
+    "url": "https://www.akc.org/expert-advice/health/hypothermia-in-dogs-how-cold-is-too-cold/"
+   },
+   "evidence": [
+    "Rapid breathing, followed by progressively slower and shallower breath.",
+    "Increased heart rate, followed by a slow heart rate."
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "cold_dry_before_walks",
+   "kind": "do",
+   "category": "cold",
+   "months": [
+    11,
+    12,
+    1,
+    2,
+    3
+   ],
+   "title": "Make sure your dog is dry before a winter walk",
+   "why": "Wet or damp fur loses heat faster and leaves the skin more open to frostbite, so towel off before heading out.",
+   "source": {
+    "title": "Hypothermia in Dogs: How Cold Is Too Cold?",
+    "url": "https://www.akc.org/expert-advice/health/hypothermia-in-dogs-how-cold-is-too-cold/"
+   },
+   "evidence": [
+    "Make sure your dog is dry before taking them out for a walk.",
+    "If a dog is wet or damp, these areas are more vulnerable to frostbite."
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "cold_clothing_not_supervision",
+   "kind": "dont",
+   "category": "cold",
+   "months": [
+    11,
+    12,
+    1,
+    2,
+    3
+   ],
+   "title": "Don't rely on a sweater in place of watching your dog",
+   "why": "Coats and booties lower the risk of getting too cold, but they are an extra. A dog in clothing still should not be left alone in the cold.",
+   "source": {
+    "title": "Hypothermia in Dogs: How Cold Is Too Cold?",
+    "url": "https://www.akc.org/expert-advice/health/hypothermia-in-dogs-how-cold-is-too-cold/"
+   },
+   "evidence": [
+    "However, clothing for your dog should never be used on an unattended dog or as a substitute for proper care, but rather as an adjunct."
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "cold_frostbite_signs",
+   "kind": "sign",
+   "category": "cold",
+   "months": [
+    11,
+    12,
+    1,
+    2,
+    3
+   ],
+   "urgent": true,
+   "title": "Pale, blue or gray skin that feels cold can mean frostbite",
+   "why": "Frostbite may also show as tenderness, swelling, blisters or darkened skin, most often on ears, tail, nose and paws. Bring your dog in and call your vet.",
+   "source": {
+    "title": "Frostbite in Dogs: Signs, Symptoms, Treatments",
+    "url": "https://www.akc.org/expert-advice/health/can-dogs-get-frostbite/"
+   },
+   "evidence": [
+    "Pale, blue, or gray skin discoloration",
+    "The condition most commonly affects the ears, tail, nose, and paws and can lead to tissue damage.",
+    "If you notice your dog exhibiting signs of frostbite, move them indoors to a warm location immediately and contact your veterinarian."
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "cold_frostbite_no_rubbing",
+   "kind": "dont",
+   "category": "cold",
+   "months": [
+    11,
+    12,
+    1,
+    2,
+    3
+   ],
+   "title": "Don't rub frostbitten skin or warm it with direct heat",
+   "why": "Rubbing can damage the tissue further, and a hairdryer or heating pad is too harsh. Warm your dog gently indoors and contact your vet.",
+   "source": {
+    "title": "Frostbite in Dogs: Signs, Symptoms, Treatments",
+    "url": "https://www.akc.org/expert-advice/health/can-dogs-get-frostbite/"
+   },
+   "evidence": [
+    "Don't rub the affected skin, as this can cause additional tissue damage.",
+    "You should also avoid applying direct heat from sources such as a hairdryer or heating pad."
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "cold_check_extremities",
+   "kind": "do",
+   "category": "cold",
+   "months": [
+    11,
+    12,
+    1,
+    2,
+    3
+   ],
+   "title": "Check ears, tail, paws and nose after time in the cold",
+   "why": "Signs of cold injury may not show straight away, so a close look at the extremities after a freezing outing helps you catch problems early.",
+   "source": {
+    "title": "Frostbite in Dogs: Signs, Symptoms, Treatments",
+    "url": "https://www.akc.org/expert-advice/health/can-dogs-get-frostbite/"
+   },
+   "evidence": [
+    "Examine your dog's ears, tail, paws, and nose closely after spending time outdoors in freezing conditions.",
+    "Frostbite symptoms may not be obvious right away."
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "cold_never_alone_outside",
+   "kind": "dont",
+   "category": "cold",
+   "months": [
+    11,
+    12,
+    1,
+    2,
+    3
+   ],
+   "title": "Never leave your dog alone outside in extreme weather",
+   "why": "A handy rule: when the cold feels too harsh for you, it is probably too harsh for your dog as well.",
+   "source": {
+    "title": "Frostbite in Dogs: Signs, Symptoms, Treatments",
+    "url": "https://www.akc.org/expert-advice/health/can-dogs-get-frostbite/"
+   },
+   "evidence": [
+    "Never leave a dog unattended in extreme weather.",
+    "A good rule of thumb is that if it feels too cold for you, it's probably too cold for your dog."
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "cold_shorter_walks_bitter_cold",
+   "kind": "do",
+   "category": "cold",
+   "months": [
+    11,
+    12,
+    1,
+    2,
+    3
+   ],
+   "title": "Shorten walks when it is bitterly cold",
+   "why": "In very low temperatures frostbite can set in surprisingly fast, so brief outings are the safer choice.",
+   "source": {
+    "title": "Frostbite in Dogs: Signs, Symptoms, Treatments",
+    "url": "https://www.akc.org/expert-advice/health/can-dogs-get-frostbite/"
+   },
+   "evidence": [
+    "When temperatures are extremely cold, keep walks shorter whenever possible."
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "cold_antifreeze_sweet_taste",
+   "kind": "dont",
+   "category": "cold",
+   "months": [
+    11,
+    12,
+    1,
+    2,
+    3
+   ],
+   "title": "Don't let your dog lick antifreeze spills or puddles",
+   "why": "Antifreeze tastes sweet, so dogs may drink it on purpose, and very little can be deadly. Even stepping in it and licking the paws is a risk.",
+   "source": {
+    "title": "Antifreeze Poisoning in Dogs: What to Know",
+    "url": "https://www.akc.org/expert-advice/health/antifreeze-poisoning-in-dogs/"
+   },
+   "evidence": [
+    "And unfortunately, dogs may purposely drink antifreeze, likely because ethylene glycol has a sweet taste.",
+    "Even walking through antifreeze is a risk if your dog licks their paws afterwards."
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "cold_antifreeze_emergency",
+   "kind": "sign",
+   "category": "cold",
+   "months": [
+    11,
+    12,
+    1,
+    2,
+    3
+   ],
+   "urgent": true,
+   "title": "Staggering or weakness after antifreeze exposure is an emergency",
+   "why": "Treatment only works if it starts within hours, and once signs show it may be too late. If you even suspect your dog drank some, go to a vet now.",
+   "source": {
+    "title": "Antifreeze Poisoning in Dogs: What to Know",
+    "url": "https://www.akc.org/expert-advice/health/antifreeze-poisoning-in-dogs/"
+   },
+   "evidence": [
+    "Dr. Klein warns that dogs must be treated within eight to 12 hours after consuming antifreeze, or else the antidote will be ineffective.",
+    "if you even suspect your dog has ingested antifreeze, seek immediate veterinary attention"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "cold_antifreeze_false_recovery",
+   "kind": "sign",
+   "category": "cold",
+   "months": [
+    11,
+    12,
+    1,
+    2,
+    3
+   ],
+   "urgent": true,
+   "title": "A poisoned dog that seems to perk up may still be getting worse",
+   "why": "After the first wave of antifreeze symptoms, a dog can look better for a while as internal damage keeps progressing. Do not wait to see a vet.",
+   "source": {
+    "title": "Antifreeze Poisoning in Dogs: What to Know",
+    "url": "https://www.akc.org/expert-advice/health/antifreeze-poisoning-in-dogs/"
+   },
+   "evidence": [
+    "During the second stage (taking place 12 to 24 after your dog ate antifreeze), your dog might seem to improve.",
+    "But Dr. Klein warns that any improvement is usually temporary."
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "cold_antifreeze_no_home_vomiting",
+   "kind": "dont",
+   "category": "cold",
+   "months": [
+    11,
+    12,
+    1,
+    2,
+    3
+   ],
+   "title": "Don't make your dog vomit after antifreeze without vet advice",
+   "why": "Call a vet or animal poison line first. The poison is absorbed quickly, and vomiting can cause choking in a dog that is already wobbly.",
+   "source": {
+    "title": "Antifreeze Poisoning in Dogs: What to Know",
+    "url": "https://www.akc.org/expert-advice/health/antifreeze-poisoning-in-dogs/"
+   },
+   "evidence": [
+    "Although you might want to make your dog vomit up antifreeze, don't do this without first contacting a veterinarian or poison control hotline."
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "cold_antifreeze_storage",
+   "kind": "do",
+   "category": "cold",
+   "months": [
+    11,
+    12,
+    1,
+    2,
+    3
+   ],
+   "title": "Store antifreeze sealed and check for leaks under your car",
+   "why": "Keep containers leak-proof and out of reach, look over the garage and driveway for drips often, and use a hazardous waste program to dispose of old coolant.",
+   "source": {
+    "title": "Antifreeze Poisoning in Dogs: What to Know",
+    "url": "https://www.akc.org/expert-advice/health/antifreeze-poisoning-in-dogs/"
+   },
+   "evidence": [
+    "Keep your antifreeze in sealed, leak-proof containers where your dog can't access them.",
+    "Check your garage and driveway regularly for any liquids that have leaked from your vehicle."
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "cold_antifreeze_pet_safer",
+   "kind": "do",
+   "category": "cold",
+   "months": [
+    11,
+    12,
+    1,
+    2,
+    3
+   ],
+   "title": "Choose a pet-safer antifreeze for your vehicle",
+   "why": "Antifreeze made with propylene glycol instead of ethylene glycol is far less dangerous to dogs, though any chemical should still be kept away from them.",
+   "source": {
+    "title": "Antifreeze Poisoning in Dogs: What to Know",
+    "url": "https://www.akc.org/expert-advice/health/antifreeze-poisoning-in-dogs/"
+   },
+   "evidence": [
+    "Thankfully, dog-safe antifreeze exists.",
+    "they contain propylene glycol as an ethylene glycol alternative, and dog-safe antifreeze don't pose the same danger to dogs."
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "cold_antifreeze_toilet_lid",
+   "kind": "do",
+   "category": "cold",
+   "months": [
+    11,
+    12,
+    1,
+    2,
+    3
+   ],
+   "title": "Close the toilet lid if antifreeze protects your pipes",
+   "why": "Some homes add antifreeze to toilets to stop pipes freezing. Keep the lid down and the bathroom door shut so your dog can't drink it.",
+   "source": {
+    "title": "Antifreeze Poisoning in Dogs: What to Know",
+    "url": "https://www.akc.org/expert-advice/health/antifreeze-poisoning-in-dogs/"
+   },
+   "evidence": [
+    "If that's the case, make sure the toilet lid is down and the bathroom door is closed when your dog is nearby."
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "cold_poison_helpline_handy",
+   "kind": "do",
+   "category": "cold",
+   "months": [
+    11,
+    12,
+    1,
+    2,
+    3
+   ],
+   "title": "Keep an animal poison helpline number within reach",
+   "why": "Pet poison lines answer around the clock and can guide you through an emergency. A fee may apply, but quick advice can save your dog.",
+   "source": {
+    "title": "Antifreeze Poisoning in Dogs: What to Know",
+    "url": "https://www.akc.org/expert-advice/health/antifreeze-poisoning-in-dogs/"
+   },
+   "evidence": [
+    "Finally, keep the contact information for ASPCA Animal Poison Control and Pet Poison Helpline easily accessible.",
+    "A consultation or incident fee may apply, but it could make a life-or-death difference for your dog."
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "cold_pet_safe_ice_melt",
+   "kind": "do",
+   "category": "cold",
+   "months": [
+    11,
+    12,
+    1,
+    2,
+    3
+   ],
+   "title": "Use a pet-safe ice melt on your own steps and paths",
+   "why": "Common de-icers can hurt paws and some are toxic when licked off. A pet-safe product on your walkway protects your dog and the neighbors' dogs too.",
+   "source": {
+    "title": "Ice and Snow Melts: Which Are Safe for Dogs?",
+    "url": "https://www.akc.org/expert-advice/health/dog-safe-ice-snow-melt/"
+   },
+   "evidence": [
+    "most commonly used deicers, like calcium chloride and sodium chloride, can hurt his paws, and some are toxic if they ingest it by licking their paws",
+    "using a dog-safe ice melt helps protect not only your dog, but other dogs that walk by."
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "cold_no_eating_ice_melt",
+   "kind": "dont",
+   "category": "cold",
+   "months": [
+    11,
+    12,
+    1,
+    2,
+    3
+   ],
+   "title": "Don't let your dog eat ice melt, even the pet-safe kind",
+   "why": "Products sold as safe for pets can still cause drooling or vomiting if swallowed. Read the labels and call your vet if your dog becomes ill.",
+   "source": {
+    "title": "Ice and Snow Melts: Which Are Safe for Dogs?",
+    "url": "https://www.akc.org/expert-advice/health/dog-safe-ice-snow-melt/"
+   },
+   "evidence": [
+    "Even non-toxic, dog-safe melts shouldn't be ingested by your dog.",
+    "some could contain Urea, which can cause drooling or vomiting in dogs if your dog ingests the melt"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "cold_boots_off_at_door",
+   "kind": "do",
+   "category": "cold",
+   "months": [
+    11,
+    12,
+    1,
+    2,
+    3
+   ],
+   "title": "Take your dog's boots off as soon as you get home",
+   "why": "Boots shield paws from de-icers and antifreeze. Removing them at the door keeps those chemicals from being tracked through the house.",
+   "source": {
+    "title": "Ice and Snow Melts: Which Are Safe for Dogs?",
+    "url": "https://www.akc.org/expert-advice/health/dog-safe-ice-snow-melt/"
+   },
+   "evidence": [
+    "Boots can also protect your dog from anti-freeze and melts that aren't pet-safe.",
+    "When you get home from being outside, make sure to talk the boots off right away to avoid any chemicals getting into the house."
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "cold_winter_car_cold_trap",
+   "kind": "dont",
+   "category": "cold",
+   "months": [
+    11,
+    12,
+    1,
+    2,
+    3
+   ],
+   "title": "Don't leave your dog in a parked car in cold weather",
+   "why": "Without the heater running, a car traps the cold and gives little insulation, so a dog left inside can slip into hypothermia.",
+   "source": {
+    "title": "Can I Leave My Dog in the Car in Winter?",
+    "url": "https://www.akc.org/expert-advice/health/leaving-a-dog-in-the-car-in-winter/"
+   },
+   "evidence": [
+    "Likewise, in winter, cars without heaters running become rolling refrigerators, conducting cold from the outside.",
+    "Left alone in a cold car for too long, dogs can develop hypothermia"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "cold_car_errands_plan",
+   "kind": "do",
+   "category": "cold",
+   "months": [
+    11,
+    12,
+    1,
+    2,
+    3
+   ],
+   "title": "Leave your dog home for winter errands",
+   "why": "If your stop doesn't allow dogs, leave yours at home or bring someone who can stay in the car with the heat on.",
+   "source": {
+    "title": "Can I Leave My Dog in the Car in Winter?",
+    "url": "https://www.akc.org/expert-advice/health/leaving-a-dog-in-the-car-in-winter/"
+   },
+   "evidence": [
+    "Ideally, if you'll be stopping somewhere your dog isn't allowed, leave your dog at home, or bring a human passenger who can stay with them and keep the heater running."
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "cold_car_warm_shivering_dog",
+   "kind": "do",
+   "category": "cold",
+   "months": [
+    11,
+    12,
+    1,
+    2,
+    3
+   ],
+   "title": "If your dog shivers in the car, cover them and turn on the heat",
+   "why": "Warming quickly helps at the first chill. For more serious signs of hypothermia, take your dog to a vet straight away.",
+   "source": {
+    "title": "Can I Leave My Dog in the Car in Winter?",
+    "url": "https://www.akc.org/expert-advice/health/leaving-a-dog-in-the-car-in-winter/"
+   },
+   "evidence": [
+    "If you notice shivering or other signs of hypothermia starting to set in, quickly cover your dog and turn on the heat to warm them up.",
+    "For more serious signs, get them to a veterinarian immediately."
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "cold_car_laws",
+   "kind": "dont",
+   "category": "cold",
+   "months": [
+    11,
+    12,
+    1,
+    2,
+    3
+   ],
+   "title": "Don't risk legal trouble by leaving your dog in a parked car",
+   "why": "Many states ban leaving dogs in parked cars in any season, and owners have faced cruelty charges when a dog was harmed.",
+   "source": {
+    "title": "Can I Leave My Dog in the Car in Winter?",
+    "url": "https://www.akc.org/expert-advice/health/leaving-a-dog-in-the-car-in-winter/"
+   },
+   "evidence": [
+    "Many states have laws against leaving your dog in a parked car, regardless of the season.",
+    "If your dog requires treatment for hypothermia after being left in a car, you could face criminal prosecution."
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "cold_indoor_heat_panting",
+   "kind": "do",
+   "category": "cold",
+   "months": [
+    11,
+    12,
+    1,
+    2,
+    3
+   ],
+   "title": "Turn the heat down if your dog keeps panting indoors",
+   "why": "Panting is how dogs shed extra heat. If your dog pants in a warm house, lower the thermostat until they settle and stop.",
+   "source": {
+    "title": "Is Your Home's Heat Too Warm For Your Dogs?",
+    "url": "https://www.akc.org/expert-advice/health/temperature-setting-for-dogs-in-winter/"
+   },
+   "evidence": [
+    "The dog uses the panting mechanism to rid his body of excess heat.",
+    "You may want to play with the thermostat and when you see that the dog is no longer panting, that may be the correct temperature for his optimum comfort."
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "cold_flat_faced_heated_home",
+   "kind": "do",
+   "category": "cold",
+   "months": [
+    11,
+    12,
+    1,
+    2,
+    3
+   ],
+   "title": "Watch flat-faced breeds in an overheated home",
+   "why": "Pugs, Bulldogs and Boston Terriers cool themselves less well by panting, so a very warm room can bother them more than other dogs.",
+   "source": {
+    "title": "Is Your Home's Heat Too Warm For Your Dogs?",
+    "url": "https://www.akc.org/expert-advice/health/temperature-setting-for-dogs-in-winter/"
+   },
+   "evidence": [
+    "I would be more concerned about brachiocephalic breeds, (i.e. Pugs, Bulldogs, and Boston Terriers) that don't have as efficient breathing to keep cool through panting, their primary cooling mechanism."
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "cold_joint_keep_moving",
+   "kind": "do",
+   "category": "cold",
+   "months": [
+    11,
+    12,
+    1,
+    2,
+    3
+   ],
+   "title": "Keep your dog moving gently through the winter",
+   "why": "Regular exercise keeps the muscles that support the joints strong. Add new activities slowly and use a sweater or boots on cold days.",
+   "source": {
+    "title": "Maintaining Dog Joint Health in Winter",
+    "url": "https://www.akc.org/expert-advice/health/winter-joint-health-dogs/"
+   },
+   "evidence": [
+    "Be certain to introduce new activities slowly",
+    "Always monitor your dog's response to exercise and be aware of the weather"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "cold_heated_bed_supervise",
+   "kind": "do",
+   "category": "cold",
+   "months": [
+    11,
+    12,
+    1,
+    2,
+    3
+   ],
+   "title": "Supervise your dog on a heated bed or heating pad",
+   "why": "Dogs that can't get up easily risk overheating or burns. Save heated beds for supervised rest and use a regular bed overnight.",
+   "source": {
+    "title": "Are Heated Beds Safe for Your Dog?",
+    "url": "https://www.akc.org/expert-advice/home-living/heated-beds-safe-dog/"
+   },
+   "evidence": [
+    "However, your dog could be at risk of overheating or getting burned if they have mobility issues and can't get up easily.",
+    "Supervised use of heated dog beds is always the best way to go, and regular dog beds should be the go-to for overnight sleeping,"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "cold_heated_bed_crate_space",
+   "kind": "do",
+   "category": "cold",
+   "months": [
+    11,
+    12,
+    1,
+    2,
+    3
+   ],
+   "title": "Leave room to move away from a heated bed in a crate",
+   "why": "Inside a crate or pen, make sure your dog can step off the warm bed if it gets too hot.",
+   "source": {
+    "title": "Are Heated Beds Safe for Your Dog?",
+    "url": "https://www.akc.org/expert-advice/home-living/heated-beds-safe-dog/"
+   },
+   "evidence": [
+    "If you're looking for a bed to fit inside your dog's crate or pen, make sure there's enough space for your dog to move away from the bed if they get too hot."
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "cold_no_human_electric_blanket",
+   "kind": "dont",
+   "category": "cold",
+   "months": [
+    11,
+    12,
+    1,
+    2,
+    3
+   ],
+   "title": "Don't share your own electric blanket with your dog",
+   "why": "Heating products for people run at different temperatures. Beds made for dogs warm to a level that suits them and run on low voltage.",
+   "source": {
+    "title": "Are Heated Beds Safe for Your Dog?",
+    "url": "https://www.akc.org/expert-advice/home-living/heated-beds-safe-dog/"
+   },
+   "evidence": [
+    "While it might be tempting to share it with your dog, this isn't a good idea.",
+    "Heated dog beds heat up to a safe temperature for a dog's needs, and work on low voltage, making them safe for dogs."
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "cold_heated_bed_cord",
+   "kind": "do",
+   "category": "cold",
+   "months": [
+    11,
+    12,
+    1,
+    2,
+    3
+   ],
+   "title": "Keep heated-bed cords out of chewing reach",
+   "why": "Look for a chew-resistant cord, automatic shutoff and non-slip base. For chewers, a cordless self-warming bed is a safer pick.",
+   "source": {
+    "title": "Are Heated Beds Safe for Your Dog?",
+    "url": "https://www.akc.org/expert-advice/home-living/heated-beds-safe-dog/"
+   },
+   "evidence": [
+    "When buying a heated dog bed, look for a chew-resistant cord and keep the cord out of your dog's reach to avoid injury.",
+    "Self-warming beds can be a safer option if your dog has a habit of chewing or has difficulty getting up or changing their position."
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "cold_reward_bad_weather_walks",
+   "kind": "do",
+   "category": "cold",
+   "months": [
+    11,
+    12,
+    1,
+    2,
+    3
+   ],
+   "title": "Make snowy or rainy walks rewarding with treats and play",
+   "why": "Rather than forcing a reluctant dog out, pair bad-weather walks with food, toys and games to change how they feel about it.",
+   "source": {
+    "title": "How to Train Dogs to Walk in Rain and Snow",
+    "url": "https://www.akc.org/expert-advice/training/dog-walk-rain-snow/"
+   },
+   "evidence": [
+    "We don't want to force dogs out into weather they don't like; instead, we want to shift their opinion about going out and walking."
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "cold_introduce_gear_slowly",
+   "kind": "do",
+   "category": "cold",
+   "months": [
+    11,
+    12,
+    1,
+    2,
+    3
+   ],
+   "title": "Introduce coats and boots at home with praise and treats",
+   "why": "Let your dog sniff the gear and reward any interest, put it on briefly, then build up wearing time before going outside in it.",
+   "source": {
+    "title": "How to Train Dogs to Walk in Rain and Snow",
+    "url": "https://www.akc.org/expert-advice/training/dog-walk-rain-snow/"
+   },
+   "evidence": [
+    "Start by letting your dog explore the clothing item, and praise and treat your dog for any interest in it."
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "cold_remove_gear_if_distressed",
+   "kind": "dont",
+   "category": "cold",
+   "months": [
+    11,
+    12,
+    1,
+    2,
+    3
+   ],
+   "title": "Don't keep gear on a dog that looks upset in it",
+   "why": "Coats and boots should only be worn while you're watching. Take them off if your dog seems uncomfortable or distressed.",
+   "source": {
+    "title": "How to Train Dogs to Walk in Rain and Snow",
+    "url": "https://www.akc.org/expert-advice/training/dog-walk-rain-snow/"
+   },
+   "evidence": [
+    "Be sure to allow dogs to wear protective gear only with supervision and remove jackets and shoes if your dog appears distressed in any way."
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "cold_short_walks_reluctant_dog",
+   "kind": "do",
+   "category": "cold",
+   "months": [
+    11,
+    12,
+    1,
+    2,
+    3
+   ],
+   "title": "Keep walks brief for a dog that dislikes rain or snow",
+   "why": "Head home soon after your dog has done their business, offer indoor scent games for enrichment, and lengthen walks as they grow comfortable.",
+   "source": {
+    "title": "How to Train Dogs to Walk in Rain and Snow",
+    "url": "https://www.akc.org/expert-advice/training/dog-walk-rain-snow/"
+   },
+   "evidence": [
+    "Keep walks short, and start to increase their length only when your dog is comfortable.",
+    "it's helpful to provide cognitive enrichment toys or introduce indoor scent work games to provide enrichment without going outside"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "cold_coat_hairless_clipped_lean",
+   "kind": "do",
+   "category": "cold",
+   "months": [
+    11,
+    12,
+    1,
+    2,
+    3
+   ],
+   "title": "Give hairless and closely clipped dogs a jacket outdoors",
+   "why": "Without a full coat for insulation, hairless breeds and dogs with clipped or shaved fur get cold fast in winter weather.",
+   "source": {
+    "title": "Does My Dog Need a Winter Coat? Choosing the Best Winter Coat for Your Dog",
+    "url": "https://www.akc.org/expert-advice/lifestyle/dog-winter-coat/"
+   },
+   "evidence": [
+    "These hairless breeds need to wear jackets when going outside in cold weather.",
+    "These dogs can become cold quickly when outside and may need coats to stay warm in winter weather."
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "cold_short_legged_wet_belly",
+   "kind": "do",
+   "category": "cold",
+   "months": [
+    11,
+    12,
+    1,
+    2,
+    3
+   ],
+   "title": "Consider a coat for short-legged dogs in snow",
+   "why": "Low-slung dogs like Basset Hounds, Dachshunds and Corgis get wet bellies in snow and ice, which makes them colder faster.",
+   "source": {
+    "title": "Does My Dog Need a Winter Coat? Choosing the Best Winter Coat for Your Dog",
+    "url": "https://www.akc.org/expert-advice/lifestyle/dog-winter-coat/"
+   },
+   "evidence": [
+    "Dog breeds that are low to the ground can struggle with the cold as their bellies easily become wet when touching snow and ice"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "cold_coat_proper_fit",
+   "kind": "do",
+   "category": "cold",
+   "months": [
+    11,
+    12,
+    1,
+    2,
+    3
+   ],
+   "title": "Measure your dog so the coat fits well",
+   "why": "A good coat lets your dog walk, run and play freely without being so loose that it could snag or tangle.",
+   "source": {
+    "title": "Does My Dog Need a Winter Coat? Choosing the Best Winter Coat for Your Dog",
+    "url": "https://www.akc.org/expert-advice/lifestyle/dog-winter-coat/"
+   },
+   "evidence": [
+    "Jackets also shouldn't be so loose as to present a hazard where a dog could become entangled in the coat while playing or walking."
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "cold_wash_dog_coat",
+   "kind": "do",
+   "category": "cold",
+   "months": [
+    11,
+    12,
+    1,
+    2,
+    3
+   ],
+   "title": "Wash your dog's coat often and dry it before storing",
+   "why": "Jackets collect hair and dander and can grow bacteria if put away damp after snow, which may irritate the skin.",
+   "source": {
+    "title": "Does My Dog Need a Winter Coat? Choosing the Best Winter Coat for Your Dog",
+    "url": "https://www.akc.org/expert-advice/lifestyle/dog-winter-coat/"
+   },
+   "evidence": [
+    "Coats do need to be laundered because they collect hair and dander and can be potential breeding grounds for bacteria, especially if put away damp after being in the snow"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "cold_reflective_coat",
+   "kind": "do",
+   "category": "cold",
+   "months": [
+    11,
+    12,
+    1,
+    2,
+    3
+   ],
+   "title": "Pick a coat with reflective trim for dark winter walks",
+   "why": "Reflective details help drivers notice you and your dog on dim winter mornings and evenings.",
+   "source": {
+    "title": "Does My Dog Need a Winter Coat? Choosing the Best Winter Coat for Your Dog",
+    "url": "https://www.akc.org/expert-advice/lifestyle/dog-winter-coat/"
+   },
+   "evidence": [
+    "such as if the jacket has reflective trim , which can help drivers see you and your dog while walking in the dark winter mornings and evenings"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "pests_winter_prevention",
+   "kind": "do",
+   "category": "pests",
+   "months": [
+    11,
+    12,
+    1,
+    2
+   ],
+   "title": "Keep up flea and tick prevention through winter",
+   "why": "Snow on the ground doesn't stop pests, and shifting weather makes their seasons hard to predict. Ask your vet about protection all year.",
+   "source": {
+    "title": "Pests Still Pose Threat in Winter",
+    "url": "https://www.akc.org/expert-advice/health/pests-still-pose-threat-winter/"
+   },
+   "evidence": [
+    "Snow may be covering the ground, but dog owners must still be vigilant about pest control",
+    "CAPC recommends year-round treatments to ward off fleas, ticks, and heartworms."
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "outdoors_spring_checkup",
+   "kind": "do",
+   "category": "outdoors",
+   "months": [
+    3,
+    4,
+    5
+   ],
+   "title": "Book a spring checkup with your vet",
+   "why": "Spring is a good time to see whether your dog gained weight over winter and to mention any health or behavior changes you've noticed.",
+   "source": {
+    "title": "Preparing Your Dog for Spring",
+    "url": "https://www.akc.org/expert-advice/health/spring-season-preparedness/"
+   },
+   "evidence": [
+    "Spring checkups are a great time to check to see if your dog's weight changed over the winter months."
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "pests_heartworm_mosquitoes",
+   "kind": "do",
+   "category": "pests",
+   "months": [
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+   ],
+   "title": "Ask your vet about heartworm testing and prevention",
+   "why": "Mosquitoes that breed in warm weather spread heartworm, which harms the heart, lungs and arteries. Vets advise a yearly test and ongoing prevention.",
+   "source": {
+    "title": "Preparing Your Dog for Spring",
+    "url": "https://www.akc.org/expert-advice/health/spring-season-preparedness/"
+   },
+   "evidence": [
+    "Heartworm is a threat to dogs when mosquitoes breed in warm weather.",
+    "veterinarians recommend having your dog tested annually and dosing them with a heartworm prevention medication year-round."
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "garden_spring_allergy_itch",
+   "kind": "sign",
+   "category": "garden",
+   "months": [
+    3,
+    4,
+    5
+   ],
+   "title": "Itchy paws, face and ears in spring can point to pollen allergy",
+   "why": "Allergic dogs tend to scratch, lick or chew rather than sneeze. Wiping feet and legs after time outside and washing bedding may bring relief.",
+   "source": {
+    "title": "Preparing Your Dog for Spring",
+    "url": "https://www.akc.org/expert-advice/health/spring-season-preparedness/"
+   },
+   "evidence": [
+    "dogs typically get very itchy, especially on their feet, front legs, ears, and face, causing them to scratch, lick, or bite."
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "outdoors_bee_sting_allergy",
+   "kind": "do",
+   "category": "outdoors",
+   "months": [
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+   ],
+   "title": "Keep vet-prescribed sting treatment handy for a bee-allergic dog",
+   "why": "Bee sting allergy is rare in dogs but can be deadly. If your dog has reacted before, your vet may prescribe emergency treatment to carry on outings.",
+   "source": {
+    "title": "Preparing Your Dog for Spring",
+    "url": "https://www.akc.org/expert-advice/health/spring-season-preparedness/"
+   },
+   "evidence": [
+    "Bee sting allergies are rare in dogs, but they're serious and potentially deadly.",
+    "your veterinarian may prescribe an EpiPen, and you'll need to keep it readily available when your dog is outdoors"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "outdoors_secure_window_screens",
+   "kind": "do",
+   "category": "outdoors",
+   "months": [
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+   ],
+   "title": "Check that window screens are strong and secure",
+   "why": "A dog may leap at an open window to chase a squirrel, even from an upper floor, so sturdy screens keep them safely inside.",
+   "source": {
+    "title": "Preparing Your Dog for Spring",
+    "url": "https://www.akc.org/expert-advice/health/spring-season-preparedness/"
+   },
+   "evidence": [
+    "Dogs love to look out the window and may not hesitate to jump out to chase a squirrel, even from a second floor.",
+    "Check your screens to make sure they're strong and secure."
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "garden_check_new_plants",
+   "kind": "do",
+   "category": "garden",
+   "months": [
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+   ],
+   "title": "Look up whether new plants are toxic before you buy",
+   "why": "Dogs spend more time in the yard once it warms up, so make sure fresh bulbs and plants won't poison them.",
+   "source": {
+    "title": "Preparing Your Dog for Spring",
+    "url": "https://www.akc.org/expert-advice/health/spring-season-preparedness/"
+   },
+   "evidence": [
+    "Be sure to review which plants are poisonous to dogs before purchasing any new bulbs or plants for your yard."
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "garden_bird_feeder_spill",
+   "kind": "do",
+   "category": "garden",
+   "months": [
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+   ],
+   "title": "Clean up spilled seed under bird feeders",
+   "why": "Moldy seeds and bird droppings that gather beneath feeders can inflame a dog's stomach if eaten.",
+   "source": {
+    "title": "Preparing Your Dog for Spring",
+    "url": "https://www.akc.org/expert-advice/health/spring-season-preparedness/"
+   },
+   "evidence": [
+    "It's also a good idea to clean up the ground under bird feeders because dogs can develop gastritis from eating moldy seeds or bird droppings."
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "outdoors_bbq_scraps",
+   "kind": "dont",
+   "category": "outdoors",
+   "months": [
+    5,
+    6,
+    7,
+    8,
+    9
+   ],
+   "title": "Keep cookout scraps like chicken bones and corn cobs from your dog",
+   "why": "At backyard parties, chicken bones, corn cobs, grilled hot dogs and ice cream can upset a dog's stomach or even poison them. Keep dogs away from hot grills and fire too.",
+   "source": {
+    "title": "Preparing Your Dog for Spring",
+    "url": "https://www.akc.org/expert-advice/health/spring-season-preparedness/"
+   },
+   "evidence": [
+    "keep your dog away from hot grills and fire, and remember that some foods and drinks",
+    "such as grilled hot dogs, chicken bones, corn cobs, ice cream, or beer, can upset your dog's stomach and may even be toxic"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "outdoors_recall_before_hikes",
+   "kind": "do",
+   "category": "outdoors",
+   "months": [
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+   ],
+   "title": "Brush up on recall before heading into the woods",
+   "why": "Rabbits and other wildlife can tempt a dog to bolt, so practice coming when called before spring and summer hikes.",
+   "source": {
+    "title": "Preparing Your Dog for Spring",
+    "url": "https://www.akc.org/expert-advice/health/spring-season-preparedness/"
+   },
+   "evidence": [
+    "Reinforce your dog's obedience training before you head into the woods.",
+    "With distractions like rabbits and other wildlife, your dog may be tempted to run off."
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "outdoors_spring_warm_up",
+   "kind": "do",
+   "category": "outdoors",
+   "months": [
+    3,
+    4,
+    5
+   ],
+   "title": "Warm up with an easy stroll before active spring play",
+   "why": "Like people, dogs benefit from a gentle walk first before they start running, jumping or doing agility.",
+   "source": {
+    "title": "Spring Wellness for Your Dog: Simple Ways to Support Their Health",
+    "url": "https://www.akc.org/expert-advice/health/spring-dog-wellness/"
+   },
+   "evidence": [
+    "Start with a short, gentle walk before engaging in running, jumping, or agility activities."
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "outdoors_spring_build_up",
+   "kind": "dont",
+   "category": "outdoors",
+   "months": [
+    3,
+    4,
+    5
+   ],
+   "title": "Don't jump from a quiet winter straight into hard exercise",
+   "why": "If your dog slowed down over the cold months, build stamina with shorter, more frequent walks before stepping up the intensity.",
+   "source": {
+    "title": "Spring Wellness for Your Dog: Simple Ways to Support Their Health",
+    "url": "https://www.akc.org/expert-advice/health/spring-dog-wellness/"
+   },
+   "evidence": [
+    "If your dog was less active in the winter, don't jump straight into high-impact exercise."
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "outdoors_muddy_paws_traction",
+   "kind": "do",
+   "category": "outdoors",
+   "months": [
+    3,
+    4,
+    5
+   ],
+   "title": "Keep paws clean and trimmed on slippery spring ground",
+   "why": "Mud and wet, uneven ground can be slick for older dogs or those with joint issues, and tidy paws grip better.",
+   "source": {
+    "title": "Spring Wellness for Your Dog: Simple Ways to Support Their Health",
+    "url": "https://www.akc.org/expert-advice/health/spring-dog-wellness/"
+   },
+   "evidence": [
+    "Keeping their paws clean and trimmed can improve traction and reduce the risk of slipping."
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "garden_rinse_off_pollen",
+   "kind": "do",
+   "category": "garden",
+   "months": [
+    3,
+    4,
+    5
+   ],
+   "title": "Rinse your dog's paws and coat after spring walks",
+   "why": "Washing off pollen after time outside can prevent the itching, paw licking and redness some dogs get in spring.",
+   "source": {
+    "title": "Spring Wellness for Your Dog: Simple Ways to Support Their Health",
+    "url": "https://www.akc.org/expert-advice/health/spring-dog-wellness/"
+   },
+   "evidence": [
+    "Rinsing your dog's paws and coat after walks can remove allergens and help prevent irritation."
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "garden_pet_safe_cleaners",
+   "kind": "do",
+   "category": "garden",
+   "months": [
+    3,
+    4,
+    5
+   ],
+   "title": "Use pet-safe products for your spring cleaning",
+   "why": "When deep cleaning, choose products safe for pets, and wipe crates, collars and leashes with water afterward to limit chemical contact.",
+   "source": {
+    "title": "Yearly Home Cleaning Guide for Pet Owners",
+    "url": "https://www.akc.org/expert-advice/home-living/spring-cleaning-guide-pet-owners/"
+   },
+   "evidence": [
+    "remember to always use pet-safe cleaning products",
+    "Many people do a final wipe-down with water, to reduce the chance of pets coming in contact with chemicals."
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "garden_yard_cleanup_after_thaw",
+   "kind": "do",
+   "category": "garden",
+   "months": [
+    3,
+    4,
+    5
+   ],
+   "title": "Clear sticks, stones and droppings from the yard after the thaw",
+   "why": "Melting snow uncovers waste and debris. Pick up anything your dog might chew or swallow before spring play begins.",
+   "source": {
+    "title": "Yearly Home Cleaning Guide for Pet Owners",
+    "url": "https://www.akc.org/expert-advice/home-living/spring-cleaning-guide-pet-owners/"
+   },
+   "evidence": [
+    "When the snow melts, it reveals everything you neglected to pick up during the colder months, including your dog's droppings.",
+    "walk around your yard and pick up sticks, stones, branches, or anything else your dog may try to play with and chew."
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "garden_fence_vegetable_patch",
+   "kind": "do",
+   "category": "garden",
+   "months": [
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+   ],
+   "title": "Fence off your vegetable garden from your dog",
+   "why": "Even safe plants can lead to overeating, and some plant parts shouldn't be eaten. Raised or hanging containers work if a fence won't fit.",
+   "source": {
+    "title": "How to Plant a Dog-Friendly Garden",
+    "url": "https://www.akc.org/expert-advice/home-living/how-to-plant-a-dog-friendly-garden/"
+   },
+   "evidence": [
+    "The most important step is to put a fence around your garden to keep them out.",
+    "consider using hanging pots or containers placed where your dog can't reach them."
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "garden_no_onions_tomato_leaves",
+   "kind": "dont",
+   "category": "garden",
+   "months": [
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+   ],
+   "title": "Don't grow onions or tomato plants where your dog can reach",
+   "why": "Onions and tomato leaves are toxic to dogs. Confirm any plant is safe before adding it to a garden your dog can get into.",
+   "source": {
+    "title": "How to Plant a Dog-Friendly Garden",
+    "url": "https://www.akc.org/expert-advice/home-living/how-to-plant-a-dog-friendly-garden/"
+   },
+   "evidence": [
+    "Onions and the leaves of tomato plants , for example, are toxic to dogs and shouldn't be grown in your backyard if you can't be sure your dog won't get access to them."
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "garden_fertilizer_mulch_labels",
+   "kind": "do",
+   "category": "garden",
+   "months": [
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+   ],
+   "title": "Read fertilizer and mulch labels before using them",
+   "why": "Make sure the active ingredients are non-toxic and follow directions closely, since a dog that slips past the fence could swallow some. Ask your vet if unsure.",
+   "source": {
+    "title": "How to Plant a Dog-Friendly Garden",
+    "url": "https://www.akc.org/expert-advice/home-living/how-to-plant-a-dog-friendly-garden/"
+   },
+   "evidence": [
+    "Whether you're applying a spray-on or pelleted product, check that the active ingredients are non-toxic.",
+    "If you have questions about a specific fertilizer or mulch, talk to your veterinarian before using it."
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "garden_unsprayed_greens_only",
+   "kind": "dont",
+   "category": "garden",
+   "months": [
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+   ],
+   "title": "Don't feed your dog greens that may have been sprayed",
+   "why": "If you share dandelion greens, pick them only from your own yard, where you know no weed killers or pesticides were used.",
+   "source": {
+    "title": "How to Plant a Dog-Friendly Garden",
+    "url": "https://www.akc.org/expert-advice/home-living/how-to-plant-a-dog-friendly-garden/"
+   },
+   "evidence": [
+    "Only offer ones from your own yard, so you know they haven't had pesticides or herbicides applied to them."
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "garden_spring_parsley",
+   "kind": "dont",
+   "category": "garden",
+   "months": [
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+   ],
+   "title": "Avoid spring parsley; curly-leaf parsley is the safe kind",
+   "why": "Curly-leaf parsley is fine in small amounts, but spring parsley can be toxic to dogs, so know which one you are growing.",
+   "source": {
+    "title": "How to Plant a Dog-Friendly Garden",
+    "url": "https://www.akc.org/expert-advice/home-living/how-to-plant-a-dog-friendly-garden/"
+   },
+   "evidence": [
+    "While curly-leafed parsley is OK, spring parsley can be toxic."
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "pests_flea_itch_and_flea_dirt",
+   "kind": "sign",
+   "category": "pests",
+   "months": [
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11
+   ],
+   "title": "Constant scratching, scabs and black specks can mean fleas",
+   "why": "Look for hair loss, flaky skin, red bumps and flea dirt, small black flakes found on the belly and where fur thins near the joints.",
+   "source": {
+    "title": "Keeping Your Dog Safe During Your State's Flea & Tick Season",
+    "url": "https://www.akc.org/expert-advice/health/flea-tick-season/"
+   },
+   "evidence": [
+    "If you notice your dog persistently itching , you'll need to do some investigating to confirm whether they have fleas.",
+    "It appears as small, black, and flaky, and is commonly mistaken for regular dirt, or fleas themselves."
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "pests_tick_hotspots",
+   "kind": "do",
+   "category": "pests",
+   "months": [
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11
+   ],
+   "title": "Watch for ticks near leaf litter, woodpiles and water",
+   "why": "Ticks favor damp wooded spots, wood piles and areas near water, and they become more common after heavy rain.",
+   "source": {
+    "title": "Keeping Your Dog Safe During Your State's Flea & Tick Season",
+    "url": "https://www.akc.org/expert-advice/health/flea-tick-season/"
+   },
+   "evidence": [
+    "They're typically found in wooded areas littered with dead leaves, or wood piles, especially in moist areas or near bodies of water.",
+    "They're also common after periods of heavy rainfall."
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "pests_start_prevention_early",
+   "kind": "do",
+   "category": "pests",
+   "months": [
+    2,
+    3,
+    4
+   ],
+   "title": "Plan flea and tick protection before the season starts",
+   "why": "Warmer years mean these parasites can show up sooner than expected, so set a prevention plan with your vet early.",
+   "source": {
+    "title": "Keeping Your Dog Safe During Your State's Flea & Tick Season",
+    "url": "https://www.akc.org/expert-advice/health/flea-tick-season/"
+   },
+   "evidence": [
+    "As the climate is warming and seasons shift, these parasites are appearing even earlier than many dog owners had initially anticipated.",
+    "By consulting your dog's veterinarian, you can implement a well-rounded treatment plan that considers your pet's age, immune system's strength, and activity level."
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "pests_watch_bite_site",
+   "kind": "do",
+   "category": "pests",
+   "months": [
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11
+   ],
+   "title": "Watch the spot where a tick was attached",
+   "why": "After removal, check the bite over the following days for irritation, redness or swelling.",
+   "source": {
+    "title": "Keeping Your Dog Safe During Your State's Flea & Tick Season",
+    "url": "https://www.akc.org/expert-advice/health/flea-tick-season/"
+   },
+   "evidence": [
+    "Over the next few days, monitor the bite for signs of irritation, redness, and swelling."
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "pests_daily_tick_check",
+   "kind": "do",
+   "category": "pests",
+   "months": [
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11
+   ],
+   "title": "Check your dog for ticks every day in tick season",
+   "why": "Daily checks, or more often for dogs outdoors a lot, catch ticks before they can pass on illnesses such as Lyme disease.",
+   "source": {
+    "title": "Ticks on Dogs: What to Look For",
+    "url": "https://www.akc.org/expert-advice/health/ticks-on-dogs/"
+   },
+   "evidence": [
+    "Check your dog for ticks daily, or more if they spend a lot of time outside"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "pests_mow_lawn",
+   "kind": "do",
+   "category": "pests",
+   "months": [
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11
+   ],
+   "title": "Keep the lawn mowed and tall weeds cleared",
+   "why": "Short grass and fewer weeds give ticks fewer places to wait for a passing dog.",
+   "source": {
+    "title": "Ticks on Dogs: What to Look For",
+    "url": "https://www.akc.org/expert-advice/health/ticks-on-dogs/"
+   },
+   "evidence": [
+    "Keep yard mown and remove tall weeds"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "pests_yearly_tick_disease_test",
+   "kind": "do",
+   "category": "pests",
+   "months": [
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11
+   ],
+   "title": "Ask your vet to test for tick-borne disease each year",
+   "why": "A yearly test can catch infections even when your dog seems perfectly healthy.",
+   "source": {
+    "title": "Ticks on Dogs: What to Look For",
+    "url": "https://www.akc.org/expert-advice/health/ticks-on-dogs/"
+   },
+   "evidence": [
+    "Have your vet test for tick-borne diseases annually, even if your dog shows no symptoms."
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "pests_keep_tick_control_current",
+   "kind": "do",
+   "category": "pests",
+   "months": [
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11
+   ],
+   "title": "Keep vet-recommended tick control up to date",
+   "why": "Ask your vet which tick control suits your dog, and don't let doses lapse during the season.",
+   "source": {
+    "title": "Ticks on Dogs: What to Look For",
+    "url": "https://www.akc.org/expert-advice/health/ticks-on-dogs/"
+   },
+   "evidence": [
+    "Your vet can recommend topical or systemic tick-control treatments .",
+    "Be diligent and make sure to keep treatments up-to-date."
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "pests_remove_tick_tweezers",
+   "kind": "do",
+   "category": "pests",
+   "months": [
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11
+   ],
+   "title": "Remove ticks with fine-point tweezers, close to the skin",
+   "why": "Part the fur, grip the tick right at the skin and pull straight up slowly. Twisting or jerking can leave mouthparts behind.",
+   "source": {
+    "title": "How to Remove a Tick From Your Dog",
+    "url": "https://www.akc.org/expert-advice/health/how-to-remove-tick-from-dog/"
+   },
+   "evidence": [
+    "Grasp the tick as close to the skin as possible using fine-point tweezers",
+    "Avoid twisting or jerking, which can cause the mouthparts to break off in the skin"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "pests_no_finger_removal",
+   "kind": "dont",
+   "category": "pests",
+   "months": [
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11
+   ],
+   "title": "Don't pull ticks off with your bare fingers",
+   "why": "Squeezing a tick with your fingers works poorly and may push more infectious material into your dog.",
+   "source": {
+    "title": "How to Remove a Tick From Your Dog",
+    "url": "https://www.akc.org/expert-advice/health/how-to-remove-tick-from-dog/"
+   },
+   "evidence": [
+    "Never remove a tick with your fingers",
+    "the squeezing may also further inject infectious material"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "pests_remove_promptly",
+   "kind": "do",
+   "category": "pests",
+   "months": [
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11
+   ],
+   "title": "Remove any tick you find as soon as possible",
+   "why": "Germs can pass from a tick within hours of a bite, so quick removal lowers the chance your dog gets sick.",
+   "source": {
+    "title": "How to Remove a Tick From Your Dog",
+    "url": "https://www.akc.org/expert-advice/health/how-to-remove-tick-from-dog/"
+   },
+   "evidence": [
+    "the sooner you remove the tick, the less chance there is that your dog will get sick"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "pests_clean_after_removal",
+   "kind": "do",
+   "category": "pests",
+   "months": [
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11
+   ],
+   "title": "Clean the bite and your hands after removing a tick",
+   "why": "Wipe the bite with rubbing alcohol, disinfect the tweezers or tool, and wash your own hands well.",
+   "source": {
+    "title": "How to Remove a Tick From Your Dog",
+    "url": "https://www.akc.org/expert-advice/health/how-to-remove-tick-from-dog/"
+   },
+   "evidence": [
+    "After you've removed the tick, make sure to wash your hands thoroughly, clean the bite site with rubbing alcohol, and rinse the tweezers or tool with disinfectant."
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "pests_check_ears_eyelids",
+   "kind": "do",
+   "category": "pests",
+   "months": [
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11
+   ],
+   "title": "Look deep in the ears and around the eyelids for ticks",
+   "why": "Ticks hide inside the ear and near the eyes, where they are easily mistaken for skin tags or discharge.",
+   "source": {
+    "title": "7 Places to Look for Ticks on Your Dog",
+    "url": "https://www.akc.org/expert-advice/health/places-to-look-for-ticks-on-dog/"
+   },
+   "evidence": [
+    "make sure to look on the outside of the ears and also deep into the ear",
+    "A lot of ticks go unnoticed near the eyelids because they're mistaken for skin tags or eye discharge."
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "pests_check_toes_tail_groin",
+   "kind": "do",
+   "category": "pests",
+   "months": [
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11
+   ],
+   "title": "Check between toes, under the tail and in the groin",
+   "why": "Ticks like dark, damp spots such as between toes and pads, the underside of the tail and the groin. Licking at the feet can be a clue.",
+   "source": {
+    "title": "7 Places to Look for Ticks on Your Dog",
+    "url": "https://www.akc.org/expert-advice/health/places-to-look-for-ticks-on-dog/"
+   },
+   "evidence": [
+    "You can find them in between the toes or even on the bottom of the foot near the pads.",
+    "Ticks like dark, moist areas, so the underside of the tail makes a great home."
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "pests_check_under_collar",
+   "kind": "do",
+   "category": "pests",
+   "months": [
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11
+   ],
+   "title": "Take the collar off to check for ticks underneath",
+   "why": "Ticks can attach unseen under a collar or in the armpit area where the front legs meet the body.",
+   "source": {
+    "title": "7 Places to Look for Ticks on Your Dog",
+    "url": "https://www.akc.org/expert-advice/health/places-to-look-for-ticks-on-dog/"
+   },
+   "evidence": [
+    "removing the collar to do a thorough check for ticks is important",
+    "Another common place for ticks to attach is high up where the dog's front legs meet their body"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "pests_tick_illness_signs",
+   "kind": "sign",
+   "category": "pests",
+   "months": [
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11
+   ],
+   "title": "Low energy, poor appetite or sore joints can follow a tick bite",
+   "why": "These changes can point to a tick-borne illness. Book a vet visit if your dog seems unwell after tick exposure.",
+   "source": {
+    "title": "7 Places to Look for Ticks on Your Dog",
+    "url": "https://www.akc.org/expert-advice/health/places-to-look-for-ticks-on-dog/"
+   },
+   "evidence": [
+    "Do watch your dog for changes in behavior - lack of appetite, low energy, joint pain - and if the dog shows signs of being ill, make an appointment with your veterinarian."
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "pests_head_shaking_ear_tick",
+   "kind": "sign",
+   "category": "pests",
+   "months": [
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11
+   ],
+   "title": "Head shaking and ear scratching can mean a tick in the ear",
+   "why": "If your dog keeps shaking their head or pawing at an ear, take a close look inside for a hidden tick.",
+   "source": {
+    "title": "7 Places to Look for Ticks on Your Dog",
+    "url": "https://www.akc.org/expert-advice/health/places-to-look-for-ticks-on-dog/"
+   },
+   "evidence": [
+    "If your dog is shaking their head and scratching at their ear, it's a sure sign that something is off"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "noise_storm_safe_den",
+   "kind": "do",
+   "category": "noise",
+   "months": [
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+   ],
+   "title": "Let your dog retreat to a cozy, den-like spot in storms",
+   "why": "A familiar crate or dark closet feels secure during thunder, so let your dog go there and settle in.",
+   "source": {
+    "title": "Understanding Thunderstorm Anxiety in Dogs",
+    "url": "https://www.akc.org/expert-advice/training/dog-scared-of-thunder/"
+   },
+   "evidence": [
+    "Miller explains that dogs like going to a space like their crate or a dark closet during a thunderstorm because it's familiar and soothing."
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "noise_storm_background_sound",
+   "kind": "do",
+   "category": "noise",
+   "months": [
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+   ],
+   "title": "Play white noise or calm music during thunder",
+   "why": "Masking the booms and blocking the view of lightning lowers stress, and soft talk and slow petting help if your dog enjoys them.",
+   "source": {
+    "title": "Understanding Thunderstorm Anxiety in Dogs",
+    "url": "https://www.akc.org/expert-advice/training/dog-scared-of-thunder/"
+   },
+   "evidence": [
+    "If your dog can't hear the thunder or see the lighting, they'll be less stressed.",
+    "You can play white noise - or classical music is especially calming to dogs"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "noise_storm_chews_lick_mat",
+   "kind": "do",
+   "category": "noise",
+   "months": [
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+   ],
+   "title": "Offer chews or a lick mat so your dog can self-soothe",
+   "why": "Chewing and licking calm many dogs, so a stuffed toy or smeared lick mat gives a positive outlet during storms.",
+   "source": {
+    "title": "Understanding Thunderstorm Anxiety in Dogs",
+    "url": "https://www.akc.org/expert-advice/training/dog-scared-of-thunder/"
+   },
+   "evidence": [
+    "If your dog gets destructive, chewing and licking are self-soothing behaviors"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "noise_storm_stress_signs",
+   "kind": "sign",
+   "category": "noise",
+   "months": [
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+   ],
+   "title": "Yawning, pacing, whining and trembling can signal storm stress",
+   "why": "Spotting these early signals lets you start calming steps before your dog's anxiety builds.",
+   "source": {
+    "title": "Understanding Thunderstorm Anxiety in Dogs",
+    "url": "https://www.akc.org/expert-advice/training/dog-scared-of-thunder/"
+   },
+   "evidence": [
+    "For example, when a dog yawns, it's because they're likely stressed out.",
+    "If you can start identifying these behaviors before a thunderstorm, you can have a plan in place before it escalates."
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "noise_storm_no_scolding",
+   "kind": "dont",
+   "category": "noise",
+   "months": [
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+   ],
+   "title": "Don't punish fearful behavior during a thunderstorm",
+   "why": "Whining or chewing in a storm comes from fear. Understanding and comfort help far more than scolding.",
+   "source": {
+    "title": "Understanding Thunderstorm Anxiety in Dogs",
+    "url": "https://www.akc.org/expert-advice/training/dog-scared-of-thunder/"
+   },
+   "evidence": [
+    "not punish them for any behavior during thunderstorms, including destruction and whining"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "disaster_caregiver_rescue_sticker",
+   "kind": "do",
+   "category": "disaster",
+   "months": [
+    6,
+    7,
+    8,
+    9,
+    10,
+    11
+   ],
+   "title": "Name a backup caregiver and post a pet rescue sticker",
+   "why": "A trusted neighbor can step in if you can't get home, and a door sticker tells first responders there are animals inside.",
+   "source": {
+    "title": "Hurricane Preparedness for Dog Owners",
+    "url": "https://www.akc.org/expert-advice/health/hurricane-preparedness-dog-owners/"
+   },
+   "evidence": [
+    "your emergency plan should also include designating a caregiver, like a trusted neighbor, who can look after your pets if you're unable to reach them during an emergency",
+    "You can also place a rescue alert sticker on your front door to notify first responders that there are pets inside your home who need to be evacuated."
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "disaster_microchip_details",
+   "kind": "do",
+   "category": "disaster",
+   "months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "title": "Keep your dog's microchip contact details current",
+   "why": "A microchip is the best chance of a reunion after separation, but only if the registered details are correct. Add ID tags on the collar too.",
+   "source": {
+    "title": "Hurricane Preparedness for Dog Owners",
+    "url": "https://www.akc.org/expert-advice/health/hurricane-preparedness-dog-owners/"
+   },
+   "evidence": [
+    "If you become separated from your dog during a natural disaster, a microchip is your best chance to be reunited.",
+    "Be sure the contact information associated with your dog's microchip is kept up-to-date."
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "disaster_no_floodwater",
+   "kind": "dont",
+   "category": "disaster",
+   "months": [
+    6,
+    7,
+    8,
+    9,
+    10,
+    11
+   ],
+   "title": "Don't let your dog drink floodwater",
+   "why": "Flood water often carries bacteria, mold and parasites. Offer only water you would drink yourself and keep food in watertight containers.",
+   "source": {
+    "title": "Hurricane Preparedness for Dog Owners",
+    "url": "https://www.akc.org/expert-advice/health/hurricane-preparedness-dog-owners/"
+   },
+   "evidence": [
+    "Flood waters are often contaminated with bacteria, mold, and parasites that can make your dog seriously ill.",
+    "Don't allow your dog to drink from any water source that you wouldn't drink from yourself."
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "disaster_vaccines_before_storms",
+   "kind": "do",
+   "category": "disaster",
+   "months": [
+    6,
+    7,
+    8,
+    9,
+    10,
+    11
+   ],
+   "title": "Keep vaccines and parasite prevention current in storm season",
+   "why": "Floods raise the risk of illnesses like heartworm and leptospirosis, and dogs staying in shelters may meet contagious diseases.",
+   "source": {
+    "title": "Hurricane Preparedness for Dog Owners",
+    "url": "https://www.akc.org/expert-advice/health/hurricane-preparedness-dog-owners/"
+   },
+   "evidence": [
+    "Keeping vaccinations and parasite preventives up-to-date will help your dog stay healthy despite the sudden changes.",
+    "Hurricanes bring heavy rains and flooding, which can lead to an increased prevalence of illnesses such as heartworm disease and leptospirosis"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "disaster_check_after_storm",
+   "kind": "sign",
+   "category": "disaster",
+   "months": [
+    6,
+    7,
+    8,
+    9,
+    10,
+    11
+   ],
+   "title": "Limping, wounds or appetite changes after a storm need a vet check",
+   "why": "Once the danger passes, look your dog over for injuries, pain, coughing, vomiting or behavior changes, and see your vet if anything worries you.",
+   "source": {
+    "title": "Hurricane Preparedness for Dog Owners",
+    "url": "https://www.akc.org/expert-advice/health/hurricane-preparedness-dog-owners/"
+   },
+   "evidence": [
+    "Once the danger has passed, you'll need to check your dog over - particularly if you were separated during the storm.",
+    "If you're at all concerned about your dog's health following the natural disaster, it's always a good idea to make an appointment with your veterinarian."
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "disaster_know_local_risks",
+   "kind": "do",
+   "category": "disaster",
+   "months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "title": "Learn which disasters are likely where you live",
+   "why": "Knowing whether wildfires, tornadoes or hurricanes threaten your area tells you what to stock, and a weather radio or alert app keeps you informed.",
+   "source": {
+    "title": "Do You Have a Disaster Plan for Your Dog?",
+    "url": "https://www.akc.org/expert-advice/health/do-you-have-disaster-plan-for-dog/"
+   },
+   "evidence": [
+    "knowing which natural disasters are most likely to affect your area can help you plan for as many of them as possible",
+    "Consider keeping an NOAA Weather Radio set to your local emergency station."
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "disaster_find_pet_shelters",
+   "kind": "do",
+   "category": "disaster",
+   "months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "title": "Find pet-friendly shelters and hotels before you need them",
+   "why": "Not every hotel or relative can take a dog, so research local shelters that accept animals and pet-friendly hotel chains in advance.",
+   "source": {
+    "title": "Do You Have a Disaster Plan for Your Dog?",
+    "url": "https://www.akc.org/expert-advice/health/do-you-have-disaster-plan-for-dog/"
+   },
+   "evidence": [
+    "Find out what's available in your area before disaster hits.",
+    "It's also a good idea to research pet-friendly hotel chains as a part of your emergency preparation plan."
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "disaster_crate_training",
+   "kind": "do",
+   "category": "disaster",
+   "months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "title": "Crate train your dog ahead of any evacuation",
+   "why": "A dog that relaxes in a crate is easier to house in shelters, hotels or other people's homes during an emergency.",
+   "source": {
+    "title": "Do You Have a Disaster Plan for Your Dog?",
+    "url": "https://www.akc.org/expert-advice/health/do-you-have-disaster-plan-for-dog/"
+   },
+   "evidence": [
+    "Crate-trained dogs can be accommodated more easily because they're comfortable spending time in their crates."
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "disaster_car_go_bag",
+   "kind": "do",
+   "category": "disaster",
+   "months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "title": "Keep a pet go-bag in your car when traveling",
+   "why": "Disasters can strike away from home, so carry first aid supplies, vet paperwork, food, water, your vet's number and a travel crate.",
+   "source": {
+    "title": "Do You Have a Disaster Plan for Your Dog?",
+    "url": "https://www.akc.org/expert-advice/health/do-you-have-disaster-plan-for-dog/"
+   },
+   "evidence": [
+    "For dog owners, that means keeping a pet go bag in your car.",
+    "This should include a canine first aid kit, veterinary paperwork, pet food and water, contact information for your veterinarian, and a travel crate"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "disaster_refrigerated_meds",
+   "kind": "do",
+   "category": "disaster",
+   "months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "title": "Plan ahead for medicines that need refrigeration",
+   "why": "If your dog takes a medicine that must stay cold, keep a cooler and ice ready for power cuts and ask your vet how to keep it effective.",
+   "source": {
+    "title": "Do You Have a Disaster Plan for Your Dog?",
+    "url": "https://www.akc.org/expert-advice/health/do-you-have-disaster-plan-for-dog/"
+   },
+   "evidence": [
+    "You'll need a cooler and ice on hand for medications that need to be refrigerated in case you lose power."
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "disaster_practice_plan",
+   "kind": "do",
+   "category": "disaster",
+   "months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "title": "Practice your emergency plan with your dog",
+   "why": "Rehearse steps like entering a storm shelter or wearing a muzzle using rewards, so the real event is less stressful for everyone.",
+   "source": {
+    "title": "Do You Have a Disaster Plan for Your Dog?",
+    "url": "https://www.akc.org/expert-advice/health/do-you-have-disaster-plan-for-dog/"
+   },
+   "evidence": [
+    "Once you've established a plan, you should practice as much of it as possible.",
+    "Be sure to use positive reinforcement so that the action doesn't add stress to an already stressful situation."
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "disaster_after_house_training",
+   "kind": "do",
+   "category": "disaster",
+   "months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "title": "Go back to house-training basics after a disaster",
+   "why": "Stress can lead to indoor accidents. Take your dog out on leash more often and respond calmly when slips happen.",
+   "source": {
+    "title": "How to Help Your Dog Adapt After a Natural Disaster",
+    "url": "https://www.akc.org/expert-advice/advice/help-dog-natural-disaster/"
+   },
+   "evidence": [
+    "If this is happening with your dog, take them outside on a leash more often than normal.",
+    "Don't punish them if they do have an accident."
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "disaster_after_mealtimes",
+   "kind": "do",
+   "category": "disaster",
+   "months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "title": "Keep meals near your usual schedule after a crisis",
+   "why": "Stress and unfamiliar places can put dogs off food. Regular mealtimes and a tasty topper like broth may tempt them to eat.",
+   "source": {
+    "title": "How to Help Your Dog Adapt After a Natural Disaster",
+    "url": "https://www.akc.org/expert-advice/advice/help-dog-natural-disaster/"
+   },
+   "evidence": [
+    "Try feeding them as close to your normal schedule as possible.",
+    "You may have to entice your dog by adding some yummy broth or canned food to their meal."
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "disaster_after_exercise_help",
+   "kind": "do",
+   "category": "disaster",
+   "months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "title": "Ask someone your dog knows to help with exercise after a disaster",
+   "why": "When you're overwhelmed, a familiar sitter, friend or relative can keep your dog active, and interactive toys help in between.",
+   "source": {
+    "title": "How to Help Your Dog Adapt After a Natural Disaster",
+    "url": "https://www.akc.org/expert-advice/advice/help-dog-natural-disaster/"
+   },
+   "evidence": [
+    "ask someone your dog is familiar with to help out with their exercise",
+    "If that's not an option, try giving them an interactive toy to stay busy."
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "disaster_after_sleep_changes",
+   "kind": "sign",
+   "category": "disaster",
+   "months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "title": "Sleeping all day or restless pacing at night can follow a disaster",
+   "why": "Stress can upset a dog's sleep. A covered crate and familiar blankets may help, and talk to your vet if it does not improve.",
+   "source": {
+    "title": "How to Help Your Dog Adapt After a Natural Disaster",
+    "url": "https://www.akc.org/expert-advice/advice/help-dog-natural-disaster/"
+   },
+   "evidence": [
+    "Following a crisis, your dog may sleep all the time or become hyper-vigilant and not want to sleep.",
+    "If their stress doesn't improve, consult your veterinarian."
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "disaster_after_restore_routine",
+   "kind": "do",
+   "category": "disaster",
+   "months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "title": "Return to your dog's normal routine as soon as you can",
+   "why": "Dogs rely on routine, and a sudden upheaval can affect toileting, eating, activity and rest.",
+   "source": {
+    "title": "How to Help Your Dog Adapt After a Natural Disaster",
+    "url": "https://www.akc.org/expert-advice/advice/help-dog-natural-disaster/"
+   },
+   "evidence": [
+    "Being creatures of habit, dogs thrive on routine.",
+    "A sudden change after a stressful event can have some undesirable side effects when it comes to going to the bathroom, eating, exercise, and sleep."
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "holiday_back_to_school_shift_routine",
+   "kind": "do",
+   "category": "holiday",
+   "occasion": "back_to_school",
+   "months": [
+    8,
+    9
+   ],
+   "title": "Shift your dog's schedule before school starts",
+   "why": "Change mealtimes and walk times well ahead so the new routine isn't a sudden shock when the house empties out.",
+   "source": {
+    "title": "Preparing Dogs for Back-to-School Time",
+    "url": "https://www.akc.org/expert-advice/training/preparing-dog-back-to-school/"
+   },
+   "evidence": [
+    "If there will be any changes to your dog's routine , such as different mealtimes, be sure to make those changes well in advance to help your dog adjust."
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "holiday_back_to_school_frozen_toys",
+   "kind": "do",
+   "category": "holiday",
+   "occasion": "back_to_school",
+   "months": [
+    8,
+    9
+   ],
+   "title": "Prepare stuffed frozen toys for alone time",
+   "why": "Hollow toys filled with a little food and frozen ahead, plus puzzle toys and hidden treats, keep a dog busy while the family is out.",
+   "source": {
+    "title": "Preparing Dogs for Back-to-School Time",
+    "url": "https://www.akc.org/expert-advice/training/preparing-dog-back-to-school/"
+   },
+   "evidence": [
+    "You can fill these toys ahead of time and put in the freezer until you're ready to use them.",
+    "You can also hide treats around the house for your dog to find or utilize puzzle toys ."
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "holiday_back_to_school_bathroom_breaks",
+   "kind": "do",
+   "category": "holiday",
+   "occasion": "back_to_school",
+   "months": [
+    8,
+    9
+   ],
+   "title": "Know how long your dog can wait for a bathroom break",
+   "why": "If you're unsure your dog can last the school day, have a sitter or the first person home let them out.",
+   "source": {
+    "title": "Preparing Dogs for Back-to-School Time",
+    "url": "https://www.akc.org/expert-advice/training/preparing-dog-back-to-school/"
+   },
+   "evidence": [
+    "By the time school starts, you should know how long your dog can stay alone at home without needing a bathroom break."
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "holiday_back_to_school_morning_exercise",
+   "kind": "do",
+   "category": "holiday",
+   "occasion": "back_to_school",
+   "months": [
+    8,
+    9
+   ],
+   "title": "Get up earlier for a long morning walk or play",
+   "why": "Dogs suddenly left alone can feel stressed. A good morning workout helps them rest while everyone is away.",
+   "source": {
+    "title": "Preparing Dogs for Back-to-School Time",
+    "url": "https://www.akc.org/expert-advice/training/preparing-dog-back-to-school/"
+   },
+   "evidence": [
+    "Aim to get up a bit earlier to allow for a long walk or 20-minute play session in the yard to get their energy out"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "holiday_back_to_school_background_noise",
+   "kind": "do",
+   "category": "holiday",
+   "occasion": "back_to_school",
+   "months": [
+    8,
+    9
+   ],
+   "title": "Try leaving the radio or TV on while you're out",
+   "why": "For dogs prone to stress or barking when alone, a little background sound may help them settle.",
+   "source": {
+    "title": "Preparing Dogs for Back-to-School Time",
+    "url": "https://www.akc.org/expert-advice/training/preparing-dog-back-to-school/"
+   },
+   "evidence": [
+    "Burch suggests leaving on the television or radio when you're away to see if it helps your dog."
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "holiday_back_to_school_calm_departures",
+   "kind": "do",
+   "category": "holiday",
+   "occasion": "back_to_school",
+   "months": [
+    8,
+    9
+   ],
+   "title": "Keep departures low-key and vary your leaving routine",
+   "why": "Dogs learn the cues of you leaving, like grabbing keys, and can link them with stress. A safe toy or treat as you go can redirect them.",
+   "source": {
+    "title": "Preparing Dogs for Back-to-School Time",
+    "url": "https://www.akc.org/expert-advice/training/preparing-dog-back-to-school/"
+   },
+   "evidence": [
+    "Try to make coming and going as low impact as possible and vary some of your routines to prevent the wind-up behavior of some pets."
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "holiday_back_to_school_family_time",
+   "kind": "do",
+   "category": "holiday",
+   "occasion": "back_to_school",
+   "months": [
+    8,
+    9
+   ],
+   "title": "Set aside family time with your dog each evening",
+   "why": "Cuddles on the couch or a new weekend activity keep the bond strong while the household is busier.",
+   "source": {
+    "title": "Preparing Dogs for Back-to-School Time",
+    "url": "https://www.akc.org/expert-advice/training/preparing-dog-back-to-school/"
+   },
+   "evidence": [
+    "Once the day is winding down, ensure your family is still setting time aside to spend with your dog."
+   ],
+   "status": "verified"
+  }
+ ]
+}
