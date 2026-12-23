@@ -45,3 +45,11 @@ test('bundled breed care data is well formed', () => {
     }
   }
 });
+
+test('designer crosses get care tips via their parents', async () => {
+  const { BREED_FACTS } = await import('../lib/breed/factsData');
+  const { mixCareTips: mc } = await import('../lib/care/breedCare');
+  const { BREED_CARE } = await import('../lib/care/breedCareData');
+  const tips = mc(BREED_CARE, [{ breedId: 'puggle', share: 1 }], 'grooming', { designers: BREED_FACTS.designers });
+  assert.deepEqual([...new Set(tips.map((t) => t.breed))].sort(), ['Beagle', 'Pug']);
+});

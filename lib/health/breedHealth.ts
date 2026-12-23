@@ -7,6 +7,7 @@
  * Honest wording: a photo scan shows visual resemblance, not genetics (D-006). For a mix, say "breeds your dog
  * resembles can be prone to…", never "your dog has a risk of…". General guidance; always "ask your vet".
  */
+import { expandDesigners } from '../breed/designers';
 
 export type HealthArea =
   | 'joints_bones' | 'spine_back' | 'eyes' | 'ears' | 'skin_coat' | 'heart' | 'breathing' | 'digestion'
@@ -66,14 +67,16 @@ export interface MixCondition {
 /**
  * Combine the watchlists of the breeds a dog resembles. `results` = scan output ({breedId, share 0–1}).
  * Breeds below `minShare` are ignored (a 3% match is noise). Sorted by weight, then by how many breeds share it.
+ * Designer crosses without their own record count through their parents (pass BREED_FACTS.designers).
  */
 export function mixWatchlist(
   file: BreedHealthFile,
   results: { breedId: string; share: number }[],
   minShare = 0.1,
+  designers: Record<string, string[]> = {},
 ): MixCondition[] {
   const byKey = new Map<string, MixCondition>();
-  for (const r of results) {
+  for (const r of expandDesigners(results, designers, (id) => !!healthFor(file, id))) {
     if (r.share < minShare) continue;
     const h = healthFor(file, r.breedId);
     if (!h) continue;

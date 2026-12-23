@@ -141,6 +141,22 @@ No paid sync service (PowerSync, etc.): the tables are few and conflicts are sim
   RevenueCat app user id = Supabase user id, and a webhook → Edge Function writes `entitlements` so the household
   can share premium.
 - Premium features still run on the device (D-009). Safety content is never behind the paywall.
+- **Setup order** (owner accounts, see PROGRESS "Launch setup checklist"):
+  1. Apple Paid Applications agreement + tax forms + bank account; Google Play payments profile.
+  2. Products in both stores: monthly + yearly subscription in one group, 7-day free trial. The stores collect
+     sales tax / VAT. Apply for Apple's Small Business Program (15% fee); Google's subscription fee is 15%.
+  3. RevenueCat project: connect both stores, entitlement `premium`, offering with the two products. Public SDK
+     keys go in `.env`; the webhook secret only in Supabase Edge Function secrets.
+  4. App: `react-native-purchases` (new dev build), paywall screen, **Restore purchases** button (Apple requires
+     it), premium checks via the entitlement, works without an account (guest purchases restore by store id).
+  5. Test with sandbox / license-tester accounts before review; App Review needs a working purchase path.
+- **Stripe (owner idea, 2026-12-23; open):** the stores require their own in-app purchase for digital
+  subscriptions that unlock app features (Apple 3.1.1, Google Play billing policy), so Stripe can't replace them.
+  Possible later as an *extra* web checkout where rules allow linking out (e.g. US storefront after the 2025 Epic
+  rulings; EU under the DMA, with fees): RevenueCat can take Stripe purchases into the same `premium` entitlement.
+  Needs accounts (to tie a web purchase to the user). Verify current store rules before building.
+- **Where content goes:** content files are served from Cloudflare under our own domain (see "Domain and web
+  pages"), not Supabase Storage, to avoid egress limits and keep hosting swappable.
 
 ## 5. Notifications
 
@@ -170,9 +186,20 @@ an Edge Function via Expo Push (needs an FCM credential for Android; see D-018) 
 | Phase | What | Needs from the owner |
 |---|---|---|
 | **P0** (done 2026-12-22, $0) | `kyd_ml.publish` (manifest + versioned files, dry-run to a local folder); `lib/content` loader with bundled baseline and tests; SQL schema + RLS policies in `supabase/migrations/` | nothing |
-| **P1** | Create the Supabase project; content bucket; app checks the manifest; EAS Update | Supabase account |
+| **P1** | Create the Supabase project (done: us-east-2, public config in `.env`); content bucket; app checks the manifest; EAS Update | Supabase account |
 | **P2** | Auth (Apple, Google, magic link), kv → SQLite migration, sync for dogs/routine/checklist/scans, account deletion, privacy policy | Apple + Google developer accounts, bundle ids |
 | **P3** | RevenueCat + entitlements, households / family sharing, photo backup, remote push | store products, prices |
+
+## Domain and web pages (owner, 2026-12-23: "eventually")
+One domain (~$10–15/yr, e.g. via Cloudflare Registrar at cost), all on Cloudflare free tiers:
+- `content.<domain>` → content files + manifest (R2 or Pages). The app's content base URL uses our own domain, so
+  hosting can change later without an app update.
+- `<domain>` → small static site (Cloudflare Pages): privacy policy and support page (both stores require URLs),
+  account-deletion page (Google Play requires a web link), terms.
+- Auth emails: Supabase's built-in mailer is rate-limited (testing only); production needs custom SMTP (e.g. a free
+  transactional-mail tier), which needs a domain to send from.
+- Needed by: the first build that ships the content URL (P1 wiring) and store submission. Pick after the app name
+  is final if possible.
 
 ## Open questions
 - Whether to sync scan photos at all (default: no).

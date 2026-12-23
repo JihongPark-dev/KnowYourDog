@@ -77,7 +77,8 @@ lib/routine.ts          Checklist model
 lib/storage.ts          Local persistence + keys (versioned `kyd.v1.*`)
 assets/models/          .tflite model + ImageNet labels
 tests/                  node:test unit tests (pure logic only)
-supabase/migrations/     Postgres schema + row-level security for accounts/sync (D-022), not applied yet
+supabase/               Postgres migrations + row-level security (D-022/D-027), applied to the live project (us-east-2);
+                        tests/rls_check.mjs = live access-rule checks (see supabase/README.md)
 ml/                     Python breed-model pipeline: datasets → train → TFLite (see ml/README.md)
 docs/                   Progress, decisions, session log, ML design
 ```

@@ -87,72 +87,82 @@
   "turkey_breast": {
     "name": "Turkey breast (cooked, boneless, skinless)",
     "food": "Plain cooked turkey",
-    "kcal_per_100g": null,
-    "fdc_id": null,
-    "fdc_query": "Turkey, breast, meat only, roasted"
+    "kcal_per_100g": 147.0,
+    "fdc_id": 171496,
+    "fdc_query": "Turkey, whole, breast, meat only, cooked, roasted",
+    "fdc_description": "Turkey, whole, breast, meat only, cooked, roasted (SR Legacy)"
   },
   "salmon": {
     "name": "Salmon (cooked, boneless)",
     "food": "Cooked salmon",
-    "kcal_per_100g": null,
-    "fdc_id": null,
-    "fdc_query": "Fish, salmon, Atlantic, farmed, cooked, dry heat"
+    "kcal_per_100g": 206,
+    "fdc_id": 175168,
+    "fdc_query": "Fish, salmon, Atlantic, farmed, cooked, dry heat",
+    "fdc_description": "Fish, salmon, Atlantic, farmed, cooked, dry heat (SR Legacy)"
   },
   "egg": {
     "name": "Egg (cooked)",
     "food": "Cooked eggs",
-    "kcal_per_100g": null,
-    "fdc_id": null,
-    "fdc_query": "Egg, whole, cooked, hard-boiled"
+    "kcal_per_100g": 155,
+    "fdc_id": 173424,
+    "fdc_query": "Egg, whole, cooked, hard-boiled",
+    "fdc_description": "Egg, whole, cooked, hard-boiled (SR Legacy)"
   },
   "white_rice": {
     "name": "White rice (cooked)",
     "food": "White rice (cooked)",
-    "kcal_per_100g": null,
-    "fdc_id": null,
-    "fdc_query": "Rice, white, long-grain, regular, cooked, unenriched, without salt"
+    "kcal_per_100g": 130.0,
+    "fdc_id": 169757,
+    "fdc_query": "Rice, white, long-grain, regular, unenriched, cooked without salt",
+    "fdc_description": "Rice, white, long-grain, regular, unenriched, cooked without salt (SR Legacy)"
   },
   "oats": {
     "name": "Rolled oats (cooked in water)",
     "food": "Plain oatmeal (cooked)",
-    "kcal_per_100g": null,
-    "fdc_id": null,
-    "fdc_query": "Cereals, oats, regular and quick, not fortified, cooked with water, without salt"
+    "kcal_per_100g": 71.0,
+    "fdc_id": 173905,
+    "fdc_query": "Cereals, oats, regular and quick, unenriched, cooked with water (includes boiling and microwaving), without salt",
+    "fdc_description": "Cereals, oats, regular and quick, unenriched, cooked with water (includes boiling and microwaving), without salt (SR Legacy)"
   },
   "beets": {
     "name": "Beets (cooked, peeled)",
     "food": "Beets (plain, peeled)",
-    "kcal_per_100g": null,
-    "fdc_id": null,
-    "fdc_query": "Beets, cooked, boiled, drained"
+    "kcal_per_100g": 44.0,
+    "fdc_id": 169146,
+    "fdc_query": "Beets, cooked, boiled, drained",
+    "fdc_description": "Beets, cooked, boiled, drained (SR Legacy)"
   },
   "bell_pepper": {
     "name": "Red bell pepper",
     "food": "Bell peppers",
-    "kcal_per_100g": null,
-    "fdc_id": null,
-    "fdc_query": "Peppers, sweet, red, raw"
+    "kcal_per_100g": 26.0,
+    "fdc_id": 170108,
+    "fdc_query": "Peppers, sweet, red, raw",
+    "fdc_description": "Peppers, sweet, red, raw (SR Legacy)"
   },
   "blackberries": {
     "name": "Blackberries",
     "food": "Blackberries",
-    "kcal_per_100g": null,
-    "fdc_id": null,
-    "fdc_query": "Blackberries, raw"
+    "kcal_per_100g": 43.0,
+    "fdc_id": 173946,
+    "fdc_query": "Blackberries, raw",
+    "fdc_description": "Blackberries, raw (SR Legacy)"
   },
   "brussels_sprouts": {
     "name": "Brussels sprouts (cooked)",
     "food": "Brussels sprouts (cooked)",
-    "kcal_per_100g": null,
-    "fdc_id": null,
-    "fdc_query": "Brussels sprouts, cooked, boiled, drained, without salt"
+    "kcal_per_100g": 36.0,
+    "fdc_id": 169971,
+    "fdc_query": "Brussels sprouts, cooked, boiled, drained, without salt",
+    "fdc_description": "Brussels sprouts, cooked, boiled, drained, without salt (SR Legacy)"
   },
   "cantaloupe": {
     "name": "Cantaloupe (no rind or seeds)",
     "food": "Cantaloupe (no rind or seeds)",
-    "kcal_per_100g": null,
-    "fdc_id": null,
-    "fdc_query": "Melons, cantaloupe, raw"
+    "kcal_per_100g": 34.0,
+    "fdc_id": 169092,
+    "fdc_query": "Melons, cantaloupe, raw",
+    "fdc_description": "Melons, cantaloupe, raw (SR Legacy)"
   },
   "celery": {
     "name": "Celery",

@@ -511,3 +511,6 @@ and spay/neuter timing need vet sources and vary by country).
   policy); `server_updated_at` set by a trigger is the sync cursor; `household_id` can't change; checklist days
   keyed (dog_id, day) and merged by a trigger (union of checked slots, earliest time; unchecking doesn't sync);
   entitlements read-only to the app; no anon access.
+- **Explicit table grants** (addendum, same day): the live project gave `authenticated` no table privileges by
+  default, so `20261222010000_grants.sql` grants exactly select/insert/update (no delete) on synced tables,
+  select/delete on members, select on entitlements. Verified live with `supabase/tests/rls_check.mjs` (24/24).

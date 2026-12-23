@@ -514,3 +514,38 @@ photo-quality check; Petfinder (API terms unverified).
   members, dogs, routine_settings, checklist_days (merge trigger), scans, health_events, reminders, favorites,
   entitlements; RLS; server cursor trigger. Parsed with libpg-query (PG 18) from npm in a temp folder (PyPI blocked).
   Tests: npm 54 pass, tsc 0, ML tests OK (+5 publish, +5 seasonal).
+- **Supabase project (P1 start).** Owner created the project (us-east-2). Public URL + publishable key in `.env`
+  (committed: public by design; secrets go to `.env.local` / Edge Function secrets) and `lib/config.ts`. No
+  Firebase needed for auth (Supabase Auth: email, Apple, Google, email change, deletion via Edge Function); Firebase
+  only later for the Android push credential. Next: owner applies the migration in the SQL Editor; RLS test.
+- **Schema applied** (owner, SQL Editor). Verified live: tables exist; signed-out reads/inserts get 401
+  "permission denied". `supabase/tests/rls_check.mjs` written (25 checks: isolation between households, no
+  household hopping, soft delete only, server columns, checklist merge, read-only entitlements). Not run yet: the
+  two test users weren't email-confirmed. Owner chose to defer; test must pass before P2 sync goes live.
+  Note: Node fetch in the sandbox needs NODE_USE_ENV_PROXY=1.
+- **RLS verified live.** First run: 15 failures, all fail-closed ("permission denied" for signed-in users; the
+  project doesn't grant table privileges by default). Added `20261222010000_grants.sql` (owner applied). Rerun:
+  24/24 pass (household isolation, no joining/adding members, no moving rows between households, soft delete only,
+  server-set columns, checklist merge, read-only entitlements, signed-out blocked). `supabase/README.md` added.
+- **Domain + hosting (planning).** Owner: will eventually need a domain and hosting. Added "Domain and web pages" to
+  SYSTEM_DESIGN.md: one domain on Cloudflare (content subdomain, static site for privacy/support/account deletion,
+  SMTP sender for auth emails). AGENTS.md supabase line updated (applied + RLS test).
+- **Plans kept for later (owner).** PROGRESS: new "Launch setup checklist" (name/bundle id, developer accounts,
+  domain, Cloudflare hosting, web pages, SMTP, sign-in keys, payments ×3, Supabase Pro, Firebase for push). SYSTEM_DESIGN
+  §4: payment setup order (store agreements → products → RevenueCat → app paywall + restore → sandbox testing) and
+  content on Cloudflare under our domain. Old "Supabase Storage for content" row marked superseded.
+- **Stripe question.** Owner suggested Stripe. Recorded: stores require in-app purchase for digital subscriptions; Stripe only as an optional extra web checkout where rules allow (via RevenueCat). Open, verify rules before building.
+- **Training class list (owner pasted Colab report.md).** 143 trainable breeds (not ~392 as planned: 40 thin
+  breeds < 60 images excluded). Breed facts already cover 142/143 (4 designer crosses via parents); only APBT is a
+  draft, so "breed facts at scale" isn't needed for this model. Health/care didn't handle designer crosses: added
+  `lib/breed/designers.ts` (`expandDesigners`: split share evenly to parents, merge) used by `mixWatchlist` and
+  `mixCareTips` (optional `designers` = BREED_FACTS.designers) + 2 tests. npm 56 pass, tsc 0. PROGRESS row 0a added.
+- **Recipe calories.** `recipes fdc` with DEMO_KEY: 7 exact matches (salmon, egg, beets, bell pepper, blackberries, brussels sprouts, cantaloupe), then HTTP 429. Picked 3 from USDA candidates (turkey breast 171496, white rice 169757, oats cooked 173905) and fixed their fdc_query. 21 / 42 done; 21 left (rerun after the hourly limit or with a free FDC_API_KEY).
+- **Sync groundwork (P2, no UI).** `lib/sync/rows.ts` (server-shaped rows, kv → rows migration, dog row ↔ profile,
+  checklist merge), `lib/sync/engine.ts` (SyncEngine: household create/adopt, drops a blank placeholder dog on a
+  second phone; pull with cursor + 10 s overlap; conflicts: checklist union, else newer updated_at wins; push with
+  in-flight-edit guard; MemoryStore), `lib/sync/postgrest.ts` (fetch-only client). `tests/sync.test.ts` 6 tests on
+  a fake server with the migration's rules. Live test `supabase/tests/sync_live.mts` written; first run stopped at
+  sign-in (test user deleted). npm 62 pass, tsc 0. Known gap: the server accepts any upsert (no updated_at check),
+  so a phone that pushes without pulling first could overwrite a newer edit; the engine always pulls first.
+- **Live sync test passed 8/8**: household created, second phone joins + downloads dog/routine, blank placeholder not uploaded, offline checklist merge, newer dog edit wins on both, nothing left to send.

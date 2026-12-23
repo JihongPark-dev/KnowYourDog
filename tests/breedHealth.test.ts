@@ -51,3 +51,19 @@ test('bundled breed health data is well formed', () => {
   }
   assert.ok(healthFor(BREED_HEALTH, 'labrador_retriever'), 'labrador_retriever should map');
 });
+
+test('designer crosses use their parents (labradoodle → labrador + standard poodle)', async () => {
+  const { BREED_FACTS } = await import('../lib/breed/factsData');
+  const { mixWatchlist: mw } = await import('../lib/health/breedHealth');
+  const { BREED_HEALTH } = await import('../lib/health/breedHealthData');
+  const { expandDesigners } = await import('../lib/breed/designers');
+  const list = mw(BREED_HEALTH, [{ breedId: 'labradoodle', share: 1 }], 0.1, BREED_FACTS.designers);
+  const names = new Set(list.flatMap((c) => c.breeds.map((b) => b.breedId)));
+  assert.deepEqual([...names].sort(), ['labrador_retriever', 'standard_poodle']);
+  assert.ok(list.every((c) => c.weight <= 1 + 1e-9));
+  // shares merge with a parent already in the result
+  const ex = expandDesigners([{ breedId: 'labradoodle', share: 0.6 }, { breedId: 'standard_poodle', share: 0.4 }],
+    BREED_FACTS.designers, () => false);
+  assert.deepEqual(ex, [{ breedId: 'labrador_retriever', share: 0.3 }, { breedId: 'standard_poodle', share: 0.7 }]);
+  assert.equal(mw(BREED_HEALTH, [{ breedId: 'labradoodle', share: 1 }]).length, 0); // without the map: nothing
+});
