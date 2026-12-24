@@ -567,3 +567,23 @@ photo-quality check; Petfinder (API terms unverified).
 - **Owner sign-off: breed facts.** `_provisional` removed from 153 files (reviewed_by: owner sign-off after the agent
   review, reviewed_on 2026-12-23); flagged items kept as a tracked list in PROGRESS "Known issues". Stale-edit
   migration applied by owner; live sync test 9/9 (incl. server refusing a stale edit).
+- **D-029: free vs premium + daily drip.** Owner chose: health condition names free (plan/tests/reminders premium),
+  1 free scan per day, do & don't fully free, saving cards to own lists/notes premium only. Added
+  `lib/premium/plan.ts` (feature→access table, `NEVER_PAYWALLED`, `canSave`, `scansLeftToday`) and
+  `lib/daily/daily.ts` (`itemForDay`, `tipForDay`, `breedFunFactForDay` weighted by breed mix), `tests/premium.test.ts`
+  (7 tests). PROGRESS premium table updated. tsc 0, npm 69 pass.
+- **Recipe calories done: 42 / 42 ingredients** from USDA FoodData Central (owner's free key in git-ignored
+  `.env.local`; `recipes fdc` now reads it). Fixed the search for names with `%`, `/`, parentheses (API returns 400);
+  a 400 skips one item instead of stopping. Shrimp uses SR Legacy 171971 (the only plain cooked entry). `recipes check`:
+  405 drafts, the only remaining error is the missing image (D-016). ML tests OK.
+- **D-030 planned: login + email.** Owner asked for own accounts + Gmail login, welcome email and support contact.
+  Recorded: email + password, Google, Apple (iOS rule); account screens list; email plan (no-reply@ via custom SMTP
+  + welcome Edge Function, support@/privacy@ via Cloudflare Email Routing, in-app support form, SPF/DKIM/DMARC).
+  SYSTEM_DESIGN §2 + new "Email" section, 8 launch-checklist rows. Plan only, nothing built.
+- **D-031: recipe illustrations.** Cute AI illustrations in our own style (not photo-real; no artist/studio names).
+  `ml/recipes/image_style.json` (styles A storybook / B kawaii sticker / C cozy painted, shared rules, 10 pilot
+  recipes), `python -m kyd_ml.recipes prompts`, `ml/recipes/pilot_prompts.md` (30 prompts). Validator: an
+  `ai_illustration` needs `generator`, `terms_url`, `generated_on`; TS `RecipeImage` has the fields. Raw images go to
+  git-ignored `ml/recipes/images_raw/`. Google Flow commercial terms unclear → owner checks before shipping.
+- **Style A chosen** for recipe illustrations. `image_style.json` `chosen: A` (prompts command default); `ml/recipes/prompts_style_A.md` = all 405 prompts in 8 batches; raw files `images_raw/<id>.png`. ML tests OK.
+- **D-032 planned: "What dog would you be?" quiz** instead of a face scan (biometric-law risk, cloud cost, model only knows dogs). ~6 questions → breed via existing trait levels, style A illustration, shareable, free. PROGRESS row added. Plan only.

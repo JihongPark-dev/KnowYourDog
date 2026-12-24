@@ -167,150 +167,171 @@
   "celery": {
     "name": "Celery",
     "food": "Celery",
-    "kcal_per_100g": null,
-    "fdc_id": null,
-    "fdc_query": "Celery, raw"
+    "kcal_per_100g": 14.0,
+    "fdc_id": 169988,
+    "fdc_query": "Celery, raw",
+    "fdc_description": "Celery, raw (SR Legacy)"
   },
   "cod": {
     "name": "Cod (cooked, boneless)",
     "food": "Fish (cooked, plain, boneless)",
-    "kcal_per_100g": null,
-    "fdc_id": null,
-    "fdc_query": "Fish, cod, Atlantic, cooked, dry heat"
+    "kcal_per_100g": 105,
+    "fdc_id": 171956,
+    "fdc_query": "Fish, cod, Atlantic, cooked, dry heat",
+    "fdc_description": "Fish, cod, Atlantic, cooked, dry heat (SR Legacy)"
   },
   "lean_beef": {
     "name": "Lean ground beef (cooked, unseasoned)",
     "food": "Hamburger meat (plain, cooked)",
-    "kcal_per_100g": null,
-    "fdc_id": null,
-    "fdc_query": "Beef, ground, 95% lean meat / 5% fat, crumbles, cooked, pan-browned"
+    "kcal_per_100g": 193,
+    "fdc_id": 174028,
+    "fdc_query": "Beef, ground, 95% lean meat / 5% fat, crumbles, cooked, pan-browned",
+    "fdc_description": "Beef, ground, 95% lean meat / 5% fat, crumbles, cooked, pan-browned (SR Legacy)"
   },
   "kiwi": {
     "name": "Kiwi (peeled)",
     "food": "Kiwi (peeled, cut up)",
-    "kcal_per_100g": null,
-    "fdc_id": null,
-    "fdc_query": "Kiwifruit, green, raw"
+    "kcal_per_100g": 61.0,
+    "fdc_id": 168153,
+    "fdc_query": "Kiwifruit, green, raw",
+    "fdc_description": "Kiwifruit, green, raw (SR Legacy)"
   },
   "mango": {
     "name": "Mango (no skin or pit)",
     "food": "Mango (no skin or pit)",
-    "kcal_per_100g": null,
-    "fdc_id": null,
-    "fdc_query": "Mangos, raw"
+    "kcal_per_100g": 60.0,
+    "fdc_id": 169910,
+    "fdc_query": "Mangos, raw",
+    "fdc_description": "Mangos, raw (SR Legacy)"
   },
   "orange": {
     "name": "Orange segments (no seeds)",
     "food": "Oranges (peeled, no seeds)",
-    "kcal_per_100g": null,
-    "fdc_id": null,
-    "fdc_query": "Oranges, raw, all commercial varieties"
+    "kcal_per_100g": 47.0,
+    "fdc_id": 169097,
+    "fdc_query": "Oranges, raw, all commercial varieties",
+    "fdc_description": "Oranges, raw, all commercial varieties (SR Legacy)"
   },
   "peach": {
     "name": "Peach (fresh, no pit)",
     "food": "Peaches (fresh, no pit or stem)",
-    "kcal_per_100g": null,
-    "fdc_id": null,
-    "fdc_query": "Peaches, yellow, raw"
+    "kcal_per_100g": 39.0,
+    "fdc_id": 169928,
+    "fdc_query": "Peaches, yellow, raw",
+    "fdc_description": "Peaches, yellow, raw (SR Legacy)"
   },
   "pear": {
     "name": "Pear (no core or seeds)",
     "food": "Pears (no seeds or core)",
-    "kcal_per_100g": null,
-    "fdc_id": null,
-    "fdc_query": "Pears, raw"
+    "kcal_per_100g": 57.0,
+    "fdc_id": 169118,
+    "fdc_query": "Pears, raw",
+    "fdc_description": "Pears, raw (SR Legacy)"
   },
   "peas": {
     "name": "Green peas (frozen, cooked)",
     "food": "Peas (fresh or frozen, not canned)",
-    "kcal_per_100g": null,
-    "fdc_id": null,
-    "fdc_query": "Peas, green, frozen, cooked, boiled, drained, without salt"
+    "kcal_per_100g": 78.0,
+    "fdc_id": 170017,
+    "fdc_query": "Peas, green, frozen, cooked, boiled, drained, without salt",
+    "fdc_description": "Peas, green, frozen, cooked, boiled, drained, without salt (SR Legacy)"
   },
   "pineapple": {
     "name": "Pineapple (fresh)",
     "food": "Pineapple (fresh, no skin or core)",
-    "kcal_per_100g": null,
-    "fdc_id": null,
-    "fdc_query": "Pineapple, raw, all varieties"
+    "kcal_per_100g": 50.0,
+    "fdc_id": 169124,
+    "fdc_query": "Pineapple, raw, all varieties",
+    "fdc_description": "Pineapple, raw, all varieties (SR Legacy)"
   },
   "quinoa": {
     "name": "Quinoa (cooked)",
     "food": "Quinoa (plain, cooked)",
-    "kcal_per_100g": null,
-    "fdc_id": null,
-    "fdc_query": "Quinoa, cooked"
+    "kcal_per_100g": 120,
+    "fdc_id": 168917,
+    "fdc_query": "Quinoa, cooked",
+    "fdc_description": "Quinoa, cooked (SR Legacy)"
   },
   "shrimp": {
     "name": "Shrimp (cooked, peeled)",
     "food": "Shrimp (cooked, peeled)",
-    "kcal_per_100g": null,
-    "fdc_id": null,
-    "fdc_query": "Crustaceans, shrimp, mixed species, cooked, moist heat"
+    "kcal_per_100g": 119,
+    "fdc_id": 171971,
+    "fdc_query": "Crustaceans, shrimp, mixed species, cooked, moist heat (may contain additives to retain moisture)",
+    "fdc_description": "Crustaceans, shrimp, mixed species, cooked, moist heat (may contain additives to retain moisture) (SR Legacy)"
   },
   "butternut_squash": {
     "name": "Butternut squash (cooked)",
     "food": "Squash (cooked, no seeds or skin)",
-    "kcal_per_100g": null,
-    "fdc_id": null,
-    "fdc_query": "Squash, winter, butternut, cooked, baked, without salt"
+    "kcal_per_100g": 40.0,
+    "fdc_id": 169296,
+    "fdc_query": "Squash, winter, butternut, cooked, baked, without salt",
+    "fdc_description": "Squash, winter, butternut, cooked, baked, without salt (SR Legacy)"
   },
   "zucchini": {
     "name": "Zucchini",
     "food": "Zucchini",
-    "kcal_per_100g": null,
-    "fdc_id": null,
-    "fdc_query": "Squash, summer, zucchini, includes skin, raw"
+    "kcal_per_100g": 17.0,
+    "fdc_id": 169291,
+    "fdc_query": "Squash, summer, zucchini, includes skin, raw",
+    "fdc_description": "Squash, summer, zucchini, includes skin, raw (SR Legacy)"
   },
   "eggplant": {
     "name": "Eggplant (cooked, peeled)",
     "food": "Eggplant (cooked, peeled)",
-    "kcal_per_100g": null,
-    "fdc_id": null,
-    "fdc_query": "Eggplant, cooked, boiled, drained, without salt"
+    "kcal_per_100g": 35.0,
+    "fdc_id": 169229,
+    "fdc_query": "Eggplant, cooked, boiled, drained, without salt",
+    "fdc_description": "Eggplant, cooked, boiled, drained, without salt (SR Legacy)"
   },
   "oats_dry": {
     "name": "Rolled oats (dry, or blended into oat flour)",
     "food": "Plain oatmeal (cooked)",
-    "kcal_per_100g": null,
-    "fdc_id": null,
+    "kcal_per_100g": 379,
+    "fdc_id": 173904,
     "fdc_query": "Cereals, oats, regular and quick, not fortified, dry",
-    "note": "Baked into the recipe, so it is cooked when served."
+    "note": "Baked into the recipe, so it is cooked when served.",
+    "fdc_description": "Cereals, oats, regular and quick, not fortified, dry (SR Legacy)"
   },
   "egg_for_baking": {
     "name": "Egg (raw, baked into the recipe)",
     "food": "Cooked eggs",
-    "kcal_per_100g": null,
-    "fdc_id": null,
+    "kcal_per_100g": 143,
+    "fdc_id": 171287,
     "fdc_query": "Egg, whole, raw, fresh",
-    "note": "Always fully baked or cooked in the recipe; never served raw (raw eggs are 'caution')."
+    "note": "Always fully baked or cooked in the recipe; never served raw (raw eggs are 'caution').",
+    "fdc_description": "Egg, whole, raw, fresh (SR Legacy)"
   },
   "cilantro": {
     "name": "Cilantro leaves",
     "food": "Cilantro (leaves only)",
-    "kcal_per_100g": null,
-    "fdc_id": null,
-    "fdc_query": "Coriander (cilantro) leaves, raw"
+    "kcal_per_100g": 23.0,
+    "fdc_id": 169997,
+    "fdc_query": "Coriander (cilantro) leaves, raw",
+    "fdc_description": "Coriander (cilantro) leaves, raw (SR Legacy)"
   },
   "lettuce": {
     "name": "Lettuce",
     "food": "Lettuce (plain, chopped)",
-    "kcal_per_100g": null,
-    "fdc_id": null,
-    "fdc_query": "Lettuce, cos or romaine, raw"
+    "kcal_per_100g": 17.0,
+    "fdc_id": 169247,
+    "fdc_query": "Lettuce, cos or romaine, raw",
+    "fdc_description": "Lettuce, cos or romaine, raw (SR Legacy)"
   },
   "radish": {
     "name": "Radish",
     "food": "Radishes (no greens, chopped)",
-    "kcal_per_100g": null,
-    "fdc_id": null,
-    "fdc_query": "Radishes, raw"
+    "kcal_per_100g": 16.0,
+    "fdc_id": 169276,
+    "fdc_query": "Radishes, raw",
+    "fdc_description": "Radishes, raw (SR Legacy)"
   },
   "nori": {
     "name": "Plain nori",
     "food": "Seaweed / nori (plain)",
-    "kcal_per_100g": null,
-    "fdc_id": null,
-    "fdc_query": "Seaweed, laver, raw"
+    "kcal_per_100g": 35.0,
+    "fdc_id": 168458,
+    "fdc_query": "Seaweed, laver, raw",
+    "fdc_description": "Seaweed, laver, raw (SR Legacy)"
   }
 }

@@ -1,0 +1,32 @@
+{
+  "_about": "Recipe illustration style (D-031). `python -m kyd_ml.recipes prompts` joins a style + the recipe's image_prompt + the rules below. Our own style: never name an artist, studio, show or brand.",
+  "aspect": "1:1 square",
+  "chosen": "A",
+  "styles": {
+    "A": {
+      "name": "Soft storybook",
+      "text": "Cute hand-drawn illustration in a soft storybook style: gentle flat colors, thin warm-brown outlines, subtle paper grain, soft shadows, cream background, centered, viewed from slightly above."
+    },
+    "B": {
+      "name": "Bold kawaii sticker",
+      "text": "Cute kawaii-style sticker illustration: bold rounded dark outlines, bright cheerful flat colors, simple shapes, tiny sparkles, pastel mint background, centered, slight top-down view."
+    },
+    "C": {
+      "name": "Cozy painted",
+      "text": "Cozy painted illustration: soft gouache textures, warm natural colors, rounded friendly shapes, light pastel peach background, centered, three-quarter view, gentle daylight."
+    }
+  },
+  "rules": "Keep the setting simple (a plain dish, tray, rack or board, as described) with a small, dog-treat-sized amount. No people, no hands, no dogs, no text, no letters, no logos, no candles, no frosting, no chocolate, no grapes or raisins, no onions, no garnish or extra foods that are not described.",
+  "pilot": [
+    "pumpkin_oat_biscuits",
+    "frozen_pineapple_carrot_cubes",
+    "beef_sweet_potato_mash",
+    "chicken_ratatouille_bowl",
+    "salmon_cucumber_nori_rolls",
+    "dried_banana_chips",
+    "birthday_salmon_sweet_potato_cupcakes",
+    "puppy_scrambled_egg_bites",
+    "veggie_sticks_pumpkin_dip",
+    "lickmat_sweet_potato_blueberry_spread"
+  ]
+}

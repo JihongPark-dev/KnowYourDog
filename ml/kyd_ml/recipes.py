@@ -5,6 +5,7 @@ Recipe dataset (D-010, D-014, D-015, D-016): validate drafts and build the app J
     python -m kyd_ml.recipes build    # validate + write assets/data/recipes.json (verified recipes only)
     python -m kyd_ml.recipes stats    # counts per kind / tag / life stage (variety planning)
     python -m kyd_ml.recipes fdc      # fill ingredient calories from USDA FoodData Central (FDC_API_KEY)
+    python -m kyd_ml.recipes prompts --pilot --style A   # full illustration prompts (D-031, image_style.json)
 
 Rules come from the decisions: treats/toppers/occasional meals only, 1–5 ingredients (water not counted),
 ≤ 20 minutes of active prep, every ingredient maps to a *safe* item in lib/data/foods.ts, calories come from
@@ -24,6 +25,7 @@ from .taxonomy import REPO
 
 RECIPES_ROOT = REPO / "ml" / "recipes"
 RECIPES_DIR = RECIPES_ROOT / "recipes"
+IMAGE_STYLE = RECIPES_ROOT / "image_style.json"
 INGREDIENTS = RECIPES_ROOT / "ingredients.json"
 FOODS_TS = REPO / "lib" / "data" / "foods.ts"
 FOOD_SOURCES_TS = REPO / "lib" / "data" / "foodSources.ts"
@@ -227,6 +229,13 @@ def validate(doc: dict, ingredients: dict[str, dict], foods: dict[str, str], tru
                 errs.append("image.source_url: https URL of the original required")
             if need_author and not img.get("author"):
                 errs.append("image.author: required for this license")
+            if lic == "ai_illustration":  # D-031: record where it came from and under which terms
+                if not img.get("generator"):
+                    errs.append("image.generator: required for ai_illustration (e.g. 'Google Flow')")
+                if not str(img.get("terms_url", "")).startswith("https://"):
+                    errs.append("image.terms_url: https URL of the generator's terms that allow commercial use")
+                if not re.fullmatch(r"\d{4}-\d{2}-\d{2}", str(img.get("generated_on", ""))):
+                    errs.append("image.generated_on: YYYY-MM-DD")
         if not (img.get("file") or img.get("url")):
             errs.append("image: 'file' (bundled) or 'url' (CDN) required")
 
@@ -300,6 +309,18 @@ def run_stats() -> int:
     return 0
 
 
+def _env_local(name: str) -> str | None:
+    """Value of `name` from the repo's git-ignored .env.local (KEY=value lines), if set there."""
+    path = REPO / ".env.local"
+    if not path.exists():
+        return None
+    for line in path.read_text(encoding="utf-8").splitlines():
+        k, sep, v = line.strip().partition("=")
+        if sep and k.strip() == name and v.strip():
+            return v.strip().strip("'\"")
+    return None
+
+
 def run_fdc() -> int:
     """Fill kcal_per_100g + fdc_id for ingredients that have an `fdc_query` and no calories yet.
 
@@ -309,21 +330,30 @@ def run_fdc() -> int:
     """
     import os
     import time
+    import urllib.error
     import urllib.parse
     import urllib.request
 
-    key = os.environ.get("FDC_API_KEY", "DEMO_KEY")
+    key = os.environ.get("FDC_API_KEY") or _env_local("FDC_API_KEY") or "DEMO_KEY"
     data = json.loads(INGREDIENTS.read_text(encoding="utf-8"))
     changed = 0
     for iid, ing in data.items():
         if iid.startswith("_") or ing.get("free") or ing.get("kcal_per_100g") is not None or not ing.get("fdc_query"):
             continue
         q = ing["fdc_query"]
+        # The search API rejects some characters (e.g. "95% lean / 5% fat", parentheses); search without them, match on the full text.
+        search = re.sub(r"[%/()]", " ", q)
         url = "https://api.nal.usda.gov/fdc/v1/foods/search?" + urllib.parse.urlencode(
-            {"query": q, "dataType": "SR Legacy", "pageSize": 5, "api_key": key})
+            {"query": search, "dataType": "SR Legacy", "pageSize": 5, "api_key": key})
         try:
             foods = json.load(urllib.request.urlopen(url, timeout=30)).get("foods", [])
-        except Exception as e:  # rate limit etc.: stop, keep what we have
+        except urllib.error.HTTPError as e:
+            if e.code == 429:  # rate limit: stop, keep what we have
+                print(f"  {iid}: FDC rate limit (HTTP 429); stopping")
+                break
+            print(f"  {iid}: FDC request failed ({e}); skipped")
+            continue
+        except Exception as e:  # network: stop, keep what we have
             print(f"  {iid}: FDC request failed ({e}); stopping")
             break
         def kcal(f):
@@ -345,10 +375,39 @@ def run_fdc() -> int:
     return 0
 
 
+def build_prompt(doc: dict, style: dict, key: str) -> str:
+    """One full illustration prompt: style text + the recipe's own description + the shared rules."""
+    return f"{style['styles'][key]['text']} {doc['image_prompt'].strip()} {style['rules']} Aspect ratio {style['aspect']}."
+
+
+def run_prompts(ids: list[str], pilot: bool, missing: bool, style_key: str) -> int:
+    style = json.loads(IMAGE_STYLE.read_text(encoding="utf-8"))
+    style_key = style_key or style["chosen"]
+    if style_key not in style["styles"]:
+        print(f"unknown style {style_key!r}; one of {sorted(style['styles'])}")
+        return 1
+    docs = {d["id"]: d for _, d in load_all()}
+    want = list(ids) or (style["pilot"] if pilot else [i for i, d in docs.items() if not (missing and d.get("image"))])
+    for rid in want:
+        d = docs.get(rid)
+        if d is None or not d.get("image_prompt"):
+            print(f"# {rid}: no recipe or no image_prompt\n")
+            continue
+        print(f"# {rid}: {d['title']}  (style {style_key}: {style['styles'][style_key]['name']})")
+        print(build_prompt(d, style, style_key) + "\n")
+    return 0
+
+
 def main(argv: list[str] | None = None) -> int:
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
-    ap.add_argument("cmd", choices=["check", "build", "stats", "fdc"])
+    ap.add_argument("cmd", choices=["check", "build", "stats", "fdc", "prompts"])
+    ap.add_argument("ids", nargs="*", help="prompts: recipe ids (default: all, or --pilot)")
+    ap.add_argument("--style", default=None, help="prompts: style key from image_style.json (default: the chosen one)")
+    ap.add_argument("--pilot", action="store_true", help="prompts: the pilot recipes in image_style.json")
+    ap.add_argument("--missing", action="store_true", help="prompts: only recipes without an image yet")
     a = ap.parse_args(argv)
+    if a.cmd == "prompts":
+        return run_prompts(a.ids, a.pilot, a.missing, a.style)
     if a.cmd == "stats":
         return run_stats()
     if a.cmd == "fdc":

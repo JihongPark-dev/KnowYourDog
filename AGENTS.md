@@ -70,6 +70,8 @@ lib/care/                Breed care tips (D-025); data = assets/data/breed_care.
                         `python -m kyd_ml.breed_care build` (never hand-edit; see ml/breed_care/README.md)
 lib/seasonal/            Seasonal safety (D-026); data = assets/data/seasonal.json, generated from ml/seasonal/ by
                         `python -m kyd_ml.seasonal build` (never hand-edit; see ml/seasonal/README.md)
+lib/premium/plan.ts      Free vs premium table (D-029): what each tier gets; safety is never paywalled (tested)
+lib/daily/               Daily-drip pickers (D-029): one item per local day per stream (tips, breed fun facts, ...)
 lib/content/             Over-the-air content (D-022/D-027): manifest checks, ContentStore (download, sha256, bundled
                         fallback); datasets + formats in lib/content/formats.json; files made by `python -m kyd_ml.publish`
 lib/dog.ts              Dog profile model (pure: breed from scan/manual, age, life stage) + lib/dogPhoto.ts

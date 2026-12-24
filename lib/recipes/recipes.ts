@@ -15,6 +15,10 @@ export interface RecipeImage {
   author?: string;
   source_url?: string;
   license_url?: string;
+  /** ai_illustration only (D-031): tool used, its terms page, and the date made. */
+  generator?: string;
+  terms_url?: string;
+  generated_on?: string;
 }
 
 export interface Recipe {

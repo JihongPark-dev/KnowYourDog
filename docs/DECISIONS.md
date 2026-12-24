@@ -532,3 +532,73 @@ conflicted between AKC and RKC bands. The AKC parser also read "& up" / "slightl
 corrected or removed, AKC parser fixed (`parse_akc_measure`), `_review_notes` record each change.
 **Sign-off:** owner approved the reviewed files the same day (`_provisional` removed); open items are tracked in
 PROGRESS "Known issues".
+
+## D-029: Free vs premium tiers with a daily drip (2026-12-23)
+**Context:** Most content data is done (breed facts, health, care, food/plant/seasonal safety, 481 dog facts,
+506 do & don't, 114 training tips, recipes in progress). Giving everything at once leaves free users no reason to
+come back and premium no clear value; D-009's split predates most of this content.
+**Decision (owner):**
+- **Always free, full and searchable (never dripped):** food safety, plant safety, seasonal safety (urgent alerts),
+  poison control, the scan disclaimer, **do & don't** (welfare), and **breed health condition names**.
+- **Daily drip:** free users get one card a day per stream (dog fact, training tip, breed fun fact for their dog's
+  mix, care tip; recipe of the week). Premium gets the whole library at once, personalized plans and programs.
+- **Saving is premium:** saving any card to the user's own lists / notes is premium only; free users read today's
+  card but can't keep it.
+- **Breed Scan:** free = **1 scan per local day** (replaces "about 3 scans"); premium unlimited + history.
+- **Premium tools (from D-009):** health watchlist plan (age-based check-ups, tests, reminders), full breed profile,
+  care plan, training programs, meal of the day, treat portions, multiple dogs, health log, reminders, vet PDF,
+  adult-size estimate, family sync.
+**Consequences:** One table, `lib/premium/plan.ts`, holds the rules (`NEVER_PAYWALLED` is checked by a test);
+pickers in `lib/daily/daily.ts`. The drip never holds back something needed right now: safety search stays full.
+Supersedes D-009's free/premium lists where they differ (scan limit, health watchlist names).
+
+## D-030: Login with email + password, Google and Apple; account, welcome and support emails (2026-12-23)
+**Context:** The owner wants their own ("custom") accounts and Gmail login, plus a welcome email and a way to
+contact support. D-022 planned Apple, Google and email magic link only.
+**Decision:**
+- **Login:** email + password (Supabase Auth; only hashes stored, email confirmation required), "Continue with
+  Google", and Sign in with Apple on iOS (App Store guideline 4.8 requires it once Google is offered). Accounts stay
+  optional (guest mode default). Account screens: sign up, sign in, forgot / change password, change email
+  (confirm both addresses), sign out, delete account.
+- **Email:** one transactional-mail provider on our domain. `no-reply@` sends Supabase account emails (custom
+  SMTP) and a **welcome email once** per account (Edge Function); `support@` and `privacy@` are received with
+  Cloudflare Email Routing and forwarded to the owner, who replies as `support@`. In-app "Contact support" form →
+  Edge Function → `support@`. No marketing mail without opt-in.
+**Consequences:** Needs the domain, bundle ids, Google Cloud OAuth clients, Apple sign-in key, a mail provider and
+DNS records (SPF/DKIM/DMARC); all in PROGRESS "Launch setup checklist". Native Google/Apple sign-in needs a dev
+build. Plan in SYSTEM_DESIGN §2 and "Email". Built in P2; screens last.
+
+## D-031: Recipe images are cute AI illustrations in our own style (2026-12-23)
+**Context:** D-016 needs an image (author + license) for every recipe; the owner considered realistic AI food photos
+vs a cute anime-like style, and plans to use Google Flow (free).
+**Decision:**
+- **Illustrated, not photo-realistic:** reads as a drawing, so no "looks like a real photo of the result" mismatch
+  (fits D-006 honest framing), easier to check for unlisted foods, consistent across 405 recipes, fits the brand.
+  Shown with an "Illustration (AI-generated)" label (`imageCredit`).
+- **Our own style:** never "in the style of" an artist, studio or show. Three variants (A soft storybook, B bold
+  kawaii sticker, C cozy painted) piloted on 10 recipes; the owner picks one before generating the rest.
+- **Record per image:** `generator`, `terms_url`, `generated_on` (validator-enforced for `ai_illustration`).
+- **Google Flow** for the pilot. Its commercial-use terms for free output are unclear (third-party reports
+  conflict; older Google community answer called Labs tools non-commercial previews), so the owner confirms the
+  terms in the tool before any image ships; otherwise the same prompts go to a tool that allows commercial use.
+- Every image is reviewed: only listed ingredients, nothing resembling toxic foods, no text or watermark.
+**Style chosen (owner, same day): A, soft storybook** (`"chosen": "A"` in `image_style.json`).
+**Consequences:** `image_style.json`, `recipes prompts` command, `pilot_prompts.md`; originals in git-ignored
+`ml/recipes/images_raw/`. Next: image processing (web sizes) and the `image` records once a style is chosen.
+
+## D-032: "What dog would you be?" quiz instead of a face scan (2026-12-23, planned)
+**Context:** The owner suggested scanning a person's face and showing "what if you were a dog". Face analysis is
+biometric data (Illinois BIPA, Texas, Washington, GDPR; children's photos under COPPA), draws App Review scrutiny,
+would need a cloud image generator (face photos leave the phone, per-use cost: against on-device first), and the
+breed model only knows dogs (results on a human face would be random: against honest wording).
+**Decision:** a short opt-in personality quiz, no photo:
+- ~6 light questions (energy, social, morning/night, favourite activity, tidiness/grooming, noise) mapped to breed
+  trait levels we already have (`breed_facts.json`: energy, trainability, barking, grooming, shedding, size).
+- Result = one breed card: style A illustration (D-031) + sourced facts for that breed; shareable image like the
+  scan card. Framed "just for fun"; no claim of science.
+- Free (growth / sharing feature, D-029). Fully on-device, no data sent.
+- "Inform, don't quiz" (D-005) is about the breed scan; this is a separate, opt-in game and never asks about the
+  user's dog.
+**Consequences:** Needs a result pool of ~40–60 well-known, varied breeds with complete trait levels, a question →
+trait mapping with a deterministic matcher + tests, and one illustration per result breed (generated with the
+recipe images; no real dog photos, no named artist style). Data and logic first, screen last.

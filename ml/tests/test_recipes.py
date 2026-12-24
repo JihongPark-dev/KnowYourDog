@@ -1,5 +1,6 @@
 """Run: ml/.venv/bin/python -m unittest discover -s ml/tests (offline)."""
 import copy
+import json
 import sys
 import unittest
 from pathlib import Path
@@ -67,6 +68,9 @@ class RecipeTest(unittest.TestCase):
         self.bad(lambda d: d.update(tags=["spicy"]), "tags")
         self.bad(lambda d: d.update(image={"file": "a.jpg", "license": "CC-BY-4.0"}), "license_url")
         self.bad(lambda d: d.pop("image"), "verified but image")
+        self.bad(lambda d: d.update(image={"file": "a.webp", "license": "ai_illustration"}), "image.generator")
+        self.bad(lambda d: d.update(image={"file": "a.webp", "license": "ai_illustration", "generator": "Google Flow",
+                                           "generated_on": "2026-12-23"}), "image.terms_url")
         self.bad(lambda d: d.update(ingredients=[{"ingredient": "nocal", "grams": 100}]), "verified but ingredient")
         self.bad(lambda d: d.update(id="Pumpkin-Bites"), "snake_case")
 
@@ -85,6 +89,26 @@ class RecipeTest(unittest.TestCase):
         self.assertEqual(foods.get("Plain yogurt"), "caution")
         self.assertEqual(foods.get("Carrots"), "safe")
         self.assertIn("fdc.nal.usda.gov", r.load_trusted())
+
+
+class ImagePromptTest(unittest.TestCase):
+    def test_style_file_and_prompts(self):
+        style = json.loads(r.IMAGE_STYLE.read_text(encoding="utf-8"))
+        ids = {d["id"] for _, d in r.load_all()}
+        self.assertTrue(set(style["pilot"]) <= ids)
+        banned = ("ghibli", "disney", "pixar", "sanrio", "in the style of")  # our own style only (D-031)
+        for s in style["styles"].values():
+            self.assertFalse(any(b in s["text"].lower() for b in banned), s["name"])
+        doc = {"image_prompt": "Small orange biscuits on a rack."}
+        p = r.build_prompt(doc, style, "A")
+        self.assertIn("Small orange biscuits", p)
+        self.assertIn("no text", p)
+
+    def test_ai_illustration_with_record_passes(self):
+        doc = json.loads(json.dumps(GOOD))
+        doc["image"] = {"file": "a.webp", "license": "ai_illustration", "generator": "Google Flow",
+                        "terms_url": "https://policies.google.com/terms", "generated_on": "2026-12-23"}
+        self.assertEqual(errors(doc), [])
 
 
 if __name__ == "__main__":

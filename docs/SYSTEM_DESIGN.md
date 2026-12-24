@@ -30,7 +30,7 @@ Kept from earlier decisions:
                                   ▼
  ┌──────────── Supabase project (free tier to start) ────────────┐
  │ Storage  public bucket "content": manifest + datasets + images │
- │ Auth     Apple, Google, email magic link                        │
+ │ Auth     email + password, Google, Apple (D-030)                │
  │ Postgres user data (row-level security), entitlements mirror    │
  │ Edge Fn  RevenueCat webhook, account deletion, push (later)     │
  └───────────────┬──────────────────────────────┬────────────────┘
@@ -94,8 +94,19 @@ admin page). A publish job then exports the same files, so the app side does not
 
 - **Optional.** Guest mode is the default; "Sign in to back up and sync" appears in settings and after a
   meaningful moment (e.g. a second dog, a new phone).
-- **Providers:** Sign in with Apple (App Store guideline 4.8 when social login is offered), Google, email magic
-  link (Supabase Auth). No passwords to store.
+- **Providers (D-030, replaces "magic link only"):**
+  - **Email + password** (our own accounts, Supabase Auth). Supabase stores only password hashes; the app and our
+    tables never see a password. Minimum 8 characters; sign-up needs email confirmation before sync turns on.
+  - **Google** ("Continue with Google"): native sign-in (`@react-native-google-signin/google-signin`, dev build)
+    → ID token → `supabase.auth.signInWithIdToken`. Needs OAuth client ids (iOS, Android with the signing SHA-1,
+    Web) in Google Cloud Console.
+  - **Apple** ("Sign in with Apple", `expo-apple-authentication` → `signInWithIdToken`): required on iOS once
+    Google sign-in is offered (App Store guideline 4.8). Shown on iOS only.
+  - Same verified email from Google and from a password account = one user (Supabase links identities).
+- **Account screens (UI last):** sign up, sign in, forgot password (email link → set new password), change
+  password (asks for the current session to be recent), change email (confirmation sent to both old and new
+  address, Supabase "secure email change"), sign out, delete account. Leaked-password check (Supabase setting,
+  check which plan has it) turned on at launch.
 - **Guest → account:** on first sign-in, the local data is uploaded and tagged with the new user id. If the account
   already has data (second phone), merge by row id with the sync rules below.
 - **Account deletion in the app** (Apple 5.1.1(v); Google Play also requires a web deletion link): an Edge Function
@@ -187,7 +198,7 @@ an Edge Function via Expo Push (needs an FCM credential for Android; see D-018) 
 |---|---|---|
 | **P0** (done 2026-12-22, $0) | `kyd_ml.publish` (manifest + versioned files, dry-run to a local folder); `lib/content` loader with bundled baseline and tests; SQL schema + RLS policies in `supabase/migrations/` | nothing |
 | **P1** | Create the Supabase project (done: us-east-2, public config in `.env`); content bucket; app checks the manifest; EAS Update | Supabase account |
-| **P2** | Auth (Apple, Google, magic link), kv → SQLite migration, sync for dogs/routine/checklist/scans, account deletion, privacy policy | Apple + Google developer accounts, bundle ids |
+| **P2** | Auth (email + password, Google, Apple; D-030), auth + welcome emails, support inbox, kv → SQLite migration, sync for dogs/routine/checklist/scans, account deletion, privacy policy | Apple + Google developer accounts, bundle ids |
 | **P3** | RevenueCat + entitlements, households / family sharing, photo backup, remote push | store products, prices |
 
 ## Domain and web pages (owner, 2026-12-23: "eventually")
@@ -197,9 +208,42 @@ One domain (~$10–15/yr, e.g. via Cloudflare Registrar at cost), all on Cloudfl
 - `<domain>` → small static site (Cloudflare Pages): privacy policy and support page (both stores require URLs),
   account-deletion page (Google Play requires a web link), terms.
 - Auth emails: Supabase's built-in mailer is rate-limited (testing only); production needs custom SMTP (e.g. a free
-  transactional-mail tier), which needs a domain to send from.
+  transactional-mail tier), which needs a domain to send from. Full plan: "Email" below.
 - Needed by: the first build that ships the content URL (P1 wiring) and store submission. Pick after the app name
   is final if possible.
+
+## Email (D-030, owner 2026-12-23)
+All mail uses our domain; nothing is sent from or to a personal address in the app or repo.
+
+| Address | Direction | Used for | How |
+|---|---|---|---|
+| `no-reply@<domain>` | send | account emails (below) + welcome email | Supabase Auth custom SMTP + an Edge Function, through one transactional-mail provider |
+| `support@<domain>` | receive (+ reply) | user questions, account-deletion requests, store review contact | **Cloudflare Email Routing** (free) forwards to the owner's inbox; replies go out as `support@` via the provider's SMTP ("Send mail as" in Gmail) |
+| `privacy@<domain>` | receive | privacy / data requests named in the privacy policy | same forwarding (may point to the same inbox) |
+
+**Emails the system sends:**
+| Email | When | Sent by |
+|---|---|---|
+| Confirm your email | password sign-up | Supabase Auth template |
+| Reset password | "Forgot password" | Supabase Auth template |
+| Confirm email change | change email (to old + new address) | Supabase Auth template |
+| Reauthentication code | sensitive change if required | Supabase Auth template |
+| **Welcome** | once, when an account first has a confirmed email (password sign-up confirmed, or first Google/Apple sign-in) | Edge Function `welcome-email`, called by a database trigger/webhook; a `welcome_sent_at` column makes it send once |
+| Account deleted | after the deletion Edge Function finishes | same deletion function |
+| Support auto-reply (optional) | after an in-app support message | Edge Function `support` |
+
+- **Templates:** short, plain, app-branded; same wording rules as the app (no DNA claims, safety info free). Kept in
+  the repo (`supabase/templates/`) and pasted into Supabase Auth settings; the welcome email can point to the
+  daily card and the free safety guides. No marketing mail without a separate opt-in + unsubscribe link (CAN-SPAM,
+  GDPR); account emails are transactional only.
+- **In-app "Contact support":** a form (topic, message, optional email for guests) → Edge Function `support` → mail
+  to `support@` with reply-to = the user's email, plus app version, platform and user id (no photos, no location).
+  Rate-limited per user/device. Fallback: a `mailto:support@<domain>` link. The web support page shows the same
+  address (both stores require a support URL).
+- **Provider:** one transactional-mail service with SMTP + HTTP API and a free tier (e.g. Resend, Brevo or Amazon
+  SES; compare limits and price at setup). API key only in Supabase secrets, never in the app or repo.
+- **DNS (Cloudflare):** SPF, DKIM (from the provider) and DMARC for the domain, MX records from Email Routing.
+  Without these, account emails land in spam.
 
 ## Open questions
 - Whether to sync scan photos at all (default: no).

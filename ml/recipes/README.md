@@ -9,7 +9,7 @@ cd ml
 .venv/bin/python -m kyd_ml.recipes check   # validate; lists what blocks each draft
 .venv/bin/python -m kyd_ml.recipes build   # validate + write the app JSON (verified only)
 .venv/bin/python -m kyd_ml.recipes stats   # counts per kind / life stage / tag (plan variety)
-FDC_API_KEY=… .venv/bin/python -m kyd_ml.recipes fdc   # fill calories for ingredients with an `fdc_query`
+.venv/bin/python -m kyd_ml.recipes fdc   # fill calories; key = FDC_API_KEY in the repo-root .env.local (git-ignored), else DEMO_KEY
 ```
 
 ## Recipe format
@@ -61,6 +61,22 @@ Rules (enforced by `check`; the app test `tests/recipes.test.ts` re-checks the b
 - **`image_prompt`** (optional, 20–400 chars): what the dish looks like, for generating a labelled AI
   illustration later (owner's leaning, D-016 addendum). Describe the food only: no brands, no real people,
   no text in the image. Not shipped in the app JSON.
+- **AI illustrations (D-031):** `license: "ai_illustration"` also needs `generator` (e.g. "Google Flow"),
+  `terms_url` (https page of the tool's terms that allow commercial use; owner checks it before shipping) and
+  `generated_on` (YYYY-MM-DD). The app labels them "Illustration (AI-generated)".
+
+## Recipe illustrations (D-031)
+- **Style:** cute, own style (no artist / studio / brand names in prompts; a test checks the style file). Style
+  variants, shared rules and the pilot list live in `image_style.json`.
+- **Prompts:** `python -m kyd_ml.recipes prompts --pilot --style A` (or recipe ids, or `--missing` for all without
+  an image) prints style + the recipe's `image_prompt` + rules (no people, dogs, text, logos, unsafe foods,
+  extra foods). `pilot_prompts.md` holds the pilot set for styles A/B/C; **style A was chosen** and `prompts_style_A.md` holds all recipes in batches of 50 (re-run to refresh).
+- **Workflow:** generate in the tool (1:1) → save originals as `ml/recipes/images_raw/<id>.png` (pilot: `<id>__<style>.png`)
+  (git-ignored) → review each image: only the listed ingredients visible, nothing that looks like a toxic food
+  (grapes/raisins, chocolate, onion), no text or watermark, shape matches the recipe (cookie, cube, mash, ...) →
+  processed web images (later step) → `image` record in the recipe.
+- **Before shipping:** confirm the generator's terms allow commercial use in an app; save that URL in
+  `terms_url`. If not allowed, re-run the same prompts in a tool that allows it.
 - Enums: `kind` treat / topper / special_meal; `life_stages` puppy / adult / senior; `yield.unit` bite / piece /
   cookie / chew / cube / tablespoon / portion; `tags` see `TAGS` in `ml/kyd_ml/recipes.py`.
 - **Vet review before launch (D-010):** `verified` = checked by a reviewer; until then recipes stay drafts.
