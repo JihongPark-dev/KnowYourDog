@@ -1,0 +1,132 @@
+{
+  "id": "calupoh",
+  "status": "verified",
+  "reviewed_by": "JihongPark-dev (owner sign-off after agent line-by-line review, D-012/D-028/D-034)",
+  "reviewed_on": "2026-12-24",
+  "sources": {
+    "akc": {
+      "title": "American Kennel Club: Calupoh breed information",
+      "url": "https://www.akc.org/dog-breeds/calupoh/"
+    }
+  },
+  "facts": {
+    "lifespan_years": {
+      "value": [11, 12],
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "height_cm": {
+      "value": [55.9, 73.7],
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "barking": {
+      "value": "moderate",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "grooming": {
+      "value": "low",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "energy": {
+      "value": "moderate",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "shedding": {
+      "value": "moderate",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "trainability": {
+      "value": "moderate",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "weight_kg": {
+      "value": [31.8, 45.4],
+      "src": [
+        "akc"
+      ]
+    },
+    "origin": {
+      "value": "Mexico",
+      "src": [
+        "akc"
+      ]
+    },
+    "bred_for": {
+      "value": "Sacred temple dog in pre-Hispanic Mexico; today a versatile companion",
+      "src": [
+        "akc"
+      ]
+    },
+    "temperament": {
+      "value": "Even-tempered, loyal, attentive and tolerant",
+      "src": [
+        "akc"
+      ]
+    },
+    "coat": {
+      "value": "Medium-length black coat that sheds heavily once or twice a year",
+      "src": [
+        "akc"
+      ]
+    }
+  },
+  "health": [],
+  "fun_facts": [
+    {
+      "text": "Also called the Mexican Wolfdog, it was created more than 2,000 years ago, in Mexico before the Spanish arrived, from crosses of grey wolves and domestic dogs.",
+      "src": [
+        "akc"
+      ]
+    },
+    {
+      "text": "These wolf-dog crosses were seen as sacred and took part in temple ceremonies meant to bring good fortune and prosperity.",
+      "src": [
+        "akc"
+      ]
+    },
+    {
+      "text": "Calupoh remains have been reported at the Pyramid of the Moon, the Temple of Quetzalcoatl and Tenochtitlan's Templo Mayor.",
+      "src": [
+        "akc"
+      ]
+    },
+    {
+      "text": "Modern Calupohs are no longer crossed with wolves, but keep the slightly long legs and powerful head of their wild ancestors.",
+      "src": [
+        "akc"
+      ]
+    },
+    {
+      "text": "Its black coat and striking yellow eyes turn heads wherever it goes.",
+      "src": [
+        "akc"
+      ]
+    }
+  ],
+  "_extracted": {
+    "akc_text": {
+      "Summary": "The AKC is the recognized and trusted expert in breed, health and training information for dogs."
+    }
+  },
+  "_review_notes": "W2 writer 2026-12-24: only AKC available. weight_kg added from AKC '70 - 100 lbs' (autofill missed 'lbs'). Thin source: 5 fun facts.\nAgent review 2026-12-24: 2 fixed, 0 removed, 0 conflicts resolved. fun facts: Tenochtitlan belongs to the Templo Mayor, not the Temple of Quetzalcoatl; legs are \"slightly long\" per AKC"
+}

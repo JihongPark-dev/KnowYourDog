@@ -1,0 +1,156 @@
+{
+  "id": "rafeiro_do_alentejo",
+  "status": "verified",
+  "reviewed_by": "JihongPark-dev (owner sign-off after agent line-by-line review, D-012/D-028/D-034)",
+  "reviewed_on": "2026-12-24",
+  "sources": {
+    "fci": {
+      "title": "FCI breed standard No. 96: Rafeiro Do Alentejo",
+      "url": "https://www.fci.be/Nomenclature/Standards/096g02-en.pdf"
+    },
+    "akc": {
+      "title": "American Kennel Club: Rafeiro do Alentejo breed information",
+      "url": "https://www.akc.org/dog-breeds/rafeiro-do-alentejo/"
+    }
+  },
+  "facts": {
+    "origin": {
+      "value": "Portugal",
+      "src": [
+        "fci"
+      ],
+      "auto": true
+    },
+    "bred_for": {
+      "value": "Guard dog for property and livestock",
+      "src": [
+        "fci"
+      ]
+    },
+    "lifespan_years": {
+      "value": [12, 14],
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "height_cm": {
+      "value": [64, 74],
+      "src": [
+        "fci"
+      ]
+    },
+    "weight_kg": {
+      "value": [35, 60],
+      "src": [
+        "fci"
+      ]
+    },
+    "barking": {
+      "value": "low",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "grooming": {
+      "value": "low",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "energy": {
+      "value": "moderate",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "shedding": {
+      "value": "moderate",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "trainability": {
+      "value": "high",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "temperament": {
+      "value": "Calm, confident, watchful and serious guardian",
+      "src": [
+        "fci"
+      ]
+    },
+    "coat": {
+      "value": "Short or medium, thick, straight, dense coat; black, wolf grey or fawn with white markings, or white with patches",
+      "src": [
+        "fci"
+      ]
+    }
+  },
+  "health": [],
+  "fun_facts": [
+    {
+      "text": "It is the biggest Portuguese dog breed.",
+      "src": [
+        "akc"
+      ]
+    },
+    {
+      "text": "Also called the Alentejo Mastiff, it is more vigilant at night than during the day.",
+      "src": [
+        "akc",
+        "fci"
+      ]
+    },
+    {
+      "text": "Large dogs travelled with flocks on seasonal migrations between the mountains and plains, and some settled on the Alentejo plains.",
+      "src": [
+        "fci",
+        "akc"
+      ]
+    },
+    {
+      "text": "Its ancestors are thought to be Middle Eastern molosser dogs.",
+      "src": [
+        "fci",
+        "akc"
+      ]
+    },
+    {
+      "text": "Early Rafeiros were used in packs to hunt big game, a role that has faded over time.",
+      "src": [
+        "akc"
+      ]
+    },
+    {
+      "text": "It moves with a heavy, slow rolling gait.",
+      "src": [
+        "akc"
+      ]
+    },
+    {
+      "text": "Its first official standard was set in Portugal in 1953.",
+      "src": [
+        "akc"
+      ]
+    }
+  ],
+  "_review_notes": "W5 2026-12-24: height and weight switched from AKC to FCI (males 66-74 / females 64-70 cm; 45-60 / 35-50 kg). Agent review 2026-12-24: 0 fixed, 0 removed, 0 conflicts resolved. All items checked; FCI sizes 64-74 cm, 35-60 kg correct.",
+  "_extracted": {
+    "fci": {
+      "brief historical summary": "It is believed to descend from molosser dogs from the Middle East. On account of their size and courage they were used by tribes whose livelihood depended on livestock husbandry, thus performing a crucial role for this type of community. With the beginning of the transhumance, which implies temporary displacement of large flocks, it was noticed that they were exposed to many dangers during their long journeys. On their route to the mountains in the summer and back to the plains in the winter, flocks were always accompanied by large dogs, which lead to the latter being spread along the route from region to region. Thus, is explained the appearance of this powerful dog, in the Alentejo plains, which has been called Rafeiro do Alentejo since the end of the 19th century.",
+      "temperament": "An excellent farm and estate watch dog, it is also a very useful livestock protector, more vigilant at night, being very serious when guarding territory or any other property entrusted to it. It has a calm and confident expression, neither aggressive nor shy.",
+      "general appearance": "Large sized dog, powerful, rustic, sober and calm. Outlines in head slightly convex, the general structure is rather longer than high (sub-longilinear)."
+    },
+    "akc_text": {
+      "Summary": "The Rafeiro do Alentejo is an excellent farm and estate watch dog. He is also a very useful livestock protector, being more vigilant at night and very serious when guarding territory or any other property entrusted to him. He has a calm and confident expression."
+    }
+  }
+}

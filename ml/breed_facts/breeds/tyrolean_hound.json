@@ -1,0 +1,80 @@
+{
+  "id": "tyrolean_hound",
+  "status": "verified",
+  "reviewed_by": "JihongPark-dev (owner sign-off after agent line-by-line review, D-012/D-028/D-034)",
+  "reviewed_on": "2026-12-24",
+  "sources": {
+    "fci": {
+      "title": "FCI breed standard No. 68: Tiroler Bracke",
+      "url": "https://www.fci.be/Nomenclature/Standards/068g06-en.pdf"
+    }
+  },
+  "facts": {
+    "origin": {
+      "value": "Austria (Tyrol)",
+      "src": [
+        "fci"
+      ]
+    },
+    "bred_for": {
+      "value": "Scent hound for hare and fox in forest and mountains; tracks wounded game",
+      "src": [
+        "fci"
+      ]
+    },
+    "height_cm": {
+      "value": [42, 50],
+      "src": [
+        "fci"
+      ]
+    },
+    "coat": {
+      "value": "Thick double coat with a coarse undercoat; red, or black and tan, with or without white markings",
+      "src": [
+        "fci"
+      ]
+    },
+    "temperament": {
+      "value": "Steady, passionate and independent worker",
+      "src": [
+        "fci"
+      ]
+    }
+  },
+  "health": [],
+  "fun_facts": [
+    {
+      "text": "Like all Bracke-type hounds, it descends from the Celtic hound.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "Around 1500 Emperor Maximilian I hunted with these hounds in Tyrol, and his hunting diaries say his lead hounds came from them.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "Pure breeding began in 1860; a standard followed in 1896 and was officially recognised in 1908.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "Of the many Tyrolean hound types, just two colour types survive today, red and black-and-tan; a short-legged variety was dropped in 1994.",
+      "src": [
+        "fci"
+      ]
+    }
+  ],
+  "_review_notes": "Phase B (FCI-only) draft 2026-12-24: levels only from RKC bands, lifespan left out (D-028). Height from FCI 44-50 / 42-48 cm -> [42, 50]. Weight: none, left out. Agent review 2026-12-24: 1 fixed, 0 removed, 0 conflicts resolved. Coat: FCI permits white markings but does not say they are common (\"often\" removed).",
+  "_extracted": {
+    "fci": {
+      "brief historical summary": "The Tyrolean Hound (Tiroler Bracke) originates, as do all types of Bracke, from the Keltenbracke (Celtic Hound). With its dense doublecoat it represents the purest type of game hunting hounds. Already around 1500 Emperor Maximilian 1st used first this noble Bracke in Tyrol and for hunting and mentioned in his hunt diaries that he took his lead hounds (limiers) from them. In 1860, pure breeding from certain strains began in Tyrol and in 1896 a standard was drawn up which was officially recognized in 1908. From the many types of Bracke native to the Tyrol, only the red and the black and tan colour varieties remain. In 1994, the short-legged variety of the Tyrolean Hound was delated.",
+      "temperament": "Steady, passionate hunting hound with fine scenting ability. Works independently and hunts with endurance, whereby giving tongue clearly and following scent firmly with a good sense of direction.",
+      "general appearance": "Medium size. Bone of medium strength, strong, muscular, sinewy. Flowing, long outline. Robust and healthy. Shape long, rectangular, slightly longer than high.",
+      "size and weight": "Height at withers: 42-50 cm. Dogs 44 – 50 cm. Bitches 42 – 48 cm."
+    }
+  }
+}

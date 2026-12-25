@@ -82,6 +82,35 @@ class ValidateTest(unittest.TestCase):
         self.assertTrue(any("does not match file name" in x for x in e))
 
 
+class CopyCheckTest(unittest.TestCase):
+    def test_flags_eight_word_runs_from_extracted_and_cached_pages(self):
+        import tempfile
+
+        src = "The breed was once the favourite hunting dog of the local nobility in the hills."
+        doc = {"id": "zz_test", "_extracted": {"akc_text": {"history": src}},
+               "facts": {"temperament": {"value": "Calm and loyal", "src": ["akc"]}},
+               "fun_facts": [{"text": "It was once the favourite hunting dog of the local nobility.", "src": ["akc"]},
+                             {"text": "Nobles in the hills liked to hunt with it.", "src": ["akc"]}],
+               "health": [{"condition": "x", "note": src, "src": ["akc"]}]}  # health is not checked
+        with tempfile.TemporaryDirectory() as d:
+            errs = bf.copied_runs(doc, cache=Path(d))
+            self.assertEqual(len(errs), 1)
+            self.assertTrue(errs[0].startswith("fun_facts[0]"))
+            # A cached AKC page counts too, including text inside its JSON attribute.
+            (Path(d) / "akc").mkdir()
+            attr = "{&quot;h&quot;:&quot;&lt;p&gt;nobles in the hills liked to hunt with it daily&lt;/p&gt;&quot;}"
+            (Path(d) / "akc" / "zz_test.html").write_text(f'<div data-js-props="{attr}"></div>')
+            self.assertEqual(len(bf.copied_runs(doc, cache=Path(d))), 2)
+
+    def test_colour_lists_are_not_copies(self):
+        import tempfile
+
+        doc = {"id": "zz_test", "_extracted": {"fci": "Colour: black and tan, blue and tan, red, wheaten or grizzle."},
+               "facts": {"coat": {"value": "Wiry; black and tan, blue and tan, red or wheaten", "src": ["fci"]}}}
+        with tempfile.TemporaryDirectory() as d:
+            self.assertEqual(bf.copied_runs(doc, cache=Path(d)), [])
+
+
 class BuildTest(unittest.TestCase):
     def test_only_verified_ship_and_designers_listed(self):
         draft = copy.deepcopy(GOOD) | {"id": "toy_poodle", "status": "draft"}

@@ -1,0 +1,88 @@
+{
+  "id": "karst_shepherd",
+  "status": "verified",
+  "reviewed_by": "JihongPark-dev (owner sign-off after agent line-by-line review, D-012/D-028/D-034)",
+  "reviewed_on": "2026-12-24",
+  "sources": {
+    "fci": {
+      "title": "FCI breed standard No. 278: Kraski Ovcar",
+      "url": "https://www.fci.be/Nomenclature/Standards/278g02-en.pdf"
+    }
+  },
+  "facts": {
+    "origin": {
+      "value": "Slovenia",
+      "src": [
+        "fci"
+      ],
+      "auto": true
+    },
+    "bred_for": {
+      "value": "Flock guardian and herder; today mostly a guard and family dog",
+      "src": [
+        "fci"
+      ]
+    },
+    "height_cm": {
+      "value": [54, 65],
+      "src": [
+        "fci"
+      ]
+    },
+    "weight_kg": {
+      "value": [25.0, 42.0],
+      "src": [
+        "fci"
+      ],
+      "auto": true
+    },
+    "coat": {
+      "value": "Long, flat, abundant iron-grey coat with thick undercoat, a mane on the neck and a dark mask",
+      "src": [
+        "fci"
+      ]
+    },
+    "temperament": {
+      "value": "Brave, devoted guard; wary of strangers, obedient yet independent",
+      "src": [
+        "fci"
+      ]
+    }
+  },
+  "health": [],
+  "fun_facts": [
+    {
+      "text": "It has existed for centuries and probably travelled with the Illyrians as they migrated through Istria and the Dalmatian islands.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "It was first mentioned in writing in 1689, in a book by Baron Janez Vajkart Valvasor about the Duchy of Carniola.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "The FCI first recognised it in 1939, at its general assembly in Stockholm, under the name 'Illyrian Shepherd'.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "Until 1968 it shared its name with the Sarplaninac; Yugoslavia's kennel society then split them into two separate breeds.",
+      "src": [
+        "fci"
+      ]
+    }
+  ],
+  "_review_notes": "Phase B (FCI only): height 54-63 cm plus the stated tolerance of 2 cm above -> [54, 65] (autofill had [54, 63]). Weight 25-42 kg (FCI).\nAgent review 2026-12-24: 0 fixed, 0 removed, 0 conflicts resolved. all facts, sizes and fun facts checked against the FCI standard. One-sided +2 cm tolerance applied to max only.",
+  "_extracted": {
+    "fci": {
+      "brief historical summary": "The Karst Shepherd Dog is a breed which has existed for several centuries and which belongs in the molossian group. Probably this dog followed the Illyrians in their migration through Istria and the Dalmatian islands and settled in the Slovenian region of the Karst Massif. The breed was mentioned in writing for the first time in 1689 in the book of Baron Janez Vajkart Valvasor « The glory of the duchy of Carniole ». The breed and its standard were officially recognized on the 2nd June 1939 under the name of « Illyrian Shepherd » during the general assembly of the F.C.I. in Stockholm. At the general assembly of the F.C.I. in 1948 in Bled-Slovenia, the standard was completed and the breed recognized again. Up to 16th March 1968 however, the Shepherd of Illyria of the Karst Massif carried the same name as the shepherd from the Sarplanina Massif. In the presence of two shepherd dogs carrying the same name, the Central Society of Yugoslavia decided to name the one from the Karst region « Shepherd from the Karst Massif » and the other one « Sarplaninac ». Since that day, those two breeds have been totally independent.",
+      "temperament": "Of good, moderately sharp temperament, courageous and valliant but not biting, very devoted to his master. Incorruptibly good guard, distrustful of strangers; pleasant companion dog and obedient, whilst maintaining a strong individuality.",
+      "general appearance": "The Karst Shepherd Dog is of medium size, harmonious, robust, endowed with a well developed musculature and a strong constitution. The tail and ears are hanging. The coat is iron grey, long and abundant.",
+      "size and weight": "Height at withers: Males 57 to 63 cm (ideal size 60 cm). Females 54 to 60 cm (ideal size 57 cm). A tolerance of 2 cm above is authorised but will have a negative effect on the general appreciation of the dog. Weight: Males 30 to 42 kg. Females 25 to 37 kg."
+    }
+  }
+}

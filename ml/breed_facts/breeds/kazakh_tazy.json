@@ -1,0 +1,87 @@
+{
+  "id": "kazakh_tazy",
+  "status": "verified",
+  "reviewed_by": "JihongPark-dev (owner sign-off after agent line-by-line review, D-012/D-028/D-034)",
+  "reviewed_on": "2026-12-24",
+  "sources": {
+    "fci": {
+      "title": "FCI breed standard No. 372: Kazakh Tazy",
+      "url": "https://www.fci.be/Nomenclature/Standards/372g10-en.pdf"
+    }
+  },
+  "facts": {
+    "origin": {
+      "value": "Kazakhstan",
+      "src": [
+        "fci"
+      ],
+      "auto": true
+    },
+    "bred_for": {
+      "value": "Sighthound for finding, chasing and catching game; coursing",
+      "src": [
+        "fci"
+      ]
+    },
+    "height_cm": {
+      "value": [56, 72],
+      "src": [
+        "fci"
+      ]
+    },
+    "coat": {
+      "value": "Short, soft, smooth coat with fringed ears, feathered legs and tail; fawn to red, grey, white or black",
+      "src": [
+        "fci"
+      ]
+    },
+    "temperament": {
+      "value": "Calm and self-assured at home, a little reserved with strangers; passionate on the hunt",
+      "src": [
+        "fci"
+      ]
+    }
+  },
+  "health": [],
+  "fun_facts": [
+    {
+      "text": "Kazakh folk tradition counts the Tazy among the 'Seven Treasures' (Zheti Kazyna) of the Kazakh people, a symbol of loyalty and friendship.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "Tazy-like dogs appear in rock carvings dating from the late Iron Age right up to the 17th-19th centuries.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "It can hunt alone, in groups or together with hunting birds, and working with birds is especially prized.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "It combines keen eyesight with scent tracking, and some can even retrieve.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "The soft, wavy fringe on its ears is called the 'burka' and hangs 5-6 cm below the ear.",
+      "src": [
+        "fci"
+      ]
+    }
+  ],
+  "_review_notes": "Phase B (FCI only): height 58-70 cm with stated +/- 2 cm deviation -> [56, 72] (autofill had [58, 70]).\nAgent review 2026-12-24: 0 fixed, 0 removed, 0 conflicts resolved. all facts, sizes and fun facts checked against the FCI standard.",
+  "_extracted": {
+    "fci": {
+      "brief historical summary": "Initially, the historical area of the breed’s occurrence was all of Central Asia. On the territory of Kazakhstan, the hunting sighthound has been known since ancient times and its evolution is inextricably linked with the life of the nomadic peoples of the region. Images of tazy-shaped dogs are found in rock carvings from the end of the Iron Age (2nd century BC - 5th century AD) to the New Age (17th-19th centuries AD). The Tazy is mentioned in the oral folk art of the Kazakhs “Zheti Kazyna” (“Seven Treasures”) and is considered to be one of the seven treasures of the Kazakh people, being a helper in hunting and personifying loyalty and friendship. Since ancient times to the present day, Tazy is used for hunting for different game, such as: hare, fox, hoofed animals and others. Tazy is able to hunt alone, in groups and with hunting birds, the latter is especially appreciated.",
+      "temperament": "Temperament balanced, agile. Has a high speed of assessing the situation and making decisions. Can be a bit reserve to strangers. In everyday life - calm and unobtrusive, with a great sense of self-confidence, intolerant of maltreatment. When hunting, he is passionate, manoeuvrable, and has high speed with great endurance over long distances. Universal – combines sharp- sightedness and scent search, some can also retrieve.",
+      "general appearance": "Dog of good proportions, from medium to above medium size. Muscles lean and very well developed. Of harmonic, elegant and graceful appearance. Sexual differences should be visually present.",
+      "size and weight": "Desirable height at the withers: males 63-70 cm, females 58-65 cm. A deviation of ±2 cm is acceptable if the proportionality and harmony of sighthounds’ build characteristic is maintained."
+    }
+  }
+}

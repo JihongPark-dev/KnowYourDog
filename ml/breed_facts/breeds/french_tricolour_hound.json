@@ -1,0 +1,56 @@
+{
+  "id": "french_tricolour_hound",
+  "status": "verified",
+  "reviewed_by": "JihongPark-dev (owner sign-off after agent line-by-line review, D-012/D-028/D-034)",
+  "reviewed_on": "2026-12-24",
+  "sources": {
+    "fci": {
+      "title": "FCI breed standard No. 219: Français Tricolore",
+      "url": "https://www.fci.be/Nomenclature/Standards/219g06-en.pdf"
+    }
+  },
+  "facts": {
+    "origin": {
+      "value": "France",
+      "src": [
+        "fci"
+      ],
+      "auto": true
+    },
+    "bred_for": {
+      "value": "Pack hound for big game",
+      "src": [
+        "fci"
+      ]
+    },
+    "height_cm": {
+      "value": [60.0, 72.0],
+      "src": [
+        "fci"
+      ],
+      "auto": true
+    },
+    "coat": {
+      "value": "Short, fairly fine coat; tricolour with a black mantle and bright or coppery tan",
+      "src": [
+        "fci"
+      ]
+    }
+  },
+  "health": [],
+  "fun_facts": [
+    {
+      "text": "Besides the usual tricolour, the standard also accepts a grizzled coat it calls 'wolf colour'.",
+      "src": [
+        "fci"
+      ]
+    }
+  ],
+  "_review_notes": "Phase B writer 2026-12-24 (FCI-only breed, D-033/D-034): levels only from RKC where present; lifespan left out (no AKC). Height [60, 72] from FCI (males 62-72, females 60-68). Thin source: the FCI standard has no history or temperament section, so only 1 fun fact and no temperament. Agent review 2026-12-24: 0 fixed, 0 removed, 0 conflicts resolved. Height [60, 72] and fun fact match FCI; no history/temperament section.",
+  "_extracted": {
+    "fci": {
+      "general appearance": "Large pack hound, elegant, sufficiently well boned and muscled.",
+      "size and weight": "From 62 to 72 cm for the males and from 60 to 68 cm for the bitches."
+    }
+  }
+}

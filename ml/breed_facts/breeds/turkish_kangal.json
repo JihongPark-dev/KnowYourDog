@@ -1,0 +1,143 @@
+{
+  "id": "turkish_kangal",
+  "status": "verified",
+  "reviewed_by": "JihongPark-dev (owner sign-off after agent line-by-line review, D-012/D-028/D-034)",
+  "reviewed_on": "2026-12-24",
+  "sources": {
+    "fci": {
+      "title": "FCI breed standard No. 331: Kangal Çoban Köpegi",
+      "url": "https://www.fci.be/Nomenclature/Standards/331g02-en.pdf"
+    },
+    "rkc": {
+      "title": "The Royal Kennel Club: Turkish Kangal Dog breed information",
+      "url": "https://www.royalkennelclub.com/search/breeds-a-to-z/breeds/pastoral/turkish-kangal-dog/"
+    }
+  },
+  "facts": {
+    "origin": {
+      "value": "Turkey",
+      "src": [
+        "fci"
+      ]
+    },
+    "bred_for": {
+      "value": "Flock guardian for sheep; copes with extreme heat and cold",
+      "src": [
+        "fci"
+      ]
+    },
+    "height_cm": {
+      "value": [63, 80],
+      "src": [
+        "fci"
+      ]
+    },
+    "weight_kg": {
+      "value": [40, 60],
+      "src": [
+        "fci"
+      ],
+      "auto": true
+    },
+    "coat": {
+      "value": "Thick, harsh 3-7 cm coat with a dense undercoat; fawn to wolf sable with a black mask",
+      "src": [
+        "fci"
+      ]
+    },
+    "temperament": {
+      "value": "Steady, bold, independent and loyal; wary of strangers on duty",
+      "src": [
+        "fci"
+      ]
+    },
+    "energy": {
+      "value": "high",
+      "src": [
+        "rkc"
+      ],
+      "auto": true
+    },
+    "grooming": {
+      "value": "moderate",
+      "src": [
+        "rkc"
+      ],
+      "auto": true
+    }
+  },
+  "health": [],
+  "fun_facts": [
+    {
+      "text": "It is Turkey's national dog.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "Its name probably comes from the town of Kangal near Sivas, where very uniform, high-quality dogs drew worldwide attention.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "Its black mask on a dun coat matches the Akkaraman sheep it guards, which may serve as camouflage on the eastern Turkish steppes.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "Its ancestors probably came with Turkic peoples who migrated from Central Asia with their herds.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "In the UK it was until recently registered as an Anatolian Shepherd Dog.",
+      "src": [
+        "rkc"
+      ]
+    },
+    {
+      "text": "As a flock guard it leads a nomadic life, living outdoors in all weathers.",
+      "src": [
+        "rkc"
+      ]
+    }
+  ],
+  "_review_notes": "Phase B (FCI-only) draft 2026-12-24: levels only from RKC bands, lifespan left out (D-028). Height: FCI 72-78 / 65-73 cm with stated tolerance +/- 2 cm -> [63, 80] (autofill had [65, 78]). Lifespan left out (RKC 'over 10 years'; D-028 AKC only). Agent review 2026-12-24: 0 fixed, 0 removed, 0 conflicts resolved. All facts, sizes and fun facts checked against FCI text.",
+  "_extracted": {
+    "fci": {
+      "brief historical summary": "Although each nation eagerly designates a breed history for their national breeds, rarely is it possible to come up with an accurate one, especially when it comes to livestock protection dogs. The Kangal Dog’s history is also one of them. However, it is a breed deeply imbedded in today’s Turkish culture. It is Turkey’s highly praised National Dog. It wouldn’t be too unrealistic to say that the Turkish people migrating from Central Asia whose livelihood primarily relied on nomadic animal husbandry brought their strong livestock protection dogs along with them. It is a well-known fact that the dogs protecting sheep and goats in Central Asia are of various colours. The question regarding the origins of the Kangal Dog we know today should be about what caused them to have a more unifying standard in terms of type and especially colour in Turkey. It is believed that lies with the area they are highly populated in Eastern Turkey and the kind of sheep breed they are known to protect: Akkaraman Sheep. They both seem to share the same black mask on a dun coloured coat across the vast steppes of Eastern Turkey surrounded by high mountains, creating relatively an isolated population. This suggests a perfect camouflage and adaptation for both. The breed name, Kangal seems to come from the town of Kangal off Sivas where the breed attracted worldwide attention with exceptionally high quality and uniform specimens.",
+      "temperament": "Steady and bold without aggression, naturally independent, very intelligent and tractable. Proud and confident. Loyal and affectionate to owners, but wary of strangers when on duty.",
+      "general appearance": "Large, upstanding, powerfully built, livestock guarding dog with dark mask. Not aggressive but good guardian. Capable of great speed. The Kangal is a molossus type dog. Its constitution is robust. Compact body is covered with thick and medium length of hair. Body is of rectangular shape.",
+      "coat": "Hair: 3 to 7 cm, thick and harsh guard coat, dense undercoat. Length variations in coat may be possible according to weather conditions. Longer and thicker on neck, shoulders and thighs.",
+      "size and weight": "Height at the withers: Males: 72 to 78 cm. with + /- 2 cm of tolerance Females: 65 to 73 cm. with +/-2 cm of tolerance Weight: Males: 48 to 60 kg Females: 40 to 50 kg"
+    },
+    "rkc": {
+      "Size": "Large",
+      "Exercise": "More than 2 hours per day",
+      "Grooming": "More than once a week",
+      "Coat length": "Short",
+      "Sheds": "Yes",
+      "Lifespan": "Over 10 years",
+      "Town or country": "Country"
+    },
+    "rkc_text": [
+      "The breed has only been recently recognised in the UK and was previously included as an Anatolian Shepherd Dog, but the standard for the Kangal reveals more specific details. He is used as a flock guard and lives a nomadic lifestyle, living outside in all weathers. Tall, strong and active, a distinguishing feature of the Kangal is the dark mask on his face.",
+      "The Pastoral Group consists of herding dogs that are associated with working cattle, sheep, reindeer and other cloven footed animals.",
+      "Usually this type of dog has a weatherproof double coat to protect it from the elements when working in severe conditions. Breeds such as the Collie family, Old English Sheepdogs and Samoyeds who have been herding reindeer for centuries are but a few included in this group.",
+      "Category 0: Breeds with no NBS colour registration options. Read more about Colour Watch.",
+      "Non-breed-standard colour means that the colour is not accepted within the breed standard and whilst some dogs within the breed may be this colour it is advised to only select a dog that fits within the breed standards for all points.",
+      "Colour is only one consideration when picking a breed or individual dog, health and temperament should always be a priority over colour.",
+      "You can also view the inbreeding coefficient calculation for a puppy's parents, or for a dog you're thinking of breeding from.",
+      "You can read more about the breeding for health framework here, and watch this space as we update and progress this framework to apply to your breed",
+      "Currently no points of concern specific to this breed have been identified for special attention by judges, other than those covered routinely by The Kennel Club's breed standard.",
+      "There are not currently any additional breed specific restrictions in place for this breed.",
+      "Looking for a Turkish Kangal? Explore our list of puppies and rescue dogs for sale near you.",
+      "Use our Find a Club service to locate a breed club who can offer support and advice for the breed you're interested in.",
+      "The Royal Kennel Club's Find a Puppy service connects you with breeders who have puppies available. Search our register, and let's help you find your new best friend.",
+      "At Royal Kennel Club Pet Insurance, we want you to focus on getting the best possible treatment for your dog without worrying about the cost."
+    ]
+  }
+}

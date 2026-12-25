@@ -1,0 +1,250 @@
+{
+  "id": "black_russian_terrier",
+  "status": "verified",
+  "reviewed_by": "JihongPark-dev (owner sign-off after agent line-by-line review, D-012/D-028/D-034)",
+  "reviewed_on": "2026-12-24",
+  "sources": {
+    "fci": {
+      "title": "FCI breed standard No. 327: Russkiy Tchiorny Terrier",
+      "url": "https://www.fci.be/Nomenclature/Standards/327g02-en.pdf"
+    },
+    "rkc": {
+      "title": "The Royal Kennel Club: Black Russian Terrier breed information",
+      "url": "https://www.royalkennelclub.com/search/breeds-a-to-z/breeds/working/russian-black-terrier/"
+    },
+    "ckc": {
+      "title": "Canadian Kennel Club: Black Russian Terrier breed information",
+      "url": "https://www.ckc.ca/en/breed/black-russian-terrier/"
+    },
+    "akc": {
+      "title": "American Kennel Club: Black Russian Terrier breed information",
+      "url": "https://www.akc.org/dog-breeds/black-russian-terrier/"
+    }
+  },
+  "facts": {
+    "bred_for": {
+      "value": "Military guard and working dog",
+      "src": [
+        "fci",
+        "akc"
+      ]
+    },
+    "height_cm": {
+      "value": [66.0, 78.0],
+      "src": [
+        "fci"
+      ]
+    },
+    "weight_kg": {
+      "value": [45.0, 60.0],
+      "src": [
+        "fci"
+      ],
+      "auto": true
+    },
+    "lifespan_years": {
+      "value": [10, 12],
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "barking": {
+      "value": "moderate",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "grooming": {
+      "value": "high",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "energy": {
+      "value": "high",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "shedding": {
+      "value": "moderate",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "trainability": {
+      "value": "high",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "origin": {
+      "value": "Russia",
+      "src": [
+        "fci",
+        "akc"
+      ]
+    },
+    "temperament": {
+      "value": "Confident, calm and protective; aloof with strangers",
+      "src": [
+        "fci",
+        "akc"
+      ]
+    },
+    "coat": {
+      "value": "Rough, thick, slightly wavy black double coat with eyebrows, moustache and beard; needs regular trimming",
+      "src": [
+        "fci"
+      ]
+    }
+  },
+  "health": [
+    {
+      "condition": "Recommended health screening",
+      "note": "Breeding dogs of this breed are recommended to have: DNA test for Hyperuricosuria (HUU); DNA test for Juvenile laryngeal paralysis and polyneuropathy (JLPP); Elbow testing (for elbow dysplasia) using the BVA/RKC Elbow Dysplasia Scheme; Hip testing (for hip dysplasia) using the BVA/RKC Hip Dysplasia Scheme. Ask the breeder for results.",
+      "src": [
+        "rkc"
+      ],
+      "auto": true
+    },
+    {
+      "condition": "Hip and elbow dysplasia",
+      "note": "Like many large breeds it can be affected; parents should be screened.",
+      "src": [
+        "ckc",
+        "akc"
+      ]
+    },
+    {
+      "condition": "Juvenile laryngeal paralysis and polyneuropathy (JLPP)",
+      "note": "A genetic condition that can occur in the breed; screening the parents helps avoid it.",
+      "src": [
+        "ckc"
+      ]
+    },
+    {
+      "condition": "Urate bladder stones (hyperuricosuria)",
+      "note": "A genetic condition that can occur in the breed; screening the parents helps avoid it.",
+      "src": [
+        "ckc",
+        "akc"
+      ]
+    },
+    {
+      "condition": "Progressive retinal atrophy",
+      "note": "Responsible breeders screen for it, as it can lead to vision loss.",
+      "src": [
+        "akc"
+      ]
+    }
+  ],
+  "fun_facts": [
+    {
+      "text": "It was created at the Soviet \"Red Star\" military kennel near Moscow.",
+      "src": [
+        "akc",
+        "fci"
+      ]
+    },
+    {
+      "text": "About 17 breeds went into it, including Giant Schnauzers, Airedales and Rottweilers, plus some Newfoundland to calm its temper.",
+      "src": [
+        "akc"
+      ]
+    },
+    {
+      "text": "Despite the name, it is only about 15 to 30 percent terrier and sits in the Working Group.",
+      "src": [
+        "akc"
+      ]
+    },
+    {
+      "text": "Russians nicknamed it the \"Black Pearl of Russia\", or simply \"Blackie.\"",
+      "src": [
+        "akc"
+      ]
+    },
+    {
+      "text": "When gulags closed in the mid-1950s, the army began selling spare litters to hobby breeders.",
+      "src": [
+        "akc"
+      ]
+    },
+    {
+      "text": "The first working dogs were shown in Moscow in 1955, and the first standard came out in 1958.",
+      "src": [
+        "rkc"
+      ]
+    },
+    {
+      "text": "Non-black dogs showed unwanted traits, so black is the only accepted colour.",
+      "src": [
+        "akc"
+      ]
+    },
+    {
+      "text": "It matures slowly, reaching adulthood at about 3 years.",
+      "src": [
+        "ckc"
+      ]
+    }
+  ],
+  "_extracted": {
+    "fci": {
+      "brief historical summary": "The Russian Black Terrier was created in Russia during the late 1940s and the early 1950s by selective interbreeding of breeds like the Rottweiler, Giant Schnauzer, Airedale Terrier and Newfoundland Dog. The Giant Schnauzer is considered to be the main ancestor of the breed. The initial breeding was supervised by the military cynological school outside Moscow and the dogs were based in their kennels named “Red Star”. The aim of the creators of the breed was the development of a large, brave, strong and manageable working dog with pronounced guarding instinct; a dog which could be useful for many services and adapts well to various climate conditions. The breed was recognized by the FCI in 1984.",
+      "temperament": "A dignified and confident dog; well controlled in all situations. When circumstances require, he immediately assumes an active-defensive posture, however, quickly calms down at the disappearance of threat. This handsome breed is amiable and has great endurance; it is undemanding, smart and friendly. It adapts well to training and various climate conditions and is hard working and reliable.",
+      "general appearance": "The Russian Black Terrier is a large dog with a slightly long body and very athletic built of a robust type and hardy constitution. The breed has qualities like massive bone and powerful muscles. It is symmetrical with a large head and compact body and a voluminous and deep chest. Differences between the sexes to be clearly defined.",
+      "coat": "Hair: Rough and thick double coat. Composed of a coarse, thick, slightly waved outer coat and a soft, short and dense undercoat. The outer coat covers the whole body. The natural and untrimmed coat length is between 5 – 15 cms. The head furnishing is very well developed and forms abundant eyebrows, moustaches and beard. Legs are covered in long, dens furnishing coat. Grooming in the correct form is required. The clipped coat should emphasise the character of a strong and assured dog and by no means be excessively decorative. The coat is left longest on legs and around the muzzle. The clipping should accentuate the massive head with flat forehead, well lying ears, strong neck and well constructed, strong body. Colour: Black, black with insignificant intermingling grey hair is permissible. (Grey intermingling hair not to cover more than a 1/3 of the whole body).",
+      "size and weight": "Desired height at the withers: Males: 72 - 76 cms. but no less than 70 cms. and not more than 78 cms. Females: 68 - 72 cms. but no less than 66 cms. and not more than 74 cms. Slightly taller specimens are tolerated providing they are proportionate and of excellent breed type. Weight: Males: 50 – 60 kgs. Females: 45 – 50 kgs."
+    },
+    "rkc": {
+      "Size": "Large",
+      "Exercise": "More than 2 hours per day",
+      "Grooming": "Every day",
+      "Coat length": "Medium",
+      "Sheds": "No",
+      "Lifespan": "Over 10 years",
+      "Town or country": "Either"
+    },
+    "rkc_text": [
+      "A relatively new breed, the Russian Black Terrier was developed by the Russian army after World War II as a specialised guard dog and as a general service dog. One of his duties was to round up fugitives.",
+      "The Russian dog population had suffered during the World Wars and there was no breed left to fulfil the needs of the forces: a dog able to work independently and cope with the differing terrains and extremes of climate in Russia. A mixture of breeds formed the foundation but it is acknowledged that a Giant Schnauzer was the centre of the breeding programme. He was mated with Airedale and Rottweiler bitches and the progeny were bred together with an input of the Moscow Retriever, a dog bred from Newfoundland and Sheepdog stock.",
+      "In 1955 the first working examples of the breed were put on show at an exhibition in Moscow and the first breed standard was published in 1958, which was then adopted by the Fédération Cynologique Internationale in 1984.",
+      "Over the centuries these dogs were selectively bred to become guards and search and rescue dogs. Arguably, the working group consists of some of the most heroic canines in the world, aiding humans in many walks of life, including the Boxer, Great Dane and St. Bernard. This group consists of the real specialists in their field who excel in their line of work.",
+      "Category 0: Breeds with no NBS colour registration options. Read more about Colour Watch.",
+      "Colour is only one consideration when picking a breed or individual dog, health and temperament should always be a priority over colour.",
+      "You can read more about the breeding for health framework here, and watch this space as we update and progress this framework to apply to your breed",
+      "There are not currently any additional breed specific restrictions in place for this breed.",
+      "Currently no points of concern specific to this breed have been identified for special attention by judges, other than those covered routinely by The Royal Kennel Club's breed standard.",
+      "There are a number of The Royal Kennel Club's rules and regulations that may prevent a litter from being registered, find out about our general and breed specific breeding restrictions below.",
+      "Looking for a Russian Black Terrier? Explore our list of puppies and rescue dogs for sale near you.",
+      "Use our Find a Club service to locate a breed club who can offer support and advice for the breed you're interested in.",
+      "The Royal Kennel Club's Find a Puppy service connects you with breeders who have puppies available. Search our register, and let's help you find your new best friend.",
+      "At Royal Kennel Club Pet Insurance, we want you to focus on getting the best possible treatment for your dog without worrying about the cost."
+    ],
+    "ckc_text": {
+      "Summary": "The Black Russian Terrier (BRT) is a large, densely boned, strong and athletic dog with a large head and well-developed muscles, covered by a black double coat. BRT is best suited for experienced and assertive dog owners.",
+      "Origin": "The Black Russian Terrier (BRT) was created in the former Soviet Union’s State Military Kennel ‘Red Star’ for a variety of military needs including sentry and protection duty. The principal ancestors are the Giant Schnauzer, the Rottweiler, Airedale Terrier and the now extinct Moscow Water Dog (Newfoundland, Caucasian Shepherd and East European Shepherd). The Black Russian Terrier is a reliable guardian breed and a versatile worker, adaptable to various lifestyles. BRT has a stable temperament and is highly intelligent, courageous, hardworking, reliable and trainable; reaches maturity by approximately 3 years of age. Breed appropriate socialization/exposure and training is mandatory for Black Russian Terrier.",
+      "Temperament": "BRT is somewhat reserved and aloof toward strangers and therefore does not form indiscriminate friendships and does not relish intrusion into its personal space; but fiercely devoted to their owner and is very protective of them.",
+      "Activity Level": "The Black Russian Terrier’s activity level is medium at maturity. The breed needs 1-2 hour a day of low impact exercise such as walking, hiking, swimming, and of course play time and training with its family. The BRT is not suitable for long runs.",
+      "Coat": "The Black Russian Terrier has minimally shedding double coat with softer undercoat and coarser outercoat, ample furnishings on legs and full long beard and fall, that requires weekly maintenance by the owner.",
+      "Colour": "Black",
+      "Grooming": "Black Russian Terrier’s coat requires thorough weekly maintenance of comb, rake and brush which takes 30 to 60 minutes depending on size of the dog and amount of coat as well as bath and scissor grooming every 6 weeks.",
+      "Training, Socialization & Breed Specific Traits": "Black Russian Terrier is slow to mature assertive, powerful and somewhat stubborn breed which needs consistency in daily living. BRT will do best with loving, consistent and assertive owners that will provide socialization, controlled exposure and ongoing training by owner and in classes until at least 3 years of age.",
+      "Health": "Black Russian Terrier as many other large breeds is susceptible to hips & elbows dysplasia. JLPP (Juvenile Larynx Paralysis and Polyneuropathy) & Urate Bladder stones known as CHU (Canine Hyperuricosuria) are two genetic conditions that could occur in BRTs. A health screening of the parents and correctly raising a puppy are important in preventing/avoiding these health issues."
+    },
+    "akc_text": {
+      "Summary": "The Black Russian Terrier is a large, immensely powerful worker of heavy bone and coarse all-black coat. They are known for their courage, confidence, and intelligence. Bred to guard and protect, they are naturally aloof with strangers.",
+      "Coat": "The coat is a double coat. The natural untrimmed coat length varies from 1_ to 6 inches. While the outer guard hair is coarser than the softer undercoat, it is not wiry or curly. The body coat has a slight to moderate wave. The furnishings on the head form a fall over the eyes and a mustache and beard on the muzzle. The legs are covered and protected by long, dense coat. Trimming of the natural coat is needed for suitable shape and upkeep.",
+      "General Appearance": "The Black Russian Terrier is a robust, large, balanced, agile and powerful dog. He has large bone and well-developed muscles, and a great strength and endurance. The Black Russian Terrier must have a stable and reliable temperament, possessing self-assurance and courage."
+    }
+  },
+  "_review_notes": "W1 2026-12-24: height fixed to FCI limits (desired 68-76 cm, allowed 66-78 cm -> [66, 78]). origin added (FCI file has no ORIGIN section; FCI history and AKC say Russia). Agent review 2026-12-24: 0 fixed, 0 removed, 0 conflicts resolved. All items match their sources."
+}

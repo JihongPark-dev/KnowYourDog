@@ -1,0 +1,164 @@
+{
+  "id": "spanish_mastiff",
+  "status": "verified",
+  "reviewed_by": "JihongPark-dev (owner sign-off after agent line-by-line review, D-012/D-028/D-034)",
+  "reviewed_on": "2026-12-24",
+  "sources": {
+    "fci": {
+      "title": "FCI breed standard No. 91: Mastín Español",
+      "url": "https://www.fci.be/Nomenclature/Standards/091g02-en.pdf"
+    },
+    "akc": {
+      "title": "American Kennel Club: Spanish Mastiff breed information",
+      "url": "https://www.akc.org/dog-breeds/spanish-mastiff/"
+    }
+  },
+  "facts": {
+    "origin": {
+      "value": "Spain",
+      "src": [
+        "fci"
+      ],
+      "auto": true
+    },
+    "bred_for": {
+      "value": "Livestock guardian, bred to protect migrating sheep flocks from wolves; also guards farms and property",
+      "src": [
+        "fci",
+        "akc"
+      ]
+    },
+    "lifespan_years": {
+      "value": [10, 12],
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "weight_kg": {
+      "value": [63.5, 90.7],
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "barking": {
+      "value": "low",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "grooming": {
+      "value": "low",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "energy": {
+      "value": "moderate",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "shedding": {
+      "value": "moderate",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "trainability": {
+      "value": "moderate",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "temperament": {
+      "value": "Calm, noble and affectionate, but fearless with threats",
+      "src": [
+        "fci",
+        "akc"
+      ]
+    },
+    "coat": {
+      "value": "Dense, thick, smooth coat of medium length; many colours, from fawn, red and black to wolf-grey and brindle",
+      "src": [
+        "fci",
+        "akc"
+      ]
+    }
+  },
+  "health": [],
+  "fun_facts": [
+    {
+      "text": "Its ancestors are thought to have reached Spain with Greek and Phoenician traders more than 2,000 years ago, before the Romans.",
+      "src": [
+        "akc"
+      ]
+    },
+    {
+      "text": "In his poem the Georgics, Virgil wrote that the Iberian mastiff's caring nature made it an ideal protector of the flock.",
+      "src": [
+        "akc"
+      ]
+    },
+    {
+      "text": "The Roman writer Columella noted herd mastiffs were mostly white so shepherds could tell them from wolves in the dim light of dawn.",
+      "src": [
+        "akc"
+      ]
+    },
+    {
+      "text": "In medieval Spain huge flocks migrated each year with around 40,000 shepherds, and at least one mastiff guarded every 100 sheep.",
+      "src": [
+        "akc"
+      ]
+    },
+    {
+      "text": "It guarded the Merino flocks of the 'Mesta', a medieval association of herders who moved their animals with the seasons.",
+      "src": [
+        "fci",
+        "akc"
+      ]
+    },
+    {
+      "text": "Spanish Mastiffs appear in paintings by the famous artist Velázquez.",
+      "src": [
+        "akc"
+      ]
+    },
+    {
+      "text": "Its bark is deep and booming and can be heard from a long way off.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "The standard sets no upper size limit: the biggest dogs are the most prized, as long as they stay well proportioned.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "The word 'mastiff' is said to come from the Latin 'mansuetus', meaning gentle or tame.",
+      "src": [
+        "akc"
+      ]
+    }
+  ],
+  "_review_notes": "W6 2026-12-24: height_cm removed: FCI gives only minimums (77/72 cm, 'no upper limit') and AKC says 'Minimum 28-35 inches'; no usable range. Agent review 2026-12-24: 1 fixed, 0 removed, 0 conflicts resolved. Reworded copied Virgil phrase.",
+  "_extracted": {
+    "fci": {
+      "temperament": "It is a very intelligent dog, not without beauty, whose expression manifests both these qualities. Rustic, affectionate, kind and noble, he is very determined when facing dangerous animals and in front of strangers, especially when he has the opportunity to defend and protect farms or cattle. In his behaviour, one can see it is a dog sure of himself, determining his strength because he is aware of his enormous power.",
+      "general appearance": "It is a dog of great size, hypermetic, of medium proportions and of sub-long line structure. Well balanced, very powerful and muscular. Compact bone structure. Massive head and a body covered with a semi-long coat. Most important are balance and functional harmony in the dog standing as well on the move. His bark is raucous, low pitched and deep, very sonorous, audible from a considerable distance.",
+      "size and weight": "There is no upper limit of size, the subjects of greatest size being the ones most highly thought after providing they are of harmonious proportions. Height at the withers: Minimum size for males: 77 cm. for bitches: 72 cm. It is desirable that these measurements be amply exceeded; the size in males should be over 80 cm, and in females over 75 cm."
+    },
+    "akc_text": {
+      "Summary": "The Spanish Mastiff is a very intelligent dog, not without beauty, whose expression manifests both these qualities. Rustic, affectionate, kind and noble, he is very determined when facing dangerous animals and in front of strangers, especially when he has the opportunity to defend and protect farms or cattle. In his behaviour, one can see it […]"
+    }
+  }
+}

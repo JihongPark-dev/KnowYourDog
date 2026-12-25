@@ -1,0 +1,163 @@
+{
+  "id": "slovensky_kopov",
+  "status": "verified",
+  "reviewed_by": "JihongPark-dev (owner sign-off after agent line-by-line review, D-012/D-028/D-034)",
+  "reviewed_on": "2026-12-24",
+  "sources": {
+    "fci": {
+      "title": "FCI breed standard No. 244: Slovenský Kopov",
+      "url": "https://www.fci.be/Nomenclature/Standards/244g06-en.pdf"
+    },
+    "akc": {
+      "title": "American Kennel Club: Slovensky Kopov breed information",
+      "url": "https://www.akc.org/dog-breeds/slovensky-kopov/"
+    }
+  },
+  "facts": {
+    "origin": {
+      "value": "Slovakia",
+      "src": [
+        "fci"
+      ],
+      "auto": true
+    },
+    "bred_for": {
+      "value": "Scent hound, bred to trail game for hours while giving voice, including wild boar",
+      "src": [
+        "fci",
+        "akc"
+      ]
+    },
+    "height_cm": {
+      "value": [40.0, 50.0],
+      "src": [
+        "fci"
+      ],
+      "auto": true
+    },
+    "weight_kg": {
+      "value": [15.0, 20.0],
+      "src": [
+        "fci"
+      ],
+      "auto": true
+    },
+    "lifespan_years": {
+      "value": [12, 13],
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "barking": {
+      "value": "moderate",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "grooming": {
+      "value": "low",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "energy": {
+      "value": "moderate",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "shedding": {
+      "value": "moderate",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "trainability": {
+      "value": "high",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "temperament": {
+      "value": "Spirited, courageous and tireless, with a keen sense of direction",
+      "src": [
+        "fci",
+        "akc"
+      ]
+    },
+    "coat": {
+      "value": "Close-fitting, medium-coarse coat 2-5 cm long with a dense undercoat; always black with tan markings",
+      "src": [
+        "fci"
+      ]
+    }
+  },
+  "health": [],
+  "fun_facts": [
+    {
+      "text": "Its name comes from the Hungarian word 'kopo', which means scent hound.",
+      "src": [
+        "akc"
+      ]
+    },
+    {
+      "text": "Written records from the 1600s and 1700s say it was forbidden to cross this hound with other breeds, a sign hunters already prized it.",
+      "src": [
+        "akc"
+      ]
+    },
+    {
+      "text": "Hound rules passed in 1915 banned tall breeds from chasing deer, which pushed Kopov breeders toward a more unified type.",
+      "src": [
+        "akc"
+      ]
+    },
+    {
+      "text": "Modern breeding started in 1936, when a handful of chosen dogs were used to fix the breed's colour and height.",
+      "src": [
+        "akc"
+      ]
+    },
+    {
+      "text": "The FCI accepted it as a scent hound in 1963, and a breed club was founded in Bratislava in 1988.",
+      "src": [
+        "akc"
+      ]
+    },
+    {
+      "text": "Its ancestors were used for centuries to hunt deer and wild boar.",
+      "src": [
+        "akc"
+      ]
+    },
+    {
+      "text": "The standard credits it with an extraordinarily well-developed sense of direction.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "It is very common in Slovakia but has only recently started to attract dog lovers abroad.",
+      "src": [
+        "akc"
+      ]
+    }
+  ],
+  "_review_notes": "W6 2026-12-24: AKC history text (club-supplied) is the source for most fun facts. Agent review 2026-12-24: 1 fixed, 0 removed, 0 conflicts resolved. Reworded copied phrase (fun fact on popularity abroad).",
+  "_extracted": {
+    "fci": {
+      "temperament": "Spirited temperament. Extraordinarily developed sense of direction.",
+      "general appearance": "Always solid black with tan markings. Lightish body build, yet solid bone structure. Longish rectangle.",
+      "size and weight": "Height at withers for dogs 45 to 50 cm. Height at withers for bitches 40 to 45 cm. Weight: 15 to 20 kg."
+    },
+    "akc_text": {
+      "Summary": "This spirited, persistent hunter will follow a scent for hours. The Slovensky Kopov is a hardy, hardworking breed that is also known for its courage and great endurance and was originally developed to hunt wild boar."
+    }
+  }
+}

@@ -1,0 +1,161 @@
+{
+  "id": "croatian_sheepdog",
+  "status": "verified",
+  "reviewed_by": "JihongPark-dev (owner sign-off after agent line-by-line review, D-012/D-028/D-034)",
+  "reviewed_on": "2026-12-24",
+  "sources": {
+    "fci": {
+      "title": "FCI breed standard No. 277: Hrvatski Ovcar",
+      "url": "https://www.fci.be/Nomenclature/Standards/277g01-en.pdf"
+    },
+    "akc": {
+      "title": "American Kennel Club: Croatian Sheepdog breed information",
+      "url": "https://www.akc.org/dog-breeds/croatian-sheepdog/"
+    }
+  },
+  "facts": {
+    "origin": {
+      "value": "Croatia",
+      "src": [
+        "fci"
+      ],
+      "auto": true
+    },
+    "bred_for": {
+      "value": "Herding dog for sheep and cattle, also a guard and companion",
+      "src": [
+        "fci",
+        "akc"
+      ]
+    },
+    "height_cm": {
+      "value": [40.0, 53.0],
+      "src": [
+        "fci"
+      ]
+    },
+    "lifespan_years": {
+      "value": [13, 14],
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "weight_kg": {
+      "value": [13.2, 20.0],
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "barking": {
+      "value": "moderate",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "grooming": {
+      "value": "low",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "energy": {
+      "value": "moderate",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "shedding": {
+      "value": "low",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "trainability": {
+      "value": "moderate",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "temperament": {
+      "value": "Lively, balanced, courageous and devoted; easy to train",
+      "src": [
+        "fci"
+      ]
+    },
+    "coat": {
+      "value": "Dense, soft, wavy to curly black coat with a mane and fringes; short, smooth hair on face and lower legs",
+      "src": [
+        "fci",
+        "akc"
+      ]
+    }
+  },
+  "health": [],
+  "fun_facts": [
+    {
+      "text": "The oldest written record of the breed dates from 1374, when Bishop Petar of Djakovo wrote that Croats had brought a shepherd dog to their new homeland.",
+      "src": [
+        "akc"
+      ]
+    },
+    {
+      "text": "In 1719 Bishop Petar Bakić quoted that record and noted the dog had not changed in appearance since 1374.",
+      "src": [
+        "akc"
+      ]
+    },
+    {
+      "text": "Veterinarian Prof. Stjepan Romić, called the father of the breed, began systematic breeding in 1935; the FCI published its standard in 1969.",
+      "src": [
+        "akc",
+        "fci"
+      ]
+    },
+    {
+      "text": "The breed was first shown to the public at Zagreb's first state dog show in October 1949.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "It is thought to descend from the so-called 'Pfahlbauhund', an ancient type of dog, in eastern Slavonia.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "It is known for remarkable jumping ability, and can be a mischievous digger.",
+      "src": [
+        "akc"
+      ]
+    },
+    {
+      "text": "The coat is always black; while shedding, the undercoat can turn greyish or even slightly brown.",
+      "src": [
+        "fci",
+        "akc"
+      ]
+    }
+  ],
+  "_extracted": {
+    "fci": {
+      "brief historical summary": "This breed was most probably developed over several centuries out of the descendants of the so-called “Pfahlbauhund” (Canis Familiaris Palustris) in the area of eastern Slavonic, which is a part of the Republic of Croatia. According to the hypothesis in the manuscript of Bishop Petar Bakic in the year 1719, which again refers to an earlier manuscript of the Bishop Petar of the year 1374, immigrants brought this breed into the homeland. Prof. Stjepan Romic started the systematic breeding of the Croatian Shepherd Dog in the year 1935. The breed was first publicly presented at the first state dog show on 29th and 30th of October 1949 in Zagreb. Dr. Otto Rohr wrote the first breed standard in the year 1951. The standard was published by the FCI on 31st of January 1969.",
+      "temperament": "The Croatian Shepherd Dog has a lively temperament and balanced disposition; it is fond of and devoted to his owner. He must neither be aggressive nor nervous and has to be interested in everything that happens in his surroundings. This breed has an inherited sense for the work with domestic animals. The characteristics of this breed are astuteness, courage, liveliness, endurance, patience and level-headedness during work. The breed is easy to train. HEAD The head shape like a blunt wedge. The skull and muzzle lines are parallel. CRANIAL REGION: Skull: Seen from all sides it is harmoniously rounded. The width of the skull is not more than half of the whole length of the head. The oval shape of the skull is characteristic. The frontal furrow is not very pronounced. The superciliary arches are not pronounced. Occipital protuberance slightly pronounced. Stop: Moderately developed in depth and length. FACIAL REGION: Nose: Must not be set higher or lower than the nose bridge. The tip of the nose is rounded. The nostrils have to be well open but not too pronounced. The nose and the inside of the nostrils have to be completely black pigmented. Muzzle: Tapers towards the nose in the shape of a wedge. The nose bridge is straight and parallel with the line of the skull. The lower jaw has to be strong and harmoniously developed. Lips: Of medium thickness, tight fitting to the jaw; the visible parts are pigmented black. The labial commissure is not visible. Jaws/Teeth: The jaws are stron",
+      "general appearance": "The Croatian Shepherd Dog is a medium sized dog with a spitz-type, rustic appearance and a head with a fox-like expression with a characteristic coat and colour. He gives the impression of a proud, agile, strong, compact but on no accounts coarse dog.",
+      "size and weight": "Height at the withers: Males: 45–50 cm. Females: 43–48 cm. Height difference of +/- 3 cm in males and females of excellent type and conformation is tolerated."
+    },
+    "akc_text": {
+      "Summary": "The Croatian Sheepdog is an agile, helpful and humble shepherd dog, self-reliant to his owner, brave and trustworthy. He is the true master of his flock, often running through the back of the herd to get to the point of intervention as soon as possible.",
+      "Coat": "Hair: Profuse, dense, relatively soft of good quality, this means that it is neither woolly nor harsh to the touch. It consists of a topcoat and an undercoat. The topcoat is wavy to curly with a length of 6-14 cm; it is a stand off and elastic coat. There must be no parting on the back.¿The undercoat is dense, compact and soft; together with the topcoat it forms an excellent protecting cover for the dog. Long hair to be found on the neck (mane), on the back, on the croup, the rib area, on the back part of the forearms (fringes), trousers on the hind legs (culottes) as well as on the tail (flag), unless the tail is short. The longest coat is at the culottes and near the root of the tail. At the parting between the short hair on forehead and the longer hair on back of skull, length is around 3,5 cm.¿The short hair is straight with a length of 1¿1,7 cm. It is on the muzzle, the forehead, on the ears, around the eyes, on the cheeks, on the front part of the forelegs and also on Carpus and Metacarpus. On the hind legs the hair is short on the feet and from the Metatarsus to the hock. Females usually have slightly shorter hair and less profuse coat than males.¿Color: The color is black. A few white hairs, evenly spread over the basic color (provided they are hardly visible) are allowed. White strands as well as body or leg coat, which is completely inter weaved with white hair is not permitted. White marking on the chest is permitted, provided it is small (maximum 5 cm.). White markings on any other body parts are not allowed. The undercoat is definitely black. During the shedding of the coat, the undercoat often goes greyish or sometimes even shows a brown tinge, which is not a fault.",
+      "General Appearance": "The Croatian Sheepdog is a medium-sized dog with a spitz-type, rustic appearance and a head with a fox-like expression with a characteristic coat and color. He gives the impression of a proud, agile, strong, compact but on no accounts coarse dog."
+    }
+  },
+  "_review_notes": "W2 writer 2026-12-24: height_cm widened to include FCI's stated +/-3 cm tolerance (dogs 45-50, bitches 43-48 -> 40-53). weight_kg is AKC (FCI gives none). AKC page states only 'overall healthy breed'; no health entries.\nAgent review 2026-12-24: 0 fixed, 0 removed, 0 conflicts resolved. all items checked against sources; no changes"
+}

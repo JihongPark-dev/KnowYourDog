@@ -1,0 +1,87 @@
+{
+  "id": "romanian_raven_shepherd",
+  "status": "verified",
+  "reviewed_by": "JihongPark-dev (owner sign-off after agent line-by-line review, D-012/D-028/D-034)",
+  "reviewed_on": "2026-12-24",
+  "sources": {
+    "fci": {
+      "title": "FCI breed standard No. 373: Ciobănesc Românesc Corb",
+      "url": "https://www.fci.be/Nomenclature/Standards/373g02-en.pdf"
+    }
+  },
+  "facts": {
+    "origin": {
+      "value": "Romania (southern Carpathians)",
+      "src": [
+        "fci"
+      ]
+    },
+    "bred_for": {
+      "value": "Herding dog for sheep and cattle, and guardian",
+      "src": [
+        "fci"
+      ]
+    },
+    "height_cm": {
+      "value": [65, 80],
+      "src": [
+        "fci"
+      ],
+      "auto": true
+    },
+    "coat": {
+      "value": "Long, flat, rough coat (7-10 cm) with a mane and dense undercoat; black or mostly black, with white on chest and legs",
+      "src": [
+        "fci"
+      ]
+    },
+    "temperament": {
+      "value": "Calm, obedient and attached to its family; wary of strangers",
+      "src": [
+        "fci"
+      ]
+    }
+  },
+  "health": [],
+  "fun_facts": [
+    {
+      "text": "Locals have called it 'Raven' for generations because of its mostly black coat.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "It developed in the southern Carpathians and nearby areas such as Dambovita, Arges, Prahova and Brasov.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "It is brave enough to take on bears and wolves, and its deep bark carries a long way.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "Its black coat can turn reddish after a long sunny summer, and show judges are told not to penalise this.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "Although it comes from a fairly small area, its population there is large.",
+      "src": [
+        "fci"
+      ]
+    }
+  ],
+  "_review_notes": "Phase B (FCI-only) draft 2026-12-24: levels only from RKC bands, lifespan left out (D-028). Weight: FCI says only 'in proportion to height', left out. Agent review 2026-12-24: 0 fixed, 0 removed, 0 conflicts resolved. All facts, sizes and fun facts checked against FCI text.",
+  "_extracted": {
+    "fci": {
+      "brief historical summary": "Romanian Raven Shepherd Dog is a natural breed which was formed in the area of Meridional Carpathian Mountains and in the sub Carpathian regions (Dambovita, Arges, Prahova, and Brasov). In these regions, the breed is highly appreciated and successfully used for defending flocks and as a watchdog for households. This dog has been known for generations and called “Raven” because of his predominantly black coat. Although his habitat is relatively limited, due to his qualities the existing population is numerous.",
+      "temperament": "Balanced, calm with a well developed guardian instinct, obedient and attached to his masters. It is diffident towards strangers. Very good guardian for livestock, courageous and capable to fight against predators (bear, wolf). His bark is loud, profound and can be heard from a great distance.",
+      "general appearance": "Large sized dog, towering, courageous and proud. Sexual dimorphism is well marked, the males being stronger, larger in size than the females. The coat is black or predominantly black, more than 80%, with white marks on the chest and limbs.",
+      "size and weight": "Height at the withers: Males: 70-80 cm. Females: 65-75 cm. Weight: In proportion to height."
+    }
+  }
+}

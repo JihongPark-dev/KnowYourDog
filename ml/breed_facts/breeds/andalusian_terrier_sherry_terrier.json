@@ -1,0 +1,94 @@
+{
+  "id": "andalusian_terrier_sherry_terrier",
+  "status": "verified",
+  "reviewed_by": "JihongPark-dev (owner sign-off after agent line-by-line review, D-012/D-028/D-034)",
+  "reviewed_on": "2026-12-24",
+  "sources": {
+    "fci": {
+      "title": "FCI breed standard No. 371: Ratonero Bodeguero Andaluz",
+      "url": "https://www.fci.be/Nomenclature/Standards/371g03-en.pdf"
+    }
+  },
+  "facts": {
+    "origin": {
+      "value": "Spain",
+      "src": [
+        "fci"
+      ],
+      "auto": true
+    },
+    "bred_for": {
+      "value": "Ratting terrier for all vermin; also used on rabbit and hare",
+      "src": [
+        "fci"
+      ]
+    },
+    "height_cm": {
+      "value": [35, 45],
+      "src": [
+        "fci"
+      ]
+    },
+    "weight_kg": {
+      "value": [8.0, 12.0],
+      "src": [
+        "fci"
+      ],
+      "auto": true
+    },
+    "temperament": {
+      "value": "Happy, curious, affectionate, bold and loyal",
+      "src": [
+        "fci"
+      ]
+    },
+    "coat": {
+      "value": "Very short, dense coat; mostly white with black patches on the head and tan points",
+      "src": [
+        "fci"
+      ]
+    }
+  },
+  "health": [],
+  "fun_facts": [
+    {
+      "text": "It descends from old Smooth Fox Terrier lines brought to Jerez in the 1800s by British firms in the wine trade between Britain and Jerez.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "Those imported terriers mixed with local village dogs and were bred to hunt the rats that swarmed through ports, sherry cellars, stables and tanneries.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "Its mainly white coat with black and tan patches was chosen so the dogs stayed easy to spot in dark cellars and warehouses.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "Good examples are still easy to find around Jerez in sherry country, and the breed has spread from Andalusia to the rest of Spain.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "Its standard calls it extremely clean and suited to any climate.",
+      "src": [
+        "fci"
+      ]
+    }
+  ],
+  "_review_notes": "B00 writer 2026-12-24 (Phase B, FCI-only): height widened to FCI incl. its tolerance (males 37-43, females 35-41, 2 cm more tolerated -> [35, 45]); weight kept (FCI 8-12 kg). No AKC page, so lifespan left out (D-028); levels left out (no AKC/RKC ratings). Agent review 2026-12-24 (R-B00): 0 fixed, 0 removed, 0 conflicts resolved. Height [35, 45] (+2 cm one-sided) and weight [8, 12] match the FCI; fun facts check out.",
+  "_extracted": {
+    "fci": {
+      "brief historical summary": "This breed descends from old Smooth Fox Terrier lines, introduced by British wine import companies involved in wine commerce between the UK and Jerez (Spain) during the XIX century. These dogs blended in with native breeds from villages of that region. They were bred with a natural predisposition to hunt rodents which were abundant in commercial ports, wine cellars, warehouses, stables and tanneries. Right from their origin they were always considered as a pure breed and so they have been bred, developing a prominent homogeneity. Almost uniform white colour with black and tan patches was selected to be easily visible in the darkness of the above-mentioned places. Excellent examples of the breed can be easily found in sherry wine region in the surroundings of Jerez, but also all over Andalucia, and then they have been spread to rest of Spain.",
+      "temperament": "Happy, inquisitive, affectionate, bold and brave, with excellent temperament. Outstanding functionalities, toughness and aptitude hunting rodents. This breed is also a loyal companion, an ideal pet, suitable for all types of climates, and extremely clean.",
+      "general appearance": "Medium-sized dog of medium proportions. Female proportionally more elongated than male. White colour with black and tan patches on a thin and tight skin that allows to perceive an athletic but light appearance that allows him to express his restlessness and joy with agile and coordinated turns and jumps. The coat is very short.",
+      "size and weight": "Height at the withers: Males: 37 to 43 cm, being ideal 40 cm. Females: 35 to 41 cm, being ideal 38 cm. Two more centimetres are tolerated in both sexes, but only if the dos is harmonious and free of faults. Weight: 10 to 12 kg for males. 8 to 10 kg for females."
+    }
+  }
+}

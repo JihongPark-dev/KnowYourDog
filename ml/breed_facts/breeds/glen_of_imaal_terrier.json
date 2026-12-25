@@ -1,0 +1,229 @@
+{
+  "id": "glen_of_imaal_terrier",
+  "status": "verified",
+  "reviewed_by": "JihongPark-dev (owner sign-off after agent line-by-line review, D-012/D-028/D-034)",
+  "reviewed_on": "2026-12-24",
+  "sources": {
+    "fci": {
+      "title": "FCI breed standard No. 302: Irish Glen Of Imaal Terrier",
+      "url": "https://www.fci.be/Nomenclature/Standards/302g03-en.pdf"
+    },
+    "rkc": {
+      "title": "The Royal Kennel Club: Glen of Imaal Terrier breed information",
+      "url": "https://www.royalkennelclub.com/search/breeds-a-to-z/breeds/terrier/glen-of-imaal-terrier/"
+    },
+    "ckc": {
+      "title": "Canadian Kennel Club: Glen of Imaal Terrier breed information",
+      "url": "https://www.ckc.ca/en/breed/glen-of-imaal-terrier/"
+    },
+    "akc": {
+      "title": "American Kennel Club: Glen of Imaal Terrier breed information",
+      "url": "https://www.akc.org/dog-breeds/glen-of-imaal-terrier/"
+    }
+  },
+  "facts": {
+    "origin": {
+      "value": "Ireland",
+      "src": [
+        "fci"
+      ],
+      "auto": true
+    },
+    "bred_for": {
+      "value": "Farm terrier, bred to hunt badger and fox and keep down rats",
+      "src": [
+        "fci"
+      ]
+    },
+    "lifespan_years": {
+      "value": [10, 15],
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "height_cm": {
+      "value": [31.8, 35.6],
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "weight_kg": {
+      "value": [14.5, 18.1],
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "barking": {
+      "value": "low",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "grooming": {
+      "value": "moderate",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "energy": {
+      "value": "moderate",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "shedding": {
+      "value": "low",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "trainability": {
+      "value": "moderate",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "temperament": {
+      "value": "Gentle and docile, but game and brave when needed",
+      "src": [
+        "fci"
+      ]
+    },
+    "coat": {
+      "value": "Medium-length harsh coat over a soft undercoat; blue brindle or wheaten",
+      "src": [
+        "fci"
+      ]
+    }
+  },
+  "health": [
+    {
+      "condition": "Recommended health screening",
+      "note": "Breeding dogs of this breed are recommended to have: DNA test for progressive retinal atrophy (PRA (crd3); Eye testing using the BVA/KC/ISDS Eye Scheme. Ask the breeder for results.",
+      "src": [
+        "rkc"
+      ],
+      "auto": true
+    },
+    {
+      "condition": "Hip dysplasia and cone-rod dystrophy",
+      "note": "Commonly reported screening concerns; the club recommends hip, elbow and eye checks plus DNA tests for DM and PRA-crd3, and avoiding strain on the front legs in the first nine months.",
+      "src": [
+        "akc"
+      ]
+    }
+  ],
+  "fun_facts": [
+    {
+      "text": "It is named after the remote Glen of Imaal in County Wicklow, Ireland.",
+      "src": [
+        "rkc",
+        "akc"
+      ]
+    },
+    {
+      "text": "Glens are said to have worked as 'turnspit' dogs, running in a wheel that turned meat over the fire.",
+      "src": [
+        "akc",
+        "ckc"
+      ]
+    },
+    {
+      "text": "Until 1966 an Irish Glen could not become a champion without first passing a working test against a badger.",
+      "src": [
+        "rkc",
+        "ckc"
+      ]
+    },
+    {
+      "text": "The breed won Irish Kennel Club recognition in 1934, at the St Patrick's Day show in Dublin.",
+      "src": [
+        "rkc"
+      ]
+    },
+    {
+      "text": "The farmers of the glen descended from soldiers given land there for serving the British Crown.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "It is one of Ireland's four native terriers and may share ancestors with the Wheaten, Kerry and Irish Terriers.",
+      "src": [
+        "ckc",
+        "rkc"
+      ]
+    },
+    {
+      "text": "Puppies can be born blue, wheaten or reddish, and their darker markings fade as they grow up.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "It is said to be less excitable than most terriers, but always ready to give chase.",
+      "src": [
+        "fci",
+        "akc"
+      ]
+    }
+  ],
+  "_review_notes": "W3 2026-12-24: Sizes from AKC (FCI gives only a male maximum of 35.5 cm / 16 kg).\nAgent review 2026-12-24: 0 fixed, 0 removed, 0 conflicts resolved. All items checked.",
+  "_extracted": {
+    "fci": {
+      "brief historical summary": "Like many dogs in the Terrier group, not really appreciated by gentlemen sportsmen before the middle of the 19th century, the Irish Glen of Imaal is an old breed which was simply ignored for a long time, rather than the result of later breed experiments. He is very much a local dog, confined to the bleak area of the Glen of Imaal. The farmers of this area, who were descended from soldiers given land in the 16th and 17th centuries as payment for service rendered to the British Crown, had to utilize their natural cunning and dexterity to survive in this harsh terrain. A dog, who could not pull his weight in the day-to-day struggle for existence would not be tolerated. So he had to spend long hours propelling dog wheels and was often pitted against other dogs in the dubious sport of dog fighting, customs now disappeared. Before the Irish Glen of Imaal Terrier became known at dog shows, he had evolved through generations of hard work into the strong sturdy dog we know today. The Irish Kennel Club gave official recognition to the breed in 1934 and a club to promote its interests was soon formed.",
+      "temperament": "Active, agile and silent when working. Game and spirited with great courage when called upon, otherwise gentle and docile, who oozes personality; his loyal and affectionate nature makes him a very acceptable house dog and companion. The Irish Glen of Imaal is said to be less easily excited than other terriers, though he is always ready to give chase when called on.",
+      "general appearance": "Medium sized with medium length coat, great strength with the impression of maximum substance for the size of the dog. IMPORTANT PROPORTION : Body longer than high and low to the ground.",
+      "size and weight": "Height at the withers: Dogs: 14 inches (35,5 cm) is the maximum. Bitches: Accordingly less. Weight: Dogs: 35 lbs (16kg). Bitches Accordingly less."
+    },
+    "rkc": {
+      "Size": "Small",
+      "Exercise": "Up to 1 hour per day",
+      "Grooming": "More than once a week",
+      "Coat length": "Medium",
+      "Sheds": "No",
+      "Lifespan": "Over 10 years",
+      "Town or country": "Country"
+    },
+    "rkc_text": [
+      "One of the native Irish Breeds, the Glen of Imaal was developed as a badger hunter in the glen in County Wicklow from which it takes its name. A terrier of this type had been known in that locality since the 17th century: low to ground, fearless and tenacious, strong and substantial – these qualities are seen in the modern breed.",
+      "The Glen was recognised by the Irish Kennel Club at Dublin's St Patrick's Day show in 1934 where they were shown in Any Variety and gained breed classes at the same show in 1935.",
+      "In Ireland, until the banning of badger trials in 1966, the Glen had to obtain a working certificate to prove its courage and gameness, before it could achieve the title of Champion – to ensure that the working characteristics of the breed were being maintained.",
+      "It is thought that the Glen might share its ancestry with the Soft Coated Wheaten, Kerry and Irish Terriers.",
+      "Dogs originally bred and used for hunting vermin. 'Terrier' comes from the Latin word Terra, meaning earth. This hardy collection of dogs were selectively bred to be extremely brave and tough, and to pursue fox, badger, rat and otter (to name but a few) above and below ground. Dogs of terrier type have been known here since ancient times, and as early as the Middle Ages, these game breeds were portrayed by writers and painters.",
+      "Non-breed-standard colour means that the colour is not accepted within the breed standard and whilst some dogs within the breed may be this colour it is advised to only select a dog that fits within the breed standards for all points.",
+      "Colour is only one consideration when picking a breed or individual dog, health and temperament should always be a priority over colour.",
+      "You can also view the inbreeding coefficient calculation for a puppy's parents, or for a dog you're thinking of breeding from.",
+      "You can read more about the breeding for health framework here, and watch this space as we update and progress this framework to apply to your breed",
+      "Currently no points of concern specific to this breed have been identified for special attention by judges, other than those covered routinely by The Kennel Club's breed standard.",
+      "There are not currently any additional breed specific restrictions in place for this breed.",
+      "Looking for a Glen Of Imaal Terrier? Explore our list of puppies and rescue dogs for sale near you.",
+      "Use our Find a Club service to locate a breed club who can offer support and advice for the breed you're interested in.",
+      "The Royal Kennel Club's Find a Puppy service connects you with breeders who have puppies available. Search our register, and let's help you find your new best friend.",
+      "At Royal Kennel Club Pet Insurance, we want you to focus on getting the best possible treatment for your dog without worrying about the cost."
+    ],
+    "ckc_text": {
+      "Summary": "North American terrier lovers are finally discovering the ragtag charms of the Glen of Imaal but, truth to tell, it’s an old breed that, until recently, had remained a well-kept secret.",
+      "Origin": "The Glen of Imaal Terrier is not a newcomer but simply an old breed that has been ignored for many years. One of Ireland’s four native terrier breeds, the Glen of Imaal Terrier dates back over 350 years. Very much a local breed, it was confined to the bleak area of the glen in Wicklow County and raised by impoverished farmers who expected the family dog to pull his weight by killing varmints and turning the meat on the family spit on a contraption called the “dog wheel.” The hardy breed was recognized by the Irish Kennel Club in the 1930s and from then until 1966, a championship could not be conferred on a Glen until the dog had passed a working test, pitting the terrier against a badger, in addition to earning conformation points. The gruesome working tests were outlawed in 1966 but the breed has retained its stout heart and bold nature.",
+      "Temperament": "Gentle and docile for the most part, the Glen of Imaal can be game, spirited and courageous when the occasion demands.",
+      "Activity Level": "This is an active and agile breed. Moderate exercise is necessary for this short-legged terrier.",
+      "Coat": "The coat is medium length and harsh in texture. There is a soft undercoat.",
+      "Colour": "Blue, Blue brindle, Wheaten",
+      "Grooming": "Brushing will take care of the coat, though some tidying up is acceptable to present a neat outline. For optimal care, and minimizing matting, stripping out the coat 2x a year is adviseable.",
+      "Training, Socialization & Breed Specific Traits": "Early training and socialization is recommended given their strength and strong-willed nature particularly as they mature. Glens are much stronger than they look."
+    },
+    "akc_text": {
+      "Summary": "Gentler, less excitable than most terriers, but still bold and spirited, the double-coated Glen of Imaal Terrier is named for one of Ireland’s most remote locales. The brave but docile Glen is a strong, no-fuss dog built for hard work.",
+      "Coat": "Medium length, of harsh texture with a soft undercoat. The coat may be tidied to present a neat outline characteristic of a rough-and-ready working terrier. Over trimming of dogs is undesirable.",
+      "General Appearance": "The Glen of Imaal Terrier, named for the region in the Wicklow Mountains of Ireland where it was developed long ago, is a medium sized working terrier. Longer than tall and sporting a double coat of medium length, the Glen possesses great strength and should always convey the impression of maximum substance for size of dog. Unrefined to this day, the breed still possesses \"antique\" features once common to many early terrier types; its distinctive head with rose or half-prick ears, its bowed forequarters with turned out feet, its unique outline and topline are hallmarks of the breed and essential to the breed type."
+    }
+  }
+}

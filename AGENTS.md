@@ -53,6 +53,8 @@ components/             UI (ui.tsx primitives, DonutChart.tsx, Themed.tsx)
 constants/Colors.ts     Theme tokens (light/dark) + ChartPalette
 lib/breed/              Breed engine: ImageNet gate + optional fine-tuned model (customModel.ts, generated), demo, postprocess, profiles
 lib/data/               Static content (foods.ts, nutrition.ts)
+lib/breed/breedCatalog.ts Breed catalog + search (D-033): data = assets/data/breed_catalog.json, generated from the AKC/RKC/CKC/FCI
+                        lists by `python -m kyd_ml.breed_catalog build` (never hand-edit; merge rules in ml/breed_catalog/merge.json)
 lib/breed/facts.ts      Breed facts lookup + mix traits (D-011); data = assets/data/breed_facts.json, generated
                         from ml/breed_facts/breeds/*.json by `python -m kyd_ml.breed_facts build` (never hand-edit);
                         drafts are auto-filled by `python -m kyd_ml.fact_sources autofill` (see ml/breed_facts/README.md)
@@ -72,6 +74,8 @@ lib/seasonal/            Seasonal safety (D-026); data = assets/data/seasonal.js
                         `python -m kyd_ml.seasonal build` (never hand-edit; see ml/seasonal/README.md)
 lib/premium/plan.ts      Free vs premium table (D-029): what each tier gets; safety is never paywalled (tested)
 lib/daily/               Daily-drip pickers (D-029): one item per local day per stream (tips, breed fun facts, ...)
+lib/quiz/                "What dog would you be?" quiz (D-032): quiz.json (hand-written questions + 52 result breeds),
+                        dogQuiz.ts matcher on breed_facts trait levels; result art prompts by `python -m kyd_ml.quiz_images`
 lib/content/             Over-the-air content (D-022/D-027): manifest checks, ContentStore (download, sha256, bundled
                         fallback); datasets + formats in lib/content/formats.json; files made by `python -m kyd_ml.publish`
 lib/dog.ts              Dog profile model (pure: breed from scan/manual, age, life stage) + lib/dogPhoto.ts

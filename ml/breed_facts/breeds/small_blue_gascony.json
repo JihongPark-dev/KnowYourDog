@@ -1,0 +1,75 @@
+{
+  "id": "small_blue_gascony",
+  "status": "verified",
+  "reviewed_by": "JihongPark-dev (owner sign-off after agent line-by-line review, D-012/D-028/D-034)",
+  "reviewed_on": "2026-12-24",
+  "sources": {
+    "fci": {
+      "title": "FCI breed standard No. 31: Petit Bleu De Gascogne",
+      "url": "https://www.fci.be/Nomenclature/Standards/031g06-en.pdf"
+    }
+  },
+  "facts": {
+    "origin": {
+      "value": "France",
+      "src": [
+        "fci"
+      ]
+    },
+    "bred_for": {
+      "value": "Hound for hunting with the gun, mainly hare; also big game",
+      "src": [
+        "fci"
+      ]
+    },
+    "height_cm": {
+      "value": [50, 58],
+      "src": [
+        "fci"
+      ],
+      "auto": true
+    },
+    "coat": {
+      "value": "Short, dense coat; black-and-white mottling gives a slate-blue look, with black patches and tan markings",
+      "src": [
+        "fci"
+      ]
+    },
+    "temperament": {
+      "value": "Calm and affectionate; obeys easily",
+      "src": [
+        "fci"
+      ]
+    }
+  },
+  "health": [],
+  "fun_facts": [
+    {
+      "text": "It is a deliberately smaller version of the Great Gascony Blue, scaled down to suit the way it is used.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "Tan spots above its eyes give it a 'four-eyed' look, called quatre-oeillé in French.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "Many have a small oval black spot on the white top of the head, typical of the breed.",
+      "src": [
+        "fci"
+      ]
+    }
+  ],
+  "_review_notes": "Phase B (FCI-only) draft 2026-12-24: levels only from RKC bands, lifespan left out (D-028). Weight: FCI gives none, left out. Thin FCI history (one sentence): 3 fun facts. Agent review 2026-12-24: 1 fixed, 0 removed, 0 conflicts resolved. Fun fact: French term spelling corrected (quatre-oeillé).",
+  "_extracted": {
+    "fci": {
+      "brief historical summary": "It is a voluntary reduction in size of the Great Gascony Blue, certainly going back to the origin of this breed and linked directly to the utilization.",
+      "temperament": "Fine nose, intent in his way of hunting, endowed with a beautiful voice; works well in a pack. Character calm and affectionate. Obeys orders easily.",
+      "general appearance": "Medium sized hound; well proportioned, distinguished.",
+      "size and weight": "Height at withers: Males: 52 to 58 cm. Females: 50 to 56 cm."
+    }
+  }
+}

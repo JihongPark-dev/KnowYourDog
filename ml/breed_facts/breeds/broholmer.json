@@ -1,0 +1,155 @@
+{
+  "id": "broholmer",
+  "status": "verified",
+  "reviewed_by": "JihongPark-dev (owner sign-off after agent line-by-line review, D-012/D-028/D-034)",
+  "reviewed_on": "2026-12-24",
+  "sources": {
+    "fci": {
+      "title": "FCI breed standard No. 315: Broholmer",
+      "url": "https://www.fci.be/Nomenclature/Standards/315g02-en.pdf"
+    },
+    "akc": {
+      "title": "American Kennel Club: Broholmer breed information",
+      "url": "https://www.akc.org/dog-breeds/broholmer/"
+    }
+  },
+  "facts": {
+    "origin": {
+      "value": "Denmark",
+      "src": [
+        "fci"
+      ],
+      "auto": true
+    },
+    "bred_for": {
+      "value": "Guard dog and companion; once a stag-hunting dog",
+      "src": [
+        "fci"
+      ]
+    },
+    "height_cm": {
+      "value": [69.9, 74.9],
+      "src": [
+        "akc"
+      ]
+    },
+    "weight_kg": {
+      "value": [40.0, 70.0],
+      "src": [
+        "fci"
+      ],
+      "auto": true
+    },
+    "lifespan_years": {
+      "value": [8, 10],
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "barking": {
+      "value": "low",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "grooming": {
+      "value": "low",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "energy": {
+      "value": "low",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "shedding": {
+      "value": "moderate",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "trainability": {
+      "value": "moderate",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "temperament": {
+      "value": "Calm, friendly and self-assured, yet watchful",
+      "src": [
+        "fci"
+      ]
+    },
+    "coat": {
+      "value": "Short, close-lying coat with undercoat; yellow or red (with or without a black mask) or black",
+      "src": [
+        "fci"
+      ]
+    }
+  },
+  "health": [],
+  "fun_facts": [
+    {
+      "text": "The breed is named after Chamberlain Sehested of Broholm, who built up the pure-bred dogs at the end of the 18th century.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "In the Middle Ages this type was used to hunt stag; later it mainly guarded large farms and manor houses.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "It almost died out after the Second World War. From about 1975 a group backed by the Danish Kennel Club worked to revive it.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "Around 1800 it was nicknamed 'the butcher's dog', as it was often seen lying in the doorways of butcher shops.",
+      "src": [
+        "akc"
+      ]
+    },
+    {
+      "text": "The first Broholmer brought to the United States, a dog named Honor, arrived in June 2009.",
+      "src": [
+        "akc"
+      ]
+    },
+    {
+      "text": "It is also known as the Danish Mastiff.",
+      "src": [
+        "akc"
+      ]
+    },
+    {
+      "text": "Despite its size it loves to snuggle and would rather sit on you than next to you; it seems to underestimate how big it is.",
+      "src": [
+        "akc"
+      ]
+    }
+  ],
+  "_extracted": {
+    "fci": {
+      "brief historical summary": "As a type this breed has been known since the Middle Ages, when it was used for hunting (stag- hunting). Later it was used mainly as guard dog for large farms and manors. At the end of the 18th century these dogs were pure- bred and increased in number thanks to the Chamberlain Sehested of Broholm, from whom the breed has inherited its name. After the Second World War the breed became almost extinct, but around 1975 a group of committed people - later organized as « The Society for Reconstruction of the Broholmer Breed » - supported by the Danish Kennel Club, began the work of reviving the breed.",
+      "temperament": "Calm, good tempered, friendly, yet watchful. Must show great self-confidence.",
+      "general appearance": "A Mastiff-type of dog of large size, rectangular and strongly built, with a composed and powerful movement. Its appearance is dominated by the powerful forequarters. The head is massive and wide, the neck is sturdy with some loose skin, the chest is broad and deep. The dogs must show a distinct gender identity. The males must be distinctly masculine and the females distinctly feminine. At rest the head is carried rather low and stooping, and the tail is hanging down sabre-like. When moving, the tail is carried higher, but not over the topline. When the dog is attentive or aroused, the head is carried higher and the tail is raised above horizontal.",
+      "size and weight": "Height at withers: Male: ca 75 cm, weight 50 - 70 kg. Bitch: ca 70 cm, weight 40 - 60 kg."
+    },
+    "akc_text": {
+      "Summary": "Calm, good-natured, yet watchful and confident, the Broholmer hails from Denmark and makes a great family companion."
+    }
+  },
+  "_review_notes": "W2 writer 2026-12-24: height_cm switched to AKC (27.5-29.5 in): FCI gives only approximate single heights per sex (ca 75 / ca 70 cm), not a range. weight_kg stays FCI (dogs 50-70, bitches 40-60).\nAgent review 2026-12-24: 0 fixed, 0 removed, 0 conflicts resolved. all items checked against sources; no changes"
+}

@@ -1,0 +1,162 @@
+{
+  "id": "tornjak",
+  "status": "verified",
+  "reviewed_by": "JihongPark-dev (owner sign-off after agent line-by-line review, D-012/D-028/D-034)",
+  "reviewed_on": "2026-12-24",
+  "sources": {
+    "fci": {
+      "title": "FCI breed standard No. 355: Tornjak",
+      "url": "https://www.fci.be/Nomenclature/Standards/355g02-en.pdf"
+    },
+    "akc": {
+      "title": "American Kennel Club: Tornjak breed information",
+      "url": "https://www.akc.org/dog-breeds/tornjak/"
+    }
+  },
+  "facts": {
+    "origin": {
+      "value": "Bosnia and Herzegovina and Croatia",
+      "src": [
+        "fci"
+      ],
+      "auto": true
+    },
+    "bred_for": {
+      "value": "Mountain livestock guardian and farmyard guard dog",
+      "src": [
+        "fci"
+      ]
+    },
+    "height_cm": {
+      "value": [58.0, 72.0],
+      "src": [
+        "fci"
+      ]
+    },
+    "lifespan_years": {
+      "value": [12, 14],
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "weight_kg": {
+      "value": [28.1, 49.9],
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "barking": {
+      "value": "moderate",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "grooming": {
+      "value": "low",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "energy": {
+      "value": "moderate",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "shedding": {
+      "value": "high",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "trainability": {
+      "value": "moderate",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "temperament": {
+      "value": "Calm, friendly, devoted and courageous; a fierce guardian",
+      "src": [
+        "fci"
+      ]
+    },
+    "coat": {
+      "value": "Long, thick, coarse topcoat with a mane, breeches and heavy tail, short on the face and legs",
+      "src": [
+        "fci"
+      ]
+    }
+  },
+  "health": [],
+  "fun_facts": [
+    {
+      "text": "Its name comes from 'tor', a local word for a pen for sheep and cattle.",
+      "src": [
+        "akc"
+      ]
+    },
+    {
+      "text": "It was first registered as 'Kanis Montanus', meaning mountain dog, before locals' name Tornjak took over.",
+      "src": [
+        "akc"
+      ]
+    },
+    {
+      "text": "Written records from 1067 and 1374 mention this shepherd dog of Bosnia and Herzegovina and Croatia.",
+      "src": [
+        "fci",
+        "akc"
+      ]
+    },
+    {
+      "text": "Nearly extinct, it was rescued from about 1972, with continuous pure breeding from 1978.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "The standard says a Tornjak guarding property cannot be bribed by strangers.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "It learns fast and remembers what it is taught for a long time.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "The AKC says studies point to an ancestry linked to the Tibetan Mastiff or the region of modern Iran.",
+      "src": [
+        "akc"
+      ]
+    },
+    {
+      "text": "The AKC credits its tough native surroundings for a sturdy watchdog that gets by on little food and simple shelter.",
+      "src": [
+        "akc"
+      ]
+    }
+  ],
+  "_review_notes": "W6 2026-12-24: height_cm fixed to FCI 65-70/60-65 cm +/- 2 -> [58, 72] (autofill had [60, 70] without the tolerance). Agent review 2026-12-24: 1 fixed, 0 removed, 0 conflicts resolved. Reworded copied watchdog phrase.",
+  "_extracted": {
+    "fci": {
+      "brief historical summary": "The almost extinct descendants of genetically homogeneous, native archaic types of shepherd dogs have been the foundation stock for the re-creation of the breed “Tornjak”. The dogs belonging to the original stock had been dispersed in mountain areas of Bosnia and Herzegovina and Croatia and their surrounding valleys. The major historical dates are the years 1067 and 1374. Written documents from these periods mention the Bosnian-Herzegovinian- Croatian breed for the first time. The research about their historical and more recent existence and then a systematic salvation from extinction started simultaneously in Croatia and Bosnia and Herzegovina around 1972 and continuous pure blood breeding began in 1978. Nowadays, the breed population consists of numerous, purebred dogs selected during a series of generations dispersed throughout Bosnia and Herzegovina and Croatia.",
+      "temperament": "Of steady disposition, friendly, courageous, obedient, intelligent, full of dignity and self-confidence. Fierce in guarding property entrusted to him, cannot be bribed and is suspicious of strangers. Devoted to his master and very calm in his presence. Very affectionate towards persons living in his immediate vicinity. Learns quickly and keeps this in his memory for a long time, gladly performs tasks assigned to him. He is easy to train. HEAD Elongated. The ratio between the skull and the muzzle is 1:1. Shorter muzzle can be accepted. CRANIAL REGION: The upper lines of the skull and muzzle are divergent. Supra-orbital arches are slightly visible. The hind part of the skull is elongated but moderately wide. The area from supra-orbital arches to the occiput is flat. The occipital protuberance is very slight. Stop: Slightly pronounced. FACIAL REGION: Nose: Large with sufficiently wide nostrils. Should have dark pigmentation. Pigmentation in harmony with the colour of the coat. Depigmentation is not allowed. Muzzle: Rectangular. The bridge of the nose is perfectly straight. Lips: Tight fitting with dark pigmentation. Jaws/teeth: Jaws are very long and strong. Perfect scissor bite with full dentition. EYES: Almond shaped, close fitting lids, dark colour. Dark pigmentation on edges of eyelids. EARS: Of medium size, triangular, folded and pendant, set rather high. Carried close to the cheeks. With shorter hair.",
+      "general appearance": "The Tornjak is a large and powerful dog, well - proportioned and agile. The shape of the body is almost square. The bone is not light, but nevertheless not heavy nor coarse. He is strong, harmonious and well balanced when standing and moving. His coat is long and thick.",
+      "size and weight": "Height at withers: Males: 65 - 70 cm Females: 60 – 65 cm With a tolerance of +/- 2cm"
+    },
+    "akc_text": {
+      "Summary": "The Tornjak is of steady disposition, friendly, courageous, obedient, intelligent, and full of dignity and self-confidence. Fierce in guarding property entrusted to him, he cannot be bribed and is suspicious of strangers. He is devoted to his master, very calm in his presence and very affectionate towards the people living in his immediate vicinity."
+    }
+  }
+}

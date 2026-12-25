@@ -1,0 +1,56 @@
+{
+  "id": "great_anglo_french_white_orange_hound",
+  "status": "verified",
+  "reviewed_by": "JihongPark-dev (owner sign-off after agent line-by-line review, D-012/D-028/D-034)",
+  "reviewed_on": "2026-12-24",
+  "sources": {
+    "fci": {
+      "title": "FCI breed standard No. 324: Grand Anglo-Français Blanc Et Orange",
+      "url": "https://www.fci.be/Nomenclature/Standards/324g06-en.pdf"
+    }
+  },
+  "facts": {
+    "origin": {
+      "value": "France",
+      "src": [
+        "fci"
+      ],
+      "auto": true
+    },
+    "bred_for": {
+      "value": "Scent hound",
+      "src": [
+        "fci"
+      ]
+    },
+    "height_cm": {
+      "value": [60.0, 70.0],
+      "src": [
+        "fci"
+      ],
+      "auto": true
+    },
+    "coat": {
+      "value": "Short, not too thick coat; white with lemon or orange (not too dark)",
+      "src": [
+        "fci"
+      ]
+    }
+  },
+  "health": [],
+  "fun_facts": [
+    {
+      "text": "Its head shows more English blood than that of its tricolour cousin, the Great Anglo-French Tricolour Hound.",
+      "src": [
+        "fci"
+      ]
+    }
+  ],
+  "_review_notes": "Phase B writer 2026-12-24 (FCI-only breed, D-033/D-034): levels only from RKC where present; lifespan left out (no AKC). Height [60, 70] from FCI. Thin source: the FCI standard has no history or temperament section; 1 fun fact, temperament left out. Weight: FCI gives none. Agent review 2026-12-24: 0 fixed, 0 removed, 0 conflicts resolved. Height [60, 70] and fun fact match FCI.",
+  "_extracted": {
+    "fci": {
+      "general appearance": "Quite a strong dog, powerful, showing more English blood in his head than his tricolour colleague.",
+      "size and weight": "Height at the withers: 60 cm to 70 cm."
+    }
+  }
+}

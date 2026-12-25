@@ -1,7 +1,7 @@
 """
 Merge all downloaded sources into one de-duplicated, labeled manifest.
 
-    python -m kyd_ml.build_manifest [--min-per-breed 60]
+    python -m kyd_ml.build_manifest [--min-per-breed 15]
 
 Outputs (in ml/data/):
   manifest.csv   one row per kept image: path, breed_id, split, source, license, url, md5, phash, w, h
@@ -38,11 +38,11 @@ def split_for(md5: str) -> str:
 
 def main() -> None:
     ap = argparse.ArgumentParser()
-    ap.add_argument("--min-per-breed", type=int, default=60, help="breeds below this are excluded from training")
+    ap.add_argument("--min-per-breed", type=int, default=15, help="breeds below this are excluded from training (D-035)")
     ap.add_argument("--sources", default=",".join(SOURCE_PRIORITY))
     args = ap.parse_args()
 
-    tax = Taxonomy()
+    tax = Taxonomy(catalog=True)
     raw_root = DATA / "raw"
     wanted = [s for s in SOURCE_PRIORITY if s in args.sources.split(",")]
 

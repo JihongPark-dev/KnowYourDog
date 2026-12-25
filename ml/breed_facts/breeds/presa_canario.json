@@ -1,0 +1,158 @@
+{
+  "id": "presa_canario",
+  "status": "verified",
+  "reviewed_by": "JihongPark-dev (owner sign-off after agent line-by-line review, D-012/D-028/D-034)",
+  "reviewed_on": "2026-12-24",
+  "sources": {
+    "fci": {
+      "title": "FCI breed standard No. 346: Presa Canario",
+      "url": "https://www.fci.be/Nomenclature/Standards/346g02-en.pdf"
+    },
+    "akc": {
+      "title": "American Kennel Club: Presa Canario breed information",
+      "url": "https://www.akc.org/dog-breeds/presa-canario/"
+    }
+  },
+  "facts": {
+    "origin": {
+      "value": "Spain (Canary Islands)",
+      "src": [
+        "fci"
+      ]
+    },
+    "bred_for": {
+      "value": "Guard dog, bred to protect farms and work cattle",
+      "src": [
+        "fci",
+        "akc"
+      ]
+    },
+    "weight_kg": {
+      "value": [40, 57],
+      "src": [
+        "fci"
+      ]
+    },
+    "lifespan_years": {
+      "value": [9, 11],
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "barking": {
+      "value": "moderate",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "grooming": {
+      "value": "low",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "energy": {
+      "value": "low",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "shedding": {
+      "value": "moderate",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "trainability": {
+      "value": "moderate",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "height_cm": {
+      "value": [57, 66],
+      "src": [
+        "fci"
+      ]
+    },
+    "temperament": {
+      "value": "Calm, self-confident, devoted to family and wary of strangers",
+      "src": [
+        "fci"
+      ]
+    },
+    "coat": {
+      "value": "Short, coarse, flat coat with little or no undercoat; brindle, fawn or black, and fawns and brindles always wear a black mask",
+      "src": [
+        "fci"
+      ]
+    }
+  },
+  "health": [],
+  "fun_facts": [
+    {
+      "text": "The name means 'Canary dog of prey'; the breed comes from Tenerife and Gran Canaria in the Canary Islands.",
+      "src": [
+        "akc",
+        "fci"
+      ]
+    },
+    {
+      "text": "It is believed to descend from the majorero, a pre-Hispanic island dog, crossed with mastiff-type dogs brought to the islands.",
+      "src": [
+        "fci",
+        "akc"
+      ]
+    },
+    {
+      "text": "Old municipal registers from the 16th and 17th centuries describe these dogs guarding and protecting cattle.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "After German Shepherds, Dobermans and Great Danes arrived on the islands, interest faded and the breed nearly vanished.",
+      "src": [
+        "akc"
+      ]
+    },
+    {
+      "text": "Rebuilding the nearly extinct breed began in the early 1970s, and Tenerife breeders formed an association in 1982 to revive it.",
+      "src": [
+        "akc"
+      ]
+    },
+    {
+      "text": "It is known for a low, deep bark.",
+      "src": [
+        "fci",
+        "akc"
+      ]
+    },
+    {
+      "text": "In January 2024 the breed's AKC name was shortened from Perro de Presa Canario to Presa Canario.",
+      "src": [
+        "akc"
+      ]
+    }
+  ],
+  "_review_notes": "autofill height [7.0, 66.0] from ['fci'] was misparsed (tolerance read as a bound); removed, re-check the source W5 2026-12-24: height set from FCI (males 61-66, females 57-62 cm); weight corrected to FCI both sexes (males 45-57, females 40-50 kg; autofill had males only). Agent review 2026-12-24: 1 fixed, 0 removed, 0 conflicts resolved. Coat: black mask applies to fawn and brindle dogs only (FCI). Sizes verified (FCI 57-66 cm, 40-57 kg; no tolerance in the standard).",
+  "_extracted": {
+    "fci": {
+      "brief historical summary": "A molossoid type dog, originating from Tenerife and Gran Canaria (Canary Islands). It is believed to be the result of matings between the “majorero”, a prehispanic dog indigenous to these islands, and other molossoids introduced to the Canary Islands. These matings produced an ethnical group of catch dogs, of medium size, brindle, fawn or black with white marking, with a specific molossoid morphology but yet agile and powerful, having a strong temperament, robust and lively, loyal character. During the XVI and XVII centuries, the number of these dogs increased considerably and numerous references to them in pre- Conquest historical texts, especially in the “ Cedularios del Cabildo ” (municipal registers), which explain their duties essentially as guard dogs and protectors of cattle.",
+      "temperament": "Severe look ; attentive expression. Especially suited to guarding and traditionally used for herding cattle. Balanced temperament and very self-confident. Low and deep bark. Obedient and docile with family members, very devoted to its master, but can be suspicious of strangers. Confident attitude, noble and a little distant. When alert, the stance is firm with a vigilant attitude.",
+      "general appearance": "A medium-sized molossoid dog, with a rectilinear profile and black mask. Robust and well-proportioned.",
+      "coat": "Hair: Short, coarse, flat with no undercoat (it can appear on neck and on back of the thighs). Rather coarse to the touch. Very short and fine on the ears; slightly longer on the withers and on the back of thighs. Colour: All shades of brindle up to sand color. All shades of fawn up to sand base color. Black . White marks are acceptable on the chest, around the neck or throat, forefeet and hind feet, but these should be kept to a minimum. The mask is always black (in fawn and brindle specimens) and should not spread above eye level.",
+      "size and weight": "Height at the withers: Males: 61 - 66 cm. Females: 5 7 - 62 cm. Weight: Medium: Males: 45 to 57 kg Females: 40 to 5 0 kg"
+    },
+    "akc_text": {
+      "Summary": "The Perro de Presa Canario has a calm appearance and attentive expression. He is especially suited to guarding and traditionally used for herding cattle."
+    }
+  }
+}

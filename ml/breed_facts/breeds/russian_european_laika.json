@@ -1,0 +1,81 @@
+{
+  "id": "russian_european_laika",
+  "status": "verified",
+  "reviewed_by": "JihongPark-dev (owner sign-off after agent line-by-line review, D-012/D-028/D-034)",
+  "reviewed_on": "2026-12-24",
+  "sources": {
+    "fci": {
+      "title": "FCI breed standard No. 304: Russko-Evropeïskaïa Laïka",
+      "url": "https://www.fci.be/Nomenclature/Standards/304g05-en.pdf"
+    }
+  },
+  "facts": {
+    "origin": {
+      "value": "Russia (European forest regions)",
+      "src": [
+        "fci"
+      ]
+    },
+    "bred_for": {
+      "value": "All-round hunting dog",
+      "src": [
+        "fci"
+      ]
+    },
+    "height_cm": {
+      "value": [48, 58],
+      "src": [
+        "fci"
+      ],
+      "auto": true
+    },
+    "coat": {
+      "value": "Harsh, straight outer coat over a thick woolly undercoat, with a neck collar and side-whiskers; usually black and white",
+      "src": [
+        "fci"
+      ]
+    },
+    "temperament": {
+      "value": "Steady and even-tempered, with a keen nose for game",
+      "src": [
+        "fci"
+      ]
+    }
+  },
+  "health": [],
+  "fun_facts": [
+    {
+      "text": "The first written record of these prick-eared northern dogs appeared in 1895, in an album about northern sled dogs (laikas).",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "Early types were known as the Cheremis and Zyrianskiy Laikas.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "In 1947 several local laikas, including the Arkhangelsk, Komi and Karelian types, were combined into one breed.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "Its standard as a purebred breed was approved in 1952.",
+      "src": [
+        "fci"
+      ]
+    }
+  ],
+  "_review_notes": "Phase B (FCI-only) draft 2026-12-24: levels only from RKC bands, lifespan left out (D-028). Weight: FCI gives none, left out. Agent review 2026-12-24: 0 fixed, 0 removed, 0 conflicts resolved. All facts, sizes and fun facts checked against FCI text.",
+  "_extracted": {
+    "fci": {
+      "brief historical summary": "This is a Russian breed of hunting dogs from the European forest areas of Russia. The first record about northern ear-pointed dogs was published by A. A. Shirinsky-Shikhmatov in the “Album of northern sledge dogs-laikas” in 1895. The dogs mentioned therein were named Cheremis and Zyrianskiy Laikas. The breed was limited to the regions of Komi, Udmurtia, Arkhangelsk, Yaroslavl, Tver, Moscow and some other areas of Russia. In 1947 the off-spring of Arkhangelsk, Komi, Karelia, Votiatsk and other Laikas were united into one breed under the modern name of: – Russian-European Laika. The breed standard for Russian-European Laika as a purebred dog was approved in 1952. The correct modern type of Russian-European Laika, as a recognized purebred dog, was not achieved by breeding different Laikas off- spring; it is the result of selective breeding over a long period of time",
+      "temperament": "Steady, evenly-tempered, with very well developed sense of scent and detection of game.",
+      "general appearance": "Medium sized dog; of medium to strong built. The overall impression is that of a square built dog, the length of the body (point of shoulders to point of buttocks) being equal to the height at the withers; however, the length of the body may be slightly superior to the height at the withers. The muscles are lean and well developed. Strong bone structure. Sexual dimorphism is clearly pronounced.",
+      "size and weight": "Height at the withers: Males 52 - 58 cms. Females 48 - 54 cms."
+    }
+  }
+}

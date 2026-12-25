@@ -1,0 +1,73 @@
+{
+  "id": "yugoslavian_shepherd_dog_sharplanina",
+  "status": "verified",
+  "reviewed_by": "JihongPark-dev (owner sign-off after agent line-by-line review, D-012/D-028/D-034)",
+  "reviewed_on": "2026-12-24",
+  "sources": {
+    "fci": {
+      "title": "FCI breed standard No. 41: Jugoslovenski Ovcarski Pas-Sarplaninac",
+      "url": "https://www.fci.be/Nomenclature/Standards/041g02-en.pdf"
+    }
+  },
+  "facts": {
+    "origin": {
+      "value": "Serbia / Macedonia (Sar mountains)",
+      "src": [
+        "fci"
+      ]
+    },
+    "bred_for": {
+      "value": "Guardian of livestock herds against predators",
+      "src": [
+        "fci"
+      ]
+    },
+    "weight_kg": {
+      "value": [30, 45],
+      "src": [
+        "fci"
+      ],
+      "auto": true
+    },
+    "coat": {
+      "value": "Long, fairly coarse coat over a short, dense undercoat; one solid colour from white to near-black, iron grey preferred",
+      "src": [
+        "fci"
+      ]
+    },
+    "temperament": {
+      "value": "Even-tempered, reliable and protective; devoted to its owner",
+      "src": [
+        "fci"
+      ]
+    }
+  },
+  "health": [],
+  "fun_facts": [
+    {
+      "text": "It is named after the Sharplanina (Sar) mountain range, where it is most common.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "The FCI first registered it in 1939 as the Illyrian Shepherd Dog; its name was changed in 1957.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "Its origin is debated, but it probably reached Europe from Asia during prehistoric migrations.",
+      "src": [
+        "fci"
+      ]
+    }
+  ],
+  "_review_notes": "Phase B (FCI-only) draft 2026-12-24: levels only from RKC bands, lifespan left out (D-028). Height left out: FCI gives only averages (62 / 58 cm) and breeding minimums. bred_for from the FCI history (no UTILIZATION section). Thin history: 3 fun facts. Agent review 2026-12-24: 0 fixed, 0 removed, 0 conflicts resolved. All facts, sizes and fun facts checked against FCI text.",
+  "_extracted": {
+    "fci": {
+      "brief historical summary": "The Yugoslavian Dog Sharplanina has been bred since time immemorial in the south eastern mountain regions of Yugoslavia. The breed was named after the Sharplanina Mountain range where it is the most common. Today Sharplaninas are being bred all over the country. The breed is registered with the F.C.I. since 1939 under n° 41 under the designation “Illirski Ovcar” (Yllyrian Shepherd Dog). In 1957 the General Assembly of the F.C.I. accepted a motion proposed by the Yugoslavian Federation of Cynology to change the name of the breed to “Yugoslavian Shepherd Dog Sharplanina”. The origin of the breed remains controversial. It seems likely that it came to Europe from Asia in the course of the prehistoric mass migrations. The original type of the breed has been maintained solely in such parts of the country where intense cattle breeding is still prevailing and where this dog still can play its original role of a guardian and protector of the cattle herds against predatory animals.",
+      "size and weight": "Males in good working conditions: between 35 and 45 kg, females between 30 and 40 kg."
+    }
+  }
+}

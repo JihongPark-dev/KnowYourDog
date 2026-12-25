@@ -1,0 +1,230 @@
+{
+  "id": "lancashire_heeler",
+  "status": "verified",
+  "reviewed_by": "JihongPark-dev (owner sign-off after agent line-by-line review, D-012/D-028/D-034)",
+  "reviewed_on": "2026-12-24",
+  "sources": {
+    "fci": {
+      "title": "FCI breed standard No. 360: Lancashire Heeler",
+      "url": "https://www.fci.be/Nomenclature/Standards/360g01-en.pdf"
+    },
+    "rkc": {
+      "title": "The Royal Kennel Club: Lancashire Heeler breed information",
+      "url": "https://www.royalkennelclub.com/search/breeds-a-to-z/breeds/pastoral/lancashire-heeler/"
+    },
+    "ckc": {
+      "title": "Canadian Kennel Club: Lancashire Heeler breed information",
+      "url": "https://www.ckc.ca/en/breed/lancashire-heeler/"
+    },
+    "akc": {
+      "title": "American Kennel Club: Lancashire Heeler breed information",
+      "url": "https://www.akc.org/dog-breeds/lancashire-heeler/"
+    }
+  },
+  "facts": {
+    "origin": {
+      "value": "England",
+      "src": [
+        "fci"
+      ]
+    },
+    "bred_for": {
+      "value": "Cattle-driving heeler that also hunts rats and rabbits",
+      "src": [
+        "fci",
+        "ckc"
+      ]
+    },
+    "height_cm": {
+      "value": [25.4, 30.5],
+      "src": [
+        "akc"
+      ]
+    },
+    "lifespan_years": {
+      "value": [12, 15],
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "weight_kg": {
+      "value": [4.1, 7.7],
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "barking": {
+      "value": "high",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "grooming": {
+      "value": "low",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "energy": {
+      "value": "high",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "shedding": {
+      "value": "moderate",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "trainability": {
+      "value": "high",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "temperament": {
+      "value": "Courageous, happy and affectionate; intelligent and eager to please",
+      "src": [
+        "fci"
+      ]
+    },
+    "coat": {
+      "value": "Short, thick, hard, weather-resistant topcoat over a fine undercoat; black and tan or liver and tan",
+      "src": [
+        "fci"
+      ]
+    }
+  },
+  "health": [
+    {
+      "condition": "Recommended health screening",
+      "note": "Breeding dogs of this breed are recommended to have: DNA test for Collie eye anomaly/ choroidal hypoplasia (CEA/CH); DNA test for Primary lens luxation (PLL); Eye testing using the BVA/KC/ISDS Eye Scheme. Ask the breeder for results.",
+      "src": [
+        "rkc"
+      ],
+      "auto": true
+    },
+    {
+      "condition": "Recommended health tests (AKC)",
+      "note": "The AKC breed page lists these recommended tests for the breed: Primary Lens Luxation (PLL) - DNA Test; Collie Eye Anomaly (CEA, CH) - DNA Test. Ask the breeder for results.",
+      "src": [
+        "akc"
+      ]
+    },
+    {
+      "condition": "Primary lens luxation (PLL)",
+      "note": "The AKC page says this inherited eye disease was found in the breed in 2006; breeder action has reduced it, and it advises eye testing of parents and puppies.",
+      "src": [
+        "akc"
+      ]
+    }
+  ],
+  "fun_facts": [
+    {
+      "text": "It has also been called the Ormskirk Heeler or Ormskirk Terrier, after the West Lancashire area where it was common.",
+      "src": [
+        "rkc",
+        "akc"
+      ]
+    },
+    {
+      "text": "It is thought to come from Welsh Corgis that drove cattle to the Ormskirk markets meeting local Manchester Terriers.",
+      "src": [
+        "fci",
+        "rkc"
+      ]
+    },
+    {
+      "text": "From the Manchester Terrier it got the black 'thumb marks' on its front legs; from the Corgi, its low build and heeling instinct.",
+      "src": [
+        "rkc"
+      ]
+    },
+    {
+      "text": "Contented Heelers may pull back their lips in a grin known as the 'Heeler Smile'.",
+      "src": [
+        "akc"
+      ]
+    },
+    {
+      "text": "Small heelers drove cattle into town, stopping them from wandering down narrow streets, then took them from market to the butcher.",
+      "src": [
+        "ckc"
+      ]
+    },
+    {
+      "text": "It is rare: the AKC puts the worldwide total at around 5,000 dogs, and in 2003 the UK's Kennel Club listed it as a vulnerable native breed.",
+      "src": [
+        "akc"
+      ]
+    },
+    {
+      "text": "Its coat changes with the seasons: plush with a visible mane in winter, sleek and shiny in summer.",
+      "src": [
+        "ckc"
+      ]
+    },
+    {
+      "text": "The UK's Kennel Club recognised the breed in 1981.",
+      "src": [
+        "akc"
+      ]
+    }
+  ],
+  "_review_notes": "W4 writer 2026-12-24: height_cm kept at FCI [25, 30] although FCI only gives ideal heights (male 30, female 25), no range; AKC 10-12 in (25.4-30.5) agrees. Decide if ideal values count as a range. weight_kg from AKC (9-17 lb).\nAgent review 2026-12-24: 2 fixed, 0 removed, 1 conflict resolved. height_cm FCI ideals 25/30 (not a range) -> AKC 10-12 in = [25.4, 30.5]; rarity fun fact now says it was the Kennel Club, not \"the UK\".\nOWNER: confirm reading of D-028: FCI gives ideal heights only (no range, no tolerance), so height_cm now uses AKC's both-sex range instead.",
+  "_extracted": {
+    "fci": {
+      "brief historical summary": "The origins of the Lancashire Heeler are not clearly defined, but it has been suggested that when cattle were herded from Wales by Corgis to slaughter in the Ormskirk area, the ‘Welsh heeler’ met the Manchester Terrier, with obvious results. Certainly, the breed is found in that area and has been bred there for many generations. The Heeler is an intelligent, eager-to-please fellow, with a love of people. The breed is trainable but does best under a firm, kindly owner. He is possessed of a prodigious amount of energy in his small frame.",
+      "temperament": "Works cattle but has terrier instincts when rabbiting and ratting. Courageous, happy and affectionate to owner.",
+      "general appearance": "Small, powerful, sturdily built, alert and energetic worker. IMPORTANT PROPORTION : Body approximately 2.5 cm longer than height at withers (measured from withers to set on of tail).",
+      "size and weight": "Height at the withers: Ideal: Males 30 cm, females 25 cm."
+    },
+    "rkc": {
+      "Size": "Small",
+      "Exercise": "Up to 1 hour per day",
+      "Grooming": "Once a week",
+      "Coat length": "Short",
+      "Sheds": "Yes",
+      "Lifespan": "Over 12 years",
+      "Town or country": "Either"
+    },
+    "rkc_text": [
+      "It is thought that the breed is the result of a cross between the Welsh Corgi and the Manchester Terrier dating back to the time when cattle were herded from Wales to the markets in the Ormskirk area. Indeed, the breed has been very popular in that area long before recognition from The Kennel Club and was known as the Ormskirk Heeler or the Ormskirk terrier. The breed is a happy combination, inheriting the distinguishing thumbs marks on the front legs from the Manchester and the lowness to ground and heeling instinct from the corgi. Lively, intelligent and long lived the Lancashire Heeler has gained some well-deserved popularity as a family dog.",
+      "The Pastoral Group consists of herding dogs that are associated with working cattle, sheep, reindeer and other cloven footed animals.",
+      "Usually this type of dog has a weatherproof double coat to protect it from the elements when working in severe conditions. Breeds such as the Collie family, Old English Sheepdogs and Samoyeds who have been herding reindeer for centuries are but a few included in this group.",
+      "Category 0: Breeds with no NBS colour registration options. Read more about Colour Watch.",
+      "Non-breed-standard colour means that the colour is not accepted within the breed standard and whilst some dogs within the breed may be this colour it is advised to only select a dog that fits within the breed standards for all points.",
+      "Colour is only one consideration when picking a breed or individual dog, health and temperament should always be a priority over colour.",
+      "You can also view the inbreeding coefficient calculation for a puppy's parents, or for a dog you're thinking of breeding from.",
+      "You can read more about the breeding for health framework here, and watch this space as we update and progress this framework to apply to your breed",
+      "Currently no points of concern specific to this breed have been identified for special attention by judges, other than those covered routinely by The Kennel Club breed standard.",
+      "There are not currently any additional breed specific restrictions in place for this breed.",
+      "Looking for a Lancashire Heeler? Explore our list of puppies and rescue dogs for sale near you.",
+      "Use our Find a Club service to locate a breed club who can offer support and advice for the breed you're interested in.",
+      "The Royal Kennel Club's Find a Puppy service connects you with breeders who have puppies available. Search our register, and let's help you find your new best friend.",
+      "At Royal Kennel Club Pet Insurance, we want you to focus on getting the best possible treatment for your dog without worrying about the cost."
+    ],
+    "ckc_text": {
+      "Summary": "Developed in northwest England to drive cattle to market, the Lancashire Heeler (or Ormskirk Heeler) is assumed to have originated in the crossbreeding of Welsh Heelers (now called Welsh Corgis) with small black-and-tan terriers from Manchester.",
+      "Origin": "Developed in the 19th century in northwest England to drive cattle to market, the Lancashire Heeler (also called Ormskirk Heeler) is assumed to have originated in the cross-breeding of Welsh Heelers (now called Welsh Corgis) with small black-and-tan terriers from Manchester. Though larger dogs drove cattle from one pasture to another, the smaller heelers drove them to town, working independently to prevent cattle from disappearing down the narrow streets, then escorting them from market to butcher. This versatile breed that also controls vermin is on Britain’s Vulnerable Native Breeds list.",
+      "Temperament": "The Heeler is intelligent, determined and loves people. He makes a happy and affectionate companion for a firm, kindly owner.",
+      "Activity Level": "Its job driving cattle called for a tough, sound, very agile dog. A Heeler has boundless energy and needs to be kept busy.",
+      "Coat": "The fine undercoat is covered by a weather-resistant, short, thick, hard topcoat. The coat is seasonal – plush in winter with a visible mane, sleek and shiny in summer.",
+      "Colour": "Black & tan, Liver & tan",
+      "Grooming": "The Lancashire Heeler has easy, low‑maintenance grooming needs, thanks to its short, weather‑resistant coat. A quick weekly brushing is usually enough to remove loose hair and keep the coat looking tidy. They shed moderately, with a bit more hair during seasonal changes. Occasional baths and routine nail, ear, and dental care round out their simple grooming routine."
+    },
+    "akc_text": {
+      "Summary": "The Lancashire Heeler is a medium to high energy dog. Intelligent, alert and friendly, they are quick to learn new tasks. A sturdy little dog with a short, weather-resistant coat of black and tan or liver and tan, they are affectionate with their owners, always happy, talkative, and always ready for a walk. Their small […]",
+      "Coat": "Fine undercoat is covered throughout by weather resistant, short, thick, hard, flat topcoat. Topcoat slightly longer on neck. Undercoat should not show through topcoat nor allow any longer hair at the mane to stand off. Long or excessively wavy coat highly undesirable.",
+      "Color": "Black and tan or liver and tan with pigment to tone with coat color, with rich tan spots on cheeks and often above eyes. Rich tan on muzzle and chest and from knees downwards, inside hind legs and under tail. A distinct black or liver mark (thumb mark), according to coat color, immediately above front feet is desirable. Richness of tan may fade with age. White to be discouraged. A small white spot on forechest, although permissible is undesirable."
+    }
+  }
+}

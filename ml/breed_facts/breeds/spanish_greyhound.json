@@ -1,0 +1,86 @@
+{
+  "id": "spanish_greyhound",
+  "status": "verified",
+  "reviewed_by": "JihongPark-dev (owner sign-off after agent line-by-line review, D-012/D-028/D-034)",
+  "reviewed_on": "2026-12-24",
+  "sources": {
+    "fci": {
+      "title": "FCI breed standard No. 285: Galgo Español",
+      "url": "https://www.fci.be/Nomenclature/Standards/285g10-en.pdf"
+    }
+  },
+  "facts": {
+    "origin": {
+      "value": "Spain",
+      "src": [
+        "fci"
+      ]
+    },
+    "bred_for": {
+      "value": "Sighthound for coursing hare in open country",
+      "src": [
+        "fci"
+      ]
+    },
+    "height_cm": {
+      "value": [60, 72],
+      "src": [
+        "fci"
+      ]
+    },
+    "coat": {
+      "value": "Fine, short, smooth coat, or a semi-long hard coat with beard and moustache; any colour",
+      "src": [
+        "fci"
+      ]
+    },
+    "temperament": {
+      "value": "Serious and sometimes reserved, but an energetic hunter",
+      "src": [
+        "fci"
+      ]
+    }
+  },
+  "health": [],
+  "fun_facts": [
+    {
+      "text": "The Romans already knew the Galgo, and it probably reached the Iberian Peninsula even earlier.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "It descends from ancient Asian sighthounds.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "Large numbers were exported to Ireland and England between the 16th and 18th centuries.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "The English Greyhound counts it among its forebears.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "The Archpriest of Hita, one of the classic Spanish authors, wrote that a fleeing hare is soon caught by the greyhound.",
+      "src": [
+        "fci"
+      ]
+    }
+  ],
+  "_review_notes": "Phase B (FCI-only) draft 2026-12-24: levels only from RKC bands, lifespan left out (D-028). Height: FCI 62-70 / 60-68 cm plus 'a margin of 2 cm more' admitted -> [60, 72] (autofill had [60, 70]). Weight: none, left out. Agent review 2026-12-24: 0 fixed, 0 removed, 0 conflicts resolved. All facts, sizes and fun facts checked against FCI text.",
+  "_extracted": {
+    "fci": {
+      "brief historical summary": "The Spanish greyhound is known since the antiquity by the Romans, even though we are led to suppose that his arrival and implantation in the Peninsula dates back long before that period. Descendant from ancient Asian greyhounds, he has adapted himself to our different terrain of steppes and plains. He was exported in large quantities to other countries like Ireland, England during the XVIth, XVIIth and XVIIIth centuries. Our Spanish greyhound is one of the ancestors of the English greyhound which presents with the Spanish greyhound (galgo) the similarities true to the breed which have served as a base in its selection and subsequent acclimatization. Among the numerous citations by the classical authors, one should select that of the archpriest of Hita who says : « Hare which goes is soon caught in a chase by the greyhound... », thus proving the principal and ancestral function of the breed.",
+      "temperament": "Serious temperament and reserved in occasion, however when out hunting, proves to be an energetic and lively hunter.",
+      "general appearance": "Greyhound of good size, eumetric- subconvex, sub-long line and dolichocephalic. Compact bone structure, head long and narrow (dolichocephalic), ample thoracic capacity, belly very tucked up, very long tail. Hindquarters vertical and muscled. Hair fine and short or semi-long and hard.",
+      "size and weight": "Height at the withers: Males from 62 to 70 cm. Females from 60 to 68 cm. A margin of 2 cm more is admitted in subjects of perfect proportions."
+    }
+  }
+}

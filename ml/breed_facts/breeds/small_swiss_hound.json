@@ -1,0 +1,80 @@
+{
+  "id": "small_swiss_hound",
+  "status": "verified",
+  "reviewed_by": "JihongPark-dev (owner sign-off after agent line-by-line review, D-012/D-028/D-034)",
+  "reviewed_on": "2026-12-24",
+  "sources": {
+    "fci": {
+      "title": "FCI breed standard No. 60: Schweizer  Niederlaufhund",
+      "url": "https://www.fci.be/Nomenclature/Standards/060g06-en.pdf"
+    }
+  },
+  "facts": {
+    "origin": {
+      "value": "Switzerland",
+      "src": [
+        "fci"
+      ]
+    },
+    "bred_for": {
+      "value": "Scent hound that hunts alone, giving voice; also tracks wounded game",
+      "src": [
+        "fci"
+      ]
+    },
+    "height_cm": {
+      "value": [31, 45],
+      "src": [
+        "fci"
+      ]
+    },
+    "coat": {
+      "value": "Smooth, rough or double coat; four colour types matching the Swiss hound varieties",
+      "src": [
+        "fci"
+      ]
+    },
+    "temperament": {
+      "value": "Friendly, calm to lively, never aggressive",
+      "src": [
+        "fci"
+      ]
+    }
+  },
+  "health": [],
+  "fun_facts": [
+    {
+      "text": "When Swiss cantons brought in enclosed hunting grounds around 1900, the usual Swiss Hounds were judged too fast, so a smaller short-legged hound was bred.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "Its breed club was founded on 1 June 1905, first under the name Swiss Dachsbracke Club.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "Its accepted colour patterns are known as the Small Bernese, Small Jura, Small Lucerne and Small Schwyz Hound.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "It hunts with a musical voice and is also excellent at tracking wounded game.",
+      "src": [
+        "fci"
+      ]
+    }
+  ],
+  "_review_notes": "Phase B (FCI-only) draft 2026-12-24: levels only from RKC bands, lifespan left out (D-028). Height: FCI 35-43 / 33-40 cm with stated tolerance +/- 2 cm -> [31, 45] (autofill had [33, 43]). Weight: none, left out. Agent review 2026-12-24: 1 fixed, 0 removed, 0 conflicts resolved. Fun fact: FCI lists the colour-type names but does not say they are named after regions; reworded. Height [31, 45] (+/- 2 cm) confirmed.",
+  "_extracted": {
+    "fci": {
+      "brief historical summary": "At the turn of the century, the system of shoots (hunting grounds) was introduced into several Swiss Cantons. As the opinion was that the generally popular medium-sized Swiss Hounds (Schweizer Laufhunde) were too fast for enclosed shoots, it was decided to replace them with smaller short-legged Scenthounds. The new smaller breed, bred through planned selection of stock and suitable crossing, was called “Niederlaufhund (“Short-legged Scenthound”). It distinguished itself by the following qualities: relatively low at height at withers, coat colours similar to the medium-sized Swiss Hounds (Schweizer Laufhunde), with a melodious cry when hunting and searching and with a very passionate determination to find game and to do track work. The Schweizer Niederlaufhund Club, first known by the name “Schweizerischer Dachsbracken Club”, was founded on June 1st 1905.",
+      "temperament": "Passionate small Scenthound, with excellent nose, deft, untiring and keen scenthound with excellent nose. Steady on the trail and hunting with melodious cry. He reliably searches and drives the game with great determination, even on difficult terrain. He also excels in tracking wounded game. Friendly character, not nervous and never aggressive. Temperament calm to lively.",
+      "general appearance": "“Swiss Hound” type, smaller in proportion than the Schweizer Laufhund. Rectangular in shape, moderately long, well built. Medium-sized, clean, noble head with friendly alert facial expression. Ears very long, set on low and carried folded. Limbs lean and robust. When moving slowly, the tail is carried hanging down; in action it is curved slightly upwards.",
+      "size and weight": "Height at the withers: Males: 35 – 43 cm. Females: 33 – 40 cm. Tolerance: +/- 2 cm."
+    }
+  }
+}

@@ -1,0 +1,100 @@
+{
+  "id": "brazilian_tracker",
+  "status": "verified",
+  "reviewed_by": "JihongPark-dev (owner sign-off after agent line-by-line review, D-012/D-028/D-034)",
+  "reviewed_on": "2026-12-24",
+  "sources": {
+    "fci": {
+      "title": "FCI breed standard No. 275: Rastreador Brasileiro",
+      "url": "https://www.fci.be/Nomenclature/Standards/275g06-en.pdf"
+    }
+  },
+  "facts": {
+    "origin": {
+      "value": "Brazil",
+      "src": [
+        "fci"
+      ],
+      "auto": true
+    },
+    "bred_for": {
+      "value": "Hunting hound that flushes and corners game",
+      "src": [
+        "fci"
+      ]
+    },
+    "height_cm": {
+      "value": [55, 66],
+      "src": [
+        "fci"
+      ]
+    },
+    "weight_kg": {
+      "value": [21.0, 33.0],
+      "src": [
+        "fci"
+      ],
+      "auto": true
+    },
+    "temperament": {
+      "value": "Calm, balanced, confident and docile; attached to its owner",
+      "src": [
+        "fci"
+      ]
+    },
+    "coat": {
+      "value": "Short, smooth, dense, slightly hard coat; blue-mottled black and white, bicolour or tricolour",
+      "src": [
+        "fci"
+      ]
+    }
+  },
+  "health": [],
+  "fun_facts": [
+    {
+      "text": "Unlike breeds made by crossing, it was developed by selecting from the American Foxhound to suit Brazil's climate.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "Brazilian breeder Osvaldo Aranha Filho developed it and named it for its proven hunting skills.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "It grew out of the old 'Urrador Brasileiro', or Brazilian Howler.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "The FCI first recognised it on 1 September 1967; breeding suffered a major setback from the 1970s until it resumed in 2000.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "It can run for hours over rough terrain in high heat.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "It is widely bred in rural areas, mainly in northern Brazil.",
+      "src": [
+        "fci"
+      ]
+    }
+  ],
+  "_review_notes": "B00 writer 2026-12-24 (Phase B, FCI-only): height widened to FCI incl. tolerance (males 60-65, females 56-63, about 1 cm -> [55, 66]); weight kept (FCI 21-33 kg). No AKC page, so lifespan left out (D-028); levels left out (no AKC/RKC ratings). Agent review 2026-12-24 (R-B00): 0 fixed, 0 removed, 0 conflicts resolved. Height [55, 66] (about 1 cm tolerance) and weight [21, 33] match; fun facts check out.",
+  "_extracted": {
+    "fci": {
+      "brief historical summary": "This breed, contrary to others originated from interracial crossings, was developed by means of genetic selection based on the American Foxhound, with the aim of adjusting its functional characteristics and its adaptation to the Brazilian climate. The breed was developed by the Brazilian breeder Osvaldo Aranha Filho, bearing the name of Brazilian Tracker because of its proven hunting qualities. This breed is the evolution of the old \"URRADOR BRASILEIRO\" (Brazilian Howler), with physical characteristics fitting the life in Brazilian countryside. The breed was first recognized by FCI on September 1, 1967, suffering a major setback from the 70s to the year 2000 when its breeding was resumed. Widely bred in rural areas, mainly in the north of Brazil, the Brazilian Hound is an important auxiliary to man in his several activities.",
+      "temperament": "Quiet and balanced, attached to its owner, self-confident, intrepid and docile, without being shy or aggressive. Because of their work they should behave calmly, since they hunt in pairs, trios and packs, or even alone as a scent dog.",
+      "general appearance": "Strong, rustic, cheerful, lively without being aggressive, he has a privileged sense of smell and ability to hunt. It is very resistant and persistent, able to run for hours in rough terrain under high temperatures, without much difficulty. Excellent hunter, large in size, with smooth coat and long ears.",
+      "size and weight": "Height at withers: Males: 60-65 cm. Females: 56-63 cm. Tolerance: aprox.1 cm Weight: Males: 26 to 33 kg. Females: 21 to 30 kg. Size and weight should be in harmony with the structure of the animal."
+    }
+  }
+}

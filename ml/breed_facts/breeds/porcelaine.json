@@ -1,0 +1,167 @@
+{
+  "id": "porcelaine",
+  "status": "verified",
+  "reviewed_by": "JihongPark-dev (owner sign-off after agent line-by-line review, D-012/D-028/D-034)",
+  "reviewed_on": "2026-12-24",
+  "sources": {
+    "fci": {
+      "title": "FCI breed standard No. 30: Porcelaine",
+      "url": "https://www.fci.be/Nomenclature/Standards/030g06-en.pdf"
+    },
+    "akc": {
+      "title": "American Kennel Club: Porcelaine breed information",
+      "url": "https://www.akc.org/dog-breeds/porcelaine/"
+    }
+  },
+  "facts": {
+    "origin": {
+      "value": "France",
+      "src": [
+        "fci"
+      ],
+      "auto": true
+    },
+    "bred_for": {
+      "value": "Scent hound that drives small game to waiting guns",
+      "src": [
+        "fci",
+        "akc"
+      ]
+    },
+    "lifespan_years": {
+      "value": [12, 13],
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "height_cm": {
+      "value": [53.0, 58.0],
+      "src": [
+        "fci"
+      ]
+    },
+    "weight_kg": {
+      "value": [24.9, 28.1],
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "barking": {
+      "value": "low",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "grooming": {
+      "value": "low",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "energy": {
+      "value": "high",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "shedding": {
+      "value": "moderate",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "trainability": {
+      "value": "high",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "temperament": {
+      "value": "Gentle, affectionate and energetic; a keen, tenacious hunter",
+      "src": [
+        "akc"
+      ]
+    },
+    "coat": {
+      "value": "Short, fine, glossy coat; very white with roundish orange spots and orange-ticked ears",
+      "src": [
+        "fci"
+      ]
+    }
+  },
+  "health": [
+    {
+      "condition": "Hip dysplasia",
+      "note": "The AKC page says the breed is largely free of common conditions, but hip dysplasia can be a concern, as in most medium to large dogs.",
+      "src": [
+        "akc"
+      ]
+    }
+  ],
+  "fun_facts": [
+    {
+      "text": "Many consider it the oldest surviving French scent hound breed.",
+      "src": [
+        "akc"
+      ]
+    },
+    {
+      "text": "It is also called the Chien de Franche-Comté, after a French region bordering Switzerland.",
+      "src": [
+        "akc"
+      ]
+    },
+    {
+      "text": "Records of the breed in France and Switzerland go back to the 1700s.",
+      "src": [
+        "akc"
+      ]
+    },
+    {
+      "text": "It nearly vanished during the French Revolution and was rebuilt with other French hounds.",
+      "src": [
+        "akc"
+      ]
+    },
+    {
+      "text": "One story says Porcelaines first came to America as a present from the French king to George Washington.",
+      "src": [
+        "akc"
+      ]
+    },
+    {
+      "text": "Under its orange spots, the skin is often marbled with black spots.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "It is quiet indoors but has a beautiful, melodious baying call.",
+      "src": [
+        "akc"
+      ]
+    },
+    {
+      "text": "Fewer than 300 are thought to live in the US and Canada; modern imports began in 2009.",
+      "src": [
+        "akc"
+      ]
+    }
+  ],
+  "_review_notes": "W4 writer 2026-12-24: height_cm changed from AKC to FCI (real range: dogs 55-58, bitches 53-56 cm). weight_kg stays AKC. bred_for cleaned (raw FCI text included classification). AKC page says both 'prefer a single-dog household' and 'pack hound bred to live with other dogs'; left out.\nAgent review 2026-12-24: 0 fixed, 0 removed, 1 conflict resolved. Single-dog vs pack-hound statements left out.",
+  "_extracted": {
+    "fci": {
+      "general appearance": "Hunting dog for small game ( driving game to waiting guns ), very distinguished, very French looking and showing top quality in all details of its structure."
+    },
+    "akc_text": {
+      "Summary": "The Porcelaine is elegant, energetic, and a fierce hunter; he is used for small game, driving it to waiting guns. He is very fond of his owners, family, friends and children and he loves to take part in all family activities. The breed excels as a house pet and is easily crate trained and housebroken."
+    }
+  }
+}

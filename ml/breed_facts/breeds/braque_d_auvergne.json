@@ -1,0 +1,138 @@
+{
+  "id": "braque_d_auvergne",
+  "status": "verified",
+  "reviewed_by": "JihongPark-dev (owner sign-off after agent line-by-line review, D-012/D-028/D-034)",
+  "reviewed_on": "2026-12-24",
+  "sources": {
+    "fci": {
+      "title": "FCI breed standard No. 180: Braque D'Auvergne",
+      "url": "https://www.fci.be/Nomenclature/Standards/180g07-en.pdf"
+    },
+    "rkc": {
+      "title": "The Royal Kennel Club: Braque d Auvergne breed information",
+      "url": "https://www.royalkennelclub.com/search/breeds-a-to-z/breeds/gundog/braque-d-auvergne-imp/"
+    }
+  },
+  "facts": {
+    "origin": {
+      "value": "France",
+      "src": [
+        "fci"
+      ],
+      "auto": true
+    },
+    "bred_for": {
+      "value": "Pointing gundog",
+      "src": [
+        "fci"
+      ]
+    },
+    "height_cm": {
+      "value": [52, 65],
+      "src": [
+        "fci"
+      ]
+    },
+    "energy": {
+      "value": "high",
+      "src": [
+        "rkc"
+      ],
+      "auto": true
+    },
+    "grooming": {
+      "value": "low",
+      "src": [
+        "rkc"
+      ],
+      "auto": true
+    },
+    "temperament": {
+      "value": "Gentle, very affectionate, intelligent and obedient",
+      "src": [
+        "fci"
+      ]
+    },
+    "coat": {
+      "value": "Short, shiny coat; black with white markings, flecked or greying, with a mostly black head",
+      "src": [
+        "fci"
+      ]
+    }
+  },
+  "health": [
+    {
+      "condition": "Recommended health screening",
+      "note": "Breeding dogs of this breed are recommended to have: Hip testing (for hip dysplasia) using the BVA/KC Hip Dysplasia Scheme. Ask the breeder for results.",
+      "src": [
+        "rkc"
+      ]
+    }
+  ],
+  "fun_facts": [
+    {
+      "text": "This very old breed has been part of Cantal, in Auvergne, for over 200 years.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "The Knights of Malta may have played a part in selecting it.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "Its black mottling on white creates a blue impression.",
+      "src": [
+        "rkc"
+      ]
+    },
+    {
+      "text": "It is built to cover long distances and keep working all day on the hardest ground.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "It is a recent arrival in the UK, brought in by working enthusiasts as an excellent all-round gundog.",
+      "src": [
+        "rkc"
+      ]
+    }
+  ],
+  "_review_notes": "B00 writer 2026-12-24 (Phase B, FCI-only): height widened to FCI incl. tolerance (males 57-63, females 53-59, +2/-1 cm -> [52, 65]); levels kept from RKC bands. Health note: added the missing word 'Scheme'. No AKC page, so lifespan left out (D-028). Agent review 2026-12-24 (R-B00): 0 fixed, 0 removed, 0 conflicts resolved. Height [52, 65] (+2/-1 cm) matches; RKC bands and hip-scheme note confirmed on the cached RKC page; fun facts check out.",
+  "_extracted": {
+    "fci": {
+      "brief historical summary": "The Auvergne pointer is a very ancient breed, present in the Cantal region for more than two centuries. Descending from a multi-pointer common source, derivation has been made by a selection to which the Knights of Malta might have participated. Created by and for hunters, it has a strong identity reinforced by its coat.",
+      "temperament": "Gentle dog, very affectionate, intelligent and obedient. Its training consists mainly of developing its natural qualities. Its sense of smell is powerful. It adapts well to family life.",
+      "general appearance": "Rectilinear, of medium proportions. Robust dog, strongly boned, but without heaviness, showing a characteristic Braque type, lightness in its gait, with elegance enhanced by the coat and harmonious proportions. Its conformation predisposes it to cover long distances with a supple-action, permitting it to maintain its activity the whole day on the most difficult terrains.",
+      "size and weight": "Height at withers (with for both sexes a tolerance of + 2 cm and – 1 cm): Males: 57 to 63 cm (22.5\" to 24.8\") (60 cm – 23.6\" – ideal height). Females: 53 to 59 cm (20.9\" to 23.2\") (56 cm – 22 \" – ideal height)."
+    },
+    "rkc": {
+      "Size": "Large",
+      "Exercise": "More than 2 hours per day",
+      "Grooming": "Once a week",
+      "Coat length": "Short",
+      "Sheds": "Yes",
+      "Lifespan": "Over 10 years",
+      "Town or country": "Country"
+    },
+    "rkc_text": [
+      "The Braque d'Auvergne originates in the mountainous area of Cantal, in the province of Auvergne in the mid-south of France. This is a strong, substantial breed. The short, glossy coat is white with black mottling and this creates a blue impression. The head and ears are predominantly black.",
+      "This recent arrival into the UK was introduced by working enthusiasts as it has proved itself to be an excellent all round gundog.",
+      "Dogs that were originally trained to find live game and/or to retrieve game that had been shot and wounded. This group is divided into four categories - Retrievers, Spaniels, Hunt/Point/Retrieve, Pointers and Setters - although many of the breeds are capable of doing the same work as the other sub-groups. They make good companions, their temperament making them ideal all-round family dogs.",
+      "Category 0: Breeds with no NBS colour registration options. Read more about Colour Watch.",
+      "Non-breed-standard colour means that the colour is not accepted within the breed standard and whilst some dogs within the breed may be this colour it is advised to only select a dog that fits within the breed standards for all points.",
+      "Colour is only one consideration when picking a breed or individual dog, health and temperament should always be a priority over colour.",
+      "You can also view the inbreeding coefficient calculation for a puppy's parents, or for a dog you're thinking of breeding from.",
+      "You can read more about the breeding for health framework here, and watch this space as we update and progress this framework to apply to your breed",
+      "Currently no points of concern specific to this breed have been identified for special attention by judges, other than those covered routinely by The Kennel Club's breed standard.",
+      "There are not currently any additional breed specific restrictions in place for this breed.",
+      "Looking for a Braque D’Auvergne? Explore our list of puppies and rescue dogs for sale near you.",
+      "Use our Find a Club service to locate a breed club who can offer support and advice for the breed you're interested in.",
+      "The Royal Kennel Club's Find a Puppy service connects you with breeders who have puppies available. Search our register, and let's help you find your new best friend.",
+      "At Royal Kennel Club Pet Insurance, we want you to focus on getting the best possible treatment for your dog without worrying about the cost."
+    ]
+  }
+}

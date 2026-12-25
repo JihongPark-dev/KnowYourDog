@@ -1,0 +1,88 @@
+{
+  "id": "deutsch_stichelhaar",
+  "status": "verified",
+  "reviewed_by": "JihongPark-dev (owner sign-off after agent line-by-line review, D-012/D-028/D-034)",
+  "reviewed_on": "2026-12-24",
+  "sources": {
+    "fci": {
+      "title": "FCI breed standard No. 232: Deutsch Stichelhaar",
+      "url": "https://www.fci.be/Nomenclature/Standards/232g07-en.pdf"
+    }
+  },
+  "facts": {
+    "origin": {
+      "value": "Germany",
+      "src": [
+        "fci"
+      ],
+      "auto": true
+    },
+    "bred_for": {
+      "value": "Versatile, easily handled working gundog (pointer)",
+      "src": [
+        "fci"
+      ]
+    },
+    "height_cm": {
+      "value": [58.0, 70.0],
+      "src": [
+        "fci"
+      ],
+      "auto": true
+    },
+    "coat": {
+      "value": "Stiff, harsh, bristly coat about 4 cm long with a moderate beard and bushy eyebrows; brown or brown/light roan",
+      "src": [
+        "fci"
+      ]
+    },
+    "temperament": {
+      "value": "Balanced, calm, hardy, brave but self-controlled",
+      "src": [
+        "fci"
+      ]
+    }
+  },
+  "health": [],
+  "fun_facts": [
+    {
+      "text": "It is the oldest German pointing dog with a rough coat.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "In 1888 the dog expert Hans von Kadisch showed it was the rough-coated form of the old German partridge dog, not just another type of short-haired pointer.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "Rather than being newly created, the breed was rebuilt from the handful of dogs still left in Germany.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "Its breed club, founded in 1892, refused from the start to cross it with any of the English pointing breeds.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "Its bushy, standing-off eyebrows give the dog a grim look.",
+      "src": [
+        "fci"
+      ]
+    }
+  ],
+  "_review_notes": "Phase B writer 2026-12-24 (FCI-only breed, D-033/D-034): levels only from RKC where present; lifespan left out (no AKC). Height [58, 70] from FCI (both sexes). Weight left out: FCI gives none. Agent review 2026-12-24: 0 fixed, 0 removed, 0 conflicts resolved. Height [58, 70], coat, temperament and 5 fun facts match FCI.",
+  "_extracted": {
+    "fci": {
+      "brief historical summary": "The Deutsch Stichelhaar is the oldest German rough-coated pointing dog. In 1888, the cynologist Hans von Kadisch managed to prove that this breed is the rough-coated variety of the German partridge dog („Hühnerhund“) and not just another variety of the Short-Haired Pointing Dog. That means, the Deutsch Stichelhaar has not been newly created, but has been re-developed from the very few specimens still found in the country. In 1892, the „Club Stichelhaar“was founded, renamed „Verein Deutsch Stichelhaar“ in 1976. From the beginning, the Club was devoted to the principles of pure breeding and refused all kinds of interbreeding to any of the English pointing breeds.",
+      "temperament": "Balanced, calm, resistant, courageous but self-controlled, neither shy nor aggressive. The temperament is calm and even.",
+      "general appearance": "Strong pointing dog of medium to large size with stiff, hard coat and moderate beard. The eyebrows are pronounced giving a grim appearance to the dog.",
+      "size and weight": "Height at withers: Dogs: 60 to 70 cm Bitches: 58 to 68 cm."
+    }
+  }
+}

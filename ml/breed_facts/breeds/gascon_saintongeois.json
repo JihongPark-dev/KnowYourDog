@@ -1,0 +1,74 @@
+{
+  "id": "gascon_saintongeois",
+  "status": "verified",
+  "reviewed_by": "JihongPark-dev (owner sign-off after agent line-by-line review, D-012/D-028/D-034)",
+  "reviewed_on": "2026-12-24",
+  "sources": {
+    "fci": {
+      "title": "FCI breed standard No. 21: Gascon Saintongeois",
+      "url": "https://www.fci.be/Nomenclature/Standards/021g06-en.pdf"
+    }
+  },
+  "facts": {
+    "origin": {
+      "value": "France",
+      "src": [
+        "fci"
+      ],
+      "auto": true
+    },
+    "bred_for": {
+      "value": "Scent hound for shooting hare and big game, in a pack or alone",
+      "src": [
+        "fci"
+      ]
+    },
+    "coat": {
+      "value": "Short, tight coat; white with black patches on the head and body and tan marks on the cheeks and above the eyes",
+      "src": [
+        "fci"
+      ]
+    },
+    "temperament": {
+      "value": "Calm, affectionate, obedient pack hound",
+      "src": [
+        "fci"
+      ]
+    }
+  },
+  "health": [],
+  "fun_facts": [
+    {
+      "text": "In the mid-1800s Count Joseph de Carayon-Latour crossed the last Saintonge hounds with Baron Ruble's Bleu de Gascogne to revive the fading breed.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "That cross created the Gascon Saintongeois, but it also meant the end of the old Saintonge hound.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "A smaller variety was made in the mid-1900s by hunters in south-west France who kept the smallest pups from their litters, mainly for hare hunting.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "Two tan marks above the eyes give it what the French call a 'four-eyed' look.",
+      "src": [
+        "fci"
+      ]
+    }
+  ],
+  "_review_notes": "Phase B writer 2026-12-24 (FCI-only breed, D-033/D-034): levels only from RKC where present; lifespan left out (no AKC). Height left out: FCI gives heights per variety only (Great 62-72, Small 54-62, tolerance +/- 1 cm). Variety-spanning range [53, 73] not used (D-034). Weight: FCI gives none. Agent review 2026-12-24: 0 fixed, 0 removed, 1 conflict resolved. Height per variety only: left out per D-034 (settled, owner question closed); all fun facts match FCI.",
+  "_extracted": {
+    "fci": {
+      "brief historical summary": "Great G.S. : In the middle of the 19 th century the Count Joseph de Carayon-Latour, wanting to regenerate the declining breed of the Hound of Saintonge, crossed the last descendants with the Bleu de Gascogne of Baron Ruble, thus creating the Gascon Saintongeois but causing the extinction of the Hound of Saintonge. Small G.S. : In the middle of the 20 th century some hunters from the South West of France selected the smallest subjects from their litters of Great Gascon Saintongeois and thus created this variety, intended originally for hare hunting.",
+      "temperament": "Pack hound par excellence, fine-nosed, wide-casting and endowed with a very sonorous voice. Joins the pack instinctively. Calm, affectionate and amenable to orders.",
+      "general appearance": "Great G.S. : Very well constructed dog, giving at the same time an impression of strength and elegance. Very French in type with regards to the head, coat, and expression. Small G.S. : Medium sized dog, well proportioned and distinguished."
+    }
+  }
+}

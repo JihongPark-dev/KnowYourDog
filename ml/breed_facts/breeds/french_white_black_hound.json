@@ -1,0 +1,87 @@
+{
+  "id": "french_white_black_hound",
+  "status": "verified",
+  "reviewed_by": "JihongPark-dev (owner sign-off after agent line-by-line review, D-012/D-028/D-034)",
+  "reviewed_on": "2026-12-24",
+  "sources": {
+    "fci": {
+      "title": "FCI breed standard No. 220: Français Blanc Et Noir",
+      "url": "https://www.fci.be/Nomenclature/Standards/220g06-en.pdf"
+    }
+  },
+  "facts": {
+    "origin": {
+      "value": "France",
+      "src": [
+        "fci"
+      ],
+      "auto": true
+    },
+    "bred_for": {
+      "value": "Pack hound for big game, especially deer",
+      "src": [
+        "fci"
+      ]
+    },
+    "height_cm": {
+      "value": [61, 73],
+      "src": [
+        "fci"
+      ]
+    },
+    "coat": {
+      "value": "Short, fairly strong, dense coat; white and black, with a pale tan dot above each eye",
+      "src": [
+        "fci"
+      ]
+    },
+    "temperament": {
+      "value": "Friendly, people-oriented, easy to manage in kennels",
+      "src": [
+        "fci"
+      ]
+    }
+  },
+  "health": [],
+  "fun_facts": [
+    {
+      "text": "It developed from the Saintonge Hound and probably descends, distantly, from the famous white 'Greffier' hounds of the 1500s.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "Today's type appeared in the second half of the 1800s and was later shaped by crosses with the Poitevin and the Gascon Saintongeois.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "The breed received its standard in 1957.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "There are only about 2,000 of these hounds, with 300 to 400 puppies born each year.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "Many deer hunts prize it for its keen nose, diligence, seriousness and voice.",
+      "src": [
+        "fci"
+      ]
+    }
+  ],
+  "_review_notes": "Phase B writer 2026-12-24 (FCI-only breed, D-033/D-034): levels only from RKC where present; lifespan left out (no AKC). Height [61, 73] from FCI: males 65-72, females 62-68, tolerance +/- 1 cm. Weight left out: FCI gives none. Agent review 2026-12-24: 1 fixed, 0 removed, 0 conflicts resolved. Coat: FCI calls for a pale tan dot above each eye (not \"often\"). Height [61, 73] incl. +/-1 cm checked.",
+  "_extracted": {
+    "fci": {
+      "brief historical summary": "The French White and Black Hound evolved from the Saintonge Hound whose origins are uncertain; while it has no connection with the Saint Hubert, there is probably a distant ancestry with the famous white “Greffier” dogs of the XVIth century. Appearing in the second half of the XIXth century, the present type was influenced by later cross-breeding with the Poitevin and the Gascon-saintongeois. It obtained its standard in 1957. At present, the breed counts approximately 2000 subjects, representing 300/400 births per year. The 2007 text was drafted by Mr. Pierre Astié, President of the “Club du chien d’ordre”, and his committee, in collaboration with Mr. Raymond Triquet.",
+      "temperament": "These dogs are very appreciated by many deer hunts for the following qualities: fine noses, diligence, seriousness and throat. It is a friendly dog, close to humans and easy to manage in the kennels.",
+      "general appearance": "Large pack hound, distinguished and of balanced build.",
+      "size and weight": "Males: 65 to 72 cm. Females: 62 to 68 cm. With tolerance of +/- 1cm."
+    }
+  }
+}

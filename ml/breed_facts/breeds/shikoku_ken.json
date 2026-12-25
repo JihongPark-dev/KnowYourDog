@@ -1,0 +1,177 @@
+{
+  "id": "shikoku_ken",
+  "status": "verified",
+  "reviewed_by": "JihongPark-dev (owner sign-off after agent line-by-line review, D-012/D-028/D-034)",
+  "reviewed_on": "2026-12-24",
+  "sources": {
+    "fci": {
+      "title": "FCI breed standard No. 319: Shikoku",
+      "url": "https://www.fci.be/Nomenclature/Standards/319g05-en.pdf"
+    },
+    "ckc": {
+      "title": "Canadian Kennel Club: Shikoku Ken breed information",
+      "url": "https://www.ckc.ca/en/breed/shikoku/"
+    },
+    "akc": {
+      "title": "American Kennel Club: Shikoku Ken breed information",
+      "url": "https://www.akc.org/dog-breeds/shikoku-ken/"
+    }
+  },
+  "facts": {
+    "origin": {
+      "value": "Japan",
+      "src": [
+        "fci"
+      ],
+      "auto": true
+    },
+    "bred_for": {
+      "value": "Hunting dog for boar and deer in mountain country, and companion",
+      "src": [
+        "fci",
+        "ckc"
+      ]
+    },
+    "height_cm": {
+      "value": [46, 55],
+      "src": [
+        "fci"
+      ]
+    },
+    "lifespan_years": {
+      "value": [10, 12],
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "weight_kg": {
+      "value": [15.9, 24.9],
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "barking": {
+      "value": "moderate",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "grooming": {
+      "value": "moderate",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "energy": {
+      "value": "moderate",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "shedding": {
+      "value": "moderate",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "trainability": {
+      "value": "moderate",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "temperament": {
+      "value": "Alert, energetic, keen-sensed and docile with its owner",
+      "src": [
+        "fci"
+      ]
+    },
+    "coat": {
+      "value": "Harsh, straight outer coat over a soft, dense undercoat; sesame, red, or black and tan",
+      "src": [
+        "fci"
+      ]
+    }
+  },
+  "health": [
+    {
+      "condition": "Recommended health screening",
+      "note": "The club recommends hip, kneecap, elbow and eye testing, plus a DNA test for cystinuria, for breeding dogs. Ask the breeder for results.",
+      "src": [
+        "ckc"
+      ]
+    }
+  ],
+  "fun_facts": [
+    {
+      "text": "Bred to hunt boar in the mountains of Kochi Prefecture, it is also called the Kochi-ken ('ken' means dog).",
+      "src": [
+        "fci",
+        "akc"
+      ]
+    },
+    {
+      "text": "There were once three varieties, Awa, Hongawa and Hata; the Hongawa stayed purest because its home area was hard to reach.",
+      "src": [
+        "fci",
+        "akc"
+      ]
+    },
+    {
+      "text": "Japan designated the breed a Natural Monument in 1937.",
+      "src": [
+        "fci",
+        "ckc"
+      ]
+    },
+    {
+      "text": "Its typical sesame coat is a mix of black, red and white hairs.",
+      "src": [
+        "fci",
+        "akc"
+      ]
+    },
+    {
+      "text": "Japanese Matagi hunters prized it as a tracker of game, especially wild boar.",
+      "src": [
+        "akc"
+      ]
+    },
+    {
+      "text": "With only about 300 in Japan and very few elsewhere, it is one of the rarest Japanese breeds.",
+      "src": [
+        "ckc"
+      ]
+    }
+  ],
+  "_review_notes": "W5 2026-12-24: height corrected to FCI with tolerance (males 52, females 49 cm, +3 cm allowed); autofill had [49, 52]. Weight kept AKC (35-55 lb). CKC population figure (~300 in Japan) is undated. Agent review 2026-12-24: 0 fixed, 1 removed, 0 conflicts resolved. Removed tail-carriage fun fact (dull standard detail). OWNER: the cached FCI text reads \"a tolerance of + 3 cm\" (gives [49, 55]); FCI PDFs sometimes print +/- as an underlined \"+\", which would give [46, 55]. Please check the PDF visually.\nHeight 2026-12-24: the FCI PDF prints the tolerance as '+ 3 cm' with an underline under the '+' (drawn as a separate line), i.e. ±3 cm; height set to the ideal heights ± 3.",
+  "_extracted": {
+    "fci": {
+      "brief historical summary": "This breed goes back to medium-sized dogs that existed in Japan in ancient times. The Shikoku was bred as a hunting dog, mainly for hunting boar in the mountainous districts of Kochi Prefecture. It is sometimes called « Kochi-ken » (ken = dog). There were three varieties of this breed- Awa, Hongawa and Hata-all named after the area where they were bred. Among them, the Hongawa maintained the highest degree of purity, because the breeding area was not easily accessible. These dogs are tough and sufficiently agile to run through a montainous region. They are characterized by their sesame coloured coats. The breed took on the name of the region and was designated as a « natural monument » in 1937.",
+      "temperament": "A dog of marked endurance, keen in sense with a naive feeling, energetic and highly alert; an enthusiastic hunter; docile towards his master.",
+      "general appearance": "A medium-sized dog with well balanced and well developed clean cut muscles. It has pricked ears and a curled or sickle tail. Conformation : strong, well-boned and compact.",
+      "size and weight": "Height at withers: Males 52 cm. Females 49 cm . There is a tolerance of + 3 cm."
+    },
+    "ckc_text": {
+      "Summary": "Bred as a hunting dog, the Shikoku which was used mainly for hunting boar and deer in the mountainous districts of the Kochi Prefecture of Japan its' roots going back to the medium-sized dogs of ancient Japan.",
+      "Origin": "Bred as a hunting dog, the Shikoku is classed as a primitive nordic spitz scent hound that was and is used mainly for hunting boar and deer in the mountainous districts of the Kochi Prefecture of Japan with its’ roots going back to the medium-sized dogs of ancient times. The breed was designated as a Natural Monument in Japan in 1937. Today there are about 300 Shikokus in Japan and very few elsewhere, making the Shikoku one of the rarest of the Japanese breeds.",
+      "Temperament": "While docile in the company of his master, the Shikoku has keen senses, reacts quickly and possesses a certain innocent nature. Shikokus that are not properly socialized can be dog aggressive and shy towards people. These dogs have a strong hunting drive and as such require a fenced yard and need to be on a leash when on walks.",
+      "Activity Level": "Energetic and highly alert, the Shikoku is an enthusiastic hunter possessing marked endurance. This tough and agile breed requires regular outdoor exercise.",
+      "Coat": "The coat is double with a dense, soft undercoat and a short-to-medium length, harsher outer coat.",
+      "Colour": "Black & sesame, Black & tan, Red sesame, Sesame, white markings",
+      "Grooming": "Regular brushing and raking is a good idea particularly when they shed their undercoat which occurs about twice a year.",
+      "Training, Socialization & Breed Specific Traits": "It is essential that Shikoku puppies be socialized as soon as they are in their new home. Puppies need to meet new people, sights and sounds as well as exposure to other dogs. The need for socialization cannot be over emphasised",
+      "Health": "• Hip, Patella, Elbow and Eye testing should be required • DNA test for Cystinuria SLC3A1 and SLC7A9 is recommended • Bitches under 18 months not to produce a litter • Thyroid testing optional"
+    },
+    "akc_text": {
+      "Summary": "The Shikoku Ken is a dog of marked endurance, keen in sense with a naive feeling, energetic and highly alert. He is an enthusiastic hunter and docile towards his master."
+    }
+  }
+}

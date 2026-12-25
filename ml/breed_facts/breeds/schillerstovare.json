@@ -1,0 +1,86 @@
+{
+  "id": "schillerstovare",
+  "status": "verified",
+  "reviewed_by": "JihongPark-dev (owner sign-off after agent line-by-line review, D-012/D-028/D-034)",
+  "reviewed_on": "2026-12-24",
+  "sources": {
+    "fci": {
+      "title": "FCI breed standard No. 131: Schillerstövare",
+      "url": "https://www.fci.be/Nomenclature/Standards/131g06-en.pdf"
+    }
+  },
+  "facts": {
+    "origin": {
+      "value": "Sweden",
+      "src": [
+        "fci"
+      ]
+    },
+    "bred_for": {
+      "value": "Scent hound that bays while hunting hare and fox, working alone",
+      "src": [
+        "fci"
+      ]
+    },
+    "height_cm": {
+      "value": [49, 61],
+      "src": [
+        "fci"
+      ],
+      "auto": true
+    },
+    "coat": {
+      "value": "Harsh, close-lying coat; tan with a clearly defined black mantle",
+      "src": [
+        "fci"
+      ]
+    },
+    "temperament": {
+      "value": "Lively and attentive",
+      "src": [
+        "fci"
+      ]
+    }
+  },
+  "health": [],
+  "fun_facts": [
+    {
+      "text": "Among the hounds at Sweden's first dog show in 1886 were the siblings Tamburini and Ralla 1, whose owner was the farmer Per Schiller.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "About 189 scent hounds were on show at that first Swedish dog show in 1886.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "Besides hounds from the Kaflas estate, probably of southern German descent, it was built on Swiss hounds and a good dose of British hounds, mainly Harriers.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "The Swedish Kennel Club recognised it as a breed in 1907.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "It works alone: it isn't used as a pack hound or in pairs, and never for deer.",
+      "src": [
+        "fci"
+      ]
+    }
+  ],
+  "_review_notes": "Phase B (FCI-only) draft 2026-12-24: levels only from RKC bands, lifespan left out (D-028). Weight: FCI gives none, left out. Agent review 2026-12-24: 1 fixed, 0 removed, 0 conflicts resolved. Fun fact: the FCI does not call Tamburini and Ralla 1 \"founding\" hounds; reworded.",
+  "_extracted": {
+    "fci": {
+      "brief historical summary": "At the first dog show in Sweden in 1886 some 189 scent hounds were on exhibition. Among them were a sister and brother, named Tamburini and Ralla 1, owned by a farmer, Per Schiller. They descended from famous hounds kept at the Kaflås estate. These hounds were probably descending from Southern Germany. They were rather small, tan coloured with black mantle and slight white markings. The Schillerstövare was further founded on Swiss hounds and a considerable infusion of British hounds, mainly Harriers. The breed quickly became homogenous with the continental type dominating. The Schillerstövare was recognised as a breed by the Swedish KC in 1907.",
+      "general appearance": "Well proportioned, slightly rectangular, sinewy and noble giving impression of speed and strength. Colour is tan with black mantle.",
+      "size and weight": "Height at the withers: Males: 53–61 cm, ideal size 57 cm. Females: 49–57 cm, ideal size 53 cm."
+    }
+  }
+}

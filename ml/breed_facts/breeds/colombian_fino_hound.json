@@ -1,0 +1,75 @@
+{
+  "id": "colombian_fino_hound",
+  "status": "verified",
+  "reviewed_by": "JihongPark-dev (owner sign-off after agent line-by-line review, D-012/D-028/D-034)",
+  "reviewed_on": "2026-12-24",
+  "sources": {
+    "fci": {
+      "title": "FCI breed standard No. 376: Sabueso Fino Colombiano",
+      "url": "https://www.fci.be/Nomenclature/Standards/376g06-en.pdf"
+    }
+  },
+  "facts": {
+    "origin": {
+      "value": "Colombia",
+      "src": [
+        "fci"
+      ],
+      "auto": true
+    },
+    "bred_for": {
+      "value": "Scent hound for tracking and hunting game; also a companion",
+      "src": [
+        "fci"
+      ]
+    },
+    "coat": {
+      "value": "Short smooth glossy coat or a hard wire coat with undercoat and beard; red, black, brown or grey, with or without white",
+      "src": [
+        "fci"
+      ]
+    },
+    "temperament": {
+      "value": "Persistent hunter, affectionate at home, friendly with strangers and other dogs",
+      "src": [
+        "fci"
+      ]
+    }
+  },
+  "health": [],
+  "fun_facts": [
+    {
+      "text": "It was developed in Colombia from pack hounds and some pointing dogs brought over from mainland Europe, Britain and North America since colonial days.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "Hunters of every class kept it, from presidents of the Republic who hunted for sport to farm workers who relied on it to put food on the table.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "For more than two centuries these hounds have tracked game across Colombia, adapting to the country's many landscapes and climates.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "The breed comes in two sizes, standard and large, each with either a short or a wire coat.",
+      "src": [
+        "fci"
+      ]
+    }
+  ],
+  "_review_notes": "Phase B writer 2026-12-24 (FCI-only breed, D-033/D-034): levels only from RKC where present; lifespan left out (no AKC). Sizes left out: FCI gives heights and weights per variety only (standard 45-50 cm, 2 cm lower tolerance, 15-25 kg; large 51-58 cm, 2 cm upper tolerance, 25-35 kg); autofill had merged them into [45, 58] / [15, 35]. Variety-spanning range not used (D-034). Agent review 2026-12-24: 0 fixed, 0 removed, 1 conflict resolved. Sizes per variety only: left out per D-034 (settled, owner question closed); all facts and fun facts match FCI.",
+  "_extracted": {
+    "fci": {
+      "brief historical summary": "The Colombian Fino Hound is a hunting dog developed in Colombia from packs of hounds and some pointing dogs brought from Continental Europe, Great Britain, and North America since the colonial period. Due to their great hunting abilities, they became popular across all social classes, from presidents of the Republic and the upper classes, for their interest in hunting as a sport, to peasants who often relied on the use of the dog to obtain food. For over 200 years, these hunting dogs have been used in Colombia to track various game species and are fully adapted to the diverse geography and climates of the country.",
+      "temperament": "Stubborn in hunting, affectionate at home, and excels as a companion dog. Due to its hunting instincts, it is capable of living in groups with other dogs and is friendly towards strangers.",
+      "general appearance": "Typical howling hound with long ears and a long tail, featuring a rectangular proportion, passionate hunter of substantial ruggedness, medium to large size, with smooth or rough coat of diverse colours.",
+      "size and weight": "Standard variety (Short and wire hair) Height at the withers: 45 to 50 cm, with a tolerance of 2 cm less. Weight: Between 15 and 25 kg. Large variety (Short and wire hair) Height at the withers: 51 to 58 cm, with a tolerance of 2 cm more. Weight: Between 25 and 35 kg."
+    }
+  }
+}

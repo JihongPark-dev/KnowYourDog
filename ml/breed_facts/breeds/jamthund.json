@@ -1,0 +1,80 @@
+{
+  "id": "jamthund",
+  "status": "verified",
+  "reviewed_by": "JihongPark-dev (owner sign-off after agent line-by-line review, D-012/D-028/D-034)",
+  "reviewed_on": "2026-12-24",
+  "sources": {
+    "fci": {
+      "title": "FCI breed standard No. 42: Jämthund",
+      "url": "https://www.fci.be/Nomenclature/Standards/042g05-en.pdf"
+    }
+  },
+  "facts": {
+    "origin": {
+      "value": "Sweden",
+      "src": [
+        "fci"
+      ],
+      "auto": true
+    },
+    "bred_for": {
+      "value": "Spitz hunting dog, mainly for elk; also bear and boar",
+      "src": [
+        "fci"
+      ]
+    },
+    "height_cm": {
+      "value": [52, 65],
+      "src": [
+        "fci"
+      ]
+    },
+    "coat": {
+      "value": "Rather close-lying topcoat over a short, soft, light (ideally cream) undercoat; lighter or darker grey with light grey or cream markings on muzzle, cheeks, throat, chest, belly and legs",
+      "src": [
+        "fci"
+      ]
+    },
+    "temperament": {
+      "value": "Brave and energetic, yet stoically calm",
+      "src": [
+        "fci"
+      ]
+    }
+  },
+  "health": [],
+  "fun_facts": [
+    {
+      "text": "Although this type of dog has been around since northern Sweden was first settled, it was only officially recognised in 1946.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "It was recognised late because it was long judged to be the same breed as the smaller Norwegian Elkhound.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "Besides elk it hunts bear, boar and lynx, holding game at bay for a long time, which takes great strength and stamina.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "Its cream markings on muzzle and cheeks are so typical that the standard disqualifies a dog without them.",
+      "src": [
+        "fci"
+      ]
+    }
+  ],
+  "_review_notes": "Phase B (FCI only): height = FCI ranges 57-65 / 52-60 cm -> [52, 65] (autofill had none).\nAgent review 2026-12-24: 1 fixed, 0 removed, 0 conflicts resolved. Coat: undercoat is only 'preferably' cream, and markings may be light grey or cream and also cover throat, chest, belly and legs.",
+  "_extracted": {
+    "fci": {
+      "brief historical summary": "The Jämthund was only officially recognized in 1946, although it is a very ancient type of dog that has been known since the North of Sweden was populated. The reason for the late recognition is that the smaller Norwegian Elkhound and the Jämthund were judged as the same breed. This situation eventually turned out to be impossible. The Jämthund is mainly used for hunting elk but it is also used for bear, boar and lynx. The breed is expected to, under considerable time intensely, bay the game which requires dogs with great strength and endurance.",
+      "temperament": "Courageous and energetic but also stoically calm.",
+      "general appearance": "Large, rectangular spitz, clean-cut, strong, substantial but also agile and with a good stature. Body must not give the impression of being long, nor be too heavy."
+    }
+  }
+}

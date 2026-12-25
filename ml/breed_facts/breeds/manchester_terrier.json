@@ -1,0 +1,255 @@
+{
+  "id": "manchester_terrier",
+  "status": "verified",
+  "reviewed_by": "JihongPark-dev (owner sign-off after agent line-by-line review, D-012/D-028/D-034)",
+  "reviewed_on": "2026-12-24",
+  "sources": {
+    "fci": {
+      "title": "FCI breed standard No. 71: Manchester Terrier",
+      "url": "https://www.fci.be/Nomenclature/Standards/071g03-en.pdf"
+    },
+    "rkc": {
+      "title": "The Royal Kennel Club: Manchester Terrier (Standard) breed information",
+      "url": "https://www.royalkennelclub.com/search/breeds-a-to-z/breeds/terrier/manchester-terrier/"
+    },
+    "ckc": {
+      "title": "Canadian Kennel Club: Manchester Terrier (Standard) breed information",
+      "url": "https://www.ckc.ca/en/breed/manchester-terrier/"
+    },
+    "akc": {
+      "title": "American Kennel Club: Manchester Terrier (Standard) breed information",
+      "url": "https://www.akc.org/dog-breeds/manchester-terrier-standard/"
+    }
+  },
+  "facts": {
+    "origin": {
+      "value": "Great Britain",
+      "src": [
+        "fci"
+      ],
+      "auto": true
+    },
+    "bred_for": {
+      "value": "Ratting terrier that could also course rabbits",
+      "src": [
+        "akc",
+        "rkc"
+      ]
+    },
+    "height_cm": {
+      "value": [38.1, 40.6],
+      "src": [
+        "akc"
+      ]
+    },
+    "lifespan_years": {
+      "value": [15, 17],
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "weight_kg": {
+      "value": [5.4, 10.0],
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "barking": {
+      "value": "high",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "grooming": {
+      "value": "low",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "energy": {
+      "value": "high",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "shedding": {
+      "value": "low",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "trainability": {
+      "value": "high",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "temperament": {
+      "value": "Keen, alert and sporting; discerning and devoted",
+      "src": [
+        "fci"
+      ]
+    },
+    "coat": {
+      "value": "Short, close, smooth, glossy coat; jet black with rich mahogany tan markings",
+      "src": [
+        "fci"
+      ]
+    }
+  },
+  "health": [
+    {
+      "condition": "Recommended health screening",
+      "note": "Breeding dogs of this breed are recommended to have: DNA test for von Willebrand disease (vWD1); Eye testing using the BVA/KC/ISDS Eye Scheme. Ask the breeder for results.",
+      "src": [
+        "rkc"
+      ],
+      "auto": true
+    },
+    {
+      "condition": "Recommended health tests (AKC)",
+      "note": "The AKC breed page lists these recommended tests for the breed: Cardiac Exam; Ophthalmologist Evaluation; Thyroid Evaluation; Von Willebrand Disease I (VWDI) - DNA Test. Ask the breeder for results.",
+      "src": [
+        "akc"
+      ]
+    },
+    {
+      "condition": "Anaesthesia sensitivity",
+      "note": "The AKC page advises reminding your vet before surgery that the breed should get anaesthesia with the same caution as its Greyhound ancestors.",
+      "src": [
+        "akc"
+      ]
+    },
+    {
+      "condition": "Juvenile cardiomyopathy",
+      "note": "The AKC page says this serious heart disease can affect the breed and that fanciers are working on a genetic test.",
+      "src": [
+        "akc"
+      ]
+    },
+    {
+      "condition": "Patellar luxation",
+      "note": "Loose kneecaps; the AKC page says the breed can be affected, like some small dogs.",
+      "src": [
+        "akc"
+      ]
+    },
+    {
+      "condition": "Eye disease, autoimmune thyroiditis, von Willebrand's disease",
+      "note": "Listed by the AKC page as possible health issues in the breed.",
+      "src": [
+        "akc"
+      ]
+    }
+  ],
+  "fun_facts": [
+    {
+      "text": "It is named after Manchester, England, where mid-1800s mill workers wanted one dog for both rabbit hunting and rat killing.",
+      "src": [
+        "akc"
+      ]
+    },
+    {
+      "text": "Breeders crossed the old Black and Tan Terrier with Whippets to create it.",
+      "src": [
+        "akc",
+        "rkc"
+      ]
+    },
+    {
+      "text": "Its ears used to be cropped; when cropping was banned in 1898, fans disliked the natural drop ears and the breed lost popularity.",
+      "src": [
+        "rkc"
+      ]
+    },
+    {
+      "text": "By 1945 only 11 pedigree Manchester Terriers were registered in the UK.",
+      "src": [
+        "rkc"
+      ]
+    },
+    {
+      "text": "It has been nicknamed 'the Gentleman's Terrier'.",
+      "src": [
+        "ckc",
+        "akc"
+      ]
+    },
+    {
+      "text": "The AKC recognized it in 1887, making it the registry's 35th breed.",
+      "src": [
+        "akc"
+      ]
+    },
+    {
+      "text": "UK stud books went back and forth between the names 'Black and Tan Terrier' and 'Manchester Terrier' into the 20th century.",
+      "src": [
+        "ckc"
+      ]
+    },
+    {
+      "text": "Apart from size and ear options, the Standard and Toy varieties are the same dog.",
+      "src": [
+        "akc"
+      ]
+    }
+  ],
+  "_review_notes": "W4 writer 2026-12-24: height_cm kept at FCI [38, 41] although FCI only gives ideal heights (male 41, female 38); AKC Standard 15-16 in (38.1-40.6) agrees. weight_kg from AKC (12-22 lb, Standard variety).\nAgent review 2026-12-24: 1 fixed, 0 removed, 1 conflict resolved. height_cm FCI ideals 38/41 (not a range) -> AKC Standard 15-16 in = [38.1, 40.6].\nOWNER: confirm reading of D-028: FCI gives ideal heights only (no range, no tolerance), so height_cm now uses AKC's both-sex range instead.",
+  "_extracted": {
+    "fci": {
+      "brief historical summary": "His name denotes his origin, and it is likely that there is some Whippet in his ancestry. Elegant and graceful, he was bred as a ratter and can still be relied upon to despatch vermin quickly and efficiently. Rat killing reached its peak in the mid-1800s and what dog shows there were, at that time, were usually held in public houses. In Manchester, especially, these became a weekly feature and soon this terrier had classes of his own, eventually taking the name Manchester Terrier.",
+      "temperament": "Keen, alert, gay and sporting; discerning and devoted.",
+      "general appearance": "Compact, elegant and sound with substance.",
+      "size and weight": "Ideal Height at the withers: Males: 41 cm. Females: 38 cm."
+    },
+    "rkc": {
+      "Size": "Small",
+      "Exercise": "Up to 1 hour per day",
+      "Grooming": "Once a week",
+      "Coat length": "Short",
+      "Sheds": "Yes",
+      "Lifespan": "Over 12 years",
+      "Town or country": "Either"
+    },
+    "rkc_text": [
+      "Unlike many terriers, bred for country pursuits, the Manchester Terrier has its roots in urban civilisation, developed in the city and surroundings of Manchester to keep down rats in the developing towns and mills in the industrialisation of the mid 19th century. Again the old Black and Tan terrier can claim some part in its ancestry, but with an input of Whippet blood. The Manchester terrier could also be an efficient hunter for rabbits and bring home the supper.",
+      "In the early days the breed had its ears cropped to prevent injury from rats – or from fighting in staged contests which were popular at the time. However, this ban on cropping in 1898 brought a decline in the breeds popularity: the pendant ears of the uncropped dogs were off-putting to those who had known the cropped version. Such is fashion!",
+      "The advent of modern methods of vermin control also threatened the survival of the breed, and by the 1940's the breed was something of a rarity, with only 11 registered pedigree dogs in 1945.",
+      "Thankfully the work of a few dedicated breeders and the British Manchester Terrier Club, the breed has enjoyed a regeneration of interest and the smart, little black and tan with its unique thumb print markings on its legs, is now growing in popularity both in the show ring and as a family pet.",
+      "Dogs originally bred and used for hunting vermin. 'Terrier' comes from the Latin word Terra, meaning earth. This hardy collection of dogs were selectively bred to be extremely brave and tough, and to pursue fox, badger, rat and otter (to name but a few) above and below ground. Dogs of terrier type have been known here since ancient times, and as early as the Middle Ages, these game breeds were portrayed by writers and painters.",
+      "Category 0: Breeds with no NBS colour registration options. Read more about Colour Watch.",
+      "Non-breed-standard colour means that the colour is not accepted within the breed standard and whilst some dogs within the breed may be this colour it is advised to only select a dog that fits within the breed standards for all points.",
+      "Colour is only one consideration when picking a breed or individual dog, health and temperament should always be a priority over colour.",
+      "You can also view the inbreeding coefficient calculation for a puppy's parents, or for a dog you're thinking of breeding from.",
+      "You can read more about the breeding for health framework here, and watch this space as we update and progress this framework to apply to your breed",
+      "Currently no points of concern specific to this breed have been identified for special attention by judges, other than those covered routinely by The Royal Kennel Club's breed standard.",
+      "There are a number of The Royal Kennel Club's rules and regulations that may prevent a litter from being registered, find out about our general and breed specific breeding restrictions below.",
+      "There are not currently any additional breed specific restrictions in place for this breed.",
+      "Looking for a Manchester Terrier? Explore our list of puppies and rescue dogs for sale near you.",
+      "Use our Find a Club service to locate a breed club who can offer support and advice for the breed you're interested in.",
+      "The Royal Kennel Club's Find a Puppy service connects you with breeders who have puppies available. Search our register, and let's help you find your new best friend.",
+      "At Royal Kennel Club Pet Insurance, we want you to focus on getting the best possible treatment for your dog without worrying about the cost."
+    ],
+    "ckc_text": {
+      "Summary": "Coined the Gentleman's Terrier, this descendant of the Black & Tan Terrier is adept at dispatching rats & coursing small game. Today's Manchester, divided into Standard & Toy varieties, makes an intelligent performance dog & loyal family companion",
+      "Origin": "Black and tan coloured terriers have existed in England for centuries, appearing in art dating as far back as the 16th century. From those original black and tan dogs descended many breeds of modern terrier, including the Manchester, but when and how the transformation took place is a matter of some debate. Originally bred as “ratting machines”, black and tan terriers made frequent and highly acclaimed appearances in the rat pits where enthusiasts would bet on the number and speed at which they could kill vermin. During much of the early 19th century the breed was known interchangeably as the English Terrier, Old English Terrier and Black and Tan Terrier, with the latter taking precedence over time. English Terriers were divided by colour, being white or black and tan, and later by size. The English Toy Terrier gained popularity in the late-19th century and retains the old name to this day. First mentions of the name “Manchester Terrier” emerged in the 1870s, much to the consternation of dog experts like Hugh Dalziel and John Walsh. Though both men recognized the contributions of fanciers in the Manchester district of England, particularly of Mr. Samuel Handley whom they credited as one of the greatest exhibitors of black and tan terriers at early dog shows, they disagreed that the name of the breed should be changed. This debate is reflected in the stud books of the Kennel Club, which waffled between Black and Tan Terrier and Manchester Terrier until well into the 20th century before settling on the name by which we know the breed tooday.",
+      "Temperament": "The Manchester is keenly observant, devoted but discerning in his friendships. A gentle family member and a good watchdog, he can still tackle any rat unlucky enough to cross his path.",
+      "Activity Level": "A powerful and athletic dog, the Manchester requires daily mental stimulation and moderate physical exercise.",
+      "Coat": "The coat is short, smooth and glossy.",
+      "Colour": "Black & tan",
+      "Grooming": "The Manchester Terrier is graced with an easy-care coat and virtually no doggie-smell. Routine nail maintenance is essential, and weekly trimming or grinding nails from an early age will keep them in top form."
+    },
+    "akc_text": {
+      "Summary": "The Manchester Terrier is named after the English city where much of the breed’s early development took place. Sleek, racy dogs who possess a terrier’s ratting instinct and the graceful contours of coursing hounds, Manchesters are spirited, bright, and athletic. They combine the streamlined grace of a coursing hound and the instincts of a fearless rat […]",
+      "Coat": "The coat should be smooth, short, dense, tight, and glossy; not soft.",
+      "General Appearance": "A small, black, short-coated dog with distinctive rich mahogany markings and a taper style tail. In structure, the Manchester presents a sleek, sturdy, yet elegant look, and has a wedge-shaped, long and clean head with a keen, bright, alert expression. The smooth, compact, muscular body expresses great power and agility, enabling the Manchester to kill vermin and course small game. Except for size and ear options, there are no differences between the Standard and Toy varieties of the Manchester Terrier. The Toy is a diminutive version of the Standard variety."
+    }
+  }
+}

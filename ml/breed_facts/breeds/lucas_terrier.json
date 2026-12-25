@@ -1,0 +1,144 @@
+{
+  "id": "lucas_terrier",
+  "status": "verified",
+  "reviewed_by": "JihongPark-dev (owner sign-off after agent line-by-line review, D-012/D-028/D-034)",
+  "reviewed_on": "2026-12-24",
+  "sources": {
+    "akc": {
+      "title": "American Kennel Club: Lucas Terrier breed information",
+      "url": "https://www.akc.org/dog-breeds/lucas-terrier/"
+    }
+  },
+  "facts": {
+    "barking": {
+      "value": "low",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "grooming": {
+      "value": "low",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "energy": {
+      "value": "moderate",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "shedding": {
+      "value": "low",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "trainability": {
+      "value": "high",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "origin": {
+      "value": "Great Britain (England)",
+      "src": [
+        "akc"
+      ]
+    },
+    "bred_for": {
+      "value": "Working terrier for rats and rabbits; companion",
+      "src": [
+        "akc"
+      ]
+    },
+    "height_cm": {
+      "value": [25.4, 30.5],
+      "src": [
+        "akc"
+      ]
+    },
+    "weight_kg": {
+      "value": [5.4, 8.6],
+      "src": [
+        "akc"
+      ]
+    },
+    "lifespan_years": {
+      "value": [14, 16],
+      "src": [
+        "akc"
+      ]
+    },
+    "temperament": {
+      "value": "Clever, friendly and fearless; highly trainable",
+      "src": [
+        "akc"
+      ]
+    },
+    "coat": {
+      "value": "Weatherproof double coat, best kept hand-stripped; tan, black and tan, white or, rarely, black/blue",
+      "src": [
+        "akc"
+      ]
+    }
+  },
+  "health": [
+    {
+      "condition": "Cushing's disease, mitral valve prolapse, lymphoma",
+      "note": "The AKC page reports a very modest incidence of these, mainly in senior dogs, and says the breed is generally robust.",
+      "src": [
+        "akc"
+      ]
+    }
+  ],
+  "fun_facts": [
+    {
+      "text": "It is named after its creator, Major Sir Jocelyn Lucas, a British hunter, author and Member of Parliament, in the early 20th century.",
+      "src": [
+        "akc"
+      ]
+    },
+    {
+      "text": "Lucas crossed a small Sealyham Terrier from his Ilmer Kennels with a Norfolk Terrier, then known as a drop-eared Norwich.",
+      "src": [
+        "akc"
+      ]
+    },
+    {
+      "text": "His small Ilmer Sealyhams were sought after by British and European royalty and Hollywood stars.",
+      "src": [
+        "akc"
+      ]
+    },
+    {
+      "text": "Early Lucas Terriers were called 'death to rats and rabbits', and many went to large estates in the USA.",
+      "src": [
+        "akc"
+      ]
+    },
+    {
+      "text": "Lucas wanted small working dogs that kept their prey drive but avoided the whelping problems of bigger dogs.",
+      "src": [
+        "akc"
+      ]
+    },
+    {
+      "text": "A small group of devoted fans keeps the breed going in Britain and America; the AKC added it to its Foundation Stock Service in May 2026.",
+      "src": [
+        "akc"
+      ]
+    }
+  ],
+  "_review_notes": "W4 writer 2026-12-24: Only an AKC source. Sizes and lifespan taken from AKC breed_data on the cached page (height 10-12 in; weight 13-19 lb males, 12-18 lb females; life 14-16 yr), not the page's empty attribute block. 6 fun facts (thin source).\nAgent review 2026-12-24: 0 fixed, 0 removed, 0 conflicts resolved. AKC breed_data sizes (10-12 in; 12-19 lb) checked.",
+  "_extracted": {
+    "akc_text": {
+      "Summary": "The AKC is the recognized and trusted expert in breed, health and training information for dogs."
+    }
+  }
+}

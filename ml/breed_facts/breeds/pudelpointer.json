@@ -1,0 +1,187 @@
+{
+  "id": "pudelpointer",
+  "status": "verified",
+  "reviewed_by": "JihongPark-dev (owner sign-off after agent line-by-line review, D-012/D-028/D-034)",
+  "reviewed_on": "2026-12-24",
+  "sources": {
+    "fci": {
+      "title": "FCI breed standard No. 216: Pudelpointer",
+      "url": "https://www.fci.be/Nomenclature/Standards/216g07-en.pdf"
+    },
+    "ckc": {
+      "title": "Canadian Kennel Club: Pudelpointer breed information",
+      "url": "https://www.ckc.ca/en/breed/pudelpointer/"
+    },
+    "akc": {
+      "title": "American Kennel Club: Pudelpointer breed information",
+      "url": "https://www.akc.org/dog-breeds/pudelpointer/"
+    }
+  },
+  "facts": {
+    "bred_for": {
+      "value": "Versatile gundog for work in fields, woods and water",
+      "src": [
+        "fci"
+      ]
+    },
+    "height_cm": {
+      "value": [55.0, 68.0],
+      "src": [
+        "fci"
+      ],
+      "auto": true
+    },
+    "weight_kg": {
+      "value": [20.4, 31.8],
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "barking": {
+      "value": "moderate",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "grooming": {
+      "value": "low",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "energy": {
+      "value": "high",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "shedding": {
+      "value": "moderate",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "trainability": {
+      "value": "high",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "origin": {
+      "value": "Germany",
+      "src": [
+        "fci",
+        "akc"
+      ]
+    },
+    "temperament": {
+      "value": "Calm, even-tempered, keen and family-oriented",
+      "src": [
+        "fci",
+        "ckc"
+      ]
+    },
+    "coat": {
+      "value": "Hard, rough, flat-lying medium-length coat over a dense undercoat, with a beard and bushy eyebrows; brown, dead-leaf or black",
+      "src": [
+        "fci",
+        "ckc"
+      ]
+    }
+  },
+  "health": [
+    {
+      "condition": "Hip dysplasia and epilepsy",
+      "note": "The breed's home country puts special emphasis on preventing hip dysplasia and epilepsy; breeding dogs are commonly certified free of hip dysplasia.",
+      "src": [
+        "fci",
+        "ckc"
+      ]
+    }
+  ],
+  "fun_facts": [
+    {
+      "text": "The Pudelpointer was created in Germany in 1881 by crossing the Poodle (Pudel) with the English Pointer, which gives the breed its name.",
+      "src": [
+        "akc",
+        "ckc"
+      ]
+    },
+    {
+      "text": "The first litter came from a Pointer named Tell, owned by the future Kaiser Friedrich III, and a Poodle named Molly.",
+      "src": [
+        "akc",
+        "ckc"
+      ]
+    },
+    {
+      "text": "Because Poodle traits proved so strong, only 11 Poodles but over 80 Pointers were used in the breed's first 30 years.",
+      "src": [
+        "akc",
+        "ckc"
+      ]
+    },
+    {
+      "text": "The breed was planned by the hunting author known as 'Hegewald', Baron von Zedlitz und Neukirch.",
+      "src": [
+        "ckc",
+        "akc"
+      ]
+    },
+    {
+      "text": "The first Pudelpointers reached North America in 1956, brought over by Bodo Winterhelt.",
+      "src": [
+        "ckc",
+        "akc"
+      ]
+    },
+    {
+      "text": "Breeders aimed to join the Poodle's love of water and easy training with the Pointer's nose, stamina and drive to hunt.",
+      "src": [
+        "akc"
+      ]
+    },
+    {
+      "text": "It absolutely loves the water.",
+      "src": [
+        "akc"
+      ]
+    },
+    {
+      "text": "Besides upland birds and waterfowl, it is used for blood tracking and even hunting for shed antlers.",
+      "src": [
+        "ckc"
+      ]
+    }
+  ],
+  "_review_notes": "W5 2026-12-24: height kept FCI (dogs 60-68, bitches 55-63 cm); weight kept AKC (45-70 lb; FCI gives no weight). Lifespan left out: AKC gives a single figure (14 years). Sources differ on who owned the founding Poodle Molly (AKC: the author Hegewald; CKC: a forester from Poland); fun fact avoids the owner. Agent review 2026-12-24: 0 fixed, 0 removed, 0 conflicts resolved. All items checked against FCI/CKC/AKC; sizes and conversions correct.",
+  "_extracted": {
+    "fci": {
+      "brief historical summary": "The Pudelpointer is a rough coated pointing dog that originates genetically from two breeds, the Poodle and the Pointer, and that has come into being completely isolated from other pointing breeds. Although the Poodle has only been used for creating the foundation breeding stock its characteristics have been preserved till today. In combination with the extraordinary abilities of the Pointer in the fields, its fine scent and its far seeking nose, its fast and wide ranging search and its taut pointing, a versatile, genetically sound and healthy working gundog has emerged, corresponding to the requirements for hunting. The country of origin attaches special significance to the state of health of the Pudelpointer with special emphasis on the prevention of hip dysplasia (HD) and epilepsy in the breed.",
+      "temperament": "Neither shy nor aggressive. Calm, self-controlled, even temperament with distinct hunting instinct, without game or gun shyness.",
+      "general appearance": "Ideally the conformation displays a Pointer of heavy type with not too long rough coat of dead leaf or black colour protecting the whole body.",
+      "coat": "Hair: Close, flat lying, hard rough coat of medium length with dense undercoat. Length of the top coat at the withers 4 – 6 cm. The head shows a beard and a wood shaving like forelock. The coat on the belly is close and dense. By its harshness and density the coat should provide as good a protection as possible against weather and injuries as possible. Colour: Whole coloured. • Brown. • Dead leaf colour. • Black. Small white markings are permitted.",
+      "size and weight": "Height at withers: Dogs: 60 to 68 cm. Bitches: 55 to 63 cm."
+    },
+    "ckc_text": {
+      "Summary": "The Pudelpointer was introduced to North American by Sigbot “Bodo” Winterhelt in 1956. They are considered an ideal versatile hunting dog, capable of upland and waterfowl hunting as well as blood tracking, fur hunting and shed hunting, while maintaining",
+      "Origin": "The Pudelpointer breed was started in 1881 in Germany, based on the idea of the ideal versatile hunting dog as imagined by Sigismund Freiherr (Baron) von Zedlitz und Neukirch, also known as “Hegewald”. Baron von Zedlitz used his influence with other dog breeders to collaborate on the creation of the breed by crossing English pointers with German water dogs (pudels). The first pairing was done using a black Pudel bitch named “Molly”, owned by a forester from Poland, and a brown and white Pointer named Tell, owned by Friedrich III, the future Emperor of Germany and King of Prussia. In all, 11 Pudels and 80 Pointers were used over 30 years to create the Pudelpointer as it’s known today.",
+      "Temperament": "Their character should indicate enthusiasm for work, keenness, spark, and strong nerves. They should be neither shy, nor aggressive and display a calm, self-controlled, even temperament with distinct hunting instinct without game or gun shyness.",
+      "Activity Level": "A keen hunting dog, the Pudelpointer needs plenty of outdoor exercise and likes to work. The mental stimulation provided by regular training is a key component to exercise their intelligence.",
+      "Coat": "The coat should be dense, harsh and rather tight to the body with fine woolly undercoat, and by its density and harshness the coat should provide as good of protection against weather and injuries as possible. Pudelpointers should have pronounced eyebrows and “bearded” muzzles.",
+      "Colour": "Brown, Dark liver, Light brown",
+      "Grooming": "A weekly brushing will remove loose hair. A wiry coat can benefit from regular stripping of the dead hair, to keep it healthy and provide better protection as new coat grows in.",
+      "Training, Socialization & Breed Specific Traits": "The Pudelpointer is a very family oriented, interactive breed, which benefits from early socialization and positive reinforcement training methods. They love to be part of the family and will likely want to be with you wherever you are.",
+      "Health": "Though there are currently no specific or consistent health concerns with the Pudelpointer, standard practice for all properly vetted breeding dogs is to make sure they are certified free of Hip Dysplasia."
+    },
+    "akc_text": {
+      "Summary": "The Pudelpointer is a calm, self-controlled, versatile gun dog with a distinct hunting instinct and lacks game or gun shyness. In his native country of Germany, he has always ranked high in performance tests and in the field. This breed is enjoyed and valued for its desire and drive."
+    }
+  }
+}

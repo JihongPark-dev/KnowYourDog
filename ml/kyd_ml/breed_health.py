@@ -195,9 +195,17 @@ def taxonomy_ids(breeds: dict[str, dict]) -> dict[str, str]:
     from .taxonomy import Taxonomy
 
     tax = Taxonomy()
+    # Breeds outside the taxonomy get their id from the breed catalog (D-033), matched by AKC page URL.
+    catalog_path = REPO / "assets" / "data" / "breed_catalog.json"
+    by_url: dict[str, str] = {}
+    if catalog_path.exists():
+        for b in json.loads(catalog_path.read_text(encoding="utf-8"))["breeds"]:
+            if b["clubs"].get("akc"):
+                by_url[b["clubs"]["akc"].rstrip("/")] = b["id"]
     out: dict[str, str] = {}
     for slug, rec in breeds.items():
-        bid = AKC_ALIASES.get(slug) or tax.resolve(rec.get("display_name") or rec.get("name") or slug, allow_auto=False)
+        bid = (AKC_ALIASES.get(slug) or tax.resolve(rec.get("display_name") or rec.get("name") or slug, allow_auto=False)
+               or by_url.get(str(rec.get("url", "")).rstrip("/")))
         if bid and bid not in out.values():
             out[slug] = bid
     return out

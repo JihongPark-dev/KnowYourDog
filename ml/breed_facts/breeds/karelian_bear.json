@@ -1,0 +1,187 @@
+{
+  "id": "karelian_bear",
+  "status": "verified",
+  "reviewed_by": "JihongPark-dev (owner sign-off after agent line-by-line review, D-012/D-028/D-034)",
+  "reviewed_on": "2026-12-24",
+  "sources": {
+    "fci": {
+      "title": "FCI breed standard No. 48: Karjalankarhukoira",
+      "url": "https://www.fci.be/Nomenclature/Standards/048g05-en.pdf"
+    },
+    "ckc": {
+      "title": "Canadian Kennel Club: Karelian Bear Dog breed information",
+      "url": "https://www.ckc.ca/en/breed/karelian-bear-dog/"
+    },
+    "akc": {
+      "title": "American Kennel Club: Karelian Bear Dog breed information",
+      "url": "https://www.akc.org/dog-breeds/karelian-bear-dog/"
+    }
+  },
+  "facts": {
+    "origin": {
+      "value": "Finland",
+      "src": [
+        "fci"
+      ],
+      "auto": true
+    },
+    "bred_for": {
+      "value": "Hunting spitz for elk and bear; holds game at bay by barking",
+      "src": [
+        "fci"
+      ]
+    },
+    "height_cm": {
+      "value": [49.0, 60.0],
+      "src": [
+        "fci"
+      ],
+      "auto": true
+    },
+    "weight_kg": {
+      "value": [17.0, 28.0],
+      "src": [
+        "fci"
+      ],
+      "auto": true
+    },
+    "lifespan_years": {
+      "value": [11, 13],
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "barking": {
+      "value": "moderate",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "grooming": {
+      "value": "moderate",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "energy": {
+      "value": "moderate",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "shedding": {
+      "value": "moderate",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "trainability": {
+      "value": "high",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "temperament": {
+      "value": "Courageous, independent and self-confident; reserved, may be hard on other dogs",
+      "src": [
+        "fci",
+        "ckc"
+      ]
+    },
+    "coat": {
+      "value": "Harsh, straight outer coat over a soft, dense undercoat; black, usually with white markings",
+      "src": [
+        "fci"
+      ]
+    }
+  },
+  "health": [
+    {
+      "condition": "Recommended screening",
+      "note": "The breed club advises breeders to test for hip dysplasia, cataracts and hypophosphatasia.",
+      "src": [
+        "ckc"
+      ]
+    }
+  ],
+  "fun_facts": [
+    {
+      "text": "Its roots are traced to the Komi dog, also known as the Zyrian dog.",
+      "src": [
+        "fci",
+        "akc"
+      ]
+    },
+    {
+      "text": "Planned breeding began in 1936, aiming for a sturdy dog that barks at big game.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "It hunts silently and barks only once the game is stopped or treed; the bark can tell the hunter what it has found.",
+      "src": [
+        "akc"
+      ]
+    },
+    {
+      "text": "In Finland it is spelled Carelian, and its Finnish name is Karjalankarhukoira.",
+      "src": [
+        "akc"
+      ]
+    },
+    {
+      "text": "World War II nearly finished the breed before enthusiasts rebuilt it.",
+      "src": [
+        "ckc"
+      ]
+    },
+    {
+      "text": "Early dogs were red, red-grey or black and white, but breeders later kept only black-and-white dogs.",
+      "src": [
+        "akc"
+      ]
+    },
+    {
+      "text": "It is one of the 10 most common breeds in Finland today.",
+      "src": [
+        "akc"
+      ]
+    },
+    {
+      "text": "Finnish hunters use it on bear, elk, moose, deer and even wolf.",
+      "src": [
+        "ckc"
+      ]
+    }
+  ],
+  "_review_notes": "W3 2026-12-24: Weight kept from FCI 'ideal weight' ranges (males 25-28, females 17-20 kg). Origin note: CKC says it is often wrongly portrayed as Russian, while AKC says it was the dog of Russian and Finnish peasants; not used as a fun fact.\nAgent review 2026-12-24: 0 fixed, 0 removed, 1 conflicts resolved. Origin Finland per FCI (FCI wins over AKC Russian/Finnish wording). Weight kept from FCI ideal-weight ranges.",
+  "_extracted": {
+    "fci": {
+      "brief historical summary": "The Komi dog, also called the dog of Zyrians, is considered to be the origin of the breed. However, the basic stock dogs originated from the Lagoda’s Karelia, Olonets and Russian Karelia, where they were used for all different types of game hunting. The breeding was started in 1936 with the goal to create a sturdy dog which barks at big game. Then it was agreed that the name of the breed is Karelian Bear Dog. The first standard was established in 1945. The first dogs were registered in 1946. Today the breed is common in Finland.",
+      "temperament": "Eager hunter; very independent, yet works co-operatively to game, marking game by barking. The senses, especially of smell, are sharp, thus the breed is suitable for big game hunting. Very good sense of direction. Balanced, courageous and persistent. Highly developed spirit for game. Very self-confident, may be territorial towards other males, never aggressive towards people. Slightly reserved.",
+      "general appearance": "Medium sized spitz with dense coat. Robust conformation with strong built.",
+      "size and weight": "Height at the withers: Males: 54–60 cm, females 49–55 cm. Ideal height: males 57 cm and females 52 cm. Weight: Ideal weight males 25– 28 kg and females 17–20 kg."
+    },
+    "ckc_text": {
+      "Summary": "The Karelian Bear Dog is the big-game hunting canine of the Finnish people, although often it is mistakenly portrayed as a dog of Russian heritage.",
+      "Origin": "The Karelian Bear Dog is the big-game hunting canine of the Finnish people. Huntsmen use the dog to hunt bear, elk, moose, deer and wolf. The breed originated in the area of northern Europe known as Karelia and the isolation and remoteness of eastern Finland ensured that the breed remained relatively untouched until the 20th century. World War II nearly put an end to the breed but dedicated enthusiasts set out to re-establish this intelligent and courageous hunter.",
+      "Temperament": "This is a breed with laser-sharp senses and extreme resourcefulness. A ‘work-bred’ Karelian can be particularly belligerent in its response to other dogs, a quality that makes the breed unsuitable for most urban situations. In its favour, the Karelian is known to be very devoted to its owner and a dog of tremendous genetic soundness.",
+      "Activity Level": "A true working dog, the Karelian demands outdoor exercise and is happiest with a hunter or outdoorsman. It is definitely not the breed for everyone but those who have worked with a Karelian rarely consider another breed.",
+      "Coat": "The Karelian has a straight, stiff and thick outer coat that is slightly longer on the neck, back and rear of thighs. A soft, dense undercoat provides insulation.",
+      "Colour": "Black, Black, white markings",
+      "Grooming": "Regular brushing is needed to remove dead hair and keep the coat healthy.",
+      "Training, Socialization & Breed Specific Traits": "This is a big game hunter who may not get along well with other domestic animals. The Karelian is devoted to his owner; he can be reserved around those he doesn’t know, and protective when around those he doesn’t trust.",
+      "Health": "Breeders should test for hip dysplasia, cataracts, and hypophosphatasia."
+    },
+    "akc_text": {
+      "Summary": "The Karelian Bear Dog is an eager hunter and very independent, yet works cooperatively to mark game by barking. Their senses, especially smell, are sharp, thus the breed is suitable for big game hunting. They have a very good sense of direction, are balanced, courageous and persistent. This breed has a highly developed spirit for […]"
+    }
+  }
+}

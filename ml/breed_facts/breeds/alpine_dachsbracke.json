@@ -1,0 +1,81 @@
+{
+  "id": "alpine_dachsbracke",
+  "status": "verified",
+  "reviewed_by": "JihongPark-dev (owner sign-off after agent line-by-line review, D-012/D-028/D-034)",
+  "reviewed_on": "2026-12-24",
+  "sources": {
+    "fci": {
+      "title": "FCI breed standard No. 254: Alpenländische Dachsbracke",
+      "url": "https://www.fci.be/Nomenclature/Standards/254g06-en.pdf"
+    }
+  },
+  "facts": {
+    "origin": {
+      "value": "Austria",
+      "src": [
+        "fci"
+      ],
+      "auto": true
+    },
+    "bred_for": {
+      "value": "Mountain hunters' hound: tracks wounded deer and hunts hare and fox",
+      "src": [
+        "fci"
+      ]
+    },
+    "height_cm": {
+      "value": [34, 42],
+      "src": [
+        "fci"
+      ]
+    },
+    "temperament": {
+      "value": "Friendly, intelligent and fearless",
+      "src": [
+        "fci"
+      ]
+    },
+    "coat": {
+      "value": "Very thick double coat that lies close; dark deer red, or black with red-brown markings",
+      "src": [
+        "fci"
+      ]
+    }
+  },
+  "health": [],
+  "fun_facts": [
+    {
+      "text": "Hunting dogs that looked remarkably like it were already in use in ancient times.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "In 1881 and 1885 Crown Prince Rudolf of Habsburg had his gamekeepers bring these hounds along on his hunting trips to Turkey and Egypt.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "Austria's top dog organisations recognised it in 1932, then called the Alpine-Erzgebirgs-Dachsbracke, as the country's third scenthound breed.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "It took its current name, Alpenländische Dachsbracke, in 1975, when the FCI declared Austria its country of origin.",
+      "src": [
+        "fci"
+      ]
+    }
+  ],
+  "_review_notes": "B00 writer 2026-12-24 (Phase B, FCI-only): height added from FCI (34-42 cm for both sexes); no FCI weight. No AKC page, so lifespan left out (D-028); levels left out (no AKC/RKC ratings). Agent review 2026-12-24 (R-B00): 0 fixed, 0 removed, 0 conflicts resolved. Height [34, 42], fun facts (1881/1885, 1932, 1975) all match the FCI.",
+  "_extracted": {
+    "fci": {
+      "brief historical summary": "Already in ancient times, a hunting/shooting dog was used which bore a remarkable resemblance in appearance to the Alpine Dachsbracke. Crown Prince Rudolf of Habsburg in 1881 and 1885 made his gamekeepers from Mursteg and Ischl include Alpine Dachsbracken on his hunting trips to Turkey and to Egypt. In 1932 the “Alpine- Erzgebirgs- Dachsbracke” was recognized by the top canine organisations in Austria as the third Scenthound breed. In 1975 the name was altered to “Alpenländische Dachsbracke” and the F.C.I. declared Austria as the country of origin. In 1991 the Alpenländische Dachsbracke was included in Section 2 of Scenthounds in the FCI nomenclature.",
+      "temperament": "Expression intelligent and friendly. Fearless personality.",
+      "general appearance": "A short legged, sturdy hunting dog with a robust, strong boned body structure, dense coat, firm muscles.",
+      "size and weight": "Height at withers: 34-42 cm. Ideal height for dogs: 37-38 cm. Ideal height for bitches: 36-37 cm."
+    }
+  }
+}

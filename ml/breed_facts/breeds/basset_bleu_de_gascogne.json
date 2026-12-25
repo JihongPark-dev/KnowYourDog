@@ -1,0 +1,124 @@
+{
+  "id": "basset_bleu_de_gascogne",
+  "status": "verified",
+  "reviewed_by": "JihongPark-dev (owner sign-off after agent line-by-line review, D-012/D-028/D-034)",
+  "reviewed_on": "2026-12-24",
+  "sources": {
+    "fci": {
+      "title": "FCI breed standard No. 35: Basset Bleu De Gascogne",
+      "url": "https://www.fci.be/Nomenclature/Standards/035g06-en.pdf"
+    },
+    "rkc": {
+      "title": "The Royal Kennel Club: Basset Bleu de Gascogne breed information",
+      "url": "https://www.royalkennelclub.com/search/breeds-a-to-z/breeds/hound/basset-bleu-de-gascogne-imp/"
+    }
+  },
+  "facts": {
+    "origin": {
+      "value": "France",
+      "src": [
+        "fci"
+      ],
+      "auto": true
+    },
+    "bred_for": {
+      "value": "Gun hound for rabbit and hare, working alone or in a pack",
+      "src": [
+        "fci"
+      ]
+    },
+    "height_cm": {
+      "value": [34.0, 38.0],
+      "src": [
+        "fci"
+      ],
+      "auto": true
+    },
+    "energy": {
+      "value": "high",
+      "src": [
+        "rkc"
+      ],
+      "auto": true
+    },
+    "grooming": {
+      "value": "low",
+      "src": [
+        "rkc"
+      ],
+      "auto": true
+    },
+    "temperament": {
+      "value": "Active, lively, affectionate and happy",
+      "src": [
+        "fci"
+      ]
+    },
+    "coat": {
+      "value": "Short, dense coat; black-and-white mottling gives a slate-blue look, with black patches and tan marks",
+      "src": [
+        "fci"
+      ]
+    }
+  },
+  "health": [],
+  "fun_facts": [
+    {
+      "text": "The breed was revived at the end of the 1800s, encouraged by a few hunters from western France.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "Bassets are short-legged hounds meant to be followed on foot; this one comes from south-west France.",
+      "src": [
+        "rkc"
+      ]
+    },
+    {
+      "text": "Its mottled coat looks slate blue, and there is often a small oval black spot in the white gap on top of the head.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "It has a beautiful howling voice and works perfectly in a pack.",
+      "src": [
+        "fci"
+      ]
+    }
+  ],
+  "_review_notes": "B00 writer 2026-12-24 (Phase B, FCI-only): height kept (FCI 34-38 cm both sexes); levels kept from RKC bands (energy high, grooming low). No AKC page, so lifespan left out (D-028). Agent review 2026-12-24 (R-B00): 0 fixed, 0 removed, 0 conflicts resolved. Height [34, 38] matches the FCI; RKC bands (More than 2 hours -> high, Once a week -> low) correct; fun facts check out.",
+  "_extracted": {
+    "fci": {
+      "brief historical summary": "The breed was reborn at the end of the 19 th century, under the instigation of some huntsmen from the West. Since then its evolution has been constant as much in the plan of necessary morphological improvement as in the preservation of the qualities of the dog from “the South (Midi)”.",
+      "temperament": "Very fine nose. Active, agile and lively. Intent in his way of hunting; endowed with a beautiful howling voice. Works perfectly in a pack. Affectionate and happy dog; need to frisk about.",
+      "general appearance": "Really typical Basset, denoting the great breed he comes from; quite substantial but yet not too heavy.",
+      "size and weight": "Height at the withers: Male and females: 34-38 cm."
+    },
+    "rkc": {
+      "Size": "Medium",
+      "Exercise": "More than 2 hours per day",
+      "Grooming": "Once a week",
+      "Coat length": "Short",
+      "Sheds": "Yes",
+      "Lifespan": "Over 10 years",
+      "Town or country": "Country"
+    },
+    "rkc_text": [
+      "If Britain is the home of the terrier, a strong claim could be made for France as patron of many of the hound breeds and the French centre for hunting, at Chantilly is a wonderful living museum of these. The Bassets (the short legged breed designed to be followed on foot) are varied in coat and colour and the Bleu de Gascogne from the South West of France is one of them, distinguished by the 'blue' mottled markings and tan points.",
+      "Breeds originally used for hunting either by scent or by sight. The scent hounds include the Beagle and Bloodhound and the sight hounds such breeds as the Whippet and Greyhound. Many of them enjoy a significant amount of exercise and can be described as dignified, aloof but trustworthy companions.",
+      "Category 0: Breeds with no NBS colour registration options. Read more about Colour Watch.",
+      "Non-breed-standard colour means that the colour is not accepted within the breed standard and whilst some dogs within the breed may be this colour it is advised to only select a dog that fits within the breed standards for all points.",
+      "Colour is only one consideration when picking a breed or individual dog, health and temperament should always be a priority over colour.",
+      "You can also view the inbreeding coefficient calculation for a puppy's parents, or for a dog you're thinking of breeding from.",
+      "You can read more about the breeding for health framework here, and watch this space as we update and progress this framework to apply to your breed",
+      "Currently no points of concern specific to this breed have been identified for special attention by judges, other than those covered routinely by The Kennel Club's breed standard.",
+      "There are not currently any additional breed specific restrictions in place for this breed.",
+      "Looking for a Basset Bleu De Gascogne? Explore our list of puppies and rescue dogs for sale near you.",
+      "Use our Find a Club service to locate a breed club who can offer support and advice for the breed you're interested in.",
+      "The Royal Kennel Club's Find a Puppy service connects you with breeders who have puppies available. Search our register, and let's help you find your new best friend.",
+      "At Royal Kennel Club Pet Insurance, we want you to focus on getting the best possible treatment for your dog without worrying about the cost."
+    ]
+  }
+}

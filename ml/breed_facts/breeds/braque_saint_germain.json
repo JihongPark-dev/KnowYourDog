@@ -1,0 +1,142 @@
+{
+  "id": "braque_saint_germain",
+  "status": "verified",
+  "reviewed_by": "JihongPark-dev (owner sign-off after agent line-by-line review, D-012/D-028/D-034)",
+  "reviewed_on": "2026-12-24",
+  "sources": {
+    "fci": {
+      "title": "FCI breed standard No. 115: Braque Saint-Germain",
+      "url": "https://www.fci.be/Nomenclature/Standards/115g07-en.pdf"
+    },
+    "akc": {
+      "title": "American Kennel Club: Braque Saint-Germain breed information",
+      "url": "https://www.akc.org/dog-breeds/braque-saint-germain/"
+    }
+  },
+  "facts": {
+    "origin": {
+      "value": "France",
+      "src": [
+        "fci"
+      ],
+      "auto": true
+    },
+    "bred_for": {
+      "value": "Pointing dog, mainly for game birds but also furred game",
+      "src": [
+        "fci"
+      ]
+    },
+    "lifespan_years": {
+      "value": [12, 15],
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "height_cm": {
+      "value": [54.0, 64.0],
+      "src": [
+        "fci"
+      ]
+    },
+    "barking": {
+      "value": "low",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "grooming": {
+      "value": "moderate",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "energy": {
+      "value": "moderate",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "shedding": {
+      "value": "moderate",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "trainability": {
+      "value": "high",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "weight_kg": {
+      "value": [18.1, 26.3],
+      "src": [
+        "akc"
+      ]
+    },
+    "temperament": {
+      "value": "Sociable, even-tempered, affectionate and easy to train",
+      "src": [
+        "fci"
+      ]
+    },
+    "coat": {
+      "value": "Short, not too fine coat; dull white with orange-fawn markings, never any black",
+      "src": [
+        "fci"
+      ]
+    }
+  },
+  "health": [],
+  "fun_facts": [
+    {
+      "text": "Around 1830 the royal kennels at Compiègne produced the breed from a cross of an English Pointer and a Continental pointer.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "It was first known as the Compiègne Pointer, after its kennel, and was renamed when the kennel moved to Saint-Germain.",
+      "src": [
+        "akc"
+      ]
+    },
+    {
+      "text": "It was the most shown pointing breed at the first dog shows, including France's very first dog show in 1863.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "It does not take rough handling during training, but is easy to train overall.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "It hunts pheasant, partridge and woodcock on any terrain and retrieves with a soft mouth.",
+      "src": [
+        "fci"
+      ]
+    }
+  ],
+  "_extracted": {
+    "fci": {
+      "brief historical summary": "It is a descendant of dogs obtained by crossing an English pointer with a Continental pointer. The breed was created around 1830 in the royal kennels at Compiègne, then in Saint Germain en Laye. This dog was in great vogue until the beginning of the 20 th century and was the most shown pointing breed in the first dog shows, notably at the first French dog show of 1863. The French breed club was created in March 1913.",
+      "temperament": "Hunter above all, it is very sociable, equable and affectionate and won’t suffer brusque treatment during its training. Everything considered, it is easy to train. It hunts with passion pheasant, partridge and woodcock on any terrain, retrieving with a soft mouth. Very close to man, it appreciates living with the family.",
+      "general appearance": "A breed of medium general proportions with planes of the head and of the muzzle parallel, or very slightly divergent, and with a moderately marked stop. The bone is relatively heavy, the muscular system adapted to work requiring endurance. The coat is fawn and white in colour, without any black being present. In action, its quest is of average range and its gallop regular and supple.",
+      "size and weight": "Males: 56 cm minimum (22”) 62 cm maximum (24.4”) with a tolerance of +2 cm (0.8”) for exceptional subjects Females: 54 cm minimum (21.3”) 59 cm maximum (28.7”) with a tolerance of +2 cm (0.8”) for exceptional subjects"
+    },
+    "akc_text": {
+      "Summary": "The AKC is the recognized and trusted expert in breed, health and training information for dogs."
+    }
+  },
+  "_review_notes": "W2 writer 2026-12-24: height_cm switched from AKC to FCI (dogs 56-62, bitches 54-59, +2 cm tolerance -> 54-64). weight_kg added from AKC '40 - 58 lbs' (autofill missed 'lbs'). Thin sources: 5 fun facts.\nAgent review 2026-12-24: 0 fixed, 0 removed, 0 conflicts resolved. all items checked against sources; no changes"
+}

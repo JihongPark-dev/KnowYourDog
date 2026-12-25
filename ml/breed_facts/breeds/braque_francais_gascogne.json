@@ -1,0 +1,101 @@
+{
+  "id": "braque_francais_gascogne",
+  "status": "verified",
+  "reviewed_by": "JihongPark-dev (owner sign-off after agent line-by-line review, D-012/D-028/D-034)",
+  "reviewed_on": "2026-12-24",
+  "sources": {
+    "fci": {
+      "title": "FCI breed standard No. 133: Braque Français - Type Gascogne",
+      "url": "https://www.fci.be/Nomenclature/Standards/133g07-en.pdf"
+    },
+    "ckc": {
+      "title": "Canadian Kennel Club: Braque Français (Gascogne type) breed information",
+      "url": "https://www.ckc.ca/en/breed/gascogne-braque-francais/"
+    }
+  },
+  "facts": {
+    "origin": {
+      "value": "France",
+      "src": [
+        "fci"
+      ],
+      "auto": true
+    },
+    "bred_for": {
+      "value": "Pointing dog",
+      "src": [
+        "fci"
+      ],
+      "auto": true
+    },
+    "height_cm": {
+      "value": [58.0, 69.0],
+      "src": [
+        "fci"
+      ],
+      "auto": true
+    },
+    "temperament": {
+      "value": "Docile, sociable and gentle",
+      "src": [
+        "ckc"
+      ]
+    },
+    "coat": {
+      "value": "Fairly thick, well-furnished coat, finer on head and ears; chestnut brown, alone, with white (often heavily speckled) or with tan points",
+      "src": [
+        "fci"
+      ]
+    }
+  },
+  "health": [],
+  "fun_facts": [
+    {
+      "text": "French pointers come in two types: the large Gascogne type and the smaller Pyrenean type.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "Both come from south-west France and the central Pyrenees, a region where they were kept pure.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "The breed is believed to descend from dogs used to point game around the Mediterranean as early as the 1300s.",
+      "src": [
+        "ckc"
+      ]
+    },
+    {
+      "text": "As these brown-and-white pointers spread across Europe they split into regional types; in France each was named after its province.",
+      "src": [
+        "ckc"
+      ]
+    },
+    {
+      "text": "It is a biddable, obedient house dog that comes alive in the field.",
+      "src": [
+        "ckc"
+      ]
+    }
+  ],
+  "_review_notes": "B00 writer 2026-12-24 (Phase B, FCI-only): height kept (FCI males 60-69, females 58-68 -> [58, 69]). Temperament from CKC: the FCI standard has no temperament section. No AKC page, so lifespan left out (D-028); levels left out (no AKC/RKC ratings). Agent review 2026-12-24 (R-B00): 2 fixed, 0 removed, 0 conflicts resolved. Coat colours restated to the four FCI options (no white-and-tan combination is listed). Fun fact: CKC says \"biddable\" (obedient), not \"easy-going\".",
+  "_extracted": {
+    "fci": {
+      "brief historical summary": "There are two different types of French Pointing Dogs: the large size « Gascogne type » and the small size « Pyrenean type ». Both types are originally from the South-West of France and the Central Pyrenees where they stayed in pure state.",
+      "general appearance": "Pointing dog of medium proportions with « Braque » type, noble appearance, powerful but without excessive heaviness, robust with strong bone structure. The females are finer. The skin is supple, quite loose.",
+      "size and weight": "Male: 60 to 69 cm. Female: 58 to 68 cm."
+    },
+    "ckc_text": {
+      "Summary": "The Braque Français (French Pointer) is believed to have derived from dogs used to point game in the Mediterranean region as early as the 1300s.",
+      "Origin": "The Braque Français (French Pointer) is believed to have derived from dogs used to point game in the Mediterranean region as early as the 1300s. When these brown-and-white pointers spread throughout Europe, they evolved into regional types. In France, each type took on the name of its province.",
+      "Temperament": "The breed has been described as docile, sociable, gentle and submissive.",
+      "Activity Level": "A biddable housedog that comes alive in the field, the Braque makes an ideal hunting companion.",
+      "Coat": "The coat is dense and well furnished, finer on the head and ears.",
+      "Colour": "Chestnut, White, chestnut patches, White, chestnut speckled, White, chestnut speckles & patches",
+      "Grooming": "A good rubdown with a hound mitt will keep the coat healthy."
+    }
+  }
+}

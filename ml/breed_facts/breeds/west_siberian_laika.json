@@ -1,0 +1,87 @@
+{
+  "id": "west_siberian_laika",
+  "status": "verified",
+  "reviewed_by": "JihongPark-dev (owner sign-off after agent line-by-line review, D-012/D-028/D-034)",
+  "reviewed_on": "2026-12-24",
+  "sources": {
+    "fci": {
+      "title": "FCI breed standard No. 306: Zapadno-Sibirskaïa Laïka",
+      "url": "https://www.fci.be/Nomenclature/Standards/306g05-en.pdf"
+    }
+  },
+  "facts": {
+    "origin": {
+      "value": "Russia (Urals and Siberia)",
+      "src": [
+        "fci"
+      ]
+    },
+    "bred_for": {
+      "value": "All-round hunting dog for furred and feathered game",
+      "src": [
+        "fci"
+      ]
+    },
+    "height_cm": {
+      "value": [51, 62],
+      "src": [
+        "fci"
+      ],
+      "auto": true
+    },
+    "coat": {
+      "value": "Harsh, straight outer coat over a woolly undercoat, with collar and side-whiskers; grey, red, fawn, white or pied",
+      "src": [
+        "fci"
+      ]
+    },
+    "temperament": {
+      "value": "Steady, even-tempered, keen hunter; alert with strangers",
+      "src": [
+        "fci"
+      ]
+    }
+  },
+  "health": [],
+  "fun_facts": [
+    {
+      "text": "It was selected from the hunting dogs of the Khanty and Mansi in the Ural and Siberian forests.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "Early in the 1900s Russian dog experts wrote the first standards for the Vogul (Mansi) and Ostyak (Khanty) laikas.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "In 1947 these closely related types were merged into one breed, whose standard was approved in 1952.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "It is the most widespread hunting breed in Russia, found in forests from Karelia to Kamchatka.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "It is just as eager to hunt birds as furred game.",
+      "src": [
+        "fci"
+      ]
+    }
+  ],
+  "_review_notes": "Phase B (FCI-only) draft 2026-12-24: levels only from RKC bands, lifespan left out (D-028). Weight: FCI gives none, left out. Agent review 2026-12-24: 0 fixed, 0 removed, 0 conflicts resolved. All facts, sizes and fun facts checked against FCI text.",
+  "_extracted": {
+    "fci": {
+      "brief historical summary": "This native Russian hunting breed comes from to the Ural, West and East Siberia forest area and was selected from Khanty and Manci hunting dogs. In the beginning of the 20th century the first standards of Vogul (Mansi) and Ostyak (Khanty) Laikas were created by Russian cynologists. In 1947 the new qualification of Laika breeds was offered and closely related Khanty and Mansi off-springs were united into one breed. The new breed standard for Zapadno- Sibirskaya Laika was approved in 1952. Nowadays Zapadno-Sibirskaya Laika is the most prevalent hunting breed in Russia and widely spread in all wooden areas of the country from Karelia to Kamchatka. The breed seems to be especially popular in its native/original areas. Foundation stock from kennels of dogs with stable inheritance of work and well established quality in type and ability to work has been introduced in all cynological centres of the Russian Federation.",
+      "temperament": "Steady, evenly-tempered. A vigorous dog with very well developed sense of scent and detecting game, with an alert, sensitive and pronounced passion for hunting, is equally keen to hunt feathered as furred game. Self- confident and alert towards strangers.",
+      "general appearance": "Dog of medium to slightly larger size; substantial with strong and clean built. The length of the body, measured from the forechest to the buttocks is slightly superior to the height measured from the withers to ground. Sexual dimorphism is clearly pronounced. Males are bigger than females and clearly masculine. Muscles are well developed and bone strong.",
+      "size and weight": "Height at the withers: Males 55 - 62 cms. Females 51 - 58 cms."
+    }
+  }
+}

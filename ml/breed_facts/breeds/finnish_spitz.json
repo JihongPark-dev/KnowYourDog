@@ -1,0 +1,214 @@
+{
+  "id": "finnish_spitz",
+  "status": "verified",
+  "reviewed_by": "JihongPark-dev (owner sign-off after agent line-by-line review, D-012/D-028/D-034)",
+  "reviewed_on": "2026-12-24",
+  "sources": {
+    "fci": {
+      "title": "FCI breed standard No. 49: Suomenpystykorva",
+      "url": "https://www.fci.be/Nomenclature/Standards/049g05-en.pdf"
+    },
+    "rkc": {
+      "title": "The Royal Kennel Club: Finnish Spitz breed information",
+      "url": "https://www.royalkennelclub.com/search/breeds-a-to-z/breeds/hound/finnish-spitz/"
+    },
+    "ckc": {
+      "title": "Canadian Kennel Club: Finnish Spitz breed information",
+      "url": "https://www.ckc.ca/en/breed/finnish-spitz/"
+    },
+    "akc": {
+      "title": "American Kennel Club: Finnish Spitz breed information",
+      "url": "https://www.akc.org/dog-breeds/finnish-spitz/"
+    }
+  },
+  "facts": {
+    "origin": {
+      "value": "Finland",
+      "src": [
+        "fci"
+      ],
+      "auto": true
+    },
+    "bred_for": {
+      "value": "Hunting dog for forest game birds; marks treed game by barking",
+      "src": [
+        "fci"
+      ]
+    },
+    "height_cm": {
+      "value": [39.0, 50.0],
+      "src": [
+        "fci"
+      ],
+      "auto": true
+    },
+    "lifespan_years": {
+      "value": [13, 15],
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "weight_kg": {
+      "value": [9.1, 15.0],
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "barking": {
+      "value": "high",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "grooming": {
+      "value": "low",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "energy": {
+      "value": "high",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "shedding": {
+      "value": "moderate",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "trainability": {
+      "value": "moderate",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "temperament": {
+      "value": "Lively, brave and determined; may be reserved with strangers",
+      "src": [
+        "fci"
+      ]
+    },
+    "coat": {
+      "value": "Stand-off coat, short on head and legs, over a soft pale undercoat; bright red to golden red",
+      "src": [
+        "fci"
+      ]
+    }
+  },
+  "health": [
+    {
+      "condition": "Hip dysplasia and eye disease",
+      "note": "AKC mentions these as possible issues in a generally healthy breed; responsible breeders screen kneecaps, elbows, hips and eyes.",
+      "src": [
+        "akc"
+      ]
+    }
+  ],
+  "fun_facts": [
+    {
+      "text": "Its Finnish name, Suomenpystykorva, means 'Finnish cock-eared hunting dog'.",
+      "src": [
+        "ckc"
+      ]
+    },
+    {
+      "text": "It finds birds in trees and keeps them there with rapid 'yodelling' barks, reaching up to 160 barks a minute.",
+      "src": [
+        "akc"
+      ]
+    },
+    {
+      "text": "Its slowly swaying tail both holds the bird's attention and lets the hunter spot the dog in thick forest.",
+      "src": [
+        "akc"
+      ]
+    },
+    {
+      "text": "Finnish owners hold barking contests to crown a 'King Barker'.",
+      "src": [
+        "akc"
+      ]
+    },
+    {
+      "text": "It was named the National Dog of Finland in 1979.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "By the late 1800s it was nearly extinct until two Finnish fans, Hugo Roos and Hugo Sandberg, brought it back.",
+      "src": [
+        "akc"
+      ]
+    },
+    {
+      "text": "The nickname 'Finkie' was coined by an early British fan, Lady Kitty Ritson.",
+      "src": [
+        "akc"
+      ]
+    },
+    {
+      "text": "Its first standard and first breed show both date from 1892.",
+      "src": [
+        "fci"
+      ]
+    }
+  ],
+  "_review_notes": "W3 2026-12-24: Weight from AKC (FCI gives none): 20-33 lb over both sexes.\nAgent review 2026-12-24: 1 fixed, 0 removed, 0 conflicts resolved. Health note no longer says \"commonly reported\" (AKC says affected numbers are very low).",
+  "_extracted": {
+    "fci": {
+      "brief historical summary": "It is known that already hundreds of years ago dogs of this type were used for all game hunting over the whole country. Originally the main goal was to develop a dog that barked well at game up in trees and was also beautiful. When the register of the breed started in the 1890s, individuals similar in type and hunting purpose were found mainly in the eastern and northern parts of the country. The first breed standard was established in 1892. The first breed show was held the same year and the first bird-hunting trial in 1897. Today the breed is very common in both Finland and Sweden. It has been developed from pure natural stock and is an essential part of the Finnish culture. The Finnish Spitz was named as the National Dog of Finland in 1979. According to the agreement between the Finnish Kennel Club and the Russian Cynological Federation that was signed in 2006 the Karelian-Finnish Laika and the Finnish Spitz were combined as one breed under the breed standard of the Finnish Spitz.",
+      "temperament": "Lively, vigorous, brave and determined. Might be a little reserved towards strangers, but never vicious.",
+      "general appearance": "Smaller than medium-sized, almost square. In conformation lean, firm and carries himself well.",
+      "size and weight": "Height at the withers: Males 44–50 cm, females 39–45 cm. Ideal height: Males 47 cm, females 42 cm."
+    },
+    "rkc": {
+      "Size": "Small-Medium",
+      "Exercise": "Up to 1 hour per day",
+      "Grooming": "More than once a week",
+      "Coat length": "Medium",
+      "Sheds": "Yes",
+      "Lifespan": "Over 10 years",
+      "Town or country": "Either"
+    },
+    "rkc_text": [
+      "The national dog of Finland was well established when the first breed standard was written in 1892. Originally used for tracking elk and bear, their barking signalling that they had found game. Now used for finding game birds, he uses the same vociferous technique, barking at the birds perched in trees, to alert the hunters in the thick forests. The spitz characteristics are a wedge shaped head, compact body and a stand off outer coat with a tightly curled tail over his back. The bright red iridescent coat of the Finnish Spitz is much admired.",
+      "Breeds originally used for hunting either by scent or by sight. The scent hounds include the Beagle and Bloodhound and the sight hounds such breeds as the Whippet and Greyhound. Many of them enjoy a significant amount of exercise and can be described as dignified, aloof but trustworthy companions.",
+      "Category 0: Breeds with no NBS colour registration options. Read more about Colour Watch.",
+      "Non-breed-standard colour means that the colour is not accepted within the breed standard and whilst some dogs within the breed may be this colour it is advised to only select a dog that fits within the breed standards for all points.",
+      "Colour is only one consideration when picking a breed or individual dog, health and temperament should always be a priority over colour.",
+      "You can also view the inbreeding coefficient calculation for a puppy's parents, or for a dog you're thinking of breeding from.",
+      "You can read more about the breeding for health framework here, and watch this space as we update and progress this framework to apply to your breed",
+      "Currently no points of concern specific to this breed have been identified for special attention by judges, other than those covered routinely by The Kennel Club breed standard.",
+      "There are not currently any additional breed specific restrictions in place for this breed.",
+      "Looking for a Finnish Spitz? Explore our list of puppies and rescue dogs for sale near you.",
+      "Use our Find a Club service to locate a breed club who can offer support and advice for the breed you're interested in.",
+      "The Royal Kennel Club's Find a Puppy service connects you with breeders who have puppies available. Search our register, and let's help you find your new best friend.",
+      "At Royal Kennel Club Pet Insurance, we want you to focus on getting the best possible treatment for your dog without worrying about the cost."
+    ],
+    "ckc_text": {
+      "Summary": "Called the Suomenpystykorva, which means the Finnish cock-eared hunting dog in its homeland, this foxy-looking member of the Spitz family is also sometimes called the ‘Finkie’.",
+      "Origin": "In its native Finland, this breed is known as the Suomenpystykorva, which means “Finnish cock-eared hunting dog.” Fortunately for our tongues, it’s known as the Finnish Spitz in North America. Now considered to be the national dog of Finland, the breed’s history stretches back into antiquity and it is accepted that the breed existed in the northern parts of Finland and Lapland for thousands of years. Gradually they moved southward and made themselves useful hunting everything from squirrel to bear. The Finnish Spitz is said to be particularly good on feathered game as well. When nothing had been done to preserve the purity of the breed by the end of the 19th century, two Finnish sportsmen travelled to the north country to obtain purebred specimens and set up a breeding program. Type and ability were set and the breed was recognized, at last, by the Finnish Kennel Club in the 1920s.",
+      "Temperament": "Courageous, faithful and a born hunter, the Finnish Spitz has the manners of a true gentleman. Reported to be especially good with children, he makes an ideal family pet and companion as well as a superior watchdog.",
+      "Activity Level": "This dog’s whole being shows liveliness. He enjoys outdoor exercise and requires no less than a daily walk to keep him in condition.",
+      "Coat": "The coat on the head and legs is short and close, but on the rest of the body it is noticeably longer and coarser and may stand erect or half-erect.",
+      "Colour": "Red, Red & white, Red fawn, Red fawn & white, Red gold & white, Red golden, Red golden & white, Reddish brown, Yellowish brown",
+      "Grooming": "A thorough weekly brushing is necessary to keep the soft undercoat free of mats.",
+      "Training, Socialization & Breed Specific Traits": "They do well with firmer, consistent training. Weight management is important with this breed."
+    },
+    "akc_text": {
+      "Summary": "The lively Finnish Spitz, the flame-colored, foxy-faced breed from the “Land of 60,000 Lakes,” is a small but fearless hunting dog whose unique style of tracking and indicating quarry has earned him the nickname the “Barking Bird Dog.”",
+      "Coat": "The coat is double with a short, soft, dense undercoat and long, harsh straight guard hairs measuring approximately one to two inches on the body. Hair on the head and legs is short and close; it is longest and most dense on plume of tail and back of thighs. The outer coat is stiffer and longer on the neck and back, and in males considerably more profuse at the shoulder, giving them a more ruffed appearance. Males carry more coat than females. The color varies in shades of golden-red ranging from pale honey to deep auburn. No preference given to shades at either extreme so long as the color is bright and clear. As the undercoat is a paler color, the effect of this shading is a coat that appears to glow.",
+      "General Appearance": "The Finnish Spitz presents a fox-like picture. The breed has long been used to hunt small game and birds. The pointed muzzle, erect ears, dense coat and curled tail denotes its northern heritage. The Finnish Spitzs whole being shows liveliness, which is especially evident in the eyes, ears and tail. Males are decidedly masculine without coarseness. Bitches are decidedly feminine without over-refinement. The Finnish Spitz's most important characteristics are its square, well-balanced body that is symmetrical with no exaggerated features, a glorious red-gold coat, his bold carriage and brisk movement."
+    }
+  }
+}

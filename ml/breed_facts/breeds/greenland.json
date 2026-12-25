@@ -1,0 +1,156 @@
+{
+  "id": "greenland",
+  "status": "verified",
+  "reviewed_by": "JihongPark-dev (owner sign-off after agent line-by-line review, D-012/D-028/D-034)",
+  "reviewed_on": "2026-12-24",
+  "sources": {
+    "fci": {
+      "title": "FCI breed standard No. 274: Grønlandshund",
+      "url": "https://www.fci.be/Nomenclature/Standards/274g05-en.pdf"
+    },
+    "rkc": {
+      "title": "The Royal Kennel Club: Greenland Dog breed information",
+      "url": "https://www.royalkennelclub.com/search/breeds-a-to-z/breeds/working/greenland-dog/"
+    },
+    "ckc": {
+      "title": "Canadian Kennel Club: Greenland Dog breed information",
+      "url": "https://www.ckc.ca/en/breed/greenland-dog/"
+    }
+  },
+  "facts": {
+    "origin": {
+      "value": "Greenland (breed patronage: Denmark)",
+      "src": [
+        "fci"
+      ],
+      "auto": true
+    },
+    "bred_for": {
+      "value": "Sledge dog with a strong instinct for hunting seal and polar bear",
+      "src": [
+        "fci"
+      ]
+    },
+    "coat": {
+      "value": "Double coat: dense coarse straight outer hair over a soft thick undercoat; any colour except albino or merle",
+      "src": [
+        "fci"
+      ]
+    },
+    "temperament": {
+      "value": "Energetic, bold, tireless; friendly even to strangers",
+      "src": [
+        "fci"
+      ]
+    },
+    "energy": {
+      "value": "high",
+      "src": [
+        "rkc"
+      ],
+      "auto": true
+    },
+    "grooming": {
+      "value": "low",
+      "src": [
+        "rkc"
+      ],
+      "auto": true
+    }
+  },
+  "health": [
+    {
+      "condition": "Recommended health screening",
+      "note": "Breeding dogs of this breed are recommended to have: Hip testing (for hip dysplasia) using the BVA/KC Hip Dysplasia Scheme. Ask the breeder for results.",
+      "src": [
+        "rkc"
+      ],
+      "auto": true
+    }
+  ],
+  "fun_facts": [
+    {
+      "text": "Counted among the oldest dog breeds on Earth, it has pulled Inuit sledges since ancient times, the only dog they used for the job.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "Because it is friendly to everyone and not closely bonded to one person while pulling a sledge, it is not suited to guard work.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "Its nose may turn pink in winter, a 'winter nose'.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "It is the only native breed left in Greenland; it survived a canine epidemic, and a law forbidding matings with imported dogs kept it pure.",
+      "src": [
+        "rkc"
+      ]
+    },
+    {
+      "text": "As a haulage dog it sits between the heavy Alaskan Malamute and the lighter Siberian Husky.",
+      "src": [
+        "rkc"
+      ]
+    },
+    {
+      "text": "Inuit who moved from Greenland to Canada's Arctic centuries ago brought their sled dogs, so it may be the forerunner of the Canadian Eskimo Dog.",
+      "src": [
+        "ckc"
+      ]
+    },
+    {
+      "text": "Hunters used its keen nose to find the breathing holes of seals.",
+      "src": [
+        "ckc"
+      ]
+    }
+  ],
+  "_review_notes": "Phase B writer 2026-12-24 (FCI-only breed, D-033/D-034): levels only from RKC where present; lifespan left out (no AKC). Height left out: FCI gives minimums only (males 60 cm and up, females 55 cm and up); autofill's [55, 60] was wrong. Energy and grooming from RKC bands (no AKC). Weight: FCI gives none. Agent review 2026-12-24: 0 fixed, 0 removed, 0 conflicts resolved. Height minimums only, left out. RKC levels, RKC hip-test note and 7 fun facts checked against FCI/RKC/CKC.",
+  "_extracted": {
+    "fci": {
+      "brief historical summary": "The Greenland Dog is one of the world’s oldest breeds and has since ancient times been the Inuits’ only sledge dog. Selection of specimens for breeding has been based mainly upon qualities like sturdy strength, hardiness and endurance, but an attractive appearance has also been kept in view. With its robust nature the Greenland Dog is especially a dog for people enjoying open-air life. He is an excellent companion for people who likes strolling in woods or mountains with their dog pulling or carrying their gear.",
+      "temperament": "The predominant temperamental qualities of the Greenland Dog are energy, mental strength and boldness. He is a passionate and tireless sledge dog. To people - also strangers - he is friendly, and while acting as sledge dog not closely attached to any particular person and therefore not suitable as a guard dog. On hunting seal and polar bear he will show a strong hunting instinct.",
+      "general appearance": "A very strong polar spitz, built for endurance and strenuous work as a sledge dog under arctic conditions. Some variation in size is allowed, assuming working ability and harmony are not affected.",
+      "size and weight": "Height at the withers: Males 60 cm and upwards, Females 55 cm and upwards."
+    },
+    "rkc": {
+      "Size": "Large",
+      "Exercise": "More than 2 hours per day",
+      "Grooming": "Once a week",
+      "Coat length": "Medium",
+      "Sheds": "Yes",
+      "Lifespan": "Over 10 years",
+      "Town or country": "Country"
+    },
+    "rkc_text": [
+      "This is the only surviving native breed in Greenland, having survived a canine epidemic and it was protected from genetic dilution by a law forbidding matings with imported dogs. As a haulage dog he stands midway between the heavy weight Alaskan Malamute and the lighter Siberian Husky but like them his physical features and coat equip him for life in a cold climate.",
+      "Over the centuries these dogs were selectively bred to become guards and search and rescue dogs. Arguably, the working group consists of some of the most heroic canines in the world, aiding humans in many walks of life, including the Boxer, Great Dane and St. Bernard. This group consists of the real specialists in their field who excel in their line of work.",
+      "Category 0: Breeds with no NBS colour registration options. Read more about Colour Watch.",
+      "Colour is only one consideration when picking a breed or individual dog, health and temperament should always be a priority over colour.",
+      "You can also view the inbreeding coefficient calculation for a puppy's parents, or for a dog you're thinking of breeding from.",
+      "You can read more about the breeding for health framework here, and watch this space as we update and progress this framework to apply to your breed",
+      "There are not currently any additional breed specific restrictions in place for this breed.",
+      "Currently no points of concern specific to this breed have been identified for special attention by judges, other than those covered routinely by The Kennel Club's breed standard.",
+      "Looking for a Greenland Dog? Explore our list of puppies and rescue dogs for sale near you.",
+      "Use our Find a Club service to locate a breed club who can offer support and advice for the breed you're interested in.",
+      "The Royal Kennel Club's Find a Puppy service connects you with breeders who have puppies available. Search our register, and let's help you find your new best friend.",
+      "At Royal Kennel Club Pet Insurance, we want you to focus on getting the best possible treatment for your dog without worrying about the cost."
+    ],
+    "ckc_text": {
+      "Summary": "Since the Inuit people of Canada’s Arctic were known to have emigrated from Greenland many centuries ago, bringing their sled dogs with them, it’s possible this breed is the forerunner of our native Canadian Eskimo Dog.",
+      "Origin": "Since the Inuit people of Canada’s Arctic were known to have emigrated from Greenland many centuries ago bringing their sled dogs with them, it’s possible this hardy polar Spitz breed is the forerunner of our native Canadian Eskimo Dog. The relationship to other northern Spitz breeds – such as the Alaskan Malamute, Siberian Husky and Canadian Eskimo – is unmistakable. Used primarily as sled dogs in the Scandinavian countries, Greenland Dogs were also put to work by the native people as hunting dog whose superior sense of smell was used to track down seal breathing holes.",
+      "Temperament": "Loyal and affectionate with their owners, the Greenland Dogs have a lively outlook on life. Since they were bred to work on teams, they can get along with other dogs once a pecking order is established.",
+      "Activity Level": "The breed is known to be energetic and boisterous in play. Bred as a working dog for the Arctic climes, it is exceptionally hardy and is ideally suited for pulling sleds. This is definitely an outdoor dog that requires lot of exercise.",
+      "Coat": "The dense, straight coarse outer coat is rather short on the head and legs but rather long and abundant on the body and tail. Beneath the outer coat, a soft, dense undercoat provides insulation against frigid Arctic weather.",
+      "Colour": "Beige, Black, Black & brown, Black & white, Brown, Brown & black, Buff & black, Buff & grey, Buff & white, Cinnamon, Cinnamon & black, Cinnamon & grey, Cinnamon & white, Dark grey, Dark grey & white, Grey & white, Greyish white, Light grey, Red, Red & white, Sable & white, Silver grey, White, White & black, White & buff, White & cinnamon, White & grey, White & red",
+      "Grooming": "The dense double coat should be raked regularly – and especially during seasonal shedding – to remove dead hair."
+    }
+  }
+}

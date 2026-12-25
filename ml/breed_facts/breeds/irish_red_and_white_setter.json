@@ -1,0 +1,230 @@
+{
+  "id": "irish_red_and_white_setter",
+  "status": "verified",
+  "reviewed_by": "JihongPark-dev (owner sign-off after agent line-by-line review, D-012/D-028/D-034)",
+  "reviewed_on": "2026-12-24",
+  "sources": {
+    "fci": {
+      "title": "FCI breed standard No. 330: Irish Red And White Setter",
+      "url": "https://www.fci.be/Nomenclature/Standards/330g07-en.pdf"
+    },
+    "rkc": {
+      "title": "The Royal Kennel Club: Irish Red and White Setter breed information",
+      "url": "https://www.royalkennelclub.com/search/breeds-a-to-z/breeds/gundog/irish-red-white-setter/"
+    },
+    "ckc": {
+      "title": "Canadian Kennel Club: Irish Red and White Setter breed information",
+      "url": "https://www.ckc.ca/en/breed/irish-red-and-white-setter/"
+    },
+    "akc": {
+      "title": "American Kennel Club: Irish Red and White Setter breed information",
+      "url": "https://www.akc.org/dog-breeds/irish-red-and-white-setter/"
+    }
+  },
+  "facts": {
+    "origin": {
+      "value": "Ireland",
+      "src": [
+        "fci"
+      ],
+      "auto": true
+    },
+    "bred_for": {
+      "value": "Setter for game birds, bred mainly for field work",
+      "src": [
+        "fci"
+      ]
+    },
+    "height_cm": {
+      "value": [57.0, 66.0],
+      "src": [
+        "fci"
+      ],
+      "auto": true
+    },
+    "lifespan_years": {
+      "value": [11, 15],
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "weight_kg": {
+      "value": [15.9, 27.2],
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "barking": {
+      "value": "moderate",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "grooming": {
+      "value": "low",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "energy": {
+      "value": "high",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "shedding": {
+      "value": "low",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "trainability": {
+      "value": "high",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "temperament": {
+      "value": "Friendly, keen and high-spirited, with courage and determination",
+      "src": [
+        "fci"
+      ]
+    },
+    "coat": {
+      "value": "Short, flat coat with long silky feathering; white base with clear red patches",
+      "src": [
+        "fci"
+      ]
+    }
+  },
+  "health": [
+    {
+      "condition": "Recommended health screening",
+      "note": "Breeding dogs of this breed are recommended to have: DNA test for canine leukocyte adhesion deficiency (CLAD)*; Eye testing using the BVA/KC/ISDS Eye Scheme; Hip testing (for hip dysplasia) using the BVA/KC Hip Dysplasia Scheme. Ask the breeder for results.",
+      "src": [
+        "rkc"
+      ],
+      "auto": true
+    },
+    {
+      "condition": "Eye disease, hip dysplasia, hypothyroidism",
+      "note": "Occasionally reported issues include posterior polar cataracts, PRA, hip dysplasia, von Willebrand's disease, hypothyroidism and immune disorders; with a small gene pool, genetic testing is especially important.",
+      "src": [
+        "akc",
+        "ckc"
+      ]
+    }
+  ],
+  "fun_facts": [
+    {
+      "text": "It is probably the original Irish Setter; the all-red setter was bred from it later.",
+      "src": [
+        "fci",
+        "rkc"
+      ]
+    },
+    {
+      "text": "Before guns, setters crept up on birds, froze in a 'set', and the hunters then threw nets over the birds.",
+      "src": [
+        "akc",
+        "rkc"
+      ]
+    },
+    {
+      "text": "Falconers traditionally hunted with setters like this one.",
+      "src": [
+        "rkc"
+      ]
+    },
+    {
+      "text": "Its red-and-white coat made it easier for hunters to spot at a distance.",
+      "src": [
+        "rkc",
+        "akc"
+      ]
+    },
+    {
+      "text": "By the end of the 1800s the red setter had so overshadowed it that the breed was thought extinct.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "Revival began in the 1920s, and by 1944 the breed had a club of its own.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "It usually has a patch of black on the roof of its mouth.",
+      "src": [
+        "akc"
+      ]
+    },
+    {
+      "text": "It is a bit shorter and stockier than its cousin, the Irish Setter.",
+      "src": [
+        "akc"
+      ]
+    }
+  ],
+  "_review_notes": "W3 2026-12-24: Height from FCI (desirable 57-66 cm); weight from AKC (FCI gives none).\nAgent review 2026-12-24: 0 fixed, 0 removed, 0 conflicts resolved. All items checked.",
+  "_extracted": {
+    "fci": {
+      "brief historical summary": "The Irish Setter probably came to its own at the end of the 17th century. It is not well known outside of Ireland that there are two breeds of Irish Setters, but is fairly certain, that the Red and White Setter is the older of the two, and that judicious selective breeding evolved the solid red colour. When Irish Setters came to the show benches, just past the middle of the 19th century, there was a good deal of confusion about their proper colour. By the end of the 19th century, the Red Setter had virtually eclipsed the Red and White, which became so rare, that they were thought to be extinct. During the 1920s, efforts were made to revive the breed. By 1944, the breed had re-established itself well enough to have a club of its own, and today it can be seen in healthy numbers at Irish shows and Field Trials. The present Club the Irish Red & White Setter Field & Show Society was formed in 1981 and through its endeavours and direction the breed is now well established nationally and internationally. The Irish Red & White Setter competes successfully in Field Trials against the other pointing breeds and there are now quite a number of Field Trial Champions and Show Champions.",
+      "temperament": "Aristocratic, keen and intelligent. Displays a kindly, friendly attitude, behind which should be discernible determination, courage and high spirit. The Red and White Setter is very friendly, dependable and easily trained gundog.",
+      "general appearance": "Strong well balanced and proportioned without lumber; athletic rather than racy. The Irish Red & White Setter is bred primarily for the field and must be judged chiefly from the working standpoint.",
+      "size and weight": "Desirable Height at the withers: Dogs: 24,5 - 26 ins. (62 - 66 cm). Bitches: 22,5 - 24 ins. (57 - 61 cm)."
+    },
+    "rkc": {
+      "Size": "Large",
+      "Exercise": "More than 2 hours per day",
+      "Grooming": "More than once a week",
+      "Coat length": "Medium",
+      "Sheds": "Yes",
+      "Lifespan": "Over 10 years",
+      "Town or country": "Either"
+    },
+    "rkc_text": [
+      "The Red and White Setter was the original Irish Setter. Like the other Setters he was traditionally used by falconers, indicating the presence of game by going into a 'set' or 'freeze' when he scented game. Before the invention of gunpowder, he was used with nets and the hunters would come and throw nets over the crouching birds which the dogs had located.",
+      "The Irish Red and White was the preferred Setter because its colours made it easier to spot when working at a distance. The breed suffered from the later popularity of the Red Setter and the population dwindled in the first decades of the 20th century. Fortunately, in recent years, there has been a revival of interest.",
+      "Dogs that were originally trained to find live game and/or to retrieve game that had been shot and wounded. This group is divided into four categories - Retrievers, Spaniels, Hunt/Point/Retrieve, Pointers and Setters - although many of the breeds are capable of doing the same work as the other sub-groups. They make good companions, their temperament making them ideal all-round family dogs.",
+      "Category 0: Breeds with no NBS colour registration options. Read more about Colour Watch.",
+      "Non-breed-standard colour means that the colour is not accepted within the breed standard and whilst some dogs within the breed may be this colour it is advised to only select a dog that fits within the breed standards for all points.",
+      "Colour is only one consideration when picking a breed or individual dog, health and temperament should always be a priority over colour.",
+      "You can also view the inbreeding coefficient calculation for a puppy's parents, or for a dog you're thinking of breeding from.",
+      "You can read more about the breeding for health framework here, and watch this space as we update and progress this framework to apply to your breed",
+      "Currently no points of concern specific to this breed have been identified for special attention by judges, other than those covered routinely by The Kennel Club's breed standard.",
+      "With effect from 6 January 2025, imported Irish Red & White Setters and litters from overseas sires will only be eligible for Kennel Club registration if they are proven to be clear or carriers of canine leukocyte deficiency (CLAD), or if they have hereditary clear status.",
+      "Identified carriers may be used for breeding, provided they are only mated to an Irish Red & White Setter that is either hereditarily clear or DNA-tested clear of CLAD.",
+      "For litters with overseas sires, the sire must be proven to be either clear or a carrier of the condition.",
+      "This scheme has been introduced at the request of the Breed Club(s) to safeguard the UK Irish Red & White Setter population from the introduction of this condition.",
+      "Looking for an Irish Red & White Setter? Explore our list of puppies and rescue dogs for sale near you.",
+      "Use our Find a Club service to locate a breed club who can offer support and advice for the breed you're interested in.",
+      "The Royal Kennel Club's Find a Puppy service connects you with breeders who have puppies available. Search our register, and let's help you find your new best friend.",
+      "At Royal Kennel Club Pet Insurance, we want you to focus on getting the best possible treatment for your dog without worrying about the cost."
+    ],
+    "ckc_text": {
+      "Summary": "It is probable that the Irish Red and White is the original Irish Setter, bred as a ‘setting’ dog for netting birds and popular with English and Irish sportsmen until the 1870s. Versatile breed",
+      "Origin": "Considered the original Irish Setter, the Irish Red and White was bred as a ‘setting’ dog for netting birds and was popular with sportsmen until the 1870s. The red Irish Setter and the Red and White co-existed for many years, but with the introduction of dog shows, the red soared in popularity while the Red and White was phased out. Fortunately, they were kept as personal hunting dogs by a few enthusiasts in Ireland so the breed never completely disappeared. The Red and White has made a significant comeback since the 1980s and has recently been introduced to Canada.",
+      "Temperament": "Aristocratic, keen and intelligent, the Irish Red and White has a kindly expression that relays its personality to the observer.",
+      "Activity Level": "Exuberant outdoors, the Red and White makes a quiet family pet in the home. It is well suited to suburban or country living and welcomes the opportunity for lots of outdoor exercise.",
+      "Coat": "The hair is short and fine on the head and front of legs. On the rest of the body it is of moderate length, flat and straight. There is long and silky feathering on the ears, the back of the legs, on the belly, chest and throat. The tail has a fringe of moderately long hair, decreasing in length to the point.",
+      "Colour": "Red & white",
+      "Grooming": "Grooming needs are minimal. Brushing on a regular basis will suffice.",
+      "Training, Socialization & Breed Specific Traits": "Active dogs that do best with an active family lifestyle.",
+      "Health": "Health Concerns include eye problems such as Posterior Polar Cataracts (PPC) and Progressive Retinal Atrophy (PRA) and Hip Dysplasia, and Hypothyroid. Canine Leucocyte Adhesion Deficiency (CLAD) and von Willebrands Disease (vWD) should be DNA or hereditary clear. Health Tests Recommended: Radiographic Hip Evaluation, ACVO Eye exam, CLAD DNA or Hereditary cleared. Optional testing for PRA DNA test (rcd1,rcd4), Autoimmune thyroiditis"
+    },
+    "akc_text": {
+      "Summary": "The rollicking Irish Red and White Setter is an athletic medium-sized bird dog bred primarily for hunting. Fun-loving, friendly, and high-spirited, Irish Red and Whites are a bit shorter and stockier than their cousin the Irish Setter.",
+      "Coat": "Long silky fine hair called \"Feathering\" is present on the back of the fore and hind legs and on the outer ear flap, also a reasonable amount is on the flank extending onto the chest and throat forming a fringe. All feathering is straight, flat and not overly profuse. The tail is well feathered. On the head, front of legs and other parts of the body the hair is short, flat and free from curl but a slight wave is permissible."
+    }
+  }
+}

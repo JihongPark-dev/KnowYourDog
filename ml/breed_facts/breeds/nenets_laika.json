@@ -1,0 +1,144 @@
+{
+  "id": "nenets_laika",
+  "status": "verified",
+  "reviewed_by": "JihongPark-dev (owner sign-off after agent line-by-line review, D-012/D-028/D-034)",
+  "reviewed_on": "2026-12-24",
+  "sources": {
+    "akc": {
+      "title": "American Kennel Club: Nenets Laika breed information",
+      "url": "https://www.akc.org/dog-breeds/nenets-laika/"
+    }
+  },
+  "facts": {
+    "barking": {
+      "value": "moderate",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "grooming": {
+      "value": "moderate",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "energy": {
+      "value": "moderate",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "shedding": {
+      "value": "high",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "trainability": {
+      "value": "high",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "origin": {
+      "value": "Russia (northern tundra)",
+      "src": [
+        "akc"
+      ]
+    },
+    "bred_for": {
+      "value": "Reindeer herding and all-round camp dog of the Nenets people",
+      "src": [
+        "akc"
+      ]
+    },
+    "height_cm": {
+      "value": [38.1, 50.8],
+      "src": [
+        "akc"
+      ]
+    },
+    "weight_kg": {
+      "value": [8.2, 16.8],
+      "src": [
+        "akc"
+      ]
+    },
+    "lifespan_years": {
+      "value": [12, 15],
+      "src": [
+        "akc"
+      ]
+    },
+    "temperament": {
+      "value": "Loyal, intelligent, adaptable and friendly",
+      "src": [
+        "akc"
+      ]
+    },
+    "coat": {
+      "value": "Dense, weather-resistant double coat that sheds heavily twice a year; plumed tail curled over the back",
+      "src": [
+        "akc"
+      ]
+    }
+  },
+  "health": [
+    {
+      "condition": "Hip dysplasia and inherited eye problems",
+      "note": "The AKC page says the breed is hardy but suggests owners watch for these, as for many spitz breeds.",
+      "src": [
+        "akc"
+      ]
+    }
+  ],
+  "fun_facts": [
+    {
+      "text": "The Nenets people developed it over centuries on the tundra of northern Russia.",
+      "src": [
+        "akc"
+      ]
+    },
+    {
+      "text": "More than a reindeer herder, it helped move camps, guarded property and travelled with nomadic families.",
+      "src": [
+        "akc"
+      ]
+    },
+    {
+      "text": "For generations it was almost unknown outside its homeland.",
+      "src": [
+        "akc"
+      ]
+    },
+    {
+      "text": "It often learns by watching and joining in with everyday household activities.",
+      "src": [
+        "akc"
+      ]
+    },
+    {
+      "text": "Its compact size keeps it agile on difficult terrain.",
+      "src": [
+        "akc"
+      ]
+    },
+    {
+      "text": "The AKC accepted it into its Foundation Stock Service in July 2026.",
+      "src": [
+        "akc"
+      ]
+    }
+  ],
+  "_review_notes": "W4 writer 2026-12-24: Only an AKC source. Sizes and lifespan from AKC breed_data on the cached page (16.5-20 in males, 15-18.5 in females; 24-37 lb males, 18-26 lb females; 12-15 yr). 7 fun facts.\nAgent review 2026-12-24: 0 fixed, 1 removed, 0 conflicts resolved. Removed the no-shaving grooming tip (care advice, not a fun fact). 6 fun facts remain (thin, AKC-only source).",
+  "_extracted": {
+    "akc_text": {
+      "Summary": "The AKC is the recognized and trusted expert in breed, health and training information for dogs."
+    }
+  }
+}

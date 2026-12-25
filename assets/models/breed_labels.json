@@ -1,0 +1,860 @@
+{
+ "input_size": 260,
+ "labels": [
+  {
+   "id": "affenpinscher",
+   "name": "Affenpinscher",
+   "kind": "breed",
+   "parents": []
+  },
+  {
+   "id": "afghan_hound",
+   "name": "Afghan Hound",
+   "kind": "breed",
+   "parents": []
+  },
+  {
+   "id": "airedale_terrier",
+   "name": "Airedale Terrier",
+   "kind": "breed",
+   "parents": []
+  },
+  {
+   "id": "akita",
+   "name": "Akita",
+   "kind": "breed",
+   "parents": []
+  },
+  {
+   "id": "alaskan_malamute",
+   "name": "Alaskan Malamute",
+   "kind": "breed",
+   "parents": []
+  },
+  {
+   "id": "american_bulldog",
+   "name": "American Bulldog",
+   "kind": "breed",
+   "parents": []
+  },
+  {
+   "id": "american_pit_bull_terrier",
+   "name": "American Pit Bull Terrier",
+   "kind": "breed",
+   "parents": []
+  },
+  {
+   "id": "american_staffordshire_terrier",
+   "name": "American Staffordshire Terrier",
+   "kind": "breed",
+   "parents": []
+  },
+  {
+   "id": "appenzeller",
+   "name": "Appenzeller Sennenhund",
+   "kind": "breed",
+   "parents": []
+  },
+  {
+   "id": "australian_cattle_dog",
+   "name": "Australian Cattle Dog",
+   "kind": "breed",
+   "parents": []
+  },
+  {
+   "id": "australian_shepherd",
+   "name": "Australian Shepherd",
+   "kind": "breed",
+   "parents": []
+  },
+  {
+   "id": "australian_terrier",
+   "name": "Australian Terrier",
+   "kind": "breed",
+   "parents": []
+  },
+  {
+   "id": "basenji",
+   "name": "Basenji",
+   "kind": "breed",
+   "parents": []
+  },
+  {
+   "id": "basset_hound",
+   "name": "Basset Hound",
+   "kind": "breed",
+   "parents": []
+  },
+  {
+   "id": "beagle",
+   "name": "Beagle",
+   "kind": "breed",
+   "parents": []
+  },
+  {
+   "id": "bedlington_terrier",
+   "name": "Bedlington Terrier",
+   "kind": "breed",
+   "parents": []
+  },
+  {
+   "id": "bernese_mountain_dog",
+   "name": "Bernese Mountain Dog",
+   "kind": "breed",
+   "parents": []
+  },
+  {
+   "id": "bichon_frise",
+   "name": "Bichon Frise",
+   "kind": "breed",
+   "parents": []
+  },
+  {
+   "id": "black_and_tan_coonhound",
+   "name": "Black and Tan Coonhound",
+   "kind": "breed",
+   "parents": []
+  },
+  {
+   "id": "bloodhound",
+   "name": "Bloodhound",
+   "kind": "breed",
+   "parents": []
+  },
+  {
+   "id": "bluetick_coonhound",
+   "name": "Bluetick Coonhound",
+   "kind": "breed",
+   "parents": []
+  },
+  {
+   "id": "border_collie",
+   "name": "Border Collie",
+   "kind": "breed",
+   "parents": []
+  },
+  {
+   "id": "border_terrier",
+   "name": "Border Terrier",
+   "kind": "breed",
+   "parents": []
+  },
+  {
+   "id": "borzoi",
+   "name": "Borzoi",
+   "kind": "breed",
+   "parents": []
+  },
+  {
+   "id": "boston_terrier",
+   "name": "Boston Terrier",
+   "kind": "breed",
+   "parents": []
+  },
+  {
+   "id": "bouvier_des_flandres",
+   "name": "Bouvier des Flandres",
+   "kind": "breed",
+   "parents": []
+  },
+  {
+   "id": "boxer",
+   "name": "Boxer",
+   "kind": "breed",
+   "parents": []
+  },
+  {
+   "id": "briard",
+   "name": "Briard",
+   "kind": "breed",
+   "parents": []
+  },
+  {
+   "id": "brittany",
+   "name": "Brittany",
+   "kind": "breed",
+   "parents": []
+  },
+  {
+   "id": "brussels_griffon",
+   "name": "Brussels Griffon",
+   "kind": "breed",
+   "parents": []
+  },
+  {
+   "id": "bull_terrier",
+   "name": "Bull Terrier",
+   "kind": "breed",
+   "parents": []
+  },
+  {
+   "id": "bullmastiff",
+   "name": "Bullmastiff",
+   "kind": "breed",
+   "parents": []
+  },
+  {
+   "id": "cairn_terrier",
+   "name": "Cairn Terrier",
+   "kind": "breed",
+   "parents": []
+  },
+  {
+   "id": "cane_corso",
+   "name": "Cane Corso",
+   "kind": "breed",
+   "parents": []
+  },
+  {
+   "id": "cardigan_welsh_corgi",
+   "name": "Cardigan Welsh Corgi",
+   "kind": "breed",
+   "parents": []
+  },
+  {
+   "id": "caucasian_shepherd",
+   "name": "Caucasian Shepherd Dog",
+   "kind": "breed",
+   "parents": []
+  },
+  {
+   "id": "cavalier",
+   "name": "Cavalier King Charles Spaniel",
+   "kind": "breed",
+   "parents": []
+  },
+  {
+   "id": "chesapeake_bay_retriever",
+   "name": "Chesapeake Bay Retriever",
+   "kind": "breed",
+   "parents": []
+  },
+  {
+   "id": "chihuahua",
+   "name": "Chihuahua",
+   "kind": "breed",
+   "parents": []
+  },
+  {
+   "id": "chow_chow",
+   "name": "Chow Chow",
+   "kind": "breed",
+   "parents": []
+  },
+  {
+   "id": "clumber_spaniel",
+   "name": "Clumber Spaniel",
+   "kind": "breed",
+   "parents": []
+  },
+  {
+   "id": "cockapoo",
+   "name": "Cockapoo",
+   "kind": "designer",
+   "parents": [
+    "cocker_spaniel",
+    "miniature_poodle"
+   ]
+  },
+  {
+   "id": "cocker_spaniel",
+   "name": "Cocker Spaniel",
+   "kind": "breed",
+   "parents": []
+  },
+  {
+   "id": "collie",
+   "name": "Collie",
+   "kind": "breed",
+   "parents": []
+  },
+  {
+   "id": "curly_coated_retriever",
+   "name": "Curly-Coated Retriever",
+   "kind": "breed",
+   "parents": []
+  },
+  {
+   "id": "dachshund",
+   "name": "Dachshund",
+   "kind": "breed",
+   "parents": []
+  },
+  {
+   "id": "dalmatian",
+   "name": "Dalmatian",
+   "kind": "breed",
+   "parents": []
+  },
+  {
+   "id": "dandie_dinmont_terrier",
+   "name": "Dandie Dinmont Terrier",
+   "kind": "breed",
+   "parents": []
+  },
+  {
+   "id": "doberman",
+   "name": "Doberman Pinscher",
+   "kind": "breed",
+   "parents": []
+  },
+  {
+   "id": "english_bulldog",
+   "name": "English Bulldog",
+   "kind": "breed",
+   "parents": []
+  },
+  {
+   "id": "english_cocker_spaniel",
+   "name": "English Cocker Spaniel",
+   "kind": "breed",
+   "parents": []
+  },
+  {
+   "id": "english_foxhound",
+   "name": "English Foxhound",
+   "kind": "breed",
+   "parents": []
+  },
+  {
+   "id": "english_mastiff",
+   "name": "English Mastiff",
+   "kind": "breed",
+   "parents": []
+  },
+  {
+   "id": "english_setter",
+   "name": "English Setter",
+   "kind": "breed",
+   "parents": []
+  },
+  {
+   "id": "english_springer_spaniel",
+   "name": "English Springer Spaniel",
+   "kind": "breed",
+   "parents": []
+  },
+  {
+   "id": "entlebucher",
+   "name": "Entlebucher Mountain Dog",
+   "kind": "breed",
+   "parents": []
+  },
+  {
+   "id": "eskimo_dog",
+   "name": "Eskimo Dog",
+   "kind": "breed",
+   "parents": []
+  },
+  {
+   "id": "flat_coated_retriever",
+   "name": "Flat-Coated Retriever",
+   "kind": "breed",
+   "parents": []
+  },
+  {
+   "id": "french_bulldog",
+   "name": "French Bulldog",
+   "kind": "breed",
+   "parents": []
+  },
+  {
+   "id": "german_shepherd",
+   "name": "German Shepherd",
+   "kind": "breed",
+   "parents": []
+  },
+  {
+   "id": "german_shorthaired_pointer",
+   "name": "German Shorthaired Pointer",
+   "kind": "breed",
+   "parents": []
+  },
+  {
+   "id": "giant_schnauzer",
+   "name": "Giant Schnauzer",
+   "kind": "breed",
+   "parents": []
+  },
+  {
+   "id": "golden_retriever",
+   "name": "Golden Retriever",
+   "kind": "breed",
+   "parents": []
+  },
+  {
+   "id": "goldendoodle",
+   "name": "Goldendoodle",
+   "kind": "designer",
+   "parents": [
+    "golden_retriever",
+    "standard_poodle"
+   ]
+  },
+  {
+   "id": "gordon_setter",
+   "name": "Gordon Setter",
+   "kind": "breed",
+   "parents": []
+  },
+  {
+   "id": "great_dane",
+   "name": "Great Dane",
+   "kind": "breed",
+   "parents": []
+  },
+  {
+   "id": "great_pyrenees",
+   "name": "Great Pyrenees",
+   "kind": "breed",
+   "parents": []
+  },
+  {
+   "id": "greater_swiss_mountain_dog",
+   "name": "Greater Swiss Mountain Dog",
+   "kind": "breed",
+   "parents": []
+  },
+  {
+   "id": "greyhound",
+   "name": "Greyhound",
+   "kind": "breed",
+   "parents": []
+  },
+  {
+   "id": "groenendael",
+   "name": "Belgian Sheepdog (Groenendael)",
+   "kind": "breed",
+   "parents": []
+  },
+  {
+   "id": "havanese",
+   "name": "Havanese",
+   "kind": "breed",
+   "parents": []
+  },
+  {
+   "id": "ibizan_hound",
+   "name": "Ibizan Hound",
+   "kind": "breed",
+   "parents": []
+  },
+  {
+   "id": "irish_setter",
+   "name": "Irish Setter",
+   "kind": "breed",
+   "parents": []
+  },
+  {
+   "id": "irish_terrier",
+   "name": "Irish Terrier",
+   "kind": "breed",
+   "parents": []
+  },
+  {
+   "id": "irish_water_spaniel",
+   "name": "Irish Water Spaniel",
+   "kind": "breed",
+   "parents": []
+  },
+  {
+   "id": "irish_wolfhound",
+   "name": "Irish Wolfhound",
+   "kind": "breed",
+   "parents": []
+  },
+  {
+   "id": "italian_greyhound",
+   "name": "Italian Greyhound",
+   "kind": "breed",
+   "parents": []
+  },
+  {
+   "id": "jack_russell_terrier",
+   "name": "Jack Russell Terrier",
+   "kind": "breed",
+   "parents": []
+  },
+  {
+   "id": "japanese_chin",
+   "name": "Japanese Chin",
+   "kind": "breed",
+   "parents": []
+  },
+  {
+   "id": "keeshond",
+   "name": "Keeshond",
+   "kind": "breed",
+   "parents": []
+  },
+  {
+   "id": "kelpie",
+   "name": "Australian Kelpie",
+   "kind": "breed",
+   "parents": []
+  },
+  {
+   "id": "kerry_blue_terrier",
+   "name": "Kerry Blue Terrier",
+   "kind": "breed",
+   "parents": []
+  },
+  {
+   "id": "komondor",
+   "name": "Komondor",
+   "kind": "breed",
+   "parents": []
+  },
+  {
+   "id": "korean_jindo",
+   "name": "Korean Jindo",
+   "kind": "breed",
+   "parents": []
+  },
+  {
+   "id": "kuvasz",
+   "name": "Kuvasz",
+   "kind": "breed",
+   "parents": []
+  },
+  {
+   "id": "labradoodle",
+   "name": "Labradoodle",
+   "kind": "designer",
+   "parents": [
+    "labrador_retriever",
+    "standard_poodle"
+   ]
+  },
+  {
+   "id": "labrador_retriever",
+   "name": "Labrador Retriever",
+   "kind": "breed",
+   "parents": []
+  },
+  {
+   "id": "lakeland_terrier",
+   "name": "Lakeland Terrier",
+   "kind": "breed",
+   "parents": []
+  },
+  {
+   "id": "leonberger",
+   "name": "Leonberger",
+   "kind": "breed",
+   "parents": []
+  },
+  {
+   "id": "lhasa_apso",
+   "name": "Lhasa Apso",
+   "kind": "breed",
+   "parents": []
+  },
+  {
+   "id": "malinois",
+   "name": "Belgian Malinois",
+   "kind": "breed",
+   "parents": []
+  },
+  {
+   "id": "maltese",
+   "name": "Maltese",
+   "kind": "breed",
+   "parents": []
+  },
+  {
+   "id": "miniature_pinscher",
+   "name": "Miniature Pinscher",
+   "kind": "breed",
+   "parents": []
+  },
+  {
+   "id": "miniature_poodle",
+   "name": "Miniature Poodle",
+   "kind": "breed",
+   "parents": []
+  },
+  {
+   "id": "miniature_schnauzer",
+   "name": "Miniature Schnauzer",
+   "kind": "breed",
+   "parents": []
+  },
+  {
+   "id": "newfoundland",
+   "name": "Newfoundland",
+   "kind": "breed",
+   "parents": []
+  },
+  {
+   "id": "norfolk_terrier",
+   "name": "Norfolk Terrier",
+   "kind": "breed",
+   "parents": []
+  },
+  {
+   "id": "norwegian_elkhound",
+   "name": "Norwegian Elkhound",
+   "kind": "breed",
+   "parents": []
+  },
+  {
+   "id": "norwich_terrier",
+   "name": "Norwich Terrier",
+   "kind": "breed",
+   "parents": []
+  },
+  {
+   "id": "nova_scotia_duck_tolling_retriever",
+   "name": "Nova Scotia Duck Tolling Retriever",
+   "kind": "breed",
+   "parents": []
+  },
+  {
+   "id": "old_english_sheepdog",
+   "name": "Old English Sheepdog",
+   "kind": "breed",
+   "parents": []
+  },
+  {
+   "id": "otterhound",
+   "name": "Otterhound",
+   "kind": "breed",
+   "parents": []
+  },
+  {
+   "id": "papillon",
+   "name": "Papillon",
+   "kind": "breed",
+   "parents": []
+  },
+  {
+   "id": "pekingese",
+   "name": "Pekingese",
+   "kind": "breed",
+   "parents": []
+  },
+  {
+   "id": "pembroke_welsh_corgi",
+   "name": "Pembroke Welsh Corgi",
+   "kind": "breed",
+   "parents": []
+  },
+  {
+   "id": "pomeranian",
+   "name": "Pomeranian",
+   "kind": "breed",
+   "parents": []
+  },
+  {
+   "id": "pug",
+   "name": "Pug",
+   "kind": "breed",
+   "parents": []
+  },
+  {
+   "id": "redbone_coonhound",
+   "name": "Redbone Coonhound",
+   "kind": "breed",
+   "parents": []
+  },
+  {
+   "id": "rhodesian_ridgeback",
+   "name": "Rhodesian Ridgeback",
+   "kind": "breed",
+   "parents": []
+  },
+  {
+   "id": "rottweiler",
+   "name": "Rottweiler",
+   "kind": "breed",
+   "parents": []
+  },
+  {
+   "id": "saint_bernard",
+   "name": "Saint Bernard",
+   "kind": "breed",
+   "parents": []
+  },
+  {
+   "id": "saluki",
+   "name": "Saluki",
+   "kind": "breed",
+   "parents": []
+  },
+  {
+   "id": "samoyed",
+   "name": "Samoyed",
+   "kind": "breed",
+   "parents": []
+  },
+  {
+   "id": "schipperke",
+   "name": "Schipperke",
+   "kind": "breed",
+   "parents": []
+  },
+  {
+   "id": "scottish_deerhound",
+   "name": "Scottish Deerhound",
+   "kind": "breed",
+   "parents": []
+  },
+  {
+   "id": "scottish_terrier",
+   "name": "Scottish Terrier",
+   "kind": "breed",
+   "parents": []
+  },
+  {
+   "id": "sealyham_terrier",
+   "name": "Sealyham Terrier",
+   "kind": "breed",
+   "parents": []
+  },
+  {
+   "id": "shar_pei",
+   "name": "Shar Pei",
+   "kind": "breed",
+   "parents": []
+  },
+  {
+   "id": "shetland_sheepdog",
+   "name": "Shetland Sheepdog",
+   "kind": "breed",
+   "parents": []
+  },
+  {
+   "id": "shiba_inu",
+   "name": "Shiba Inu",
+   "kind": "breed",
+   "parents": []
+  },
+  {
+   "id": "shih_tzu",
+   "name": "Shih Tzu",
+   "kind": "breed",
+   "parents": []
+  },
+  {
+   "id": "siberian_husky",
+   "name": "Siberian Husky",
+   "kind": "breed",
+   "parents": []
+  },
+  {
+   "id": "silky_terrier",
+   "name": "Silky Terrier",
+   "kind": "breed",
+   "parents": []
+  },
+  {
+   "id": "staffordshire_bull_terrier",
+   "name": "Staffordshire Bull Terrier",
+   "kind": "breed",
+   "parents": []
+  },
+  {
+   "id": "standard_poodle",
+   "name": "Standard Poodle",
+   "kind": "breed",
+   "parents": []
+  },
+  {
+   "id": "standard_schnauzer",
+   "name": "Standard Schnauzer",
+   "kind": "breed",
+   "parents": []
+  },
+  {
+   "id": "sussex_spaniel",
+   "name": "Sussex Spaniel",
+   "kind": "breed",
+   "parents": []
+  },
+  {
+   "id": "tibetan_mastiff",
+   "name": "Tibetan Mastiff",
+   "kind": "breed",
+   "parents": []
+  },
+  {
+   "id": "tibetan_terrier",
+   "name": "Tibetan Terrier",
+   "kind": "breed",
+   "parents": []
+  },
+  {
+   "id": "toy_poodle",
+   "name": "Toy Poodle",
+   "kind": "breed",
+   "parents": []
+  },
+  {
+   "id": "toy_terrier",
+   "name": "Toy Terrier",
+   "kind": "breed",
+   "parents": []
+  },
+  {
+   "id": "treeing_walker_coonhound",
+   "name": "Treeing Walker Coonhound",
+   "kind": "breed",
+   "parents": []
+  },
+  {
+   "id": "vizsla",
+   "name": "Vizsla",
+   "kind": "breed",
+   "parents": []
+  },
+  {
+   "id": "weimaraner",
+   "name": "Weimaraner",
+   "kind": "breed",
+   "parents": []
+  },
+  {
+   "id": "welsh_springer_spaniel",
+   "name": "Welsh Springer Spaniel",
+   "kind": "breed",
+   "parents": []
+  },
+  {
+   "id": "westie",
+   "name": "West Highland White Terrier",
+   "kind": "breed",
+   "parents": []
+  },
+  {
+   "id": "wheaten_terrier",
+   "name": "Soft Coated Wheaten Terrier",
+   "kind": "breed",
+   "parents": []
+  },
+  {
+   "id": "whippet",
+   "name": "Whippet",
+   "kind": "breed",
+   "parents": []
+  },
+  {
+   "id": "wire_fox_terrier",
+   "name": "Wire Fox Terrier",
+   "kind": "breed",
+   "parents": []
+  },
+  {
+   "id": "xoloitzcuintli",
+   "name": "Xoloitzcuintli (Mexican Hairless)",
+   "kind": "breed",
+   "parents": []
+  },
+  {
+   "id": "yorkshire_terrier",
+   "name": "Yorkshire Terrier",
+   "kind": "breed",
+   "parents": []
+  }
+ ]
+}

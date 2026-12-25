@@ -1,0 +1,89 @@
+{
+  "id": "transmontano_mastiff",
+  "status": "verified",
+  "reviewed_by": "JihongPark-dev (owner sign-off after agent line-by-line review, D-012/D-028/D-034)",
+  "reviewed_on": "2026-12-24",
+  "sources": {
+    "fci": {
+      "title": "FCI breed standard No. 368: Cão De Gado Transmontano",
+      "url": "https://www.fci.be/Nomenclature/Standards/368g02-en.pdf"
+    }
+  },
+  "facts": {
+    "origin": {
+      "value": "Portugal (Tras-os-Montes)",
+      "src": [
+        "fci"
+      ]
+    },
+    "bred_for": {
+      "value": "Guarding sheep and goat flocks against wolves",
+      "src": [
+        "fci"
+      ]
+    },
+    "height_cm": {
+      "value": [68, 85],
+      "src": [
+        "fci"
+      ],
+      "auto": true
+    },
+    "weight_kg": {
+      "value": [50, 75],
+      "src": [
+        "fci"
+      ],
+      "auto": true
+    },
+    "coat": {
+      "value": "Thick, smooth, medium-length coat with a dense undercoat; often white with markings, or fawn, yellow or wolf grey",
+      "src": [
+        "fci"
+      ]
+    },
+    "temperament": {
+      "value": "Docile, calm and reserved; cautious but not aggressive",
+      "src": [
+        "fci"
+      ]
+    }
+  },
+  "health": [],
+  "fun_facts": [
+    {
+      "text": "It shares its history with the other Iberian mastiffs, and it spread along the peninsula's old seasonal livestock routes.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "It settled in the steep, remote highlands of Tras-os-Montes, guarding flocks against the wolves common there.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "Flocks are never guarded by a single dog, and in a guarding group males often outnumber females while living together peacefully.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "After some initial reserve it lets strangers handle it, and it responds well to gentle treatment.",
+      "src": [
+        "fci"
+      ]
+    }
+  ],
+  "_review_notes": "Phase B (FCI-only) draft 2026-12-24: levels only from RKC bands, lifespan left out (D-028). Agent review 2026-12-24: 0 fixed, 0 removed, 0 conflicts resolved. All facts, sizes and fun facts checked against FCI text.",
+  "_extracted": {
+    "fci": {
+      "brief historical summary": "The origin of this breed is common to the history of all Iberian mastiffs and its evolution is linked with Peninsular transhumance routes. It is a companion of the shepherd with specific duties in guarding against wolf attacks, since ever abundant in the area. In remote times, this dog settled in the Portuguese highlands, namely in Trás-os-Montes. In this mountainous area, characterized by steep pastures of difficult road access, the breed adjusted to the region’s conditions and sheep and goat flocks that, traditionally, graze in these areas, evolving until it its morphological traits were defined, in perfect symbiosis with the environment and with the work demanded.",
+      "temperament": "Despite its size it is a docile but reserved dog. It is cautious without being aggressive, always calm and with a serene expression. It is an exceptional guard when protecting flocks against wolf attacks, always attentive in its duty. Lives and socializes with other males without conflict, imposing a dominance hierarchy when living in groups with breeding females, and it is normal seeing them outnumbering females in flock guarding, which is never done by a single animal. In the contact with strangers, after an initial reserve, it allows handling without problems, being very sensitive to gentle treatment and attention. HEAD Big and massive, but not too bulky in relation to the body, with convex profile and parallel longitudinal superior cranium-facial axes; a slight divergence of axes is acceptable. CRANIAL REGION: Skull: Moderately wide and somewhat convex on both axes; Apparent superciliary arches. Stop: Moderate. FACIAL REGION: Nose: Oval and big, with well open nostrils, preferably black or dark coloured. Muzzle: Slightly shorter than the skull, with convergent cheeks and obliquely truncated; Slightly convex transversally, with straight profile. Lips: Overlaid, of regular thickness, slightly pendulous and slightly rounded, with apparent commissures and well-cut mouth. The mucous membranes are black pigmented. Jaws: Strong, well developed and well-muscled. Teeth: Strong and well developed. Scissors or pincer bite. EYES: Medium-sized and almond shaped, honey brown in colour ",
+      "general appearance": "Large molossoid dog, strong and rustic, standing out by its imposing and noble look and sober expression. Square profile, with high limbs, strong bones, naturally straight and upright, slightly tucked in belly and moderate hindquarters angles. This breed shows clear sexual dimorphism, the males being noticeably higher and bulkier than females.",
+      "coat": "Thick, of medium length and abundant. Hair: Smooth and very dense. With obvious undercoat. Shorter and thinner hair in the head, ears, muzzle and limbs. Colour: The most common colours are white with black, yellow, fawn or wolf grey markings. The solid colours are fawn, yellow or wolf grey, brindled or not. In these colours white markings on forefeet, feet or both, as well as a white blaze on the head are commonly seen. It may be ticked in the body or have tan in the cheeks and eyebrows and anal region (tricolour).",
+      "size and weight": "Height at the withers: Males: 75-85 cm. Females: 68-78 cm. Weight: Males: 60-75 Kg. Females: 50-60 Kg."
+    }
+  }
+}

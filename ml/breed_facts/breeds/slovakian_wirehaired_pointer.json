@@ -1,0 +1,187 @@
+{
+  "id": "slovakian_wirehaired_pointer",
+  "status": "verified",
+  "reviewed_by": "JihongPark-dev (owner sign-off after agent line-by-line review, D-012/D-028/D-034)",
+  "reviewed_on": "2026-12-24",
+  "sources": {
+    "fci": {
+      "title": "FCI breed standard No. 320: Slovenský Hrubosrstý Stavac (Ohar)",
+      "url": "https://www.fci.be/Nomenclature/Standards/320g07-en.pdf"
+    },
+    "rkc": {
+      "title": "The Royal Kennel Club: Slovakian Wirehaired Pointer breed information",
+      "url": "https://www.royalkennelclub.com/search/breeds-a-to-z/breeds/gundog/slovakian-rough-haired-pointer-imp/"
+    },
+    "akc": {
+      "title": "American Kennel Club: Slovakian Wirehaired Pointer breed information",
+      "url": "https://www.akc.org/dog-breeds/slovakian-wirehaired-pointer/"
+    }
+  },
+  "facts": {
+    "origin": {
+      "value": "Slovakia",
+      "src": [
+        "fci"
+      ],
+      "auto": true
+    },
+    "bred_for": {
+      "value": "Versatile pointing dog for field, forest and water, especially tracking and retrieving shot game",
+      "src": [
+        "fci"
+      ]
+    },
+    "height_cm": {
+      "value": [57.0, 68.0],
+      "src": [
+        "fci"
+      ],
+      "auto": true
+    },
+    "lifespan_years": {
+      "value": [12, 15],
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "barking": {
+      "value": "moderate",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "grooming": {
+      "value": "low",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "energy": {
+      "value": "high",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "shedding": {
+      "value": "low",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "trainability": {
+      "value": "high",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "weight_kg": {
+      "value": [22.7, 29.5],
+      "src": [
+        "akc"
+      ]
+    },
+    "temperament": {
+      "value": "Lively, happy, obedient and eager to please",
+      "src": [
+        "fci",
+        "akc"
+      ]
+    },
+    "coat": {
+      "value": "Harsh, straight, flat wire topcoat about 4 cm long with a moustache; brownish sable \"grey\"",
+      "src": [
+        "fci",
+        "akc"
+      ]
+    }
+  },
+  "health": [
+    {
+      "condition": "Recommended health screening (US club)",
+      "note": "Breeders commonly screen for hip and elbow dysplasia, cataracts and progressive retinal atrophy. Ask the breeder for results.",
+      "src": [
+        "akc"
+      ]
+    }
+  ],
+  "fun_facts": [
+    {
+      "text": "A young breed, it was developed in Czechoslovakia after World War II from the Cesky Fousek, German Wirehaired Pointer and Weimaraner.",
+      "src": [
+        "akc",
+        "rkc"
+      ]
+    },
+    {
+      "text": "The Weimaraner blood gives it a wire coat in silvery grey colouring.",
+      "src": [
+        "rkc"
+      ]
+    },
+    {
+      "text": "The FCI recognized the breed in 1983.",
+      "src": [
+        "rkc"
+      ]
+    },
+    {
+      "text": "Puppies and young dogs have bluish eyes that later turn amber.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "Its main job is the work after the shot: searching for and retrieving wounded game.",
+      "src": [
+        "fci",
+        "akc"
+      ]
+    },
+    {
+      "text": "Working gundog fans brought the first few into the UK in the early 2000s.",
+      "src": [
+        "rkc"
+      ]
+    }
+  ],
+  "_review_notes": "W5 2026-12-24: height kept FCI (males 62-68, females 57-64 cm); weight added from AKC (50-65 lb, both sexes; FCI gives none). Agent review 2026-12-24: 0 fixed, 1 removed, 0 conflicts resolved. Removed the separation-anxiety item (behaviour advice, not a fun fact). Sizes verified.",
+  "_extracted": {
+    "fci": {
+      "general appearance": "Dog of moderate strength, working type, but with nobleness in his lines. The basic colour of the coat is called “grey” and the hair is harsh (hard). He must be fit and able to work on the plain, in the woods and in the water and especially to work after the shooting, searching and retrieving wounded game. He is obedient and easy to train. IMPORTANT PORPORTIONS: Shape: The ratio of length of the body to the height at the withers must be of 10 : 9 in the males and of 10 : 8 in the females. Unique type: It is desirable that the dog be solidly built, but not of a heavy type.",
+      "size and weight": "The height at withers: Is from 62 to 68 cm for the males and from 57 to 64 cm for the females."
+    },
+    "rkc": {
+      "Size": "Large",
+      "Exercise": "Up to 1 hour per day",
+      "Grooming": "Once a week",
+      "Coat length": "Medium",
+      "Sheds": "No",
+      "Lifespan": "Over 10 years",
+      "Town or country": "Country"
+    },
+    "rkc_text": [
+      "The breed was recognised by the Federation Cynologique Internationale (FCI), the international canine body in 1983, so this is a very modern breed. The breed was developed by crossing the Czech Pointer with a German Wire Haired Pointer. To this combination was added Weimaraner blood, resulting in a wire coated dog with the silver grey Weimaraner colouring. A few were imported into the UK by working gundog enthusiasts in the early years of the 21st Century.",
+      "Dogs that were originally trained to find live game and/or to retrieve game that had been shot and wounded. This group is divided into four categories - Retrievers, Spaniels, Hunt/Point/Retrieve, Pointers and Setters - although many of the breeds are capable of doing the same work as the other sub-groups. They make good companions, their temperament making them ideal all-round family dogs.",
+      "Category 0: Breeds with no NBS colour registration options. Read more about Colour Watch.",
+      "Non-breed-standard colour means that the colour is not accepted within the breed standard and whilst some dogs within the breed may be this colour it is advised to only select a dog that fits within the breed standards for all points.",
+      "Colour is only one consideration when picking a breed or individual dog, health and temperament should always be a priority over colour.",
+      "You can also view the inbreeding coefficient calculation for a puppy's parents, or for a dog you're thinking of breeding from.",
+      "You can read more about the breeding for health framework here, and watch this space as we update and progress this framework to apply to your breed",
+      "Currently no points of concern specific to this breed have been identified for special attention by judges, other than those covered routinely by The Kennel Club's breed standard.",
+      "There are not currently any additional breed specific restrictions in place for this breed.",
+      "Looking for a Slovakian Rough Haired Pointer? Explore our list of puppies and rescue dogs for sale near you.",
+      "Use our Find a Club service to locate a breed club who can offer support and advice for the breed you're interested in.",
+      "The Royal Kennel Club's Find a Puppy service connects you with breeders who have puppies available. Search our register, and let's help you find your new best friend.",
+      "At Royal Kennel Club Pet Insurance, we want you to focus on getting the best possible treatment for your dog without worrying about the cost."
+    ],
+    "akc_text": {
+      "Summary": "The Slovakian Wirehaired Pointer is a dog of moderate strength, working type, but with nobleness in his lines."
+    }
+  }
+}

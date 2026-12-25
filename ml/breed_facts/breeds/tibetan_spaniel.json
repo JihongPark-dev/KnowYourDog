@@ -1,0 +1,226 @@
+{
+  "id": "tibetan_spaniel",
+  "status": "verified",
+  "reviewed_by": "JihongPark-dev (owner sign-off after agent line-by-line review, D-012/D-028/D-034)",
+  "reviewed_on": "2026-12-24",
+  "sources": {
+    "fci": {
+      "title": "FCI breed standard No. 231: Tibetan Spaniel",
+      "url": "https://www.fci.be/Nomenclature/Standards/231g09-en.pdf"
+    },
+    "rkc": {
+      "title": "The Royal Kennel Club: Tibetan Spaniel breed information",
+      "url": "https://www.royalkennelclub.com/search/breeds-a-to-z/breeds/utility/tibetan-spaniel/"
+    },
+    "ckc": {
+      "title": "Canadian Kennel Club: Tibetan Spaniel breed information",
+      "url": "https://www.ckc.ca/en/breed/tibetan-spaniel/"
+    },
+    "akc": {
+      "title": "American Kennel Club: Tibetan Spaniel breed information",
+      "url": "https://www.akc.org/dog-breeds/tibetan-spaniel/"
+    }
+  },
+  "facts": {
+    "origin": {
+      "value": "Tibet",
+      "src": [
+        "fci",
+        "akc"
+      ]
+    },
+    "bred_for": {
+      "value": "Monastery companion and lookout dog",
+      "src": [
+        "fci",
+        "akc",
+        "rkc"
+      ]
+    },
+    "weight_kg": {
+      "value": [4.1, 6.8],
+      "src": [
+        "fci"
+      ],
+      "auto": true
+    },
+    "lifespan_years": {
+      "value": [12, 15],
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "barking": {
+      "value": "moderate",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "grooming": {
+      "value": "low",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "energy": {
+      "value": "moderate",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "shedding": {
+      "value": "moderate",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "trainability": {
+      "value": "moderate",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "temperament": {
+      "value": "Cheerful, bright and loyal, but independent and aloof with strangers",
+      "src": [
+        "fci"
+      ]
+    },
+    "coat": {
+      "value": "Silky, flat-lying double coat of moderate length, with feathered ears, a plumed tail and a mane around the neck; any colour except merle",
+      "src": [
+        "fci",
+        "akc"
+      ]
+    }
+  },
+  "health": [
+    {
+      "condition": "Recommended health screening",
+      "note": "Breeding dogs of this breed are recommended to have: DNA test for progressive retinal atrophy (PRA3); Eye testing using the BVA/KC/ISDS Eye Scheme. Ask the breeder for results.",
+      "src": [
+        "rkc"
+      ],
+      "auto": true
+    },
+    {
+      "condition": "Recommended health screening",
+      "note": "The AKC says responsible breeders screen for progressive retinal atrophy, cherry eye and patellar luxation, and puppies should be checked for liver shunt before going home.",
+      "src": [
+        "akc",
+        "ckc"
+      ]
+    }
+  ],
+  "fun_facts": [
+    {
+      "text": "Tibbies sat on top of monastery walls as lookouts, watching the horizon for friend or foe.",
+      "src": [
+        "akc"
+      ]
+    },
+    {
+      "text": "Monks are said to have used them as watchdogs, as living 'hot water bottles' and even to turn prayer wheels.",
+      "src": [
+        "ckc"
+      ]
+    },
+    {
+      "text": "They worked as watchdogs alongside their much larger cousin, the Tibetan Mastiff.",
+      "src": [
+        "akc"
+      ]
+    },
+    {
+      "text": "Their ancestors were called 'Little Lions', which gave them prestige because lions were sacred.",
+      "src": [
+        "akc"
+      ]
+    },
+    {
+      "text": "Tibbies were sent as gifts to palaces in China and other Buddhist lands, and 'lion dogs' were given back to Tibet in return.",
+      "src": [
+        "akc"
+      ]
+    },
+    {
+      "text": "It is not a true spaniel: early European visitors thought it looked like a toy spaniel, and the name stuck.",
+      "src": [
+        "rkc",
+        "ckc"
+      ]
+    },
+    {
+      "text": "Dogs like it appear in Eastern art said to date back as early as 1100 BC.",
+      "src": [
+        "akc"
+      ]
+    },
+    {
+      "text": "Lord and Lady Wakefield brought dogs home from western Tibet, helping found the UK breed; the breed association followed in 1957.",
+      "src": [
+        "rkc"
+      ]
+    },
+    {
+      "text": "Groomers are asked to skip the usual 'sanitary cut', because Tibbies tend to lick and itch badly afterwards.",
+      "src": [
+        "akc"
+      ]
+    }
+  ],
+  "_review_notes": "W6 2026-12-24: origin tidied from FCI 'Tibet (China) (breed patronage: Great Britain)' to 'Tibet' (AKC wording). height_cm left out: FCI 'about 25.4 cm' and AKC '10 inches' are single figures. Agent review 2026-12-24: 1 fixed, 0 removed, 0 conflicts resolved. Coat said 'any colour'; FCI excludes merle.",
+  "_extracted": {
+    "fci": {
+      "temperament": "Gay and assertive, highly intelligent, aloof with strangers. Alert, loyal but independent.",
+      "general appearance": "Small, active and alert. Well balanced in general outline, slightly longer in body than height at withers.",
+      "size and weight": "Height at the withers: About 25,4 cm. Weight: Ideal 4,1 to 6,8 kg."
+    },
+    "rkc": {
+      "Size": "Small",
+      "Exercise": "Up to 1 hour per day",
+      "Grooming": "More than once a week",
+      "Coat length": "Medium",
+      "Sheds": "Yes",
+      "Lifespan": "Over 12 years",
+      "Town or country": "Either"
+    },
+    "rkc_text": [
+      "This was another breed favoured by Tibetan monks as companions and watchdogs and they were often found together with the Lhasas in the monasteries.",
+      "The title of spaniel was given to the breed by early European visitors in Tibet who likened it to a toy spaniel and the Kennel Club later adopted this name. The first Tibetan Spaniels arrived in the UK in late Victorian times but it was not until the end of World War II that the breed became more numerous. The breed became firmly established in the UK when Lord and Lady Wakefield returned with their dogs which they had acquired when living in western Tibet. Along with their friends, Colonel and Mrs Hawkins, who had also brought their dogs with them, they provided the nucleus for the breed’s development. The Tibetan Spaniel Association was formed in 1957.",
+      "Category 0: Breeds with no NBS colour registration options. Read more about Colour Watch.",
+      "Non-breed-standard colour means that the colour is not accepted within the breed standard and whilst some dogs within the breed may be this colour it is advised to only select a dog that fits within the breed standards for all points.",
+      "Colour is only one consideration when picking a breed or individual dog, health and temperament should always be a priority over colour.",
+      "You can also view the inbreeding coefficient calculation for a puppy's parents, or for a dog you're thinking of breeding from.",
+      "You can read more about the breeding for health framework here, and watch this space as we update and progress this framework to apply to your breed",
+      "Currently no points of concern specific to this breed have been identified for special attention by judges, other than those covered routinely by The Kennel Club's breed standard.",
+      "There are not currently any additional breed specific restrictions in place for this breed.",
+      "Looking for a Tibetan Spaniel? Explore our list of puppies and rescue dogs for sale near you.",
+      "Use our Find a Club service to locate a breed club who can offer support and advice for the breed you're interested in.",
+      "The Royal Kennel Club's Find a Puppy service connects you with breeders who have puppies available. Search our register, and let's help you find your new best friend.",
+      "At Royal Kennel Club Pet Insurance, we want you to focus on getting the best possible treatment for your dog without worrying about the cost."
+    ],
+    "ckc_text": {
+      "Summary": "Originating in Tibet, the Tibetan Spaniel is probably one of the oldest breeds in the world.",
+      "Origin": "A breed of ancient origin, Tibetan Spaniels were bred in monasteries and used as watchdogs, ‘hot water bottles,’ and to turn prayer wheels for the monks. Because China and Tibet were closely linked at one time, it has been theorized that the Chinese gave Pekingese to the Tibetans and they developed along different lines from the Pekes of the Imperial palace. In fact, paintings of 15th century Pekes portray the breed as looking more like the Tibetan Spaniels of today. The name “spaniel” is a misnomer and was only used because of the ear placement and the fact that “spaniel” was used to describe the small companion-comforter dogs favoured by ladies of European and Oriental courts.",
+      "Temperament": "The Tibetan Spaniel is assertive, highly intelligent and may be aloof with strangers.",
+      "Activity Level": "Bred as a small companion and watchdog, the Tibetan Spaniel enjoys his playtime. Because of his size, he adapts well to any size dwelling and his exercise needs are moderate, all Tibbies are playful and crave exercise.",
+      "Coat": "The moderate-length, flat-lying double coat is silky in texture. While the coat is smooth on the face and front of legs, there is longer hair on the ears, back of forelegs, tail and buttocks. They do shed. Males traditionally have a heavier coat than females.",
+      "Colour": "Biscuit, Black, Black Tan & White, Brown, Cream, Fawn, Gold, Gold & White, Gold Sable, Golden, Golden Fawn, Particolour, Red & Golden, Red & White, Red Sable, Sable, White",
+      "Grooming": "Minimal grooming is required. A thorough weekly session with brush and comb should suffice.",
+      "Training, Socialization & Breed Specific Traits": "Tibbies are active little dogs that need to be busy doing things with their owners, walks and daily outings from an early age will keep them occupied. They are hardy dogs that thrive on doing things with their owner every day.",
+      "Health": "Tibetan Spaniels are a relatively health breed, often living 15 years or more. Responsible breeders screen their stock for health conditions such as progressive retinal atrophy (a genetic eye disease); ‘cherry eye,’ an inflammation of tissue adjacent to the eye that often is corrected surgically; and patellar luxation."
+    },
+    "akc_text": {
+      "Summary": "The frisky and curious Tibetan Spaniel was bred ages ago for sentinel work on the walls of Tibetan monasteries. Known for a flat, silky coat and “lion’s mane” around the neck, the Tibetan Spaniel forms a tight, worshipful bond with their humans.",
+      "Coat": "Double coat, silky in texture, smooth on face and front of legs, of moderate length on body, but lying rather flat. Ears and back of forelegs nicely feathered, tail and buttocks well furnished with longer hair. Neck covered with a mane or \"shawl\" of longer hair which is more pronounced in dogs than bitches. Feathering on toes, often extending beyond the feet. Should not be over-coated and bitches tend to carry less coat and mane than dogs.",
+      "General Appearance": "Should be small, active and alert. The outline should give a well balanced appearance, slightly longer in body than the height at withers. Fault - Coarseness of type."
+    }
+  }
+}

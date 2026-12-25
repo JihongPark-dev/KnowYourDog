@@ -1,0 +1,224 @@
+{
+  "id": "pumi",
+  "status": "verified",
+  "reviewed_by": "JihongPark-dev (owner sign-off after agent line-by-line review, D-012/D-028/D-034)",
+  "reviewed_on": "2026-12-24",
+  "sources": {
+    "fci": {
+      "title": "FCI breed standard No. 56: Pumi",
+      "url": "https://www.fci.be/Nomenclature/Standards/056g01-en.pdf"
+    },
+    "rkc": {
+      "title": "The Royal Kennel Club: Pumi breed information",
+      "url": "https://www.royalkennelclub.com/search/breeds-a-to-z/breeds/pastoral/hungarian-pumi/"
+    },
+    "ckc": {
+      "title": "Canadian Kennel Club: Pumi breed information",
+      "url": "https://www.ckc.ca/en/breed/pumi/"
+    },
+    "akc": {
+      "title": "American Kennel Club: Pumi breed information",
+      "url": "https://www.akc.org/dog-breeds/pumi/"
+    }
+  },
+  "facts": {
+    "origin": {
+      "value": "Hungary",
+      "src": [
+        "fci"
+      ],
+      "auto": true
+    },
+    "bred_for": {
+      "value": "Terrier-type herding dog, also used against vermin and predators",
+      "src": [
+        "fci"
+      ]
+    },
+    "lifespan_years": {
+      "value": [12, 13],
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "height_cm": {
+      "value": [38, 47],
+      "src": [
+        "fci"
+      ]
+    },
+    "weight_kg": {
+      "value": [8, 15],
+      "src": [
+        "fci"
+      ]
+    },
+    "barking": {
+      "value": "moderate",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "grooming": {
+      "value": "low",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "energy": {
+      "value": "high",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "shedding": {
+      "value": "low",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "trainability": {
+      "value": "high",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "temperament": {
+      "value": "Lively, bold, alert and a little wary of strangers",
+      "src": [
+        "fci"
+      ]
+    },
+    "coat": {
+      "value": "Wavy, curly medium-length coat forming corkscrew tufts, never corded; one solid colour, grey, black, fawn or white",
+      "src": [
+        "fci",
+        "akc"
+      ]
+    }
+  },
+  "health": [
+    {
+      "condition": "Recommended health screening",
+      "note": "Breeding dogs of this breed are recommended to have: Elbow testing (for elbow dysplasia) using the BVA/KC Elbow Dysplasia Scheme; Hip testing (for hip dysplasia) using the BVA/KC Hip Dysplasia Scheme. Ask the breeder for results.",
+      "src": [
+        "rkc"
+      ],
+      "auto": true
+    },
+    {
+      "condition": "Recommended health screening (US club)",
+      "note": "The AKC page lists hip and patella evaluations plus DNA tests for primary lens luxation and degenerative myelopathy as recommended tests. Ask the breeder for results.",
+      "src": [
+        "akc"
+      ]
+    }
+  ],
+  "fun_facts": [
+    {
+      "text": "The Pumi arose in 17th-18th century Hungary by crossing the old Puli with prick-eared German and French terrier-type dogs.",
+      "src": [
+        "fci",
+        "ckc"
+      ]
+    },
+    {
+      "text": "Hungary has three native sheepdogs: the Mudi, the Puli and the Pumi.",
+      "src": [
+        "akc"
+      ]
+    },
+    {
+      "text": "The name 'Pumi' first appears in writing in 1815, describing a kind of sheepdog.",
+      "src": [
+        "akc"
+      ]
+    },
+    {
+      "text": "For years it was treated as a regional type of Puli, until Emil Raitsits separated the two breeds around 1920.",
+      "src": [
+        "rkc",
+        "akc"
+      ]
+    },
+    {
+      "text": "It was bred to move flocks along the narrow roads linking the small pastures of western Hungary.",
+      "src": [
+        "akc"
+      ]
+    },
+    {
+      "text": "Its terrier side shows: the Pumi has proved itself against vermin and predators.",
+      "src": [
+        "fci",
+        "rkc"
+      ]
+    },
+    {
+      "text": "Pumi coats are left to air-dry, since blow-drying straightens out the signature corkscrew curls.",
+      "src": [
+        "akc"
+      ]
+    },
+    {
+      "text": "It is the most popular Hungarian herding dog in Finland, where the first Pumis arrived in 1972.",
+      "src": [
+        "akc"
+      ]
+    }
+  ],
+  "_review_notes": "W5 2026-12-24: height and weight switched from AKC to FCI (dogs 41-47 / bitches 38-44 cm; dogs 10-15 / bitches 8-13 kg). Agent review 2026-12-24: 0 fixed, 0 removed, 0 conflicts resolved. All items checked; sizes FCI 38-47 cm, 8-15 kg correct.",
+  "_extracted": {
+    "fci": {
+      "brief historical summary": "The Pumi came into being during the 17th to the 18th century in Hungary by crossbreeding the primitive Puli with imported German and French dogs of Terrier type with prick ears. It has been recognised as an independent breed at the beginning of the 20th century.",
+      "temperament": "This rather lively herding dog has a restless temperament. Extremely bold, a little suspicious towards strangers. As a result of his sensible behaviour, his liveliness and his expressiveness, he attracts attention always and everywhere. The Pumi is rather noisy. His whole appearance embodies thirst for action and because of his restlessness and activity, all parts of his body are constantly on the move. He is always active and ready for duty. A shy or phlegmatic behaviour are untypical of the breed.",
+      "general appearance": "The Pumi is a cheerful, medium sized herding dog of Terrier type. His Terrier character is most obvious in his head. The foreface is elongated and the upper third of the otherwise prick ears is bending forward. The conformation is square. Because of his constant alertness, his neck carriage is higher than normal. The wavy coat of medium length forms curls. The Pumi can have various colours but must always be of one solid colour.",
+      "size and weight": "Height at the withers: Dogs: 41 to 47 cm; Ideal height: 43 to 45 cm. Bitches: 38 to 44 cm; Ideal height: 40 to 42 cm. Weight: Dogs: 10 to 15 kg; Ideal weight: 12 to 13 kg. Bitches: 8 to 13 kg; Ideal weight: 10 to 11 kg."
+    },
+    "rkc": {
+      "Size": "Small",
+      "Exercise": "Up to 1 hour per day",
+      "Grooming": "Once a week",
+      "Coat length": "Medium",
+      "Sheds": "No",
+      "Lifespan": "Over 12 years",
+      "Town or country": "Either"
+    },
+    "rkc_text": [
+      "A newcomer to the UK, recognised in by The Kennel Club in 2015, the Pumi was developed in the late 17th and 18th centuries by the crossing the Puli type herding dogs with terriers and German Spitz. It is easy to distinguish the ancestry in the modern Pumi: his muzzle and tipped ears hark back to the terrier. The breed has shown its ability to work as a terrier and despatch vermin. The coat type nods recognition to the early Puli and herding dog coats. For some time the Pumi was regarded as a variety of Puli but 1920 Emil Raitsitz made a distinct separation of the two breeds and put into place separate breeding programmes. In this way the differences in type have become more defined and stabilised. The modern breed standard was drawn up in 1960.",
+      "Pumi are still used as herding dogs but their appealing looks and lively temperament are gaining them growing popularity as companions.",
+      "The Pastoral Group consists of herding dogs that are associated with working cattle, sheep, reindeer and other cloven footed animals.",
+      "Usually this type of dog has a weatherproof double coat to protect it from the elements when working in severe conditions. Breeds such as the Collie family, Old English Sheepdogs and Samoyeds who have been herding reindeer for centuries are but a few included in this group.",
+      "Category 0: Breeds with no NBS colour registration options. Read more about Colour Watch.",
+      "Non-breed-standard colour means that the colour is not accepted within the breed standard and whilst some dogs within the breed may be this colour it is advised to only select a dog that fits within the breed standards for all points.",
+      "Colour is only one consideration when picking a breed or individual dog, health and temperament should always be a priority over colour.",
+      "You can also view the inbreeding coefficient calculation for a puppy's parents, or for a dog you're thinking of breeding from.",
+      "You can read more about the breeding for health framework here, and watch this space as we update and progress this framework to apply to your breed",
+      "Currently no points of concern specific to this breed have been identified for special attention by judges, other than those covered routinely by The Kennel Club breed standard.",
+      "There are not currently any additional breed specific restrictions in place for this breed.",
+      "Looking for a Hungarian Pumi? Explore our list of puppies and rescue dogs for sale near you.",
+      "Use our Find a Club service to locate a breed club who can offer support and advice for the breed you're interested in.",
+      "The Royal Kennel Club's Find a Puppy service connects you with breeders who have puppies available. Search our register, and let's help you find your new best friend.",
+      "At Royal Kennel Club Pet Insurance, we want you to focus on getting the best possible treatment for your dog without worrying about the cost."
+    ],
+    "ckc_text": {
+      "Origin": "The Pumi came into being during the 17th to the 18th century in Hungary by crossbreeding the primitive Puli with imported German and French dogs of Terrier type with prick ears. It has been recognized as an independent breed since the beginning of the 20th century. Suitable for herding larger types of animals. His scenting ability is well developed for hunting of rodents and vermin.",
+      "Temperament": "This rather lively herding dog has an active temperament and is an excellent companion. Extremely bold, a little suspicious towards strangers. As a result of his sensible behaviour, his liveliness and his expressiveness, he attracts attention always and everywhere. The Pumi is rather noisy.",
+      "Activity Level": "The Pumi is a cheerful medium sized herding dog with terrier tendencies. They are consistently alert and prepared for duty, requiring plenty of physical exercise and mental stimulation.",
+      "Coat": "The wavy, curly coat forms tufts and is never smooth or corded.",
+      "Colour": "Black, Fawn, Grey, White",
+      "Grooming": "Pumi require brushing 2-3 times a week to prevent matting and bathing every 2-3 months."
+    },
+    "akc_text": {
+      "Summary": "A compact, nimble-footed herder of Hungarian origin, the Pumi is easily recognized by a corkscrew-curled coat, two-thirds erect ears, and distinctive whimsical expression. The breed is famed for its intelligence, agility, and boldness.",
+      "Coat": "The coat is a combination of wavy and curly hair, forming corkscrews or curls all over the body, and is never smooth or corded. The coat consists of an even mixture of harsh hair and softer undercoat. The coat stands out from the body approximately 1_ to 3 inches and is prepared using a combination of stripping and trimming. The eyes and the foreface are free of long hair. The hair on the underside of the tail ranges from _ inch at its shortest to 3 to 5 inches and has little undercoat. In order to achieve the characteristic corkscrews and curls in the coat, the hair is allowed to dry naturally. The coat must never appear fluffed and blown dry, obscuring the characteristic curls.",
+      "General Appearance": "The Pumi is a medium-sized alert, intelligent, energetic, and agile Hungarian herding breed, originating in the seventeenth or eighteenth centuries from the ancestral Puli, and used to herd cattle, sheep, and swine. He is characterized by his square outline, curly coat, circular tail, and long head with semi-erect ears, and whimsical expression. The Pumi originated in Hungary where pastures were small and the livestock were driven to local fields for grazing. He is a versatile stock dog, equally adept at gathering, driving and keeping the stock within boundaries as directed by the shepherd, working very close to the livestock, and using his voice and quick movement to keep the stock under control."
+    }
+  }
+}

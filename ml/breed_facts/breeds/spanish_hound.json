@@ -1,0 +1,80 @@
+{
+  "id": "spanish_hound",
+  "status": "verified",
+  "reviewed_by": "JihongPark-dev (owner sign-off after agent line-by-line review, D-012/D-028/D-034)",
+  "reviewed_on": "2026-12-24",
+  "sources": {
+    "fci": {
+      "title": "FCI breed standard No. 204: Sabueso Español",
+      "url": "https://www.fci.be/Nomenclature/Standards/204g06-en.pdf"
+    }
+  },
+  "facts": {
+    "origin": {
+      "value": "Spain",
+      "src": [
+        "fci"
+      ]
+    },
+    "bred_for": {
+      "value": "Scent hound for hare and other game; skilled at tracking wounded big game",
+      "src": [
+        "fci"
+      ]
+    },
+    "height_cm": {
+      "value": [48, 58],
+      "src": [
+        "fci"
+      ]
+    },
+    "coat": {
+      "value": "Short, fine, smooth flat coat; white and orange, from lemon to deep russet",
+      "src": [
+        "fci"
+      ]
+    },
+    "temperament": {
+      "value": "Affectionate and calm, yet very brave with big game",
+      "src": [
+        "fci"
+      ]
+    }
+  },
+  "health": [],
+  "fun_facts": [
+    {
+      "text": "It was known by the late Middle Ages and is described in the 14th-century hunting book of King Alfonso XI.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "Argote de Molina also wrote about it in 1582.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "Hunters can follow the chase by its voice, which changes with a fresh or cold trail and at the kill.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "It is a specialist at hunting hare and very good at tracking wounded big game.",
+      "src": [
+        "fci"
+      ]
+    }
+  ],
+  "_review_notes": "Phase B (FCI-only) draft 2026-12-24: levels only from RKC bands, lifespan left out (D-028). Height: FCI 52-57 / 48-53 cm, 1 cm over tolerated -> [48, 58] (autofill had [48, 57]). Weight: none, left out. Agent review 2026-12-24: 0 fixed, 0 removed, 0 conflicts resolved. All facts, sizes and fun facts checked against FCI text.",
+  "_extracted": {
+    "fci": {
+      "brief historical summary": "Already known in the late Middle Ages, he is brilliantly described by the venery book by King Alphonse XI (XIVth century) as well as by Argote de Molina (1582) and by numerous classic authors.",
+      "temperament": "He is an affectionate and calm dog which, when out hunting big game, shows extraordinary courage and bravery.",
+      "general appearance": "Medium sized dog, balanced, with rather long proportions, with a lovely head and long leathers. The development of his thoracic perimeter and the length of his body which exceeds greatly the height at the withers, are remarkable. Compact bone structure and solid legs; fine hair, smooth and flat. The gaze is soft, sad and noble.",
+      "size and weight": "This breed presents a pronounced sexual dimorphism which reveals itself in the difference in size between the males and the females; these last are noticeably smaller and finer. Height at the withers: males from 52 to 57 cm, females from 48 to 53 cm. In subjects of excellent proportions, 1 cm above the size limits is tolerated."
+    }
+  }
+}

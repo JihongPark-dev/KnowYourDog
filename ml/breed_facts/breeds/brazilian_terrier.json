@@ -1,0 +1,159 @@
+{
+  "id": "brazilian_terrier",
+  "status": "verified",
+  "reviewed_by": "JihongPark-dev (owner sign-off after agent line-by-line review, D-012/D-028/D-034)",
+  "reviewed_on": "2026-12-24",
+  "sources": {
+    "fci": {
+      "title": "FCI breed standard No. 341: Terrier Brasileiro",
+      "url": "https://www.fci.be/Nomenclature/Standards/341g03-en.pdf"
+    },
+    "akc": {
+      "title": "American Kennel Club: Brazilian Terrier breed information",
+      "url": "https://www.akc.org/dog-breeds/brazilian-terrier/"
+    }
+  },
+  "facts": {
+    "origin": {
+      "value": "Brazil",
+      "src": [
+        "fci"
+      ],
+      "auto": true
+    },
+    "bred_for": {
+      "value": "Small-game hunter (especially rats), guard dog and companion",
+      "src": [
+        "fci",
+        "akc"
+      ]
+    },
+    "height_cm": {
+      "value": [33.0, 40.0],
+      "src": [
+        "fci"
+      ],
+      "auto": true
+    },
+    "lifespan_years": {
+      "value": [12, 14],
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "barking": {
+      "value": "moderate",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "grooming": {
+      "value": "low",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "energy": {
+      "value": "high",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "shedding": {
+      "value": "moderate",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "trainability": {
+      "value": "high",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "temperament": {
+      "value": "Alert, active and lively; gentle with family, wary of strangers",
+      "src": [
+        "fci"
+      ]
+    },
+    "coat": {
+      "value": "Short, smooth, close-lying coat; mostly white, marked in black, blue, brown or isabella, with tan points",
+      "src": [
+        "fci"
+      ]
+    }
+  },
+  "health": [
+    {
+      "condition": "Patellar luxation",
+      "note": "The AKC breed page lists it as one of the few breed conditions, seen at low frequency and detectable by a clinical exam.",
+      "src": [
+        "akc"
+      ]
+    },
+    {
+      "condition": "Mucopolysaccharidosis type VII (MPS VII)",
+      "note": "Reported at low frequency in the breed; the AKC breed page notes a genetic test is available.",
+      "src": [
+        "akc"
+      ]
+    }
+  ],
+  "fun_facts": [
+    {
+      "text": "Young Brazilians who studied in Europe in the 1800s and early 1900s often came home with wives who brought small terriers. On the farms these crossed with local dogs to form the breed.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "It was long used as a circus dog because it is so clever and trainable.",
+      "src": [
+        "akc"
+      ]
+    },
+    {
+      "text": "Brazil's postal service has honoured the breed with a postage stamp.",
+      "src": [
+        "akc"
+      ]
+    },
+    {
+      "text": "In Brazil it is also nicknamed the 'Fox Paulistinha'.",
+      "src": [
+        "akc"
+      ]
+    },
+    {
+      "text": "On farms it hunted rats and mice and warned of strangers; in the cities it became a house watchdog and a children's companion.",
+      "src": [
+        "akc"
+      ]
+    },
+    {
+      "text": "It may descend from small ratting dogs carried on sailing ships, and is thought to be related to the Ratonero Andaluz, Japanese Terrier and Chilean Terrier.",
+      "src": [
+        "akc"
+      ]
+    }
+  ],
+  "_extracted": {
+    "fci": {
+      "brief historical summary": "In the 19 th and early 20 th centuries, many young Brazilians studied in the European universities, especially in France and England. These young people often returned married and their wives brought with them a small Terrier type dog. The young Brazilians and their families went back to the farms they had left. The little dog adapted to farm life and crossed with local dogs and bitches. Thus, a new type was formed and the phenotype was fixed in a few generations. With the development of large cities, the great urban centres attracted farmers, their families and employees. In this way the small dog underwent another change of environment.",
+      "temperament": "Restless, alert, active and keen; friendly and gentle to friends, suspicious of strangers. HEAD Viewed from the top, the head is triangular in shape, broad at its base, with ears well apart, narrowing notably from the eyes to the nose tip. Viewed in profile, the upper line rises slightly from the tip of the nose to the stop, mainly between the eyes and continuing to the occipital bone with a slight convexity. CRANIAL REGION: Skull: Rounded with moderately flat forehead. Its side lines, seen from the top, converge to the eyes. The distance from the external eye-corner to the set of the ears is equal to the distance between the two external eye-corners. Medial frontal groove well developed. Stop: Well marked . FACIAL REGION: Nose: Moderately developed, dark coloured according to the coat colour with wide nostrils. the eyes with a sloping root of muzzle, accentuating the stop. Muzzle: The muzzle is a truncated cone that gradually tapers from its base towards the nose. It is strong and well modelled under the eyes. Lips: Dry and firm, the upper lip just over the lower, covering the teeth, allowing to close the mouth completely. Cheek: Dry, well developed. Teeth: 42 teeth, regularly set and well developed, scissors bite. EYES : Set halfway between the occipital protuberance and the nose tip, well apart, the distance between the two external eye-corners being equal to the distance from the external eye-corner to the nose tip. Looking straight forward, moderately prominent, large wi",
+      "general appearance": "Medium-sized dog, slender, well balanced, with firm but not very heavy structure, square shaped body with curved lines.",
+      "size and weight": "Height at the withers: Males from 35 to 40 cm. Females from 33 to 38 cm. Weight: 10 kg approximately."
+    },
+    "akc_text": {
+      "Summary": "The AKC is the recognized and trusted expert in breed, health and training information for dogs."
+    }
+  },
+  "_review_notes": "W2 writer 2026-12-24: weight_kg left out: FCI gives '10 kg approximately' and AKC a single '22 lbs', neither a range.\nAgent review 2026-12-24: 0 fixed, 0 removed, 0 conflicts resolved. all items checked against sources; no changes"
+}

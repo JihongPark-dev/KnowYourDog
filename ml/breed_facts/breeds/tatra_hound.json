@@ -1,0 +1,75 @@
+{
+  "id": "tatra_hound",
+  "status": "verified",
+  "reviewed_by": "JihongPark-dev (owner sign-off after agent line-by-line review, D-012/D-028/D-034)",
+  "reviewed_on": "2026-12-24",
+  "sources": {
+    "fci": {
+      "title": "FCI breed standard No. 377: Tatranský Durič",
+      "url": "https://www.fci.be/Nomenclature/Standards/377g06-en.pdf"
+    }
+  },
+  "facts": {
+    "origin": {
+      "value": "Slovakia",
+      "src": [
+        "fci"
+      ]
+    },
+    "bred_for": {
+      "value": "Small scent hound",
+      "src": [
+        "fci"
+      ]
+    },
+    "height_cm": {
+      "value": [36, 42],
+      "src": [
+        "fci"
+      ],
+      "auto": true
+    },
+    "coat": {
+      "value": "Coarse, close-fitting, shiny coat; black and tan, or solid red",
+      "src": [
+        "fci"
+      ]
+    },
+    "temperament": {
+      "value": "Intelligent, balanced and friendly; easy to handle",
+      "src": [
+        "fci"
+      ]
+    }
+  },
+  "health": [],
+  "fun_facts": [
+    {
+      "text": "It was developed from smaller or differently coloured puppies that kept turning up in Slovak Hound litters.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "Early on, breeders added dogs of other breeds to widen the gene pool and improve scenting ability.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "Slovakia's mountain hunters have long kept hounds of mixed types and sizes; in the 1930s the medium-sized ones were picked out to create the Slovak Hound, this breed's parent stock.",
+      "src": [
+        "fci"
+      ]
+    }
+  ],
+  "_review_notes": "Phase B (FCI-only) draft 2026-12-24: levels only from RKC bands, lifespan left out (D-028). bred_for: FCI says only 'Hound' (section: scent hounds). Weight: none, left out. Thin history: 3 fun facts. Agent review 2026-12-24: 1 fixed, 0 removed, 0 conflicts resolved. Replaced the standard-publication date (an admin detail, not a fun fact) with the Slovak Hound background from the FCI history.",
+  "_extracted": {
+    "fci": {
+      "brief historical summary": "Hounds, used for hunting game in the mountain regions of Slovakia, have been bred in the country since long time ago. Out of these dogs of different types and sizes, medium sized hounds were chosen in the 30s of the 20th century and after a long selection process was approved as the Slovenský kopov (Slovak hound). Despite many years of selection there are sometimes puppies of smaller size or a different colour in the litters of the Slovak Hound. These were used as a base for creating a hound of smaller size. To enlarge the breeding stock base and to avoid close inbreeding in the first steps of breeding dogs of other breeds were used, also improving the scent abilities in the breed.",
+      "temperament": "Intelligent, full of temperament, easy to handle. Balanced in character, no signs of aggressiveness or fear of his surroundings. Friendly with people. Despite his friendly character, he is eager to work and brave in contact with game. Persistent in his work with a great sense of smell and orientation in the field.",
+      "general appearance": "Small, light in substance. Enough space between ribcage and ground. Clearly rectangular in shape, strong bones, straight back, tail straight or sabre shaped, carried at the level of topline. Strong, muscular neck, elegant head with long ears, not reaching further than the nose.",
+      "size and weight": "Height at the withers: Males: 38 - 42 cm Females: 36-40 cm"
+    }
+  }
+}

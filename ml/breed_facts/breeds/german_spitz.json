@@ -1,0 +1,195 @@
+{
+  "id": "german_spitz",
+  "status": "verified",
+  "reviewed_by": "JihongPark-dev (owner sign-off after agent line-by-line review, D-012/D-028/D-034)",
+  "reviewed_on": "2026-12-24",
+  "sources": {
+    "fci": {
+      "title": "FCI breed standard No. 97: Deutscher Spitz",
+      "url": "https://www.fci.be/Nomenclature/Standards/097g05-en.pdf"
+    },
+    "rkc": {
+      "title": "The Royal Kennel Club: German Spitz breed information",
+      "url": "https://www.royalkennelclub.com/search/breeds-a-to-z/breeds/utility/german-spitz-klein/"
+    },
+    "akc": {
+      "title": "American Kennel Club: German Spitz breed information",
+      "url": "https://www.akc.org/dog-breeds/german-spitz/"
+    }
+  },
+  "facts": {
+    "origin": {
+      "value": "Germany",
+      "src": [
+        "fci"
+      ],
+      "auto": true
+    },
+    "bred_for": {
+      "value": "Watchdog and companion; once also guarded farms, livestock and vineyards",
+      "src": [
+        "fci",
+        "akc"
+      ]
+    },
+    "lifespan_years": {
+      "value": [13, 15],
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "barking": {
+      "value": "high",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "grooming": {
+      "value": "moderate",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "energy": {
+      "value": "high",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "shedding": {
+      "value": "high",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "trainability": {
+      "value": "high",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "temperament": {
+      "value": "Lively, attentive and devoted; wary of strangers",
+      "src": [
+        "akc"
+      ]
+    },
+    "coat": {
+      "value": "Stand-off double coat with a mane-like ruff and bushy tail over the back; large dogs white, black or brown, smaller ones in many colours",
+      "src": [
+        "akc"
+      ]
+    }
+  },
+  "health": [
+    {
+      "condition": "Recommended health screening",
+      "note": "Breeding dogs of this breed are recommended to have: Eye testing using the BVA/KC/ISDS Eye Scheme. Ask the breeder for results.",
+      "src": [
+        "rkc"
+      ],
+      "auto": true
+    },
+    {
+      "condition": "Eye disease and patellar luxation",
+      "note": "Some cases of PRA, retinal dysplasia and patellar luxation are reported; AKC advises buying from breeders who eye test.",
+      "src": [
+        "akc"
+      ]
+    }
+  ],
+  "fun_facts": [
+    {
+      "text": "Stone Age 'peat dogs' about 6,000 years old closely resemble today's European Spitz dogs.",
+      "src": [
+        "akc",
+        "fci"
+      ]
+    },
+    {
+      "text": "The word 'Spitz' comes from Old Dutch and refers to pointed peaks.",
+      "src": [
+        "akc"
+      ]
+    },
+    {
+      "text": "White large Spitz herded sheep in northern Germany, where white made them easy to tell from a wolf in the dark.",
+      "src": [
+        "akc"
+      ]
+    },
+    {
+      "text": "In southern German wine country, black Spitz guarded the farmyard by day and the vineyards by night.",
+      "src": [
+        "akc"
+      ]
+    },
+    {
+      "text": "The brown large Spitz was long thought extinct; the first new one was bred in 2011 by backcrossing from black Spitz.",
+      "src": [
+        "akc"
+      ]
+    },
+    {
+      "text": "The Pomeranian, the smallest Spitz breed, descends from the German Spitz.",
+      "src": [
+        "rkc"
+      ]
+    },
+    {
+      "text": "The Royal Kennel Club suggests these dogs may descend from bigger spitz types that the Vikings brought from Scandinavia.",
+      "src": [
+        "rkc"
+      ]
+    },
+    {
+      "text": "In the US all sizes and colours are recorded and shown together as one breed, unlike in European registries.",
+      "src": [
+        "akc"
+      ]
+    }
+  ],
+  "_review_notes": "W3 2026-12-24: Removed auto height [43, 55]: the cached FCI pdf is only the Wolfsspitz/Keeshond section (49 +/- 6 cm), not this breed. AKC gives per-variety sizes only (small/medium/large), so height and weight are left out. Temperament/coat written from AKC; the FCI file has no general German Spitz coat text.\nAgent review 2026-12-24: 1 fixed, 0 removed, 0 conflicts resolved. Viking fact now matches RKC (\"from Scandinavia\", not \"south\"). Correction to the W3 note: the cached FCI pdf does cover all varieties, but gives per-variety heights only (Wolfsspitz 49+/-6, Giant 45+/-5, Medium 35+/-5, Miniature 27+/-3, Toy 21+/-3 cm), so sizes stay out per D-028.",
+  "_extracted": {
+    "fci": {
+      "brief historical summary": "German Spitz dogs are descendants of the stoneage «Peat Dogs» (Torfhunde) « Canis familiaris palustris Rütimeyer» and the later Lake Dwelling Spitz (Pfahlbauspitz); it is the oldest breed of dog in Central Europe. Numerous other breeds have been developed from them. In non- German speaking countries Wolfsspitz dogs are known as Keeshonds.",
+      "general appearance": "Spitz breeds are captivating on account of their beautiful coats, made to stand off by plentiful undercoat. Particularly impressive are the strong, mane-like collar round the neck (ruff) and the bushy tail carried boldly over the back. The foxy head with alert eyes and the small pointed, closely set ears give the Spitz its unique characteristic, cheeky appearance.",
+      "coat": "Hair: German Wolfsspitz/Keeshond has a double coat: Long, straight and firm standing off top coat and short, thick, cotton-wool-like undercoat. Head, ears, front side of front and hind legs and the paws are covered by short, thick (velvety) hair. The rest of the body has a long, rich, hairy coat. Not wavy, curly or shaggy, not parted along the back. Neck and shoulders are covered by a thick mane. The backside of the front legs is well feathered, the hind legs have ample feathering from croup to hocks. The tail is bushy. Hair must not look like being modelled. Colour: Wolfsspitz/Keeshond: Grey-shaded. Grey-shaded is a silver-grey with black hair-tips. Muzzle and ears are dark in colour, round the eyes well defined <spectacles> shown as a delicately pencilled black line slanting from outer corner of eye to lower corner of ear, coupled with distinct markings and shading forming short but expressive eyebrows; mane and ring on shoulder lighter; fore- and hind legs silver-grey without any black markings under the elbows or stifles, except slight pencilling on the toes; black tip of tail; underside of tail and trousers pale silver-grey.",
+      "size and weight": "Height at the withers: Wolfsspitz/Keeshond: 49 ± 6 cm . The Wolfsspitz dog/Keeshond should have a weight corresponding to its size."
+    },
+    "rkc": {
+      "Size": "Small",
+      "Exercise": "Up to 1 hour per day",
+      "Grooming": "Every day",
+      "Coat length": "Medium",
+      "Sheds": "Yes",
+      "Lifespan": "Over 12 years",
+      "Town or country": "Either"
+    },
+    "rkc_text": [
+      "The German Spitz breeds are thought to be descendants of larger spitz dogs brought from Scandinavia by the Vikings.",
+      "The Germans divide the breed into several sizes: two of these are recognised by The Kennel Club; the larger size the Mittel and smaller Klein. They share the same Breed Standard, divided only by size. Most colours or a combination of colours is permitted, which is part of the breed's attraction. Highly intelligent and full of character, they have become very popular.",
+      "The German Spitz is the ancestor of the Pomeranian, the smallest of the Spitz breeds.",
+      "Category 0: Breeds with no NBS colour registration options. Read more about Colour Watch.",
+      "Non-breed-standard colour means that the colour is not accepted within the breed standard and whilst some dogs within the breed may be this colour it is advised to only select a dog that fits within the breed standards for all points.",
+      "Colour is only one consideration when picking a breed or individual dog, health and temperament should always be a priority over colour.",
+      "This breed can be affected by conformational concerns, more information can be found here",
+      "You can also view the inbreeding coefficient calculation for a puppy's parents, or for a dog you're thinking of breeding from.",
+      "You can read more about the breeding for health framework here, and watch this space as we update and progress this framework to apply to your breed",
+      "There are not currently any additional breed specific restrictions in place for this breed.",
+      "Looking for a German Spitz (Klein)? Explore our list of puppies and rescue dogs for sale near you.",
+      "Use our Find a Club service to locate a breed club who can offer support and advice for the breed you're interested in.",
+      "The Royal Kennel Club's Find a Puppy service connects you with breeders who have puppies available. Search our register, and let's help you find your new best friend.",
+      "At Royal Kennel Club Pet Insurance, we want you to focus on getting the best possible treatment for your dog without worrying about the cost."
+    ],
+    "akc_text": {
+      "Summary": "The German Spitz is always attentive, lively and exceptionally devoted to his owner. He is very teachable and easy to train. His distrust towards strangers and lack of hunting instinct make him the ideal watchdog for the home. His indifference to weather, robustness and longevity are his most outstanding attributes."
+    }
+  }
+}

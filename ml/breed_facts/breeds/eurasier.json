@@ -1,0 +1,232 @@
+{
+  "id": "eurasier",
+  "status": "verified",
+  "reviewed_by": "JihongPark-dev (owner sign-off after agent line-by-line review, D-012/D-028/D-034)",
+  "reviewed_on": "2026-12-24",
+  "sources": {
+    "fci": {
+      "title": "FCI breed standard No. 291: Eurasier",
+      "url": "https://www.fci.be/Nomenclature/Standards/291g05-en.pdf"
+    },
+    "rkc": {
+      "title": "The Royal Kennel Club: Eurasier breed information",
+      "url": "https://www.royalkennelclub.com/search/breeds-a-to-z/breeds/utility/eurasier/"
+    },
+    "ckc": {
+      "title": "Canadian Kennel Club: Eurasier breed information",
+      "url": "https://www.ckc.ca/en/breed/eurasier/"
+    },
+    "akc": {
+      "title": "American Kennel Club: Eurasier breed information",
+      "url": "https://www.akc.org/dog-breeds/eurasier/"
+    }
+  },
+  "facts": {
+    "origin": {
+      "value": "Germany",
+      "src": [
+        "fci"
+      ],
+      "auto": true
+    },
+    "bred_for": {
+      "value": "Family companion dog",
+      "src": [
+        "fci"
+      ]
+    },
+    "height_cm": {
+      "value": [48.0, 60.0],
+      "src": [
+        "fci"
+      ],
+      "auto": true
+    },
+    "weight_kg": {
+      "value": [18.0, 30.0],
+      "src": [
+        "fci"
+      ],
+      "auto": true
+    },
+    "lifespan_years": {
+      "value": [12, 16],
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "barking": {
+      "value": "moderate",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "grooming": {
+      "value": "moderate",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "energy": {
+      "value": "moderate",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "shedding": {
+      "value": "moderate",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "trainability": {
+      "value": "high",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "temperament": {
+      "value": "Calm, self-assured and devoted to family; reserved with strangers",
+      "src": [
+        "fci",
+        "ckc"
+      ]
+    },
+    "coat": {
+      "value": "Thick undercoat under loose, straight, medium-long guard hair; almost any colour except pure white or piebald",
+      "src": [
+        "fci"
+      ]
+    }
+  },
+  "health": [
+    {
+      "condition": "Recommended health screening",
+      "note": "Breeding dogs of this breed are recommended to have: Elbow testing (for elbow dysplasia) using the BVA/KC Elbow Dysplasia Scheme; Eye testing using the BVA/KC/ISDS Eye Scheme; Hip testing (for hip dysplasia) using the BVA/KC Hip Dysplasia Scheme. Ask the breeder for results.",
+      "src": [
+        "rkc"
+      ],
+      "auto": true
+    },
+    {
+      "condition": "Thyroid disease",
+      "note": "Hypothyroidism (autoimmune thyroiditis) is the most commonly reported issue; the club recommends a thyroid panel for breeding dogs every 2 years.",
+      "src": [
+        "ckc"
+      ]
+    },
+    {
+      "condition": "Other reported conditions",
+      "note": "AKC lists hip dysplasia, patellar luxation, distichiasis, EPI and gastric torsion as conditions that can occur in the breed.",
+      "src": [
+        "akc"
+      ]
+    }
+  ],
+  "fun_facts": [
+    {
+      "text": "Founder Julius Wipfel crossed a Chow Chow with a Wolfspitz in 1960; the first puppies were called 'Wolf-Chows'.",
+      "src": [
+        "fci",
+        "rkc"
+      ]
+    },
+    {
+      "text": "A Samoyed was later added, and the name Eurasier reflects its mix of European and Asian breeds.",
+      "src": [
+        "rkc",
+        "akc"
+      ]
+    },
+    {
+      "text": "A Eurasier's tongue can be purple, pink or spotted.",
+      "src": [
+        "akc"
+      ]
+    },
+    {
+      "text": "Eurasiers love chasing games but tend to find fetching boring.",
+      "src": [
+        "akc"
+      ]
+    },
+    {
+      "text": "Once or twice a year they drop their whole undercoat over roughly three weeks.",
+      "src": [
+        "akc"
+      ]
+    },
+    {
+      "text": "This is not a kennel or backyard dog: it needs to live indoors in close contact with its family.",
+      "src": [
+        "akc",
+        "ckc"
+      ]
+    },
+    {
+      "text": "The FCI recognised the breed in 1973; The Kennel Club followed in 2003.",
+      "src": [
+        "rkc"
+      ]
+    },
+    {
+      "text": "Some Eurasiers work as therapy dogs.",
+      "src": [
+        "akc"
+      ]
+    }
+  ],
+  "_extracted": {
+    "fci": {
+      "brief historical summary": "In 1960 a breed was evolved by crossing a Chow Chow and a Wolfspitz. This was first called « Wolf-Chow » and then, after crossing with a Samoyed, was re- named « Eurasier » (Eurasian) and recognized by the F.C.I. The breed was founded by Julius Wipfel.",
+      "temperament": "Self-assured, calm, even- tempered with high resistance against any provocation. Watchful and alert without being noisy. Very strongly developed link to his family. Relaxed towards strangers and not obtrusive. For the full development of these qualities, the Eurasian needs constant close domestic contact with his family and understanding, yet consistent training.",
+      "general appearance": "Balanced, well-constructed medium sized dog of Spitz type with prick ears and coat in varied colours. Length of coat should be such as still to reveal the body proportions. With medium bone.",
+      "size and weight": "Height at withers: Males: 52-60 cm, Females: 48-56 cm. Weight: Males: 22-30 kg, Females: 18-26 kg. The balance of the proportions is most important but the ideals to aim for are medium height and weight. Height & weight: Males: 56 cm/26 kg, Females: 52 cm/22 kg."
+    },
+    "rkc": {
+      "Size": "Medium",
+      "Exercise": "Up to 1 hour per day",
+      "Grooming": "Once a week",
+      "Coat length": "Medium",
+      "Sheds": "Yes",
+      "Lifespan": "Over 10 years",
+      "Town or country": "Either"
+    },
+    "rkc_text": [
+      "In the 1950s, German professor, Julius Wipfel, started a breeding programme which crossed the Chow Chow and German Wolfspitz in the hope of creating the perfect spitz dog. The first litter of 'Wolf-Chows' (Chow Chow x Wolfspitz) was born in 1960 and he later mated the descendants of these first crosses to a Samoyed to stabilise type. As the Professor had used the best examples of European and Asian stock in his programme he used the hybrid word of Eurasier as the nomenclature for his breed. Like his forbears, the Eurasier is a spitz, now very popular in its native land as a companion dog. The breed was recognised by the Fédération Cynologique Internationale in 1973 and by The Kennel Club in 2003.",
+      "Category 0: Breeds with no NBS colour registration options. Read more about Colour Watch.",
+      "Non-breed-standard colour means that the colour is not accepted within the breed standard and whilst some dogs within the breed may be this colour it is advised to only select a dog that fits within the breed standards for all points.",
+      "Colour is only one consideration when picking a breed or individual dog, health and temperament should always be a priority over colour.",
+      "This breed also has a breed club health scheme, with further information available here",
+      "You can also view the inbreeding coefficient calculation for a puppy's parents, or for a dog you're thinking of breeding from.",
+      "You can read more about the breeding for health framework here, and watch this space as we update and progress this framework to apply to your breed",
+      "Currently no points of concern specific to this breed have been identified for special attention by judges, other than those covered routinely by The Kennel Club's breed standard.",
+      "There are not currently any additional breed specific restrictions in place for this breed.",
+      "Looking for a Eurasier? Explore our list of puppies and rescue dogs for sale near you.",
+      "Use our Find a Club service to locate a breed club who can offer support and advice for the breed you're interested in.",
+      "The Royal Kennel Club's Find a Puppy service connects you with breeders who have puppies available. Search our register, and let's help you find your new best friend.",
+      "At Royal Kennel Club Pet Insurance, we want you to focus on getting the best possible treatment for your dog without worrying about the cost."
+    ],
+    "ckc_text": {
+      "Summary": "The Eurasier is first and foremost a companion dog. For proper behavioural development & mental well-being, it must be housed inside to maintain close contact with its family and be provided with daily outdoor exercise.",
+      "Origin": "The Eurasier is a modern breed developed in the 1960s by a group of dedicated enthusiasts in Germany. Their goal was to create a medium-sized Spitz dog well suited to life as a family companion. The breed was developed by crossing the Chow Chow and Wolfsspitz, and later adding the Samoyed. The breed was recognized by the Fédération Cynologique Internationale (FCI) in 1973 and by the Canadian Kennel Club (CKC) in 1995.",
+      "Temperament": "The Eurasier is intelligent and has a strong desire to be with its owner or family. While it may have some Spitz-type characteristics it is generally less independent. The Eurasier can be reserved and aloof with strangers without being unfriendly.",
+      "Activity Level": "The Eurasier requires daily outdoor exercise. Typically not highly active, the Eurasier will match the energy level of its owner/family for activities such as long hikes or just relaxing at home. Indoors, the Eurasier tends to be calm and quiet.",
+      "Coat": "The Eurasier has a thick undercoat with soft, loose lying guard hairs of medium length and a variety of colors. The coat on the neck is only slightly longer than on the body and should not form a ‘mane.’ The coat does not require trimming.",
+      "Colour": "Agouti, Black, Black & cream, Black & grey, Black & red, Black & silver, Black & tan, Bronze, Cream, Cream grey, Cream red, Dark grey, Dark red, Fawn, Fawn sable, Fawn, black mask, Grey, Grey & cream, Light grey, Light red, Red, Red & black overlay, Red cream, Red fawn, Red sable, Sable, Steel grey, Wolf sable, Wolfgrey",
+      "Grooming": "The Eurasier requires weekly grooming to maintain the health of its skin & coat although daily grooming will be needed during seasonal shedding periods once or twice a year. The undercoat should be brushed regularly to prevent the formation of mats.",
+      "Training, Socialization & Breed Specific Traits": "The Eurasier needs early and regular socialization in order to achieve its characteristic confident, affectionate temperament. Positive reinforcement training is also required as Eurasiers are typically sensitive to harsh words or discipline. They should live in close contact with family, never confined exclusively to an outside enclosure/kennel.",
+      "Health": "The most common health issue for Eurasiers is hypothyroidism or Autoimmune Thyroiditis which can cause health & behavioral changes. However it can be easily managed with medication. Because of a hereditary predisposition for the disorder, Eurasiers used for breeding should have a serum thyroid panel analysis every 2 years. Minimum tests: Free Thyroxine (FT4) by equilibrium dialysis, canine Thyroid Stimulating Hormone (cTSH) and Thyroglobulin Auto Antibody (TgAA). Acceptable results should indicate no evidence of thyroid disease."
+    },
+    "akc_text": {
+      "Summary": "The Eurasier is a medium-sized dog with a thick, medium-long coat that can come in a variety of colors. Confident, calm, and well-balanced, he is loyal to the entire family, but reserved towards strangers. He must live in close contact with his family, as he is not suited to be kept in kennels or tied […]"
+    }
+  },
+  "_review_notes": "Agent review 2026-12-24: 0 fixed, 0 removed, 0 conflicts resolved. All items checked against FCI/RKC/CKC/AKC."
+}

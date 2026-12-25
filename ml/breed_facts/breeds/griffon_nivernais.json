@@ -1,0 +1,93 @@
+{
+  "id": "griffon_nivernais",
+  "status": "verified",
+  "reviewed_by": "JihongPark-dev (owner sign-off after agent line-by-line review, D-012/D-028/D-034)",
+  "reviewed_on": "2026-12-24",
+  "sources": {
+    "fci": {
+      "title": "FCI breed standard No. 17: Griffon Nivernais",
+      "url": "https://www.fci.be/Nomenclature/Standards/017g06-en.pdf"
+    }
+  },
+  "facts": {
+    "origin": {
+      "value": "France",
+      "src": [
+        "fci"
+      ],
+      "auto": true
+    },
+    "bred_for": {
+      "value": "Scent hound used mainly for wild boar, in a pack or alone",
+      "src": [
+        "fci"
+      ]
+    },
+    "height_cm": {
+      "value": [52, 63],
+      "src": [
+        "fci"
+      ]
+    },
+    "coat": {
+      "value": "Long, shaggy, rough coat with eyebrows and a small beard; fawn or grey with darker tips (wolf grey, blue grey)",
+      "src": [
+        "fci"
+      ]
+    },
+    "temperament": {
+      "value": "Brave, enterprising hunter; can be stubborn and independent",
+      "src": [
+        "fci"
+      ]
+    }
+  },
+  "health": [],
+  "fun_facts": [
+    {
+      "text": "Its ancestors may include Gallic hounds (Canis Segusius) and the grey hounds of Saint Louis.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "It was prized for some 200 years, up to the reign of Louis XI; later Francis I removed it from the royal packs because he preferred white hounds.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "Local nobles kept it going until the French Revolution of 1789, when it seemed to vanish.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "A century later it was rebuilt from dogs still kept in its home region, where it was often called the 'dog of the region'.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "Around 1900 it took in blood from the Griffon Vendéen, the Foxhound and the Otterhound.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "The French word 'Barbouillaud' describes its hard, tousled coat.",
+      "src": [
+        "fci"
+      ]
+    }
+  ],
+  "_review_notes": "Phase B writer 2026-12-24 (FCI-only breed, D-033/D-034): levels only from RKC where present; lifespan left out (no AKC). Height [52, 63] from FCI: males 55-62, females 53-60, tolerance 1 cm more or less. Weight left out: FCI gives none. Agent review 2026-12-24: 2 fixed, 0 removed, 0 conflicts resolved. Royal-pack fun fact matched to FCI (200 years up to Louis XI, then dropped by Francis I); Barbouillaud is the French term for its coat, not a nickname. Height [52, 63] checked.",
+  "_extracted": {
+    "fci": {
+      "brief historical summary": "The Griffon Nivernais may have descended from Gallic hounds (Canis Segusius) used by the Gauls, and from the grey Saint Louis dogs. This breed was much appreciated for 200 years, up to Louis XI’s reign, then was abandoned in the royal packs by Francis I who preferred white hounds. Nevertheless, certain Nivernais region noblemen conserved it up to the time of the French Revolution (1789) when the breed seemed to have disappeared. A century later, the Griffon Nivernais, often called “dog of the region”, was recreated from subjects nevertheless conserved in that cradle of origin of the breed. At the end of the XIXe century and the beginning of the XXe, these dogs received new blood from the Griffon Vendeen, the Fox Hound and then from the Otterhound, establishing the hound breed unchanged ever since then. The club was founded in 1925.",
+      "temperament": "Behaviour: Very good nose, piercing, and particularly enjoying difficult terrains and thickets. Temperament: Excellent at approaching and very good hunter, it’s courageous when holding firm without being reckless. Its courage and initiative allow it to be used successfully in small packs for hunting wild boar. Although it can easily be taught hunting that game, it shows itself occasionally to be obstinate and independent, and its master should know how to make it obey starting at its youngest age.",
+      "general appearance": "With a hard and tousled coat (Barbouillaud in French), very well typed, robust, very hardy and shaggy. Dry in limbs and muscles, destined to provide length of work rather than speed; slightly sad in aspect but in no way nervous.",
+      "size and weight": "Height at withers: Male: from 55 to 62 cm. Female: from 53 to 60 cm. With a tolerance of 1 cm more or less."
+    }
+  }
+}

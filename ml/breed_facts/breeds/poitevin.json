@@ -1,0 +1,56 @@
+{
+  "id": "poitevin",
+  "status": "verified",
+  "reviewed_by": "JihongPark-dev (owner sign-off after agent line-by-line review, D-012/D-028/D-034)",
+  "reviewed_on": "2026-12-24",
+  "sources": {
+    "fci": {
+      "title": "FCI breed standard No. 24: Poitevin",
+      "url": "https://www.fci.be/Nomenclature/Standards/024g06-en.pdf"
+    }
+  },
+  "facts": {
+    "origin": {
+      "value": "France",
+      "src": [
+        "fci"
+      ],
+      "auto": true
+    },
+    "bred_for": {
+      "value": "Large scent hound",
+      "src": [
+        "fci"
+      ]
+    },
+    "height_cm": {
+      "value": [60.0, 72.0],
+      "src": [
+        "fci"
+      ],
+      "auto": true
+    },
+    "coat": {
+      "value": "Short, glossy coat; tricolour with black saddle or patches, sometimes orange and white; wolf-coloured hair is common",
+      "src": [
+        "fci"
+      ]
+    }
+  },
+  "health": [],
+  "fun_facts": [
+    {
+      "text": "Its standard calls its long, very tough feet 'wolf feet'.",
+      "src": [
+        "fci"
+      ]
+    }
+  ],
+  "_review_notes": "Phase B (FCI only): FCI standard has no history or temperament section, so few fun facts and no temperament. Height = FCI 62-72 / 60-70 cm.\nAgent review 2026-12-24: 0 fixed, 1 removed, 0 conflicts resolved. Removed gait fun fact (standard gait detail, near-copy). Height [60, 72] confirmed; no history section, 1 fun fact left.",
+  "_extracted": {
+    "fci": {
+      "general appearance": "A very distinguished hound presenting, to a high degree of perfection, strength, elegance and lightness, with a range of the most fascinating colours.",
+      "size and weight": "Dogs 62 to 72 cm, bitches 60 to 70 cm."
+    }
+  }
+}

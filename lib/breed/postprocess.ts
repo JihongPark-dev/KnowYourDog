@@ -11,6 +11,8 @@ export const POSTPROCESS = {
   maxSlices: 4,
   /** Hide the "Other" slice if it is smaller than this. */
   minOtherShare: 0.02,
+  /** A breed learned from few photos (D-035 "limited") needs at least this share to be named. */
+  minLimitedShare: 0.25,
 };
 
 const PROFILE_BY_ID = new Map(BREEDS.map((b) => [b.id, b]));
@@ -28,6 +30,7 @@ export function infoFromLabels(labels: CustomModelLabel[]): BreedInfo[] {
       id: l.id,
       name: profile?.name ?? l.name,
       kind: l.kind,
+      ...(l.limited ? { limited: true } : {}),
       parentNames: l.parents.length
         ? l.parents.map((p) => PROFILE_BY_ID.get(p)?.name ?? nameById.get(p) ?? p)
         : undefined,
@@ -55,12 +58,14 @@ export function toShares(probs: ArrayLike<number>, breeds: BreedInfo[]): BreedSh
 
   const ranked = breeds.map((breed, i) => ({ breed, share: (probs[i] ?? 0) / total })).sort((a, b) => b.share - a.share);
 
+  const confident = (r: (typeof ranked)[number]) => !r.breed.limited || r.share >= POSTPROCESS.minLimitedShare;
   const shares: BreedShare[] = [];
   for (const r of ranked) {
     if (shares.length >= POSTPROCESS.maxSlices || r.share < POSTPROCESS.minShare) break;
-    shares.push(r);
+    if (confident(r)) shares.push(r); // an unsure limited-data breed goes into "Other"
   }
-  if (shares.length === 0) shares.push(ranked[0]); // always show the top breed
+  // Always show a top breed: the best one we're confident about, else simply the best.
+  if (shares.length === 0) shares.push(ranked.find(confident) ?? ranked[0]);
 
   const other = 1 - shares.reduce((s, x) => s + x.share, 0);
   if (other >= POSTPROCESS.minOtherShare) shares.push({ breed: null, share: other });

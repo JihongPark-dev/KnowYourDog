@@ -1,0 +1,181 @@
+{
+  "id": "stabyhoun",
+  "status": "verified",
+  "reviewed_by": "JihongPark-dev (owner sign-off after agent line-by-line review, D-012/D-028/D-034)",
+  "reviewed_on": "2026-12-24",
+  "sources": {
+    "fci": {
+      "title": "FCI breed standard No. 222: Stabijhoun",
+      "url": "https://www.fci.be/Nomenclature/Standards/222g07-en.pdf"
+    },
+    "akc": {
+      "title": "American Kennel Club: Stabyhoun breed information",
+      "url": "https://www.akc.org/dog-breeds/stabyhoun/"
+    }
+  },
+  "facts": {
+    "origin": {
+      "value": "The Netherlands",
+      "src": [
+        "fci"
+      ],
+      "auto": true
+    },
+    "bred_for": {
+      "value": "All-round hunting and pointing dog, also used on farms to catch moles and vermin",
+      "src": [
+        "fci",
+        "akc"
+      ]
+    },
+    "height_cm": {
+      "value": [46.0, 55.0],
+      "src": [
+        "fci"
+      ]
+    },
+    "weight_kg": {
+      "value": [18.0, 27.0],
+      "src": [
+        "fci"
+      ],
+      "auto": true
+    },
+    "lifespan_years": {
+      "value": [13, 15],
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "barking": {
+      "value": "moderate",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "grooming": {
+      "value": "low",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "energy": {
+      "value": "high",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "shedding": {
+      "value": "moderate",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "trainability": {
+      "value": "high",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "temperament": {
+      "value": "Gentle, affectionate and independent, sometimes headstrong",
+      "src": [
+        "fci",
+        "akc"
+      ]
+    },
+    "coat": {
+      "value": "Medium-length straight coat with bushy hair on chest, legs and tail; black or brown with white, or roan",
+      "src": [
+        "fci"
+      ]
+    }
+  },
+  "health": [
+    {
+      "condition": "Recommended health screening",
+      "note": "The breed club says responsible breeders screen for epilepsy, hip and elbow dysplasia, patent ductus arteriosus and cerebral dysfunction. Ask the breeder for results.",
+      "src": [
+        "akc"
+      ]
+    }
+  ],
+  "fun_facts": [
+    {
+      "text": "Its name comes from the Dutch 'sta mij bij', meaning 'stand by me', plus 'houn', the Frisian word for dog, said 'hoon'.",
+      "src": [
+        "fci",
+        "akc"
+      ]
+    },
+    {
+      "text": "Larger Stabyhouns once pulled milk carts, while smaller ones were known as expert mole catchers.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "Moleskins sold well as linings for sleeve cuffs, which made the breed popular with poorer farmers and farmhands.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "Owners carried their Stabyhoun in a basket on the bicycle to cover long distances.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "Dogs much like it appear in 17th-century paintings by the Dutch artist Jan Steen.",
+      "src": [
+        "akc"
+      ]
+    },
+    {
+      "text": "Crossbreeding with the Wetterhoun nearly erased both breeds until Frisian fanciers began separating them in 1938.",
+      "src": [
+        "fci",
+        "akc"
+      ]
+    },
+    {
+      "text": "The first recorded Stabyhoun litter in the United States was born in 1994.",
+      "src": [
+        "akc"
+      ]
+    },
+    {
+      "text": "Its coat is largely self-cleaning: once dry, the dirt simply falls out.",
+      "src": [
+        "akc"
+      ]
+    },
+    {
+      "text": "Most are black and white; the orange and white form is nearly extinct.",
+      "src": [
+        "akc"
+      ]
+    }
+  ],
+  "_review_notes": "W6 2026-12-24: height_cm fixed to FCI 50-53/48-50 cm +/- 2 -> [46, 55] (autofill had [48, 53] without the tolerance). Agent review 2026-12-24: 0 fixed, 0 removed, 0 conflicts resolved. All items match FCI/AKC; health copy hit is a condition-name list (allowed).",
+  "_extracted": {
+    "fci": {
+      "brief historical summary": "The Stabijhoun is related to the Drentsche Patrijshond and Heidewachtel. The Stabijhoun probably owes its name to its versatility. The word Stabijhoun is derived from the words ‘sta mij bij’ or ‘stand by me’, while Houn is the Frisian word for dog and is pronounced \"hoon\". The Stabijhoun originates in the Frisian forest area. In the early 20th century Stabijhoun and Wetterhoun were regularly crossbred with each other. Thereby, the unique varieties of each were threatened to be lost. In 1938 a group of enthusiastic people of the Kynologenclub Friesland started purifying the two breeds again and in 1942 both breeds were officially recognized. Important names in this process were: J. Bos, T. van Dijk, B. de Graaf and W. Hoeksema. The first standard was dated February 10, 1944. In 1947, the Dutch Association for Stabij and Wetterhounen (NVSW) was established. The NVSW represents the interests of The Frisian Breeds since 1947. The population of the Stabijhoun is currently (2013) more than 6000 dogs worldwide.",
+      "temperament": "The Stabijhoun guard the yard and keeps it free of mice and rats. The previously common larger type Stabijhoun pulled the milk carts, while the smaller type made his name as a professional mole catcher. This talent made the Stabijhoun popular with the poorer farmers and farmhands. The moleskins were worth a lot of money as linings for the wrists of sleeves and other items. The Stabijhoun was carried in a basket on the bike so that they could cover long distances. The Stabijhoun is very independent and likes to go his own way. The Stabijhoun is affectionate but can also be very headstrong. Patience and a consistent education are essential. In the house or in the yard, the Stabijhoun is a quiet but vigilant dog. With strangers or in unfamiliar situations, Stabijhoun may be reserved at first, but should not be afraid. HEAD Dry, without pendulous lips or dewlap. The size of the head is in proportion to the body and sexual dimorphism should be clearly defined. The head exhibits more length than width. The length of the muzzle, measured from the nose to the stop is approximately equal to the length from the stop to the occiput. The expression is gentle, friendly and attentive. CRANIAL REGION: Skull: The skull is slightly rounded and also slightly rounded on the sides, not narrow, but should not give the impression of being broad or round. Stop: The skull is sloping gradually to the foreface. Seen from the side, the stop seams more marked due to the developed brows. FACIAL REGION: N",
+      "general appearance": "Functional and powerful built pointing dog. The body is slightly longer than its height at the withers. The overall picture is neither too robust nor too fine. The skin should fit tightly. The feathering on chest, collar, forelegs, trousers and tail gives the Stabijhoun the impression of being longhaired, but the coat should not be excessively long. Sexual dimorphism should be unmistakable.",
+      "size and weight": "Ideal height at the withers: Males: 50–53 cm. Females: 48–50 cm. 2 cm above and 2 cm below the ideal size is allowed. Breed type is more important than exact measurements. Weight: Males: 22–27 kg. Females: 18–23 kg."
+    },
+    "akc_text": {
+      "Summary": "Although occasionally somewhat willful by nature, Stabyhouns are obedient, gentle, and patient dogs, who are deeply fond of their family, wanting to please their owners. He is both a soft-mouthed retriever and a pointer that is particularly useful for hunting ducks and upland birds. He is a fine retriever, and water work is one of his […]",
+      "Coat": "Hair: The coat is of medium length and straight on the body with a weather-resistant undercoat. At the most, a slightly wavy coat is tolerated on the croup. With the bushy hair on the chest, collar, trousers and tail, the coat gives the impression of being longhaired. Coat on the head, the front of the forelegs, and on the front of the hocks is short. The hair on the back of the front legs is longer and well developed. On the trousers and the tail, the hair is bushy rather than feathered. A curly coat is not allowed. Colour: The Stabijhoun is a pied dog in black or brown with white markings, but also black or brown roans are accepted. The white may have roaning or ticking. The head is black or brown, with or without a blaze. Both of these colours occur with or without plates. Coats with a (distinct) saddle are tolerated. Tan marking or tricolor is disqualifying.",
+      "General Appearance": "Functional and powerful built pointing dog. The body is slightly longer than its height at the withers. The overall picture is neither too robust nor too fine. The skin should fit tightly. The feathering on chest, collar, forelegs, trousers and tail gives the Stabijhoun the impression of being longhaired, but the coat should not be excessively long. Sexual dimorphism should be unmistakable."
+    }
+  }
+}

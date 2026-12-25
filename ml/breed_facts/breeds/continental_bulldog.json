@@ -1,0 +1,88 @@
+{
+  "id": "continental_bulldog",
+  "status": "verified",
+  "reviewed_by": "JihongPark-dev (owner sign-off after agent line-by-line review, D-012/D-028/D-034)",
+  "reviewed_on": "2026-12-24",
+  "sources": {
+    "fci": {
+      "title": "FCI breed standard No. 369: Continental Bulldog",
+      "url": "https://www.fci.be/Nomenclature/Standards/369g02-en.pdf"
+    }
+  },
+  "facts": {
+    "origin": {
+      "value": "Switzerland",
+      "src": [
+        "fci"
+      ],
+      "auto": true
+    },
+    "bred_for": {
+      "value": "Companion and family dog",
+      "src": [
+        "fci"
+      ]
+    },
+    "height_cm": {
+      "value": [40.0, 50.0],
+      "src": [
+        "fci"
+      ],
+      "auto": true
+    },
+    "weight_kg": {
+      "value": [20, 30],
+      "src": [
+        "fci"
+      ]
+    },
+    "coat": {
+      "value": "Short, close, flat glossy coat with a short fine undercoat that may be absent; fawn, brindle, black or white, with or without white markings",
+      "src": [
+        "fci"
+      ]
+    },
+    "temperament": {
+      "value": "Attentive, self-assured, friendly; neither aggressive nor shy",
+      "src": [
+        "fci"
+      ]
+    }
+  },
+  "health": [],
+  "fun_facts": [
+    {
+      "text": "Its breeders set out to create a medium-sized mastiff-type dog by crossing English Bulldogs with Old English Bulldogs.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "The program soon produced a new breed that comes quite close to the original Bulldog type.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "The name Continental Bulldog was picked so the new breed would not be confused with the English Bulldog.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "Even at a fast trot or gallop it should breathe silently; noisy breathing, moving or standing, disqualifies a dog under the standard.",
+      "src": [
+        "fci"
+      ]
+    }
+  ],
+  "_review_notes": "Phase B writer 2026-12-24 (FCI-only breed, D-033/D-034): levels only from RKC where present; lifespan left out (no AKC). Height [40, 50] from FCI (males 42-50, females 40-48). Weight [20, 30] from the FCI general appearance ('between 20 and 30 kg depending on height'); the size section gives only single values (males 30, females 25). Agent review 2026-12-24: 1 fixed, 0 removed, 0 conflicts resolved. Coat: undercoat may be absent (FCI), not \"often\". Sizes checked: height [40, 50] per sex range; weight [20, 30] from general appearance (rule 4).",
+  "_extracted": {
+    "fci": {
+      "brief historical summary": "The goal was to create a medium sized molossoid type dog. The cross-breeds with English Bulldogs and Old English Bulldogs showed very soon that the program eventually led to the creation of a new breed, a breed that comes fairly close to the original Bulldog type. In order to clearly distinguish the new breed from the English Bulldog, the name “Continental Bulldog” was chosen.",
+      "temperament": "Attentive, self-confident, friendly, neither aggressive nor shy.",
+      "general appearance": "A smooth coated, almost square, medium-sized bull-type dog of athletic build. Despite his compact body, the Continental Bulldog is active and powerful; even at a fast trot or galop he should breathe noiselessly. His weight, depending on his height is between 20 and 30 kg. Males and bitches should have clear gender characteristic.",
+      "size and weight": "Height at the withers: Males: 42-50 cm Females: 40-48 cm Weight: Males: 30 kg Females: 25 kg"
+    }
+  }
+}

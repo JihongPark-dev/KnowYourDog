@@ -1,0 +1,178 @@
+{
+  "id": "biewer_terrier",
+  "status": "verified",
+  "reviewed_by": "JihongPark-dev (owner sign-off after agent line-by-line review, D-012/D-028/D-034)",
+  "reviewed_on": "2026-12-24",
+  "sources": {
+    "ckc": {
+      "title": "Canadian Kennel Club: Biewer Terrier breed information",
+      "url": "https://www.ckc.ca/en/breed/biewer-terrier/"
+    },
+    "akc": {
+      "title": "American Kennel Club: Biewer Terrier breed information",
+      "url": "https://www.akc.org/dog-breeds/biewer-terrier/"
+    }
+  },
+  "facts": {
+    "height_cm": {
+      "value": [17.8, 27.9],
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "weight_kg": {
+      "value": [1.8, 3.6],
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "barking": {
+      "value": "moderate",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "grooming": {
+      "value": "moderate",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "energy": {
+      "value": "moderate",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "shedding": {
+      "value": "low",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "trainability": {
+      "value": "moderate",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "origin": {
+      "value": "Germany",
+      "src": [
+        "akc",
+        "ckc"
+      ]
+    },
+    "bred_for": {
+      "value": "Companion dog",
+      "src": [
+        "akc"
+      ]
+    },
+    "temperament": {
+      "value": "Playful, devoted and childlike; friendly with strangers",
+      "src": [
+        "akc"
+      ]
+    },
+    "coat": {
+      "value": "Long, straight, silky single coat in blue/black, white and gold/tan, parted down the back",
+      "src": [
+        "akc",
+        "ckc"
+      ]
+    }
+  },
+  "health": [
+    {
+      "condition": "Sensitive digestion",
+      "note": "Sensitive stomachs are common in the breed; persistent diarrhoea or discoloured stools need a vet visit.",
+      "src": [
+        "akc"
+      ]
+    },
+    {
+      "condition": "Recommended health screening",
+      "note": "The AKC breed page lists an eye exam, a patella check and DNA tests for primary lens luxation and progressive retinal atrophy as recommended tests. Ask the breeder for results.",
+      "src": [
+        "akc"
+      ]
+    }
+  ],
+  "fun_facts": [
+    {
+      "text": "The breed traces back to 1984 and the German kennel of Yorkshire Terrier breeders Werner and Gertrude Biewer, where the first tricolour pup was born.",
+      "src": [
+        "akc",
+        "ckc"
+      ]
+    },
+    {
+      "text": "\"Biewer\" is pronounced like \"beaver.\"",
+      "src": [
+        "akc",
+        "ckc"
+      ]
+    },
+    {
+      "text": "A famous German singer took to the dogs and added \"a la Pom Pon\" to their name.",
+      "src": [
+        "akc"
+      ]
+    },
+    {
+      "text": "It was first known as the German Yorkshire Terrier.",
+      "src": [
+        "akc"
+      ]
+    },
+    {
+      "text": "DNA testing begun in 2007 showed it was distinct from the Yorkshire Terrier; the CKC calls it the first breed confirmed by science.",
+      "src": [
+        "akc",
+        "ckc"
+      ]
+    },
+    {
+      "text": "Its signature look is one ponytail tied on top of the head and finished with a bow.",
+      "src": [
+        "akc"
+      ]
+    },
+    {
+      "text": "Biewers like carrying toys in their mouths, and many \"smile\" when asked if they are happy.",
+      "src": [
+        "akc"
+      ]
+    },
+    {
+      "text": "Despite its tiny size, it is a hardy dog and a skilled hunter of vermin.",
+      "src": [
+        "akc"
+      ]
+    }
+  ],
+  "_extracted": {
+    "ckc_text": {
+      "Origin": "The Biewer Terrier’s (pronounced “beaver” like the animal) heritage is a much-discussed topic. In Germany, the birth of a blue, white, and gold puppy in 1984 at the Friedheck Kennel of Mr. and Mrs. Biewer marked the beginning of what is now known as the Biewer Terrier. In 2003, the breed was introduced into the United States. In 2007, during an in-depth genetic study of dogs imported into the U.S., scientists reported that all the dogs’ blood samples had clustered together, as is characteristic of purebred results, and determined that the breed was derived from the influence of 3 or more other breeds. And so began the process that would establish the Biewer Terrier as a purebred dog, the first time in history that a dog has been confirmed as a breed of its own using the tools science has to offer. Their purpose is to love and be loved.",
+      "Temperament": "The Biewer Terrier is intelligent, loyal, and very devoted to their human family. They have a fun loving, childlike attitude that makes them a great companion for all ages. They quickly make friends with both people and animals.",
+      "Activity Level": "The Biewer Terrier is a hearty, athletic, and confident breed. They excel in Conformation, as well as companion and performance sports. With age-appropriate training, they can be conditioned for long walks or hikes.",
+      "Coat": "The Biewer Terrier has a long, flowing single coat that is straight with a soft silky texture.",
+      "Colour": "Black Gold & White, Black Tan & White, Blue Gold & White, Blue Tan & White",
+      "Grooming": "Biewer Terriers require brushing/combing daily and bathing weekly to keep their beautiful coat free of tangles and mats."
+    },
+    "akc_text": {
+      "Summary": "The Biewer Terrier is an elegant, longhaired, tri-colored toy terrier whose only purpose in life is to love and be loved. They maintain a charming, whimsical attitude well into adulthood. Carrying around a toy or two is not surprising.",
+      "Coat": "Coat: Long and flowing with a soft silky texture. Hair is straight without an undercoat, hanging close to the ground if not touching. Coat maybe trimmed to floor length for ease of movement. Head fall is tied up into a single ponytail on top of the head, hanging loose. Puppy ponytails may be placed a little lower on the head as to gather the short hairs. A bow is used for adornment; no topknots or rollovers. Feet are trimmed for a neat, clean appearance. Trim around anus. Head falls that have been altered by teasing, curling, topknots, or roll over's shall be so Severely Penalized as to be eliminated from competition. Color: The Biewer Terrier is a uniquely colored toy terrier. Head Coloring- Blue/Black, Gold/Tan and White in good symmetry. Any combination of the following two colors, (Blue/Black and Gold/ Tan); (Gold/ Tan and White) in good symmetry is acceptable. Body Coloring- Hair on back is blue/black and white. Amounts of each color are of personal preference with no dominating patterns. A small amount of tan hair may be found around the anus. Chest, Stomach, Legs and Tip of the Tail- White. The white from the chest should come up the neck to cover the chin. Legs are to be white from the elbows and stifles to the feet. Serious Fault ¿ Any other color than those that are listed.",
+      "General Appearance": "The Biewer Terrier is an elegant, longhaired, uniquely colored toy terrier with a breed signature ponytail. The coat parts down the middle, hanging straight and evenly on both sides of the body as though a comb has been used to part it. The back is level, with height at shoulders being equal to height at the croup. Although the outline of the dog gives the appearance of a square, the body length is slightly longer than the overall height. The tail is set high and carried well arched over the body, covered with a long luxurious plume. The Biewer Terrier has a lighthearted whimsical, childlike attitude. Although mischievous at times, they are obedient and make a loyal companion. Size, Proportion, Substance: Size- Height at the shoulders is the same as the height at the croup, measuring 7 to 11 inches, with weight being 4 to 8 lbs. Proportion- Length of body from prosternum to ischium is longer than over all height, making the dog off square although square is acceptable. Substance- Body is fine to medium boned with a level top line. Serious Fault- Over 8 lbs."
+    }
+  },
+  "_review_notes": "W1 2026-12-24: lifespan left out: AKC gives a single value (16 years), not a range. AKC says two tricolour puppies were born in 1984; CKC mentions one blue, white and gold puppy; used AKC. Agent review 2026-12-24: 3 fixed, 0 removed, 1 conflicts resolved. Origin fun fact now states only what AKC (two pups) and CKC (one pup) both support; DNA \"first\" claim attributed to CKC; added AKC recommended-test list."
+}

@@ -1,0 +1,231 @@
+{
+  "id": "canaan",
+  "status": "verified",
+  "reviewed_by": "JihongPark-dev (owner sign-off after agent line-by-line review, D-012/D-028/D-034)",
+  "reviewed_on": "2026-12-24",
+  "sources": {
+    "fci": {
+      "title": "FCI breed standard No. 273: Canaan Dog",
+      "url": "https://www.fci.be/Nomenclature/Standards/273g05-en.pdf"
+    },
+    "rkc": {
+      "title": "The Royal Kennel Club: Canaan Dog breed information",
+      "url": "https://www.royalkennelclub.com/search/breeds-a-to-z/breeds/utility/canaan-dog/"
+    },
+    "ckc": {
+      "title": "Canadian Kennel Club: Canaan Dog breed information",
+      "url": "https://www.ckc.ca/en/breed/canaan-dog/"
+    },
+    "akc": {
+      "title": "American Kennel Club: Canaan Dog breed information",
+      "url": "https://www.akc.org/dog-breeds/canaan-dog/"
+    }
+  },
+  "facts": {
+    "origin": {
+      "value": "Israel",
+      "src": [
+        "fci"
+      ],
+      "auto": true
+    },
+    "bred_for": {
+      "value": "Watch and guard dog; historically herded and guarded flocks",
+      "src": [
+        "fci",
+        "akc"
+      ]
+    },
+    "height_cm": {
+      "value": [50.0, 60.0],
+      "src": [
+        "fci"
+      ],
+      "auto": true
+    },
+    "weight_kg": {
+      "value": [18.0, 25.0],
+      "src": [
+        "fci"
+      ],
+      "auto": true
+    },
+    "lifespan_years": {
+      "value": [12, 15],
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "barking": {
+      "value": "high",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "grooming": {
+      "value": "low",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "energy": {
+      "value": "moderate",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "shedding": {
+      "value": "high",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "trainability": {
+      "value": "high",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "temperament": {
+      "value": "Alert, vigilant and devoted; aloof with strangers",
+      "src": [
+        "fci"
+      ]
+    },
+    "coat": {
+      "value": "Harsh, straight double coat of short to medium length; sand, red-brown, white, black or spotted",
+      "src": [
+        "fci"
+      ]
+    }
+  },
+  "health": [
+    {
+      "condition": "Recommended health screening",
+      "note": "Breeding dogs of this breed are recommended to have: Eye testing using the BVA/KC/ISDS Eye Scheme; Hip testing (for hip dysplasia) using the BVA/KC Hip Dysplasia Scheme. Ask the breeder for results.",
+      "src": [
+        "rkc"
+      ],
+      "auto": true
+    },
+    {
+      "condition": "Recommended health tests (US breed club)",
+      "note": "The AKC breed page lists these recommended tests: patella, hip, elbow, eye (ophthalmologist) and thyroid evaluations. Ask the breeder for results.",
+      "src": [
+        "akc"
+      ]
+    },
+    {
+      "condition": "Degenerative myelopathy",
+      "note": "The Canadian Kennel Club notes breeders commonly test for it, along with hips, elbows, patellas, eyes and thyroid.",
+      "src": [
+        "ckc"
+      ]
+    }
+  ],
+  "fun_facts": [
+    {
+      "text": "Israel has made the Canaan Dog its national breed.",
+      "src": [
+        "akc",
+        "rkc"
+      ]
+    },
+    {
+      "text": "After the Romans destroyed Jerusalem in AD 70, the dogs fled to the Negev Desert and lived mostly wild for close to 2,000 years.",
+      "src": [
+        "akc"
+      ]
+    },
+    {
+      "text": "Tomb drawings at Beni-Hassan, dated to 2200-2000 BC, show dogs that look remarkably like today's Canaan.",
+      "src": [
+        "akc"
+      ]
+    },
+    {
+      "text": "In the 1930s the Austrian dog expert Dr. Rudolphina Menzel began taming the semi-wild desert dogs to guard isolated settlements.",
+      "src": [
+        "akc",
+        "rkc"
+      ]
+    },
+    {
+      "text": "Canaans have worked as sentries, messengers, Red Cross helpers and landmine detectors.",
+      "src": [
+        "ckc",
+        "rkc"
+      ]
+    },
+    {
+      "text": "After the Second World War, Menzel bred and trained Canaans as guide dogs for the blind.",
+      "src": [
+        "akc"
+      ]
+    },
+    {
+      "text": "Some desert Canaans attached themselves to Bedouin camps, earning their keep as herders and guards.",
+      "src": [
+        "ckc"
+      ]
+    },
+    {
+      "text": "The first Canaan Dogs reached North America in 1965.",
+      "src": [
+        "ckc"
+      ]
+    }
+  ],
+  "_extracted": {
+    "fci": {
+      "general appearance": "A medium sized, well balanced, strong and square dog resembling the wild dog type. Strong distinction between the sexes. BEHAVIOUR /TEMPERAMENT: Alert, quick to react, distrustful of strangers, strongly defensive but not naturally aggressive. Vigilant not only against man but other animals as well. Extraordinarily devoted and amenable to training.",
+      "size and weight": "Size: Height at withers: 50-60 cm. Males can be considerably larger than females. Weight: 18-25 kg."
+    },
+    "rkc": {
+      "Size": "Medium",
+      "Exercise": "Up to 1 hour per day",
+      "Grooming": "Once a week",
+      "Coat length": "Short",
+      "Sheds": "Yes",
+      "Lifespan": "Over 12 years",
+      "Town or country": "Either"
+    },
+    "rkc_text": [
+      "The national breed of Israel, the Canaan Dog has its roots in the Pariah Dog of the Middle East, and which was gradually domesticated from 1935 when selective breeding programmes were developed to stabilise type. The breed comes in a variety of colours. Numbers in the show ring remain small. The Canaan Dog has been used by Israel's military forces as mine detectors and by the Red Cross.",
+      "Category 0: Breeds with no NBS colour registration options. Read more about Colour Watch.",
+      "Non-breed-standard colour means that the colour is not accepted within the breed standard and whilst some dogs within the breed may be this colour it is advised to only select a dog that fits within the breed standards for all points.",
+      "Colour is only one consideration when picking a breed or individual dog, health and temperament should always be a priority over colour.",
+      "You can also view the inbreeding coefficient calculation for a puppy's parents, or for a dog you're thinking of breeding from.",
+      "You can read more about the breeding for health framework here, and watch this space as we update and progress this framework to apply to your breed",
+      "There are not currently any additional breed specific restrictions in place for this breed.",
+      "Currently no points of concern specific to this breed have been identified for special attention by judges, other than those covered routinely by The Kennel Club's breed standard.",
+      "Looking for a Canaan Dog? Explore our list of puppies and rescue dogs for sale near you.",
+      "Use our Find a Club service to locate a breed club who can offer support and advice for the breed you're interested in.",
+      "The Royal Kennel Club's Find a Puppy service connects you with breeders who have puppies available. Search our register, and let's help you find your new best friend.",
+      "At Royal Kennel Club Pet Insurance, we want you to focus on getting the best possible treatment for your dog without worrying about the cost."
+    ],
+    "ckc_text": {
+      "Summary": "The Canaan Dog, an indigenous breed of Israel, is thought to have descended from the free-roaming pariah dogs often found in the Mediterranean regions.",
+      "Origin": "This natural breed of Israel dates back to pre-Biblical times and was the guard and herding dog of the ancient Israelites. As the Hebrew population was dispersed, many Canaan Dogs took up residence in the Negev Desert and remained mostly undomesticated except for some that attached themselves to the Bedouin and earned their keep as herders and guard dogs. In the mid-1930s a program for the Jewish Defence Force recruited many of these pariah dogs and trained them for war use as sentries, messengers, Red Cross helpers and land mine detectors. The first CDs appeared in NA in 1965.",
+      "Temperament": "Reserved and aloof with strangers, the Canaan is alert, devoted and vigilant with his family. The breed may be quite vocal; their keen senses will alert you to changes in the environment. The Canaan Dog takes well to training, but does not always comply with repetitive commands. Positive training methods will yield better results.",
+      "Activity Level": "This squarely built dog is adaptable to his/her owner’s lifestyle. A Canaan Dog is readily up for long hikes, or will happily find a comfortable spot to lie down while the owner is otherwise occupied. Canaan Dogs are not hyper active dogs always demanding attention. Two or three walks a day and a fenced yard are recommended.",
+      "Coat": "The Canaan sports a straight, harsh, flat outer coat with a slight ruff. The length of the coat should be 1-1.5 in (2.5-4 cm) in length. The soft, short undercoat may vary in density with the climate.",
+      "Colour": "Black, Black & white, Black, brown overlay, Black, rust shading, Black, tan shading, Black/white trim, Brown, Brown, black overlay, Brown, white trim, Cream, Cream, white markings, Gold, Gold, white trim, Red, Red white trim, Reddish brown, Reddish brown, white trim, Sand, Sand, white trim, Tan, Tan, black shading, White & black, White, black markings, White, black mask, White, red markings",
+      "Grooming": "Grooming requirements are minimal. Regular brushing to remove dead hair and the occasional bath are sufficient. Canaan Dogs tend to keep themselves very clean.",
+      "Training, Socialization & Breed Specific Traits": "Socialization from a very young age is critical — meeting a variety of adults and children, exposure to a range of situations and sounds. Canaan Dogs can be dog aggressive, especially with dogs of the same sex. Puppy classes and later obedience classes are recommended. Canaan Dog puppies tend to be calm and mature compared to other breeds.",
+      "Health": "Canaan Dogs are generally a healthy breed. They tend to have an average lifespan of 12-13 years with few issues. Canaan Dog breeders test for hips, elbows, patella, eyes, thyroid and degenerative myelopathy."
+    },
+    "akc_text": {
+      "Summary": "One of the AKC’s oldest breeds, the Canaan Dog is the national dog of Israel. This quick, medium-sized pasture dog is docile with family, aloof with strangers. The ever-alert Canaan is a vocal and persistent guardian of flock and home.",
+      "Coat": "Double coat. Outer coat-straight, harsh, flat-lying. Outer coat of medium length on body, shorter on front part of the legs and head; longer on ruff, tail, top of withers and back of thigh. Ruff more pronounced on males. Thick brush tail tapering to a pointed tip. Undercoat - soft and short with density varying with climate. Excessively long outer coat that masks the clean outline of the dog is undesirable as is any trimming that alters the natural appearance of the dog.",
+      "General Appearance": "The Canaan Dog is a pariah dog type that is naturally alert, inquisitive and watchful. He is mistrustful of strangers and unfamiliar environments, yet loyal and loving with his family. A square dog of medium size, moderate and balanced without extremes, showing a clean outline. The moderately angulated Canaan Dog moves with athletic agility and grace in an efficient, ground-covering endurance trot. He has a wedge-shaped head with low-set erect ears, a high set brush tail that curls over the back when confident, and a straight, harsh, flat-lying double coat. There is a marked distinction between the sexes."
+    }
+  },
+  "_review_notes": "W2 writer 2026-12-24: AKC dates the start of redomestication to Menzel in the years before Israel's founding; RKC says from 1935, CKC mid-1930s (consistent).\nAgent review 2026-12-24: 0 fixed, 0 removed, 0 conflicts resolved. all items checked against sources; no changes"
+}

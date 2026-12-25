@@ -1,0 +1,208 @@
+{
+  "id": "pyrenean_mastiff",
+  "status": "verified",
+  "reviewed_by": "JihongPark-dev (owner sign-off after agent line-by-line review, D-012/D-028/D-034)",
+  "reviewed_on": "2026-12-24",
+  "sources": {
+    "fci": {
+      "title": "FCI breed standard No. 92: Mastín Del Pirineo",
+      "url": "https://www.fci.be/Nomenclature/Standards/092g02-en.pdf"
+    },
+    "rkc": {
+      "title": "The Royal Kennel Club: Pyrenean Mastiff breed information",
+      "url": "https://www.royalkennelclub.com/search/breeds-a-to-z/breeds/working/pyrenean-mastiff-imp/"
+    },
+    "akc": {
+      "title": "American Kennel Club: Pyrenean Mastiff breed information",
+      "url": "https://www.akc.org/dog-breeds/pyrenean-mastiff/"
+    }
+  },
+  "facts": {
+    "origin": {
+      "value": "Spain",
+      "src": [
+        "fci"
+      ],
+      "auto": true
+    },
+    "bred_for": {
+      "value": "Livestock guardian, bred to protect flocks from wolves and bears",
+      "src": [
+        "fci",
+        "rkc"
+      ]
+    },
+    "height_cm": {
+      "value": [71.1, 78.7],
+      "src": [
+        "akc"
+      ]
+    },
+    "lifespan_years": {
+      "value": [10, 12],
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "weight_kg": {
+      "value": [54.4, 86.2],
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "barking": {
+      "value": "high",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "grooming": {
+      "value": "moderate",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "energy": {
+      "value": "low",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "shedding": {
+      "value": "high",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "trainability": {
+      "value": "low",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "temperament": {
+      "value": "Calm, noble, intelligent and protective",
+      "src": [
+        "fci",
+        "akc"
+      ]
+    },
+    "coat": {
+      "value": "Dense, thick, bristly coat of moderate length; white with a well-defined mask, sometimes with patches of the mask colour",
+      "src": [
+        "fci"
+      ]
+    }
+  },
+  "health": [
+    {
+      "condition": "Bloat (GDV)",
+      "note": "As a deep-chested breed, owners are advised to know the signs of bloat (gastric dilatation-volvulus).",
+      "src": [
+        "akc"
+      ]
+    },
+    {
+      "condition": "Recommended health screening (US club)",
+      "note": "Breeders commonly screen for hip and elbow dysplasia, run a cardiac exam and DNA-test for degenerative myelopathy. Ask the breeder for results.",
+      "src": [
+        "akc"
+      ]
+    }
+  ],
+  "fun_facts": [
+    {
+      "text": "It was once called the Navarra Mastiff, after the Pyrenean region between Aragon and Navarra where it developed.",
+      "src": [
+        "rkc",
+        "akc"
+      ]
+    },
+    {
+      "text": "To protect its neck while fighting wolves and bears, it often wore a heavy spiked collar called a carlanca.",
+      "src": [
+        "rkc",
+        "akc"
+      ]
+    },
+    {
+      "text": "On seasonal sheep migrations, flocks of 1,000 travelled with a shepherd and five mastiffs, and the dogs got the same food rations as the shepherds.",
+      "src": [
+        "akc"
+      ]
+    },
+    {
+      "text": "Its ancestors are believed to be molosser dogs brought to Spain by the Phoenicians about 3,000 years ago.",
+      "src": [
+        "akc"
+      ]
+    },
+    {
+      "text": "The breed nearly died out in the mid-20th century; wolves returning to Aragon in the 1970s renewed the need for it.",
+      "src": [
+        "akc"
+      ]
+    },
+    {
+      "text": "Revivers found about 100 dogs and chose the best 30 to rebuild the breed.",
+      "src": [
+        "akc"
+      ]
+    },
+    {
+      "text": "Under the FCI standard there is no upper height limit; with equal quality, the bigger dog is preferred.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "For its size it is remarkably light on its feet, but like any mastiff it drools.",
+      "src": [
+        "rkc",
+        "akc"
+      ]
+    }
+  ],
+  "_review_notes": "W5 2026-12-24: autofill FCI height [72, 81] removed: FCI gives only lower limits (77/72 cm) and no upper limit. Height now AKC both sexes (males 30-31, females 28-30 in). Weight kept AKC. Agent review 2026-12-24: 1 fixed, 0 removed, 0 conflicts resolved. Coat: patches are optional per FCI (\"sometimes\"); AKC height/weight conversions verified.",
+  "_extracted": {
+    "fci": {
+      "temperament": "Friendly towards humans, calm, noble and very intelligent, at the same time courageous and proud towards strangers from whom he never backs away. In his behaviour towards other dogs, he is good natured and aware of his superior strength. Occasionally, he will fight with great skill, an atavistic quality which goes back to hundreds of years of fighting wolves. His dark bark comes from deep within his chest. His expression is alert.",
+      "general appearance": "That of a very large dog, above average size and of medium proportions. Harmonious, emphatically strong and muscular. Firm bone structure. Coat not exaggerated in length. In spite of his size, must not give the impression of being heavy or sluggish.",
+      "size and weight": "There is no upper height limit. When quality is equal, the bigger dog is always preferred. Lower limit: Dogs: 77 cm. Bitches: 72 cm. It is, however, desirable that all dogs should exceed the lower limit considerably. Dogs should be above 81 cm, bitches 75 cm."
+    },
+    "rkc": {
+      "Size": "Large",
+      "Exercise": "Up to 1 hour per day",
+      "Grooming": "Every day",
+      "Coat length": "Medium",
+      "Sheds": "Yes",
+      "Lifespan": "Under 10 years",
+      "Town or country": "Either"
+    },
+    "rkc_text": [
+      "The Pyrenean Mastiff was once known as the Navarra Mastiff as it was developed in the Pyrenean region between Aragon and Navarra. The breed is of the Molosser family and has always been used as a flock guardian, protecting their herds from predators such as the wolf and bear. To give it some protection in its work, the Pyrenean Mastiff would often wear a heavy spiked collar to protect its neck and throat from assailants.",
+      "Like all of the Mollosoid breeds, the Pyrenean Mastiff is large and powerful. Ideal height for males is 81 cm (32 in) with bitches standing around 73.5 cm (29 in). He should be strong, rustic and powerful, with strong bone, deep chest and a large strong head and wide, deep muzzle. The strong neck is protected by loose skin and double dewlaps. The coat is thick, abundant and coarse in texture. The coat colours most frequently seen are white with gold, grey or badger markings on head, ears and neck. The main body colour should always be white. Sometimes colour may be found on the hindquarters.",
+      "The Pyrenean Mastiff is remarkably light on his feet for his size. The tail is carried low, and can curl at the tips and should never be carried above the level of the back. He is calm in temperament but can be aggressive when doing the job for which he was bred. Wonderfully loyal to his master and family he had adapted well to modern life and his role of guardian of the home.",
+      "Over the centuries these dogs were selectively bred to become guards and search and rescue dogs. Arguably, the working group consists of some of the most heroic canines in the world, aiding humans in many walks of life, including the Boxer, Great Dane and St. Bernard. This group consists of the real specialists in their field who excel in their line of work.",
+      "Category 0: Breeds with no NBS colour registration options. Read more about Colour Watch.",
+      "Colour is only one consideration when picking a breed or individual dog, health and temperament should always be a priority over colour.",
+      "You can read more about the breeding for health framework here, and watch this space as we update and progress this framework to apply to your breed",
+      "There are not currently any additional breed specific restrictions in place for this breed.",
+      "Currently no points of concern specific to this breed have been identified for special attention by judges, other than those covered routinely by The Kennel Club breed standard.",
+      "Looking for a Pyrenean Mastiff (Imp)? Explore our list of puppies and rescue dogs for sale near you.",
+      "Use our Find a Club service to locate a breed club who can offer support and advice for the breed you're interested in.",
+      "The Royal Kennel Club's Find a Puppy service connects you with breeders who have puppies available. Search our register, and let's help you find your new best friend.",
+      "At Royal Kennel Club Pet Insurance, we want you to focus on getting the best possible treatment for your dog without worrying about the cost."
+    ],
+    "akc_text": {
+      "Summary": "A centuries-old, rare breed from the Pyrenees Mountains in Spain, this livestock guardian protected flocks from wolves, bears and thieves. Today, while it is still an effective guardian, many families have found the joy of owning the gentle and loving, yet independent, Pyrenean Mastiff."
+    }
+  }
+}

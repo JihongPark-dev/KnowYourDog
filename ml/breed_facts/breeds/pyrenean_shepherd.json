@@ -1,0 +1,227 @@
+{
+  "id": "pyrenean_shepherd",
+  "status": "verified",
+  "reviewed_by": "JihongPark-dev (owner sign-off after agent line-by-line review, D-012/D-028/D-034)",
+  "reviewed_on": "2026-12-24",
+  "sources": {
+    "fci": {
+      "title": "FCI breed standard No. 138: Chien De Berger Des Pyrenees A Face Rase",
+      "url": "https://www.fci.be/Nomenclature/Standards/138g01-en.pdf"
+    },
+    "rkc": {
+      "title": "The Royal Kennel Club: Pyrenean Shepherd breed information",
+      "url": "https://www.royalkennelclub.com/search/breeds-a-to-z/breeds/pastoral/pyrenean-sheepdog-long-haired/"
+    },
+    "ckc": {
+      "title": "Canadian Kennel Club: Pyrenean Shepherd breed information",
+      "url": "https://www.ckc.ca/en/breed/berger-des-pyrenees/"
+    },
+    "akc": {
+      "title": "American Kennel Club: Pyrenean Shepherd breed information",
+      "url": "https://www.akc.org/dog-breeds/pyrenean-shepherd/"
+    }
+  },
+  "facts": {
+    "origin": {
+      "value": "France",
+      "src": [
+        "fci"
+      ],
+      "auto": true
+    },
+    "bred_for": {
+      "value": "Sheepdog, bred to move flocks in the Pyrenees mountains",
+      "src": [
+        "fci",
+        "akc"
+      ]
+    },
+    "lifespan_years": {
+      "value": [17, 19],
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "weight_kg": {
+      "value": [6.8, 13.6],
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "barking": {
+      "value": "high",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "grooming": {
+      "value": "low",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "energy": {
+      "value": "high",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "shedding": {
+      "value": "moderate",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "trainability": {
+      "value": "high",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "temperament": {
+      "value": "Lively, clever, mischievous and wary of strangers",
+      "src": [
+        "fci",
+        "ckc",
+        "akc"
+      ]
+    },
+    "coat": {
+      "value": "Harsh coat between goat hair and sheep wool; rough-faced (long or demi-long, may cord) or smooth-faced (shorter)",
+      "src": [
+        "akc",
+        "ckc"
+      ]
+    }
+  },
+  "health": [
+    {
+      "condition": "Recommended health screening",
+      "note": "Breeding dogs of this breed are recommended to have: Hip testing (for hip dysplasia) using the BVA/KC Hip Dysplasia Scheme. Ask the breeder for results.",
+      "src": [
+        "rkc"
+      ],
+      "auto": true
+    },
+    {
+      "condition": "Recommended health screening (US club)",
+      "note": "Responsible breeders screen for hip dysplasia, kneecap problems, patent ductus arteriosus, epilepsy and eye defects such as PRA. Ask the breeder for results.",
+      "src": [
+        "akc"
+      ]
+    }
+  ],
+  "fun_facts": [
+    {
+      "text": "A flock of 1,000 sheep can be handled by just two Pyrenean Shepherds.",
+      "src": [
+        "akc"
+      ]
+    },
+    {
+      "text": "On a working day, a Pyr Shep may run some 25 miles helping the shepherd or farmer.",
+      "src": [
+        "akc"
+      ]
+    },
+    {
+      "text": "It herded flocks while the much larger Great Pyrenees guarded them.",
+      "src": [
+        "akc",
+        "rkc"
+      ]
+    },
+    {
+      "text": "Locals in the high Pyrenees believe Bernadette Soubirous had her little Pyrenean Shepherd with her at Lourdes in 1858.",
+      "src": [
+        "akc"
+      ]
+    },
+    {
+      "text": "The breed first became known beyond the mountains through its service in World War I.",
+      "src": [
+        "akc"
+      ]
+    },
+    {
+      "text": "In 2003 a smooth-faced blue merle Pyr Shep won the Midi World Agility Championship, running 6 seconds faster than any other dog.",
+      "src": [
+        "akc"
+      ]
+    },
+    {
+      "text": "Almost every Pyrenean valley once had its own type; the breed club formed in 1923 and the first French standard followed in 1926.",
+      "src": [
+        "rkc",
+        "ckc"
+      ]
+    },
+    {
+      "text": "The smallest of the French herding breeds, it is said to pack great strength into a very small frame.",
+      "src": [
+        "ckc",
+        "rkc"
+      ]
+    }
+  ],
+  "_review_notes": "W5 2026-12-24: height removed: the cited FCI standard (No. 138) covers the smooth-faced variety only, and AKC gives per-variety figures only (D-028 per-variety rule); a human may decide whether to use an overall range. Lifespan 17-19 years is as AKC states (unusually long, worth a second look). Agent review 2026-12-24: 1 fixed, 0 removed, 0 conflicts resolved. Paraphrased the RKC \"minimum of size\" quote (copy). Height omission (per-variety) and AKC lifespan 17-19 confirmed as stated by the sources.",
+  "_extracted": {
+    "fci": {
+      "brief historical summary": "This variety of Pyrenean Sheepdog was principally found in the Pyrenean foot-hills where it was “much appreciated by horse-dealers and cattle-drovers” according to Bernard SÉNAC-LAGRANGE (1927 club’s yearbook). Its distinctive features compared with those of other types of Pyrenean Sheepdogs gained it an appendix in the breed standard from the 1920s.",
+      "temperament": "Lively, biddable dog, sometimes wary of strangers.",
+      "general appearance": "Overall, the smooth-faced Pyrenean Sheepdog has the same characteristics as the long-coated Pyrenean Sheepdog.",
+      "coat": "On the body the hair is semi-long or less than semi-long. It reaches its longest length on the neck and withers (6-7 cm) and on the median line of the back (4-5 cm).",
+      "size and weight": "Height at withers: Males 40-54 cm. Females 40-52 cm."
+    },
+    "rkc": {
+      "Size": "Medium",
+      "Exercise": "More than 2 hours per day",
+      "Grooming": "More than once a week",
+      "Coat length": "Medium",
+      "Sheds": "Yes",
+      "Lifespan": "Over 12 years",
+      "Town or country": "Either"
+    },
+    "rkc_text": [
+      "The first French Breed Standard was published in 1926, but the Pyrenean Sheepdog goes back much further than that. Almost every valley in the Pyrenees had its own ‘type’, with small variations but a basic resemblance. Said to have “a minimum of size – with a maximum of strength”, the long-haired Pyrenean Sheepdog is quite lightly built and energetic. It is independent, but also a little sensitive and wary of strangers. The coat can form cords on some parts of the body. Many see the breed as a smaller version of the Catalan Sheepdog, and geographical proximity suggests some common blood. The herding skills of the Pyrenean Sheepdog were often used alongside the Pyrenean Mountain Dog, who guarded the flock.",
+      "This intuitive and intelligent little dog forms strong bonds with its owners. It is ready and alert for action whenever its master moves. Both varieties thrive on training and an active, varied life and they often excel in competitive activities. Not a dog for a novice.",
+      "The Pastoral Group consists of herding dogs that are associated with working cattle, sheep, reindeer and other cloven footed animals.",
+      "Usually this type of dog has a weatherproof double coat to protect it from the elements when working in severe conditions. Breeds such as the Collie family, Old English Sheepdogs and Samoyeds who have been herding reindeer for centuries are but a few included in this group.",
+      "Category 0: Breeds with no NBS colour registration options. Read more about Colour Watch.",
+      "Non-breed-standard colour means that the colour is not accepted within the breed standard and whilst some dogs within the breed may be this colour it is advised to only select a dog that fits within the breed standards for all points.",
+      "Colour is only one consideration when picking a breed or individual dog, health and temperament should always be a priority over colour.",
+      "This breed also has a breed club health scheme, with further information available here.",
+      "You can also view the inbreeding coefficient calculation for a puppy's parents, or for a dog you're thinking of breeding from.",
+      "You can read more about the breeding for health framework here, and watch this space as we update and progress this framework to apply to your breed",
+      "Currently no points of concern specific to this breed have been identified for special attention by judges, other than those covered routinely by The Kennel Club's breed standard.",
+      "With effect from 1 January 2013, The Kennel Club will not register puppies whelped from a merle to merle mating born on or after this date. This is due to associated health risks of impaired vision and hearing associated with the merle gene in this breed.",
+      "Looking for a Pyrenean Sheepdog (Long Haired)? Explore our list of puppies and rescue dogs for sale near you.",
+      "Use our Find a Club service to locate a breed club who can offer support and advice for the breed you're interested in.",
+      "The Royal Kennel Club's Find a Puppy service connects you with breeders who have puppies available. Search our register, and let's help you find your new best friend.",
+      "At Royal Kennel Club Pet Insurance, we want you to focus on getting the best possible treatment for your dog without worrying about the cost."
+    ],
+    "ckc_text": {
+      "Summary": "The Berger des Pyrenees, also known as the Pyrenean Shepherd Dog, is the smallest of the French herding breeds and possesses great vigour and alertness as well as speed. They are an active and mischievous dog with as much nervous energy as possible in a s",
+      "Origin": "Paintings and archaeological findings suggest that the Berger des Pyrenees or Pyrenean Shepherd Dog has been known in the Pyrenees Mountains for hundreds of years but they proved to be a well-kept secret. Smallest of the French herding breeds, the pixie-faced little dogs failed to attract attention outside of their working area. Finally, a breed club was formed in 1923, starting the official life of this breed.",
+      "Temperament": "Don’t let the size fool you. This is a hardy, assertive, tough herding dog with phenomenal energy. Though affectionate with its own family, the Berger is suspicious of strangers and makes a very good guard dog. Bright, inquisitive and intelligent, the Berger surveys the world with a mischievous expression.",
+      "Activity Level": "The Berger has an enormous amount of nervous energy. It displays a great liveliness of movement and characteristically, it is always on guard. Though small, a daily walk won’t do the job for this breed. It needs to work or at least participate in agility or other vigorous activity to satisfy its need for action.",
+      "Coat": "The coat is long or medium long in length and always plentiful. The texture is a cross between the coarse hair of a goat and the wool of a sheep. It tends to be thicker on the thighs and rump.",
+      "Colour": "Black, Black & tan, Blue merle, Brindle, Brindle merle, Brindle, black mask, Chocolate brown, Dark fawn, Dark grey, Fawn, Fawn merle, Fawn, black mask, Fawn, black overlay, Grey, Grey, black mask, Light fawn, Light grey, Silver grey",
+      "Grooming": "Weekly sessions with a pin brush and rake should keep the coat healthy and free of mats.",
+      "Training, Socialization & Breed Specific Traits": "The Berger needs constant and careful socializing for the first year of life. Immersive methods are not recommended as these dogs learn better with gentle and regular exposure to new things.",
+      "Health": "Pyrenean shepherds can have health issues such as hip dysplasia, slipping patella, progressive -rod cone degeneration (PRA-PRCD) and mitral valve degeneration (MVD). These diseases can be found by a veterinarian with an examination or an x-ray. MVD usually develops later on in the dog’s life. The earliest diagnosis is usually made with an echocardiogram."
+    },
+    "akc_text": {
+      "Summary": "Enthusiastic, mischievous, and whip-smart, the Pyrenean Shepherd is an indefatigable herder descended from ancient sheepdogs of the Pyrenees mountains. Tough and sinewy Pyr Sheps come in “rough-faced” and “smooth-faced” coat varieties.",
+      "Coat": "Coat quality is more important than abundance. Rough-Faced - The Rough-Faced dog's coat can be of long or demi-long hair, almost flat or slightly wavy. Demi-long dogs have culottes on the rump, while the long-haired dogs are often more heavily furnished with woollier hair that may cord, especially on the elbows, croup, and thighs, but never on the head. The texture is harsh, being halfway between the hair of a goat and the wool of a sheep. The undercoat is minimal. The hair on the end of the muzzle and the chin must be naturally short and it lengthens as the muzzle widens toward the skull. The longer hair on the sides of the muzzle and cheeks is swept back giving a windblown look.",
+      "General Appearance": "A small, sinewy, lean, lively dog whose sparkling personality and quicksilver intelligence are reflected in the vibrant expression of his unique triangular head and windswept face. A superb athlete, his beautiful, flowing gait \"shaves the earth.\" Uncoiffed, light-boned and built as a horizontal rectangle, his high energy and intelligent, cunning, mischievous attitude show that he is always on alert, suspicious, ready for action. An ardent herder of all kinds of livestock, his vigilant attitude and great vivacity of movement give this little dog a highly singular gait and appearance, characteristic of no other breed."
+    }
+  }
+}

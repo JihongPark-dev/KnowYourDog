@@ -1,0 +1,74 @@
+{
+  "id": "hellenic_hound",
+  "status": "verified",
+  "reviewed_by": "JihongPark-dev (owner sign-off after agent line-by-line review, D-012/D-028/D-034)",
+  "reviewed_on": "2026-12-24",
+  "sources": {
+    "fci": {
+      "title": "FCI breed standard No. 214: Hellinikos Ichnilatis",
+      "url": "https://www.fci.be/Nomenclature/Standards/214g06-en.pdf"
+    }
+  },
+  "facts": {
+    "origin": {
+      "value": "Greece",
+      "src": [
+        "fci"
+      ],
+      "auto": true
+    },
+    "bred_for": {
+      "value": "Scent hound that hunts alone or in a pack, even on rocky mountain ground",
+      "src": [
+        "fci"
+      ]
+    },
+    "height_cm": {
+      "value": [43, 57],
+      "src": [
+        "fci"
+      ]
+    },
+    "weight_kg": {
+      "value": [17.0, 20.0],
+      "src": [
+        "fci"
+      ],
+      "auto": true
+    },
+    "coat": {
+      "value": "Short, dense, slightly hard close-lying coat; black and tan",
+      "src": [
+        "fci"
+      ]
+    },
+    "temperament": {
+      "value": "Lively, keen, vigorous",
+      "src": [
+        "fci"
+      ]
+    }
+  },
+  "health": [],
+  "fun_facts": [
+    {
+      "text": "It can work any terrain, from lowland to mountain, including the rockiest ground.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "Its voice is described as ringing and harmonious.",
+      "src": [
+        "fci"
+      ]
+    }
+  ],
+  "_review_notes": "Phase B writer 2026-12-24 (FCI-only breed, D-033/D-034): levels only from RKC where present; lifespan left out (no AKC). Height [43, 57] from FCI: males 47-55, females 45-53, tolerance +/- 2 cm. Weight [17, 20] from FCI. Temperament from FCI general appearance (no temperament section). Thin source: no historical summary, so only 2 fun facts (from utilization). Agent review 2026-12-24: 0 fixed, 0 removed, 0 conflicts resolved. Height [43, 57] incl. +/-2 cm, weight [17, 20] and 2 fun facts match FCI.",
+  "_extracted": {
+    "fci": {
+      "general appearance": "Medium-sized dog, short-haired, black and tan, strong, vigorous, lively, keen.",
+      "size and weight": "Height at the withers: For males: 47-55 cm. For females: 45-53 cm. Tolerance of more or less 2 cm. Weight: 17-20 kg."
+    }
+  }
+}

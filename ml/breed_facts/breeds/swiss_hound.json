@@ -1,0 +1,92 @@
+{
+  "id": "swiss_hound",
+  "status": "verified",
+  "reviewed_by": "JihongPark-dev (owner sign-off after agent line-by-line review, D-012/D-028/D-034)",
+  "reviewed_on": "2026-12-24",
+  "sources": {
+    "fci": {
+      "title": "FCI breed standard No. 59: Schweizer Laufhund - Chien Courant Suisse",
+      "url": "https://www.fci.be/Nomenclature/Standards/059g06-en.pdf"
+    }
+  },
+  "facts": {
+    "origin": {
+      "value": "Switzerland",
+      "src": [
+        "fci"
+      ]
+    },
+    "bred_for": {
+      "value": "Scent hound for hare, roe deer, fox and sometimes boar; hunts alone, giving voice",
+      "src": [
+        "fci"
+      ]
+    },
+    "height_cm": {
+      "value": [47, 59],
+      "src": [
+        "fci"
+      ],
+      "auto": true
+    },
+    "coat": {
+      "value": "Short, smooth, dense coat; four colour varieties (Bernese, Jura, Lucerne, Schwyz)",
+      "src": [
+        "fci"
+      ]
+    },
+    "temperament": {
+      "value": "Lively, sensitive and docile; very attached to its owner",
+      "src": [
+        "fci"
+      ]
+    }
+  },
+  "health": [],
+  "fun_facts": [
+    {
+      "text": "A mosaic found at Avenches shows that hounds like it existed in Switzerland in Roman times.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "Italian dog lovers sought it out in the 1400s, and in the 1700s the French prized it for hare hunting.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "Its native lines were influenced by French scent hounds that Swiss mercenaries brought home.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "In 1882 five varieties each had their own standard; by 1909 the Thurgau hound had disappeared.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "Since 1933 a single standard has covered its four varieties: the Bernese, Jura, Lucerne and Schwyz hounds.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "An old variety, the St Hubert-type Jura hound, has since died out as well.",
+      "src": [
+        "fci"
+      ]
+    }
+  ],
+  "_review_notes": "Phase B (FCI-only) draft 2026-12-24: levels only from RKC bands, lifespan left out (D-028). FCI: no size tolerance. Weight: none, left out. Agent review 2026-12-24: 1 fixed, 0 removed, 0 conflicts resolved, 1 added. Fun fact: FCI says the French influence is certain, not \"likely\". Added the extinct St Hubert-type Jura hound (FCI history).",
+  "_extracted": {
+    "fci": {
+      "brief historical summary": "The Swiss Hound has very ancient origins. His presence in times of the Roman Helvetia is certified on a mosaic, discovered at Avenches, by the representation of packhounds corresponding to the varieties of Swiss hounds. In the XVth century, he was sought after by Italian dog lovers and in the XVIIIth century, by the French, for his exceptional aptitude for hunting the hare. His native lines have certainly been influenced by scenthounds of French breeding brought back to Switzerland by mercenaries. In 1882, a standard was established for each of the five varieties of the Swiss Hound. In 1909, those standards were revised and the total disappearance of the hound of Thurgovie was noted. On 22nd of January 1933, one single standard was established for the 4 varieties of the Swiss Hound. The ancient variety, the hound of the Jura type St. Hubert, has in the meantime disappeared.",
+      "general appearance": "Medium size, good conformation indicating strength and endurance; lean head and long muzzle with long leathers giving an air of nobility. There are 4 varieties of the Swiss Hound: Bernese Hound, Jura Hound, Lucerne Hound, Schwyz Hound.",
+      "size and weight": "Males: 49 – 59 cm. Females: 47 – 57 cm. No tolerance of undersize or oversize."
+    }
+  }
+}

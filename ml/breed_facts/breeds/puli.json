@@ -1,0 +1,229 @@
+{
+  "id": "puli",
+  "status": "verified",
+  "reviewed_by": "JihongPark-dev (owner sign-off after agent line-by-line review, D-012/D-028/D-034)",
+  "reviewed_on": "2026-12-24",
+  "sources": {
+    "fci": {
+      "title": "FCI breed standard No. 55: Puli",
+      "url": "https://www.fci.be/Nomenclature/Standards/055g01-en.pdf"
+    },
+    "rkc": {
+      "title": "The Royal Kennel Club: Puli breed information",
+      "url": "https://www.royalkennelclub.com/search/breeds-a-to-z/breeds/pastoral/hungarian-puli/"
+    },
+    "ckc": {
+      "title": "Canadian Kennel Club: Puli breed information",
+      "url": "https://www.ckc.ca/en/breed/puli/"
+    },
+    "akc": {
+      "title": "American Kennel Club: Puli breed information",
+      "url": "https://www.akc.org/dog-breeds/puli/"
+    }
+  },
+  "facts": {
+    "origin": {
+      "value": "Hungary",
+      "src": [
+        "fci"
+      ],
+      "auto": true
+    },
+    "bred_for": {
+      "value": "Herding dog, bred to drive sheep on the Hungarian plains",
+      "src": [
+        "fci",
+        "akc"
+      ]
+    },
+    "weight_kg": {
+      "value": [10.0, 15.0],
+      "src": [
+        "fci"
+      ],
+      "auto": true
+    },
+    "lifespan_years": {
+      "value": [10, 15],
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "height_cm": {
+      "value": [36, 45],
+      "src": [
+        "fci"
+      ]
+    },
+    "barking": {
+      "value": "moderate",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "grooming": {
+      "value": "high",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "energy": {
+      "value": "moderate",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "shedding": {
+      "value": "low",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "trainability": {
+      "value": "high",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "temperament": {
+      "value": "Lively, quick to learn, loyal and wary of strangers",
+      "src": [
+        "fci",
+        "ckc"
+      ]
+    },
+    "coat": {
+      "value": "Dense double coat that naturally forms wooly cords; black, fawn with black mask, grey or white",
+      "src": [
+        "fci",
+        "akc"
+      ]
+    }
+  },
+  "health": [
+    {
+      "condition": "Recommended health screening",
+      "note": "Breeding dogs of this breed are recommended to have: Eye testing using the BVA/KC/ISDS Eye Scheme; Hip testing (for hip dysplasia) using the BVA/KC Hip Dysplasia Scheme. Ask the breeder for results.",
+      "src": [
+        "rkc"
+      ],
+      "auto": true
+    },
+    {
+      "condition": "Recommended health screening (US club)",
+      "note": "The Puli Club of America asks breeders to screen hips, kneecaps and eyes and to DNA-test for degenerative myelopathy. Ask the breeder for results.",
+      "src": [
+        "akc"
+      ]
+    }
+  ],
+  "fun_facts": [
+    {
+      "text": "The plural of Puli is Pulik.",
+      "src": [
+        "akc"
+      ]
+    },
+    {
+      "text": "Pulik are thought to have arrived in Hungary about 1,000 years ago with the Magyars, the same nomads who brought the Vizsla.",
+      "src": [
+        "akc",
+        "ckc"
+      ]
+    },
+    {
+      "text": "Its corded coat shielded it from the harsh winters of the Hungarian plains while herding sheep.",
+      "src": [
+        "akc"
+      ]
+    },
+    {
+      "text": "The cords are not combed in: the puppy coat clumps naturally, and cording is usually complete by about age two.",
+      "src": [
+        "ckc",
+        "akc"
+      ]
+    },
+    {
+      "text": "So agile and light on its feet, the Puli has been called the acrobat of the dog world.",
+      "src": [
+        "akc",
+        "ckc"
+      ]
+    },
+    {
+      "text": "A Puli may be seen running across the backs of a tightly packed herd.",
+      "src": [
+        "rkc"
+      ]
+    },
+    {
+      "text": "Its herding urge is so strong it may try to round up birds, other dogs, even toddlers, gently tugging at a diaper.",
+      "src": [
+        "akc"
+      ]
+    },
+    {
+      "text": "Nearly lost through crossbreeding, the breed was revived from 1912 by Emil Raitsits, and its first standard followed in 1915.",
+      "src": [
+        "akc"
+      ]
+    }
+  ],
+  "_review_notes": "W5 2026-12-24: height switched from AKC to FCI (males 39-45, females 36-42 cm); weight kept FCI. Agent review 2026-12-24: 1 fixed, 0 removed, 0 conflicts resolved. Fun fact: RKC says \"herd\", not \"flock of sheep\".",
+  "_extracted": {
+    "fci": {
+      "brief historical summary": "The Puli is a Hungarian herding breed of Asiatic origin. His original ancestors most probably came to the Carpathian Basin with the migrating ancient Magyars, who lived as nomads on stock-breeding.",
+      "temperament": "Of lively temperament, extremely able to learn. Loves children and is an excellent watchdog. His present shape has adapted him to sporting use.",
+      "general appearance": "Dog of medium size with strong constitution, square build and fine, but not too light bones. The somewhat lean body is well muscled all over. The construction of the individual body parts is difficult to judge, as the whole body is covered by a strongly developed coat, tending to form curls and cords. It is therefore useful to touch the dog when judging. The coat on the head is so profuse that the head appears round and the eyes are almost covered. The profusely coated tail, curled forward over the back, gives the appearance of the topline rising slightly towards the rear.",
+      "size and weight": "Height at the withers: Males: 39–45 cm. Ideal height: 41–43 cm. Females: 36–42 cm. Ideal height: 38–40 cm. Weight: Males: 13–15 kg. Females: 10–13 kg. St-FCI n°55 / 06.12.2013"
+    },
+    "rkc": {
+      "Size": "Medium",
+      "Exercise": "Up to 1 hour per day",
+      "Grooming": "More than once a week",
+      "Coat length": "Long",
+      "Sheds": "No",
+      "Lifespan": "Over 12 years",
+      "Town or country": "Either"
+    },
+    "rkc_text": [
+      "Like the Kuvasz, the Puli owes its origins to Hungarian herding dogs of the Far East, which accompanied the Magyars as they travelled west. One of the Hungarian corded breeds, the puppy coat of loose flocks later cords naturally and provides insulation and protection. Underneath the coat the dog is lightly built and his nimble movement and agility made him fit for function. The Puli is often seen running across the backs of a closely grouped herd.",
+      "The Pastoral Group consists of herding dogs that are associated with working cattle, sheep, reindeer and other cloven footed animals.",
+      "Usually this type of dog has a weatherproof double coat to protect it from the elements when working in severe conditions. Breeds such as the Collie family, Old English Sheepdogs and Samoyeds who have been herding reindeer for centuries are but a few included in this group.",
+      "Category 0: Breeds with no NBS colour registration options. Read more about Colour Watch.",
+      "Non-breed-standard colour means that the colour is not accepted within the breed standard and whilst some dogs within the breed may be this colour it is advised to only select a dog that fits within the breed standards for all points.",
+      "Colour is only one consideration when picking a breed or individual dog, health and temperament should always be a priority over colour.",
+      "You can also view the inbreeding coefficient calculation for a puppy's parents, or for a dog you're thinking of breeding from.",
+      "You can read more about the breeding for health framework here, and watch this space as we update and progress this framework to apply to your breed",
+      "Currently no points of concern specific to this breed have been identified for special attention by judges, other than those covered routinely by The Kennel Club's breed standard.",
+      "There are not currently any additional breed specific restrictions in place for this breed.",
+      "Looking for a Hungarian Puli? Explore our list of puppies and rescue dogs for sale near you.",
+      "Use our Find a Club service to locate a breed club who can offer support and advice for the breed you're interested in.",
+      "The Royal Kennel Club's Find a Puppy service connects you with breeders who have puppies available. Search our register, and let's help you find your new best friend.",
+      "At Royal Kennel Club Pet Insurance, we want you to focus on getting the best possible treatment for your dog without worrying about the cost."
+    ],
+    "ckc_text": {
+      "Summary": "Believed to have originated in central Asia, the Puli was brought to Hungary by the Magyars about 1,000 years ago.",
+      "Origin": "With his roots in central Asia, the Puli was brought to Hungary by the Magyars about 1,000 years ago. Researchers believe the Puli may have a common ancestry with the Tibetan Terrier since both share so many physical characteristics and since both originated in Asia and travelled to new territories with nomadic tribes. For centuries, the Puli was treasured for its herding instinct and was used to drive sheep, and also cattle, swine, and horses. But it wasn’t until the end of the 19th century and the advent of dog shows that any attempt was made to classify it as a pure Hungarian breed or to keep accurate breeding records. The breed’s history was researched by biologists and veterinarians and by 1920, an ideal type had been established and a standard was drawn up.",
+      "Temperament": "An affectionate, intelligent, devoted and home-loving companion, the Puli is sensibly suspicious of strangers and makes an efficient watchdog.",
+      "Activity Level": "Lively and nimble, the Puli can be a canine acrobat. True to his herding nature, he is agile, light on his feet and able to change direction instantly. He relishes activity and enjoys having a job to do.",
+      "Coat": "A striking characteristic of this breed is its heavily corded coat. The dense, weather-resisting double coat forms cords that may vary from wide, flat strands to small round cords. The cording process begins when the puppy coat shows the tendency to form into bunches and cording will generally be complete over the entire dog by the age of two.",
+      "Colour": "Black, Fawn, black mask, Grey, Grey reddish black, Reddish black, Silver, White",
+      "Grooming": "The cording process may need a little help to keep cords even in size. The cords are kept separate from each other at the skin by gently tearing them apart if necessary, and the cords are trimmed with scissors to keep them neat.",
+      "Training, Socialization & Breed Specific Traits": "The Puli is a devoted and home-loving companion, often sensibly suspicious of strangers, and should be well socialized as a puppy. He will appreciate an outlet for his energy in performance events, or accompanying his owner in outdoor pursuits. Caring for the corded coat is very different from brushing and combing, but is not hard for most owners.",
+      "Health": "This breed should be checked for hip dysplasia (HD), luxating patella’s, and for eye diseases."
+    },
+    "akc_text": {
+      "Summary": "No other breed can be mistaken for the Puli, a compact but powerful herder covered from head to tail with profuse, naturally occurring cords. Bred to work closely with humans, these agile and faithful little dynamos are quick learners.",
+      "Coat": "The dense, weather resistant coat is profuse on all parts of the body. The outer coat is wavy or curly, but never silky. The undercoat is soft, wooly and dense. The coat clumps together easily, and if allowed to develop naturally, will form cords in the adult. The cords are wooly, varying in shape and thickness, either flat or round, depending on the texture of the coat and the balance of undercoat to outer coat. The Puli may be shown either corded or brushed. It is essential that the proper double coat with correct texture always be apparent. With age the coat can become quite long, even reaching to the ground; however, only enough length to properly evaluate quality and texture is considered necessary so as not to penalize the younger or working specimens.",
+      "General Appearance": "The Puli is a compact, square appearing, well balanced dog of medium size. He is vigorous, alert and active. Striking and highly characteristic is the shaggy coat which, combined with his light-footed, distinctive movement, has fitted him for the strenuous work of herding flocks on the plains of Hungary. Agility, combined with soundness of mind and body, is of prime importance for the proper fulfillment of this centuries-old task."
+    }
+  }
+}

@@ -1,0 +1,74 @@
+{
+  "id": "montenegrin_mountain_hound",
+  "status": "verified",
+  "reviewed_by": "JihongPark-dev (owner sign-off after agent line-by-line review, D-012/D-028/D-034)",
+  "reviewed_on": "2026-12-24",
+  "sources": {
+    "fci": {
+      "title": "FCI breed standard No. 279: Crnogorski Planinski Gonic",
+      "url": "https://www.fci.be/Nomenclature/Standards/279g06-en.pdf"
+    }
+  },
+  "facts": {
+    "origin": {
+      "value": "Montenegro",
+      "src": [
+        "fci"
+      ]
+    },
+    "bred_for": {
+      "value": "Scent hound",
+      "src": [
+        "fci"
+      ]
+    },
+    "height_cm": {
+      "value": [44, 54],
+      "src": [
+        "fci"
+      ]
+    },
+    "coat": {
+      "value": "Short, dense, rough, glossy black coat with tan markings and a good undercoat",
+      "src": [
+        "fci"
+      ]
+    },
+    "temperament": {
+      "value": "Balanced, docile and trustworthy; attached to its owner",
+      "src": [
+        "fci"
+      ]
+    }
+  },
+  "health": [],
+  "fun_facts": [
+    {
+      "text": "It used to be called the 'black hound' at times.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "It shares its origins with the other Balkan hounds.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "Its first standard dates from 1924; the FCI recognised it in 1969 at a meeting in Warsaw.",
+      "src": [
+        "fci"
+      ]
+    }
+  ],
+  "_review_notes": "Phase B (FCI only): height = FCI 44-54 cm for both sexes (autofill had none).\nAgent review 2026-12-24: 0 fixed, 1 removed, 0 conflicts resolved. Removed hazelnut-sized tan spots fun fact (dull standard detail); history is thin, 3 fun facts left. Height [44, 54] confirmed.",
+  "_extracted": {
+    "fci": {
+      "brief historical summary": "We can say with certainty that this breed is of the same origin as the other Balkan hounds. In the past this dog has sometimes been called « black hound ». The first standard dates 1924. The F.C.I. officially recognized this breed (standard N° 279) on the 8th May 1969 during its meeting in Warsaw.",
+      "temperament": "Well balanced, attached to his master, docile, trustworthy.",
+      "general appearance": "Medium size, solid, agile.",
+      "size and weight": "The height at the withers is from 44-54 cm; the ideal size for the males varies between 49-50 cm, and for the females between 48- 49 cm."
+    }
+  }
+}

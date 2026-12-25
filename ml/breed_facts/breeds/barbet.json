@@ -1,0 +1,243 @@
+{
+  "id": "barbet",
+  "status": "verified",
+  "reviewed_by": "JihongPark-dev (owner sign-off after agent line-by-line review, D-012/D-028/D-034)",
+  "reviewed_on": "2026-12-24",
+  "sources": {
+    "fci": {
+      "title": "FCI breed standard No. 105: Barbet",
+      "url": "https://www.fci.be/Nomenclature/Standards/105g08-en.pdf"
+    },
+    "rkc": {
+      "title": "The Royal Kennel Club: Barbet breed information",
+      "url": "https://www.royalkennelclub.com/search/breeds-a-to-z/breeds/gundog/barbet-imp/"
+    },
+    "ckc": {
+      "title": "Canadian Kennel Club: Barbet breed information",
+      "url": "https://www.ckc.ca/en/breed/barbet/"
+    },
+    "akc": {
+      "title": "American Kennel Club: Barbet breed information",
+      "url": "https://www.akc.org/dog-breeds/barbet/"
+    }
+  },
+  "facts": {
+    "origin": {
+      "value": "France",
+      "src": [
+        "fci"
+      ],
+      "auto": true
+    },
+    "bred_for": {
+      "value": "Water dog, bred to find, flush and retrieve waterfowl",
+      "src": [
+        "fci"
+      ]
+    },
+    "lifespan_years": {
+      "value": [12, 14],
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "height_cm": {
+      "value": [52.0, 66.0],
+      "src": [
+        "fci"
+      ]
+    },
+    "weight_kg": {
+      "value": [15.9, 29.5],
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "barking": {
+      "value": "moderate",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "grooming": {
+      "value": "high",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "energy": {
+      "value": "moderate",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "shedding": {
+      "value": "low",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "trainability": {
+      "value": "high",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "temperament": {
+      "value": "Even-tempered, sociable and very devoted to its owner",
+      "src": [
+        "fci"
+      ]
+    },
+    "coat": {
+      "value": "Long, thick, woolly, curly coat with a beard; black, grey, brown, fawn, white or pied; mats easily",
+      "src": [
+        "fci",
+        "ckc"
+      ]
+    }
+  },
+  "health": [
+    {
+      "condition": "Recommended health screening",
+      "note": "Breeding dogs of this breed are recommended to have: DNA test - prcd-PRA; Elbow testing (for elbow dysplasia) using the BVA/RKC Elbow; Eye testing using the BVA/RKC/ISDS Eye Scheme; Hip testing (for hip dysplasia) using the BVA/KC Hip Dysplasia. Ask the breeder for results.",
+      "src": [
+        "rkc"
+      ],
+      "auto": true
+    },
+    {
+      "condition": "Progressive retinal atrophy and colour dilution alopecia",
+      "note": "Some Barbets carry the recessive genes; the Canadian Kennel Club says breeding dogs must be tested for both.",
+      "src": [
+        "ckc"
+      ]
+    },
+    {
+      "condition": "Von Willebrand's disease (type 1)",
+      "note": "Some concern about this bleeding disorder has been reported in the breed.",
+      "src": [
+        "ckc"
+      ]
+    },
+    {
+      "condition": "Seizures and allergies",
+      "note": "Listed among the conditions responsible breeders screen for.",
+      "src": [
+        "akc"
+      ]
+    }
+  ],
+  "fun_facts": [
+    {
+      "text": "Its name comes from its beard: \"barbe\" in French.",
+      "src": [
+        "fci",
+        "akc"
+      ]
+    },
+    {
+      "text": "The French say \"être crotté comme un Barbet\" for someone covered in mud, and the breed is nicknamed the \"Mud dog.\"",
+      "src": [
+        "akc"
+      ]
+    },
+    {
+      "text": "Barbets have webbed paws made for swimming.",
+      "src": [
+        "akc"
+      ]
+    },
+    {
+      "text": "Its shaggy coat and friendly nature have been compared to a Muppet come to life.",
+      "src": [
+        "akc"
+      ]
+    },
+    {
+      "text": "It is thought to be an ancestor of the Poodle, Bichon, Briard, Newfoundland and Irish Water Spaniel.",
+      "src": [
+        "rkc"
+      ]
+    },
+    {
+      "text": "French kings such as Henri IV and Louis XV hunted with Barbets.",
+      "src": [
+        "akc"
+      ]
+    },
+    {
+      "text": "The breed nearly vanished after the World Wars and was revived by a devoted few.",
+      "src": [
+        "akc",
+        "rkc"
+      ]
+    },
+    {
+      "text": "Writings mention the breed as early as the 16th century.",
+      "src": [
+        "fci"
+      ]
+    }
+  ],
+  "_extracted": {
+    "fci": {
+      "brief historical summary": "A very ancient breed, common throughout France, used for hunting waterfowl and described or mentioned in several works as early as the 16th century.",
+      "temperament": "Even disposition, very attached to his master, very sociable, loving water even when very cold.",
+      "general appearance": "Medium proportions, medium size, characterized by a thick, woolly coat which guarantees efficient protection against cold and damp. The coat forms a beard (French barbe) on the chin, which gave the breed its name (Barbet).",
+      "coat": "Hair: Long, woolly and curly; can form strands. The coat is furnished, covering the whole body in a natural state. This is an essential characteristic of the breed. The French Water Dog may be groomed in a specific manner to accommodate its work and maintenance. Colour: Solid black, grey, brown, fawn, pale fawn, white or more or less pied. All shades of red-fawn and pale fawn are permitted. The shade should, preferably, be the same as the colour of the body.",
+      "size and weight": "Height at the withers: Dogs: 58cm – 65cm Bitches: 53cm – 61 cm With a tolerance of +/- 1cm"
+    },
+    "rkc": {
+      "Size": "Large",
+      "Exercise": "Up to 1 hour per day",
+      "Grooming": "More than once a week",
+      "Coat length": "Medium",
+      "Sheds": "No",
+      "Lifespan": "Over 10 years",
+      "Town or country": "Country"
+    },
+    "rkc_text": [
+      "The Barbet (pronounced Bar-bay) is a French water dog and retriever with origins dating back to at least the 1700s. Traditionally used to flush and retrieve waterfowl from marshes and lakes, the Barbet is considered the original European water dog. It is thought to have contributed to the development of several other breeds, including the Poodle (originally a duck hunter), Irish Water Spaniel, Newfoundland, Briard, and Bichon.",
+      "His French name, Le Chien Barbet (the Bearded Dog), reflects his thick, protective coat and well-furnished muzzle. Sturdily built and square in outline, he stands around 53–65 cm. The dense coat should remain untrimmed—this is a rustic dog, most at home in mud and water. City dwellers take note! He is also amiable, intelligent, and loyal.",
+      "The breed's numbers, never large, declined further during the World Wars. However, since the late 20th century, the Barbet has experienced a modest resurgence. He’s once again valued as a capable field worker and has also shown ability in search and rescue, as well as in the show rings of Europe and America.",
+      "Dogs that were originally trained to find live game and/or to retrieve game that had been shot and wounded. This group is divided into four categories - Retrievers, Spaniels, Hunt/Point/Retrieve, Pointers and Setters - although many of the breeds are capable of doing the same work as the other sub-groups. They make good companions, their temperament making them ideal all-round family dogs.",
+      "Category 1: Breeds with >0 to 2% registered NBS coloursRead more about Colour Watch.",
+      "Non-breed-standard colour means that the colour is not accepted within the breed standard and whilst some dogs within the breed may be this colour it is advised to only select a dog that fits within the breed standards for all points.",
+      "Colour is only one consideration when picking a breed or individual dog, health and temperament should always be a priority over colour.",
+      "You can also view the inbreeding coefficient calculation for a puppy's parents, or for a dog you're thinking of breeding from.",
+      "You can read more about the breeding for health framework here, and watch this space as we update and progress this framework to apply to your breed",
+      "Currently no points of concern specific to this breed have been identified for special attention by judges, other than those covered routinely by The Kennel Club's breed standard.",
+      "There are a number of The Royal Kennel Club's rules and regulations that may prevent a litter from being registered, find out about our general and breed specific breeding restrictions below.",
+      "There are not currently any additional breed specific restrictions in place for this breed.",
+      "Looking for a Barbet? Explore our list of puppies and rescue dogs for sale near you.",
+      "Use our Find a Club service to locate a breed club who can offer support and advice for the breed you're interested in.",
+      "The Royal Kennel Club's Find a Puppy service connects you with breeders who have puppies available. Search our register, and let's help you find your new best friend.",
+      "At Royal Kennel Club Pet Insurance, we want you to focus on getting the best possible treatment for your dog without worrying about the cost."
+    ],
+    "ckc_text": {
+      "Summary": "A medium sized dog, the Barbet is characterized by a weather-resistant, thick, profuse and woolly coat, and a distinctive beard that gave the breed its name.",
+      "Origin": "The Barbet is a very ancient breed of French origin, appearing in works as early as the 16th century. A rustic breed and an agile athlete, its propensity for water, plus the ability to point and retrieve, led to their development as a waterfowl gun dog over the centuries. The Barbet has been used to locate, flush and retrieve birds. A versatile breed, the Barbet temperament is suitable for a variety of pursuits beyond hunting. Barbets also excel as service and therapy dogs, in performance events and as family companions",
+      "Temperament": "Responsive and intelligent, the Barbet is friendly and non-aggressive. This shaggy, versatile sporting dog is reputed to be a wonderful and devoted family pet that dotes on children and gets along well with other animals.",
+      "Activity Level": "Vigorous and tough, the Barbet enjoys regular challenging exercise such as swimming, retrieving, hunting, hiking and performance activities such as agility.",
+      "Coat": "The thick coat covers the body and is long, woolly, and curly. The hair on the head reaches down to the nose and obscures the eyes. A thick beard and moustache completes the appealing picture.",
+      "Colour": "Black, Black, white markings, Chestnut brown, Chestnut brown, white markings, Fawn, Grey, White, White & black, White, chestnut patches",
+      "Grooming": "The Barbet’s coat is a high-maintenance one. It mats easily, especially if the dog swims often. Regular brushing and combing are a must.",
+      "Training, Socialization & Breed Specific Traits": "Because they are so close to their families, Barbets can become anxious if they are not trained at staying alone, early in their life.",
+      "Health": "Some barbets are carriers of the recessive gene for the PRA (Progressive retinal atrophy), as well as for the Color dilution alopecia (CDA). All breeding dogs have to be tested for these two genes to ensure no offspring is born with the potential diseases. There has been some concerns also for the von Willebrand’s disease (vWD) type 1."
+    },
+    "akc_text": {
+      "Summary": "An archetypic water dog of France, the Barbet is a rustic breed of medium size and balanced proportions who appears in artwork as early as the 16th century. In profile, the Barbet is slightly rectangular with a substantial head and long, sweeping tail. He has a long, dense covering of curly hair and a distinctive […]",
+      "Coat": "The coat of the Barbet is his defining characteristic. Profuse hair covers the whole body evenly with thick, natural curls that range from large and loose to tight, smaller curls. The hair on the top of the head reaches the bridge of the nose. He has a distinctive beard. Ears are covered in long hair. The coat is shown in as natural a state as possible; clean and free from mats. The hair is to retain curl. While scissoring is necessary to keep him neat, excessive sculpting and shaping is to be penalized. Color - All shades of black, gray, brown, fawn; with or without white markings. Pied (primarily white with all shades of black, gray, brown, fawn markings).",
+      "General Appearance": "An archetypic water dog of France, the Barbet is a rustic breed of medium size and balanced proportions which appears in works as early as the 16th century. In profile, the Barbet is slightly rectangular with a substantial head and long, sweeping tail. He has a long, dense covering of curly hair and a distinctive beard (French barbe), which gives the breed its name. An agile athlete, the Barbet has been used primarily to locate, flush, and retrieve birds. He has a cheerful disposition; very social and loyal. Size - Height at the withers: Dogs 21 to 24.5 inches, Bitches 19 to 22.5 inches. Weight in proportion to height. Proportions - Measured from point of shoulder to buttocks and withers to ground, the Barbet is slightly longer than tall. Exact proportion is not as important as balance. Substance - Neither coarse nor refined, the Barbet is solidly built with adequate bone to perform his tasks as a true sporting dog."
+    }
+  },
+  "_review_notes": "W1 2026-12-24: height fixed to FCI 53-65 cm with the stated 1 cm tolerance ([52, 66]); weight stays AKC (FCI gives none). Origin \"at least the 1700s\" (RKC) vs 16th century (FCI/AKC); used FCI. Agent review 2026-12-24: 0 fixed, 0 removed, 0 conflicts resolved. All items match their sources."
+}

@@ -1,0 +1,89 @@
+{
+  "id": "polish_greyhound",
+  "status": "verified",
+  "reviewed_by": "JihongPark-dev (owner sign-off after agent line-by-line review, D-012/D-028/D-034)",
+  "reviewed_on": "2026-12-24",
+  "sources": {
+    "fci": {
+      "title": "FCI breed standard No. 333: Chart Polski",
+      "url": "https://www.fci.be/Nomenclature/Standards/333g10-en.pdf"
+    }
+  },
+  "facts": {
+    "origin": {
+      "value": "Poland",
+      "src": [
+        "fci"
+      ],
+      "auto": true
+    },
+    "bred_for": {
+      "value": "Sighthound for hare, fox, roe deer, bustard and even wolf",
+      "src": [
+        "fci"
+      ]
+    },
+    "height_cm": {
+      "value": [68.0, 80.0],
+      "src": [
+        "fci"
+      ],
+      "auto": true
+    },
+    "coat": {
+      "value": "Springy, fairly harsh coat of varying length, longest on the buttocks and tail underside; any colour",
+      "src": [
+        "fci"
+      ]
+    },
+    "temperament": {
+      "value": "Confident, reserved and brave; fast and tireless on the hunt",
+      "src": [
+        "fci"
+      ]
+    }
+  },
+  "health": [],
+  "fun_facts": [
+    {
+      "text": "The Chart Polski has been recorded in Poland since the 13th century and probably descends from Saluki-type Asian sighthounds.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "Its standard rejects the claim that it came from Greyhound and Borzoi crosses: the Borzoi was unknown before Ivan the Terrible's 16th-century reign.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "Old drawings and paintings show it looking the same right up to the late 19th century.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "It is sturdier than other short-haired sighthounds, built for hunting in Poland's harsh climate.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "Besides hare and fox, it was used to hunt wolves.",
+      "src": [
+        "fci"
+      ]
+    }
+  ],
+  "_review_notes": "Phase B (FCI only): Height kept at FCI [68, 80], but the standard labels 68-75 / 70-80 cm as 'ideal' and allows bigger dogs (and slightly smaller), so the range has no firm limits.\nAgent review 2026-12-24: 0 fixed, 0 removed, 1 conflict resolved. Height: a two-number range worded 'ideal' counts and unquantified bigger/smaller allowances are not tolerances (D-034), so [68, 80] stands; owner item closed.",
+  "_extracted": {
+    "fci": {
+      "brief historical summary": "The presence of the Chart Polski in Poland is attested since the 13th century; this breed goes probably back to Asiatic sighthounds of Saluki type. The Borzoi being unknown before the reign of Iwan the Terrible during the XVIth century, it is impossible, as claimed by the Russian author Sabaniejew, that the Chart Polski would be the result of interbreeding between the Greyhound and the Borzoi. The mention of the Chart Polski in the literature, especially the hunt-literature, is frequent and the iconographic representations are noticeably unvarying. This uniform general appearance in drawings and paintings proves, that, in spite of different interbreeding, the original aspect of the breed has remained unchanged up to the end of the XIXth century.",
+      "temperament": "The Polish Greyhound is self- assured, confident, reserved and brave. When hunting he is fast, very skilful and untiring. In action, he reacts quickly and brutally.",
+      "general appearance": "The Polish Greyhound is a dog of great size, powerful, muscular, definitely stronger and less fine in shape than the other short-haired sighthounds (he must not, however, be heavy nor lethargic). In his appearance, he is similar to the Asiatic greyhound who is his ancestor. The strong frame, the short-coupled body, the distinctly visible musculature and the powerful jaws show that this dog has been used for hunting in the difficult conditions of the Polish climate. The expressive eyes, with a lively and penetrating look, play an important role in the general aspect of the Polish Greyhound. IMPORTANT PROPORTION: The proportion of the length of the body in relation to the height at the withers should be 10,2-10,3: 10.",
+      "coat": "• Nose and rims of the eyelids of a pinky colour or speckled, as well as lightening of the colour of the nose and rims of eyelids in the coat colours other than blue and beige.",
+      "size and weight": "The ideal size for the female is of 68 - 75 cm at the withers, for the male is of 70 - 80 cm at the withers. Subjects bigger than the ideal size are permitted, with the condition that the typical morphology is maintained. A slightly smaller size than that given in the standard is, however, not an eliminating fault if, apart from that, the hound does not show any other faults."
+    }
+  }
+}

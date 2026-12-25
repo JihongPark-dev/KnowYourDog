@@ -1,0 +1,152 @@
+{
+  "id": "saarloos_wolfhond",
+  "status": "verified",
+  "reviewed_by": "JihongPark-dev (owner sign-off after agent line-by-line review, D-012/D-028/D-034)",
+  "reviewed_on": "2026-12-24",
+  "sources": {
+    "fci": {
+      "title": "FCI breed standard No. 311: Saarlooswolfhond",
+      "url": "https://www.fci.be/Nomenclature/Standards/311g01-en.pdf"
+    },
+    "akc": {
+      "title": "American Kennel Club: Saarloos Wolfhond breed information",
+      "url": "https://www.akc.org/dog-breeds/saarloos-wolfhond/"
+    }
+  },
+  "facts": {
+    "origin": {
+      "value": "Netherlands",
+      "src": [
+        "fci"
+      ]
+    },
+    "bred_for": {
+      "value": "Companion and house dog; not bred for a particular job",
+      "src": [
+        "fci"
+      ]
+    },
+    "height_cm": {
+      "value": [60.0, 75.0],
+      "src": [
+        "fci"
+      ],
+      "auto": true
+    },
+    "barking": {
+      "value": "low",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "grooming": {
+      "value": "low",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "energy": {
+      "value": "moderate",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "shedding": {
+      "value": "moderate",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "trainability": {
+      "value": "low",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "lifespan_years": {
+      "value": [12, 15],
+      "src": [
+        "akc"
+      ]
+    },
+    "temperament": {
+      "value": "Lively, independent, devoted to its owner and reserved with strangers",
+      "src": [
+        "fci"
+      ]
+    },
+    "coat": {
+      "value": "Wolf-like coat, profuse with a ruff in winter and lighter in summer; wolf-grey or brown with pale wolf markings",
+      "src": [
+        "fci"
+      ]
+    }
+  },
+  "health": [],
+  "fun_facts": [
+    {
+      "text": "Dutch breeder Leendert Saarloos created the breed in 1932 by crossing a German Shepherd male with a female wolf of Siberian origin.",
+      "src": [
+        "fci",
+        "akc"
+      ]
+    },
+    {
+      "text": "He felt dogs had become too humanized and wanted to bring natural qualities back into the German Shepherd.",
+      "src": [
+        "fci",
+        "akc"
+      ]
+    },
+    {
+      "text": "Some early dogs served well as guide dogs for the blind, but as wolf blood increased they proved unsuited to that work.",
+      "src": [
+        "fci",
+        "akc"
+      ]
+    },
+    {
+      "text": "First called the European Wolfdog, it was recognized in 1975 and renamed in honour of its founder.",
+      "src": [
+        "fci",
+        "akc"
+      ]
+    },
+    {
+      "text": "Its body, movement and coat all recall a wolf, and like a wolf it tends to avoid unfamiliar situations.",
+      "src": [
+        "fci",
+        "akc"
+      ]
+    },
+    {
+      "text": "It is known to obey above all its own will.",
+      "src": [
+        "fci",
+        "akc"
+      ]
+    },
+    {
+      "text": "Saarloos Wolfhonden enjoy detective work and are very good at it.",
+      "src": [
+        "akc"
+      ]
+    }
+  ],
+  "_review_notes": "W5 2026-12-24: lifespan 12-15 years added from the AKC breed data (basics.life_expectancy); the visible AKC page fields for height/weight/lifespan are empty, so a human may want to confirm. FCI spells the founder dogs Gerard van der Fransenum and Fleuri; AKC spells them Gerard von Transrhenum and Fleur (fun fact uses Fleur only). Agent review 2026-12-24: 1 fixed, 0 removed, 1 conflicts resolved. Founding fun fact no longer names the wolf (FCI \"Fleuri\" vs AKC \"Fleur\").",
+  "_extracted": {
+    "fci": {
+      "brief historical summary": "Mr. Leendert Saarloos (1884- 1969) loved nature and also loved dogs. However, he found that dogs had become too humanized and intended, as a lover of the German Shepherd Dog, to breed the natural qualities back into this breed in order to produce a better working dog. For this reason he crossed the German Shepherd Dog male, Gerard van der Fransenum, a dog of classical Prussian type, with Fleuri, a female wolf which originated from the Siberian branch of the European type (1932). Breeding back to the father gave him a basic population of animals with one quarter wolf’s blood. During the course of the following experimental phase with strict selection, a new breed, the “European Wolfsdog” evolved. As selected animals of this new breed gave good service as guide dogs for the blind, they were at first regarded as suitable for this work. Due to the increase in the proportion of wolf blood, however the useful ability, inherited from the original ancestor, Gerard, became gradually lost and it became obvious that the breed was neither well suited to being a working nor a guide dog. The legacy of Leendert Saarloos, is not a working dog, but a dog with attributes close to nature, it was recognized as a breed in 1975. At that time, the breed was named “Saarlooswolfhond” in honour of its founder. Honour to him to who honour is due.",
+      "general appearance": "The Saarlooswolfdog is a strongly built dog whose outer appearance (body build, movement and coat) are reminiscent of a wolf. His construction is balanced and he has quite long limbs without giving the appearance of being long-legged. The differences in sexual characteristics are well pronounced.",
+      "size and weight": "Height at the withers: Males 65–75 cm. Females 60–70 cm. Slight deviations upwards are permissible."
+    },
+    "akc_text": {
+      "Summary": "The AKC is the recognized and trusted expert in breed, health and training information for dogs."
+    }
+  }
+}

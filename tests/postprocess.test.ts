@@ -60,3 +60,23 @@ test('confident single breed folds tiny remainder into top slice', () => {
   assert.equal(r.shares.length, 1);
   assert.ok(Math.abs(r.shares[0].share - 1) < 1e-6);
 });
+
+test('limited-data breeds (D-035) are named only when the model is fairly sure', () => {
+  const breeds = infoFromLabels([
+    { id: 'beagle', name: 'Beagle', kind: 'breed', parents: [] },
+    { id: 'halden_hound', name: 'Halden Hound', kind: 'breed', parents: [], train_images: 20, limited: true },
+    { id: 'harrier', name: 'Harrier', kind: 'breed', parents: [] },
+  ]);
+  assert.equal(breeds[1].limited, true);
+  // Unsure (15%): the rare hound goes into "Other" instead of getting its own slice.
+  let shares = toShares([0.6, 0.15, 0.25], breeds);
+  assert.deepEqual(shares.map((s) => s.breed?.id ?? null), ['beagle', 'harrier', null]);
+  assert.ok(Math.abs(shares.reduce((s, x) => s + x.share, 0) - 1) < 1e-6);
+  // Fairly sure (55%): it is named.
+  shares = toShares([0.3, 0.55, 0.15], breeds);
+  assert.equal(shares[0].breed?.id, 'halden_hound');
+  // Top breed is an unsure limited one (22%): it isn't named; a confident breed leads instead.
+  shares = toShares([0.2, 0.22, 0.19, 0.2, 0.19], [...breeds, breeds[0], breeds[2]]);
+  assert.notEqual(shares[0].breed?.id, 'halden_hound');
+  assert.ok(!shares.some((s) => s.breed?.id === 'halden_hound'));
+});

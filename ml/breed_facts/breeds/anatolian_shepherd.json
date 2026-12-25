@@ -1,0 +1,241 @@
+{
+  "id": "anatolian_shepherd",
+  "status": "verified",
+  "reviewed_by": "JihongPark-dev (owner sign-off after agent line-by-line review, D-012/D-028/D-034)",
+  "reviewed_on": "2026-12-24",
+  "sources": {
+    "rkc": {
+      "title": "The Royal Kennel Club: Anatolian Shepherd Dog breed information",
+      "url": "https://www.royalkennelclub.com/search/breeds-a-to-z/breeds/pastoral/anatolian-shepherd-dog/"
+    },
+    "ckc": {
+      "title": "Canadian Kennel Club: Anatolian Shepherd Dog breed information",
+      "url": "https://www.ckc.ca/en/breed/anatolian-shepherd-dog/"
+    },
+    "akc": {
+      "title": "American Kennel Club: Anatolian Shepherd Dog breed information",
+      "url": "https://www.akc.org/dog-breeds/anatolian-shepherd-dog/"
+    }
+  },
+  "facts": {
+    "lifespan_years": {
+      "value": [11, 13],
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "height_cm": {
+      "value": [68.6, 73.7],
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "weight_kg": {
+      "value": [36.3, 68.0],
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "barking": {
+      "value": "moderate",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "grooming": {
+      "value": "low",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "energy": {
+      "value": "moderate",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "shedding": {
+      "value": "moderate",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "trainability": {
+      "value": "low",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "origin": {
+      "value": "Turkey (Anatolia)",
+      "src": [
+        "akc",
+        "rkc"
+      ]
+    },
+    "bred_for": {
+      "value": "Livestock guardian, bred to protect flocks from predators",
+      "src": [
+        "akc",
+        "rkc"
+      ]
+    },
+    "temperament": {
+      "value": "Calm, loyal and protective; wary of strangers",
+      "src": [
+        "akc",
+        "ckc"
+      ]
+    },
+    "coat": {
+      "value": "Short to rough coat (up to about 10 cm), thicker at the neck, over a thick undercoat",
+      "src": [
+        "akc",
+        "ckc"
+      ]
+    }
+  },
+  "health": [
+    {
+      "condition": "Recommended health screening",
+      "note": "Breeding dogs of this breed are recommended to have: Hip testing (for hip dysplasia) using the BVA/KC Hip Dysplasia Scheme. Ask the breeder for results.",
+      "src": [
+        "rkc"
+      ],
+      "auto": true
+    },
+    {
+      "condition": "Anesthesia sensitivity",
+      "note": "The breed is reported to be sensitive to anesthesia; tell your vet before any procedure.",
+      "src": [
+        "akc"
+      ]
+    },
+    {
+      "condition": "Bloat (GDV)",
+      "note": "As a large, deep-chested breed it can be affected by bloat; the AKC page says it is not common, but owners should know the signs.",
+      "src": [
+        "akc",
+        "ckc"
+      ]
+    },
+    {
+      "condition": "Entropion",
+      "note": "Good breeders screen for inward-rolling eyelids, which can be corrected surgically.",
+      "src": [
+        "akc"
+      ]
+    },
+    {
+      "condition": "Hip and elbow dysplasia",
+      "note": "The Canadian Kennel Club lists these as concerns and says breeding dogs should be screened.",
+      "src": [
+        "ckc"
+      ]
+    }
+  ],
+  "fun_facts": [
+    {
+      "text": "In Turkey it is known as Coban Kopegi, meaning \"shepherd's dog.\"",
+      "src": [
+        "akc",
+        "ckc"
+      ]
+    },
+    {
+      "text": "Assyrian carvings from around 2000 BC show large dogs of a similar type.",
+      "src": [
+        "akc",
+        "ckc"
+      ]
+    },
+    {
+      "text": "Before World War II, the US Department of Agriculture imported a pair for a secret \"Sheepdog Project.\"",
+      "src": [
+        "akc"
+      ]
+    },
+    {
+      "text": "US Navy Lt. Robert Ballard brought a pair home from Turkey and bred his first litter in 1970, founding American stock.",
+      "src": [
+        "akc"
+      ]
+    },
+    {
+      "text": "Since 1994, Namibia's Cheetah Conservation Fund has encouraged ranchers to use Anatolians so fewer cheetahs are killed.",
+      "src": [
+        "akc"
+      ]
+    },
+    {
+      "text": "Working Anatolians guard all kinds of stock, from sheep and goats to llamas and even ostriches.",
+      "src": [
+        "akc"
+      ]
+    },
+    {
+      "text": "It is said to stay motionless for hours watching the flock, then burst into surprising speed.",
+      "src": [
+        "ckc"
+      ]
+    },
+    {
+      "text": "Anatolians have appeared in films including 'Cats and Dogs' and 'Kate and Leopold.'",
+      "src": [
+        "akc"
+      ]
+    }
+  ],
+  "_extracted": {
+    "rkc": {
+      "Size": "Large",
+      "Exercise": "More than 2 hours per day",
+      "Grooming": "More than once a week",
+      "Coat length": "Short",
+      "Sheds": "Yes",
+      "Lifespan": "Over 10 years",
+      "Town or country": "Country"
+    },
+    "rkc_text": [
+      "A native of Turkey, The Anatolian Shepherd was developed as a flock guard and lived a nomadic life with his master, travelling great distances across the Central Anatolian Plateau. They lived outdoors all year in very hot summers and freezing winters. The breed was developed with the physical qualities to survive; he is hardy and agile loyal to his master, naturally independent and wary of strangers.",
+      "The Pastoral Group consists of herding dogs that are associated with working cattle, sheep, reindeer and other cloven footed animals.",
+      "Usually this type of dog has a weatherproof double coat to protect it from the elements when working in severe conditions. Breeds such as the Collie family, Old English Sheepdogs and Samoyeds who have been herding reindeer for centuries are but a few included in this group.",
+      "Category 0: Breeds with no NBS colour registration options. Read more about Colour Watch.",
+      "Non-breed-standard colour means that the colour is not accepted within the breed standard and whilst some dogs within the breed may be this colour it is advised to only select a dog that fits within the breed standards for all points.",
+      "Colour is only one consideration when picking a breed or individual dog, health and temperament should always be a priority over colour.",
+      "You can also view the inbreeding coefficient calculation for a puppy's parents, or for a dog you're thinking of breeding from.",
+      "You can read more about the breeding for health framework here, and watch this space as we update and progress this framework to apply to your breed",
+      "Currently no points of concern specific to this breed have been identified for special attention by judges, other than those covered routinely by The Kennel Club's breed standard.",
+      "There are not currently any additional breed specific restrictions in place for this breed.",
+      "Looking for an Anatolian Shepherd Dog? Explore our list of puppies and rescue dogs for sale near you.",
+      "Use our Find a Club service to locate a breed club who can offer support and advice for the breed you're interested in.",
+      "The Royal Kennel Club's Find a Puppy service connects you with breeders who have puppies available. Search our register, and let's help you find your new best friend.",
+      "At Royal Kennel Club Pet Insurance, we want you to focus on getting the best possible treatment for your dog without worrying about the cost."
+    ],
+    "ckc_text": {
+      "Summary": "The Anatolian Shepherd Dog may have come from the Himalayas when the Turks migrated from central Asia to what is now Turkey.",
+      "Origin": "The Anatolian Shepherd Dog may have come from the Himalayas when the Turks migrated from central Asia to what is now Turkey. Depictions of similar dogs dating back to 2000 bc can be seen in bas reliefs from Assyria. Because of their isolated existence, the breed has changed little over the centuries. The Anatolian, known in Turkey as Coban Kopegi, is a livestock guardian dog par excellence.",
+      "Temperament": "A fiercely loyal guard dog, the Anatolian adopts a possessive attitude toward family, property and livestock. He is calm, intelligent, confident and alert. Most Anatolians are slightly suspicious of strangers and reserved when in public. Owners stress that the dogs must be socialized from puppyhood. Though they may be patient and protective of children, they should always be supervised around youngsters because of their propensity for rough-and-tumble play.",
+      "Activity Level": "Reputed to be an energy-efficient breed, the Anatolian may remain motionless for hours while keeping an eye on the flocks, but can accelerate to an astounding burst of speed when necessary.",
+      "Coat": "The coat ranges in length from short to rough – approximately 4 in (10 cm) in length – and is usually longer and thicker at the neck and mane. The breed carries a thick and soft undercoat beneath the coarser outer coat.",
+      "Colour": "Biscuit, Brindle, Fawn, Fawn with black mask, Red fawn, White",
+      "Grooming": "The coat requires little care except during the twice-yearly shedding when a thorough brushing is needed.",
+      "Training, Socialization & Breed Specific Traits": "Anatolians should only be considered for guardian type jobs. They are not suitable for a first time pet owner and need to have a purpose to feel content. They are not social with anyone or anything outside of their circle and require a formal introduction.",
+      "Health": "The Anatolian Shepherd Dog is a rather healthy breed with minimal health concerns but given their size and deep cheat they are predisposed to GDV/ Bloat. Hip and elbow dysplasia are concerns in this breed and therefore screening is required for breeding stock."
+    },
+    "akc_text": {
+      "Summary": "An Anatolian Shepherd Dog is a rugged, imposing flock guardian of ancient lineage. Protective and territorial, but also intelligent, patient, and profoundly loyal, these muscular avengers are prized as working guard dogs without equal.",
+      "Coat": "Short (one inch minimum, not tight) to Rough (approximately 4 inches in length) with neck hair slightly longer. Somewhat longer and thicker at the neck and mane. A thick undercoat is common to all. Feathering may occur on the ear fringes, legs, breeching, and tail.",
+      "General Appearance": "Large, rugged, powerful and impressive, possessing great endurance and agility. Developed through a set of very demanding circumstances for a purely utilitarian purpose; he is a working guard dog without equal, with a unique ability to protect livestock. General impression - Appears bold, but calm, unless challenged. He possesses size, good bone, a well-muscled torso with a strong head. Reserve out of its territory is acceptable. Fluid movement and even temperament is desirable."
+    }
+  },
+  "_review_notes": "W1 2026-12-24: AKC height is one value per sex (29 in male, 27 in female); AKC About text says \"between 27 and 29 inches\", so the both-sex range is kept - human to confirm. Bloat: AKC says not common, CKC says predisposed; worded to show both. Agent review 2026-12-24: 1 fixed, 0 removed, 0 conflicts resolved. CKC \"reputed\" hedge restored on the motionless fun fact. Hip dysplasia: AKC says not common, CKC lists it as a concern; both entries kept with their sources."
+}

@@ -1,0 +1,168 @@
+{
+  "id": "volpino_italiano",
+  "status": "verified",
+  "reviewed_by": "JihongPark-dev (owner sign-off after agent line-by-line review, D-012/D-028/D-034)",
+  "reviewed_on": "2026-12-24",
+  "sources": {
+    "fci": {
+      "title": "FCI breed standard No. 195: Volpino Italiano",
+      "url": "https://www.fci.be/Nomenclature/Standards/195g05-en.pdf"
+    },
+    "akc": {
+      "title": "American Kennel Club: Volpino Italiano breed information",
+      "url": "https://www.akc.org/dog-breeds/volpino-italiano/"
+    }
+  },
+  "facts": {
+    "origin": {
+      "value": "Italy",
+      "src": [
+        "fci"
+      ],
+      "auto": true
+    },
+    "bred_for": {
+      "value": "Small spitz kept as a watchdog and companion",
+      "src": [
+        "fci"
+      ]
+    },
+    "lifespan_years": {
+      "value": [12, 15],
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "height_cm": {
+      "value": [25.0, 30.0],
+      "src": [
+        "fci"
+      ]
+    },
+    "weight_kg": {
+      "value": [3.6, 7.3],
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "barking": {
+      "value": "low",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "grooming": {
+      "value": "low",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "energy": {
+      "value": "moderate",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "shedding": {
+      "value": "low",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "trainability": {
+      "value": "moderate",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "temperament": {
+      "value": "Lively, happy, playful and devoted to its family",
+      "src": [
+        "fci"
+      ]
+    },
+    "coat": {
+      "value": "Long, harsh, stand-off coat with a full collar and plumed tail; white, red or black",
+      "src": [
+        "fci"
+      ]
+    }
+  },
+  "health": [
+    {
+      "condition": "Recommended health screening",
+      "note": "The AKC says parents of US-born Volpini are DNA tested for primary lens luxation (PLL). Ask the breeder for results.",
+      "src": [
+        "akc"
+      ]
+    }
+  ],
+  "fun_facts": [
+    {
+      "text": "'Volpino' means 'little fox' in Italian.",
+      "src": [
+        "akc"
+      ]
+    },
+    {
+      "text": "The FCI says the Volpino was Michelangelo's dog.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "A Volpino appears in Vittore Carpaccio's 1502 Venetian painting of the vision of St Augustine.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "In the 1700s it rode with the carters of Tuscany and Lazio, loudly announcing any strangers on the road.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "On Italian farms it would bark at intruders and predators to wake the big guard mastiffs.",
+      "src": [
+        "akc"
+      ]
+    },
+    {
+      "text": "Loved by nobles and poor families alike, it is a relative, not a descendant, of the German Spitz.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "The breed vanished after the early 1900s until a few white dogs turned up in 1968; registrations restarted in 1972.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "American Eskimo Dog breeders once crossed in Volpini to try to create a toy-sized Eskie.",
+      "src": [
+        "akc"
+      ]
+    }
+  ],
+  "_review_notes": "W6 2026-12-24: height_cm switched from AKC to FCI (27-30/25-28 cm -> [25, 30]) per D-028. AKC rates barking 1 (low) although club text calls the breed very vocal; level kept per D-028 rule. Agent review 2026-12-24: 1 fixed, 0 removed, 0 conflicts resolved. Eskie cross: AKC says 'in an effort to', not that it succeeded.",
+  "_extracted": {
+    "fci": {
+      "brief historical summary": "The Volpino is one of the descendants of the European Spitz that already existed in the central region of our continent since the Bronze Age and of which skeleton fossils have been discovered around the foundation piles of the dwellings on stilts. So the Volpino goes back to the same ancestors as the German Spitz of which he is not a descendant, but a relative. He has been bred in Italy since immemorial times and has been idolized in the palaces of the noblemen as well as in the hovels of the common people, where he was especially appreciated because of his instinct of guard and vigilance. Work by Vittore Carpaccio from 1502 shows a Volpino in the Venetian painting, The vision of St Austin . Volpino was the dog of Michelangelo, and in the 18 th century, the tireless companion of the carters of Tuscany and Latium, always ready to noisily announce any strangers met on the roads. The standard was written in 1913 and the breed was fairly popular during the first part of the 20 th century but then it disappeared. Some white specimens appeared again in 1968 and the Volpino were registered again in 1972. Even the earlier well-known red colour is seen again.",
+      "temperament": "Very attached to his environment and his family, with exuberant temperament, lively, happy and playful.",
+      "general appearance": "Small sized dog of Spitz type, compact, harmonious, with a long stand-off coat."
+    },
+    "akc_text": {
+      "Summary": "The Volpino Italiano is a diverse breed. They love to run and do agility, but when done, will jump up on your lap and lay there the rest of the day."
+    }
+  }
+}

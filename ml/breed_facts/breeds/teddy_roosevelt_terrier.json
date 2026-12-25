@@ -1,0 +1,147 @@
+{
+  "id": "teddy_roosevelt_terrier",
+  "status": "verified",
+  "reviewed_by": "JihongPark-dev (owner sign-off after agent line-by-line review, D-012/D-028/D-034)",
+  "reviewed_on": "2026-12-24",
+  "sources": {
+    "akc": {
+      "title": "American Kennel Club: Teddy Roosevelt Terrier breed information",
+      "url": "https://www.akc.org/dog-breeds/teddy-roosevelt-terrier/"
+    }
+  },
+  "facts": {
+    "lifespan_years": {
+      "value": [14, 16],
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "height_cm": {
+      "value": [20.3, 35.6],
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "weight_kg": {
+      "value": [3.6, 11.3],
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "barking": {
+      "value": "moderate",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "grooming": {
+      "value": "low",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "energy": {
+      "value": "moderate",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "shedding": {
+      "value": "moderate",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "trainability": {
+      "value": "moderate",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "origin": {
+      "value": "United States",
+      "src": [
+        "akc"
+      ]
+    },
+    "bred_for": {
+      "value": "Farm terrier, bred to clear homes and farms of rats, mice and squirrels",
+      "src": [
+        "akc"
+      ]
+    },
+    "temperament": {
+      "value": "Lively, friendly, loyal and bold; reserved with strangers",
+      "src": [
+        "akc"
+      ]
+    },
+    "coat": {
+      "value": "Low-maintenance coat that sheds seasonally and needs only weekly brushing",
+      "src": [
+        "akc"
+      ]
+    }
+  },
+  "health": [
+    {
+      "condition": "Recommended health screening",
+      "note": "The breed club recommends testing breeding dogs for primary lens luxation (PLL) and chondrodystrophy (CDDY), plus patella and cardiac exams. Ask the breeder for results.",
+      "src": [
+        "akc"
+      ]
+    }
+  ],
+  "fun_facts": [
+    {
+      "text": "It honours President Teddy Roosevelt, who is believed to have kept ratting terriers like it.",
+      "src": [
+        "akc"
+      ]
+    },
+    {
+      "text": "It began as the short-legged 'Type B' Rat Terrier; breeders split it into its own breed in the 1990s.",
+      "src": [
+        "akc"
+      ]
+    },
+    {
+      "text": "It was developed in America in the mid-to-late 1800s to rid homes and farms of vermin and to play with the children.",
+      "src": [
+        "akc"
+      ]
+    },
+    {
+      "text": "Its likely ancestors include the Smooth Fox Terrier, Manchester Terrier, Beagle, Whippet, Italian Greyhound and the extinct White English Terrier.",
+      "src": [
+        "akc"
+      ]
+    },
+    {
+      "text": "With its keen nose, it has been used to find black truffles growing inches underground.",
+      "src": [
+        "akc"
+      ]
+    },
+    {
+      "text": "A series of children's books by Helen Powell White stars 'Percy', a Teddy Roosevelt Terrier.",
+      "src": [
+        "akc"
+      ]
+    }
+  ],
+  "_review_notes": "W6 2026-12-24: AKC is the only source; no FCI/RKC/CKC standard. coat kept general because AKC gives no coat description beyond care. Agent review 2026-12-24: 1 fixed, 0 removed, 0 conflicts resolved. Reworded copied naming phrase.",
+  "_extracted": {
+    "akc_text": {
+      "Summary": "The Teddy Roosevelt Terrier is a lively, friendly, affectionate dog with his family but can be somewhat of a one-person dog. With his strong protective nature and well-developed pack instincts, the Teddy Roosevelt Terrier gets along well with children (when raised with them), cats, and other dogs. He is a bold, tenacious hunter with seemingly unlimited energy whose […]"
+    }
+  }
+}

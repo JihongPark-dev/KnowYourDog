@@ -1,0 +1,339 @@
+{
+  "_about": "What dog would you be? (D-032). Hand-written quiz content; answers map to breed trait levels from assets/data/breed_facts.json (1 = low, 2 = moderate, 3 = high; size 1 small, 2 medium, 3 large). Just for fun: never claims science. Pool = one breed per distinct trait profile, so every result is reachable (tests/quiz.test.ts).",
+  "version": 1,
+  "disclaimer": "Just for fun! Your result is a playful match between your answers and breed traits, not a personality test.",
+  "weights": {
+    "energy": 1.5,
+    "trainability": 1,
+    "barking": 1,
+    "grooming": 1,
+    "shedding": 1,
+    "size": 1.25
+  },
+  "questions": [
+    {
+      "id": "weekend",
+      "trait": "energy",
+      "text": "Your perfect Saturday?",
+      "answers": [
+        {
+          "text": "Blanket, snacks, a long nap",
+          "value": 1
+        },
+        {
+          "text": "A stroll to a café, then home",
+          "value": 2
+        },
+        {
+          "text": "A hike, a run, then another hike",
+          "value": 3
+        }
+      ]
+    },
+    {
+      "id": "learning",
+      "trait": "trainability",
+      "text": "Someone shows you a new board game. You…",
+      "answers": [
+        {
+          "text": "Make up your own rules",
+          "value": 1
+        },
+        {
+          "text": "Learn it if it looks fun",
+          "value": 2
+        },
+        {
+          "text": "Read the rulebook and master it",
+          "value": 3
+        }
+      ]
+    },
+    {
+      "id": "chat",
+      "trait": "barking",
+      "text": "In the group chat, you are…",
+      "answers": [
+        {
+          "text": "The quiet one who reacts with emoji",
+          "value": 1
+        },
+        {
+          "text": "Chatty when it matters",
+          "value": 2
+        },
+        {
+          "text": "First to reply, voice notes included",
+          "value": 3
+        }
+      ]
+    },
+    {
+      "id": "getting_ready",
+      "trait": "grooming",
+      "text": "Getting ready to go out takes you…",
+      "answers": [
+        {
+          "text": "Five minutes, done",
+          "value": 1
+        },
+        {
+          "text": "About twenty minutes",
+          "value": 2
+        },
+        {
+          "text": "A full routine; looking good matters",
+          "value": 3
+        }
+      ]
+    },
+    {
+      "id": "mess",
+      "trait": "shedding",
+      "text": "A little mess around the house is…",
+      "answers": [
+        {
+          "text": "Not okay; everything in its place",
+          "value": 1
+        },
+        {
+          "text": "Fine, within reason",
+          "value": 2
+        },
+        {
+          "text": "Part of a happy life",
+          "value": 3
+        }
+      ]
+    },
+    {
+      "id": "presence",
+      "trait": "size",
+      "text": "Your vibe in a room?",
+      "answers": [
+        {
+          "text": "Small, quick and everywhere at once",
+          "value": 1
+        },
+        {
+          "text": "Just the right amount of you",
+          "value": 2
+        },
+        {
+          "text": "Big presence, big hugs",
+          "value": 3
+        }
+      ]
+    }
+  ],
+  "pool": [
+    {
+      "id": "labrador_retriever",
+      "name": "Labrador Retriever"
+    },
+    {
+      "id": "golden_retriever",
+      "name": "Golden Retriever"
+    },
+    {
+      "id": "french_bulldog",
+      "name": "French Bulldog"
+    },
+    {
+      "id": "standard_poodle",
+      "name": "Standard Poodle"
+    },
+    {
+      "id": "miniature_poodle",
+      "name": "Miniature Poodle"
+    },
+    {
+      "id": "english_bulldog",
+      "name": "English Bulldog"
+    },
+    {
+      "id": "beagle",
+      "name": "Beagle"
+    },
+    {
+      "id": "rottweiler",
+      "name": "Rottweiler"
+    },
+    {
+      "id": "dachshund",
+      "name": "Dachshund"
+    },
+    {
+      "id": "german_shorthaired_pointer",
+      "name": "German Shorthaired Pointer"
+    },
+    {
+      "id": "pembroke_welsh_corgi",
+      "name": "Pembroke Welsh Corgi"
+    },
+    {
+      "id": "australian_shepherd",
+      "name": "Australian Shepherd"
+    },
+    {
+      "id": "cavalier",
+      "name": "Cavalier King Charles Spaniel"
+    },
+    {
+      "id": "boxer",
+      "name": "Boxer"
+    },
+    {
+      "id": "miniature_schnauzer",
+      "name": "Miniature Schnauzer"
+    },
+    {
+      "id": "great_dane",
+      "name": "Great Dane"
+    },
+    {
+      "id": "shih_tzu",
+      "name": "Shih Tzu"
+    },
+    {
+      "id": "siberian_husky",
+      "name": "Siberian Husky"
+    },
+    {
+      "id": "bernese_mountain_dog",
+      "name": "Bernese Mountain Dog"
+    },
+    {
+      "id": "pomeranian",
+      "name": "Pomeranian"
+    },
+    {
+      "id": "boston_terrier",
+      "name": "Boston Terrier"
+    },
+    {
+      "id": "havanese",
+      "name": "Havanese"
+    },
+    {
+      "id": "shetland_sheepdog",
+      "name": "Shetland Sheepdog"
+    },
+    {
+      "id": "cocker_spaniel",
+      "name": "Cocker Spaniel"
+    },
+    {
+      "id": "border_collie",
+      "name": "Border Collie"
+    },
+    {
+      "id": "basset_hound",
+      "name": "Basset Hound"
+    },
+    {
+      "id": "chihuahua",
+      "name": "Chihuahua"
+    },
+    {
+      "id": "maltese",
+      "name": "Maltese"
+    },
+    {
+      "id": "collie",
+      "name": "Collie"
+    },
+    {
+      "id": "newfoundland",
+      "name": "Newfoundland"
+    },
+    {
+      "id": "shiba_inu",
+      "name": "Shiba Inu"
+    },
+    {
+      "id": "bichon_frise",
+      "name": "Bichon Frise"
+    },
+    {
+      "id": "pug",
+      "name": "Pug"
+    },
+    {
+      "id": "akita",
+      "name": "Akita"
+    },
+    {
+      "id": "whippet",
+      "name": "Whippet"
+    },
+    {
+      "id": "greyhound",
+      "name": "Greyhound"
+    },
+    {
+      "id": "jack_russell_terrier",
+      "name": "Jack Russell Terrier"
+    },
+    {
+      "id": "papillon",
+      "name": "Papillon"
+    },
+    {
+      "id": "alaskan_malamute",
+      "name": "Alaskan Malamute"
+    },
+    {
+      "id": "australian_cattle_dog",
+      "name": "Australian Cattle Dog"
+    },
+    {
+      "id": "westie",
+      "name": "West Highland White Terrier"
+    },
+    {
+      "id": "bloodhound",
+      "name": "Bloodhound"
+    },
+    {
+      "id": "italian_greyhound",
+      "name": "Italian Greyhound"
+    },
+    {
+      "id": "chow_chow",
+      "name": "Chow Chow"
+    },
+    {
+      "id": "great_pyrenees",
+      "name": "Great Pyrenees"
+    },
+    {
+      "id": "old_english_sheepdog",
+      "name": "Old English Sheepdog"
+    },
+    {
+      "id": "lhasa_apso",
+      "name": "Lhasa Apso"
+    },
+    {
+      "id": "basenji",
+      "name": "Basenji"
+    },
+    {
+      "id": "afghan_hound",
+      "name": "Afghan Hound"
+    },
+    {
+      "id": "borzoi",
+      "name": "Borzoi"
+    },
+    {
+      "id": "leonberger",
+      "name": "Leonberger"
+    },
+    {
+      "id": "brittany",
+      "name": "Brittany"
+    }
+  ]
+}

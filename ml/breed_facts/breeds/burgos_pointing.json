@@ -1,0 +1,69 @@
+{
+  "id": "burgos_pointing",
+  "status": "verified",
+  "reviewed_by": "JihongPark-dev (owner sign-off after agent line-by-line review, D-012/D-028/D-034)",
+  "reviewed_on": "2026-12-24",
+  "sources": {
+    "fci": {
+      "title": "FCI breed standard No. 90: Perdiguero De Burgos",
+      "url": "https://www.fci.be/Nomenclature/Standards/090g07-en.pdf"
+    }
+  },
+  "facts": {
+    "origin": {
+      "value": "Spain",
+      "src": [
+        "fci"
+      ],
+      "auto": true
+    },
+    "bred_for": {
+      "value": "Pointing and retrieving dog for fur and feather, any terrain",
+      "src": [
+        "fci"
+      ]
+    },
+    "height_cm": {
+      "value": [59.0, 67.0],
+      "src": [
+        "fci"
+      ],
+      "auto": true
+    },
+    "temperament": {
+      "value": "Calm, balanced, docile and intelligent",
+      "src": [
+        "fci"
+      ]
+    },
+    "coat": {
+      "value": "Short, smooth, dense coat; white and liver mixed into marbled, roan or speckled patterns",
+      "src": [
+        "fci"
+      ]
+    }
+  },
+  "health": [],
+  "fun_facts": [
+    {
+      "text": "Though mostly used on small game, it will also take on big game, where it shows great courage.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "Its standard notes a strong difference between the sexes: males are fairly uniform, while females vary more in size and are much finer.",
+      "src": [
+        "fci"
+      ]
+    }
+  ],
+  "_review_notes": "B00 writer 2026-12-24 (Phase B, FCI-only): height kept (FCI males 62-67, bitches 59-64). The FCI standard has no history section: 1 fun fact. No AKC page, so lifespan left out (D-028); levels left out (no AKC/RKC ratings). Agent review 2026-12-24 (R-B00): 0 fixed, 0 removed, 0 conflicts resolved; 1 fun fact added (sex dimorphism, FCI size section). FCI has no history section, so 2 fun facts is the most the source supports.",
+  "_extracted": {
+    "fci": {
+      "temperament": "Robust, balanced, calm and sedate he is an excellent pointing dog, specializing in hunting feathered and small game. With his soft, very noble expression, it is a breed with an excellent temperament, docility and intelligence. HEAD General appearance: Large and powerful with a well developed skull, a strong foreface and muzzle, and hanging corkscrew ears. The cranial-facial ensemble seen from above must be moderately rectangular with progressive diminution towards the nose, without however giving an appearance of a pointed muzzle. The relation between the length of the skull and that of the muzzle is of 6 to 5. The cranial-facial axes are divergent. CRANIAL REGION: Skull: Broad, strong, rounded, convex in profile, with a well marked median furrow and a slightly marked occipital crest. Superciliary arches pronounced. Stop: Gentle slope, only slightly marked. FACIAL REGION: Nose: Dark brown, wet, large and wide with open nostrils. Muzzle: Straight in profile or very slightly convex towards the nose. Broad in its entire length, must not give the impression of being pointed. Broad nasal bridge. Lips: Hanging without being limp. Upper lip should well cover the lower lip. The lower lip forms a well defined labial corner (commissure). The mucous membranes must be dark brown. Jaws/Teeth: Teeth solid, white and sound. Scissor bite. All premolars must be present. EYES: Medium size, almond shaped; colour preferably dark hazel with a noble and soft expression sometimes giving the impress",
+      "general appearance": "Hunting dog of good size, well balanced and of medium proportions. With a well developed head and pendulous ears, a compact body and solid legs; short coat. Of medium frame the length of the body should possibly be the same as the height at the withers. In stance and in movement balance in proportions and functional harmony are desired.",
+      "size and weight": "Height at the withers: Males: 62-67 cm. Bitches: 59-64 cm. This breed shows a high degree of dimorphism, the males being more homogenous and the females of more variable sizes and much finer in general."
+    }
+  }
+}

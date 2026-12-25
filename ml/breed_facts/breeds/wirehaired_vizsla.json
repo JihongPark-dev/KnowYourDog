@@ -1,0 +1,232 @@
+{
+  "id": "wirehaired_vizsla",
+  "status": "verified",
+  "reviewed_by": "JihongPark-dev (owner sign-off after agent line-by-line review, D-012/D-028/D-034)",
+  "reviewed_on": "2026-12-24",
+  "sources": {
+    "fci": {
+      "title": "FCI breed standard No. 239: Drótzörü  Magyar Vizsla",
+      "url": "https://www.fci.be/Nomenclature/Standards/239g07-en.pdf"
+    },
+    "rkc": {
+      "title": "The Royal Kennel Club: Wirehaired Vizsla breed information",
+      "url": "https://www.royalkennelclub.com/search/breeds-a-to-z/breeds/gundog/hungarian-wirehaired-vizsla/"
+    },
+    "ckc": {
+      "title": "Canadian Kennel Club: Wirehaired Vizsla breed information",
+      "url": "https://www.ckc.ca/en/breed/wire-haired-vizsla/"
+    },
+    "akc": {
+      "title": "American Kennel Club: Wirehaired Vizsla breed information",
+      "url": "https://www.akc.org/dog-breeds/wirehaired-vizsla/"
+    }
+  },
+  "facts": {
+    "origin": {
+      "value": "Hungary",
+      "src": [
+        "fci"
+      ],
+      "auto": true
+    },
+    "bred_for": {
+      "value": "Versatile gundog for field, forest and water, built for cold weather and rough ground",
+      "src": [
+        "fci",
+        "akc"
+      ]
+    },
+    "lifespan_years": {
+      "value": [12, 14],
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "height_cm": {
+      "value": [54.0, 64.0],
+      "src": [
+        "fci"
+      ]
+    },
+    "weight_kg": {
+      "value": [20.4, 29.5],
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "barking": {
+      "value": "moderate",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "grooming": {
+      "value": "low",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "energy": {
+      "value": "high",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "shedding": {
+      "value": "moderate",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "trainability": {
+      "value": "high",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "temperament": {
+      "value": "Affectionate, gentle, lively and eager to please; sensitive to harsh handling",
+      "src": [
+        "fci",
+        "akc"
+      ]
+    },
+    "coat": {
+      "value": "Dense, wiry outer coat 2-3 cm long over a water-repellent undercoat, with beard and eyebrows; russet gold",
+      "src": [
+        "fci"
+      ]
+    }
+  },
+  "health": [
+    {
+      "condition": "Recommended health screening",
+      "note": "Breeding dogs of this breed are recommended to have: DNA test for hyperuricosuria (HUU); Elbow testing (for elbow dysplasia) using the BVA/RKC Elbow Dysplasia Scheme; Hip testing (for hip dysplasia) using the BVA/RKC Hip Dysplasia Scheme. Ask the breeder for results.",
+      "src": [
+        "rkc"
+      ],
+      "auto": true
+    },
+    {
+      "condition": "Recommended health screening",
+      "note": "The AKC says responsible breeders screen for hyperuricosuria, hip and elbow dysplasia, subaortic stenosis, glaucoma, progressive retinal atrophy and cataracts. Ask the breeder for results.",
+      "src": [
+        "akc"
+      ]
+    }
+  ],
+  "fun_facts": [
+    {
+      "text": "Hungarian hunters and falconers wanted a Vizsla with a sturdier frame and thicker coat for cold weather and punishing terrain.",
+      "src": [
+        "akc"
+      ]
+    },
+    {
+      "text": "It was created in the 1930s by crossing the smooth Vizsla with the German Wirehaired Pointer.",
+      "src": [
+        "fci",
+        "akc"
+      ]
+    },
+    {
+      "text": "Breeders kept only the wire-coated puppies and bred them back to smooth Vizslas to keep the golden-rust colour.",
+      "src": [
+        "ckc"
+      ]
+    },
+    {
+      "text": "It was recognised in Hungary in 1950, by the FCI in 1963 and by the Canadian Kennel Club in 1978.",
+      "src": [
+        "ckc"
+      ]
+    },
+    {
+      "text": "The first three-generation Wirehaired Vizsla ever shown was Dia de Selle, in Hungary on June 6, 1943.",
+      "src": [
+        "akc"
+      ]
+    },
+    {
+      "text": "The first field tests just for Wirehaired Vizslas, held in 1976, drew 26 dogs.",
+      "src": [
+        "akc"
+      ]
+    },
+    {
+      "text": "It became the AKC's 180th breed in 2014.",
+      "src": [
+        "akc"
+      ]
+    },
+    {
+      "text": "A 'wash and wear' dog, it usually needs no more than a wipe with a damp cloth between baths.",
+      "src": [
+        "akc"
+      ]
+    },
+    {
+      "text": "The AKC standard says dogs shown in hard working condition, field scars included, should not be penalised.",
+      "src": [
+        "akc"
+      ]
+    }
+  ],
+  "_review_notes": "W6 2026-12-24: height_cm switched from AKC to FCI (58-64/54-60 cm -> [54, 64]) per D-028. Date conflict: FCI/AKC say the breed was created in the 1930s; RKC says the first cross was in 1904; CKC says early 1900s. Fun facts avoid the start date. Agent review 2026-12-24: 2 fixed, 0 removed, 1 conflict resolved. Creation date settled FCI-wins (1930s, AKC agrees; RKC 1904 / CKC early 1900s not used); paraphrased 'honorable scars' quote.",
+  "_extracted": {
+    "fci": {
+      "brief historical summary": "The Hungarian Wire-Haired Vizsla was created by cross-breeding the Hungarian Short-Haired Vizsla with the German Wire-Haired Pointer during the 1930‘s. His breed characteristics are identical with those of the Hungarian Short- Haired Vizsla.",
+      "temperament": "An affectionate and intelligent dog, self-confident, easily trained, which cannot bear rough treatment. He keeps contact with his handler, is passionate in his quest, is stubborn, has a good nose and is staunch on the point.",
+      "general appearance": "A lively, russet gold hunting dog of dry and lean but more robust construction compared to the Hungarian Short-Haired Vizsla. His appearance embodies his qualities as a multi-purpose pointing dog, endurance, working ability and an easily satisfied nature."
+    },
+    "rkc": {
+      "Size": "Large",
+      "Exercise": "More than 2 hours per day",
+      "Grooming": "More than once a week",
+      "Coat length": "Medium",
+      "Sheds": "Yes",
+      "Lifespan": "Over 10 years",
+      "Town or country": "Either"
+    },
+    "rkc_text": [
+      "The Hungarian Wire Haired Vizsla is based on the Vizsla with an input of German Wirehaired Pointer blood, the first cross taking place in 1904 and the resulting two puppies becoming the foundation stock.",
+      "They are slightly bigger and stronger in bone than the Vizsla and the protective wire coat makes them very suitable for hunting in cold conditions or rough cover.",
+      "Dogs that were originally trained to find live game and/or to retrieve game that had been shot and wounded. This group is divided into four categories - Retrievers, Spaniels, Hunt/Point/Retrieve, Pointers and Setters - although many of the breeds are capable of doing the same work as the other sub-groups. They make good companions, their temperament making them ideal all-round family dogs.",
+      "Category 0: Breeds with no NBS colour registration options. Read more about Colour Watch.",
+      "Non-breed-standard colour means that the colour is not accepted within the breed standard and whilst some dogs within the breed may be this colour it is advised to only select a dog that fits within the breed standards for all points.",
+      "Colour is only one consideration when picking a breed or individual dog, health and temperament should always be a priority over colour.",
+      "You can also view the inbreeding coefficient calculation for a puppy's parents, or for a dog you're thinking of breeding from.",
+      "You can read more about the breeding for health framework here, and watch this space as we update and progress this framework to apply to your breed",
+      "Currently no points of concern specific to this breed have been identified for special attention by judges, other than those covered routinely by The Royal Kennel Club's breed standard.",
+      "There are a number of The Royal Kennel Club's rules and regulations that may prevent a litter from being registered, find out about our general and breed specific breeding restrictions below.",
+      "There are not currently any additional breed specific restrictions in place for this breed.",
+      "Looking for a Hungarian Wire Haired Vizsla? Explore our list of puppies and rescue dogs for sale near you.",
+      "Use our Find a Club service to locate a breed club who can offer support and advice for the breed you're interested in.",
+      "The Royal Kennel Club's Find a Puppy service connects you with breeders who have puppies available. Search our register, and let's help you find your new best friend.",
+      "At Royal Kennel Club Pet Insurance, we want you to focus on getting the best possible treatment for your dog without worrying about the cost."
+    ],
+    "ckc_text": {
+      "Summary": "A relatively recent breed developed and accepted in Hungary since 1930’s. The Wire-Haired Vizsla is a versatile gun dog utilized to work in the field, forest and water with an easy-going nature that also well suits them to be a companion dog.",
+      "Origin": "In recent years, the Wire-Haired Vizsla is being showcased in the field and show ring in Canada. Russet-gold wire-haired pointers had their beginnings when a Vizsla (Smooth) was mated to a German Wire-Haired Pointer back in the early 1900s. Pups were bred back to Hungarian Smooth Vizslas to keep the distinctive color, but only those with wire coats were used for breeding. Once the breed was stabilized, the Hungarian wire-haired Vizsla was recognized in Hungary in 1950, accepted by FCI in 1963, and granted CKC recognition in 1978. The breed is becoming more popular as a versatile hunting dog in Canada and is gaining presence in the show ring as well.",
+      "Temperament": "A very trainable dog, the Wire-haired Vizsla is gentle-natured and a dutiful worker. Sensible and fun loving, it makes a charming companion.",
+      "Activity Level": "A versatile, medium-sized gun dog, the Wire-Haired Vizsla possesses similar talents as the Smooth Vizsla with the added protection of a harsher coat. They have a strong desire to retain contact with the owner and benefit from regular outdoor exercise.",
+      "Coat": "The outer coat is wiry, harsh, close lying and dense and the undercoat is dense and water repellent. Hair on the head is short with the exception of bushy eyebrows and a moderate beard.",
+      "Colour": "Golden rust",
+      "Grooming": "The wirehair coat can vary a lot within the breed. The wiry, harsh and dense coat requires minimal attention with only hand stripping needed. The fluffy coat will require more frequent grooming.",
+      "Training, Socialization & Breed Specific Traits": "There are some excellent dogs in the breed with diligent breeders constantly working to make improvements; however, there is a distinct variability in terms of performance and coat.",
+      "Health": "Inconsistent coat and hip dysplasia can be an issue."
+    },
+    "akc_text": {
+      "Summary": "The Wirehaired Vizsla is an exuberant hunter on land or lake, whose dense, wiry coat distinguishes him from his close cousin, the Vizsla. Calm and gentle around the house, these upbeat Hungarians like running, swimming, and upbeat play.",
+      "Coat": "The Wirehaired Vizsla's coat makes this breed unique. Close lying, a length of approximately 1 inch, the dense wiry coat should not hide the outline of the body. Functionally the coat should protect against weather and injury with a dense undercoat and wiry outer coat. The lower legs and underside of the chest and belly are covered with shorter, softer, thinner coat. Coat on the head and ears is close fitting and shorter. Pronounced eyebrows highlight the stop. Expression is enhanced not only by eyebrows, but also by a strong, harsh beard, approximately 1 inch in length, formed from both sides of the muzzle. On both sides of the neck the coat forms V shaped brushes. Lacking undercoat or coat brushes on the back of the front legs should be penalized, as is any deviation in coat texture or excessive length of the coat. The Wirehaired Vizsla should be exhibited almost in his natural state, nothing more in the way of stripping being needed than a tidying up. A clipped coat is faulty.",
+      "General Appearance": "The Wirehaired Vizsla is a distinguished, versatile hunting dog of medium size, bred for substance and a dense wire coat. Balanced in size and proportion, the Wirehaired Vizsla is robust and lean. Movement is powerful yet graceful with far reaching drive enabling the breed to hunt in all elements and cover any terrain encountered by the walking hunter. The breed possesses an excellent nose for hunting and tracking feather and fur on land and in water, as well as a natural point and retrieve. The breed's most distinguishing features are its weather resistant dense wire coat and its facial furnishings, specifically its beard and eyebrows. Natural appearance is essential to breed type, therefore the Wirehaired Vizsla is to be shown with limited stripping and should not be penalized for being shown in working condition: sinewy, well muscled with honorable scars."
+    }
+  }
+}

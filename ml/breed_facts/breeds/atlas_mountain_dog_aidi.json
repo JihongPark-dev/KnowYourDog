@@ -1,0 +1,76 @@
+{
+  "id": "atlas_mountain_dog_aidi",
+  "status": "verified",
+  "reviewed_by": "JihongPark-dev (owner sign-off after agent line-by-line review, D-012/D-028/D-034)",
+  "reviewed_on": "2026-12-24",
+  "sources": {
+    "fci": {
+      "title": "FCI breed standard No. 247: Aïdi (Chien De Montagne De L'Atlas)",
+      "url": "https://www.fci.be/Nomenclature/Standards/247g02-en.pdf"
+    }
+  },
+  "facts": {
+    "origin": {
+      "value": "Morocco",
+      "src": [
+        "fci"
+      ],
+      "auto": true
+    },
+    "bred_for": {
+      "value": "Guardian of semi-nomadic herders' tents, belongings and flocks",
+      "src": [
+        "fci"
+      ]
+    },
+    "height_cm": {
+      "value": [52.0, 62.0],
+      "src": [
+        "fci"
+      ],
+      "auto": true
+    },
+    "temperament": {
+      "value": "Loyal, affectionate and docile with family; alert, fearless guardian",
+      "src": [
+        "fci"
+      ]
+    },
+    "coat": {
+      "value": "Thick, harsh, half-long coat (about 6 cm) with a mane on the neck; fawn, brown or black, any of which may be marked with white",
+      "src": [
+        "fci"
+      ]
+    }
+  },
+  "health": [],
+  "fun_facts": [
+    {
+      "text": "The Aïdi has lived on the mountains and high plateaux of North Africa since time immemorial; today most are found in Morocco's Atlas Mountains.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "It was never a herding dog: its job is to defend semi-nomadic herders' tents and belongings and to protect flocks from wild animals.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "Its bushy coat shields it from both the sun and the mountain cold, and works like armour when it fights off jackals and other predators.",
+      "src": [
+        "fci"
+      ]
+    }
+  ],
+  "_review_notes": "B00 writer 2026-12-24 (Phase B, FCI-only): height kept (FCI 52-62 cm, one range for both sexes); no FCI weight. No AKC page, so lifespan left out (D-028); levels left out (no AKC/RKC ratings). Agent review 2026-12-24 (R-B00): 1 fixed, 0 removed, 0 conflicts resolved. Coat: \"often with white\" overstated the FCI (white spotting is allowed, not described as common); all else checks out.",
+  "_extracted": {
+    "fci": {
+      "brief historical summary": "The Atlas dog has existed since time immemorial in the mountains and on the plateaux of North Africa. At present it can be found in large numbers in the Atlas Mountains of Morocco, the country which holds the breed standard. The Atlas Mountain Dog is closely linked to the semi-nomadic pastoral populations of the mountaneous regions and has the clear role of defending its masters’ tent and belongings as well as protecting the flocks from wild beasts which might attack them. There are no sheepdogs in the Atlas region. The Moroccan dog which lives in our mountains has never guarded flocks in the European sense of the world (herding flocks).",
+      "temperament": "Very faithful, affectionate and docile with its owner and family members, the Atlas Dog displays inherent guarding and remarkable protective behaviour. Always alert, it instinctively measures the gravity and proximity of any danger and fearlessly provides an appropriate and efficient response.",
+      "general appearance": "Solid, very hardy dog, noted for its power and mobility; it is well-muscled, sinewy, strongly built but not cumbersome and possessing a thick bushy coat which protects it equally from the sun and from the cold of its native mountains. This fleece provides a protective armour in the fights which the Atlas dog has to undertake against jackals and other predators. It has a lively, direct and decided gaze as befits an alert dog always ready to fulfil its guarding role. In some regions of Marocco it is customary to crop the ears and even dock the tail of working dogs.",
+      "size and weight": "52 - 62 cm."
+    }
+  }
+}

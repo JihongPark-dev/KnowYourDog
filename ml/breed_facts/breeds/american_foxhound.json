@@ -1,0 +1,194 @@
+{
+  "id": "american_foxhound",
+  "status": "verified",
+  "reviewed_by": "JihongPark-dev (owner sign-off after agent line-by-line review, D-012/D-028/D-034)",
+  "reviewed_on": "2026-12-24",
+  "sources": {
+    "fci": {
+      "title": "FCI breed standard No. 303: American Foxhound",
+      "url": "https://www.fci.be/Nomenclature/Standards/303g06-en.pdf"
+    },
+    "ckc": {
+      "title": "Canadian Kennel Club: American Foxhound breed information",
+      "url": "https://www.ckc.ca/en/breed/american-foxhound/"
+    },
+    "akc": {
+      "title": "American Kennel Club: American Foxhound breed information",
+      "url": "https://www.akc.org/dog-breeds/american-foxhound/"
+    }
+  },
+  "facts": {
+    "origin": {
+      "value": "United States",
+      "src": [
+        "fci"
+      ]
+    },
+    "bred_for": {
+      "value": "Scent hound, bred to chase foxes alongside mounted hunters",
+      "src": [
+        "akc"
+      ]
+    },
+    "height_cm": {
+      "value": [53.0, 63.5],
+      "src": [
+        "fci"
+      ],
+      "auto": true
+    },
+    "lifespan_years": {
+      "value": [11, 13],
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "weight_kg": {
+      "value": [27.2, 31.8],
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "barking": {
+      "value": "high",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "grooming": {
+      "value": "low",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "energy": {
+      "value": "high",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "shedding": {
+      "value": "moderate",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "trainability": {
+      "value": "moderate",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "temperament": {
+      "value": "Sweet-tempered and easygoing, but independent on a scent",
+      "src": [
+        "akc"
+      ]
+    },
+    "coat": {
+      "value": "Close, hard hound coat that protects in the underbrush and needs little care",
+      "src": [
+        "akc"
+      ]
+    }
+  },
+  "health": [
+    {
+      "condition": "Thrombocytopathy",
+      "note": "A platelet disorder that can cause heavy bleeding from minor scrapes; occasionally reported, and breeders are advised to screen for it.",
+      "src": [
+        "akc"
+      ]
+    },
+    {
+      "condition": "Hip dysplasia",
+      "note": "Reported in some dogs, though the AKC says not often enough to be a chronic problem in the breed.",
+      "src": [
+        "akc"
+      ]
+    },
+    {
+      "condition": "Ear infections",
+      "note": "Long ears can trap wax and debris; check and clean them regularly.",
+      "src": [
+        "akc"
+      ]
+    }
+  ],
+  "fun_facts": [
+    {
+      "text": "George Washington kept a pack of foxhounds, recorded his breeding carefully and added French hounds given by the Marquis de Lafayette.",
+      "src": [
+        "akc"
+      ]
+    },
+    {
+      "text": "Washington owned 36 Foxhounds, with names such as Sweet Lips, Tipsy, Tipler and Drunkard.",
+      "src": [
+        "akc"
+      ]
+    },
+    {
+      "text": "Virginia has made the American Foxhound its state dog.",
+      "src": [
+        "akc"
+      ]
+    },
+    {
+      "text": "It was bred to chase the fox, not to kill it, and has always worked closely with horses.",
+      "src": [
+        "akc"
+      ]
+    },
+    {
+      "text": "Its musical bays and howls can be heard for miles.",
+      "src": [
+        "akc"
+      ]
+    },
+    {
+      "text": "In 2013 a Foxhound named Jewel became the first hound ever to take the top prize at the National Dog Show in Philadelphia.",
+      "src": [
+        "akc"
+      ]
+    },
+    {
+      "text": "Its lineage goes back to English pack hounds brought to Virginia and Maryland in 1650, first used to help farmers control foxes.",
+      "src": [
+        "ckc"
+      ]
+    },
+    {
+      "text": "Compared with the English Foxhound, it has longer, finer-boned legs.",
+      "src": [
+        "akc"
+      ]
+    }
+  ],
+  "_extracted": {
+    "fci": {
+      "size and weight": "Dogs should not be under 22 or over 25 inches (56-63,5 cm). Bitches should not be under 21 or over 24 inches (53-61 cm), measured across the back at the point of the withers, the hound standing in a natural position with his feet well under him."
+    },
+    "ckc_text": {
+      "Summary": "The lineage of the American Foxhound goes back to English packhounds imported to Virginia and Maryland.",
+      "Origin": "The lineage of the American Foxhound goes back to English packhounds imported to Virginia and Maryland in 1650. They were initially kept busy helping farmers control the fox population, which pillaged livestock and destroyed property. As the need for their exterminating services waned, their hunting abilities were employed in sport to scent and track the fox only. Crosses with French and Irish hound imports eventually produced a lighter, taller and faster dog more suitable for American hunting conditions. Noted for its great stamina, intelligence and “homing instinct,” the breed is an excellent hunting companion that’s also made a splash in the show ring.",
+      "Temperament": "Known for its independence and strong will, the American Foxhound is affectionate, gentle and loving at home. It gets along well with other dogs because of its pack-hunting background, and can become bored if left alone. Consider its history as an outdoor kennel hound when looking for a house pet; try show lines rather than field types, and opt for a dog that was bred and raised in a house over one that came from a pack or was raised outside.",
+      "Activity Level": "Used to vigorous exercise, the American Foxhound would do well in a rural or large-farm setting where it has plenty of room to run.",
+      "Coat": "The easy-care coat is smooth and short.",
+      "Colour": "Black white & tan, Lemon & white, White black & tan",
+      "Grooming": "Comb and brush with a firm bristle brush."
+    },
+    "akc_text": {
+      "Summary": "American Foxhounds are good-natured, low-maintenance hounds who get on well with kids, dogs, even cats, but come with special considerations for prospective owners. They are closely associated with Revolutionary heroes and the estates of old Virginia.",
+      "Coat": "A close, hard, hound coat of medium length. Defects-A short thin coat, or of a soft quality."
+    }
+  },
+  "_review_notes": "W1 2026-12-24: origin/bred_for rewritten (FCI \"U.S.A\" / \"Hound\"). Agent review 2026-12-24: 1 fixed, 0 removed, 0 conflicts resolved. Hip dysplasia note attributed AKC text to \"the breed club\"."
+}

@@ -1,0 +1,172 @@
+{
+  "id": "kai_ken",
+  "status": "verified",
+  "reviewed_by": "JihongPark-dev (owner sign-off after agent line-by-line review, D-012/D-028/D-034)",
+  "reviewed_on": "2026-12-24",
+  "sources": {
+    "fci": {
+      "title": "FCI breed standard No. 317: Kai",
+      "url": "https://www.fci.be/Nomenclature/Standards/317g05-en.pdf"
+    },
+    "akc": {
+      "title": "American Kennel Club: Kai Ken breed information",
+      "url": "https://www.akc.org/dog-breeds/kai-ken/"
+    }
+  },
+  "facts": {
+    "origin": {
+      "value": "Japan",
+      "src": [
+        "fci"
+      ],
+      "auto": true
+    },
+    "bred_for": {
+      "value": "Hunting dog for wild boar and deer; companion",
+      "src": [
+        "fci"
+      ]
+    },
+    "height_cm": {
+      "value": [42, 53],
+      "src": [
+        "fci"
+      ]
+    },
+    "lifespan_years": {
+      "value": [12, 15],
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "barking": {
+      "value": "moderate",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "grooming": {
+      "value": "low",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "energy": {
+      "value": "moderate",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "shedding": {
+      "value": "moderate",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "trainability": {
+      "value": "moderate",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "temperament": {
+      "value": "Keen, very alert and devoted to its owner; a trustworthy guardian",
+      "src": [
+        "fci",
+        "akc"
+      ]
+    },
+    "coat": {
+      "value": "Harsh, straight outer coat over a soft, dense undercoat; black brindle, red brindle or brindle",
+      "src": [
+        "fci"
+      ]
+    },
+    "weight_kg": {
+      "value": [11.3, 18.1],
+      "src": [
+        "akc"
+      ]
+    }
+  },
+  "health": [
+    {
+      "condition": "Allergies, patellar luxation, PRA and seizures",
+      "note": "AKC notes responsible breeders screen their stock for these conditions.",
+      "src": [
+        "akc"
+      ]
+    }
+  ],
+  "fun_facts": [
+    {
+      "text": "Its brindle coat earned it the nickname 'tora' or tiger dog; another name is Kai tora-ken.",
+      "src": [
+        "akc",
+        "fci"
+      ]
+    },
+    {
+      "text": "Most puppies are born solid black, and the brindle appears and keeps changing for about the first five years.",
+      "src": [
+        "akc",
+        "fci"
+      ]
+    },
+    {
+      "text": "Japan designated the Kai a natural monument in 1934.",
+      "src": [
+        "fci",
+        "akc"
+      ]
+    },
+    {
+      "text": "The brindle pattern helped it blend into the mountain forests where it hunted.",
+      "src": [
+        "akc"
+      ]
+    },
+    {
+      "text": "Kai are known to climb trees and swim across rivers after game.",
+      "src": [
+        "akc"
+      ]
+    },
+    {
+      "text": "Two founding sires shaped it: Kaikuro gave a stocky, bear-faced type and Dairo, a deer hunter, a leaner, foxier type.",
+      "src": [
+        "akc"
+      ]
+    },
+    {
+      "text": "Red brindle is the rarest of its three coat colours.",
+      "src": [
+        "akc"
+      ]
+    },
+    {
+      "text": "According to AKC, Kai dogs were first discovered in 1929 in mountainous Kai province, close to Mount Fuji.",
+      "src": [
+        "akc"
+      ]
+    }
+  ],
+  "_review_notes": "W3 2026-12-24: Height fixed to FCI incl. tolerance (male 50, female 45, +3 cm -> [45, 53]). Weight left out: AKC lists '30-40 (males), 25-35 (females)' with no unit.\nAgent review 2026-12-24: 2 fixed, 0 removed, 0 conflicts resolved. Temperament: 'wary of strangers' had no source text (only an AKC trait score), replaced with AKC's 'trustworthy guardian'. 1929 fact attributed to AKC (FCI says the breed is ancient).\nHeight 2026-12-24: the FCI PDF prints the tolerance as '+ 3 cm' with an underline under the '+' (drawn as a separate line), i.e. ±3 cm; height set to the ideal heights ± 3.\nweight_kg 2026-12-24: AKC prints '30-40 (males), 25-35 (females)' with no unit; AKC states inches/pounds in 281 of its 282 size fields, so the bare numbers are read as inches/pounds (D-028 note).",
+  "_extracted": {
+    "fci": {
+      "brief historical summary": "This breed originated from medium-sized dogs that existed in Japan in the ancient times. It became established as a breed in the Kai district (Yamanashi Prefecture), which is surrounded by mountains. Another name for this breed is « Kai tora-ken ». A distinguishing feature in this dog is its brindled coat. These dogs are used mainly for hunting wild boar and deer. Their strong inclination to form a pack is thought to contribute towards maintaining the purity of the breed. The breed was designated as a « natural monument » in 1934.",
+      "temperament": "The temperament is keen and very alert.",
+      "general appearance": "Medium-sized dog, well balanced, sturdily built, muscles well developed. The dog has the characteristics of a dog living in mountainous districts of Japan. Limbs strong and hocks remarkably developed.",
+      "size and weight": "Height at withers: Males 50 cm. Females 45 cm. There is a tolerance of + 3 cm."
+    },
+    "akc_text": {
+      "Summary": "The Kai Ken is a medium-sized dog and is one of the six native Japanese breeds or Nihon Ken. Traditionally used to hunt a wide range of game in the mountains of Japan, the Kai Ken is considered a rare breed even in Japan. The Kai is highly intelligent and learns quickly. They seem to […]"
+    }
+  }
+}

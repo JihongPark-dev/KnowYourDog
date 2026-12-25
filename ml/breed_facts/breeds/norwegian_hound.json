@@ -1,0 +1,87 @@
+{
+  "id": "norwegian_hound",
+  "status": "verified",
+  "reviewed_by": "JihongPark-dev (owner sign-off after agent line-by-line review, D-012/D-028/D-034)",
+  "reviewed_on": "2026-12-24",
+  "sources": {
+    "fci": {
+      "title": "FCI breed standard No. 203: Dunker",
+      "url": "https://www.fci.be/Nomenclature/Standards/203g06-en.pdf"
+    }
+  },
+  "facts": {
+    "origin": {
+      "value": "Norway",
+      "src": [
+        "fci"
+      ],
+      "auto": true
+    },
+    "bred_for": {
+      "value": "Scent hound",
+      "src": [
+        "fci"
+      ]
+    },
+    "height_cm": {
+      "value": [47, 58],
+      "src": [
+        "fci"
+      ]
+    },
+    "coat": {
+      "value": "Straight, hard, dense coat; diluted black with tan, or blue merle with pale tan and white markings",
+      "src": [
+        "fci"
+      ]
+    },
+    "temperament": {
+      "value": "Sociable, trusting and steady-nerved; easy to train",
+      "src": [
+        "fci"
+      ]
+    }
+  },
+  "health": [],
+  "fun_facts": [
+    {
+      "text": "Its Norwegian name, Dunker, honours Captain Wilhelm Conrad Dunker, who developed it in the first half of the 1800s from crosses of several scent hounds.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "A blue-marbled (merle) coat and wall eyes have always been its trademark.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "Numbers fell during World War II, recovered until the 1970s, then dwindled again; the population is still small.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "By the 1980s most dogs were too closely related, so some crossbreeding was approved, improving genetic variety and health.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "It has done well in hunting trials and is also seen as a fine family companion.",
+      "src": [
+        "fci"
+      ]
+    }
+  ],
+  "_review_notes": "Phase B (FCI only): height = FCI ranges 50-58 / 47-54 cm -> [47, 58] (autofill had none).\nAgent review 2026-12-24: 2 fixed, 0 removed, 0 conflicts resolved. Coat colours regrouped as the standard pairs them; Dunker date 'early 1800s' -> 'first half of the 1800s'.",
+  "_extracted": {
+    "fci": {
+      "brief historical summary": "The Norwegian Hound is named after the Norwegian captain Wilhelm Conrad Dunker, who created the breed by crossing several scent hound breeds in the first half of the 19th century. The county’s hound group was large and included local hare hounds from all over the country. A characteristic trait of the Norwegian Hound has always been the blue-marbled (merle) coat colour and walleyes, although the breed standard also allows other colours. During the Second World War numbers declined but interest increased significally after the war and up to the 1970s, after which the popularity again dwindled. In the 1980s, the breed was very homogenous with excellent hunting abilities. However, due to inbreeding, most dogs were too closely related hence application were made at several stages and eventually granted was given for some crossbreeding which resulted in breed much better genetic variation and health, still maintaining the typical and positive characteristics. Unfortunately, the population figure is still low.",
+      "temperament": "The Norwegian Hound is considered to be the hardy and robust scent hound of old times, a dog with an excellent temperament. The breed is characterized by strong nerves and by being especially sociable and trusting. They are known to have done well in hunting trials. They can thus be characterized as an excellent combination of a hunting and companion dog. Due to its good temperament and open nature, the breed is also easy to train.",
+      "general appearance": "Medium sized, distinctly rectangular, powerfully built, but should not appear heavy. Should convey the impression of endurance.",
+      "size and weight": "Height at the withers: Males: 50–58 cm, ideally 52–54 cm Females: 47–54 cm, ideally 49–51 cm."
+    }
+  }
+}

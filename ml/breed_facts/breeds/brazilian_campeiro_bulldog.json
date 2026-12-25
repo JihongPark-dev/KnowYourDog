@@ -1,0 +1,80 @@
+{
+  "id": "brazilian_campeiro_bulldog",
+  "status": "verified",
+  "reviewed_by": "JihongPark-dev (owner sign-off after agent line-by-line review, D-012/D-028/D-034)",
+  "reviewed_on": "2026-12-24",
+  "sources": {
+    "fci": {
+      "title": "FCI breed standard No. 374: Buldogue Campeiro",
+      "url": "https://www.fci.be/Nomenclature/Standards/374g02-en.pdf"
+    }
+  },
+  "facts": {
+    "origin": {
+      "value": "Brazil",
+      "src": [
+        "fci"
+      ],
+      "auto": true
+    },
+    "bred_for": {
+      "value": "Livestock guardian, watchdog and companion; once caught and drove stray cattle",
+      "src": [
+        "fci"
+      ]
+    },
+    "height_cm": {
+      "value": [49, 58],
+      "src": [
+        "fci"
+      ]
+    },
+    "temperament": {
+      "value": "Loyal, calm, vigilant and brave; docile and barks little",
+      "src": [
+        "fci"
+      ]
+    },
+    "coat": {
+      "value": "Short, smooth coat of medium texture; any colour except merle",
+      "src": [
+        "fci"
+      ]
+    }
+  },
+  "health": [],
+  "fun_facts": [
+    {
+      "text": "It developed in southern Brazil from bulldogs brought over by European immigrants.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "'Campeiro' refers to the countryside, tying the breed to its rural roots.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "It helped find, catch and drive half-wild cattle in rough fields and native forest, and held animals in old slaughterhouses.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "Its lower jaw sticks out just enough to hold an ox, and its broad muzzle lets it grip cattle of any size.",
+      "src": [
+        "fci"
+      ]
+    }
+  ],
+  "_review_notes": "B00 writer 2026-12-24 (Phase B, FCI-only): height added from FCI (males 51-58, females 49-56); FCI gives no weight figures. No AKC page, so lifespan left out (D-028); levels left out (no AKC/RKC ratings). Agent review 2026-12-24 (R-B00): 0 fixed, 0 removed, 0 conflicts resolved. Height [49, 58] matches (FCI gives no weight figures); fun facts check out.",
+  "_extracted": {
+    "fci": {
+      "brief historical summary": "The Campeiro Bulldog has its genesis through the bulldogs brought to Brazil by European immigrants, being developed in the south of the country. The word “Campeiro” refers to the countryside, relating the breed to its environment of origin. They were used during the capture of stray cattle raised in a hostile environment of the field and native forest, helping to locate, capture and drive these animals, in addition of being companions and guardians of the countryman. Also used in old slaughterhouses to contain animals for slaughter. It is a strong and powerful dog, with broad head, strong jaws, with the lower jaw projected beyond the upper just enough for the dog to hold the ox. It has a broad and strong muzzle, not too short or too long, to make possible to grab an ox regardless of its size and weight. In addition to a vigilant and calm temperament, it has a brave spirit and companionship. This temperament must be firm and controlled to always obey the commands of its owner.",
+      "temperament": "Versatile, with guardian characteristics. It stands out for its fidelity to its owner, tenacity and courage. His temperament is vigilant, calm and persevering, with a brave spirit and companionship. Very docile, is an easily adaptable dog. Controllable without being shy, barks little and is calm.",
+      "general appearance": "It is a medium-sized, shorthaired dog, with imposing appearance, compact and robust, with a powerful and broad constitution, indicating strength and agility. It has a slightly rectangular body shape, the females being slightly longer than males. Viewed from above, it should be broad in the shoulders and comparatively narrow in the loin. The Campeiro Bulldog is vigorous, muscular, with strong-boned limbs. Bulky head and broad chest. The Campeiro Bulldog should not be stocky or excessively heavy or too light, lacking in substance or wading."
+    }
+  }
+}

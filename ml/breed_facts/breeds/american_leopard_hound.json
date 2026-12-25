@@ -1,0 +1,157 @@
+{
+  "id": "american_leopard_hound",
+  "status": "verified",
+  "reviewed_by": "JihongPark-dev (owner sign-off after agent line-by-line review, D-012/D-028/D-034)",
+  "reviewed_on": "2026-12-24",
+  "sources": {
+    "akc": {
+      "title": "American Kennel Club: American Leopard Hound breed information",
+      "url": "https://www.akc.org/dog-breeds/american-leopard-hound/"
+    }
+  },
+  "facts": {
+    "lifespan_years": {
+      "value": [12, 15],
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "barking": {
+      "value": "high",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "grooming": {
+      "value": "low",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "energy": {
+      "value": "high",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "shedding": {
+      "value": "moderate",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "trainability": {
+      "value": "moderate",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "origin": {
+      "value": "Americas; exact origin unknown (established in North Carolina by the early 1700s)",
+      "src": [
+        "akc"
+      ]
+    },
+    "bred_for": {
+      "value": "All-purpose tree dog, bred to track and tree game such as raccoon, bear and cougar",
+      "src": [
+        "akc"
+      ]
+    },
+    "height_cm": {
+      "value": [53.3, 68.6],
+      "src": [
+        "akc"
+      ]
+    },
+    "weight_kg": {
+      "value": [15.9, 34.0],
+      "src": [
+        "akc"
+      ]
+    },
+    "temperament": {
+      "value": "Intelligent, eager to please and protective of children",
+      "src": [
+        "akc"
+      ]
+    },
+    "coat": {
+      "value": "Smooth, dense double coat (rough outer, fine woolly under) in solid, leopard or brindle patterns",
+      "src": [
+        "akc"
+      ]
+    }
+  },
+  "health": [
+    {
+      "condition": "Double merle puppies",
+      "note": "Breeding two merle-coloured dogs can produce double merle puppies, which have a much higher risk of blindness or deafness.",
+      "src": [
+        "akc"
+      ]
+    }
+  ],
+  "fun_facts": [
+    {
+      "text": "It ranks among the oldest tree dog breeds in the Americas.",
+      "src": [
+        "akc"
+      ]
+    },
+    {
+      "text": "Researchers believe dogs that came over with Spanish conquistadors played a part in its origins.",
+      "src": [
+        "akc"
+      ]
+    },
+    {
+      "text": "By the 1950s few purebreds were left; in 1960 three men who had been searching for them separately founded a breed association.",
+      "src": [
+        "akc"
+      ]
+    },
+    {
+      "text": "Despite the name, about 60% of these dogs are solid-colored.",
+      "src": [
+        "akc"
+      ]
+    },
+    {
+      "text": "It can hold game at bay up close and \"duck and dodge\" to avoid getting hurt.",
+      "src": [
+        "akc"
+      ]
+    },
+    {
+      "text": "Its feet are unusually tough and rarely get sore.",
+      "src": [
+        "akc"
+      ]
+    },
+    {
+      "text": "It is also called the American Leopard Cur, or simply Leopard Cur.",
+      "src": [
+        "akc"
+      ]
+    },
+    {
+      "text": "This tough breed handles extreme heat and cold well.",
+      "src": [
+        "akc"
+      ]
+    }
+  ],
+  "_extracted": {
+    "akc_text": {
+      "Summary": "Intelligence is one of the American Leopard Hound’s very best attributes. The breed is loving and affectionate toward their family and they are extremely protective of children. American Leopards are one of the oldest tree dog breeds in the U.S. and have extremely strong tracking abilities, often able to track prey for miles."
+    }
+  },
+  "_review_notes": "W1 2026-12-24: height/weight added from AKC both-sex figures (height 21-27 in, unit implied by AKC inch fields; weight 35-75 lb). AKC basics lists origin \"Mexico\" but the AKC history says the exact origin is unknown (Mexico or the southern US); origin worded to match the history. Agent review 2026-12-24: 0 fixed, 0 removed, 0 conflicts resolved. Height kept: AKC figures have no unit but the both-sex range (21-27) only makes sense in inches."
+}

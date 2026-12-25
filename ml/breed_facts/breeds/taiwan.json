@@ -1,0 +1,158 @@
+{
+  "id": "taiwan",
+  "status": "verified",
+  "reviewed_by": "JihongPark-dev (owner sign-off after agent line-by-line review, D-012/D-028/D-034)",
+  "reviewed_on": "2026-12-24",
+  "sources": {
+    "fci": {
+      "title": "FCI breed standard No. 348: Taiwan Dog",
+      "url": "https://www.fci.be/Nomenclature/Standards/348g05-en.pdf"
+    },
+    "akc": {
+      "title": "American Kennel Club: Taiwan Dog breed information",
+      "url": "https://www.akc.org/dog-breeds/taiwan-dog/"
+    }
+  },
+  "facts": {
+    "origin": {
+      "value": "Taiwan",
+      "src": [
+        "fci"
+      ],
+      "auto": true
+    },
+    "bred_for": {
+      "value": "Hunting dog of Taiwan's mountain peoples, now a watchdog and companion",
+      "src": [
+        "fci",
+        "akc"
+      ]
+    },
+    "lifespan_years": {
+      "value": [9, 13],
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "height_cm": {
+      "value": [43.0, 53.0],
+      "src": [
+        "fci"
+      ]
+    },
+    "weight_kg": {
+      "value": [12.0, 18.0],
+      "src": [
+        "fci"
+      ]
+    },
+    "barking": {
+      "value": "moderate",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "grooming": {
+      "value": "low",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "energy": {
+      "value": "high",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "shedding": {
+      "value": "moderate",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "trainability": {
+      "value": "high",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "temperament": {
+      "value": "Very loyal, alert, bold and protective; reserved with strangers",
+      "src": [
+        "fci",
+        "akc"
+      ]
+    },
+    "coat": {
+      "value": "Short, hard coat 1.5-3 cm long; black, brindle, fawn or white, or white with one of these",
+      "src": [
+        "fci"
+      ]
+    }
+  },
+  "health": [],
+  "fun_facts": [
+    {
+      "text": "Taiwan Dogs often have spotted tongues.",
+      "src": [
+        "akc"
+      ]
+    },
+    {
+      "text": "Taiwan's aboriginal peoples used it to hunt wild boar and smaller game in the mountains.",
+      "src": [
+        "akc"
+      ]
+    },
+    {
+      "text": "In 1980 scholars from Taiwan and Japan visited 29 tribes and concluded the breed descends from South Asian hunting dogs.",
+      "src": [
+        "fci",
+        "akc"
+      ]
+    },
+    {
+      "text": "The AKC says the breed has been genetically traced back 10,000 to 20,000 years.",
+      "src": [
+        "akc"
+      ]
+    },
+    {
+      "text": "Also called the Formosan Mountain Dog, it became known in the US through rescues of mixes, while purebreds stay very rare.",
+      "src": [
+        "akc"
+      ]
+    },
+    {
+      "text": "In their native surroundings, females often dig dens in the ground to give birth.",
+      "src": [
+        "akc"
+      ]
+    },
+    {
+      "text": "Despite its hunting roots, it has worked as a guard dog, stunt dog and search-and-rescue dog.",
+      "src": [
+        "akc"
+      ]
+    }
+  ],
+  "_review_notes": "W6 2026-12-24: height_cm and weight_kg switched from AKC to FCI (48-53/43-48 cm, 14-18/12-16 kg) per D-028. Agent review 2026-12-24: 0 fixed, 0 removed, 0 conflicts resolved. Sizes, levels and fun facts match FCI/AKC.",
+  "_extracted": {
+    "fci": {
+      "brief historical summary": "Taiwan Dogs are originally native Taiwanese dogs, descendants of the South Asian hunting dogs which ancient local inhabitants used to live with in the central mountainous districts. This breed was the loyal companion of the ancient hunter in the wild forest. Scholars from the National Taiwan University, Japan Gifu University and Nagoya University carried out a cooperative study in 1980 on the subject of the native Taiwan Dog. They visited twenty-nine tribes of local inhabitants and as a result, it was confirmed that the present Taiwan Dog is a descendant of the South Asian hunting dogs. This breed is now popular all across the island as a watch and companion dog.",
+      "temperament": "Extremely faithful to his master, keen in sense, alert in movement, bold and fearless.",
+      "general appearance": "Medium-sized dog with triangular head, almond shaped eyes, thin pricked ears and a sickle tail. Dry, sinewy and well balanced.",
+      "coat": "Hair: Short and hard, lying tight to the body. Length is between 1. 5 to 3 cm. Colour: Black, brindle, fawn, white, white and black, white and fawn, white and brindle.",
+      "size and weight": "Height at the withers: Males: 48 cm – 53 cm. Females: 43 cm – 48 cm. Weight: Males: 14 kg –18 kg. Females: 12 kg – 16 kg."
+    },
+    "akc_text": {
+      "Summary": "The Taiwan Dog is extremely faithful to his master, keen in sense, alert in movement, bold and fearless. He is a medium-sized dog with triangular head, almond shaped eyes, thin pricked ears and a sickle tail."
+    }
+  }
+}

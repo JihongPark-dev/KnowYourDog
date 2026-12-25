@@ -1,0 +1,156 @@
+{
+  "id": "transylvanian_hound",
+  "status": "verified",
+  "reviewed_by": "JihongPark-dev (owner sign-off after agent line-by-line review, D-012/D-028/D-034)",
+  "reviewed_on": "2026-12-24",
+  "sources": {
+    "fci": {
+      "title": "FCI breed standard No. 241: Erdélyi Kopó",
+      "url": "https://www.fci.be/Nomenclature/Standards/241g06-en.pdf"
+    },
+    "akc": {
+      "title": "American Kennel Club: Transylvanian Hound breed information",
+      "url": "https://www.akc.org/dog-breeds/transylvanian-hound/"
+    }
+  },
+  "facts": {
+    "origin": {
+      "value": "Hungary",
+      "src": [
+        "fci"
+      ],
+      "auto": true
+    },
+    "bred_for": {
+      "value": "Scent hound, bred to trail and drive game independently over long distances",
+      "src": [
+        "fci"
+      ]
+    },
+    "height_cm": {
+      "value": [55.0, 65.0],
+      "src": [
+        "fci"
+      ],
+      "auto": true
+    },
+    "lifespan_years": {
+      "value": [10, 14],
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "barking": {
+      "value": "high",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "grooming": {
+      "value": "low",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "energy": {
+      "value": "high",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "shedding": {
+      "value": "moderate",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "trainability": {
+      "value": "high",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "temperament": {
+      "value": "Good-natured, calm, brave and determined",
+      "src": [
+        "fci",
+        "akc"
+      ]
+    },
+    "coat": {
+      "value": "Short, dense, coarse and shiny coat with undercoat; black with tan points, sometimes white markings",
+      "src": [
+        "fci"
+      ]
+    }
+  },
+  "health": [],
+  "fun_facts": [
+    {
+      "text": "In the Middle Ages, when the breed was at its peak, aristocrats favoured it above other hunting dogs.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "As farming and forestry spread, it was pushed back into the trackless woods of the Carpathian mountains.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "The long-legged variety hunted big game such as buffalo, then bear, boar and lynx; the short-legged one chased fox, hare and chamois.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "The short-legged variety has since disappeared, leaving only the long-legged dogs.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "Nearly extinct in the early 1900s, the breed was revived with determined breeding from 1968.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "In 1968 the FCI recognised it as Hungary's ninth dog breed.",
+      "src": [
+        "akc"
+      ]
+    },
+    {
+      "text": "On a fresh scent it gives a whining yap, and in full chase its voice turns high and ringing.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "The standard says it copes even with extreme weather.",
+      "src": [
+        "fci"
+      ]
+    }
+  ],
+  "_review_notes": "W6 2026-12-24: weight_kg left out: FCI and AKC give only a minimum (25 kg / 55 lb). Agent review 2026-12-24: 1 fixed, 0 removed, 0 conflicts resolved. Reworded copied phrase; 'Hungarian' aristocracy was not stated in FCI.",
+  "_extracted": {
+    "fci": {
+      "brief historical summary": "The Erdelyi Kopó is an ancient Hungarian breed, which has been determined by the peculiarities of the climate, the territory and the hunting conditions. The breed reached its climax in the Middle Ages, at a time when it was the favourite hunting dog of the aristocracy. Regarding its original use, it was pushed back into the path-less woods of the Carpathian mountains, due to the developments in agriculture and forestry. As a result of the influence of the various conditions of the terrain, two varieties of the Erdelyi Kopó evolved: the long legged and the short legged variety. These two varieties were always kept together. Originally the long legged Hungarian Hound was used for hunting big game like buffaloes and later bears, wild boars and lynxes, while the short legged Hound was used for hunting small game like foxes or hares in overgrown terrain and chamois in rocky areas. At the beginning of the 20th century, the Hungarian Hound was nearly extinct. The determined breeding was resumed in 1968. Nowadays a significant number of dogs of the long legged variety exists in Hungary and in the neighbouring Romania; the short legged variety disappeared.",
+      "temperament": "Good-natured, courageous, enduring. The basic character of the Hungarian Hound is quiet, even, but also determined and lively. He even stands extreme weather conditions.",
+      "general appearance": "The shape and the carriage of the head, the body proportions, the strong muscular limbs and the tail set of the Hungarian Hound correspond to the characteristics of the Mid- European type of Hounds. It is medium sized. The body formation of the Hungarian Hound has adapted to the work over long distances. He is athletically built, neither coarse nor fine boned.",
+      "size and weight": "Ideal height at withers: 55 to 65 cm The decisive criterion is the overall balance rather than the mere measure in cm. Weight: Minimum 25 kg."
+    },
+    "akc_text": {
+      "Summary": "The Transylvanian Hound is good-natured, courageous, and enduring. At his foundation, he is quiet and even, but also determined and lively. The environmental conditions of the Carpathians made the breed a tough, brave dog."
+    }
+  }
+}

@@ -1,0 +1,185 @@
+{
+  "id": "blue_picardy_spaniel",
+  "status": "verified",
+  "reviewed_by": "JihongPark-dev (owner sign-off after agent line-by-line review, D-012/D-028/D-034)",
+  "reviewed_on": "2026-12-24",
+  "sources": {
+    "fci": {
+      "title": "FCI breed standard No. 106: Epagneul Bleu De Picardie",
+      "url": "https://www.fci.be/Nomenclature/Standards/106g07-en.pdf"
+    },
+    "ckc": {
+      "title": "Canadian Kennel Club: Blue Picardy Spaniel breed information",
+      "url": "https://www.ckc.ca/en/breed/blue-picardy-spaniel/"
+    },
+    "akc": {
+      "title": "American Kennel Club: Blue Picardy Spaniel breed information",
+      "url": "https://www.akc.org/dog-breeds/blue-picardy-spaniel/"
+    }
+  },
+  "facts": {
+    "origin": {
+      "value": "France",
+      "src": [
+        "fci"
+      ],
+      "auto": true
+    },
+    "bred_for": {
+      "value": "Pointing dog for upland game and waterfowl, especially woodcock",
+      "src": [
+        "fci",
+        "ckc"
+      ]
+    },
+    "lifespan_years": {
+      "value": [11, 12],
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "height_cm": {
+      "value": [53.0, 64.0],
+      "src": [
+        "fci"
+      ]
+    },
+    "barking": {
+      "value": "moderate",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "grooming": {
+      "value": "low",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "energy": {
+      "value": "moderate",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "shedding": {
+      "value": "moderate",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "trainability": {
+      "value": "high",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "weight_kg": {
+      "value": [20.4, 24.9],
+      "src": [
+        "akc"
+      ]
+    },
+    "temperament": {
+      "value": "Gentle, calm and even-tempered; good with families",
+      "src": [
+        "fci"
+      ]
+    },
+    "coat": {
+      "value": "Medium-length, flat or slightly wavy grey-black roan coat, with or without black patches, and feathering",
+      "src": [
+        "ckc",
+        "fci"
+      ]
+    }
+  },
+  "health": [
+    {
+      "condition": "Hip and elbow dysplasia",
+      "note": "Responsible breeders screen breeding dogs for both.",
+      "src": [
+        "akc"
+      ]
+    },
+    {
+      "condition": "Ear infections",
+      "note": "The long ears should be kept clean and dry to help prevent infections.",
+      "src": [
+        "akc"
+      ]
+    }
+  ],
+  "fun_facts": [
+    {
+      "text": "Puppies start out white with black patches; the wavy blue roan coat comes later.",
+      "src": [
+        "akc"
+      ]
+    },
+    {
+      "text": "John McCrae, author of \"In Flanders Fields\", kept a Blue called Bonneau with him during World War I.",
+      "src": [
+        "akc"
+      ]
+    },
+    {
+      "text": "When British quarantine rules began, English hunters left their setters on Picardy farms, and crosses with local spaniels produced the breed.",
+      "src": [
+        "akc",
+        "ckc"
+      ]
+    },
+    {
+      "text": "It is especially skilled at hunting woodcock.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "Its coat colour is the main thing that sets it apart from its cousin, the Picardy Spaniel.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "Early French spaniels are traced to dogs French knights took to the Holy Land, which mixed with Arabian greyhounds.",
+      "src": [
+        "akc",
+        "ckc"
+      ]
+    },
+    {
+      "text": "Usually quiet, a Blue will still let you know when a stranger comes around.",
+      "src": [
+        "akc"
+      ]
+    }
+  ],
+  "_extracted": {
+    "fci": {
+      "brief historical summary": "In 19 th -century Picardy, various authors described, in their writings, some black or black and white spaniels called “épagneuls du Nord” (“Spaniels of the North”). It was only from the early 20 th century that the Blue Picardy Spaniel started running in a specific category until it became officially recognised as a breed. When the standard was officially registered in 1938, the general appearance and abilities of the Blue Picardy Spaniel were described in the following terms: “Quite low to the ground dog, well built for the job”. The main difference between the Blue Picardy Spaniel and the Spaniel of Picardy (the two PICARDY breeds) is the colour of their coat. A contact dog for chases within firing range, the Blue Picardy Spaniel adapts to all sorts of small game hunts and is particularly skilled in woodcock hunting. A daily walk is necessary to keep him fit and help him relax. He will always find his way to a happy cuddle. Out on a walk, his elegant, characteristic bluish coat will not go unnoticed.",
+      "temperament": "Flexible and gentle dog with an even temperament, well adapted to family life; should come out as placid and never aggressive. An athletic dog, the Blue Picardy Spaniel enjoys a daily walk to work off his energy.",
+      "general appearance": "Dog of medium proportions and a Continental spaniel-type (“Braque” in French) with flat, slightly wavy hair. The singularity and elegance of the Blue Picardy Spaniel stem from the typical colour of his coat. Quite low to the ground dog, well built for the job. General appearance on the whole: a true French Spaniel."
+    },
+    "ckc_text": {
+      "Summary": "A long-legged spaniel with setter characteristics, the Blue Picardy is a Pointing breed with  versatile sporting dog reputation for locating and retrieving any type of game under the most adverse conditions.",
+      "Origin": "A long-legged spaniel with setter characteristics, the Blue Picardy is a Pointing breed with versatile sporting dog reputation for locating and retrieving any type of game under the most adverse conditions. The first early French spaniels had their beginnings in the Middle East when French knights travelled to the Holy Land accompanied by their pointers and hounds, which interbred with Arabian Greyhounds. Over time, the spaniels of France separated into regional types. Picardie, France, was a paradise for hunters of waterfowl and, at the end of the 19th century, British hunters and dogs came to hunt in the area’s marshes and moors. When the British quarantine was put into effect, many English hunters boarded their setters on Picardie farms. Consequently, Picard spaniels were crossed with blue belton English and Gordon Setters and the Blue Picardy Spaniel was the result. First recognized at the 1920 Dog show in Paris achieves show their existance in the late 1890’s in France.",
+      "Temperament": "The Blue Picardy is a docile dog with a calm demeanour. Patient, well-mannered and very adaptable, it gets on well with other dogs and animals. Though noted for being both gentle and playful with children, the Blue Picardy will always announce the presence of strangers and is ready to defend his family if the need arises.",
+      "Activity Level": "These dogs take to hunting almost instinctively and can be used successfully on any upland game or waterfowl. Untiring and able to travel great distances at a steady pace, the Blue Picardy is an easily trained sporting dog that relishes having a job to do. It requires regular moderate exercise to maintain its workmanlike build.",
+      "Coat": "The coat is of medium length, thick and flat or slightly wavy. There is feathering on the ears, legs, underside and tail.",
+      "Colour": "Grey black roan, black patches",
+      "Grooming": "A weekly session with a brush and comb should keep the Blue Picardy presentable."
+    },
+    "akc_text": {
+      "Summary": "The AKC is the recognized and trusted expert in breed, health and training information for dogs."
+    }
+  },
+  "_review_notes": "W1 2026-12-24: height fixed to FCI (males 57-62, females 55-60 cm, tolerance 2 cm -> [53, 64]); FCI size sits under a \"HEIGHT\" heading autofill missed. Weight added from AKC both-sex figures (45-55 lb). Agent review 2026-12-24: 1 fixed, 0 removed, 0 conflicts resolved. Coat: FCI allows black patches as optional."
+}

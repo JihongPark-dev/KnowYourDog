@@ -1,0 +1,248 @@
+{
+  "id": "miniature_bull_terrier",
+  "status": "verified",
+  "reviewed_by": "JihongPark-dev (owner sign-off after agent line-by-line review, D-012/D-028/D-034)",
+  "reviewed_on": "2026-12-24",
+  "sources": {
+    "fci": {
+      "title": "FCI breed standard No. 359: Miniature Bull Terrier",
+      "url": "https://www.fci.be/Nomenclature/Standards/359g03-en.pdf"
+    },
+    "rkc": {
+      "title": "The Royal Kennel Club: Miniature Bull Terrier breed information",
+      "url": "https://www.royalkennelclub.com/search/breeds-a-to-z/breeds/terrier/bull-terrier-miniature/"
+    },
+    "ckc": {
+      "title": "Canadian Kennel Club: Miniature Bull Terrier breed information",
+      "url": "https://www.ckc.ca/en/breed/miniature-bull-terrier/"
+    },
+    "akc": {
+      "title": "American Kennel Club: Miniature Bull Terrier breed information",
+      "url": "https://www.akc.org/dog-breeds/miniature-bull-terrier/"
+    }
+  },
+  "facts": {
+    "origin": {
+      "value": "Great Britain",
+      "src": [
+        "fci"
+      ],
+      "auto": true
+    },
+    "bred_for": {
+      "value": "Above-ground ratter; now a companion",
+      "src": [
+        "akc"
+      ]
+    },
+    "lifespan_years": {
+      "value": [11, 13],
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "height_cm": {
+      "value": [25.4, 35.6],
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "weight_kg": {
+      "value": [8.2, 12.7],
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "barking": {
+      "value": "high",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "grooming": {
+      "value": "low",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "energy": {
+      "value": "high",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "shedding": {
+      "value": "low",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "trainability": {
+      "value": "moderate",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "temperament": {
+      "value": "Courageous, spirited and fun-loving, yet even-tempered",
+      "src": [
+        "fci"
+      ]
+    },
+    "coat": {
+      "value": "Short, flat, harsh coat with a fine gloss; white, or coloured such as brindle, red, fawn or tricolour",
+      "src": [
+        "fci"
+      ]
+    }
+  },
+  "health": [
+    {
+      "condition": "Recommended health screening",
+      "note": "Breeding dogs of this breed are recommended to have: DNA test for primary lens luxation (PLL); Eye testing using the BVA/KC/ISDS Eye Scheme. Ask the breeder for results.",
+      "src": [
+        "rkc"
+      ],
+      "auto": true
+    },
+    {
+      "condition": "Recommended health tests (AKC)",
+      "note": "The AKC breed page lists these recommended tests for the breed: Cardiac Exam; BAER Testing; Laryngeal Paralysis (Miniature Bull Terrier Type) - DNA Test; Primary Lens Luxation (PLL) - DNA Test; Lethal Acrodermatitis (LAD) - DNA Test; Kidney - Urine Protein:Creatinine Ratio. Ask the breeder for results.",
+      "src": [
+        "akc"
+      ]
+    },
+    {
+      "condition": "Lens luxation, heart and kidney disease, deafness",
+      "note": "The AKC page lists glaucoma or lens luxation, subaortic stenosis, mitral valve dysplasia, kidney failure and deafness (usually present from birth) as possible issues; ask for both parents' test results.",
+      "src": [
+        "akc"
+      ]
+    },
+    {
+      "condition": "Sudden lameness in puppies",
+      "note": "The AKC page notes puppies can be prone to sudden lameness; it advises keeping puppy exercise modest and avoiding jumps from heights.",
+      "src": [
+        "akc"
+      ]
+    },
+    {
+      "condition": "Merle colouring",
+      "note": "The Royal Kennel Club will not register merle puppies from matings on or after 1 March 2011, because the merle gene is linked to impaired vision and hearing in this breed.",
+      "src": [
+        "rkc"
+      ]
+    }
+  ],
+  "fun_facts": [
+    {
+      "text": "Small Bull Terriers were known in the early 1800s but fell out of favour before the First World War and were dropped from the Kennel Club register in 1918.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "In 1938 Colonel Richard Glyn and fellow fans formed the Miniature Bull Terrier Club to bring it back.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "Its standard is the same as the Bull Terrier's, except for a height limit of 35.5 cm.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "It was bred as an above-ground ratter, unlike terriers that dig into the earth after their quarry.",
+      "src": [
+        "akc"
+      ]
+    },
+    {
+      "text": "Early Minis ranged from about 2 kg to nearly full Bull Terrier size, so the breed drew little attention at first.",
+      "src": [
+        "ckc"
+      ]
+    },
+    {
+      "text": "Bull Terriers once came in three sizes: Toy, Miniature and Standard; the Toy fell out of favour.",
+      "src": [
+        "akc"
+      ]
+    },
+    {
+      "text": "Its square build and egg-shaped head give it a look all its own.",
+      "src": [
+        "akc"
+      ]
+    },
+    {
+      "text": "The AKC first admitted it to the Miscellaneous Class in 1963 and fully recognized it in 1991.",
+      "src": [
+        "akc"
+      ]
+    }
+  ],
+  "_review_notes": "W4 writer 2026-12-24: Sizes from AKC (FCI gives only a maximum height, no weight). RKC says recognised as a separate variety in 1943; FCI says club formed 1938 (both can be true).\nAgent review 2026-12-24: 1 fixed, 0 removed, 1 conflict resolved. Reworded the egg-shaped head fun fact (near-copy of AKC). RKC 1943 vs FCI 1938: different events (club formed vs variety recognised), both kept as stated.",
+  "_extracted": {
+    "fci": {
+      "brief historical summary": "It was a certain James Hinks who first standardised the breed type in the 1850s, selecting the egg- shaped head. The breed was first shown in its present form at Birmingham in 1862. The Bull Terrier Club was formed in 1887. The truly interesting thing about the breed is that the standard says quite deliberately: “There are neither weight nor height limits, but there should be the impression of maximum substance for size of dog consistent with quality and sex. Dog should at all times be balanced.” A smaller example of the Bull Terrier has been known since the early 19th century but fell out of favour prior to the First World War and was removed from the Kennel Club Breed Register in 1918. In 1938, a revival was spearheaded by Colonel Richard Glyn and a group of fellow enthusiasts who formed the Miniature Bull Terrier Club. The standard is the same as that of the Bull Terrier with the exception of a height limit.",
+      "temperament": "Courageous, full of spirit, with a fun loving attitude. Of even temperament and amenable to discipline. Although obstinate is particularly good with people. HEAD Long, strong and deep right to end of muzzle, but not coarse. Viewed from front egg-shaped and completely filled, its surface free from hollows or indentations. Profile curves gently downwards from top of skull to tip of nose. CRANIAL REGION: Skull: Top of skull almost flat from ear to ear. FACIAL REGION: Nose: Should be black. Bent downwards at tip. Nostrils well developed. Lips: Clean and tight. Jaws/Teeth: Under-jaw deep and strong. Teeth sound, clean, strong, of good size, regular with a perfect, regular and complete scissor bite, i. e. upper teeth closely overlapping lower teeth and set square to the jaws. EYES: Appearing narrow and triangular, obliquely placed, black or as dark brown as possible so as to appear almost black and with a piercing glint. Distance from tip of nose to eyes perceptibly greater than that from eyes to top of skull. Blue or partly blue undesirable. EARS: Small, thin and placed close together. Dog should be able to hold them stiffly erect, when they point straight upwards.",
+      "general appearance": "Strongly built, muscular, well balanced and active with a keen, determined and intelligent expression. A unique feature is a downfaced, egg-shaped head. Irrespective of size dogs should look masculine and bitches feminine.",
+      "coat": "Hair: Short, flat, even and harsh to touch with a fine gloss. A soft textured undercoat may be present in winter. Colour: For White, pure white coat. Skin pigmentation and markings on head not to be penalised. For Coloured, colour predominates; all other things being equal, brindle preferable. Black brindle, red, fawn and tricolour acceptable. Tick markings in white coat undesirable. Blue and liver highly undesirable. Any other colour or combination of colours unacceptable.",
+      "size and weight": "Height should not exceed 35,5 cm. There should be an impression of substance to size of dog consistent with quality and sex. There is no weight limit. Dog should at all times be balanced."
+    },
+    "rkc": {
+      "Size": "Small",
+      "Exercise": "Up to 1 hour per day",
+      "Grooming": "Once a week",
+      "Coat length": "Short",
+      "Sheds": "Yes",
+      "Lifespan": "Over 10 years",
+      "Town or country": "Either"
+    },
+    "rkc_text": [
+      "Although small Bull Terriers had been known in 19th century, the Miniature Bull Terrier was first recognised as a separate variety in 1943.",
+      "The miniaturisation was developed through the breeding together of smaller specimens of the Bull Terrier, the challenge for breeders being the difficulty in getting the head type, substance and soundness of dogs of smaller frame – preferably under 35.5 cms (14ins).",
+      "Dogs originally bred and used for hunting vermin. 'Terrier' comes from the Latin word Terra, meaning earth. This hardy collection of dogs were selectively bred to be extremely brave and tough, and to pursue fox, badger, rat and otter (to name but a few) above and below ground. Dogs of terrier type have been known here since ancient times, and as early as the Middle Ages, these game breeds were portrayed by writers and painters",
+      "Category 0: Breeds with no NBS colour registration options. Read more about Colour Watch.",
+      "Non-breed-standard colour means that the colour is not accepted within the breed standard and whilst some dogs within the breed may be this colour it is advised to only select a dog that fits within the breed standards for all points.",
+      "Colour is only one consideration when picking a breed or individual dog, health and temperament should always be a priority over colour.",
+      "This breed also has a breed club health scheme, with further information available here and here",
+      "This breed can be affected by conformational concerns, more information can be found here.",
+      "You can also view the inbreeding coefficient calculation for a puppy's parents, or for a dog you're thinking of breeding from.",
+      "You can read more about the breeding for health framework here, and watch this space as we update and progress this framework to apply to your breed",
+      "A Miniature Bull Terrier and Bull Terrier may be bred together to produce Miniature Bull Terrier puppies, however approval must be sought prior to mating. Read more information about the interbreeding programme between Miniature Bull Terriers and Bull Terriers.",
+      "With effect 1 March 2011, merle puppies whelped from a mating on or after this date will not be registered. This is due to associated health risks of impaired vision and hearing associated with the merle gene in this breed.",
+      "With effect from 1 January 2013, The Kennel Club will not register puppies whelped from a merle to merle mating born on or after this date. This is due to associated health risks of impaired vision and hearing associated with the merle gene in this breed.",
+      "Looking for a Bull Terrier (Miniature)? Explore our list of puppies and rescue dogs for sale near you.",
+      "Use our Find a Club service to locate a breed club who can offer support and advice for the breed you're interested in.",
+      "The Royal Kennel Club's Find a Puppy service connects you with breeders who have puppies available. Search our register, and let's help you find your new best friend.",
+      "At Royal Kennel Club Pet Insurance, we want you to focus on getting the best possible treatment for your dog without worrying about the cost."
+    ],
+    "ckc_text": {
+      "Summary": "This breed dates back to the early 19th century when the Bulldog and the now-extinct White English Terrier were interbred to produce the ‘Bull and Terrier,’ later known as the Bull Terrier.",
+      "Origin": "No newcomer to the dog world, the Miniature Bull Terrier has been around for over 80 years. Early Miniatures came in a wide range of sizes with some as small as 4 lb (2 kg) and others close to the full-sized Bull Terrier. Because of the variation, the breed attracted little attention. When breeders were able to produce the down-faced, smaller dog that was identical to the full-sized Bull Terrier, people began to take notice of the breed and it eventually achieved recognition in North America.",
+      "Temperament": "The Miniature is an even-tempered dog though courageous and full of fire.",
+      "Activity Level": "A terrier through and through, the Miniature likes activity but knows when to take it easy. His small stature makes him a natural for city or urban dwellings and his exercise requirements are easily met.",
+      "Coat": "Like its big brother, the Miniature’s coat is short, flat and harsh with a fine gloss.",
+      "Colour": "Black, Black Brindle, Black & Fawn Markings, Black & Red Markings, Black & White & Fawn Markings, Black & White & Red Markings, Black & White Markings, Blue, Brindle, Brindle & White Markings, Fawn, Fawn Smut, Fawn & White Markings, Liver, Red, Red Smut, Red & White Markings, Solid Fawn Smut, Solid Red Smut, White, White Mismarked, White & Black Markings, White & Blue Markings, White & Brindle Markings, White & Fawn Markings, White & Liver Markings, White & Red Markings",
+      "Grooming": "The sleek coat is easily maintained by a weekly rubdown with a bristle brush.",
+      "Training, Socialization & Breed Specific Traits": "Prospective owners should educate themselves before choosing this breed. The Canadian Kennel Club, American Kennel Club and The Miniature Bull Terrier Club of America have excellent websites on the care, health and training of Miniature Bull Terriers"
+    },
+    "akc_text": {
+      "Summary": "In most every way the Miniature Bull Terrier is a Bull Terrier, only smaller. These upbeat, mischievous dogs come equipped with terrier fire and fearlessness. If ever a dog could claim the title “Clown Prince of Dogdom,” it’s the Mini.",
+      "Coat": "The coat should be short, flat and harsh to the touch with a fine gloss. The dog's skin should fit tightly.",
+      "General Appearance And Size": "The Miniature Bull Terrier must be strongly built, symmetrical and active, with a keen, determined and intelligent expression. He should be full of fire, having a courageous, even temperament and be amenable to discipline."
+    }
+  }
+}

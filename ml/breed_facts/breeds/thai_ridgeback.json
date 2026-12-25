@@ -1,0 +1,173 @@
+{
+  "id": "thai_ridgeback",
+  "status": "verified",
+  "reviewed_by": "JihongPark-dev (owner sign-off after agent line-by-line review, D-012/D-028/D-034)",
+  "reviewed_on": "2026-12-24",
+  "sources": {
+    "fci": {
+      "title": "FCI breed standard No. 338: Thai Ridgeback Dog",
+      "url": "https://www.fci.be/Nomenclature/Standards/338g05-en.pdf"
+    },
+    "akc": {
+      "title": "American Kennel Club: Thai Ridgeback breed information",
+      "url": "https://www.akc.org/dog-breeds/thai-ridgeback/"
+    }
+  },
+  "facts": {
+    "origin": {
+      "value": "Thailand",
+      "src": [
+        "fci"
+      ],
+      "auto": true
+    },
+    "bred_for": {
+      "value": "Hunting dog, cart escort and watchdog from eastern Thailand",
+      "src": [
+        "fci",
+        "akc"
+      ]
+    },
+    "height_cm": {
+      "value": [48.5, 63.5],
+      "src": [
+        "fci"
+      ]
+    },
+    "lifespan_years": {
+      "value": [14, 15],
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "weight_kg": {
+      "value": [15.9, 34.0],
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "barking": {
+      "value": "low",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "grooming": {
+      "value": "moderate",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "energy": {
+      "value": "moderate",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "shedding": {
+      "value": "moderate",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "trainability": {
+      "value": "moderate",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "temperament": {
+      "value": "Tough, intelligent, loyal and protective; wary of strangers",
+      "src": [
+        "fci",
+        "akc"
+      ]
+    },
+    "coat": {
+      "value": "Short, smooth single coat with a ridge of reversed hair along the back; red, black, blue or pale fawn",
+      "src": [
+        "fci",
+        "akc"
+      ]
+    }
+  },
+  "health": [
+    {
+      "condition": "Dermoid sinus",
+      "note": "Commonly reported in the breed according to the AKC; hip dysplasia can occur but is rare.",
+      "src": [
+        "akc"
+      ]
+    }
+  ],
+  "fun_facts": [
+    {
+      "text": "Thai documents written about 360 years ago already record this breed.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "Poor roads in eastern Thailand kept it from mixing with other dogs, so it kept its original type.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "It escorted carts, guarded homes and helped keep cobras away; the AKC says it can kill a cobra.",
+      "src": [
+        "fci",
+        "akc"
+      ]
+    },
+    {
+      "text": "Its ridge is hair growing the opposite way to the rest of the coat, and there are up to 8 ridge patterns.",
+      "src": [
+        "akc"
+      ]
+    },
+    {
+      "text": "Some puppies are born without a ridge, or with a plush coat.",
+      "src": [
+        "akc"
+      ]
+    },
+    {
+      "text": "Many have spotted tongues, and some have solid black or blue tongues.",
+      "src": [
+        "akc"
+      ]
+    },
+    {
+      "text": "In northern Thailand, some are born with dewclaws on the hind feet.",
+      "src": [
+        "akc"
+      ]
+    },
+    {
+      "text": "The standard singles out its excellent jumping ability.",
+      "src": [
+        "fci"
+      ]
+    }
+  ],
+  "_review_notes": "W6 2026-12-24: height_cm fixed to FCI 56-61/51-56 cm +/- 2.5 cm -> [48.5, 63.5] (autofill had [51, 61] without the tolerance). Agent review 2026-12-24: 1 fixed, 0 removed, 0 conflicts resolved. Reworded copied dewclaw phrase.",
+  "_extracted": {
+    "fci": {
+      "brief historical summary": "The Thai Ridgeback Dog is an old breed which can be seen in the archeological documents in Thailand which were written about 360 years ago. It was used mainly for hunting in the eastern part of Thailand. People also used it to escort their carts and as a watch dog. The reason why it has kept its own original type for so many years is due to poor transportation systems in the eastern part of Thailand; it had fewer chances to crossbreed with other breeds.",
+      "temperament": "Tough and active with excellent jumping ability. A loyal family dog.",
+      "general appearance": "Medium-sized dog with short hair forming a ridge along the back. The body is slightly longer than its height at withers. Muscles are well developed, and its anatomical structure is suitable for activities.",
+      "size and weight": "Ideal height at the withers: Dogs 22-24 inches (56-61 cm) Bitches 20-22 inches (51-56 cm). There is a tolerance of plus or minus one inch (2.5 cm)."
+    },
+    "akc_text": {
+      "Summary": "The Thai Ridgeback is tough and active, with an excellent jumping ability. He is highly intelligent, has a strong survival instinct, and is a loyal family dog."
+    }
+  }
+}

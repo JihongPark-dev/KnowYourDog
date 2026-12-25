@@ -1,0 +1,100 @@
+{
+  "id": "polish_hound",
+  "status": "verified",
+  "reviewed_by": "JihongPark-dev (owner sign-off after agent line-by-line review, D-012/D-028/D-034)",
+  "reviewed_on": "2026-12-24",
+  "sources": {
+    "fci": {
+      "title": "FCI breed standard No. 52: Ogar Polski",
+      "url": "https://www.fci.be/Nomenclature/Standards/052g06-en.pdf"
+    }
+  },
+  "facts": {
+    "origin": {
+      "value": "Poland",
+      "src": [
+        "fci"
+      ],
+      "auto": true
+    },
+    "bred_for": {
+      "value": "Scent hound; today mainly hunts wild boar and fox",
+      "src": [
+        "fci"
+      ]
+    },
+    "height_cm": {
+      "value": [55.0, 65.0],
+      "src": [
+        "fci"
+      ],
+      "auto": true
+    },
+    "coat": {
+      "value": "Short on head and legs, medium-length, thick and hard elsewhere; dark saddle with tan",
+      "src": [
+        "fci"
+      ]
+    },
+    "temperament": {
+      "value": "Devoted, easy-to-keep family dog; wary of strangers",
+      "src": [
+        "fci"
+      ]
+    }
+  },
+  "health": [],
+  "fun_facts": [
+    {
+      "text": "Chronicles from the 1300s say ogar hounds were bred specially for the royal hunt.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "Count Jan Ostroróg's 1618 book on hunting with Ogar hounds may count as the first Polish guide to dog breeding.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "Nobody is sure where 'Ogar' comes from: theories link it to Polish words for 'tawny' and 'to give tongue' (bay), or the Czech word for a pointing dog.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "After World War II there were practically no Polish Hounds left within Poland's new borders.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "In 1959 Colonel Piotr Kartawik brought four Polish Hounds from what is now Belarus and founded the first post-war kennel.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "Hunting hare with dogs is banned in Poland outside the mountains, so it now hunts mainly boar and fox.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "On the trail, males bay in a lower voice than females.",
+      "src": [
+        "fci"
+      ]
+    }
+  ],
+  "_review_notes": "Phase B (FCI only): height = FCI ranges 56-65 / 55-60 cm -> [55, 65]; FCI gives no weight figures.\nAgent review 2026-12-24: 1 fixed, 0 removed, 0 conflicts resolved. Ostroróg book: source says it 'may be considered' the first guide; softened.",
+  "_extracted": {
+    "fci": {
+      "brief historical summary": "The Ogar is an old- established Polish breed. The first reports on hunting with dogs in Poland are found in the ‘Chronicles’ of Gallus Anonymous dating from the 11th century. In chronicles of the 14th century it is mentioned that ogar hounds were bred specifically for the royal hunt. The name ogar is found in the Book on Rural Arts by Piotr Krescentyn published in Cracow in 1549 and in The Life of an Honest Man by Mikołaj Rej from 1568. In 1618, the Cracovian publishing house issued Hunting with Ogar hounds by count Jan Ostroróg, the voivode of Poznań. This work may be considered the first Polish cynological guide, containing the principles of rational breeding. The first description of the Polish (Ogar) Hound is found in the book: ‘The beginnings of the natural history and farming of the national domestic and wild animals’ by Krzysztof Kluk (1779). In the 19th century, many Polish as well as German and Russian publications appeared, describing Polish Hounds in detail. The etymology of the word Ogar is not clear. Different authors claim different origins of the word. According to Sztolcman and Gerald- Wyżycki, Ogar originated from the Polish word ‘ogorzały’ (‘tawny’), describing the Polish Hound’s colour. In Mann’s opinion, it might have derived from the word ‘grać’ ‘to give tongue’ which defines the characteristic barking on the trail; while Frankiewicz explained it with Czech word ‘ohař’, meaning ‘the pointing dog’. Polish Hounds were very popular and they have found their ",
+      "temperament": "The Polish Hound, like all scent hounds, chase the game on the hot trail, with loud barking. The voice is lower pitched in the male and higher in the female. The barking is called “giving tongue” by hunters, and the loud game pursuit by the dogs is described as “the chase”. This outstanding hunting dog is also an excellent family dog, easy to maintain, devoted to the household and wary of strangers.",
+      "general appearance": "Medium size hound of muscular, rather heavy build, ensuring endurance but not speed. IMPORTANT PROPORTION: The outline is rectangular, the length of body slightly greater than the height at the withers. Height to elbow corresponds to half the height at the withers or slightly more. Skull and muzzle is of equal length.",
+      "size and weight": "Height at the withers: Males: 56–65 cm. Females: 55–60 cm. Weight: Weight should be proportional to height at withers and the whole conformation."
+    }
+  }
+}

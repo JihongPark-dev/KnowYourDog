@@ -1,0 +1,220 @@
+{
+  "id": "american_water_spaniel",
+  "status": "verified",
+  "reviewed_by": "JihongPark-dev (owner sign-off after agent line-by-line review, D-012/D-028/D-034)",
+  "reviewed_on": "2026-12-24",
+  "sources": {
+    "fci": {
+      "title": "FCI breed standard No. 301: American Water Spaniel",
+      "url": "https://www.fci.be/Nomenclature/Standards/301g08-en.pdf"
+    },
+    "rkc": {
+      "title": "The Royal Kennel Club: American Water Spaniel breed information",
+      "url": "https://www.royalkennelclub.com/search/breeds-a-to-z/breeds/gundog/spaniel-american-water-imp/"
+    },
+    "ckc": {
+      "title": "Canadian Kennel Club: American Water Spaniel breed information",
+      "url": "https://www.ckc.ca/en/breed/american-water-spaniel/"
+    },
+    "akc": {
+      "title": "American Kennel Club: American Water Spaniel breed information",
+      "url": "https://www.akc.org/dog-breeds/american-water-spaniel/"
+    }
+  },
+  "facts": {
+    "origin": {
+      "value": "United States (Great Lakes region)",
+      "src": [
+        "fci",
+        "akc"
+      ]
+    },
+    "bred_for": {
+      "value": "All-round gun dog, bred to retrieve waterfowl from small boats and flush upland birds",
+      "src": [
+        "fci",
+        "akc"
+      ]
+    },
+    "lifespan_years": {
+      "value": [10, 14],
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "height_cm": {
+      "value": [38.1, 45.7],
+      "src": [
+        "fci"
+      ]
+    },
+    "weight_kg": {
+      "value": [11.3, 20.4],
+      "src": [
+        "fci"
+      ]
+    },
+    "barking": {
+      "value": "moderate",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "grooming": {
+      "value": "moderate",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "energy": {
+      "value": "moderate",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "shedding": {
+      "value": "low",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "trainability": {
+      "value": "high",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "temperament": {
+      "value": "Happy, eager to please and charming; aloof with strangers",
+      "src": [
+        "akc"
+      ]
+    },
+    "coat": {
+      "value": "Dense, waterproof brown coat, from uniform waves to tight curls, with an insulating undercoat",
+      "src": [
+        "akc",
+        "ckc"
+      ]
+    }
+  },
+  "health": [
+    {
+      "condition": "Recommended health screening",
+      "note": "Responsible breeders screen for hip dysplasia, eye disorders, heart abnormalities and degenerative myelopathy. Ask the breeder for results.",
+      "src": [
+        "akc"
+      ]
+    },
+    {
+      "condition": "Weight gain",
+      "note": "The breed tends to put on weight easily, so avoid overfeeding.",
+      "src": [
+        "akc"
+      ]
+    }
+  ],
+  "fun_facts": [
+    {
+      "text": "It is Wisconsin's official state dog.",
+      "src": [
+        "akc"
+      ]
+    },
+    {
+      "text": "It is small enough to jump into and out of a skiff without tipping or swamping the boat.",
+      "src": [
+        "akc",
+        "ckc"
+      ]
+    },
+    {
+      "text": "Webbed toes and thickly padded feet suit it to icy lakes and marshes.",
+      "src": [
+        "akc"
+      ]
+    },
+    {
+      "text": "Admirers say these dogs swim like seals.",
+      "src": [
+        "akc"
+      ]
+    },
+    {
+      "text": "The breed is rare: its US club puts the total at 3,000 dogs at most.",
+      "src": [
+        "akc"
+      ]
+    },
+    {
+      "text": "It does double duty: retrieving ducks and flushing grouse, quail and pheasant, with the odd rabbit hunt on the side.",
+      "src": [
+        "akc"
+      ]
+    },
+    {
+      "text": "Its original name was the brown water spaniel.",
+      "src": [
+        "rkc"
+      ]
+    },
+    {
+      "text": "It was the first US-made breed designed as an all-round hunter able to retrieve from boats.",
+      "src": [
+        "akc"
+      ]
+    }
+  ],
+  "_extracted": {
+    "fci": {
+      "temperament": "Demeanor indicates intelligence, eagerness to please and friendly. Great energy and eagerness for the hunt yet controllable in the field.",
+      "general appearance": "The American Water Spaniel is an active muscular dog, medium in size with a marcel to curly coat. Emphasis is placed on proper size and a symmetrical relationship of parts, texture of coat and colour. A solidly built and well-muscled dog full of strength and quality. The breed has as much substance and bone as necessary to carry the muscular structure but not so much as to appear clumsy.",
+      "size and weight": "15 to 18 inches for either sex. Males weighing 30-45 lbs. Females weighing 25-40 lbs. Females tend to be slightly smaller than the males. There is no preference for size within the given range of either sex providing correct proportion, good substance and balance is maintained."
+    },
+    "rkc": {
+      "Size": "Medium",
+      "Exercise": "Up to 1 hour per day",
+      "Grooming": "Once a week",
+      "Coat length": "Medium",
+      "Sheds": "No",
+      "Lifespan": "Over 10 years",
+      "Town or country": "Either"
+    },
+    "rkc_text": [
+      "This brown water spaniel (the original name for the breed) was developed in the Mid West of the United States as a duck retriever and also used to flush out waterfowl – so it combines Spaniel and Retriever properties. The American Water Spaniel shares some similarities in appearance with the Irish Water Spaniel in coat type and its love of water – making it ideal for going out in boats with the hunters and diving off to retrieve shot birds. It was recognised by the AKC in 1937, and is little seen outside of the USA.",
+      "Dogs that were originally trained to find live game and/or to retrieve game that had been shot and wounded. This group is divided into four categories - Retrievers, Spaniels, Hunt/Point/Retrieve, Pointers and Setters - although many of the breeds are capable of doing the same work as the other sub-groups. They make good companions, their temperament making them ideal all-round family dogs.",
+      "Category 0: Breeds with no NBS colour registration options. Read more about Colour Watch.",
+      "Non-breed-standard colour means that the colour is not accepted within the breed standard and whilst some dogs within the breed may be this colour it is advised to only select a dog that fits within the breed standards for all points.",
+      "Colour is only one consideration when picking a breed or individual dog, health and temperament should always be a priority over colour.",
+      "You can also view the inbreeding coefficient calculation for a puppy's parents, or for a dog you're thinking of breeding from.",
+      "You can read more about the breeding for health framework here, and watch this space as we update and progress this framework to apply to your breed",
+      "Currently no points of concern specific to this breed have been identified for special attention by judges, other than those covered routinely by The Kennel Club's breed standard.",
+      "There are not currently any additional breed specific restrictions in place for this breed.",
+      "Looking for a Spaniel (American Water)? Explore our list of puppies and rescue dogs for sale near you.",
+      "Use our Find a Club service to locate a breed club who can offer support and advice for the breed you're interested in.",
+      "The Royal Kennel Club's Find a Puppy service connects you with breeders who have puppies available. Search our register, and let's help you find your new best friend.",
+      "At Royal Kennel Club Pet Insurance, we want you to focus on getting the best possible treatment for your dog without worrying about the cost."
+    ],
+    "ckc_text": {
+      "Summary": "Charming and clever, the American Water Spaniel has the typical friendly spaniel character. His desire to please makes him easy to train and in addition, he learns quickly.",
+      "Origin": "Born in the U.S.A., the American Water Spaniel is primarily a working gun dog that is seldom seen in the show ring. The American Water Spaniel was mainly developed in the midwest. Type was set by 1900 but it wasn’t until 1938 that a club was formed and a standard drawn up. Though there are no records to confirm the breed’s beginnings, it has been suggested that its ancestors may have included the Irish Water Spaniel as well as Chesapeake Bay Retriever, Curly-coated Retriever, old English Water Spaniel, and American Cocker Spaniel. An all-around shooting dog, the American Water Spaniel is an efficient retriever of upland game, while his small size and protective colouring make him valuable for duck hunting. He’s physically and mentally tough enough to take on the frigid waters of the Great Lakes and small enough launch himself out of a boat or clamber back in without swamping it.",
+      "Temperament": "Charming and clever, the American Water Spaniel has the typical friendly spaniel character. His desire to please makes him easy to train and in addition, he learns quickly.",
+      "Activity Level": "Essentially a working gun dog, this is an active breed with lots of enthusiasm. He makes an ideal companion for the weekend sportsman but needs daily exercise.",
+      "Coat": "The closely curled coat is sufficiently dense to serve as protection against weather, water or dense cover.",
+      "Colour": "Chocolate, Liver",
+      "Grooming": "Weekly sessions with a stiff brush are recommended."
+    },
+    "akc_text": {
+      "Summary": "The American Water Spaniel, native to the lake country of the upper Midwest, is an upbeat, outdoorsy athlete who loves to hunt and swim. They are known to be happy, eager, and charming, though aloof with strangers and a bit stubborn.",
+      "Coat": "Coat can range from marcel (uniform waves) to closely curled. The amount of waves or curls can vary from one area to another on the dog. It is important to have undercoat to provide sufficient density to be of protection against weather, water or punishing cover, yet not too coarse or too soft. The throat, neck and rear of the dog well-covered with hair. The ear well-covered with hair on both sides with ear canal evident upon inspection. Forehead covered with short smooth hair and without topknot. Tail covered with hair to tip with moderate feathering. Legs have moderate feathering with waves or curls to harmonize with coat of dog. Coat may be trimmed to present a well groomed appearance; the ears may be shaved; but neither is required.",
+      "General Appearance": "The American Water Spaniel was developed in the United States as an all-around hunting dog, bred to retrieve from skiff or canoes and work ground with relative ease. The American Water Spaniel is an active muscular dog, medium in size with a marcel to curly coat. Emphasis is placed on proper size and a symmetrical relationship of parts, texture of coat and color."
+    }
+  },
+  "_review_notes": "W1 2026-12-24: height/weight now cite FCI (standard gives 15-18 in for either sex, 25-45 lb over both sexes; same values as AKC). State-dog year conflicts within AKC (1985 vs 1986) and AKC recognition year conflicts (AKC 1940 Stud Book vs RKC 1937); years not used. Agent review 2026-12-24: 1 fixed, 0 removed, 0 conflicts resolved. Rarity fun fact reworded to match the AKC wording."
+}

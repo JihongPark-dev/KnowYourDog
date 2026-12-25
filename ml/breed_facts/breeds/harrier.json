@@ -1,0 +1,219 @@
+{
+  "id": "harrier",
+  "status": "verified",
+  "reviewed_by": "JihongPark-dev (owner sign-off after agent line-by-line review, D-012/D-028/D-034)",
+  "reviewed_on": "2026-12-24",
+  "sources": {
+    "fci": {
+      "title": "FCI breed standard No. 295: Harrier",
+      "url": "https://www.fci.be/Nomenclature/Standards/295g06-en.pdf"
+    },
+    "rkc": {
+      "title": "The Royal Kennel Club: Harrier breed information",
+      "url": "https://www.royalkennelclub.com/search/breeds-a-to-z/breeds/hound/harrier/"
+    },
+    "ckc": {
+      "title": "Canadian Kennel Club: Harrier breed information",
+      "url": "https://www.ckc.ca/en/breed/harrier/"
+    },
+    "akc": {
+      "title": "American Kennel Club: Harrier breed information",
+      "url": "https://www.akc.org/dog-breeds/harrier/"
+    }
+  },
+  "facts": {
+    "origin": {
+      "value": "Great Britain",
+      "src": [
+        "fci"
+      ],
+      "auto": true
+    },
+    "bred_for": {
+      "value": "Scent hound, bred to hunt hare in packs",
+      "src": [
+        "fci",
+        "akc"
+      ]
+    },
+    "height_cm": {
+      "value": [48.0, 55.0],
+      "src": [
+        "fci"
+      ],
+      "auto": true
+    },
+    "lifespan_years": {
+      "value": [12, 15],
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "weight_kg": {
+      "value": [20.4, 27.2],
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "barking": {
+      "value": "high",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "grooming": {
+      "value": "low",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "energy": {
+      "value": "high",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "shedding": {
+      "value": "moderate",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "trainability": {
+      "value": "high",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "temperament": {
+      "value": "Friendly, lively and outgoing; sociable with other dogs",
+      "src": [
+        "fci",
+        "ckc"
+      ]
+    },
+    "coat": {
+      "value": "Smooth, flat, dense and hard coat with a glossy finish; any recognised hound colours",
+      "src": [
+        "fci",
+        "akc"
+      ]
+    }
+  },
+  "health": [
+    {
+      "condition": "Hip dysplasia and eye disease",
+      "note": "Commonly reported in the breed; the club recommends hip and eye evaluations before breeding.",
+      "src": [
+        "akc",
+        "ckc"
+      ]
+    }
+  ],
+  "fun_facts": [
+    {
+      "text": "Its name reflects its first job, hunting hare; it was once also called the Hare Hound.",
+      "src": [
+        "rkc"
+      ]
+    },
+    {
+      "text": "England's first Harrier pack, the Penistone, was set up by Sir Elias de Midhope in 1260.",
+      "src": [
+        "akc"
+      ]
+    },
+    {
+      "text": "Harriers are older than English Foxhounds by several centuries.",
+      "src": [
+        "ckc"
+      ]
+    },
+    {
+      "text": "In size it sits between the smaller Beagle and the taller Foxhound.",
+      "src": [
+        "rkc",
+        "akc"
+      ]
+    },
+    {
+      "text": "AKC describes it as looking rather like a Beagle that has been working out.",
+      "src": [
+        "akc"
+      ]
+    },
+    {
+      "text": "Pack Harriers had to run 10 to 20 miles daily, several days each week, for months at a time.",
+      "src": [
+        "ckc"
+      ]
+    },
+    {
+      "text": "Harriers have lived in America since Colonial days, and George Washington's circle may have used them to create American hounds.",
+      "src": [
+        "akc"
+      ]
+    },
+    {
+      "text": "Some Harriers have an unusual blue mottle colour.",
+      "src": [
+        "akc"
+      ]
+    }
+  ],
+  "_review_notes": "W3 2026-12-24: Weight from AKC (FCI gives none).\nAgent review 2026-12-24: 2 fixed, 0 removed, 1 conflicts resolved. Coat: FCI says 'not too short', AKC 'short'; FCI wins, 'short' dropped. Paraphrased the 'gym membership' quote.",
+  "_extracted": {
+    "fci": {
+      "temperament": "Friendly, lively. Showing aggression or nervousness unacceptable.",
+      "general appearance": "Strong and light dog, less powerful and more distinguished than the Foxhound.",
+      "size and weight": "From 48 to 55 cm maximum - but rather from 48 to 50 cm preferred."
+    },
+    "rkc": {
+      "Size": "Large",
+      "Exercise": "More than 2 hours per day",
+      "Grooming": "Once a week",
+      "Coat length": "Short",
+      "Sheds": "Yes",
+      "Lifespan": "Over 12 years",
+      "Town or country": "Country"
+    },
+    "rkc_text": [
+      "The Harrier stands between the taller Foxhound and the smaller Beagle as the intermediate sized scent hound and its conformation and appearance is similar to those members of its family. The breed’s history can be traced back at least to the thirteenth century and its name reflects its original function; to hunt hare. It was known in some quarters as the Hare Hound. The Harrier was originally followed on foot but after some interbreeding with the Foxhound in the nineteenth century to produce a faster, lighter hound, they could also be followed on horseback. The last century has seen a huge fall in the number of Harrier packs .Although still rare as family companions, the Harrier is affectionate and smart , but of course needs an active lifestyle with plenty of exercise.",
+      "Breeds originally used for hunting either by scent or by sight. The scent hounds include the Beagle and Bloodhound and the sight hounds such breeds as the Whippet and Greyhound. Many of them enjoy a significant amount of exercise and can be described as dignified, aloof but trustworthy companions.",
+      "Category 0: Breeds with no NBS colour registration options. Read more about Colour Watch.",
+      "Non-breed-standard colour means that the colour is not accepted within the breed standard and whilst some dogs within the breed may be this colour it is advised to only select a dog that fits within the breed standards for all points.",
+      "Colour is only one consideration when picking a breed or individual dog, health and temperament should always be a priority over colour.",
+      "You can also view the inbreeding coefficient calculation for a puppy's parents, or for a dog you're thinking of breeding from.",
+      "You can read more about the breeding for health framework here, and watch this space as we update and progress this framework to apply to your breed",
+      "Currently no points of concern specific to this breed have been identified for special attention by judges, other than those covered routinely by The Kennel Club's breed standard.",
+      "There are not currently any additional breed specific restrictions in place for this breed.",
+      "Looking for a Harrier? Explore our list of puppies and rescue dogs for sale near you.",
+      "Use our Find a Club service to locate a breed club who can offer support and advice for the breed you're interested in.",
+      "The Royal Kennel Club's Find a Puppy service connects you with breeders who have puppies available. Search our register, and let's help you find your new best friend.",
+      "At Royal Kennel Club Pet Insurance, we want you to focus on getting the best possible treatment for your dog without worrying about the cost."
+    ],
+    "ckc_text": {
+      "Summary": "Used for hunting in North America as early as the 17th century, the Harrier was developed in England to hunt hare in packs.",
+      "Origin": "Harriers were developed in the UK, with records of packs going back to the 1200s; they predate English Foxhounds by several centuries. Medium-sized, they originally hunted hare with followers on foot, but now all the packs remaining in the UK are mounted on horseback. They were created to be the epitome of endurance and stamina, having to go 10-20 miles a day several days a week for months on end. As pack hounds, they are gregarious, outgoing and fun-loving, and they are well suited to active families. Because of their outstanding natural athleticism, Harriers can excel at many dog sports such as agility, rally, scent work, etc. The are still used today by some hunters on either jackrabbits or snowshoe hares.",
+      "Temperament": "Outgoing and friendly, as a working pack hound the Harrier must be able to get along well with other dogs",
+      "Activity Level": "The Harrier can work tirelessly, for long periods, no matter the terrain. He needs daily exercise, but because of his desire to run and follow his nose, must kept be on leash or enclosed in a safe area.",
+      "Coat": "The coat is short, dense, hard and glossy with a brush of hair on the underside of the tail.",
+      "Colour": "Black & tan, Black white & tan, Lemon & white, Red & white, White black & tan",
+      "Grooming": "A weekly rubdown with a hound mitt will suffice.",
+      "Training, Socialization & Breed Specific Traits": "As they are a hound and love to follow scents – special care must be taken to have secure fencing and always walked on a leash.",
+      "Health": "Recommended testing – Orthepedic Foundation for Animals (OFA) Hip testing and CERF eye testing before breeding."
+    },
+    "akc_text": {
+      "Summary": "The Harrier is a swift, prey-driven pack hound of medium size first bred in medieval England to chase hare. Outgoing and friendly, the Harrier is much larger than the Beagle but smaller than another close relative, the English Foxhound.",
+      "Coat": "Short, dense, hard and glossy. Coat texture on the ears is finer than on the body. There is a brush of hair on the underside of the tail.",
+      "General Appearance": "Developed in England to hunt hare in packs, Harriers must have all the attributes of a scenting pack hound. They are very sturdily built with large bone for their size. They must be active, well balanced, full of strength and quality, in all ways appearing able to work tirelessly, no matter the terrain, for long periods. Running gear and scenting ability are particularly important features. The Harrier should, in fact, be a smaller version of the English Foxhound."
+    }
+  }
+}

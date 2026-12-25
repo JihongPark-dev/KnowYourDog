@@ -1,0 +1,165 @@
+{
+  "id": "bouvier_des_ardennes",
+  "status": "verified",
+  "reviewed_by": "JihongPark-dev (owner sign-off after agent line-by-line review, D-012/D-028/D-034)",
+  "reviewed_on": "2026-12-24",
+  "sources": {
+    "fci": {
+      "title": "FCI breed standard No. 171: Bouvier Des Ardennes",
+      "url": "https://www.fci.be/Nomenclature/Standards/171g01-en.pdf"
+    },
+    "akc": {
+      "title": "American Kennel Club: Bouvier des Ardennes breed information",
+      "url": "https://www.akc.org/dog-breeds/bouvier-de-ardennes/"
+    }
+  },
+  "facts": {
+    "origin": {
+      "value": "Belgium",
+      "src": [
+        "fci"
+      ],
+      "auto": true
+    },
+    "bred_for": {
+      "value": "Cattle drover, bred to round up, guard and drive livestock",
+      "src": [
+        "fci"
+      ]
+    },
+    "height_cm": {
+      "value": [51.0, 63.0],
+      "src": [
+        "fci"
+      ]
+    },
+    "weight_kg": {
+      "value": [22.0, 35.0],
+      "src": [
+        "fci"
+      ],
+      "auto": true
+    },
+    "lifespan_years": {
+      "value": [12, 16],
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "barking": {
+      "value": "high",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "grooming": {
+      "value": "low",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "energy": {
+      "value": "high",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "shedding": {
+      "value": "moderate",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "trainability": {
+      "value": "high",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "temperament": {
+      "value": "Playful, curious and adaptable; a brave guardian",
+      "src": [
+        "fci"
+      ]
+    },
+    "coat": {
+      "value": "Harsh, tousled coat with a moustache and small beard; fawn, grey or red shades, solid, sable or brindle",
+      "src": [
+        "fci",
+        "akc"
+      ]
+    }
+  },
+  "health": [
+    {
+      "condition": "Recommended health screening",
+      "note": "Breeders are advised to screen hips and elbows for dysplasia and to consider a DNA test for spinocerebellar ataxia.",
+      "src": [
+        "akc"
+      ]
+    }
+  ],
+  "fun_facts": [
+    {
+      "text": "The name means \"cow herder of the Ardennes\", after its work rather than its looks.",
+      "src": [
+        "akc",
+        "fci"
+      ]
+    },
+    {
+      "text": "During both World Wars these dogs were used by poachers.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "At the 1903 Liège show Professor Reul found \"Tom\", the first dog to match the ideal drover type.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "Around 1985, people collecting colostrum from dairy herds came across a few surviving dogs of the breed.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "A line kept quietly in northern Belgium since about 1930 was only found by the authorities in 1996.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "The same litter can contain pups with full tails and pups with natural bob tails.",
+      "src": [
+        "akc"
+      ]
+    },
+    {
+      "text": "In the 1800s it also drove pigs and horses and tracked deer and wild boar.",
+      "src": [
+        "fci"
+      ]
+    }
+  ],
+  "_extracted": {
+    "fci": {
+      "brief historical summary": "It has always been called the cowdog in the Belgian Ardennes and been selected for its abilities. It gets its name from the practice of guarding and driving cattle in the region where it is active rather than from its physical appearance. The harsh climate, the hard specific work, the difficult terrain and the poverty of the region have all served to fashion its type. Only the most hardy and the most hardworking of a deliberately restricted population were retained to drive the herds, usually consisting of milking cows and sheep but also pigs and horses in the 19th century. From the 19th century they were used to track deer and wild boar, and then during the two World Wars they became poachers’dogs. At the end of the 19th century the drover’s dog looked like a sheep dog with a harsh coat, but stronger, bigger and more biting. In Belgian shows classes were opened to drovers’ dogs as an experiment to try to establish similarities of type. St-FCI n°171/22.03.2002 On April 27th, 1903, at the Liege Show, Professor Reul discovered Tom, the first example of the ideal type of drovers’dog. (no more details provided at the time). In 1913 « The Society of Liege for the improvement of the drovers’ dog from the province of Liege and the Ardennes » was founded and it drew up a proposed standard. The definitive text was adopted by Belgium in 1923 and published by the FCI on June 16th, 1963. The disappearance of many farms in the Ardennes plus the reduction in milking herds considerably dimi",
+      "temperament": "The Bouvier des Ardennes is a dog which shows much endurance and energy. It is playful, curious, agile and sociable and its main quality is its adaptability, so that it feels at ease in every situation. It is obstinate and extremely courageous when it comes to defending its people, its belongings and its territory.",
+      "general appearance": "It is a hardy strong dog of medium size which makes no concessions to elegance. It is short and thick- set with a bone structure heavier than its size would suggest and a powerful head. The adjectives short, compact and well-muscled describe it best. Its harsch tousled coat (except on the head where it is shorter and flat), its moustache and little beard all give a forbidding appearance. The Bouvier des Ardennes is to be judged in its natural stance, without physical contact with the handler and without stacking.",
+      "size and weight": "Height at withers: 56 - 62 cm for males. 52 - 56 cm for females. With a tolerance of plus or minus one centimetre. Weight: 28 - 35 kg for males. St-FCI n°171/22.03.2002 22 - 28 kg for females."
+    },
+    "akc_text": {
+      "Summary": "The AKC is the recognized and trusted expert in breed, health and training information for dogs."
+    }
+  },
+  "_review_notes": "W1 2026-12-24: height fixed to FCI with the stated 1 cm tolerance ([51, 63]). Agent review 2026-12-24: 0 fixed, 0 removed, 0 conflicts resolved. All items match their sources."
+}

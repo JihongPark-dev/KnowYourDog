@@ -1,0 +1,101 @@
+{
+  "id": "dutch_smoushond",
+  "status": "verified",
+  "reviewed_by": "JihongPark-dev (owner sign-off after agent line-by-line review, D-012/D-028/D-034)",
+  "reviewed_on": "2026-12-24",
+  "sources": {
+    "fci": {
+      "title": "FCI breed standard No. 308: Hollandse Smoushond",
+      "url": "https://www.fci.be/Nomenclature/Standards/308g02-en.pdf"
+    }
+  },
+  "facts": {
+    "origin": {
+      "value": "The Netherlands",
+      "src": [
+        "fci"
+      ],
+      "auto": true
+    },
+    "bred_for": {
+      "value": "Companion; originally a stable dog that ran with carriages and caught rats",
+      "src": [
+        "fci"
+      ]
+    },
+    "height_cm": {
+      "value": [35.0, 42.0],
+      "src": [
+        "fci"
+      ],
+      "auto": true
+    },
+    "weight_kg": {
+      "value": [7.0, 11.0],
+      "src": [
+        "fci"
+      ],
+      "auto": true
+    },
+    "coat": {
+      "value": "Coarse, wiry, unkempt-looking coat 4-7 cm long with moustache, beard and eyebrows; yellow, ideally dark straw",
+      "src": [
+        "fci"
+      ]
+    },
+    "temperament": {
+      "value": "Affectionate, cheerful, friendly, lively but not nervous",
+      "src": [
+        "fci"
+      ]
+    }
+  },
+  "health": [],
+  "fun_facts": [
+    {
+      "text": "In the mid-1800s it was fashionable among well-off Dutch families to keep a dog that followed the horse and carriage and caught rats in the stables.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "An Amsterdam dog dealer sold them as \"Gentleman's stable dogs\" to people visiting the city's commodity exchange.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "The name soon became 'Smous', meaning rough bearded, to set it apart from the Brussels Griffon.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "The yellow Schnauzer is generally believed to be one of the dogs behind the breed.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "After swings in popularity, the last litter in the Dutch stud book was registered in 1949.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "Revival began in 1973, when breeder H.M. Barkman van der Weel started rebuilding it from crossbred dogs that resembled the old Smoushond.",
+      "src": [
+        "fci"
+      ]
+    }
+  ],
+  "_review_notes": "Phase B writer 2026-12-24 (FCI-only breed, D-033/D-034): levels only from RKC where present; lifespan left out (no AKC). Height [35, 42] from FCI (males approx. 37-42, females approx. 35-40). Weight [7, 11] from FCI. Agent review 2026-12-24: 0 fixed, 0 removed, 0 conflicts resolved. Height [35, 42] (approx. ranges count), weight [7, 11] and 6 fun facts match FCI.",
+  "_extracted": {
+    "fci": {
+      "brief historical summary": "In the middle of the nineteenth century it was very popular amongst the upper middle classes in the Netherlands to follow horse and carriage and to catch rats in the stables. Although the origin of the breed is uncertain it is generally believed that the yellow Schnauzer was one of the original dogs in the creation of the breed. A dog dealer in Amsterdam sold these dogs as ‘Gentleman’s stable dogs’ to visitors of the Amsterdam commodity exchange. Soon the name changed into ‘Smous’ i.e. rough bearded. This was to distinguish it from the Brussels Griffon. The first Standard dates back to 1905; it was drawn up by Messrs. H.A. Earl of Bylandt, A. Woltman Elpers and L. Seegers. After a long period in which popularity and decreasing public interest took turns, the last litter was registered in the Dutch Stud book, Nederlands Honden Stamboek (N.H.S.B.) in 1949. In 1973 Mrs H.M. Barkman van der Weel took the initiative to reconstruct the breed. She started with crossbreeds that looked like the Dutch Smousdog. Since 1978 the interests of the Hollandse Smoushond is protected by the Hollandse Smoushonden Club. In 1980 the 1905 standard was revised.",
+      "temperament": "The Dutch Smoushond is affectionate, gay, friendly and free spirited by nature, has a lively disposition but is not nervously over-active, nor easily frightened. HEAD The head is broad and shortish with a distinct stop. The garnishing is very characteristic. CRANIAL REGION: Skull: Broad and shortish, slightly domed. Stop: Distinct. FACIAL REGION: Nose: Preferably black and broad. Muzzle: Broad. The length of the muzzle is preferably half the length of the distance stop-occipital bone. Bridge of the nose straight. Lips: Tight with black rims. Jaws/Teeth: Preferably a scissors bite. A pincer bite (edge to edge) or just slightly undershot mouth is not considered as faulty. EYES: The dark brown eyes are very typical of the breed, they have a friendly and lively expression and they are large and round, neither bulging nor deep-set. EARS: The ears are rather high-set, relatively small and drooping. When the dog is alert, the points of the ears lean a little forward against the cheeks.",
+      "general appearance": "Rough coated, lively, active, strong and squarely built. Compact and sturdy. Bitches are allowed slightly more length of body.",
+      "size and weight": "Height at the withers: Males: approx. 37-42 cms. Females: approx. 35-40 cms. Weight: The weight varies between 7 - 11 kgs."
+    }
+  }
+}

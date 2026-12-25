@@ -1,0 +1,92 @@
+{
+  "id": "appennine_hound_italian_hare_hunting",
+  "status": "verified",
+  "reviewed_by": "JihongPark-dev (owner sign-off after agent line-by-line review, D-012/D-028/D-034)",
+  "reviewed_on": "2026-12-24",
+  "sources": {
+    "fci": {
+      "title": "FCI breed standard No. 375: Segugio Dell'Appennino",
+      "url": "https://www.fci.be/Nomenclature/Standards/375g06-en.pdf"
+    }
+  },
+  "facts": {
+    "origin": {
+      "value": "Italy",
+      "src": [
+        "fci"
+      ],
+      "auto": true
+    },
+    "bred_for": {
+      "value": "Scenthound for hare, also wild boar and other game",
+      "src": [
+        "fci"
+      ]
+    },
+    "height_cm": {
+      "value": [40, 52],
+      "src": [
+        "fci"
+      ]
+    },
+    "weight_kg": {
+      "value": [10, 18],
+      "src": [
+        "fci"
+      ]
+    },
+    "temperament": {
+      "value": "Sociable, strong-willed and very attached to its owner; passionate hunter",
+      "src": [
+        "fci"
+      ]
+    },
+    "coat": {
+      "value": "Two varieties: short, harsh horse-like coat, or rough coat up to 5 cm; fawn, black and tan, or hare grey",
+      "src": [
+        "fci"
+      ]
+    }
+  },
+  "health": [],
+  "fun_facts": [
+    {
+      "text": "An illustrated Italian hunting journal, 'La caccia', described it among Italy's scenthound breeds in its issue of 2 November 1882.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "Its uniform, rustic type is credited more to nature than to selective breeding, and mountain people kept it going.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "In 1932 Filippo Zacchini, a lawyer and farmer who kept the breed, described it as a small, very agile hound of pure muscle and nerve, owned for years mostly by small landowners.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "It hunts hare by barking at the quarry while standing still, and the tone of its voice changes with each stage of the hunt.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "It works well alone, in pairs or in a pack, and in the mountains it stays in touch with its owner without needing to be led.",
+      "src": [
+        "fci"
+      ]
+    }
+  ],
+  "_review_notes": "B00 writer 2026-12-24 (Phase B, FCI-only): sizes added from FCI incl. tolerance (males 44-50, females 42-48, 2 cm more or less -> [40, 52]; weight 10-18 kg). No AKC page, so lifespan left out (D-028); levels left out (no AKC/RKC ratings). Agent review 2026-12-24 (R-B00): 2 fixed, 0 removed, 0 conflicts resolved. Zacchini fun fact: FCI calls him a lawyer, farmer and user of the breed, not a breeder; quoted phrase paraphrased. 1882 fun fact reworded to match the source (journal issue date). Height [40, 52] confirmed (2 cm more or less in excellent subjects).",
+  "_extracted": {
+    "fci": {
+      "brief historical summary": "Its origins are very old; the description of this hound can be found in several treatises on hunting, hunting magazines and specialized magazines on living in the Italian countryside and mountains. In the illustrated journal “La caccia”, dated 2 November 1882, it was described and included among the scenthound breeds existing in Italy. Rather than acting as a selective process, Nature with this breed has created a uniform kind of dog which is rustic, resistant and elegant and that mountaineers and lovers of the breed have carefully preserved. In 1932 the lawyer, farmer and employer of this breed, Filippo Zacchini wrote: “Small-sized hound of great agility and vivacity, all muscles and nerves without any heaviness, of ancient origin and of well-established kind. It has been owned for some time largely by small landowners and strainers where it has found a healthy environment, hardy standard of living and a close attachment to its master, all factors which have favoured its preservation. Thanks to the many people fond of this hound throughout Italy, this breed has fortunately arrived intact to this day.",
+      "temperament": "Scenthound specialized for hunting, primarily hare but also wild boar, it hunts well and prudently barking at the prey while standing still; it’s also an excellent hunter of other fur animals. It lives in perfect symbiosis with its master, though it has a strong temperament and possesses an exaggerated passion for hunting. Its obedience is an innate and atavic talent, keeping it closely linked to its master and to its other hunting mates. Particularly predisposed, it does not chase other wildlife. Its voice is sharp and clear in sound with pleasant tones which change depending on the different phases of the hunting work. Confident approacher, excellent discoverer and great follower. It feels particularly at ease in the mountain landscape, and while it is always in contact with its master, it doesn’t need to be accompanied. It’s an excellent hunter, either alone or in pairs, and it also adapts well to the hound’s pack. HEAD Its total length is equal to 4/10 of height at the withers, length of muzzle/length of skull ratio is 1/1. CRANIAL REGION: Its projection on the surface is elliptical. Axes of skull and muzzle slightly divergent. The top is slightly convex, never flat. Skull: Its width is a little less than its length and about half of the total length of the head. Frontal region slightly defined, slightly domed. The crest bone can be felt by touch. Stop: Slightly defined. FACIAL REGION: Nose: Medium size, preferably black. Well opened nostrils. Muzzle: Its length is more o",
+      "general appearance": "Italian breed of medium size with stiff short hair and qualities inherited from hunting hare in the difficult terrain of hills and mountains. Sociable by temperament, it’s very attached to its master. This breed is striking for its speed and speed of action, for the ease of his movements and for its pleasantly rustic appearance. A trunk that just fits inside the perfect symmetry of a rectangle, supported by lean, agile and fine limbs, complimented by strong and prominent muscles."
+    }
+  }
+}

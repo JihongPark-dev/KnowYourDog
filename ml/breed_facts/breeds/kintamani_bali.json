@@ -1,0 +1,95 @@
+{
+  "id": "kintamani_bali",
+  "status": "verified",
+  "reviewed_by": "JihongPark-dev (owner sign-off after agent line-by-line review, D-012/D-028/D-034)",
+  "reviewed_on": "2026-12-24",
+  "sources": {
+    "fci": {
+      "title": "FCI breed standard No. 362: Anjing Kintamani-Bali",
+      "url": "https://www.fci.be/Nomenclature/Standards/362g05-en.pdf"
+    }
+  },
+  "facts": {
+    "origin": {
+      "value": "Indonesia (Sukawana village, Kintamani district, Bali)",
+      "src": [
+        "fci"
+      ]
+    },
+    "bred_for": {
+      "value": "Companion dog",
+      "src": [
+        "fci"
+      ],
+      "auto": true
+    },
+    "height_cm": {
+      "value": [44.0, 57.0],
+      "src": [
+        "fci"
+      ],
+      "auto": true
+    },
+    "weight_kg": {
+      "value": [13.0, 18.0],
+      "src": [
+        "fci"
+      ],
+      "auto": true
+    },
+    "coat": {
+      "value": "Double coat: harsh medium-length outer coat with a neck ruff over a soft undercoat; white, black, fawn or brindle",
+      "src": [
+        "fci"
+      ]
+    },
+    "temperament": {
+      "value": "Alert, intelligent watchdog; gentle, loyal and quick to learn",
+      "src": [
+        "fci"
+      ]
+    }
+  },
+  "health": [],
+  "fun_facts": [
+    {
+      "text": "It comes from the village of Sukawana in Bali's Kintamani district, a land of mountains, volcanoes and forests, and is named after that region.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "Ancient Balinese Lontar writings mention the 'Kuluk Gembrong', believed to be the breed's ancestor.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "It is Indonesia's national breed and very popular across the country.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "The breed club in Bali held its first dog show in 1985, with help from Udayana University's veterinary programme.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "The long ruff around its neck is called 'badong' and the longer hair over the withers 'bulu gumba'; both are more visible in males.",
+      "src": [
+        "fci"
+      ]
+    }
+  ],
+  "_review_notes": "Phase B (FCI only): sizes = FCI ranges (height 44-57 cm, weight 13-18 kg).\nAgent review 2026-12-24: 0 fixed, 0 removed, 0 conflicts resolved. all facts, sizes and fun facts checked against the FCI standard.",
+  "_extracted": {
+    "fci": {
+      "brief historical summary": "The Kintamani-Bali Dog is a common household pet in Indonesia. This breed is native from the village of Sukawana in the district of Kintamani in Bali. The Kintamani-Bali Dog comes from the region of mountains, vulcanos and forests. The beginning of Kintamani-Bali Dog is still unknown. Very ancient Lontar Bali, a traditional Balinese documentation, mentioned about Kuluk Gembrong which is believed to be the origin of Kintamani-Bali Dog. In 1985, with the collaboration of the Veterinary Medicine Study Program of Udayana University, the Kintamani-Bali Dog Club of Bali (Pantrab) held its first dog show in Bali. Kintamani-Bali Dog is Republic of Indonesia’s national breed and very popular in the country. Kintamani-Bali Dog has spread throughout Indonesia, and is used as a companion. The name of the breed was given after the region of origin of this dog.",
+      "temperament": "Watchful, intelligent, alert, gentle, loyal and easy to train.",
+      "general appearance": "Well balanced dog with a rectangular body, a wedge shaped head, moderate stop, pricked ears and a sickle tail with a double-coat, harsh outer coat of medium length on the body and shorter on its face.",
+      "size and weight": "Height at withers: Males: 49 - 57 cm. Preferred at 53 cm. Females: 44 - 52 cm. Preferred at 48 cm. Weight: Males: 15 - 18 kg. Females: 13 - 16 kg."
+    }
+  }
+}

@@ -7,7 +7,8 @@ Design and rationale: [`docs/BREED_MODEL.md`](../docs/BREED_MODEL.md). Dataset p
 kyd_ml/taxonomy.py        canonical breed list; maps every source's labels to one id (single source of truth)
 kyd_ml/sources.py         Stanford Dogs, Oxford-IIIT Pet, FCI 356, dog.ceo, Wikimedia (download + iterate)
 kyd_ml/download.py        download raw sources → data/raw/
-kyd_ml/fetch_wikimedia.py fill thin/missing breeds with free-licensed Commons photos (+ license sidecars)
+kyd_ml/fetch_wikimedia.py fill thin/missing breeds (all 416 catalog breeds) with Commons photos: CC0/PD/CC BY/BY-SA only (+ license sidecars)
+kyd_ml/teacher.py         DINOv2 teacher for distillation (D-035): embeddings + linear head → soft labels for train.py
 kyd_ml/build_manifest.py  dedupe (md5 + perceptual hash), map labels, split 80/10/10 → data/manifest.csv, report.md
 kyd_ml/train.py           EfficientNetV2-B0 fine-tune, class-balanced; eval report; TFLite export → export/
 kyd_ml/install_model.py   copy export/ into assets/models/ and switch the app to it
@@ -30,7 +31,9 @@ cd ml
 .venv/bin/python -m kyd_ml.build_manifest
 KYD_CONTACT=<url-or-email> .venv/bin/python -m kyd_ml.fetch_wikimedia --target 200
 .venv/bin/python -m kyd_ml.build_manifest
-.venv/bin/python -m kyd_ml.train --clean --resume --mixed-precision   # needs a GPU; continues after a disconnect
+.venv/bin/python -m kyd_ml.train --prepare-only --clean              # classes (≥ 15 photos, D-035) → export/classes.json
+.venv/bin/python -m kyd_ml.teacher                                   # DINOv2 teacher (PyTorch, GPU) → export/teacher_probs.npz
+.venv/bin/python -m kyd_ml.train --clean --resume --mixed-precision --backbone s --teacher   # GPU; continues after a disconnect
 .venv/bin/python -m kyd_ml.train --export-only     # eval + TFLite from the best checkpoint so far (PARTIAL if unfinished)
 .venv/bin/python -m unittest discover -s tests      # taxonomy tests
 ```

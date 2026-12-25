@@ -1,0 +1,56 @@
+{
+  "id": "norwegian_elkhound_black",
+  "status": "verified",
+  "reviewed_by": "JihongPark-dev (owner sign-off after agent line-by-line review, D-012/D-028/D-034)",
+  "reviewed_on": "2026-12-24",
+  "sources": {
+    "fci": {
+      "title": "FCI breed standard No. 268: Norsk Elghund Sort",
+      "url": "https://www.fci.be/Nomenclature/Standards/268g05-en.pdf"
+    }
+  },
+  "facts": {
+    "origin": {
+      "value": "Norway",
+      "src": [
+        "fci"
+      ],
+      "auto": true
+    },
+    "bred_for": {
+      "value": "Spitz for elk hunting",
+      "src": [
+        "fci"
+      ]
+    },
+    "height_cm": {
+      "value": [43.0, 49.0],
+      "src": [
+        "fci"
+      ],
+      "auto": true
+    },
+    "coat": {
+      "value": "Dense, rough, close-lying shining black coat over a soft black woolly undercoat",
+      "src": [
+        "fci"
+      ]
+    },
+    "temperament": {
+      "value": "Bold, brave and energetic",
+      "src": [
+        "fci"
+      ]
+    }
+  },
+  "health": [],
+  "fun_facts": [],
+  "_review_notes": "Phase B (FCI only): FCI standard has no history section, so no fun facts. Height kept at FCI ranges 46-49 / 43-46 cm -> [43, 49], but the disqualifying faults allow 3 cm under / 4 cm over the ideal (47 / 44 cm), which would imply [41, 51].\nAgent review 2026-12-24: 0 fixed, 0 removed, 1 conflict resolved. Height: disqualification limits are not tolerances (D-034), so [43, 49] stands; owner item closed.",
+  "_extracted": {
+    "fci": {
+      "temperament": "Fearless, energetic and brave.",
+      "general appearance": "A typical spitz, squarely built, black hair lying rather close to the body, erect pointed ears, tail curled over the back. Proud rise of neck, muscular and athletic.",
+      "size and weight": "Height at withers: Males 46-49 cm. Ideal height 47 cm. Females 43-46 cm. Ideal height 44 cm."
+    }
+  }
+}

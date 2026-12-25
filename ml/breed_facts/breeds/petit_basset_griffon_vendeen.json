@@ -1,0 +1,231 @@
+{
+  "id": "petit_basset_griffon_vendeen",
+  "status": "verified",
+  "reviewed_by": "JihongPark-dev (owner sign-off after agent line-by-line review, D-012/D-028/D-034)",
+  "reviewed_on": "2026-12-24",
+  "sources": {
+    "fci": {
+      "title": "FCI breed standard No. 67: Petit Basset Griffon Vendeen",
+      "url": "https://www.fci.be/Nomenclature/Standards/067g06-en.pdf"
+    },
+    "rkc": {
+      "title": "The Royal Kennel Club: Petit Basset Griffon Vendéen breed information",
+      "url": "https://www.royalkennelclub.com/search/breeds-a-to-z/breeds/hound/basset-griffon-vendeen-petit/"
+    },
+    "ckc": {
+      "title": "Canadian Kennel Club: Petit Basset Griffon Vendéen breed information",
+      "url": "https://www.ckc.ca/en/breed/petit-basset-griffon-vendeen/"
+    },
+    "akc": {
+      "title": "American Kennel Club: Petit Basset Griffon Vendéen breed information",
+      "url": "https://www.akc.org/dog-breeds/petit-basset-griffon-vendeen/"
+    }
+  },
+  "facts": {
+    "origin": {
+      "value": "France",
+      "src": [
+        "fci"
+      ],
+      "auto": true
+    },
+    "bred_for": {
+      "value": "Scent hound for hunting rabbit with the gun",
+      "src": [
+        "fci"
+      ]
+    },
+    "height_cm": {
+      "value": [33.0, 39.0],
+      "src": [
+        "fci"
+      ]
+    },
+    "lifespan_years": {
+      "value": [14, 16],
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "weight_kg": {
+      "value": [11.3, 18.1],
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "barking": {
+      "value": "high",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "grooming": {
+      "value": "low",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "energy": {
+      "value": "high",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "shedding": {
+      "value": "low",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "trainability": {
+      "value": "moderate",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "temperament": {
+      "value": "Happy, bold and vivacious; docile but wilful",
+      "src": [
+        "fci",
+        "akc"
+      ]
+    },
+    "coat": {
+      "value": "Harsh, rough, moderately long coat with undercoat, beard, moustache and eyebrows; white with black, orange or tricolour markings",
+      "src": [
+        "fci",
+        "akc"
+      ]
+    }
+  },
+  "health": [
+    {
+      "condition": "Recommended health screening",
+      "note": "Breeding dogs of this breed are recommended to have: DNA test for primary open angle glaucoma (POAG-5); Eye testing using the BVA/KC/ISDS Eye Scheme. Ask the breeder for results.",
+      "src": [
+        "rkc"
+      ],
+      "auto": true
+    },
+    {
+      "condition": "Recommended health tests (AKC)",
+      "note": "The AKC breed page lists these recommended tests for the breed: Ophthalmologist Evaluation; Primary Open Angle Glaucoma (POAG) - DNA Test. Ask the breeder for results.",
+      "src": [
+        "akc"
+      ]
+    },
+    {
+      "condition": "Neck pain syndrome, joint and eye conditions",
+      "note": "The AKC page says responsible breeders check for neck pain syndrome, hip and elbow dysplasia, slipped kneecaps, and heart and eye anomalies.",
+      "src": [
+        "akc"
+      ]
+    }
+  ],
+  "fun_facts": [
+    {
+      "text": "Its French name describes it: petit (small), basset (low), griffon (rough-coated), Vendéen (from the Vendée region).",
+      "src": [
+        "akc",
+        "ckc"
+      ]
+    },
+    {
+      "text": "The FCI standard describes it as a little terror on the hunting ground but a sweetheart indoors.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "Its beard, moustache and eyebrows aren't just cute: they shield its face from thorns in dense scrub.",
+      "src": [
+        "akc"
+      ]
+    },
+    {
+      "text": "Petits and Grands were once born in the same litters; interbreeding the two sizes was allowed until 1975.",
+      "src": [
+        "akc"
+      ]
+    },
+    {
+      "text": "The first France's Cup for rabbit hunting was won by a team of Petit Bassets.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "Its history can be traced to the 16th century and its larger ancestor, the Griffon Vendéen.",
+      "src": [
+        "akc",
+        "ckc"
+      ]
+    },
+    {
+      "text": "In the US it is often called a 'petit', and in England a 'griff' or 'roughie'.",
+      "src": [
+        "akc"
+      ]
+    },
+    {
+      "text": "It made its Westminster Kennel Club show debut in 1992.",
+      "src": [
+        "akc"
+      ]
+    }
+  ],
+  "_review_notes": "W4 writer 2026-12-24: height_cm changed to FCI incl. +/-1 cm tolerance (34-38 -> 33-39). weight_kg from AKC (25-40 lb). bred_for shortened from raw FCI utilisation text. AKC/FCI name different Dezamy family members as standard authors; fun facts avoid names.\nAgent review 2026-12-24: 1 fixed, 0 removed, 0 conflicts resolved. Paraphrased the FCI 'devil in the country, angel in the house' quote.",
+  "_extracted": {
+    "fci": {
+      "brief historical summary": "For a long time the Petit Basset Griffon Vendéen had the same standard as the Grand Basset, only the size was different (from 34 to 38 cm). The result in utilization was not very brilliant, because they were semi-crooked and as heavy as the Grand Basset. That is why that M.Abel Dezamy created a separate standard for them. To define this hound, let us remember what Paul Daubigné wrote : « It is no longer a small Vendéen by simple reduction of the height, but a small Basset harmoniously reduced in all his proportions and in its volume, that is naturally endowed with all the moral qualities which presuppose the passion for hunting ». A team of Petit Bassets won the first edition of France’s Cup on rabbit.",
+      "temperament": "Behaviour: Passionate hunter, courageous, likes the bramble and scrub. Temperament: Docile but wilful and passionate.",
+      "general appearance": "Small, active and vigorous hound, with a slightly elongated body. Proud tail carriage. Coat hard and long without exaggeration. Expressive head; leathers well turned inwards, covered with long hair and set below the level of the eye, not too long.",
+      "size and weight": "Height at withers: From 34 to 38 cm. With a tolerance of 1 cm more or less."
+    },
+    "rkc": {
+      "Size": "Small-Medium",
+      "Exercise": "Up to 1 hour per day",
+      "Grooming": "More than once a week",
+      "Coat length": "Medium",
+      "Sheds": "Yes",
+      "Lifespan": "Over 10 years",
+      "Town or country": "Either"
+    },
+    "rkc_text": [
+      "The PBGV has gained much popularity since his arrival in the UK: he is smart in appearance and appealing in character. Smaller and with more moderate proportions than his Grand cousin, he too needs regular grooming of his crisp coat but he should remain rustic in appearance and free from excessive trimming.",
+      "Breeds originally used for hunting either by scent or by sight. The scent hounds include the Beagle and Bloodhound and the sight hounds such breeds as the Whippet and Greyhound. Many of them enjoy a significant amount of exercise and can be described as dignified, aloof but trustworthy companions.",
+      "Category 0: Breeds with no NBS colour registration options. Read more about Colour Watch.",
+      "Non-breed-standard colour means that the colour is not accepted within the breed standard and whilst some dogs within the breed may be this colour it is advised to only select a dog that fits within the breed standards for all points.",
+      "Colour is only one consideration when picking a breed or individual dog, health and temperament should always be a priority over colour.",
+      "You can also view the inbreeding coefficient calculation for a puppy's parents, or for a dog you're thinking of breeding from.",
+      "You can read more about the breeding for health framework here, and watch this space as we update and progress this framework to apply to your breed",
+      "Currently no points of concern specific to this breed have been identified for special attention by judges, other than those covered routinely by The Kennel Club's breed standard.",
+      "There are not currently any additional breed specific restrictions in place for this breed.",
+      "Looking for a Basset Griffon Vendeen (Petit)? Explore our list of puppies and rescue dogs for sale near you.",
+      "Use our Find a Club service to locate a breed club who can offer support and advice for the breed you're interested in.",
+      "The Royal Kennel Club's Find a Puppy service connects you with breeders who have puppies available. Search our register, and let's help you find your new best friend.",
+      "At Royal Kennel Club Pet Insurance, we want you to focus on getting the best possible treatment for your dog without worrying about the cost."
+    ],
+    "ckc_text": {
+      "Summary": "The Petit Basset Griffon Vendeen has long been a popular sporting hound in France, its country of origin.",
+      "Origin": "Known as the “happy breed,” the Petit Basset Griffon Vendeen or PBGV for short, is the smallest of four breeds of rough-coated French hounds. Of ancient origin, its history can be traced back to the 16th century. A popular sporting hound in France, it is used chiefly to follow scent and drive game, something it does with keenness and enthusiasm in the densest cover. His name in French says much about him: petit meaning small, basset meaning low to the ground, griffon meaning rough-coated and Vendeen is the area of France where the breed originated. Introduced to this continent in the 1980s, the PBGV instantly attracted hordes of admirers.",
+      "Temperament": "Happy, extroverted, independent yet eager to please, it’s no wonder the PBGV quickly became popular. Though they can be stubborn at times, PBGVs are said to be easy to train.",
+      "Activity Level": "As a bouncy, busy hunting hound, the PBGV should have lots of outdoor exercise.",
+      "Coat": "The coat is rough, harsh to the touch and moderately long. A beard, moustache and long eyebrows add to the casual, tousled appearance.",
+      "Colour": "Grizzle & white, White & black, White & lemon, White & orange, White black & tan",
+      "Grooming": "The breed is shown untrimmed so a bout with a slicker brush now and then is the only grooming requirement."
+    },
+    "akc_text": {
+      "Summary": "The Petit Basset Griffon Vendéen is a vivacious small French hunting hound known for a happy demeanor and durable constitution. Bred to work in a pack, PBGVs enjoy company and do well with other dogs and kids.",
+      "Coat": "The coat is rough, long without exaggeration and harsh to the touch, with a thick shorter undercoat. It is never silky or woolly. The eyes are surmounted by long eyebrows, standing forward but not obscuring the eyes. The ears are covered by long hair. The lips are covered by long hair forming a beard and moustache. The tail is well furnished with hair. The overall appearance is casual and tousled.",
+      "General Appearance": "The Petit Basset Griffon Vend¿en is a French scent hound developed first and foremost to hunt small game over the rough and difficult terrain of the Vend¿en region. To function efficiently, he must be equipped with certain characteristics. He is bold and vivacious in character; compact, tough and robust in construction. He has an alert outlook, lively bearing and a good voice freely and purposefully used."
+    }
+  }
+}

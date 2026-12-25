@@ -1,0 +1,153 @@
+{
+  "id": "working_kelpie",
+  "status": "verified",
+  "reviewed_by": "JihongPark-dev (owner sign-off after agent line-by-line review, D-012/D-028/D-034)",
+  "reviewed_on": "2026-12-24",
+  "sources": {
+    "akc": {
+      "title": "American Kennel Club: Working Kelpie breed information",
+      "url": "https://www.akc.org/dog-breeds/working-kelpie/"
+    }
+  },
+  "facts": {
+    "lifespan_years": {
+      "value": [12, 15],
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "height_cm": {
+      "value": [48.3, 63.5],
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "weight_kg": {
+      "value": [12.7, 27.2],
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "barking": {
+      "value": "moderate",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "grooming": {
+      "value": "low",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "energy": {
+      "value": "high",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "shedding": {
+      "value": "moderate",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "trainability": {
+      "value": "high",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "origin": {
+      "value": "Australia",
+      "src": [
+        "akc"
+      ]
+    },
+    "bred_for": {
+      "value": "Sheepdog, bred to muster and drive livestock with little direction",
+      "src": [
+        "akc"
+      ]
+    },
+    "temperament": {
+      "value": "Alert, eager, intelligent and friendly; tireless but able to relax",
+      "src": [
+        "akc"
+      ]
+    },
+    "coat": {
+      "value": "Short, flat, straight weather-resistant coat, with or without a dense undercoat; black, blue, red, fawn or tan, often with tan markings",
+      "src": [
+        "akc"
+      ]
+    }
+  },
+  "health": [],
+  "fun_facts": [
+    {
+      "text": "Kelpies 'back' sheep: they run across the animals' backs to move a flock through tight spots.",
+      "src": [
+        "akc"
+      ]
+    },
+    {
+      "text": "They will stand up on their hind legs to get a better look around.",
+      "src": [
+        "akc"
+      ]
+    },
+    {
+      "text": "The breed began in Australia around 1870, partly from a pair of black and tan Collies, Brutus and Jennie, brought from Jedburgh, Scotland.",
+      "src": [
+        "akc"
+      ]
+    },
+    {
+      "text": "The name comes from Jack Gleeson's dog Kelpie, whose litter with Caesar included King's Kelpie.",
+      "src": [
+        "akc"
+      ]
+    },
+    {
+      "text": "Unusually, its founding dogs belonged to well-known landholding families rather than to shepherds.",
+      "src": [
+        "akc"
+      ]
+    },
+    {
+      "text": "Besides sheep, Kelpies have worked reindeer, goats and cattle.",
+      "src": [
+        "akc"
+      ]
+    },
+    {
+      "text": "In Sweden Kelpies have earned police dog titles and pulled sleds, and many work in search and rescue.",
+      "src": [
+        "akc"
+      ]
+    },
+    {
+      "text": "A bored Kelpie may find its own job, such as trying to herd passing cars like sheep.",
+      "src": [
+        "akc"
+      ]
+    }
+  ],
+  "_review_notes": "W6 2026-12-24: AKC is the only source (no FCI/RKC/CKC standard for the Working Kelpie). Agent review 2026-12-24: 1 fixed, 0 removed, 0 conflicts resolved. Dropped unsourced 'famous'.",
+  "_extracted": {
+    "akc_text": {
+      "Summary": "The Working Kelpie is extremely alert, eager and highly intelligent. He possesses an open, friendly, active but placid disposition with a good balance between keenness to work and ability to relax. With an almost inexhaustible energy, the Working Kelpie has a marked loyalty and devotion to work and a strongly-inherited natural instinct and aptitude in […]",
+      "Coat": "The outer coat should be moderately short, flat, and straight and weather resisting, with or without a short dense undercoat. On the head, ears, feet and legs the hair should be short. The coat can be slightly longer at the neck, at the rear of the thighs, and on the underside of the tail to form a brush. Any color and markings historically associated with the development of the breed. For example Black with or without tan; blue (grey) ranging from dark to light, with or without tan; red ranging from chocolate to light red, with or without tan; fawn ranging from dark to light, with or without tan; tan ranging from dark to cream; Tan marking ranging from dark tan to cream and present in varying amounts.",
+      "General Appearance": "The overall appearance of the Working Kelpie should be that of a medium sized, lithe, active, strongly muscled dog possessing great suppleness of limb, and conveying the capability of untiring work."
+    }
+  }
+}

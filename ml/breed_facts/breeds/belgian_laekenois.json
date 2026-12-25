@@ -1,0 +1,189 @@
+{
+  "id": "belgian_laekenois",
+  "status": "verified",
+  "reviewed_by": "JihongPark-dev (owner sign-off after agent line-by-line review, D-012/D-028/D-034)",
+  "reviewed_on": "2026-12-24",
+  "sources": {
+    "rkc": {
+      "title": "The Royal Kennel Club: Belgian Laekenois breed information",
+      "url": "https://www.royalkennelclub.com/search/breeds-a-to-z/breeds/pastoral/belgian-shepherd-dog-laekenois/"
+    },
+    "akc": {
+      "title": "American Kennel Club: Belgian Laekenois breed information",
+      "url": "https://www.akc.org/dog-breeds/belgian-laekenois/"
+    }
+  },
+  "facts": {
+    "lifespan_years": {
+      "value": [10, 12],
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "height_cm": {
+      "value": [55.9, 66.0],
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "weight_kg": {
+      "value": [24.9, 29.5],
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "barking": {
+      "value": "moderate",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "grooming": {
+      "value": "low",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "energy": {
+      "value": "high",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "shedding": {
+      "value": "moderate",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "trainability": {
+      "value": "high",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "origin": {
+      "value": "Belgium (Laeken)",
+      "src": [
+        "akc",
+        "rkc"
+      ]
+    },
+    "bred_for": {
+      "value": "Herding and guarding flocks, and guarding linen drying in the fields",
+      "src": [
+        "akc"
+      ]
+    },
+    "temperament": {
+      "value": "Alert, intelligent and protective; reserved with strangers",
+      "src": [
+        "akc"
+      ]
+    },
+    "coat": {
+      "value": "Harsh, wiry, tousled coat in red, fawn or greyish tones with black shading on the muzzle",
+      "src": [
+        "rkc",
+        "akc"
+      ]
+    }
+  },
+  "health": [
+    {
+      "condition": "Recommended health screening",
+      "note": "Breeding dogs of this breed are recommended to have: Elbow testing (for elbow dysplasia) using the BVA/KC Elbow Dysplasia Scheme; Eye testing using the BVA/KC/ISDS Eye Scheme; Hip testing (for hip dysplasia) using the BVA/KC Hip Dysplasia Scheme. Ask the breeder for results.",
+      "src": [
+        "rkc"
+      ],
+      "auto": true
+    }
+  ],
+  "fun_facts": [
+    {
+      "text": "Besides tending sheep, it once guarded linen laid out to dry in the fields.",
+      "src": [
+        "akc"
+      ]
+    },
+    {
+      "text": "It is named after the Château de Laeken, home of Queen Marie-Henriette, who is said to have favoured it.",
+      "src": [
+        "akc",
+        "rkc"
+      ]
+    },
+    {
+      "text": "Of the four Belgian herders, the Laekenois is the rarest.",
+      "src": [
+        "akc"
+      ]
+    },
+    {
+      "text": "In 1891 Professor Adolphe Reul examined 117 dogs and sorted the Belgian varieties by their home regions.",
+      "src": [
+        "rkc"
+      ]
+    },
+    {
+      "text": "It served as a messenger dog in both World Wars, which badly reduced its numbers.",
+      "src": [
+        "akc"
+      ]
+    },
+    {
+      "text": "The four Belgian varieties share one body type and temperament and differ mainly in coat.",
+      "src": [
+        "rkc",
+        "akc"
+      ]
+    },
+    {
+      "text": "Its name is pronounced \"Lak-in-wah.\"",
+      "src": [
+        "akc"
+      ]
+    }
+  ],
+  "_extracted": {
+    "rkc": {
+      "Size": "Medium-Large",
+      "Exercise": "More than 2 hours per day",
+      "Grooming": "More than once a week",
+      "Coat length": "Medium",
+      "Sheds": "Yes",
+      "Lifespan": "Over 10 years",
+      "Town or country": "Either"
+    },
+    "rkc_text": [
+      "Sheepdogs of this type date back in Belgium to the Middle Ages. Four varieties of the breed exist sharing the same physical attributes and alluded only by coat and colour - Groenendael: black and long coat; Tervueren: long coated and seen in red, fawn or grey, often with a black mask and overlay; Malinois: with a dense, short coat and with the same colourings as the Tervueren; Laekenois: a harsh wiry coat, red/fawn with some black shadings.",
+      "It was not until 1891, the first breed club was formed and Professor Adolphe Reul of the Belgian veterinary school examined 117 examples of the breed and classified the varieties which were named according to the area of Belgium where they originated. The Laekenois gained its name from the Château of Laeken – a royal residence of Queen Marie Henriette who favoured the variety.",
+      "Their physical attributes equip them to be excellent herding dogs: they are agile, fast and lightly built yet robust, but the breed has shown its versatility as a service dog, widely used by the police and armed forces. They have an appetite for work, being watchful, wary and highly intelligent.",
+      "The Pastoral Group consists of herding dogs that are associated with working cattle, sheep, reindeer and other cloven footed animals.",
+      "Usually this type of dog has a weatherproof double coat to protect it from the elements when working in severe conditions. Breeds such as the Collie family, Old English Sheepdogs and Samoyeds who have been herding reindeer for centuries are but a few included in this group.",
+      "Category 0: Breeds with no NBS colour registration options. Read more about Colour Watch.",
+      "Non-breed-standard colour means that the colour is not accepted within the breed standard and whilst some dogs within the breed may be this colour it is advised to only select a dog that fits within the breed standards for all points.",
+      "Colour is only one consideration when picking a breed or individual dog, health and temperament should always be a priority over colour.",
+      "You can also view the inbreeding coefficient calculation for a puppy's parents, or for a dog you're thinking of breeding from.",
+      "You can read more about the breeding for health framework here, and watch this space as we update and progress this framework to apply to your breed",
+      "Currently no points of concern specific to this breed have been identified for special attention by judges, other than those covered routinely by The Kennel Club's breed standard.",
+      "There are not currently any additional breed specific restrictions in place for this breed.",
+      "Looking for a Belgian Shepherd (Laekenois)? Explore our list of puppies and rescue dogs for sale near you.",
+      "Use our Find a Club service to locate a breed club who can offer support and advice for the breed you're interested in.",
+      "The Royal Kennel Club's Find a Puppy service connects you with breeders who have puppies available. Search our register, and let's help you find your new best friend.",
+      "At Royal Kennel Club Pet Insurance, we want you to focus on getting the best possible treatment for your dog without worrying about the cost."
+    ],
+    "akc_text": {
+      "Summary": "Strong, agile and full of life, the Belgian Laekenois (pronounced “Lak-in-wah”) is one of four native dogs of Belgium. Although similar in body and temperament to the Malinois, Shepherd and Tervuren, the Laekenois differs in coat color, texture and length, as well as region of origin."
+    }
+  },
+  "_review_notes": "W1 2026-12-24: no FCI source in this file (FCI covers it under the Belgian Shepherd Dog standard); sizes are AKC. Health: only the RKC screening list; AKC page gives no specific conditions. Agent review 2026-12-24: 0 fixed, 0 removed, 0 conflicts resolved. All items match their sources."
+}

@@ -1,0 +1,236 @@
+{
+  "id": "wirehaired_pointing_griffon",
+  "status": "verified",
+  "reviewed_by": "JihongPark-dev (owner sign-off after agent line-by-line review, D-012/D-028/D-034)",
+  "reviewed_on": "2026-12-24",
+  "sources": {
+    "fci": {
+      "title": "FCI breed standard No. 107: Griffon A Poil Dur Korthals",
+      "url": "https://www.fci.be/Nomenclature/Standards/107g07-en.pdf"
+    },
+    "rkc": {
+      "title": "The Royal Kennel Club: Wirehaired Pointing Griffon breed information",
+      "url": "https://www.royalkennelclub.com/search/breeds-a-to-z/breeds/gundog/korthals-griffon-imp/"
+    },
+    "ckc": {
+      "title": "Canadian Kennel Club: Wirehaired Pointing Griffon breed information",
+      "url": "https://www.ckc.ca/en/breed/wire-haired-pointing-griffon/"
+    },
+    "akc": {
+      "title": "American Kennel Club: Wirehaired Pointing Griffon breed information",
+      "url": "https://www.akc.org/dog-breeds/wirehaired-pointing-griffon/"
+    }
+  },
+  "facts": {
+    "origin": {
+      "value": "France",
+      "src": [
+        "fci"
+      ],
+      "auto": true
+    },
+    "bred_for": {
+      "value": "Versatile pointing dog that points on land, retrieves from water and tracks wounded game",
+      "src": [
+        "fci",
+        "akc"
+      ]
+    },
+    "height_cm": {
+      "value": [50.0, 60.0],
+      "src": [
+        "fci"
+      ],
+      "auto": true
+    },
+    "lifespan_years": {
+      "value": [12, 15],
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "weight_kg": {
+      "value": [15.9, 31.8],
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "barking": {
+      "value": "moderate",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "grooming": {
+      "value": "low",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "energy": {
+      "value": "high",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "shedding": {
+      "value": "moderate",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "trainability": {
+      "value": "high",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "temperament": {
+      "value": "Gentle, friendly, devoted and eager to please",
+      "src": [
+        "fci",
+        "akc"
+      ]
+    },
+    "coat": {
+      "value": "Harsh, bristly, medium-length wire coat over a fine dense undercoat, with moustache and eyebrows; ideally steel grey with brown",
+      "src": [
+        "fci",
+        "akc"
+      ]
+    }
+  },
+  "health": [
+    {
+      "condition": "Recommended health screening",
+      "note": "Breeding dogs of this breed are recommended to have: Elbow testing (for elbow dysplasia) using the BVA/KC Elbow Dysplasia Scheme; Hip testing (for hip dysplasia) using the BVA/KC Hip Dysplasia Scheme. Ask the breeder for results.",
+      "src": [
+        "rkc"
+      ],
+      "auto": true
+    },
+    {
+      "condition": "Ear infections",
+      "note": "Commonly reported in drop-eared dogs such as the Griffon; the AKC advises regular ear cleaning and removing hair from inside the ear canal.",
+      "src": [
+        "akc",
+        "ckc"
+      ]
+    }
+  ],
+  "fun_facts": [
+    {
+      "text": "It is nicknamed the 'supreme gundog'.",
+      "src": [
+        "akc"
+      ]
+    },
+    {
+      "text": "It was developed in the late 1800s by Eduard Korthals, a Dutchman and the son of a wealthy banker.",
+      "src": [
+        "akc",
+        "fci"
+      ]
+    },
+    {
+      "text": "Korthals started from a wirehaired pointing female that was an outstanding worker and set out to pass on her talents.",
+      "src": [
+        "rkc"
+      ]
+    },
+    {
+      "text": "In 1890 the German Emperor gave Korthals a medal for his breeding success.",
+      "src": [
+        "rkc"
+      ]
+    },
+    {
+      "text": "Korthals, a Dutchman, refined the breed in Germany and finally France, and fans have argued ever since over whether it is Dutch or French.",
+      "src": [
+        "akc",
+        "rkc"
+      ]
+    },
+    {
+      "text": "It has webbed toes that help it swim.",
+      "src": [
+        "akc"
+      ]
+    },
+    {
+      "text": "Its outer coat has been compared to the feel of a wild boar's bristles.",
+      "src": [
+        "fci",
+        "ckc"
+      ]
+    },
+    {
+      "text": "It was bred to cope with extreme cold, marshy ground and thick undergrowth.",
+      "src": [
+        "ckc"
+      ]
+    },
+    {
+      "text": "The FCI says dogs of this bird-dog type were already mentioned by the ancient Greek writer Xenophon.",
+      "src": [
+        "fci"
+      ]
+    }
+  ],
+  "_review_notes": "W6 2026-12-24: origin conflict: FCI lists France and says Korthals used no foreign blood; RKC says the breed is credited to Holland and mentions Griffon and German Pointer crosses; CKC lists setters, spaniels and others. Fun facts avoid the cross details. Agent review 2026-12-24: 2 fixed, 0 removed, 1 conflict resolved. Fun fact said he worked in the Netherlands (sources say Germany and France); reworded copied ear-care note. Origin settled FCI-wins (France); cross details stay out.",
+  "_extracted": {
+    "fci": {
+      "brief historical summary": "Already mentioned by Xenophon, used as « oysel dog » widespread in the whole of Europe under different names. The breed was renewed and improved by inbreeding, selection and training without any addition of foreign blood by E.K. Korthals during the second half of the 19th century. Since, the different national clubs have remained faithful to its precepts.",
+      "temperament": "Gentle and proud, excellent hunter, very attached to his master and his territory which he guards with vigilance. Very gentle with children.",
+      "general appearance": "Vigorous dog, rustic of medium size. Longer than tall. The skull is not too broad. The muzzle is long and square. The eyes, dark yellow or brown are surmounted but not covered by bushy eyebrows and well developed moustaches and beard give him a characteristic expression and express firmness and assurance.",
+      "size and weight": "About 55 to 60 cm for males and 50 to 55 cm for females."
+    },
+    "rkc": {
+      "Size": "Large",
+      "Exercise": "More than 2 hours per day",
+      "Grooming": "More than once a week",
+      "Coat length": "Medium",
+      "Sheds": "Yes",
+      "Lifespan": "Over 10 years",
+      "Town or country": "Country"
+    },
+    "rkc_text": [
+      "The breed takes its name from its founder, the Dutchman Edward Korthals who had a wirehaired pointing bitch which was a great worker. He wanted to perpetuate her talents in her progeny with inputs of various breeds, probably of Griffon blood and German Pointer blood. By 1870 a breed standard had been established. In 1890, Edward Korthals was awarded a medal by the German Emperor for his breeding success. Whilst working with French and Germany hunters, Korthals introduced some of their gundog blood into his line and this lead to some authorities claiming that the breed was French. However, the breed is still credited with its origins in Holland.",
+      "Dogs that were originally trained to find live game and/or to retrieve game that had been shot and wounded. This group is divided into four categories - Retrievers, Spaniels, Hunt/Point/Retrieve, Pointers and Setters - although many of the breeds are capable of doing the same work as the other sub-groups. They make good companions, their temperament making them ideal all-round family dogs.",
+      "Category 0: Breeds with no NBS colour registration options. Read more about Colour Watch.",
+      "Non-breed-standard colour means that the colour is not accepted within the breed standard and whilst some dogs within the breed may be this colour it is advised to only select a dog that fits within the breed standards for all points.",
+      "Colour is only one consideration when picking a breed or individual dog, health and temperament should always be a priority over colour.",
+      "You can also view the inbreeding coefficient calculation for a puppy's parents, or for a dog you're thinking of breeding from.",
+      "You can read more about the breeding for health framework here, and watch this space as we update and progress this framework to apply to your breed",
+      "Currently no points of concern specific to this breed have been identified for special attention by judges, other than those covered routinely by The Kennel Club's breed standard.",
+      "There are not currently any additional breed specific restrictions in place for this breed.",
+      "Looking for a Korthals Griffon? Explore our list of puppies and rescue dogs for sale near you.",
+      "Use our Find a Club service to locate a breed club who can offer support and advice for the breed you're interested in.",
+      "The Royal Kennel Club's Find a Puppy service connects you with breeders who have puppies available. Search our register, and let's help you find your new best friend.",
+      "At Royal Kennel Club Pet Insurance, we want you to focus on getting the best possible treatment for your dog without worrying about the cost."
+    ],
+    "ckc_text": {
+      "Summary": "This breed came into existence between 1875 and 1885, a time when there was much experimental breeding going on in Europe.",
+      "Origin": "A Dutchman by the name of Korthals, who resided in Germany, set out to create a sporting dog that could rival the performance of English gun dogs. However, he wanted one that would be better adapted to working in extreme cold, on marshy ground and in thick undergrowth. He began with Griffon stock and crossed the progeny with other sporting breeds, which may have included setters, spaniels, the French Pointer, the French Barbet and the German Short-haired Pointer. By 1870, his rough-coated, keen-nosed creation had been perfected and was initially christened the Korthals Griffon.",
+      "Temperament": "The breed is regarded as being very trainable and affectionate. Because of its nature, he can double as a companion and pet for the weekend hunter.",
+      "Activity Level": "A versatile gun dog, he enjoys a fair amount of outdoor exercise and enjoys the opportunity for long jaunts in the woods.",
+      "Coat": "“Rough as boar bristles” is the way the harsh, dry, stiff, protective outer coat has been described. There’s a soft undercoat.",
+      "Colour": "Steel grey, liver markings",
+      "Grooming": "Some brushing is required to remove dead hair, especially during the time of seasonal shedding.",
+      "Training, Socialization & Breed Specific Traits": "Training is important, the WPG is a highly intelligent dog that thrives on working for and with its owner. The wire coat needs regular grooming to keep the coat free of debris. Ear cleaning is important as this breed can be prone to ear infections. Regular nail trimming is essential to keep your WPG in top condition.",
+      "Health": "The Wire-Haired Pointing Griffon is generally a healthy breed. They tend to live on average 11-16 years of age. Responsible breeders test for hip dysplasia, elbow dysplasia, eye problems like entropion, and hypothyroidism to receive their CHIC certificate from OFA. The Orthopedic Foundation for Animals (OFA) maintains an open registry with evaluations of hips, elbows, eyes, thyroid, cardio and other canine health issues."
+    },
+    "akc_text": {
+      "Summary": "The hardworking Wirehaired Pointing Griffon, renowned as the “supreme gundog,” is known for the harsh, low-shedding coat the breed is named for. Outgoing, eager, and quick-witted, Griffs are incomparable in the field and loving at home.",
+      "Coat": "The coat is one of the distinguishing features of the breed. It is a double coat. The outer coat is medium length, straight and wiry, never curly or woolly. The harsh texture provides protection in rough cover. The obligatory undercoat consists of a fine, thick down, which provides insulation as well as water resistance. The undercoat is more or less abundant, depending upon the season, climate, and hormone cycle of the dog. It is usually lighter in color. The head is furnished with a prominent mustache and eyebrows. These required features are extensions of the undercoat, which gives the Griffon a somewhat untidy appearance. The hair covering the ears is fairly short and soft, mixed with longer harsh hair from the coat. The overall feel is much less wiry than the body.",
+      "General Appearance": "Medium sized, with a noble, square-shaped head, strong of limb, bred to cover all terrain encountered by the walking hunter. Movement showing an easy catlike gracefulness. Excels equally as a pointer in the field, or a retriever in the water. Coat is hard and coarse, never curly or woolly, with a thick undercoat of fine hair, giving an unkempt appearance. His easy trainability, devotion to family, and friendly temperament endear him to all. The nickname of \"supreme gundog\" is well earned."
+    }
+  }
+}

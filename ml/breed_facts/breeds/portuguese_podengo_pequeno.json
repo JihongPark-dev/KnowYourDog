@@ -1,0 +1,154 @@
+{
+  "id": "portuguese_podengo_pequeno",
+  "status": "verified",
+  "reviewed_by": "JihongPark-dev (owner sign-off after agent line-by-line review, D-012/D-028/D-034)",
+  "reviewed_on": "2026-12-24",
+  "sources": {
+    "akc": {
+      "title": "American Kennel Club: Portuguese Podengo Pequeno breed information",
+      "url": "https://www.akc.org/dog-breeds/portuguese-podengo-pequeno/"
+    }
+  },
+  "facts": {
+    "lifespan_years": {
+      "value": [12, 15],
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "height_cm": {
+      "value": [20.3, 30.5],
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "weight_kg": {
+      "value": [4.1, 5.9],
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "barking": {
+      "value": "moderate",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "grooming": {
+      "value": "low",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "energy": {
+      "value": "high",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "shedding": {
+      "value": "moderate",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "trainability": {
+      "value": "moderate",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "origin": {
+      "value": "Portugal",
+      "src": [
+        "akc"
+      ]
+    },
+    "bred_for": {
+      "value": "Hound, bred to flush rabbits on rough, rocky ground",
+      "src": [
+        "akc"
+      ]
+    },
+    "temperament": {
+      "value": "Alert, playful, lively and quick to learn",
+      "src": [
+        "akc"
+      ]
+    },
+    "coat": {
+      "value": "Single coat in two types: smooth (short and dense) or wire (long and wiry); needs no clipping",
+      "src": [
+        "akc"
+      ]
+    }
+  },
+  "health": [
+    {
+      "condition": "Recommended health screening",
+      "note": "The breed club recommends patella, hip and eye (ophthalmologist) evaluations for breeding dogs. Ask the breeder for results.",
+      "src": [
+        "akc"
+      ]
+    }
+  ],
+  "fun_facts": [
+    {
+      "text": "Of Portugal's three Podengo breeds, the Pequeno is the smallest, at just 8 to 12 inches tall.",
+      "src": [
+        "akc"
+      ]
+    },
+    {
+      "text": "Its ancestors are thought to have reached Portugal long ago with Phoenician, Roman and Moorish traders and invaders.",
+      "src": [
+        "akc"
+      ]
+    },
+    {
+      "text": "It has been described as probably the smallest hunting dog in the world.",
+      "src": [
+        "akc"
+      ]
+    },
+    {
+      "text": "Working alone or in small packs, Pequenos drive rabbits out of their hiding spots and into the open for hunters.",
+      "src": [
+        "akc"
+      ]
+    },
+    {
+      "text": "An ancient breed, it only joined the AKC Hound Group in 2013.",
+      "src": [
+        "akc"
+      ]
+    },
+    {
+      "text": "Despite its tiny size, the Pequeno is a natural watchdog.",
+      "src": [
+        "akc"
+      ]
+    },
+    {
+      "text": "It is a hardy, rustic breed that often lives well into its teens.",
+      "src": [
+        "akc"
+      ]
+    }
+  ],
+  "_review_notes": "W5 2026-12-24: only AKC available; origin, bred_for, temperament, coat, fun facts and health screening written from the AKC page. Agent review 2026-12-24: 1 fixed, 0 removed, 0 conflicts resolved. Coat: wire type is \"long and wiry\" per AKC (was \"harsh\").",
+  "_extracted": {
+    "akc_text": {
+      "Summary": "Classified as a hound, the alert and playful little Portuguese Podengo Pequeno is a quick, athletic rabbit hunter of ancient lineage. Pequenos love to run, romp, and chase when outdoors but make charming and well-mannered housemates.",
+      "General Appearance": "A wedge shaped head (a four sided pyramid) with erect ears, a sickle shaped tail, a sound skeleton, well muscled: very lively and intelligent, sober and rustic. This is a breed of moderation."
+    }
+  }
+}

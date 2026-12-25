@@ -1,0 +1,75 @@
+{
+  "id": "serbian_hound",
+  "status": "verified",
+  "reviewed_by": "JihongPark-dev (owner sign-off after agent line-by-line review, D-012/D-028/D-034)",
+  "reviewed_on": "2026-12-24",
+  "sources": {
+    "fci": {
+      "title": "FCI breed standard No. 150: Srpski Gonic",
+      "url": "https://www.fci.be/Nomenclature/Standards/150g06-en.pdf"
+    }
+  },
+  "facts": {
+    "origin": {
+      "value": "Serbia",
+      "src": [
+        "fci"
+      ]
+    },
+    "bred_for": {
+      "value": "Scent hound",
+      "src": [
+        "fci"
+      ],
+      "auto": true
+    },
+    "height_cm": {
+      "value": [44, 56],
+      "src": [
+        "fci"
+      ]
+    },
+    "coat": {
+      "value": "Short, dense, glossy coat with undercoat; red from yellowish to rust, with a black saddle or mantle",
+      "src": [
+        "fci"
+      ]
+    },
+    "temperament": {
+      "value": "Kind, lively and dependable; very persistent",
+      "src": [
+        "fci"
+      ]
+    }
+  },
+  "health": [],
+  "fun_facts": [
+    {
+      "text": "It belongs to the scent hounds spread across the Balkans, and hounds from Asia Minor probably played a big part in its making.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "For decades it was called the Balkan scent hound; the FCI renamed it the Serbian Hound in 1996.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "Its first standard was written in 1924, and the FCI adopted it at a meeting in Bled in 1940.",
+      "src": [
+        "fci"
+      ]
+    }
+  ],
+  "_review_notes": "Phase B (FCI-only) draft 2026-12-24: levels only from RKC bands, lifespan left out (D-028). Height from FCI 46-56 / 44-54 cm -> [44, 56]. FCI says the first description (by Frank Laska) 'dates from 1005' - probably a typo for 1905; not used as a fun fact. Agent review 2026-12-24: 0 fixed, 0 removed, 0 conflicts resolved. Size [44, 56] and fun facts confirmed; the 1005 date is a source typo and stays unused (size rule 5), so no owner action needed.",
+  "_extracted": {
+    "fci": {
+      "brief historical summary": "The breed belongs to the group of scent hounds which have spread throughout the Balkan territory. It is thought that the scent hounds from Asia Minor played an important part in its genesis. The first description of this breed under the name of Balkan scent hound dates from 1005; for this we are endebted to Frank Laska who described this breed together with other scent hounds. The first standard was drawn up in 1924 , but it was only at its session in Bled on May 14th 1940 that the F.C.I. adopted the standards already announced in Stockholm in 1939 and among these was included that of the Balkan scent hound. Because the breed was most widespread in Serbia, it was the Yugoslav Cynological Association which controlled breeding and put in place the first registrations in the official stud book. On November 12th 1996,during its meeting in Copenhagen, the General Committee of the F .C.I. discussed the motion put forward by the annual general meeting of the Yugoslav Cynological Association, and accepted that the name Balkan scent hound be replaced by Serbian hound.",
+      "temperament": "Kind, with lively temperament. Dependable, showing remarkable tenacity.",
+      "general appearance": "Dog of medium size with a robust constitution. Full of character, it is lively and energetic.",
+      "size and weight": "Height at withers: Males: 46 -56 cm, ideal height between 51 and 52 cm. Females: 44 -54 cm, ideal height between 48 and 49 cm."
+    }
+  }
+}

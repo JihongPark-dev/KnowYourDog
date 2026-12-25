@@ -1,0 +1,153 @@
+{
+  "id": "carolina",
+  "status": "verified",
+  "reviewed_by": "JihongPark-dev (owner sign-off after agent line-by-line review, D-012/D-028/D-034)",
+  "reviewed_on": "2026-12-24",
+  "sources": {
+    "akc": {
+      "title": "American Kennel Club: Carolina Dog breed information",
+      "url": "https://www.akc.org/dog-breeds/carolina-dog/"
+    }
+  },
+  "facts": {
+    "lifespan_years": {
+      "value": [12, 15],
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "height_cm": {
+      "value": [45.1, 49.5],
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "weight_kg": {
+      "value": [13.6, 24.9],
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "barking": {
+      "value": "moderate",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "grooming": {
+      "value": "low",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "energy": {
+      "value": "moderate",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "shedding": {
+      "value": "moderate",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "trainability": {
+      "value": "moderate",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "origin": {
+      "value": "United States (Southeast)",
+      "src": [
+        "akc"
+      ]
+    },
+    "bred_for": {
+      "value": "Free-ranging primitive dog; companion and small-game hunter",
+      "src": [
+        "akc"
+      ]
+    },
+    "temperament": {
+      "value": "Loyal and independent; shy and wary with strangers",
+      "src": [
+        "akc"
+      ]
+    },
+    "coat": {
+      "value": "Short to medium coat, thicker undercoat in cool months; coarse guard hairs along neck and back stand up when aroused",
+      "src": [
+        "akc"
+      ]
+    }
+  },
+  "health": [
+    {
+      "condition": "Ivermectin sensitivity",
+      "note": "Some Carolina Dogs are reported to be sensitive to ivermectin; the breed page advises talking with your vet before giving any antiparasitic medicine.",
+      "src": [
+        "akc"
+      ]
+    }
+  ],
+  "fun_facts": [
+    {
+      "text": "Carolina Dogs are thought to descend from dogs that came to North America with people crossing the Bering land bridge from Asia.",
+      "src": [
+        "akc"
+      ]
+    },
+    {
+      "text": "They dig 'snout pits', small cone-shaped holes that exactly fit their muzzles; most are dug by females between September and January.",
+      "src": [
+        "akc"
+      ]
+    },
+    {
+      "text": "They have gone by many names, including American Dingo, Dixie Dingo, Indian Dog and 'yaller dog'.",
+      "src": [
+        "akc"
+      ]
+    },
+    {
+      "text": "The name 'Carolina Dog' was given by Dr. I. Lehr Brisbin, who first came across these free-ranging dogs in the Southeast.",
+      "src": [
+        "akc"
+      ]
+    },
+    {
+      "text": "Some still live wild near the Georgia-South Carolina border, and they have been seen as far away as Ohio and Arizona.",
+      "src": [
+        "akc"
+      ]
+    },
+    {
+      "text": "Like cats, they tend to groom themselves and stay clean.",
+      "src": [
+        "akc"
+      ]
+    },
+    {
+      "text": "When raised, the tail curves like a fishhook.",
+      "src": [
+        "akc"
+      ]
+    }
+  ],
+  "_extracted": {
+    "akc_text": {
+      "Summary": "Carolina Dogs are generally shy and suspicious in nature, but once a dog accepts a human into its pack, those behaviors disappear toward that human. A sighthound of medium build, they have the general appearance of a jackal or wolf."
+    }
+  },
+  "_review_notes": "W2 writer 2026-12-24: only AKC available; all items from the AKC page.\nAgent review 2026-12-24: 0 fixed, 0 removed, 0 conflicts resolved. all items checked against sources; no changes"
+}

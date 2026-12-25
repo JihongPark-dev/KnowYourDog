@@ -1,0 +1,192 @@
+{
+  "id": "portuguese_pointer",
+  "status": "verified",
+  "reviewed_by": "JihongPark-dev (owner sign-off after agent line-by-line review, D-012/D-028/D-034)",
+  "reviewed_on": "2026-12-24",
+  "sources": {
+    "fci": {
+      "title": "FCI breed standard No. 187: Perdigueiro Português",
+      "url": "https://www.fci.be/Nomenclature/Standards/187g07-en.pdf"
+    },
+    "rkc": {
+      "title": "The Royal Kennel Club: Portuguese Pointer breed information",
+      "url": "https://www.royalkennelclub.com/search/breeds-a-to-z/breeds/gundog/portuguese-pointer-imp/"
+    },
+    "akc": {
+      "title": "American Kennel Club: Portuguese Pointer breed information",
+      "url": "https://www.akc.org/dog-breeds/portuguese-pointer/"
+    }
+  },
+  "facts": {
+    "origin": {
+      "value": "Portugal",
+      "src": [
+        "fci"
+      ],
+      "auto": true
+    },
+    "bred_for": {
+      "value": "Pointing dog, bred to hunt partridge and other game, first alongside falcons",
+      "src": [
+        "fci",
+        "rkc"
+      ]
+    },
+    "height_cm": {
+      "value": [48, 60],
+      "src": [
+        "fci"
+      ]
+    },
+    "weight_kg": {
+      "value": [16, 27],
+      "src": [
+        "fci"
+      ]
+    },
+    "barking": {
+      "value": "moderate",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "grooming": {
+      "value": "low",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "energy": {
+      "value": "high",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "shedding": {
+      "value": "moderate",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "trainability": {
+      "value": "high",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "temperament": {
+      "value": "Kind, affectionate, calm and devoted",
+      "src": [
+        "fci"
+      ]
+    },
+    "coat": {
+      "value": "Short, hard, dense coat with no undercoat; yellow in light to dark shades, solid or with white patches",
+      "src": [
+        "fci"
+      ]
+    }
+  },
+  "health": [
+    {
+      "condition": "Health checks for breeding dogs",
+      "note": "The US breed club advises checking that breeding dogs, and their close relatives, have no history of seizures, hip dysplasia, early-onset cancers or autoimmune disease. Ask the breeder.",
+      "src": [
+        "akc"
+      ]
+    }
+  ],
+  "fun_facts": [
+    {
+      "text": "The breed can be traced in Portugal back to at least the 12th century.",
+      "src": [
+        "fci",
+        "akc"
+      ]
+    },
+    {
+      "text": "Its Portuguese name, perdigueiro, comes from 'perdiz', the word for partridge.",
+      "src": [
+        "fci",
+        "akc"
+      ]
+    },
+    {
+      "text": "Before guns, it pointed out game and a hawk was then released to catch the quarry; it was kept in royal and noble kennels for falconry.",
+      "src": [
+        "rkc",
+        "fci"
+      ]
+    },
+    {
+      "text": "In the 18th century English wine families around Oporto took these dogs home, where they helped shape the English Pointer.",
+      "src": [
+        "akc"
+      ]
+    },
+    {
+      "text": "After a 19th-century decline, breeders in the 1920s revived it using old-type dogs found in Portugal's remote north.",
+      "src": [
+        "akc"
+      ]
+    },
+    {
+      "text": "It is so affectionate that the Portuguese standard calls its devotion sometimes 'inappropriate and inconvenient'.",
+      "src": [
+        "akc"
+      ]
+    },
+    {
+      "text": "It is one of the smallest pointing breeds, yet heavier in bone than the Pointer and broader in the head.",
+      "src": [
+        "rkc"
+      ]
+    },
+    {
+      "text": "Hunting instinct runs deep: even at home it may point butterflies in the backyard.",
+      "src": [
+        "akc"
+      ]
+    }
+  ],
+  "_review_notes": "W5 2026-12-24: height and weight switched from AKC to FCI (males 56 +/- 4 cm, females 52 +/- 4 cm; 20-27 / 16-22 kg). Lifespan left out: AKC gives a single figure (14 years), not a range. Agent review 2026-12-24: 0 fixed, 0 removed, 0 conflicts resolved. Sizes (FCI 48-60 cm incl. +/-4, 16-27 kg) verified; added one AKC-sourced health-screening note.",
+  "_extracted": {
+    "fci": {
+      "brief historical summary": "The Portuguese Pointing Dog originates from the Iberian Peninsula, descending from the old Peninsular Pointing Dog, a common ancestor to other pointing dogs. It evolved by adapting to the climate, terrain and game and from the selection imposed by the socio-cultural specificity of the Portuguese, who have been breeding it for centuries for hunting purposes. The breed conserved the morphological and functional traits similar to those existing nowadays. Its existence in Portugal can be traced back to at least the 12th century. In the 14th century it was known as the “podengo de mostra”, already showing the capacity for pointing game. It was bred in the royal and nobility kennels and used in falconry. In the 16th century, already named “perdigueiro” (from “perdiz” the common Portuguese name for partridge), it was frequently used by commoners. The definition of the current traits and dissemination by a group of breeders and hunters began in the first quarter of the 20th century.",
+      "temperament": "Extremely kind and affectionate, hardy, capable of great endurance and devotion. Calm and very sociable, but somewhat haughty towards other dogs. Curious by nature, works with persistence and vivacity. Always a keen hunting dog that stays in close contact with the hunter.",
+      "general appearance": "Medium sized dog, rectilinear, bracoïd type, strong but with a harmonious construction combined with great suppleness of movement. Seen from the side, the topline and underline form an elegant outline."
+    },
+    "rkc": {
+      "Size": "Medium",
+      "Exercise": "Up to 1 hour per day",
+      "Grooming": "Once a week",
+      "Coat length": "Short",
+      "Sheds": "Yes",
+      "Lifespan": "Over 10 years",
+      "Town or country": "Either"
+    },
+    "rkc_text": [
+      "The Portuguese Pointer is one of the smallest pointing breeds, more heavily boned than the Pointer and with a broader head. It is thought that the Spanish Pointer is in his ancestry. Like many of the pointing breeds, before the advent of the gun the Portuguese Pointer was used in conjunction with a hawk, the dog indicating the presence of game with a 'point' and then the hawk was released, to swoop down and kill the quarry.",
+      "Dogs that were originally trained to find live game and/or to retrieve game that had been shot and wounded. This group is divided into four categories - Retrievers, Spaniels, Hunt/Point/Retrieve, Pointers and Setters - although many of the breeds are capable of doing the same work as the other sub-groups. They make good companions, their temperament making them ideal all-round family dogs.",
+      "Category 0: Breeds with no NBS colour registration options. Read more about Colour Watch.",
+      "Non-breed-standard colour means that the colour is not accepted within the breed standard and whilst some dogs within the breed may be this colour it is advised to only select a dog that fits within the breed standards for all points.",
+      "Colour is only one consideration when picking a breed or individual dog, health and temperament should always be a priority over colour.",
+      "You can also view the inbreeding coefficient calculation for a puppy's parents, or for a dog you're thinking of breeding from.",
+      "You can read more about the breeding for health framework here, and watch this space as we update and progress this framework to apply to your breed",
+      "Currently no points of concern specific to this breed have been identified for special attention by judges, other than those covered routinely by The Kennel Club's breed standard.",
+      "There are not currently any additional breed specific restrictions in place for this breed.",
+      "Looking for a Portuguese Pointer? Explore our list of puppies and rescue dogs for sale near you.",
+      "Use our Find a Club service to locate a breed club who can offer support and advice for the breed you're interested in.",
+      "The Royal Kennel Club's Find a Puppy service connects you with breeders who have puppies available. Search our register, and let's help you find your new best friend.",
+      "At Royal Kennel Club Pet Insurance, we want you to focus on getting the best possible treatment for your dog without worrying about the cost."
+    ],
+    "akc_text": {
+      "Summary": "The Portuguese Pointer is a very old hunting breed bred to work closely with its handler. They are enthusiastic in their work and very dedicated to their owner."
+    }
+  }
+}

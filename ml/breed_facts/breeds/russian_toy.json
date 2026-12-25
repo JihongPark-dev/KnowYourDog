@@ -1,0 +1,229 @@
+{
+  "id": "russian_toy",
+  "status": "verified",
+  "reviewed_by": "JihongPark-dev (owner sign-off after agent line-by-line review, D-012/D-028/D-034)",
+  "reviewed_on": "2026-12-24",
+  "sources": {
+    "fci": {
+      "title": "FCI breed standard No. 352: Russkiy Toy",
+      "url": "https://www.fci.be/Nomenclature/Standards/352g09-en.pdf"
+    },
+    "rkc": {
+      "title": "The Royal Kennel Club: Russian Toy breed information",
+      "url": "https://www.royalkennelclub.com/search/breeds-a-to-z/breeds/toy/russian-toy/"
+    },
+    "ckc": {
+      "title": "Canadian Kennel Club: Russian Toy breed information",
+      "url": "https://www.ckc.ca/en/breed/russkiy-toy/"
+    },
+    "akc": {
+      "title": "American Kennel Club: Russian Toy breed information",
+      "url": "https://www.akc.org/dog-breeds/russian-toy/"
+    }
+  },
+  "facts": {
+    "origin": {
+      "value": "Russia",
+      "src": [
+        "fci"
+      ],
+      "auto": true
+    },
+    "bred_for": {
+      "value": "Companion dog, once a ratter and watchdog",
+      "src": [
+        "fci",
+        "rkc"
+      ]
+    },
+    "height_cm": {
+      "value": [22.0, 27.0],
+      "src": [
+        "fci"
+      ],
+      "auto": true
+    },
+    "lifespan_years": {
+      "value": [12, 14],
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "barking": {
+      "value": "high",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "grooming": {
+      "value": "low",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "energy": {
+      "value": "moderate",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "shedding": {
+      "value": "moderate",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "trainability": {
+      "value": "high",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "temperament": {
+      "value": "Active, cheerful, curious and devoted to its owner",
+      "src": [
+        "fci"
+      ]
+    },
+    "coat": {
+      "value": "Two varieties: smooth (short, shiny, no undercoat) or long-haired with fringed ears and feathered legs",
+      "src": [
+        "fci"
+      ]
+    }
+  },
+  "health": [
+    {
+      "condition": "Recommended health screening",
+      "note": "Breeding dogs of this breed are recommended to have: Eye testing using the BVA/KC/ISDS Eye Scheme. Ask the breeder for results.",
+      "src": [
+        "rkc"
+      ],
+      "auto": true
+    },
+    {
+      "condition": "Retained puppy teeth and dental disease",
+      "note": "Commonly reported: many puppies keep some baby teeth that need removing, and tartar can build up by age one; regular tooth brushing helps.",
+      "src": [
+        "akc"
+      ]
+    },
+    {
+      "condition": "Recommended health screening (US club)",
+      "note": "Responsible breeders commonly screen for progressive retinal atrophy and kneecap problems; the AKC page lists patella, cardiac and eye evaluations. Ask the breeder for results.",
+      "src": [
+        "akc"
+      ]
+    }
+  ],
+  "fun_facts": [
+    {
+      "text": "Its story starts with English Toy Terriers brought to Russia in the 18th century.",
+      "src": [
+        "akc",
+        "ckc"
+      ]
+    },
+    {
+      "text": "A St. Petersburg museum displays a preserved toy terrier named Lisetta that belonged to Peter the Great.",
+      "src": [
+        "akc"
+      ]
+    },
+    {
+      "text": "Russian high society took these little dogs to social events and the opera as a kind of living accessory.",
+      "src": [
+        "akc"
+      ]
+    },
+    {
+      "text": "Linked to the aristocracy, the breed nearly vanished after the 1917 revolution and was revived from the mid-1950s.",
+      "src": [
+        "akc",
+        "ckc",
+        "fci"
+      ]
+    },
+    {
+      "text": "On 12 October 1958 two smooth-haired parents produced a puppy with striking ear fringes, which founded the long-haired variety.",
+      "src": [
+        "fci",
+        "akc"
+      ]
+    },
+    {
+      "text": "The long-haired type was first called the Moscow Long Haired Toy Terrier; 'Terrier' was later dropped from the name.",
+      "src": [
+        "ckc",
+        "akc"
+      ]
+    },
+    {
+      "text": "Long-coated pups do not get full ear fringes until about three years old.",
+      "src": [
+        "akc"
+      ]
+    },
+    {
+      "text": "It is one of the world's smallest dog breeds and is often compared to the Chihuahua.",
+      "src": [
+        "akc",
+        "ckc"
+      ]
+    }
+  ],
+  "_review_notes": "W5 2026-12-24: weight left out: FCI says only \"up to 3 kg\" and AKC \"up to 6.5 pounds\" (no range). Agent review 2026-12-24: 0 fixed, 0 removed, 0 conflicts resolved. All items checked; added one AKC-sourced screening note.",
+  "_extracted": {
+    "fci": {
+      "brief historical summary": "At the beginning of the 20th century, the English Toy Terrier was one of the most popular toy dogs in Russia. However, in the period 1920 – 1950 the breeding of pure toy terriers was almost stopped and the number of dogs fell to a critical level. Only in the mid-fifties did Russian dog-breeders begin the revival of the breed. Practically all dogs which were used for breeding had no pedigrees; many of them were not pure blood. The Standard drafted for Toy Terriers significantly differed from that of the English Toy Terrier in many aspects. From this moment, the evolution of the breed in Russia went its own way. On the 12th of October, 1958 two smooth-haired dogs, one of which had slightly longer hair, gave birth to a male dog with a spectacular fringes on ears and limbs. It was decided to keep this feature. The male was mated with a female which also had slightly long hair. Thus the longhaired variety of the Russian Toy appeared. It was called Moscow Longhaired Toy Terrier. A dog breeder from Moscow, Yevgueniya Fominichna Zharova, played an important role in the creation of this breed variant. It was during a long period of development, in an isolated context, along with a specifically conducted selection that a new breed was created: the Russian Toy with two coat varieties: longhaired and smooth-haired.",
+      "temperament": "Active, very cheerful, neither cowardly nor aggressive. Always curious of the outer world, strongly devoted to its owner.",
+      "general appearance": "A small, elegant longlegged dog, with fine bone and lean muscles. Very harmonic dog of good proportions. Sexual dimorphism only slightly defined.",
+      "size and weight": "Height at withers: Dogs and females: 22 – 27 cm. Weight: Males and females: up to 3 kg. Preferable height: 25 cm, preferable weight: 2.3 kg."
+    },
+    "rkc": {
+      "Size": "Small",
+      "Exercise": "Up to 1 hour per day",
+      "Grooming": "Every day",
+      "Coat length": "Short",
+      "Sheds": "Yes",
+      "Lifespan": "Over 12 years",
+      "Town or country": "Either"
+    },
+    "rkc_text": [
+      "A small, lively, active, square breed which comes in two coats, smooth and long haired. The coat is not thick and should not obscure the body shape, ears are pricked with fringing.",
+      "The breed was originally bred to be a watchdog and ratter. They are very loyal to their family, eager to please, and therefore suitable for training in agility and obedience.",
+      "The breed’s roots can be traced back several hundred years, and the contemporary Russian Toy was stabilised and developed in the mid-1950s. A suitable breed for those with limited space who still want a dog that needs and enjoys some exercise.",
+      "The Toy breeds are small companion or lap dogs. Many of the Toy breeds were bred for this capacity although some have been placed into this category simply due to their size. They should have friendly personalities and love attention. They do not need a large amount of exercise and some can be finicky eaters.",
+      "Category 0: Breeds with no NBS colour registration options. Read more about Colour Watch.",
+      "Non-breed-standard colour means that the colour is not accepted within the breed standard and whilst some dogs within the breed may be this colour it is advised to only select a dog that fits within the breed standards for all points.",
+      "Colour is only one consideration when picking a breed or individual dog, health and temperament should always be a priority over colour.",
+      "This breed also has a breed club health scheme, with further information available here",
+      "You can also view the inbreeding coefficient calculation for a puppy's parents, or for a dog you're thinking of breeding from.",
+      "You can read more about the breeding for health framework here, and watch this space as we update and progress this framework to apply to your breed",
+      "Currently no points of concern specific to this breed have been identified for special attention by judges, other than those covered routinely by The Kennel Club's breed standard.",
+      "There are not currently any additional breed specific restrictions in place for this breed.",
+      "Looking for a Russian Toy? Explore our list of puppies and rescue dogs for sale near you.",
+      "Use our Find a Club service to locate a breed club who can offer support and advice for the breed you're interested in.",
+      "The Royal Kennel Club's Find a Puppy service connects you with breeders who have puppies available. Search our register, and let's help you find your new best friend.",
+      "At Royal Kennel Club Pet Insurance, we want you to focus on getting the best possible treatment for your dog without worrying about the cost."
+    ],
+    "ckc_text": {
+      "Summary": "The Russkiy Toy was originally bred from the English Toy Terrier. By the beginning of the 20th century, the Russkiy Toy was one of the most popular dogs in the country.",
+      "Origin": "The Russkiy Toy was originally bred from the English Toy Terrier. By the beginning of the 20th century, the Russkiy Toy was one of the most popular dogs in the country. Following the October Revolution (between 1920 and 1950) their numbers plummeted due to the fact that they were linked to the Russian aristocracy. When the Iron Curtain fell, the breed numbers decreased even further as many new dog breeds were imported. Only in the mid-fifties did Russian dog breeders begin the revival of the breed. There are two types coats. The smooth-coated variety was previously known as the Russian Toy Terrier and the long-coated as the Moscow Long Haired Toy Terrier. Both were brought together under the same Russian Toy Terrier name in 1988 and the “Terrier” was dropped from the name. Until the 1990s, the breed was virtually unknown outside of Russia. As one of the world’s smallest dogs and its similarities to the Chihuahua, the two are often compared.",
+      "Temperament": "Originally developed as a ratter and watchdog, the Russkiy Toy is alert and active, and can be very vocal and protective of its owners. The behaviour between the males and females can be significantly different.",
+      "Activity Level": "Although it is tempting to carry these dainty creatures about, these are active little dogs that need a daily walk or a good romp in a safe, large fenced-in yard.",
+      "Coat": "The Russkiy has two coat types. The smooth-haired coat is short and close-lying without an undercoat or bald patches. The long-haired variety is covered with moderately long, straight or slightly wavy hair, with long ear fringes and long silky hair on the feet that hides the nails.",
+      "Colour": "Black & tan, Blue & tan, Brown & tan, Red, Red & black overlay, Red & brown overlay, Red sable",
+      "Grooming": "Grooming needs for the smooths are minimal. The long-haired variety will require more frequent combing to remain mat-free."
+    },
+    "akc_text": {
+      "Summary": "The Russian Toy is a small, elegant, lively dog with long legs, fine bones and lean muscles. They are active and cheerful, possessing keen intelligence and a desire to please. This breed loves to snuggle and be close to their human companions, although sometimes slightly aloof to strangers. They are neither cowardly nor aggressive."
+    }
+  }
+}

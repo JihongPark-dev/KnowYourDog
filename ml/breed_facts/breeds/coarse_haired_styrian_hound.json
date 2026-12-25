@@ -1,0 +1,75 @@
+{
+  "id": "coarse_haired_styrian_hound",
+  "status": "verified",
+  "reviewed_by": "JihongPark-dev (owner sign-off after agent line-by-line review, D-012/D-028/D-034)",
+  "reviewed_on": "2026-12-24",
+  "sources": {
+    "fci": {
+      "title": "FCI breed standard No. 62: Steirische Rauhhaarbracke",
+      "url": "https://www.fci.be/Nomenclature/Standards/062g06-en.pdf"
+    }
+  },
+  "facts": {
+    "origin": {
+      "value": "Austria",
+      "src": [
+        "fci"
+      ],
+      "auto": true
+    },
+    "bred_for": {
+      "value": "Scent hound that gives voice on the hunt and tracks wounded game in rough mountain country",
+      "src": [
+        "fci"
+      ]
+    },
+    "height_cm": {
+      "value": [45, 53],
+      "src": [
+        "fci"
+      ]
+    },
+    "coat": {
+      "value": "Harsh, coarse, rough coat without shine, shorter on the head with a moustache; red or fawn",
+      "src": [
+        "fci"
+      ]
+    },
+    "temperament": {
+      "value": "Passionate, tough, determined tracker",
+      "src": [
+        "fci"
+      ]
+    }
+  },
+  "health": [],
+  "fun_facts": [
+    {
+      "text": "Breeding began in 1870, started by Carl Peintinger, an industrialist from the Austrian province of Styria.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "The founding litter came from a Hanoverian Scent Hound female named \"Hela 1\" and a rough-coated male Istrian Hound.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "Its harsh, rough coat was prized because it let the dogs stand up to bad weather.",
+      "src": [
+        "fci"
+      ]
+    }
+  ],
+  "_review_notes": "Phase B writer 2026-12-24 (FCI-only breed, D-033/D-034): levels only from RKC where present; lifespan left out (no AKC). Weight left out: FCI gives none. Height [45, 53] from FCI (both sexes). Agent review 2026-12-24: 0 fixed, 0 removed, 0 conflicts resolved. Height [45, 53], coat, temperament and 3 fun facts match FCI.",
+  "_extracted": {
+    "fci": {
+      "brief historical summary": "Carl Peintinger, industrialist in Styria, began breeding in 1870 by crossing the Hanoverian Scent Hound bitch \"Hela 1\" with a coarse-haired male Istrian Hound, which excelled in hunting qualities and appearance. The best puppies from this litter were reared and selective breeding from them was continued. Their rough coats made the dogs resistant to the inclemencies of the weather.",
+      "temperament": "A passionate, tough hunting dog which unceasingly giving tongue; a firm and determined tracker.",
+      "general appearance": "Medium size, strong muscles. Expression serious but not vicious.",
+      "size and weight": "Height at withers: 45-53 cm Dogs 47-53 cm Bitches 45-51 cm."
+    }
+  }
+}

@@ -1,0 +1,100 @@
+{
+  "id": "norman_artesien_basset",
+  "status": "verified",
+  "reviewed_by": "JihongPark-dev (owner sign-off after agent line-by-line review, D-012/D-028/D-034)",
+  "reviewed_on": "2026-12-24",
+  "sources": {
+    "fci": {
+      "title": "FCI breed standard No. 34: Basset Artesien Normand",
+      "url": "https://www.fci.be/Nomenclature/Standards/034g06-en.pdf"
+    }
+  },
+  "facts": {
+    "origin": {
+      "value": "France",
+      "src": [
+        "fci"
+      ],
+      "auto": true
+    },
+    "bred_for": {
+      "value": "Short-legged scent hound for gun hunting rabbit, hare and deer",
+      "src": [
+        "fci"
+      ]
+    },
+    "height_cm": {
+      "value": [29, 37],
+      "src": [
+        "fci"
+      ]
+    },
+    "weight_kg": {
+      "value": [15.0, 20.0],
+      "src": [
+        "fci"
+      ],
+      "auto": true
+    },
+    "coat": {
+      "value": "Short, close, smooth coat; fawn with black blanket and white, or fawn and white",
+      "src": [
+        "fci"
+      ]
+    },
+    "temperament": {
+      "value": "Outgoing and very affectionate; steady and persevering on the trail",
+      "src": [
+        "fci"
+      ]
+    }
+  },
+  "health": [],
+  "fun_facts": [
+    {
+      "text": "Planned breeding of short-haired French Bassets began in the 1870s.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "From common stock came two types: Count Le Couteulx de Canteleu's straight-legged Artois and Louis Lane's showier, crooked-legged Normand.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "The name Basset Artésien Normand was only adopted in 1924.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "Léon Verrier became chairman of the breed club in 1927, aged 77, and set out to strengthen its Norman character.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "In 1930 the hunting society ruled the breed should be only a step toward a Norman type, keeping no trace of Artois.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "Its short legs let it push into thick cover where big dogs can't follow, to flush out hidden game.",
+      "src": [
+        "fci"
+      ]
+    }
+  ],
+  "_review_notes": "Phase B (FCI only): height 30-36 cm with stated +/- 1 cm -> [29, 37] (autofill had [30, 36]). Weight 15-20 kg (FCI).\nAgent review 2026-12-24: 0 fixed, 0 removed, 0 conflicts resolved. all facts, sizes and fun facts checked against the FCI standard.",
+  "_extracted": {
+    "fci": {
+      "brief historical summary": "The controlled breeding of the short haired French Basset began in the years 1870. From Bassets having an apparently common origin, Count Le Couteulx of Canteleu has fixed a utilitarian type with straight front legs called Artois, whereas Mr. Louis Lane has developed a more spectacular type, with crooked front legs, called Normand. Only in 1924 the name Artesien Norman Basset (Basset Artésien Normand) was finally adopted for the breed and the club Mr. Léon Verrier, who took over as chairman of the club in 1927, at the age of 77, has wanted to strengthen the Norman character of the breed and in the book of standards of hunting dogs of 1930, where the two breeds, Basset d’Artois and Basset Artésien-Normand figure, we find the following reference to this breed : “The committee of the “Société de Vénerie” (Game Society) decides and notes that the Basset Artésien- Normand should not be but one stage of transition towards a Norman type, without any trace of Artois.”",
+      "temperament": "Gifted with an excellent nose and a melodious voice, persevere but not too fast on the line, he permits his master to fully enjoy the hunting work. Outgoing and of very affectionate nature.",
+      "general appearance": "Long dog in relation to its size, well balanced, compact, recalling in his head the nobility of the big Norman hound.",
+      "size and weight": "Height at withers: Males and bitches: 30 – 36 cm. Tolerance +/- 1 cm for exceptional subjects. Weight: 15 – 20 kg."
+    }
+  }
+}

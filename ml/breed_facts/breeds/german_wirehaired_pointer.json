@@ -1,0 +1,226 @@
+{
+  "id": "german_wirehaired_pointer",
+  "status": "verified",
+  "reviewed_by": "JihongPark-dev (owner sign-off after agent line-by-line review, D-012/D-028/D-034)",
+  "reviewed_on": "2026-12-24",
+  "sources": {
+    "fci": {
+      "title": "FCI breed standard No. 98: Deutsch Drahthaar",
+      "url": "https://www.fci.be/Nomenclature/Standards/098g07-en.pdf"
+    },
+    "rkc": {
+      "title": "The Royal Kennel Club: German Wirehaired Pointer breed information",
+      "url": "https://www.royalkennelclub.com/search/breeds-a-to-z/breeds/gundog/german-wirehaired-pointer/"
+    },
+    "ckc": {
+      "title": "Canadian Kennel Club: German Wirehaired Pointer breed information",
+      "url": "https://www.ckc.ca/en/breed/german-wire-haired-pointer/"
+    },
+    "akc": {
+      "title": "American Kennel Club: German Wirehaired Pointer breed information",
+      "url": "https://www.akc.org/dog-breeds/german-wirehaired-pointer/"
+    }
+  },
+  "facts": {
+    "origin": {
+      "value": "Germany",
+      "src": [
+        "fci"
+      ],
+      "auto": true
+    },
+    "bred_for": {
+      "value": "Versatile gundog for work in field, forest and water",
+      "src": [
+        "fci"
+      ]
+    },
+    "height_cm": {
+      "value": [57.0, 68.0],
+      "src": [
+        "fci"
+      ],
+      "auto": true
+    },
+    "lifespan_years": {
+      "value": [14, 16],
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "weight_kg": {
+      "value": [22.7, 31.8],
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "barking": {
+      "value": "moderate",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "grooming": {
+      "value": "low",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "energy": {
+      "value": "high",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "shedding": {
+      "value": "low",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "trainability": {
+      "value": "high",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "temperament": {
+      "value": "Firm, steady and eager to please; may be aloof with strangers",
+      "src": [
+        "fci",
+        "ckc"
+      ]
+    },
+    "coat": {
+      "value": "Harsh, wiry, flat-lying outer coat over a water-resistant undercoat, with beard and eyebrows; brown or black roan, brown, or light roan",
+      "src": [
+        "fci"
+      ]
+    }
+  },
+  "health": [
+    {
+      "condition": "Recommended health screening",
+      "note": "Breeding dogs of this breed are recommended to have: DNA test for von Willebrand disease (vWD2)*; Elbow testing (for elbow dysplasia) using the BVA/KC Elbow Dysplasia Scheme; Eye testing using the BVA/KC/ISDS Eye Scheme; Hip testing (for hip dysplasia) using the BVA/KC Hip Dysplasia Scheme. Ask the breeder for results.",
+      "src": [
+        "rkc"
+      ],
+      "auto": true
+    },
+    {
+      "condition": "Hip and elbow dysplasia, thyroid and heart disease",
+      "note": "Commonly reported issues also include von Willebrand's disease; the club recommends hip, elbow, heart, eye and thyroid checks for breeding dogs.",
+      "src": [
+        "akc"
+      ]
+    }
+  ],
+  "fun_facts": [
+    {
+      "text": "In Germany it is called the Deutsch-Drahthaar; the English name is a direct translation.",
+      "src": [
+        "akc"
+      ]
+    },
+    {
+      "text": "Breeding wire-coated pointers became something of a craze among German hunters in the early 1800s.",
+      "src": [
+        "akc"
+      ]
+    },
+    {
+      "text": "Its wiry coat acts like waterproof armour, while the beard and bushy brows protect the face from thorns.",
+      "src": [
+        "akc"
+      ]
+    },
+    {
+      "text": "The undercoat is thick in winter but thins out so much in summer that it is nearly invisible.",
+      "src": [
+        "akc"
+      ]
+    },
+    {
+      "text": "Early wirehaired pointers mixed Griffon, Stichelhaar, Pudelpointer and German Shorthair blood.",
+      "src": [
+        "akc"
+      ]
+    },
+    {
+      "text": "Its breeders put hunting performance first and let looks follow, building on the ideas of 'Hegewald' (Sigismund von Zedlitz und Neukirch).",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "The FCI standard says it became Germany's most popular large gundog within a few decades.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "North American hunters started importing it in the 1920s, and the AKC admitted it in 1959.",
+      "src": [
+        "akc"
+      ]
+    }
+  ],
+  "_review_notes": "W3 2026-12-24: Height from FCI; weight from AKC (FCI gives none; AKC height is male range + female minimum only).\nAgent review 2026-12-24: 1 fixed, 0 removed, 0 conflicts resolved. Paraphrased the quoted breeding motto.",
+  "_extracted": {
+    "fci": {
+      "brief historical summary": "The Deutsch Drahthaar is a rough coated pointing dog whose initial breeding started at the end of the 19th century (Griffon Korthals), and that has been systematically bred from the beginning of this century based on the ideas of „Hegewald“ (Sigismund Freiherr von Zedlitz and Neukirch) with the sealed aim of creating an assertive, efficient wirehaired German gundog. In accordance with the principle of „by working ability to type“ and with consequent regard to freedom of breeding, within a short time a gundog has been developed from the best of the rough coated types (Pudelpointer, Griffon Korthals, German Broken Coated Pointing Dog) and by using the German Shorthaired Pointer, that excels through his useful weatherproof coat and his versatility in all fields of practical hunting. Due to these characteristics, the Deutsch Drahthaar within a few decades has developed to become the most popular and well-tried among the large gundog breeds in Germany as well as in many countries of the world.",
+      "temperament": "Firm, self-controlled, well- balanced, without shyness of game, neither sensitive when shots are fired nor shy or aggressive.",
+      "general appearance": "A pointing dog of noble appearance, with harsh coat completely protecting the skin, with an attentive expression full of energy. The movement should be powerful, ground covering, flowing and harmonious.",
+      "coat": "Hair: Wirehaired harsh, flat lying and dense. Outer coat approximately 2 to 4 cm long; dense, water resistant undercoat. The outlines of the body may not be obscured by longer coat. Through its harshness and density it should provide as good protection against weather and injuries as possible. The lower parts of the legs, as well as the lower region of the brisket and the belly, should be shorter but densely coated, the head and the ears to be shorter and at the same time denser but never softer coated. Pronounced eyebrows and a well developed not too long, as harsh as possible beard emphasize the determined expression. Colour: • Brown roan with or without patches. • Black roan, with or without patches. • Brown with or without white chest patch. • Light roan. No other colour is permitted.",
+      "size and weight": "Height at withers: Dogs: 61 to 68 cm. Bitches: 57 to 64 cm."
+    },
+    "rkc": {
+      "Size": "Large",
+      "Exercise": "More than 2 hours per day",
+      "Grooming": "More than once a week",
+      "Coat length": "Medium",
+      "Sheds": "Yes",
+      "Lifespan": "Over 10 years",
+      "Town or country": "Country"
+    },
+    "rkc_text": [
+      "A larger, more rugged version of his smooth haired cousin, the German Wirehaired Pointer has a harsh bristly coat to give him protection in rough cover and rough weather. The German Wire Haired Pointer was developed from several wire-coated pointing breeds popular in Germany in the 19th century. It has been suggested that French Griffon blood was also used. The German Wire Haired Pointer is a rugged and indefatigable worker.",
+      "Dogs that were originally trained to find live game and/or to retrieve game that had been shot and wounded. This group is divided into four categories - Retrievers, Spaniels, Hunt/Point/Retrieve, Pointers and Setters - although many of the breeds are capable of doing the same work as the other sub-groups. They make good companions, their temperament making them ideal all-round family dogs.",
+      "Category 0: Breeds with no NBS colour registration options. Read more about Colour Watch.",
+      "Non-breed-standard colour means that the colour is not accepted within the breed standard and whilst some dogs within the breed may be this colour it is advised to only select a dog that fits within the breed standards for all points.",
+      "Colour is only one consideration when picking a breed or individual dog, health and temperament should always be a priority over colour.",
+      "You can also view the inbreeding coefficient calculation for a puppy's parents, or for a dog you're thinking of breeding from.",
+      "You can read more about the breeding for health framework here, and watch this space as we update and progress this framework to apply to your breed",
+      "Currently no points of concern specific to this breed have been identified for special attention by judges, other than those covered routinely by The Kennel Club's breed standard.",
+      "With effect from 6 January 2025, imported German Wirehaired Pointers and litters from overseas sires will only be eligible for Kennel Club registration if they are proven to be clear or carriers of von Willebrand's disease (vWD2), or if they have hereditary clear status.",
+      "Identified carriers may be used for breeding, provided they are only mated to a German Wirehaired Pointer that is either hereditarily clear or DNA-tested clear of vWD2.",
+      "For litters with overseas sires, the sire must be proven to be either clear or a carrier of the condition.",
+      "This scheme has been introduced at the request of the Breed Club(s) to safeguard the UK German Wirehaired Pointer population from the introduction of this condition.",
+      "Looking for a German Wirehaired Pointer? Explore our list of puppies and rescue dogs for sale near you.",
+      "Use our Find a Club service to locate a breed club who can offer support and advice for the breed you're interested in.",
+      "The Royal Kennel Club's Find a Puppy service connects you with breeders who have puppies available. Search our register, and let's help you find your new best friend.",
+      "At Royal Kennel Club Pet Insurance, we want you to focus on getting the best possible treatment for your dog without worrying about the cost."
+    ],
+    "ckc_text": {
+      "Summary": "Toward the end of the 19th century, when European sportsmen wanted a particular type of hunting dog, they ‘created’ it.",
+      "Origin": "There’s no doubt the German Short-haired Pointer was (and is) a versatile sporting dog but German sportsmen wanted to go one better. Their aim was to produce a dog with all the versatility of the GSP but aggressive enough to be used in hunting dangerous game in rugged locales. What breeds were added to the GSP remains a matter of speculation. Some believe the Airedale was added to the gene pool while others claim it was the ancient Poodle or the Griffon. Whatever the ancestry, the German Wire-haired Pointer emerged as a classic pointer with more nerve but less speed than the GSP and with a tough coat to protect him under the worst of conditions.",
+      "Temperament": "A loyal and affectionate companion that is eager to please, the GWP has a sound, reliable temperament. He may be aloof to strangers, but not unfriendly.",
+      "Activity Level": "The breed is an energetic and determined hunter with a courageous nature. He adapts well to suburban or country homes as a family pet and weekend hunting companion. He requires lots of exercise and is happiest when outdoors and working.",
+      "Coat": "The harsh, wiry, weather-resistant coat is also somewhat waterproof. It is long enough to protect against rough cover but not too long to obscure the dog’s outline. The bushy eyebrows, beard and whiskers give the GWP a most appealing appearance.",
+      "Colour": "Black roan, Brown, Brown & white, Liver, Liver & white, Liver & white spotted, Liver & white spotted & ticked, Liver roan",
+      "Grooming": "Frequent brushing keeps the coat lying close and removes dead hair. Ears should be checked and cleaned as necessary."
+    },
+    "akc_text": {
+      "Summary": "With his sporty weatherproof coat and can-do attitude, the noble German Wirehaired Pointer is a versatile, sturdy gundog who thrives on outdoor activity. Around the house, the breed is an eager, affectionate, and amusing family companion.",
+      "Coat": "The functional wiry coat is the breed's most distinctive feature. A dog must have a correct coat to be of correct type. The coat is weather resistant and, to some extent, water-repellent. The undercoat is dense enough in winter to insulate against the cold but is so thin in summer as to be almost invisible. The distinctive outer coat is straight, harsh, wiry and flat lying, and is from one to two inches in length. The outer coat is long enough to protect against the punishment of rough cover, but not so long as to hide the outline of the dog. On the lower legs the coat is shorter and between the toes it is of softer texture. On the skull the coat is naturally short and close fitting. Over the shoulders and around the tail it is very dense and heavy. The tail is nicely coated, particularly on the underside, but devoid of feather. Eyebrows are of strong, straight hair. Beard and whiskers are medium length.",
+      "General Appearance": "The German Wirehaired Pointer is a well muscled, medium sized dog of distinctive appearance. Balanced in size and sturdily built, the breed's most distinguishing characteristics are its weather resistant, wire-like coat and its facial furnishings. Typically Pointer in character and style, the German Wirehaired Pointer is an intelligent, energetic and determined hunter."
+    }
+  }
+}

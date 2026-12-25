@@ -1,0 +1,187 @@
+{
+  "id": "toy_fox_terrier",
+  "status": "verified",
+  "reviewed_by": "JihongPark-dev (owner sign-off after agent line-by-line review, D-012/D-028/D-034)",
+  "reviewed_on": "2026-12-24",
+  "sources": {
+    "ckc": {
+      "title": "Canadian Kennel Club: Toy Fox Terrier breed information",
+      "url": "https://www.ckc.ca/en/breed/toy-fox-terrier/"
+    },
+    "akc": {
+      "title": "American Kennel Club: Toy Fox Terrier breed information",
+      "url": "https://www.akc.org/dog-breeds/toy-fox-terrier/"
+    }
+  },
+  "facts": {
+    "lifespan_years": {
+      "value": [13, 15],
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "height_cm": {
+      "value": [21.6, 29.2],
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "barking": {
+      "value": "high",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "grooming": {
+      "value": "low",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "energy": {
+      "value": "high",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "shedding": {
+      "value": "moderate",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "trainability": {
+      "value": "high",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "weight_kg": {
+      "value": [1.8, 4.1],
+      "src": [
+        "akc"
+      ]
+    },
+    "origin": {
+      "value": "United States",
+      "src": [
+        "akc"
+      ]
+    },
+    "bred_for": {
+      "value": "Toy terrier, first a barnyard ratter, now a companion",
+      "src": [
+        "akc",
+        "ckc"
+      ]
+    },
+    "temperament": {
+      "value": "Bright, comical, loyal and feisty",
+      "src": [
+        "ckc",
+        "akc"
+      ]
+    },
+    "coat": {
+      "value": "Short, shiny, satin-like coat, mostly white with black, tan or chocolate markings on a mainly solid head",
+      "src": [
+        "akc",
+        "ckc"
+      ]
+    }
+  },
+  "health": [
+    {
+      "condition": "Recommended health screening",
+      "note": "The breed club recommends DNA tests for congenital thyroid disease with goiter (CHG), spinocerebellar ataxia (SCA) and primary lens luxation (PLL), plus a patella exam. Ask the breeder for results.",
+      "src": [
+        "ckc",
+        "akc"
+      ]
+    }
+  ],
+  "fun_facts": [
+    {
+      "text": "Its story starts with unusually small puppies born in Smooth Fox Terrier litters in 1800s Britain.",
+      "src": [
+        "ckc"
+      ]
+    },
+    {
+      "text": "An 1887 dog book by 'Stonehenge' described these tiny fox terriers as a favourite companion of young ladies.",
+      "src": [
+        "ckc"
+      ]
+    },
+    {
+      "text": "American breeders developed it into its own breed in the early 1900s; it is also known as the Amertoy.",
+      "src": [
+        "ckc",
+        "akc"
+      ]
+    },
+    {
+      "text": "It began as a barnyard ratter, then became a circus trick dog thanks to its cleverness and agility.",
+      "src": [
+        "akc"
+      ]
+    },
+    {
+      "text": "Fans like to say it is a genuine toy dog and a genuine terrier at the same time.",
+      "src": [
+        "akc",
+        "ckc"
+      ]
+    },
+    {
+      "text": "The studbook was closed in 1960, and the breed has been bred pure since.",
+      "src": [
+        "ckc"
+      ]
+    },
+    {
+      "text": "It became the AKC's 148th breed in 2003.",
+      "src": [
+        "akc"
+      ]
+    },
+    {
+      "text": "Given the chance, a TFT likes to sleep under the covers in its owner's bed.",
+      "src": [
+        "ckc"
+      ]
+    },
+    {
+      "text": "Owners say its wild antics after a bath are entertaining enough to tempt extra baths.",
+      "src": [
+        "ckc"
+      ]
+    }
+  ],
+  "_review_notes": "W6 2026-12-24: weight_kg added from AKC '4 - 9 lbs' (autofill parser missed 'lbs') -> [1.8, 4.1]. origin added from AKC (CKC also says roots in Great Britain, developed in the US). Ancestry conflict: AKC says runts were crossed with Chihuahuas and Italian Greyhounds; CKC says only a few breeders did so and most opposed it. Neither claim used in fun facts. No FCI/RKC standard. Agent review 2026-12-24: 2 fixed, 0 removed, 0 conflicts resolved. Removed unsupported 'which is why' link to the Amertoy name; paraphrased the 'truly a toy and a terrier' quote.",
+  "_extracted": {
+    "ckc_text": {
+      "Summary": "The Toy Fox Terrier is truly a toy and a terrier. Athletic, graceful, and agile he is a fun-loving, house-trainable, small dog who easily adapts to the activity level of his owner.",
+      "Origin": "Toy Fox Terrier’s roots originate in Great Britain, where smaller stature pups occurred within litters of purebred Smooth Fox Terriers in the 1800’s. They were mentioned by Stonehenge in the 1887 edition of “The Dog In Health And Disease” as having the same points as their larger brethren, differing only in weight and being a popular young lady’s companion. But it was the Americans who became passionate about breeding for these tiny feisty pups. The Toy Fox Terrier’s fearless nature, eagerness to rid the household and yard of any vermin and entertaining personalities made them very popular. Starting in the early 1900’s, dedicated breeders worked together and through selective breeding of the best, small, purebred Smooth Fox Terriers began developing the Toy Fox Terrier as the unique All-American breed it is today. Although a few breeders used Chihuahua and Toy Manchester genetics as a shortcut to reduce the size, this was hotly protested by the majority of Toy Fox Terrier breeders and in 1960 the studbook was closed. Since then TFT bloodlines have been pure; the Toy Fox Terrier is not a miniaturized version of the Smooth Fox Terrier but a breed unto himself. Modern day breeders are very fortunate to have genetic markers for the three main afflictions in the breed PLL, SCA and CHG. The Toy Fox Terrier is a healthy, hardy breed known to live well into his mid-teens and even older.",
+      "Temperament": "The Toy Fox Terrier is full of character, intelligent, intuitive and animated. He is very charming and comical but he also maintains many terrier attributes including being a fine watchdog. Proper socialization is key for a well-rounded, easy-going companion. Though good with children when properly introduced, the TFT prefers the company of adults and if permitted will often display all his affection to one person. Owning a Toy Fox Terrier is like having a second shadow, he is extremely loving and loyal and wants to be with his owner at all times (especially sleeping under the covers in his owner’s bed if allowed).",
+      "Activity Level": "Entertaining and interactive the Toy Fox Terrier is game for most dog sports and family activities. Training must be positive and interesting to keep your TFT engaged. He is very easy to live with as he will adjust his activity level to that of his owner, equally happy out on a hike or snuggled under a blanket on the couch as long as he is near the person he loves. The TFT is a good apartment dog and a lovely choice of breed for a senior or a person with a disability. He is not demanding of exercise, but regular walks and playtime will maintain his good health and condition.",
+      "Coat": "The coat is short, satiny, fine in texture and smooth to the touch. It is slightly longer in the ruff with short coat uniformly covering the head, body and legs.",
+      "Colour": "White & black, White & tan, White black & tan, White, chocolate & tan markings",
+      "Grooming": "The Toy Fox Terrier is blessed with a coat that stays naturally clean and rarely requires bathing. A weekly once over with a boar bristle brush will remove dead hairs which are shed year-round. Bath time is quick and easy and the hilarious after bath antics makes a TFT owner consider bathing their dog more often than necessary, just for the entertainment!",
+      "Training, Socialization & Breed Specific Traits": "The Toy Fox Terrier has a strong hunting instinct so requires a fenced yard and walks on lead. If introduced early he gets along well with cats and other dogs. Socialization is key to a sound temperament.",
+      "Health": "Congenital Hyperthyroidism with Goiter (CHG) DNA testing Spinocerebellar Ataxia (SCA) DNA Testing Primary Lens Luxation (PLL) DNA Testing Patellar Luxation (PL) Veterinary Examination and Classification"
+    },
+    "akc_text": {
+      "Summary": "A diminutive satin-coated terrier with an amusing toy-dog personality, the Toy Fox Terrier is, as breed fanciers say, “truly a toy and a terrier.” They began as barnyard ratters but are today beguiling companions with a big personality.",
+      "Coat": "The coat is shiny, satiny, fine in texture and smooth to the touch. It is slightly longer in the ruff, uniformly covering the body.",
+      "General Appearance": "The Toy Fox Terrier is truly a toy and a terrier and both have influenced his personality and character. As a terrier, the Toy Fox Terrier possesses keen intelligence, courage, and animation. As a toy his is diminutive, and devoted with an endless abiding love for his master. The Toy Fox Terrier is a well-balanced Toy dog of athletic appearance displaying grace and agility in equal measure with strength and stamina. His lithe muscular body has a smooth elegant outline which conveys the impression of effortless movement and endless endurance. He is naturally well groomed, proud, animated, and alert. Characteristic traits are his elegant head, his short glossy and predominantly white coat, coupled with a predominantly solid head, and his short high-set tail."
+    }
+  }
+}

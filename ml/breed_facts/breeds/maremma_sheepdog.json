@@ -1,0 +1,145 @@
+{
+  "id": "maremma_sheepdog",
+  "status": "verified",
+  "reviewed_by": "JihongPark-dev (owner sign-off after agent line-by-line review, D-012/D-028/D-034)",
+  "reviewed_on": "2026-12-24",
+  "sources": {
+    "fci": {
+      "title": "FCI breed standard No. 201: Cane Da Pastore Abruzzese Maremmano",
+      "url": "https://www.fci.be/Nomenclature/Standards/201g01-en.pdf"
+    },
+    "rkc": {
+      "title": "The Royal Kennel Club: Maremma Sheepdog breed information",
+      "url": "https://www.royalkennelclub.com/search/breeds-a-to-z/breeds/pastoral/maremma-sheepdog/"
+    }
+  },
+  "facts": {
+    "origin": {
+      "value": "Italy",
+      "src": [
+        "fci"
+      ],
+      "auto": true
+    },
+    "bred_for": {
+      "value": "Flock guardian and property guard",
+      "src": [
+        "fci"
+      ]
+    },
+    "height_cm": {
+      "value": [62.0, 73.5],
+      "src": [
+        "fci"
+      ],
+      "auto": true
+    },
+    "weight_kg": {
+      "value": [35.0, 52.0],
+      "src": [
+        "fci"
+      ],
+      "auto": true
+    },
+    "energy": {
+      "value": "high",
+      "src": [
+        "rkc"
+      ],
+      "auto": true
+    },
+    "grooming": {
+      "value": "moderate",
+      "src": [
+        "rkc"
+      ],
+      "auto": true
+    },
+    "coat": {
+      "value": "Long, harsh, almost straight solid-white coat with a collar around the neck; undercoat thick only in winter",
+      "src": [
+        "fci"
+      ]
+    },
+    "temperament": {
+      "value": "Perceptive guardian, devoted to its owner and household",
+      "src": [
+        "fci"
+      ]
+    }
+  },
+  "health": [
+    {
+      "condition": "Recommended health screening",
+      "note": "Breeding dogs of this breed are recommended to have: Hip testing (for hip dysplasia) using the BVA/KC Hip Dysplasia Scheme. Ask the breeder for results.",
+      "src": [
+        "rkc"
+      ],
+      "auto": true
+    }
+  ],
+  "fun_facts": [
+    {
+      "text": "Its Italian name, Cane da Pastore Abruzzese Maremmano, honours two regions: the Abruzzo and the Tuscan Maremma.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "Moving flocks between regions with the seasons, especially from 1860, blended the Abruzzo and Maremma sheepdogs into one breed.",
+      "src": [
+        "fci",
+        "rkc"
+      ]
+    },
+    {
+      "text": "Around 100 BC, the Roman author Varo already wrote about the white sheepdogs of northern Italy.",
+      "src": [
+        "rkc"
+      ]
+    },
+    {
+      "text": "Shepherds in the Abruzzo still use this type of dog to guard their flocks today.",
+      "src": [
+        "fci"
+      ]
+    }
+  ],
+  "_review_notes": "Phase B: sizes = FCI ranges (height 62-73.5 cm, weight 35-52 kg). Levels from RKC bands (energy, grooming); shedding left out (RKC 'Sheds: Yes' too coarse). Lifespan left out (AKC only, D-028).\nAgent review 2026-12-24: 0 fixed, 0 removed, 0 conflicts resolved. all facts, sizes and fun facts checked against the FCI standard. RKC bands (exercise > 2 h -> high; grooming more than once a week -> moderate), hip-test note and Varo fact checked against the RKC page.",
+  "_extracted": {
+    "fci": {
+      "brief historical summary": "This ancient breed of dogs who guard flocks comes from shepherd dogs actually still used in the Abruzzes where the breeding of sheep is still thriving even in these days, and sheepdogs which existed yesteryear in the region of the Tuscan Maremma and in that of Latium. Especially since 1860, the seasonal moving of livestock from one region to another has favoured the developing of a natural crossing of those two primitive breeds.",
+      "temperament": "The principal function as a guard and defence dog of flocks and property in general, asserts the manner in accomplishing these tasks, with perception and also with devotions to his master and all his entourage.",
+      "general appearance": "The Abruzzes and Maremma shepherd dog is a big dog, strongly built of a rustic appearance, at the same time majestic is really typical. On the whole his shape, of average proportions, is that of a heavy dog, whose body is longer than the height at the withers; is balanced as much in size (heterometry = normal proportions between the size and different parts of the body) as to the profiles (alloidism = concordance between the profiles of the head and the body).",
+      "coat": "Hair: Very well furnished. Hair long, rather harsh to the touch, close to straight horsehair. Flat lying on the body, slight wave is tolerated. The hair forms an important collar around the neck and fringes of limited length on the edge of the hindquarters. But the hair is short on the muzzle, on the skull, the ears and front of the limbs. On the body the length of the hair reaches 8 cm. The undercoat is only abundant in the winter. Colour: Solid white. Shades of ivory, pale orange or lemon is tolerated but only in certain limits.",
+      "size and weight": "Height at the withers: Males: 67 - 73,5 cm. Females: 62 - 70 cm. Weight: Males: 40 - 52 kg. Females: 35 - 45 kg."
+    },
+    "rkc": {
+      "Size": "Large",
+      "Exercise": "More than 2 hours per day",
+      "Grooming": "More than once a week",
+      "Coat length": "Medium",
+      "Sheds": "Yes",
+      "Lifespan": "Over 10 years",
+      "Town or country": "Country"
+    },
+    "rkc_text": [
+      "The white sheepdog of Northern Italy were mentioned by the Roman writer Varo in 100BC and it is thought that the Maremma is the result of a cross between two of these early type, the herder of Abruzzes and the herder of the Maremma plains. The seasonal movement of flocks between grazing grounds is thought to have resulted in the Maremma as we know it today. The breed is the result of the crossing of localised breeds, similar to the origins of the Lancashire Heeler.",
+      "The Pastoral Group consists of herding dogs that are associated with working cattle, sheep, reindeer and other cloven footed animals.",
+      "Usually this type of dog has a weatherproof double coat to protect it from the elements when working in severe conditions. Breeds such as the Collie family, Old English Sheepdogs and Samoyeds who have been herding reindeer for centuries are but a few included in this group.",
+      "Category 0: Breeds with no NBS colour registration options. Read more about Colour Watch.",
+      "Non-breed-standard colour means that the colour is not accepted within the breed standard and whilst some dogs within the breed may be this colour it is advised to only select a dog that fits within the breed standards for all points.",
+      "Colour is only one consideration when picking a breed or individual dog, health and temperament should always be a priority over colour.",
+      "This breed can be affected by conformational concerns, more information can be found here.",
+      "You can also view the inbreeding coefficient calculation for a puppy's parents, or for a dog you're thinking of breeding from.",
+      "Our breed health and conservations plans (BHCPs) use evidence and data to help us understand the health issues found in each pedigree dog breed. These plans help breeders and owners identify health and welfare problems and use information, health tests and health schemes to avoid passing on those problems to future puppies. They also support and provide breeders with tools and specialist expertise to help manage genetic diversity, understand the impacts of close breeding, and find the best ways to preserve the population of their breed.",
+      "We’ve worked with breed clubs and breed representatives to gather all available evidence to help us determine the priority concerns for the breed and decide how we can work together to manage and reduce these problems.",
+      "The full evidence base is available at the discretion of the breed clubs, however if you would like to seek access to the full report, please contact our health team.",
+      "There are not currently any additional breed specific restrictions in place for this breed.",
+      "Looking for a Maremma Sheepdog? Explore our list of puppies and rescue dogs for sale near you.",
+      "Use our Find a Club service to locate a breed club who can offer support and advice for the breed you're interested in.",
+      "The Royal Kennel Club's Find a Puppy service connects you with breeders who have puppies available. Search our register, and let's help you find your new best friend.",
+      "At Royal Kennel Club Pet Insurance, we want you to focus on getting the best possible treatment for your dog without worrying about the cost."
+    ]
+  }
+}

@@ -1,0 +1,93 @@
+{
+  "id": "canarian_warren_hound",
+  "status": "verified",
+  "reviewed_by": "JihongPark-dev (owner sign-off after agent line-by-line review, D-012/D-028/D-034)",
+  "reviewed_on": "2026-12-24",
+  "sources": {
+    "fci": {
+      "title": "FCI breed standard No. 329: Podenco Canario",
+      "url": "https://www.fci.be/Nomenclature/Standards/329g05-en.pdf"
+    }
+  },
+  "facts": {
+    "origin": {
+      "value": "Spain",
+      "src": [
+        "fci"
+      ],
+      "auto": true
+    },
+    "bred_for": {
+      "value": "Rabbit hunting by scent, sight and hearing",
+      "src": [
+        "fci"
+      ]
+    },
+    "height_cm": {
+      "value": [51, 66],
+      "src": [
+        "fci"
+      ]
+    },
+    "temperament": {
+      "value": "Brave, high-strung and enthusiastic; devoted to its owner",
+      "src": [
+        "fci"
+      ]
+    },
+    "coat": {
+      "value": "Short, smooth, dense coat; red and white, the red from orange to mahogany",
+      "src": [
+        "fci"
+      ]
+    }
+  },
+  "health": [],
+  "fun_facts": [
+    {
+      "text": "Known at home as the Podenco Canario, it lives on all the Canary Islands, especially Gran Canaria and Tenerife.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "It is of Egyptian origin and was probably brought to the islands by Phoenicians, Greeks, Carthaginians or Egyptians.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "Engravings, statues and bas-reliefs in Pharaohs' tombs show dogs like it, and the breed is said to go back about 7,000 years.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "Using nose and ears, it finds rabbits hiding deep in crevices, cracks in walls, stone heaps and even volcanic tubes.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "While scenting it must neither bark nor catch the game; on the islands it is also used together with ferrets.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "It copes easily with high heat and can hunt from dawn to nightfall.",
+      "src": [
+        "fci"
+      ]
+    }
+  ],
+  "_review_notes": "B00 writer 2026-12-24 (Phase B, FCI-only): height widened to FCI incl. tolerance (males 55-64, females 53-60, 2 cm above/below -> [51, 66]). No AKC page, so lifespan left out (D-028); levels left out (no AKC/RKC ratings). Agent review 2026-12-24 (R-B00): 0 fixed, 0 removed, 0 conflicts resolved. Height [51, 66] (2 cm above max / below min accepted) matches; fun facts check out.",
+  "_extracted": {
+    "fci": {
+      "brief historical summary": "On the Canary Islands, from where he originates, he is known under the name of Podenco Canario. We meet him frequently on all the islands, especially on the biggest, on the Gran Canary Island and the Isle of Teneriffe. The Podenco Canario is a dog of Egyptian origin which was probably imported to the Canary Islands by the Phoenicians, the Greeks, the Carthaginians and the Egyptians themselves. It is one of the most ancient breeds in existence, because we find numerous vestiges (engravings, statues, bas-reliefs) in the tombs of the Pharaohs and in the museums of the Louvre or the British Museum. This breed dates back about seven thousand years.",
+      "temperament": "Courageous, nervy, agitated, and of an enthusiastic dynamism. Imposing but not at all aggressive. Attached with abnegation to his master, he stoically puts up with the most rigorous days without the least sign of fatigue.",
+      "general appearance": "It is a dog of medium size, built on longish lines, slender, light and extremely resistant. The skeleton is well developed. The absence of layers of fat make it possible to see the rib cage as well as the spinal column and the hip bones. The musculature is developed to the highest degree, lean, the contractions of the muscles are visible through the skin.",
+      "size and weight": "Height at withers: For males: from 55 to 64 cm, for females: from 53 to 60 cm. Because of the differences of configuration of the terrains where the dog lives and hunts, these average sizes may vary; so one may accept deviations of 2 cm above the maximum size and 2 cm below the minimal size, as long as the subjects in question correspond to the archetype of the breed."
+    }
+  }
+}

@@ -1,0 +1,87 @@
+{
+  "id": "bohemian_wire_haired_pointing_griffon",
+  "status": "verified",
+  "reviewed_by": "JihongPark-dev (owner sign-off after agent line-by-line review, D-012/D-028/D-034)",
+  "reviewed_on": "2026-12-24",
+  "sources": {
+    "fci": {
+      "title": "FCI breed standard No. 245: Ceský Fousek",
+      "url": "https://www.fci.be/Nomenclature/Standards/245g07-en.pdf"
+    }
+  },
+  "facts": {
+    "origin": {
+      "value": "Czech Republic (formerly Czechoslovakia)",
+      "src": [
+        "fci"
+      ]
+    },
+    "bred_for": {
+      "value": "Versatile pointing dog for field, water and woodland",
+      "src": [
+        "fci"
+      ]
+    },
+    "height_cm": {
+      "value": [58.0, 66.0],
+      "src": [
+        "fci"
+      ],
+      "auto": true
+    },
+    "weight_kg": {
+      "value": [22.0, 34.0],
+      "src": [
+        "fci"
+      ],
+      "auto": true
+    },
+    "temperament": {
+      "value": "Easily trained and very devoted; sharp toward vermin",
+      "src": [
+        "fci"
+      ]
+    },
+    "coat": {
+      "value": "Harsh three-layer wire coat with a beard and upswept eyebrows; dark roan or brown",
+      "src": [
+        "fci"
+      ]
+    }
+  },
+  "health": [],
+  "fun_facts": [
+    {
+      "text": "Before World War I it was the most widely kept wirehaired pointer in what are now the Czech and Slovak Republics.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "The war and its aftermath left it close to extinction in the 1920s; planned breeding from a few original typical dogs rebuilt it.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "When its standard was written it was the second most numerous hunting breed in the Czech and Slovak lands.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "Its coat has three kinds of hair: a soft undercoat that is almost fully shed in summer, a harsh topcoat, and long straight guard hairs.",
+      "src": [
+        "fci"
+      ]
+    }
+  ],
+  "_review_notes": "B00 writer 2026-12-24 (Phase B, FCI-only): sizes kept (FCI height dogs 60-66, bitches 58-62; weight min/max 22-34 kg). No AKC page, so lifespan left out (D-028); levels left out (no AKC/RKC ratings). Agent review 2026-12-24 (R-B00): 0 fixed, 0 removed, 0 conflicts resolved. Height [58, 66] and weight [22, 34] (per-sex min/max) match; fun facts check out.",
+  "_extracted": {
+    "fci": {
+      "brief historical summary": "The Cesky Fousek was the most widely kept wirehaired Pointing dog in the region of the present day Czech and Slovakian Republics in the time before the first World War. This World War and its consequences were responsible for the Cesky Fousek nearly dying out in the twenties. The regeneration of the breed was implemented. The foundation for this regenaration was brought about by some of the original typical specimen from which the modern type of Cesky Fousek was evolved by planned breeding. At present its numbers are in second place for all hunting breeds used in the Czech and Slovakian Republics.",
+      "general appearance": "The Cesky Fousek is a medium sized, wirehaired, noble pointer, whose general appearance shows strength and endurance. It is a multipurpose dog with inherent qualities for field and water, as well as for work in woodland. In spite of his innate sharpness to vermine, he is easily trained and very devoted to his mater.",
+      "size and weight": "Height at the withers: Dogs: 60 to 66 cm. Bitches: 58 to 62 cm. Weight: Dogs: Minimum 28 kg, maximum 34 kg. Bitches: Minimum 22 kg, maximum 28 kg."
+    }
+  }
+}

@@ -1,0 +1,218 @@
+{
+  "id": "nederlandse_kooikerhondje",
+  "status": "verified",
+  "reviewed_by": "JihongPark-dev (owner sign-off after agent line-by-line review, D-012/D-028/D-034)",
+  "reviewed_on": "2026-12-24",
+  "sources": {
+    "fci": {
+      "title": "FCI breed standard No. 314: Nederlandse Kooikerhondje",
+      "url": "https://www.fci.be/Nomenclature/Standards/314g08-en.pdf"
+    },
+    "rkc": {
+      "title": "The Royal Kennel Club: Nederlandse Kooikerhondje breed information",
+      "url": "https://www.royalkennelclub.com/search/breeds-a-to-z/breeds/utility/kooikerhondje/"
+    },
+    "akc": {
+      "title": "American Kennel Club: Nederlandse Kooikerhondje breed information",
+      "url": "https://www.akc.org/dog-breeds/nederlandse-kooikerhondje/"
+    }
+  },
+  "facts": {
+    "origin": {
+      "value": "The Netherlands",
+      "src": [
+        "fci"
+      ],
+      "auto": true
+    },
+    "bred_for": {
+      "value": "Duck decoy dog that lures ducks into traps; also catches vermin",
+      "src": [
+        "fci"
+      ]
+    },
+    "height_cm": {
+      "value": [35.0, 42.0],
+      "src": [
+        "fci"
+      ]
+    },
+    "lifespan_years": {
+      "value": [12, 15],
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "barking": {
+      "value": "moderate",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "grooming": {
+      "value": "low",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "energy": {
+      "value": "high",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "shedding": {
+      "value": "moderate",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "trainability": {
+      "value": "high",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "weight_kg": {
+      "value": [9.1, 13.6],
+      "src": [
+        "akc"
+      ]
+    },
+    "temperament": {
+      "value": "Lively, cheerful, self-confident and friendly",
+      "src": [
+        "fci"
+      ]
+    },
+    "coat": {
+      "value": "Medium-length, soft, slightly wavy coat with undercoat and feathering; orange-red patches on white, black-tipped 'earrings'",
+      "src": [
+        "fci"
+      ]
+    }
+  },
+  "health": [
+    {
+      "condition": "Recommended health screening",
+      "note": "Breeding dogs of this breed are recommended to have: DNA test for Hereditary necrotising myelopathy (ENM). Ask the breeder for results.",
+      "src": [
+        "rkc"
+      ],
+      "auto": true
+    },
+    {
+      "condition": "Recommended health tests (AKC)",
+      "note": "The AKC breed page lists these recommended tests for the breed: Eye examination - certified through the Orthopedic Foundation for Animals (OFA); Patella Evaluation - certified through OFA; Hip: certififed through OFA; Von Willebrand Disease III (Kooikerhondje) (VWDIII) - DNA Test; Hereditary Necrotizing Myelopathy (ENM) - DNA Test. Ask the breeder for results.",
+      "src": [
+        "akc"
+      ]
+    },
+    {
+      "condition": "Polymyositis, kidney disorders, epilepsy",
+      "note": "The AKC page names these as current health concerns; the breed comes from a very small founding population.",
+      "src": [
+        "akc"
+      ]
+    }
+  ],
+  "fun_facts": [
+    {
+      "text": "It worked at the 'eendenkooi', hand-dug duck-trapping ponds of 3 to 10 acres used since before gunpowder.",
+      "src": [
+        "akc"
+      ]
+    },
+    {
+      "text": "It doesn't hunt the ducks: its waving white-plumed tail makes them curious, luring them down a channel into a trap.",
+      "src": [
+        "fci",
+        "rkc"
+      ]
+    },
+    {
+      "text": "A Kooiker named Kuntz is credited with saving Prince William of Orange by barking when assassins entered.",
+      "src": [
+        "akc",
+        "rkc"
+      ]
+    },
+    {
+      "text": "In the Second World War a Dutch baroness gave pedlars a photo of the dog she wanted; one found Tommy, the breed's founding female, in Friesland.",
+      "src": [
+        "fci",
+        "akc"
+      ]
+    },
+    {
+      "text": "Ducks caught in the decoys are either eaten or ringed for bird research.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "Long black hair tips on its ears are known as 'earrings'.",
+      "src": [
+        "fci",
+        "akc"
+      ]
+    },
+    {
+      "text": "It is thought to be one of the ancestors of the Nova Scotia Duck Tolling Retriever.",
+      "src": [
+        "akc"
+      ]
+    },
+    {
+      "text": "Its ancestors can be spotted in paintings by Dutch masters such as Vermeer and Steen.",
+      "src": [
+        "akc"
+      ]
+    }
+  ],
+  "_review_notes": "W4 writer 2026-12-24: height_cm changed to FCI incl. tolerance (ideal 40/38, +2/-3 cm -> 35-42). weight_kg added from AKC (20-30 lb).\nAgent review 2026-12-24: 0 fixed, 0 removed, 1 conflict resolved. Tommy search date: AKC late 1939 vs FCI 1942; fun fact says only \"Second World War\".",
+  "_extracted": {
+    "fci": {
+      "brief historical summary": "In 1942, during the Second World War, the Baroness Van Hardenbroek van Ammerstol began to recreate the Kooikerhondje. She gave a picture of the type of dog she was looking for to a pedlar and asked him to look out for such dogs. At a farm in the province of Friesland he found the bitch now well known as Tommy. She became the founding bitch of the Kooikerhondje. In 1966 the Raad van Beheer adopted the interim breed and in 1971 the breed was officially recognized. The Kooikerhondje was and still is used in the duck decoys. His task is still to lure the ducks into the decoy with his gaily waving tail; he does not hunt the ducks. He calmly moves between the decoy- screens in order to provoke the ducks curiosity and lure them further down the decoy pipe where the ducks are captured in a trap. They are either killed for the table or ringed for ornithological research.",
+      "temperament": "Lively and agile, self-confident and with sufficient perseverance and stamina, good natured and alert, however not noisy. The breed is faithful, easy-going and friendly. Outside the hunting season the dog is expected to find and kill vermin, hence he needs to be keen, swift and tough. He is a true sporting dog, being attentive and energetic and having a zest for working and with a cheerful character. HEAD The head is of moderate length, fitting in with the general appearance, clean-cut, with flowing lines. CRANIAL REGION: Skull: Sufficiently broad, moderately rounded. Stop: Seen in profile clearly visible but not too deep. FACIAL REGION: Nose: Black and well developed. Muzzle: Seen from the side not too deep and slightly wedge-shaped; seen from above not tapering too much and well-filled under the eyes. Lips: Preferably well-pigmented, close-fitting and not overhanging. Jaws / Teeth: Scissor bite; complete dentition is desirable. Pincer bite is accepted but less desirable. EYES: Almond-shaped, dark brown with a friendly, alert expression. EARS: Moderately large, set on just above the line from the point of the nose to the corner of the eye. The ears are carried close to the cheeks without a fold. Well feathered; black hair tips (“earrings”) are highly desirable.",
+      "general appearance": "The Kooikerhondje is a harmoniously built orange-red parti-coloured small sporting dog of almost square body proportions. He moves with his head held high; in action the well-feathered waving tail is carried level with, or above the topline. The ears have black hair at the tip, the so-called earrings. The dog is presented with a natural, untrimmed coat.",
+      "coat": "Hair: Of medium length, slightly wavy or straight and close lying. Soft hair. Well-developed undercoat. Front legs should have moderate feathering reaching to the pastern joints. Hind legs should have fairly long feathered breeches; no feathering below the hock joints. The coat on the head, the front part of the legs and the feet should be short. Sufficiently feathered on the underside of the tail. Longer hair on throat and forechest. Earrings (long feathered black hairtips) are highly desirable. Colour: Distinct patches of clear orange-red colour on pure white although a few small spots on the legs are accepted. The orange-red colour should be predominant. Some black hair intermingling with the orange-red colour and a slight form of ticking are accepted but less desirable. Colouring on the head: A clearly visible blaze running down to the nose. There should be colouring on the cheeks and around the eyes. A blaze that is too narrow or too wide or only partly coloured cheeks is less desirable. A black tail ring where the colour changes from orange-red to white is permitted.",
+      "size and weight": "Ideal height at the withers: Males: 40 cms. Females: 38 cms. Tolerance: 2 cms over or 3 cms under the ideal heights are permitted."
+    },
+    "rkc": {
+      "Size": "Small",
+      "Exercise": "Up to 1 hour per day",
+      "Grooming": "More than once a week",
+      "Coat length": "Medium",
+      "Sheds": "Yes",
+      "Lifespan": "Over 12 years",
+      "Town or country": "Either"
+    },
+    "rkc_text": [
+      "This is a Dutch breed which works with hunters as a decoy to attract ducks by waving its white plumed tail and lures them along streams where they are eventually trapped in nets. The orange/red of its parti-coloured coat is thought by some to be associated with the Royal House of Orange and Dutch historians tell of the ‘Kooiker’ which saved Prince William of Orange by barking loudly when intruders entered the royal chambers.",
+      "When the breed was first recognised in the UK it was placed in the Gundog Group, but since the Kooikerhondje does not work alongside hunters with guns, it was felt appropriate to transfer it to the utility group.",
+      "Category 0: Breeds with no NBS colour registration options. Read more about Colour Watch.",
+      "Non-breed-standard colour means that the colour is not accepted within the breed standard and whilst some dogs within the breed may be this colour it is advised to only select a dog that fits within the breed standards for all points.",
+      "Colour is only one consideration when picking a breed or individual dog, health and temperament should always be a priority over colour.",
+      "You can also view the inbreeding coefficient calculation for a puppy's parents, or for a dog you're thinking of breeding from.",
+      "You can read more about the breeding for health framework here, and watch this space as we update and progress this framework to apply to your breed",
+      "Currently no points of concern specific to this breed have been identified for special attention by judges, other than those covered routinely by The Kennel Club breed standard.",
+      "There are not currently any additional breed specific restrictions in place for this breed.",
+      "Looking for a Kooikerhondje? Explore our list of puppies and rescue dogs for sale near you.",
+      "Use our Find a Club service to locate a breed club who can offer support and advice for the breed you're interested in.",
+      "The Royal Kennel Club's Find a Puppy service connects you with breeders who have puppies available. Search our register, and let's help you find your new best friend.",
+      "At Royal Kennel Club Pet Insurance, we want you to focus on getting the best possible treatment for your dog without worrying about the cost."
+    ],
+    "akc_text": {
+      "Summary": "The Nederlandse Kooikerhondje is lively, agile, self-confident, good-natured and alert. The breed is faithful, easy-going and friendly in the home. Outdoors he is a true sporting dog being keen, swift, tough, attentive and energetic. With sufficient perseverance and stamina, he enjoys working and does so with a cheerful character.",
+      "Coat": "Hair - Of medium length, close lying. May be slightly wavy or straight, but never curly or open. Soft, but with enough texture to be weather resistant. Functional undercoat. Front legs should have moderate feathering reaching to the pastern joints. Hind legs should have fairly long feathered breeches. No feathering below the hock joints. The coat on the head, the front part of the legs and the feet should be short. Sufficiently feathered on the underside of the tail. Longer hair on throat and forechest. Earrings (long feathered black hair tips) are highly desirable.",
+      "General Appearance": "The Nederlandse Kooikerhondje is a harmoniously built orange-red parti-colored small sporting dog of almost square body proportions. He moves with his head held high; in action, the well-feathered waving tail is carried level with, or above the topline. The ears may have black hair at the tips, the so-called earrings. The dog is presented with a natural, untrimmed coat. Visible scissoring or grooming, except for neatening the feet, is to be severely penalized."
+    }
+  }
+}

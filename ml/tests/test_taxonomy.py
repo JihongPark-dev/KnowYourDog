@@ -50,6 +50,25 @@ class TaxonomyTest(unittest.TestCase):
         self.assertEqual(bid, "azawakh")
         self.assertEqual(self.t.breeds[bid].origin, "auto")
 
+    def test_catalog_breeds_join_only_when_asked(self):
+        from kyd_ml.taxonomy import Taxonomy as T
+
+        full = T(catalog=True)
+        self.assertEqual(full.resolve("Cirneco dell'Etna", allow_auto=False), "cirneco_delletna")
+        self.assertEqual(full.resolve("Deutsch Drahthaar", allow_auto=False), "german_wirehaired_pointer")
+        self.assertEqual(full.resolve("Cavalier King Charles Spaniel", allow_auto=False), "cavalier")  # built-ins win
+        self.assertIsNone(full.resolve("german spitz", allow_auto=False))  # still skipped: ambiguous label
+        self.assertIn("Ca de Bestiar", full.breeds["majorca_shepherd"].commons)
+        self.assertNotIn("majorca_shepherd", self.t.breeds)  # default taxonomy unchanged
+
+    def test_free_licence_filter_rejects_nc_and_nd(self):
+        from kyd_ml.fetch_wikimedia import is_free
+
+        for ok in ["CC BY-SA 4.0", "CC BY 2.0", "CC0", "Public domain", "CC BY-SA 3.0 de"]:
+            self.assertTrue(is_free(ok), ok)
+        for bad in ["CC BY-NC 2.0", "CC BY-NC-SA 3.0", "CC BY-ND 4.0", "Attribution-NonCommercial", "GFDL"]:
+            self.assertFalse(is_free(bad), bad)
+
     def test_split_is_deterministic_and_roughly_80_10_10(self):
         import hashlib
 

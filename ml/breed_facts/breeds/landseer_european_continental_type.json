@@ -1,0 +1,56 @@
+{
+  "id": "landseer_european_continental_type",
+  "status": "verified",
+  "reviewed_by": "JihongPark-dev (owner sign-off after agent line-by-line review, D-012/D-028/D-034)",
+  "reviewed_on": "2026-12-24",
+  "sources": {
+    "fci": {
+      "title": "FCI breed standard No. 226: Landseer (Europäisch-Kontinentaler Typ)",
+      "url": "https://www.fci.be/Nomenclature/Standards/226g02-en.pdf"
+    }
+  },
+  "facts": {
+    "origin": {
+      "value": "Germany / Switzerland",
+      "src": [
+        "fci"
+      ],
+      "auto": true
+    },
+    "bred_for": {
+      "value": "Guard dog and companion",
+      "src": [
+        "fci"
+      ]
+    },
+    "height_cm": {
+      "value": [67.0, 80.0],
+      "src": [
+        "fci"
+      ],
+      "auto": true
+    },
+    "coat": {
+      "value": "Long, dense, mostly straight soft coat; white with black patches, black head with white muzzle, ideally a white blaze",
+      "src": [
+        "fci"
+      ]
+    }
+  },
+  "health": [],
+  "fun_facts": [
+    {
+      "text": "It has longer legs than the black Newfoundland, especially in males.",
+      "src": [
+        "fci"
+      ]
+    }
+  ],
+  "_review_notes": "Phase B (FCI only): FCI standard has no history or temperament section, so few fun facts and no temperament. Height = FCI 67-80 cm; the standard also tolerates unquantified 'small deviations'.\nAgent review 2026-12-24: 1 fixed, 1 removed, 0 conflicts resolved. Coat: the white blaze is a breeding goal, not required. Removed fun fact on undercoat density (dull standard detail). Height [67, 80] confirmed; 'small deviations' not applied (D-034).",
+  "_extracted": {
+    "fci": {
+      "general appearance": "The Landseer should convey the impression of a tall, powerful and well balanced dog. The legs are comparatively longer than those of the black Newfoundland - especially in the male.",
+      "size and weight": "Height at shoulders: Dogs: 72 to 80 cm (28,5 to 31,5 inches) Bitches: 67 to 72 cm (26,5 to 28,5 inches). Small deviations below or above to be tolerated."
+    }
+  }
+}

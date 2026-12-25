@@ -1,0 +1,88 @@
+{
+  "id": "macedonian_shepherd_dog_karaman",
+  "status": "verified",
+  "reviewed_by": "JihongPark-dev (owner sign-off after agent line-by-line review, D-012/D-028/D-034)",
+  "reviewed_on": "2026-12-24",
+  "sources": {
+    "fci": {
+      "title": "FCI breed standard No. 378: Macedonian Shepherd Dog Karaman",
+      "url": "https://www.fci.be/Nomenclature/Standards/378g02-en.pdf"
+    }
+  },
+  "facts": {
+    "origin": {
+      "value": "North Macedonia",
+      "src": [
+        "fci"
+      ]
+    },
+    "bred_for": {
+      "value": "Guardian of sheep and property, hardy in extreme cold and heat",
+      "src": [
+        "fci"
+      ]
+    },
+    "height_cm": {
+      "value": [60, 70],
+      "src": [
+        "fci"
+      ]
+    },
+    "weight_kg": {
+      "value": [37.0, 45.0],
+      "src": [
+        "fci"
+      ],
+      "auto": true
+    },
+    "coat": {
+      "value": "Dense, rough, medium-long coat with thick undercoat, longest at the withers; black or black and tan",
+      "src": [
+        "fci"
+      ]
+    },
+    "temperament": {
+      "value": "Calm, brave guardian; reserved with strangers, loyal to its owner",
+      "src": [
+        "fci"
+      ]
+    }
+  },
+  "health": [],
+  "fun_facts": [
+    {
+      "text": "Herders held a special cult around these dogs and regarded them as mythical.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "A Karaman is painted on a 1191 fresco at St George's church in Kurbinovo, Prespa; that image now appears in the breed club's logo.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "The dogs turn up in folk songs as well as on medieval frescoes and iconostases.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "Nomadic stockbreeders kept the breed in its original form while moving flocks between summer and winter pastures.",
+      "src": [
+        "fci"
+      ]
+    }
+  ],
+  "_review_notes": "Phase B (FCI only): height 62-68 cm with stated +/- 2 cm -> [60, 70] (autofill had [62, 68]). Weight 37-45 kg (FCI).\nAgent review 2026-12-24: 0 fixed, 0 removed, 0 conflicts resolved. all facts, sizes and fun facts checked against the FCI standard. Height uses the stated '+/-2 cm is allowed' tolerance: 62-68 cm -> [60, 70].",
+  "_extracted": {
+    "fci": {
+      "brief historical summary": "The Macedonian Shepherd Dog is an autochthonous breed whose origin is connected with stockbreeding settlements in Macedonia and the nomadic migrations of the stockbreeders. It is bred continuously centuries ago as a protector of the herds in Macedonia. The stockbreeders had a special cult towards these dogs and for them, it was always a mythical dog. Written records of these dogs can be found in folk songs, but motifs of Karaman are also found on medieval frescoes and iconostases. The most important artefact on which the Karaman is presented is the fresco in the church of St. George in Kurbinovo, Prespa, painted in 1191 and is part of the logotype of the club. The breed is preserved in its authentic form until nowadays by the stockbreeders, whose lives were in constant movement from the summer to the winter pastures.",
+      "temperament": "Reserved towards strangers, but when guarding the stock and the property is determined and brave. Calm, good-hearted, precautious while guarding. Stable and fearless with no aggression at all, independent, and very intelligent. Proud and dignified of every trust. Affectionate and loyal to its owner.",
+      "general appearance": "The body is compact, with a strong constitution covered with a medium-long coat with black or black and tan colour. The average length of the coat at the withers is 9.5 cm. The presence of tan markings is possible. Very resistant with the capability of moving fast.",
+      "coat": "Hair: Dense, rough on touch with a well-developed undercoat. Short on the head and the internal part of the ears. The hair on the front part of the legs is shorter than the body. The hair is at its longest at the withers with an average length of 9.5cm. The variations in the length of the hair varies depending on the climate conditions. Longer and denser on the neck, the withers and the thigh. Colour: Black or black with tan markings. The intensity of the tan markings may vary from light to dark shades. The tan markings are distributed as follows: over eyes, on sides of muzzle and of the lower lip, on inner edge of ears, on forechest, on inside and rear side of legs, on the feet, around the anus and from there reaching to about one third or one half of the underside of the tail. A small white spot on the chest is allowed, but not more than 5 cm in diameter, as well as white on the toes which does not reach the pastern.",
+      "size and weight": "Height at the withers: Males 65-68 cm. Females 62-66 cm. +/-2 cm is allowed. Weight: Males: 40-45 kg Females: 37-42 kg."
+    }
+  }
+}

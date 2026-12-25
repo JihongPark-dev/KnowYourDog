@@ -1,0 +1,233 @@
+{
+  "id": "spinone_italiano",
+  "status": "verified",
+  "reviewed_by": "JihongPark-dev (owner sign-off after agent line-by-line review, D-012/D-028/D-034)",
+  "reviewed_on": "2026-12-24",
+  "sources": {
+    "fci": {
+      "title": "FCI breed standard No. 165: Spinone Italiano",
+      "url": "https://www.fci.be/Nomenclature/Standards/165g07-en.pdf"
+    },
+    "rkc": {
+      "title": "The Royal Kennel Club: Spinone Italiano breed information",
+      "url": "https://www.royalkennelclub.com/search/breeds-a-to-z/breeds/gundog/italian-spinone/"
+    },
+    "ckc": {
+      "title": "Canadian Kennel Club: Spinone Italiano breed information",
+      "url": "https://www.ckc.ca/en/breed/spinone-italiano/"
+    },
+    "akc": {
+      "title": "American Kennel Club: Spinone Italiano breed information",
+      "url": "https://www.akc.org/dog-breeds/spinone-italiano/"
+    }
+  },
+  "facts": {
+    "origin": {
+      "value": "Italy",
+      "src": [
+        "fci"
+      ],
+      "auto": true
+    },
+    "bred_for": {
+      "value": "Versatile pointing dog, bred to hunt, point and retrieve over rough ground and in water",
+      "src": [
+        "fci",
+        "akc"
+      ]
+    },
+    "height_cm": {
+      "value": [58.0, 70.0],
+      "src": [
+        "fci"
+      ],
+      "auto": true
+    },
+    "weight_kg": {
+      "value": [28.0, 37.0],
+      "src": [
+        "fci"
+      ],
+      "auto": true
+    },
+    "lifespan_years": {
+      "value": [10, 12],
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "barking": {
+      "value": "low",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "grooming": {
+      "value": "low",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "energy": {
+      "value": "moderate",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "shedding": {
+      "value": "moderate",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "trainability": {
+      "value": "high",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "temperament": {
+      "value": "Sociable, gentle and patient, sometimes stubborn",
+      "src": [
+        "fci",
+        "akc"
+      ]
+    },
+    "coat": {
+      "value": "Harsh, dense, rather flat single coat 4-6 cm long, with bushy eyebrows, moustache and beard; white, orange or brown and roan shades",
+      "src": [
+        "fci"
+      ]
+    }
+  },
+  "health": [
+    {
+      "condition": "Recommended health screening",
+      "note": "Breeding dogs of this breed are recommended to have: DNA test for cerebellar ataxia (CA); Elbow testing (for elbow dysplasia) using the BVA/KC Elbow Dysplasia Scheme; Eye testing using the BVA/KC/ISDS Eye Scheme; Hip testing (for hip dysplasia) using the BVA/KC Hip Dysplasia Scheme. Ask the breeder for results.",
+      "src": [
+        "rkc"
+      ],
+      "auto": true
+    },
+    {
+      "condition": "Bloat",
+      "note": "Commonly reported: the AKC notes some Spinoni can experience bloat and advises quiet time to digest after meals.",
+      "src": [
+        "akc"
+      ]
+    }
+  ],
+  "fun_facts": [
+    {
+      "text": "The name is linked to 'pino', a thorny undergrowth in Italy's Piedmont region where the breed was first used.",
+      "src": [
+        "akc"
+      ]
+    },
+    {
+      "text": "Sélincourt's 1683 hunting book Le parfait chasseur already mentions a rough-haired 'griffon' from Italy and the Piedmont.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "Andrea Mantegna painted a dog of this type in a 15th-century fresco at the ducal palace in Mantua.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "Its harsh coat and thick skin let it push through thorny brush and swim in cold water, while its whiskery beard shields its face from briars.",
+      "src": [
+        "akc"
+      ]
+    },
+    {
+      "text": "Once in danger of fading away, the breed was revived with help from the Italian Kennel Club.",
+      "src": [
+        "ckc"
+      ]
+    },
+    {
+      "text": "It was first seen in the UK at the Game Fair in the early 1980s.",
+      "src": [
+        "rkc"
+      ]
+    },
+    {
+      "text": "It became the AKC's 146th breed, recognised in 2000.",
+      "src": [
+        "akc"
+      ]
+    },
+    {
+      "text": "A breeder quoted by the AKC says many dogs jump the moment they are asked, while a Spinone first wants to know the reason.",
+      "src": [
+        "akc"
+      ]
+    },
+    {
+      "text": "It works at a steady, ground-covering trot, built for stamina rather than speed.",
+      "src": [
+        "rkc",
+        "fci"
+      ]
+    }
+  ],
+  "_review_notes": "W6 2026-12-24: bloat health note added from AKC care text. Ancestry claims vary between AKC, CKC and RKC; not used in fun facts. Agent review 2026-12-24: 3 fixed, 0 removed, 0 conflicts resolved. 1683 book: 'French' not stated, named the book instead; reworded copied Mantegna phrase; paraphrased breeder quote.",
+  "_extracted": {
+    "fci": {
+      "brief historical summary": "Bibliographical descriptions mention a rough-haired dog of Italian origin that passes as being the ancestor of the present Spinone. Sélincourt, in his book Le parfait chasseur (The perfect Hunter) from1683, speaks of a «griffon» coming from Italy and the Piedmont. In the Middle Ages this dog has often been represented by famous painters; the best known painting is a fresco by Andrea Mantegna in the ducal palace of Mantua, from the 15th century.",
+      "temperament": "Naturally sociable, docile and patient, the Spinone is an experienced hunter in all terrains; very resistant to tiredness, goes easily into thorny underwood, or throws himself into cold water. He has remarkable dispositions for an extended and fast trot; by nature he is an excellent retriever.",
+      "general appearance": "Dog of solid construction, robust and vigorous with powerful bone, well-developed muscles and with a rough coat.",
+      "size and weight": "Height at the withers: Males: 60 – 70 cm. Females: 58 – 65 cm. Weight: Males: 32 – 37 kg. Females: 28 – 30 kg."
+    },
+    "rkc": {
+      "Size": "Large",
+      "Exercise": "More than 2 hours per day",
+      "Grooming": "More than once a week",
+      "Coat length": "Medium",
+      "Sheds": "Yes",
+      "Lifespan": "Over 10 years",
+      "Town or country": "Either"
+    },
+    "rkc_text": [
+      "The Italian Spinone is hugely popular in his native country as an all-purpose gundog, his strong head with an almost human expression, his unique top-line and his thick skin and coarse coat making him instantly recognisable. His pounding trotting action gives him stamina rather than speed. An ancient breed of Italy, the Spinone was first seen in the UK in the early 1980s at the Game Fair and later he received recognition in the show-ring where he is now very popular. It is thought that his ancestry contains Italian Hound with perhaps some coarse-haired Segugio blood and perhaps Setter or Mastiff input, but there is much speculation on this.",
+      "Dogs that were originally trained to find live game and/or to retrieve game that had been shot and wounded. This group is divided into four categories - Retrievers, Spaniels, Hunt/Point/Retrieve, Pointers and Setters - although many of the breeds are capable of doing the same work as the other sub-groups. They make good companions, their temperament making them ideal all-round family dogs.",
+      "Category 0: Breeds with no NBS colour registration options. Read more about Colour Watch.",
+      "Non-breed-standard colour means that the colour is not accepted within the breed standard and whilst some dogs within the breed may be this colour it is advised to only select a dog that fits within the breed standards for all points.",
+      "Colour is only one consideration when picking a breed or individual dog, health and temperament should always be a priority over colour.",
+      "You can also view the inbreeding coefficient calculation for a puppy's parents, or for a dog you're thinking of breeding from.",
+      "You can read more about the breeding for health framework here, and watch this space as we update and progress this framework to apply to your breed",
+      "Currently no points of concern specific to this breed have been identified for special attention by judges, other than those covered routinely by The Kennel Club's breed standard.",
+      "With effect from 6 January 2025, imported Italian Spinoni and litters from overseas sires will only be eligible for Kennel Club registration if they are proven to be clear or carriers of cerebellar ataxia (CA), or if they have hereditary clear status.",
+      "Identified carriers may be used for breeding, provided they are only mated to an Italian Spinone that is either hereditarily clear or DNA-tested clear of CA.",
+      "For litters with overseas sires, the sire must be proven to be either clear or a carrier of the condition.",
+      "This scheme has been introduced at the request of the Breed Club(s) to safeguard the UK Italian Spinone population from the introduction of this condition.",
+      "Looking for an Italian Spinone? Explore our list of puppies and rescue dogs for sale near you.",
+      "Use our Find a Club service to locate a breed club who can offer support and advice for the breed you're interested in.",
+      "The Royal Kennel Club's Find a Puppy service connects you with breeders who have puppies available. Search our register, and let's help you find your new best friend.",
+      "At Royal Kennel Club Pet Insurance, we want you to focus on getting the best possible treatment for your dog without worrying about the cost."
+    ],
+    "ckc_text": {
+      "Summary": "A favourite of Italian sportsmen, the coarse-haired Spinone was developed as an all-around gun dog whose specialty is working in marshy and wooded areas.",
+      "Origin": "A large rugged dog of distinctive appearance, the coarse-haired Spinone was developed as an all-around gun dog whose specialty is working in marshy and wooded areas. A versatile hunting dog of ancient lineage, his origins are in northern Italy. Believed by some to be a mixture of several sporting breeds, such as the French Pointer, the French Griffon, the Barbet, the Porcelaine and the German Wire-haired Pointer, in appearance the Spinone is more hound-like. Once in danger of fading from the scene, the Spinone enjoyed renewed interest when the Italian Kennel Club came to his rescue.",
+      "Temperament": "The Spinone has a gentle disposition and docile temperament, making him an excellent family companion.",
+      "Activity Level": "An excellent swimmer and model retriever, the Spinone is a true sporting dog with great strength and stamina. He’s best suited to country living where he can enjoy a fair amount of outdoor exercise.",
+      "Coat": "The Spinone has a wiry, dense, hard-textured coat that is rather short. The eyes and lips are framed by stiff hair forming eyebrows, moustache and tufted beard.",
+      "Colour": "Brown roan, Orange roan, White, White & brown, White & orange, White, brown markings, White, orange markings",
+      "Grooming": "Minimal grooming is needed to keep the coat healthy."
+    },
+    "akc_text": {
+      "Summary": "The Spinone Italiano, a densely-coated hunting dog, is sociable, docile, and patient, sometimes stubborn but always endearing. Of ancient Italian lineage, the Spinone is among the field dogs of Continental Europe famed for versatility.",
+      "Coat": "A Spinone must have a correct coat to be of correct type. The ideal coat length is 1_ to 2_ inches on the body, with a tolerance of _ inch over or under the ideal length. Head, ears, muzzle and front sides of legs and feet are covered by shorter hair. The hair on the backsides of the legs forms a rough brush, but there are never any fringes. The eyes and lips are framed by stiff hair forming eyebrows, mustache and tufted beard, which combine to save fore face from laceration by briar and bush. The coat is dense, stiff and flat or slightly crimped, but not curly, with an absence of undercoat. The Spinone is exhibited in a natural state.",
+      "General Appearance": "The Spinone has a distinctive profile and soft, almost-human expression. The breed is constructed for endurance. Muscular, vigorous and with powerful bone, the Spinone has a robust build that makes him resistant to fatigue and able to work on almost any terrain; big feet and a two-piece topline give the dog stability on rough ground. The Spinone covers ground efficiently, combining a purposeful, easy trot with an intermittent gallop. A harsh, single coat and thick skin enable the Spinone to negotiate underbrush and endure cold water that would punish any dog not so naturally armored. This versatile pointer is a proficient swimmer and an excellent retriever by nature. The Spinone is patient, methodical and cooperative in the field, and has a gentle demeanor."
+    }
+  }
+}

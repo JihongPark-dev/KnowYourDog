@@ -1,0 +1,82 @@
+{
+  "id": "austrian_pinscher",
+  "status": "verified",
+  "reviewed_by": "JihongPark-dev (owner sign-off after agent line-by-line review, D-012/D-028/D-034)",
+  "reviewed_on": "2026-12-24",
+  "sources": {
+    "fci": {
+      "title": "FCI breed standard No. 64: Österreichischer Pinscher",
+      "url": "https://www.fci.be/Nomenclature/Standards/064g02-en.pdf"
+    }
+  },
+  "facts": {
+    "origin": {
+      "value": "Austria",
+      "src": [
+        "fci"
+      ],
+      "auto": true
+    },
+    "bred_for": {
+      "value": "Farm dog; now watchdog and companion",
+      "src": [
+        "fci"
+      ]
+    },
+    "height_cm": {
+      "value": [42, 50],
+      "src": [
+        "fci"
+      ]
+    },
+    "temperament": {
+      "value": "Lively, playful and devoted; suspicious of strangers, a firm guard",
+      "src": [
+        "fci"
+      ]
+    },
+    "coat": {
+      "value": "Thick double coat with a short to medium smooth topcoat; golden, yellow-brown, stag red or black and tan, white markings allowed",
+      "src": [
+        "fci"
+      ]
+    }
+  },
+  "health": [],
+  "fun_facts": [
+    {
+      "text": "It descends from the old Austrian country pinschers, modest all-round farm dogs still common in the late 1800s.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "Systematic pure breeding of the breed began in 1921.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "The Austrian Kennel Club recognised it on 16 October 1928 as the Austrian Shorthaired Pinscher; it was renamed Austrian Pinscher in 2000.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "It makes a guard that can't be bribed by strangers, yet its hunting instinct is only weakly developed.",
+      "src": [
+        "fci"
+      ]
+    }
+  ],
+  "_review_notes": "B00 writer 2026-12-24 (Phase B, FCI-only): height added from FCI (42-50 cm; males 44-50, bitches 42-48); no FCI weight. No AKC page, so lifespan left out (D-028); levels left out (no AKC/RKC ratings). Agent review 2026-12-24 (R-B00): 1 fixed, 0 removed, 0 conflicts resolved. Coat: \"often with white\" changed to \"white markings allowed\" (FCI permits them; lack of white is not a fault).",
+  "_extracted": {
+    "fci": {
+      "brief historical summary": "The Austrian Pinscher descends from the ancient Austrian country pinschers that were widespread still in the second half of the 19th century, being modest, versatile farm dogs. In 1921 the systematic pure breeding of this breed began. On Oct. 16th, 1928, the breed was recognized by the Austrian Kennel Club (Österreichischer Kynologenverband) as Österreichischer kurzhaariger Pinscher (Austrian Shorthaired Pinscher). In the year 2000 the breed was renamed Österreichischer Pinscher (Austrian Pinscher).",
+      "temperament": "Assertive, lively, alert, playful and especially devoted and friendly dealing with people familiar to him. Towards strangers he is suspicious and an incorruptible guard. His hunting instinct is only slightly developed.",
+      "general appearance": "Stocky dog of medium size with lively and bright expression.",
+      "coat": "Hair: Thick double coat. The outer coat is short to medium-long, thick, smooth and close-lying. The undercoat is thick and short, buttocks slightly trousered. Colour: Russet gold (semmelgelb), brownish yellow, stag-red, black with tan-coloured markings. White markings: chest patch, muzzle, neck, throat, nape, feet and tip of tail. Lack of white markings is not a fault.",
+      "size and weight": "Height at the withers: 42 – 50 cm. (Males: 44 – 50 cm), (Bitches: 42 – 48 cm)."
+    }
+  }
+}

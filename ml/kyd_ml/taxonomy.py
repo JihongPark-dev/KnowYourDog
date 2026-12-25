@@ -22,6 +22,7 @@ REPO = Path(__file__).resolve().parents[2]
 BREEDS_TS = REPO / "lib" / "breed" / "breeds.ts"
 IMAGENET_LABELS = REPO / "assets" / "models" / "labels_mobilenet_quant_v1_224.txt"
 IMAGENET_DOG_START = 152  # index in the labels file (index 0 = "background")
+CATALOG_JSON = REPO / "assets" / "data" / "breed_catalog.json"  # every breed the app's picker offers (D-033)
 
 
 @dataclass
@@ -120,6 +121,12 @@ _DESIGNER: list[tuple] = [
     ("morkie", "Morkie", ["maltese", "yorkshire_terrier"], ["Morkie"]),
     ("shih_poo", "Shih-Poo", ["shih_tzu", "toy_poodle"], ["Shih-poo"]),
     ("yorkipoo", "Yorkipoo", ["yorkshire_terrier", "toy_poodle"], ["Yorkipoo"]),
+    ("sheepadoodle", "Sheepadoodle", ["old_english_sheepdog", "standard_poodle"], ["Sheepadoodle"]),
+    ("aussiedoodle", "Aussiedoodle", ["australian_shepherd", "standard_poodle"], ["Aussiedoodle"]),
+    ("schnoodle", "Schnoodle", ["miniature_schnauzer", "miniature_poodle"], ["Schnoodle"]),
+    ("chiweenie", "Chiweenie", ["chihuahua", "dachshund"], ["Chiweenie"]),
+    ("cavachon", "Cavachon", ["cavalier", "bichon_frise"], ["Cavachon"]),
+    ("goldador", "Goldador", ["golden_retriever", "labrador_retriever"], ["Goldador"]),
 ]
 
 # Extra aliases for the ImageNet breeds (normalized form of names used by other sources).
@@ -205,7 +212,8 @@ def _load_imagenet_breeds() -> list[Breed]:
 
 
 class Taxonomy:
-    def __init__(self) -> None:
+    def __init__(self, catalog: bool = False) -> None:
+        """catalog=True also loads every breed-catalog breed (used by the photo pipeline: fetch + manifest)."""
         self.breeds: dict[str, Breed] = {}
         self._alias: dict[str, str] = {}
         for b in _load_imagenet_breeds():
@@ -215,10 +223,37 @@ class Taxonomy:
         for bid, name, parents, commons in _DESIGNER:
             self._add(Breed(bid, name, kind="designer", parents=tuple(parents), commons=tuple(commons),
                             aliases={normalize(name), normalize(bid)}))
+        if catalog:
+            self._add_catalog()
         for b in self.breeds.values():
             for p in b.parents:
                 if p not in self.breeds:
                     raise RuntimeError(f"{b.id}: unknown parent {p}")
+
+    def _add_catalog(self) -> None:
+        """Every breed in the app's breed catalog (D-033) is a known class, with the clubs' names as aliases, so
+        photos labelled e.g. "Cirneco dell'Etna" land on the catalog id and Commons is searched by every name.
+        Catalog names never override an existing alias (built-in ids and aliases win)."""
+        if not CATALOG_JSON.exists():
+            return
+        import json
+
+        for c in json.loads(CATALOG_JSON.read_text(encoding="utf-8"))["breeds"]:
+            names = [c["name"], *c.get("aka", [])]
+            # "dell’Etna" (curly) and "dell'Etna" normalize differently; keep both spellings
+            names += [n.replace("’", " ").replace("'", " ") for n in names]
+            b = self.breeds.get(c["id"])
+            if b is None:
+                if c.get("kind") == "designer":
+                    continue  # designer crosses are defined above, with their parents
+                b = Breed(c["id"], c["name"], commons=tuple(dict.fromkeys(names)), origin="catalog")
+                self.breeds[b.id] = b
+            else:
+                b.commons = tuple(dict.fromkeys([*b.commons, *names]))
+            for a in {normalize(n) for n in names} | {normalize(c["id"])}:
+                if a and a not in SKIP and a not in self._alias:
+                    self._alias[a] = b.id
+                    b.aliases.add(a)
 
     def _add(self, b: Breed) -> None:
         if b.id in self.breeds:

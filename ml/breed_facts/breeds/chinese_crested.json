@@ -1,0 +1,244 @@
+{
+  "id": "chinese_crested",
+  "status": "verified",
+  "reviewed_by": "JihongPark-dev (owner sign-off after agent line-by-line review, D-012/D-028/D-034)",
+  "reviewed_on": "2026-12-24",
+  "sources": {
+    "fci": {
+      "title": "FCI breed standard No. 288: Chinese Crested Dog",
+      "url": "https://www.fci.be/Nomenclature/Standards/288g09-en.pdf"
+    },
+    "rkc": {
+      "title": "The Royal Kennel Club: Chinese Crested breed information",
+      "url": "https://www.royalkennelclub.com/search/breeds-a-to-z/breeds/toy/chinese-crested/"
+    },
+    "ckc": {
+      "title": "Canadian Kennel Club: Chinese Crested breed information",
+      "url": "https://www.ckc.ca/en/breed/chinese-crested/"
+    },
+    "akc": {
+      "title": "American Kennel Club: Chinese Crested breed information",
+      "url": "https://www.akc.org/dog-breeds/chinese-crested/"
+    }
+  },
+  "facts": {
+    "origin": {
+      "value": "China (breed patronage: Great Britain)",
+      "src": [
+        "fci"
+      ],
+      "auto": true
+    },
+    "bred_for": {
+      "value": "Companion dog; historically a ship's ratter and treasure-house guard",
+      "src": [
+        "fci",
+        "akc"
+      ]
+    },
+    "height_cm": {
+      "value": [23.0, 33.0],
+      "src": [
+        "fci"
+      ],
+      "auto": true
+    },
+    "lifespan_years": {
+      "value": [13, 18],
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "weight_kg": {
+      "value": [3.6, 5.4],
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "barking": {
+      "value": "moderate",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "grooming": {
+      "value": "low",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "energy": {
+      "value": "moderate",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "shedding": {
+      "value": "low",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "trainability": {
+      "value": "high",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "temperament": {
+      "value": "Happy, playful, affectionate and devoted",
+      "src": [
+        "fci",
+        "akc"
+      ]
+    },
+    "coat": {
+      "value": "Hairless with a silky crest, socks and tail plume, or Powderpuff with a full soft veil; any colour but merle",
+      "src": [
+        "fci",
+        "akc"
+      ]
+    }
+  },
+  "health": [
+    {
+      "condition": "Recommended health screening",
+      "note": "Breeding dogs of this breed are recommended to have: DNA test for Primary lens luxation (PLL); DNA test for Progressive retinal atrophy (prcd-PRA). Ask the breeder for results.",
+      "src": [
+        "rkc"
+      ],
+      "auto": true
+    },
+    {
+      "condition": "Recommended health tests (US breed club)",
+      "note": "The AKC breed page lists these recommended tests: patella evaluation, cardiac exam, eye exam by an ophthalmologist, and DNA tests for primary lens luxation (PLL) and PRA-rcd3. Ask the breeder for results.",
+      "src": [
+        "akc"
+      ]
+    },
+    {
+      "condition": "Skin problems (hairless variety)",
+      "note": "Sunburn, acne, skin irritation and allergies are commonly reported in hairless dogs; the club recommends shade, sunscreen or clothing and regular skin care.",
+      "src": [
+        "akc",
+        "ckc"
+      ]
+    },
+    {
+      "condition": "Patellar luxation",
+      "note": "Slipped stifles; commonly reported in Cresteds, as in most small breeds.",
+      "src": [
+        "akc"
+      ]
+    },
+    {
+      "condition": "Legg-Calvé-Perthes disease",
+      "note": "Reported in the breed; parents cannot be DNA-tested for it, though X-rays sometimes reveal it.",
+      "src": [
+        "akc"
+      ]
+    }
+  ],
+  "fun_facts": [
+    {
+      "text": "Hairless and Powderpuff puppies can be born in the same litter; the Powderpuff coat is genetically recessive.",
+      "src": [
+        "akc"
+      ]
+    },
+    {
+      "text": "It is said to have been kept by families of China's Han Dynasty, guarding treasure houses, while a larger, heavier form was used for hunting.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "Once called the Chinese Ship Dog, it sailed on trading ships to catch rats and was traded in port cities around the world.",
+      "src": [
+        "akc",
+        "ckc"
+      ]
+    },
+    {
+      "text": "Its fanciful look has earned it the nickname 'Dr. Seuss Dog'.",
+      "src": [
+        "akc"
+      ]
+    },
+    {
+      "text": "Spanish explorers found crested dogs in Mexico and Central and South America as early as the 1500s.",
+      "src": [
+        "ckc"
+      ]
+    },
+    {
+      "text": "It appeared at American dog shows from 1885 to 1926, then was hardly seen for about fifty years.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "Older names for the breed include Chinese Hairless, Chinese Royal Hairless and, oddly, the Chinese Edible Dog.",
+      "src": [
+        "akc"
+      ]
+    }
+  ],
+  "_extracted": {
+    "fci": {
+      "brief historical summary": "The Chinese Crested Dog comes in two varieties - the Hairless and the Powder Puff. The ‘Hairless’ have a crest of hair on their head extending part way down their neck, ‘socks’ covering their toes, and a plume on their tail. The rest of their body is, as their name implies, hairless. The ‘Powder Puff’ variety is covered entirely with a veil of long soft hair. While it is difficult to pinpoint their origin, it is said that they were owned by families of the Han Dynasty of China. The Chinese Cresteds were developed at this time as guardians of the treasure houses and, in a larger, heavier form, as hunting dogs. They were seen at shows in America from 1885 to 1926 but then were rarely ever seen for some fifty years.",
+      "temperament": "Happy, never vicious.",
+      "general appearance": "A small, active and graceful dog; medium-to fine-boned, smooth hairless body, with hair on feet, head and tail only; or covered with a soft veil of hair. Two distinct types of this breed: Deer type, racy and fine-boned, and Cobby type, heavier in body and bone.",
+      "coat": "Hair: No large patches of hair anywhere on body. A long and flowing crest preferred, but sparse acceptable; ideally beginning at stop tapering off down neck. In Powder Puffs coat consists of an undercoat with soft veil of long hair, veil coat a feature. Colour: Any colour or combination of colours, except merle, which is unacceptable.",
+      "size and weight": "Ideal height at the withers: Males: 28-33 cm. Females: 23–30 cm."
+    },
+    "rkc": {
+      "Size": "Small",
+      "Exercise": "Up to 30 minutes per day",
+      "Grooming": "Once a week",
+      "Coat length": "Short",
+      "Sheds": "Yes",
+      "Lifespan": "Over 12 years",
+      "Town or country": "Either"
+    },
+    "rkc_text": [
+      "There is evidence that the breed goes back to the time of the Han Dynasty in China, where there were larger types of the breed used for hunting. Here is another example of the miniaturisation of a sporting breed. The name of the breed describes the coat pattern of the hairless variety – a crest of fine hair running from the head and down the neck to the withers. Socks of hair cover the toes and a fine plume adorns the end of the tail. The full coated 'Powder Puff' variety is covered entirely by a fine veil of hair.",
+      "The Toy breeds are small companion or lap dogs. Many of the Toy breeds were bred for this capacity although some have been placed into this category simply due to their size. They should have friendly personalities and love attention. They do not need a large amount of exercise and some can be finicky eaters.",
+      "Category 0: Breeds with no NBS colour registration options. Read more about Colour Watch.",
+      "Non-breed-standard colour means that the colour is not accepted within the breed standard and whilst some dogs within the breed may be this colour it is advised to only select a dog that fits within the breed standards for all points.",
+      "Colour is only one consideration when picking a breed or individual dog, health and temperament should always be a priority over colour.",
+      "This breed can be affected by conformational concerns, more information can be found here",
+      "You can also view the inbreeding coefficient calculation for a puppy's parents, or for a dog you're thinking of breeding from.",
+      "You can read more about the breeding for health framework here, and watch this space as we update and progress this framework to apply to your breed",
+      "The option to select Powder Puff is available when registering a litter online. For any paper applications, a note should be made next to the relevant puppy or in the form of an accompanying letter. If registered as such, the wording Powder Puff will appear after the breed name on the registration certificate and noted in the Breed Records Supplement.",
+      "Looking for a Chinese Crested? Explore our list of puppies and rescue dogs for sale near you.",
+      "Use our Find a Club service to locate a breed club who can offer support and advice for the breed you're interested in.",
+      "The Royal Kennel Club's Find a Puppy service connects you with breeders who have puppies available. Search our register, and let's help you find your new best friend.",
+      "At Royal Kennel Club Pet Insurance, we want you to focus on getting the best possible treatment for your dog without worrying about the cost."
+    ],
+    "ckc_text": {
+      "Summary": "Small, hairless and coated dogs of this type have been known to exist in Central and South America and the West Indies for centuries, though many historians believe them to be of African origin.",
+      "Origin": "The exact origin of the Chinese Crested may remain a mystery but it is believed to have evolved from African hairless dogs that were acquired by the Chinese and reduced in size. At one time it was known as the Chinese Ship Dog since Chinese sailors often took the breed along on voyages to hunt down shipboard vermin. Pups were often traded with merchants in port cities and even today the breed can be found in ancient port cities around the world. Spanish explorers found the Chinese Crested Dogs in Mexico and parts of Central South America as early as the 1500s. The breed was also found in Africa and Asia in the 1700s and 1800s. They first appeared in European paintings and prints in the mid-19th century. They first appeared at dog shows on this continent in the late 1800s.",
+      "Temperament": "A loving companion, the breed is playful and entertaining.",
+      "Activity Level": "Though gay, alert and lively, their exercise needs are easily met with a daily walk and some playtime.",
+      "Coat": "You might think you’re looking at two different breeds when you see the difference in coat. The Hairless variety is not entirely hairless. It has a crest of hair on the head and back of neck, a plume on the tail and ‘socks’ on the lower part of the legs and feet. Where the body is hairless, the skin is soft and smooth. The Powderpuff variety has a complete coat of soft, silky hair made up of long, thin guard hairs over a short undercoat.",
+      "Colour": "Apricot, Apricot & white, Black, Black & white, Black white & tan, Blonde & white, Blue, Blue & white, Chocolate, Chocolate & white, Cream, Gold sable, Palomino, Particolour, Pink & black, Pink & chocolate, Pink & slate, Sable, Sable & white, Slate, White, White & brown",
+      "Grooming": "Grooming is minimal but the hairless variety often needs moisturizing lotion to keep the skin soft and smooth, and it is susceptible to sunburn, acne and tanning. Puffs in full coat need to be brushed regularly and bathed at least once a week.",
+      "Training, Socialization & Breed Specific Traits": "Can be dog aggressive.",
+      "Health": "Lens luxation and Cardiac testing."
+    },
+    "akc_text": {
+      "Summary": "With their spotted pink skin, spiky “crested” hairdo, furry socks and feathery tail, you can’t mistake the sweet and slender Chinese Crested for any other breed. This frolicsome, ultra-affectionate companion dog is truly a breed apart.",
+      "Coat": "The Hairless variety has hair on certain portions of the body: the head (called a crest), the tail (called a plume) and the feet from the toes to the front pasterns and rear hock joints (called socks). The texture of all hair is soft and silky, flowing to any length. Placement of hair is not as important as overall type. Areas that have hair usually taper off slightly. Wherever the body is hairless, the skin is soft and smooth. Head crest begins at the stop and tapers off between the base of the skull and the back of the neck. Hair on the ears and face is permitted on the Hairless and may be trimmed for neatness in both varieties. Tail plume is described under Tail. The Powderpuff variety is completely covered with a double soft and silky coat. Close examination reveals long thin guard hairs over the short silky undercoat. The coat is straight, of moderate density and length. Excessively heavy, kinky or curly coat is to be penalized. Grooming is minimal-consisting of presenting a clean and neat appearance.",
+      "General Appearance": "A toy dog, fine-boned, elegant and graceful. The distinct varieties are born in the same litter. The Hairless with hair only on the head, tail and feet and the Powderpuff, completely covered with hair. The breed serves as a loving companion, playful and entertaining."
+    }
+  },
+  "_review_notes": "W2 writer 2026-12-24: origin kept as FCI 'China'; AKC lists 'Africa/China' and AKC/CKC say it likely descends from African hairless dogs.\nAgent review 2026-12-24: 0 fixed, 1 removed, 0 conflicts resolved. removed skin-care fun fact (duplicate of health entry)"
+}

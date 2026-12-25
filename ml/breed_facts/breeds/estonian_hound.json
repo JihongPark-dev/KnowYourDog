@@ -1,0 +1,83 @@
+{
+  "id": "estonian_hound",
+  "status": "verified",
+  "reviewed_by": "JihongPark-dev (owner sign-off after agent line-by-line review, D-012/D-028/D-034)",
+  "reviewed_on": "2026-12-24",
+  "sources": {
+    "fci": {
+      "title": "FCI breed standard No. 366: Eesti Hagijas",
+      "url": "https://www.fci.be/Nomenclature/Standards/366g06-en.pdf"
+    }
+  },
+  "facts": {
+    "origin": {
+      "value": "Estonia",
+      "src": [
+        "fci"
+      ],
+      "auto": true
+    },
+    "bred_for": {
+      "value": "Scent hound for hunting hare, fox and lynx",
+      "src": [
+        "fci"
+      ]
+    },
+    "height_cm": {
+      "value": [42.0, 52.0],
+      "src": [
+        "fci"
+      ],
+      "auto": true
+    },
+    "coat": {
+      "value": "Short, harsh, glossy coat with moderate undercoat; tricolour (black, tan, white) or lemon/golden-tan and white",
+      "src": [
+        "fci"
+      ]
+    },
+    "temperament": {
+      "value": "Even-tempered, agile, friendly, keen hunter",
+      "src": [
+        "fci"
+      ]
+    }
+  },
+  "health": [],
+  "fun_facts": [
+    {
+      "text": "Like many Scandinavian scent hounds, it was built on East and West European and British scent hound breeds.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "Breeders deliberately kept it shorter, both to protect cattle and to avoid big hounds that chased game too fast.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "When its standard was approved in 1954, thousands of hounds were gathered, assessed and registered as Estonian Hounds.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "Its bright white markings make it easier to spot in the field, and its ringing voice lets hunters find it from far away.",
+      "src": [
+        "fci"
+      ]
+    }
+  ],
+  "_review_notes": "Phase B writer 2026-12-24 (FCI-only breed, D-033/D-034): levels only from RKC where present; lifespan left out (no AKC). Height [42, 52] from FCI (males 45-52, females 42-49). Weight left out: FCI gives none. Agent review 2026-12-24: 0 fixed, 0 removed, 0 conflicts resolved. Height [42, 52] and 4 fun facts match FCI.",
+  "_extracted": {
+    "fci": {
+      "brief historical summary": "Like with many Scandinavian scent hound breeds, the East- and West European as well as British scent hound breeds form the base of Estonian Hound breed. Significant measure in breed development was a lower height at the withers to protect the bovine animals and to prevent from big hounds that might track game too fast. Thousands of hounds were summoned, evaluated and registered to be called the Estonian Hound, as the breed standard was officially approved in 1954.",
+      "temperament": "Even-tempered, agile and friendly. Very well-developed sense of scent and detection of game and a pronounced passion for hunting guarantee good results in finding prey and tracking in difficult terrain. Resonant voice helps to locate the dog at long distance.",
+      "general appearance": "Proportionate hound of medium size, strong and dry build. Strong bone, feet and well-developed muscles. The white markings are clearly visible and help to see the dog better when working in the field. Sexual dimorphism is well defined.",
+      "coat": "Hair: Short, even, harsh and glossy. Moderate undercoat. Tail is covered with even dense hair in the whole length and therefore the tail looks thick. On tip of tail hair is somewhat shorter. Colour: Typical colour is black patches with tan markings and vivid white markings (tricolour). The size of the patches is not limited. Lemon to golden-tan patches with no black is also allowed (bicolour). The patterns could be of various sizes and also form a saddle. The black, tan, or lemon coloured patches, with or without rich tan coloured rims, contrasting well to the white. The white markings should be on head, on the throat and chest stretching on to the belly. All feet and the tip of the tail must be white. All colours must be as bright as possible.",
+      "size and weight": "Height at the withers: Males: 45 – 52 cm. Females: 42 – 49 cm."
+    }
+  }
+}

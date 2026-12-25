@@ -1,0 +1,93 @@
+{
+  "id": "briquet_griffon_vendeen",
+  "status": "verified",
+  "reviewed_by": "JihongPark-dev (owner sign-off after agent line-by-line review, D-012/D-028/D-034)",
+  "reviewed_on": "2026-12-24",
+  "sources": {
+    "fci": {
+      "title": "FCI breed standard No. 19: Briquet Griffon Vendeen",
+      "url": "https://www.fci.be/Nomenclature/Standards/019g06-en.pdf"
+    }
+  },
+  "facts": {
+    "origin": {
+      "value": "France",
+      "src": [
+        "fci"
+      ],
+      "auto": true
+    },
+    "bred_for": {
+      "value": "Scenthound for big game, fox and hare, usually in a small pack",
+      "src": [
+        "fci"
+      ]
+    },
+    "height_cm": {
+      "value": [47, 56],
+      "src": [
+        "fci"
+      ]
+    },
+    "temperament": {
+      "value": "Passionate, robust hunter with initiative and stamina",
+      "src": [
+        "fci"
+      ]
+    },
+    "coat": {
+      "value": "Harsh, fairly long coat with good undercoat and marked eyebrows; black, fawn or tricolour mixes",
+      "src": [
+        "fci"
+      ]
+    }
+  },
+  "health": [],
+  "fun_facts": [
+    {
+      "text": "It is the only breed that kept the name 'Briquet', which means a medium-sized dog.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "The Comte d'Elva began selecting it before World War I as a smaller, refined version of the Grand Griffon Vendéen.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "Wars nearly wiped it out several times; the type reappeared in Fontenay-le-Comte, in the Vendée, in 1946.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "In 1995 a team of Briquets won France's trophy for hunting roe deer.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "It does not shy away from brambles and tends to hunt with its nose into the wind.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "Its coat colours have traditional names: hare, wolf, badger or wild boar colour.",
+      "src": [
+        "fci"
+      ]
+    }
+  ],
+  "_review_notes": "B00 writer 2026-12-24 (Phase B, FCI-only): height added from FCI incl. tolerance (males 50-55, females 48-53, 1 cm more or less -> [47, 56]). No AKC page, so lifespan left out (D-028); levels left out (no AKC/RKC ratings). Agent review 2026-12-24 (R-B00): 0 fixed, 0 removed, 0 conflicts resolved. Height [47, 56] (1 cm either way) matches; fun facts check out.",
+  "_extracted": {
+    "fci": {
+      "brief historical summary": "It is the only breed having kept this name « Briquet », which means « medium-sized dog ». Selection dates from before the first World War by the Comte d’Elva. It is a harmonious and improved reduction of the Grand Griffon Vendéen, distinguished, rather stocky in its construction. Decimated several times because of wars, the Briquet type reappeared in Fontenay le Comte (Vendée) in 1946. At present, one finds numerous subjects of quality; a team of Briquets won the trophy of France on roe deer in 1995 and numerous teams are unleashed on wild boar.",
+      "temperament": "Behaviour: Fine nose; fast dog with pleasant voice, does not refuse bramble; very nimble on rough terrain, hunts rather with nose to the wind. Temperament: It takes a lot of initiative, has stamina and is robust. It must be equally good at working a cold track, at starting game and at driving it. The Briquet is a passionate hunter; it is up to his master to make im obey.",
+      "general appearance": "Griffon of medium size, receptive and very determined. Rather stocky and well proportioned.",
+      "size and weight": "Height at withers: Males from 50 cm to 55 cm. Females from 48 cm to 53 cm. With a tolerance of 1 cm more or less."
+    }
+  }
+}

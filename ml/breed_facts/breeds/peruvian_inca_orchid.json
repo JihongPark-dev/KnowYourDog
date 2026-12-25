@@ -1,0 +1,180 @@
+{
+  "id": "peruvian_inca_orchid",
+  "status": "verified",
+  "reviewed_by": "JihongPark-dev (owner sign-off after agent line-by-line review, D-012/D-028/D-034)",
+  "reviewed_on": "2026-12-24",
+  "sources": {
+    "fci": {
+      "title": "FCI breed standard No. 310: Perro Sin Pelo Del Perú",
+      "url": "https://www.fci.be/Nomenclature/Standards/310g05-en.pdf"
+    },
+    "ckc": {
+      "title": "Canadian Kennel Club: Peruvian Inca Orchid breed information",
+      "url": "https://www.ckc.ca/en/breed/peruvian-hairless-dog/"
+    },
+    "akc": {
+      "title": "American Kennel Club: Peruvian Inca Orchid breed information",
+      "url": "https://www.akc.org/dog-breeds/peruvian-inca-orchid/"
+    }
+  },
+  "facts": {
+    "origin": {
+      "value": "Peru",
+      "src": [
+        "fci"
+      ],
+      "auto": true
+    },
+    "bred_for": {
+      "value": "Companion dog of sighthound type",
+      "src": [
+        "fci",
+        "akc"
+      ]
+    },
+    "lifespan_years": {
+      "value": [12, 14],
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "barking": {
+      "value": "moderate",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "grooming": {
+      "value": "low",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "energy": {
+      "value": "high",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "shedding": {
+      "value": "low",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "trainability": {
+      "value": "moderate",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "temperament": {
+      "value": "Noble, affectionate and lively; wary of strangers",
+      "src": [
+        "fci"
+      ]
+    },
+    "coat": {
+      "value": "Hairless variety with smooth bare skin and only a few hairs, or coated variety with a short, smooth coat",
+      "src": [
+        "fci"
+      ]
+    }
+  },
+  "health": [
+    {
+      "condition": "Recommended health tests (AKC)",
+      "note": "The AKC breed page lists these recommended tests for the breed: Patella Evaluation; Cardiac Exam; Ophthalmologist Evaluation; BAER Testing. Ask the breeder for results.",
+      "src": [
+        "akc"
+      ]
+    },
+    {
+      "condition": "Sun sensitivity (hairless dogs)",
+      "note": "The AKC page says these are not outdoor dogs and need sunscreen on sunny days.",
+      "src": [
+        "akc"
+      ]
+    }
+  ],
+  "fun_facts": [
+    {
+      "text": "It was historically called 'viringo', and other names include Perros Flora ('flower dogs') and Moonflower Dog.",
+      "src": [
+        "fci",
+        "akc"
+      ]
+    },
+    {
+      "text": "Pre-Inca peoples including the Vicús, Mochica, Chancay and Chimú depicted it on pottery, sometimes in place of the puma, snake or hawk.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "Depictions of the dog date from about 300 BC to 1460 AD.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "Remains found in elite tombs link it to high-status people, and it was believed to have healing powers.",
+      "src": [
+        "akc"
+      ]
+    },
+    {
+      "text": "Hairless and coated puppies can be born in the same litter.",
+      "src": [
+        "fci",
+        "akc"
+      ]
+    },
+    {
+      "text": "Hairless dogs nearly always have some teeth missing, a trait tied to the hairlessness.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "Its body temperature is the same as other dogs'; without hair, heat simply leaves the skin faster.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "The FCI recognised it as a native Peruvian breed in 1985, at its assembly in Amsterdam.",
+      "src": [
+        "fci"
+      ]
+    }
+  ],
+  "_review_notes": "W4 writer 2026-12-24: height_cm and weight_kg removed: FCI and AKC give per-size-variety figures only (small/medium/large), not one range (D-028).\nAgent review 2026-12-24: 0 fixed, 0 removed, 0 conflicts resolved. FCI preamble checked for 1985 Amsterdam and body-temperature facts.",
+  "_extracted": {
+    "fci": {
+      "brief historical summary": "The Peruvian hairless dog, known as “viringo”, because of its particular nature, was the subject of obvious curiosity by the Peruvians from different times. Because of the allocation of different properties, they are seen on ceramics of different cultures pre-Incas like Vicus, Mochica, Chancay, Chancay with Tiahuanaco influence, Chimu and others where in many cases the hairless dog has replaced the puma, the snake or the hawk, standing with the greatest interest in the Chancay culture. As seen in these illustrations, the hairless dog makes its appearance in the archaeological periods of Pre-Inca times, from 300 BC until 1460 AD.",
+      "temperament": "Noble and affectionate at home with those close to him, at the same time lively and alert; he might be wary of strangers and is a good watch dog.",
+      "general appearance": "Going by his general conformation, it is an elegant and slim dog, whose aspect expresses speed, strength and harmony without ever appearing coarse. There are two varieties, the hairless whose main feature is the absence of hair all over the body and the coated variety, that is entirely coated. Another particular feature is that the dentition in the hairless variety is nearly always incomplete associated with the congenital alopecia.",
+      "size and weight": "There are three sizes in the males and females. Small: 25–40 cm. Medium: 41–50 cm. Large: 51–65 cm. The weight is in relation to the size. Small: 4–8 kg. Medium: 8–12 kg. Large: 12–30 kg."
+    },
+    "ckc_text": {
+      "Origin": "The Peruvian Hairless Dog is a truly ancient breed with a rich and mysterious history. Depictions of these hairless dogs first appeared in the archaeological periods of Pre-Inca times, from 300 BC until 1460 AD. These dogs survived to see the rise and subsequent fall of the Inca Empire. They were a source of curiosity for the various cultures that have existed in Peru throughout the country’s long history, mainly due to the genetic anomaly that causes a near complete lack of fur. These dogs were held in high esteem, in many cases replacing important cultural and religious figures such as the puma, snake, or hawk on the ceramics and textiles of various Pre-Inca cultures; the Vicus, Mochica, Chancay, Tiahuanaco, Chimu, and others. Also known as Perro Sin Pelo del Perú which roughly translates to Peruvian Hairless Dog, the breed is a symbol of Peru and an important part of the country’s culture and history.",
+      "Temperament": "These intelligent dogs are loyal and affectionate towards members of their household, remaining wary of strangers. Often described as primitive, these lively dogs remain alert of their surroundings making them a good watch dog.",
+      "Activity Level": "The Peruvian Hairless Dog commonly have prey drive, keen senses and explosive speed. They require regular, safe, supervised exercise and access to running space.",
+      "Coat": "There are two coat types; the hairless which is almost entirely hairless, and the coated which has a short smooth coat.",
+      "Colour": "The fur or skin colour can be any colour or combination of colours but never merle patterning or albinism.",
+      "Grooming": "While the coated dogs are low maintenance, the hairless dogs should be sponge-bathed every so often with a sensitive skin dog shampoo and a sunscreen routine should be put into place if the dog lives in a warm country."
+    },
+    "akc_text": {
+      "Summary": "Agile, smart and swift, the Peruvian Inca Orchid is an elegant sighthound that developed in Peru. The breed can be hairless or coated, and comes in three sizes: small, medium and large. Lively and alert, these dogs can be very good hunters and do well in lure coursing, rally and agility. In the hairless variety, […]",
+      "Coat": "The hairless examples must have exposed skin in the place of the coat (hair). Short hair on the head and vestiges of hair on the lower tail and feet are acceptable. A few hairs may appear on the face and body. Shaving or any other form of hair removal is not permitted. In the coated variety the coat may be short or medium length with feathering present at the neck, ears and body.",
+      "General Appearance": "The Peruvian Inca Orchid/ Peruvian Hairless Dog is a sight hound. Going by his general conformation, it is an elegant and slim dog, whose aspect expresses speed, strength and harmony without ever appearing coarse. The fundamental characteristic of the breed is the absence of hair all over the body in the hairless variety. The minority are the coated examples which are an important part of this breed¿s genetic makeup. Another particular feature is that the dentition is nearly always incomplete hairless examples."
+    }
+  }
+}

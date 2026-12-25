@@ -1,0 +1,189 @@
+{
+  "id": "portuguese_podengo",
+  "status": "verified",
+  "reviewed_by": "JihongPark-dev (owner sign-off after agent line-by-line review, D-012/D-028/D-034)",
+  "reviewed_on": "2026-12-24",
+  "sources": {
+    "fci": {
+      "title": "FCI breed standard No. 94: Podengo Português",
+      "url": "https://www.fci.be/Nomenclature/Standards/094g05-en.pdf"
+    },
+    "rkc": {
+      "title": "The Royal Kennel Club: Portuguese Podengo breed information",
+      "url": "https://www.royalkennelclub.com/search/breeds-a-to-z/breeds/hound/portuguese-podengo/"
+    },
+    "akc": {
+      "title": "American Kennel Club: Portuguese Podengo breed information",
+      "url": "https://www.akc.org/dog-breeds/portuguese-podengo/"
+    }
+  },
+  "facts": {
+    "origin": {
+      "value": "Portugal",
+      "src": [
+        "fci"
+      ],
+      "auto": true
+    },
+    "bred_for": {
+      "value": "Hunting dog (rabbit and larger game), watchdog and companion",
+      "src": [
+        "fci",
+        "akc"
+      ]
+    },
+    "lifespan_years": {
+      "value": [10, 15],
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "barking": {
+      "value": "moderate",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "grooming": {
+      "value": "low",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "energy": {
+      "value": "high",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "shedding": {
+      "value": "moderate",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "trainability": {
+      "value": "moderate",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "temperament": {
+      "value": "Lively, intelligent and playful; independent and wary of strangers",
+      "src": [
+        "fci",
+        "akc"
+      ]
+    },
+    "coat": {
+      "value": "Smooth (short, dense) or wire (longer, harsh, bearded) coat with no undercoat; yellow or fawn, with or without white",
+      "src": [
+        "fci"
+      ]
+    }
+  },
+  "health": [
+    {
+      "condition": "Allergies, hypothyroidism, deafness",
+      "note": "The AKC page says responsible breeders screen for food and contact allergies, hypothyroidism and deafness; no screening is done in Portugal, so tests serve as a baseline.",
+      "src": [
+        "akc"
+      ]
+    }
+  ],
+  "fun_facts": [
+    {
+      "text": "Podengo means 'rabbit hunter' or 'warren hound'.",
+      "src": [
+        "rkc"
+      ]
+    },
+    {
+      "text": "It probably descends from ancient dogs brought to Iberia by Phoenicians and Romans, later influenced by dogs of the 8th-century Moorish invaders.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "From the 15th century the small Podengo was bred as a ratter on the caravels of Portuguese explorers.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "Smooth coats developed in rainy northern Portugal; wire coats in drier areas, where they helped shield against the sun.",
+      "src": [
+        "rkc"
+      ]
+    },
+    {
+      "text": "It is one of Portugal's ten national dog breeds and the symbol of the Portuguese Kennel Club.",
+      "src": [
+        "akc"
+      ]
+    },
+    {
+      "text": "Podengos named Tito, Rosa and Nikki appeared in Hollywood films such as Homeward Bound 2 and Cheaper by the Dozen.",
+      "src": [
+        "akc"
+      ]
+    },
+    {
+      "text": "The large size hunts deer and boar, while the medium size hunts rabbit.",
+      "src": [
+        "akc",
+        "fci"
+      ]
+    },
+    {
+      "text": "Its AKC standard says scars from honourable wounds are not a fault.",
+      "src": [
+        "akc"
+      ]
+    }
+  ],
+  "_review_notes": "W4 writer 2026-12-24: height_cm and weight_kg removed: FCI and AKC give per-size-variety figures only (D-028). Coat conflict: AKC says the smooth coat has undercoat, FCI says no undercoat (coat text avoids it). RKC page covers the small size only (only one seen in the UK); AKC covers medium/large.\nAgent review 2026-12-24: 1 fixed, 0 removed, 1 conflict resolved. Undercoat conflict settled FCI-wins (no undercoat; AKC says smooth coat has one) and stated in coat.",
+  "_extracted": {
+    "fci": {
+      "brief historical summary": "Primitive type dog, it probably originates from the ancient dogs brought by the Phoenicians and Romans to the Iberian Peninsula in the Classic Antiquity. It was subsequently influenced by the introduction of dogs accompanying the Moors in their invasions in the 8th century. It adapted to the Portuguese terrain and climate, to become what is nowadays known as the Portuguese Warren Hound. It evolved morphologically throughout the centuries due to its functionality, with the small variety being selected, from the 15th century on, as a ratter on the Caravels of the Portuguese navigators.",
+      "temperament": "Large Podengo: used for hunting big game. Medium Podengo: also known as Warren Hound, its natural aptitude as a rabbit hunter is well used, hunting either in a pack or alone. Small Podengo: used for searching rabbits in holes and rocks. All varieties are also used as watch dogs and as companion dogs.",
+      "general appearance": "Quadrangular pyramidal head, with erect ears, sickle shaped tail, well proportioned, with sound construction and well muscled; very lively and intelligent; sober and rustic. It exists in three sizes, with two varieties of coat: smooth and wire."
+    },
+    "rkc": {
+      "Size": "Small",
+      "Exercise": "Up to 30 minutes per day",
+      "Grooming": "Once a week",
+      "Coat length": "Short",
+      "Sheds": "Yes",
+      "Lifespan": "Over 10 years",
+      "Town or country": "Either"
+    },
+    "rkc_text": [
+      "The breed bears some common ancestry with the Pharaoh hounds, brought into the Mediterranean by Phoenician sailors. Podengo means 'rabbit hunter' or 'warren hound' and this hunting ability, along with his skill in controlling vermin around the house made him very popular in Portugal from the 16th century. Nowadays he retains that popularity but mostly as a family companion where his friendly temperament, character and intelligence make him a great personality.",
+      "The breed has three sizes – small, medium and large and two coats – the smooth haired variety – developed in the wetter climate of northern Portugal and the wire coated in drier areas where the wire coat could often protect against the sun. Only the smallest variety is seen in the UK.",
+      "Breeds originally used for hunting either by scent or by sight. The scent hounds include the Beagle and Bloodhound and the sight hounds such breeds as the Whippet and Greyhound. Many of them enjoy a significant amount of exercise and can be described as dignified, aloof but trustworthy companions.",
+      "Category 0: Breeds with no NBS colour registration options. Read more about Colour Watch.",
+      "Non-breed-standard colour means that the colour is not accepted within the breed standard and whilst some dogs within the breed may be this colour it is advised to only select a dog that fits within the breed standards for all points.",
+      "Colour is only one consideration when picking a breed or individual dog, health and temperament should always be a priority over colour.",
+      "You can also view the inbreeding coefficient calculation for a puppy's parents, or for a dog you're thinking of breeding from",
+      "You can read more about the breeding for health framework here, and watch this space as we update and progress this framework to apply to your breed",
+      "Currently no points of concern specific to this breed have been identified for special attention by judges, other than those covered routinely by The Kennel Club's breed standard.",
+      "There are not currently any additional breed specific restrictions in place for this breed.",
+      "Looking for a Portuguese Podengo? Explore our list of puppies and rescue dogs for sale near you.",
+      "Use our Find a Club service to locate a breed club who can offer support and advice for the breed you're interested in.",
+      "The Royal Kennel Club's Find a Puppy service connects you with breeders who have puppies available. Search our register, and let's help you find your new best friend.",
+      "At Royal Kennel Club Pet Insurance, we want you to focus on getting the best possible treatment for your dog without worrying about the cost."
+    ],
+    "akc_text": {
+      "Summary": "Portuguese Podengos are lively, agile, playful, alert, highly intelligent but not always easy to train, independent yet loving with the family and sometimes suspicious of strangers. The breed’s two sizes have different jobs: the larger hunts deer and boar and the medium-sized hunts rabbit. In the U.S, they are successful in coursing, agility, nose work, […]",
+      "Coat": "There are two types of coat: Smooth coat which is short and very dense with undercoat present. Wire coat which is rough and harsh, not as dense as the Smooth coat, and without undercoat. The Wire coat produces a distinct beard. The coat is to be shown in a natural state, the face and feet may be trimmed, but no other trimming or shaving is to be condoned. The coat does transition as the new coat grows in the old coat dies and comes out in large sections starting at the base of the neck, down the center of the back and then down the sides of the body. The coat is not to be penalized in this state of change. Fault - Silky or soft coat.",
+      "General Appearance": "Well-proportioned muscled, sound with moderate bone. Lean 4-sided pyramid shaped head with prick ears. Tail - sickle-shaped. Over emphasis on any one feature should be strongly avoided. The Medio and Grande come in two coat textures, smooth and wire. The Podengo is a hunting dog; scars from honorable wounds shall not be considered a fault."
+    }
+  }
+}

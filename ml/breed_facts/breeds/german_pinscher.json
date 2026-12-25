@@ -1,0 +1,219 @@
+{
+  "id": "german_pinscher",
+  "status": "verified",
+  "reviewed_by": "JihongPark-dev (owner sign-off after agent line-by-line review, D-012/D-028/D-034)",
+  "reviewed_on": "2026-12-24",
+  "sources": {
+    "fci": {
+      "title": "FCI breed standard No. 184: Deutscher Pinscher",
+      "url": "https://www.fci.be/Nomenclature/Standards/184g02-en.pdf"
+    },
+    "rkc": {
+      "title": "The Royal Kennel Club: German Pinscher breed information",
+      "url": "https://www.royalkennelclub.com/search/breeds-a-to-z/breeds/working/german-pinscher/"
+    },
+    "ckc": {
+      "title": "Canadian Kennel Club: German Pinscher breed information",
+      "url": "https://www.ckc.ca/en/breed/german-pinscher/"
+    },
+    "akc": {
+      "title": "American Kennel Club: German Pinscher breed information",
+      "url": "https://www.akc.org/dog-breeds/german-pinscher/"
+    }
+  },
+  "facts": {
+    "bred_for": {
+      "value": "Ratter, now a watchdog and companion",
+      "src": [
+        "fci",
+        "rkc"
+      ]
+    },
+    "height_cm": {
+      "value": [45.0, 50.0],
+      "src": [
+        "fci"
+      ],
+      "auto": true
+    },
+    "weight_kg": {
+      "value": [14.0, 20.0],
+      "src": [
+        "fci"
+      ],
+      "auto": true
+    },
+    "lifespan_years": {
+      "value": [12, 14],
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "barking": {
+      "value": "moderate",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "grooming": {
+      "value": "low",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "energy": {
+      "value": "high",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "shedding": {
+      "value": "moderate",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "trainability": {
+      "value": "high",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "origin": {
+      "value": "Germany",
+      "src": [
+        "fci",
+        "akc"
+      ]
+    },
+    "temperament": {
+      "value": "Lively, spirited and self-assured; an alert, loyal watchdog",
+      "src": [
+        "fci",
+        "akc"
+      ]
+    },
+    "coat": {
+      "value": "Short, dense, smooth and shiny; deer red to dark red-brown, or black with red or brown markings",
+      "src": [
+        "fci"
+      ]
+    }
+  },
+  "health": [
+    {
+      "condition": "Hip dysplasia, eye disease, von Willebrand's disease",
+      "note": "Commonly reported in the breed, with a small incidence of heart problems; clubs recommend hip, heart and eye checks and a vWD DNA test for breeding dogs.",
+      "src": [
+        "akc",
+        "ckc"
+      ]
+    }
+  ],
+  "fun_facts": [
+    {
+      "text": "It is an ancestor of both the Dobermann and the Miniature Pinscher, yet it is far less popular than either.",
+      "src": [
+        "rkc",
+        "akc"
+      ]
+    },
+    {
+      "text": "The word 'pinscher' is thought to come from the French 'pincer', to seize or nip, a nod to its rat-killing past.",
+      "src": [
+        "akc"
+      ]
+    },
+    {
+      "text": "It shares its ancestors with the Schnauzer, which was once called the rough-coated Pinscher.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "A 15th-century vermin dog called the Rattler came in smooth and rough coats, thought to lead to this breed and the Standard Schnauzer.",
+      "src": [
+        "ckc"
+      ]
+    },
+    {
+      "text": "The breed nearly disappeared after two World Wars; Werner Jung began a breeding programme in the 1950s to save it.",
+      "src": [
+        "ckc"
+      ]
+    },
+    {
+      "text": "People often take it for a small or young Doberman, yet it is a far older, separate breed.",
+      "src": [
+        "ckc"
+      ]
+    },
+    {
+      "text": "It was already listed in the German stud book in 1880.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "Its roots may go back to the medieval Biberhund, used to hunt beaver, badger and otter.",
+      "src": [
+        "ckc"
+      ]
+    }
+  ],
+  "_extracted": {
+    "fci": {
+      "brief historical summary": "The smooth haired Pinscher represents a very old breed which was mentioned in the German Stud Book for dogs in 1880 already. He has the same ancestors as the Schnauzer which was also called the rough coated Pinscher. From the beginning the smooth haired Pinschers differed from the rough haired specimen in their colour and their short coat. They were mostly black with light brown markings, self coloured in various shades of brown to red, pepper and salt or simply blue-grey to black.",
+      "temperament": "His lively, spirited, self assured and evenly tempered nature combined with intelligence and endurance makes him an agreeable family, watch and companion dog. HEAD CRANIAL REGION Skull: Strong, elongated, without markedly protruding occiput. The forehead is flat and runs parallel to the bridge of nose. Stop: Slight, yet clearly defined. FACIAL REGION Nose: Nose leather well developed and always black. Muzzle: Ending in a blunt wedge. Bridge of nose straight. Lips: Black, smooth and tight-fitting to the jaws; corners of mouth closed. Jaws/Teeth: Strong upper and lower jaw. The complete scissor bite (42 pure white teeth according to the dentition formula) is strong and firmly closing. The chewing muscles are strongly developed without pronounced cheeks interfering with the smooth outline EYES: Dark, oval, with black pigmented, close fitting eyelids. EARS: Drop ears, set high, V-shaped,with inner edges lying close to the cheeks, turned forward towards temples. Folds parallel, should not be above the top of the skull.",
+      "general appearance": "The German Pinscher is smooth- haired, medium in size with proud carriage, flowing outlines, elegant and square build. He is strong like the Schnauzer. Due to his short smooth coat, his well developed muscles are clearly visible especially when he moves.",
+      "size and weight": "Height at withers: Dogs and bitches: 45 to 50 cm. Weight: Dogs and bitches: 14 to 20 kg."
+    },
+    "rkc": {
+      "Size": "Medium",
+      "Exercise": "Up to 1 hour per day",
+      "Grooming": "Once a week",
+      "Coat length": "Short",
+      "Sheds": "Yes",
+      "Lifespan": "Over 10 years",
+      "Town or country": "Either"
+    },
+    "rkc_text": [
+      "The Pinscher, sometimes called the Standard Pinscher is the original size of the varieties and is ancestor to the Dobermann and the Miniature Pinscher. Ironically it is much less popular than its descendants, both in the show ring and as a family dog, which is surprising as it is a handsome breed, medium sized, needing little grooming and fitting well into family life.",
+      "The word pinscher means 'to bite' or 'to grip' and it was used to describe the breed's original function as a killer of rats and other vermin.",
+      "Over the centuries these dogs were selectively bred to become guards and search and rescue dogs. Arguably, the working group consists of some of the most heroic canines in the world, aiding humans in many walks of life, including the Boxer, Great Dane and St. Bernard. This group consists of the real specialists in their field who excel in their line of work.",
+      "Category 0: Breeds with no NBS colour registration options. Read more about Colour Watch.",
+      "Colour is only one consideration when picking a breed or individual dog, health and temperament should always be a priority over colour.",
+      "You can also view the inbreeding coefficient calculation for a puppy's parents, or for a dog you're thinking of breeding from.",
+      "You can read more about the breeding for health framework here, and watch this space as we update and progress this framework to apply to your breed",
+      "There are not currently any additional breed specific restrictions in place for this breed.",
+      "Currently no points of concern specific to this breed have been identified for special attention by judges, other than those covered routinely by The Kennel Club's breed standard.",
+      "Looking for a German Pinscher? Explore our list of puppies and rescue dogs for sale near you.",
+      "Use our Find a Club service to locate a breed club who can offer support and advice for the breed you're interested in.",
+      "The Royal Kennel Club's Find a Puppy service connects you with breeders who have puppies available. Search our register, and let's help you find your new best friend.",
+      "At Royal Kennel Club Pet Insurance, we want you to focus on getting the best possible treatment for your dog without worrying about the cost."
+    ],
+    "ckc_text": {
+      "Summary": "A medium sized dog, of athletic and square build.",
+      "Origin": "The German Pinscher has been accepted in the German registry since 1879, though its roots can be traced back to the Middle Ages and the Biberhund of southern Germany, a dog bred to hunt beaver, badger and otter. By the 15th century, a breed known as the Rattler evolved. It was renowned as a killer of vermin and protector of the home. The Rattler came in two varieties, rough and smooth, and the smooth is believed to be the forerunner of the German Pinscher and the rough variety is that of the Standard Schnauzer. The German Pinscher is often mistaken for a small or young Doberman Pinscher, yet it is a much older and entirely separate breed. Due to two World Wars, the German Pinscher slowly began to disappear and it remained for Herr Werner Jung to start a breeding program in the 1950s to put the breed back on its feet.",
+      "Temperament": "German Pinschers are affectionate towards their humans. They are loyal to their family and protective of them. Alert and vigilant, they may be wary of strangers. The breed displays fearless courage if threatened. This intelligent and independent thinking breed has high prey drive but takes well to obedience training.",
+      "Activity Level": "A very active dog, the German Pinscher is not given to excessive barking. He makes an agile and alert watchdog who does best with a job. Daily exercise is a must beyond just casual leash walking.",
+      "Coat": "The coat is short, dense and close-fitting with a healthy gloss. Coarse texture is preferred to aid in protection from elements",
+      "Colour": "Black & red, Black & tan, Red, Stag red",
+      "Grooming": "Little grooming is required. Nails are to be kept short and coat requires some brushing to reduce shedding.",
+      "Training, Socialization & Breed Specific Traits": "Early socialization and obedience training is imperative from a young age. This is an independent breed with an active, working mind, they require regular physical and mental stimulation to be content. Positive reinforcement training works best. They do not respond well to repetition.",
+      "Health": "Hips and Elbows should be evaluated for dysplasia and passed by either OFA or PennHip. Advanced Cardiac screening, including an ECHO should be performed by a Cardiologist to assess for structural and functional soundness. Eyes to be tested and cleared yearly by an ophthalmologist. Recommended DNA testing for von Willebrands Disease (vWD) and degenerative myelopathy (DM)."
+    },
+    "akc_text": {
+      "Summary": "The sleek, no-frills German Pinscher is among Germany’s oldest breeds and the prototype of other pinscher breeds. This energetic, super-intelligent dog was at first used as a rat catcher but can be trained for all types of canine work.",
+      "Coat": "Short and dense, smooth and close lying. Shiny and covers the body without bald spots. A hard coat should not be penalized.",
+      "General Appearance": "The German Pinscher is a medium size, short coated dog, elegant in appearance with a strong square build and moderate body structure, muscular and powerful for endurance and agility. Energetic, watchful, alert, agile, fearless, determined, intelligent and loyal, the German Pinscher has the prerequisites to be an excellent watchdog and companion. The German Pinscher is examined on the ground."
+    }
+  },
+  "_review_notes": "Agent review 2026-12-24: 1 fixed, 0 removed, 0 conflicts resolved. Origin now cites FCI. Height kept at FCI 45-50: the standard lists over/undersize of 1-3 cm as a fault but states no tolerance."
+}

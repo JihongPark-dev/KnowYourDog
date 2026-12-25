@@ -567,6 +567,7 @@ photo-quality check; Petfinder (API terms unverified).
 - **Owner sign-off: breed facts.** `_provisional` removed from 153 files (reviewed_by: owner sign-off after the agent
   review, reviewed_on 2026-12-23); flagged items kept as a tracked list in PROGRESS "Known issues". Stale-edit
   migration applied by owner; live sync test 9/9 (incl. server refusing a stale edit).
+## 2026-12-23 (later): tiers, recipe calories, login + email plan, recipe illustrations
 - **D-029: free vs premium + daily drip.** Owner chose: health condition names free (plan/tests/reminders premium),
   1 free scan per day, do & don't fully free, saving cards to own lists/notes premium only. Added
   `lib/premium/plan.ts` (feature→access table, `NEVER_PAYWALLED`, `canSave`, `scansLeftToday`) and
@@ -587,3 +588,103 @@ photo-quality check; Petfinder (API terms unverified).
   git-ignored `ml/recipes/images_raw/`. Google Flow commercial terms unclear → owner checks before shipping.
 - **Style A chosen** for recipe illustrations. `image_style.json` `chosen: A` (prompts command default); `ml/recipes/prompts_style_A.md` = all 405 prompts in 8 batches; raw files `images_raw/<id>.png`. ML tests OK.
 - **D-032 planned: "What dog would you be?" quiz** instead of a face scan (biometric-law risk, cloud cost, model only knows dogs). ~6 questions → breed via existing trait levels, style A illustration, shareable, free. PROGRESS row added. Plan only.
+## 2026-12-24: "What dog would you be?" quiz data
+- **Quiz data + logic (D-032).** `lib/quiz/quiz.json` (6 questions, 52 result breeds chosen from 71 popular ones,
+  one per distinct energy/trainability/barking/grooming/shedding/size profile), `lib/quiz/dogQuiz.ts` (`matchQuiz`,
+  `breedProfile`, `sizeClass`), `tests/quiz.test.ts` (6 tests; all 729 answer sets, every breed reachable, wording
+  check). `ml/kyd_ml/quiz_images.py` → `ml/quiz/prompts_style_A.md` (52 breed prompts, style A + `dog_rules` in
+  image_style.json), `ml/tests/test_quiz_images.py`; `ml/quiz/images_raw/` git-ignored. tsc 0, npm 75 pass, ML OK.
+- **Where things stand (end of 2026-12-24).** Waiting on the owner: Colab training (Step 1 → Step 3, then paste the
+  eval report before `install_model`); recipe images (405, `ml/recipes/prompts_style_A.md`) and quiz breed images
+  (52, `ml/quiz/prompts_style_A.md`) being generated in Google Flow; Flow commercial-use terms link; commit + push
+  this work. Next for the agent: image processing (raw PNG → web images + `image` records) once images arrive;
+  then premium logic (care plan, check-up schedule) or the SQLite local store (P2).
+- **Model v1 installed.** Colab training finished: 141 classes, top-1 0.850, top-3 0.964 (3,027 test images; best
+  checkpoint fine-tune epoch 8). Report saved to `docs/model_evals/2026-12-24_141_classes.md` (and `ml/export/`).
+  `install_model` copied the tflite (12.2 MB, input 260) + labels into `assets/models/` and regenerated
+  `lib/breed/customModel.ts`. Coverage: facts 140/141, health/care 139/141 (APBT; toy_terrier no AKC page), quiz
+  pool all in the model. tsc 0, npm 75 pass. On-device check pending (needs a dev build).
+- **Breed catalog (D-033).** Owner found the manual picker missing many breeds (it listed only the model's 141).
+  New `kyd_ml.breed_catalog`: merges the cached AKC/RKC/CKC/FCI lists (601 raw names → 416 breeds) via taxonomy
+  aliases, club matchers, a spelling key and reviewed rules in `ml/breed_catalog/merge.json` (~130 other-name and
+  variety rules; FCI English names taken from page URLs). Akita naming made explicit; 6 designer crosses added to the
+  taxonomy (17 total). App: `lib/breed/breedCatalog.ts` + `catalogData.ts`, `allBreeds()` and the picker search use
+  it. Health/care builds map non-taxonomy AKC breeds through the catalog: 296 breeds (was 152). Tests: 4 TS + 3 ML.
+  tsc 0, npm 79 pass, ML OK, publish dry run OK (9 datasets).
+- **Facts for new catalog breeds: sources + drafts + Phase A writing started.** fact tools now include catalog breeds
+  (`known_breeds()` reads the catalog; `add_catalog_pages` takes club pages from it). Fetched AKC/FCI/RKC/CKC pages
+  for 244 breeds (owner allowed fci.be, royalkennelclub.com, ckc.ca); autofill made 244 drafts (1,693 values:
+  origin 211, bred_for 216, height 206, weight 138, levels ~145–155, lifespan 133); 3 misparsed heights removed
+  (Barbado da Terceira, Presa Canario, Swedish Lapphund). Sources per breed: 1 → 105, 2 → 56, 3 → 31, 4 → 51.
+  Phase A (144 AKC-listed breeds): 6 writer agents (24 each) writing temperament, coat, fun facts under D-028 rules;
+  files stay draft. Phase B (100 FCI-only breeds) after.
+- **Phase A writing done; review started.** 6 writers finished 144 breeds: 1,113 fun facts (5–9 per breed), many
+  autofill sizes corrected per D-028 (FCI tolerances added, min-only / per-variety sizes removed), conflicts logged in
+  `_review_notes`. `breed_facts check` passes. Found: `check` does **not** flag 8+ word copies; a separate n-gram scan
+  over all cached sources found 21 prose hits (plus allowed test-name lists). 6 reviewer agents now check each file
+  line by line against sources and fix the copies; owner items are marked `OWNER:` in `_review_notes`.
+- **Phase A review done.** 6 reviewers: 144 files checked, ~111 items fixed, ~10 removed, ~25 conflicts settled
+  (e.g. Small Munsterlander RKC origin removed (FCI wins), Calupoh temple, Dogue "butcher's dog", Presa mask colours,
+  Tibetan Spaniel merle, Cesky FCI colours). No size/level numbers were wrong except the cases below.
+- **Copy check now enforced in `breed_facts check` (D-034)** + test. It also caught 15 copied phrases in older
+  verified files (Pug motto, Cairn "best little pal", Kelpie name story, ...) and 1 draft value; all reworded.
+- **Size details settled (D-034):** FCI ideal-only sizes → AKC (Icelandic Sheepdog, Lancashire, Manchester, Parson
+  Russell, Wetterhoun); AKC unitless numbers = in/lb (Mountain Cur height, Kai Ken weight added); FCI "+ 3 cm" with
+  an underline = ±3 (Kai 42–53, Kishu 46–55, Shikoku 46–55 cm). Phase A files stay `draft` until owner sign-off.
+- **Owner signed off Phase A** → 144 files `verified` (reviewed_by owner, 2026-12-24), `breed_facts build`:
+  297 / 416 catalog breeds have facts (was 153); `assets/data/breed_facts.json` 791 KB. tsc OK, npm test 79/79,
+  ML tests OK. Next: Phase B (100 FCI-only breeds, `$TMPDIR/ids_rest.txt`).
+- **Phase B started (owner: "yes").** 100 FCI-only breeds (87 have only the FCI standard; majorca_shepherd has no
+  source). 4 writer agents × 25. Brief: FCI-only rules (no levels without RKC, no lifespan, FCI sizes per
+  D-028/D-034, 2–6 fun facts from the FCI history section, "+ N" tolerances flagged for an owner check).
+- **Phase B writing done; review started.** 4 writers: 99 breeds written (majorca_shepherd has no source), 402 fun
+  facts (0–2 for ~10 breeds whose FCI standard has no history section); no levels unless RKC, no lifespan.
+  `check` clean. Writer size questions settled as D-034 details (stated ranges count even if "ideal"/"average";
+  unsigned tolerances both ways; fault limits aren't tolerances; per-variety sizes out). 4 reviewer agents running.
+- **Phase B review done.** 99 files checked: ~38 fixes (coat colours vs FCI, overstated fun facts, Hungarian
+  Greyhound height restored from its "ideal" ranges, Valencian Terrier ±1 cm), 3 dull fun facts removed, all
+  writer `OWNER:` questions settled by the D-034 rules. Copy check now also reads the full FCI standard PDF (text cached
+  as `std_N.txt` next to it) and exempts colour-word lists; + test. `check` clean, ML tests OK.
+- **Owner signed off Phase B** → 99 files `verified`, built: **396 / 416 catalog breeds have facts**; still draft:
+  american_pit_bull_terrier (UKC by hand), patterdale_terrier, majorca_shepherd (no trusted source). breed_facts.json
+  907 KB. tsc OK, npm test 79/79, ML tests OK.
+- **Owner signed off the catalog merge rules** (`ml/breed_catalog/merge.json`): Griffons one breed, Akita names as is,
+  varieties folded, all 128 same-breed rules + 24 names + 1 distinct pair approved. Recorded in DECISIONS (D-033 follow-up).
+- **Fix: catalog build no longer reads breed-facts files.** After Phase A/B, the 244 new facts files fed their ids
+  back into `base_breeds()` with names made from the id ("Collie Smooth"), which broke club-name matching (duplicate
+  Smooth Collie / Cirneco). Those ids all come from the catalog itself, so the input was dropped; rebuilt catalog is
+  byte-for-byte the same 416 breeds. Checks: catalog OK, facts OK, ML tests OK, tsc OK, npm test 79/79.
+- **Photo source check (Openverse).** Its terms (docs.openverse.org/terms_of_service.html, via summary): no scraping
+  of the catalog, no getting around rate limits, apps must say "made using Openverse, not endorsed", and Openverse does
+  not verify licences. Not a good fit for bulk training data → proposed Wikimedia Commons directly instead (per-file
+  licences; we already have `kyd_ml.fetch_wikimedia`), extended to the 416 catalog breeds. Awaiting owner go-ahead.
+- **Owner Q: thin breeds + other datasets.** Breeds under 60 training photos are dropped (`--min-per-breed 60`):
+  why Coton etc. are missing. Searched for other datasets: Oxford-IIIT Pet (CC BY-SA 4.0, commercial OK, image
+  copyright stays with owners), Open Images V7 (images CC BY 2.0 per Google, licences unverified; breed labels
+  still to check), Kaggle Dog Breed Identification (labelled CC BY 4.0 but it is ImageNet/Stanford photos: same
+  problem), AtharvaTaras FCI set (CC BY 4.0 collection, image sources unstated). Plan unchanged: Wikimedia Commons
+  first, Open Images second (to check), opt-in user photos long term.
+- **D-035: train every breed with photos.** Owner: wants the most precise model and no breeds ignored. Done:
+  `Taxonomy(catalog=True)` (416 breeds + club names, used by fetch_wikimedia + build_manifest; default unchanged so the
+  catalog build can't loop), floor 60 → 15 train photos (`train.py`, `build_manifest.py`, notebook Step 2), labels get
+  `train_images` + `limited`, eval report splits well-covered vs limited accuracy, Commons licence filter now rejects
+  NC/ND (it accepted "CC BY-NC"). Tests +2 (96 OK).
+- **Owner chose max precision for model v2 (D-035).** Built: `kyd_ml/teacher.py` (DINOv2-large embeddings in resumable
+  chunks + class-balanced linear head → `export/teacher_probs.npz` + `teacher_report.md`), `train.py`: `--backbone s`
+  (EfficientNetV2-S, 300 px, batch 32, 24 ft epochs), `--teacher` (soft targets ½ label + ½ teacher @ T=2), label
+  smoothing 0.1 otherwise, zoom −0.35, `--prepare-only` (classes + dog gate → `export/classes.json`), and a saved run
+  with different settings (e.g. v1 B0) is archived to `export/archive_*` instead of resumed. Notebook: new Step 2b
+  (teacher), Step 3/4 flags. `pack_colab` now ships `assets/data/breed_catalog.json` (needed by the photo pipeline).
+  App: labels `limited` → `BreedInfo.limited`; `toShares` names a limited breed only at ≥ 25% (+ test).
+  Smoke test locally (2 breeds, B0, fake teacher): prepare → distill → eval report with limited split → TFLite export
+  OK; archive-on-change OK; v1 `ml/export` restored afterwards. Tests: ML OK (+3 teacher), npm 80/80, tsc OK.
+  Colab bundle rebuilt: `ml/dist/KnowYourDog-colab.json` (27 files).
+- **V2-S smoke test (storage.googleapis.com allowed).** Found + fixed: an old-script `export/best.keras` (v1 B0) was
+  imported into the new V2-S model and crashed; `import_old_checkpoint` now skips a checkpoint with a different
+  architecture. Then: V2-S + teacher targets → train, eval (limited split), TFLite export OK; **V2-S TFLite = 40.5 MB**
+  (float16). v1 `ml/export` restored; Colab bundle rebuilt; ML tests OK.
+- **Fix: dog-gate cache dropped new photos.** `train --clean` reused `data/dog_gate.csv` and inner-joined it, so every
+  photo added after the first run (e.g. the new Wikimedia fill) was silently removed. Now only uncached photos are
+  checked and appended (tested: 15 cached + 6 new → 21 kept). Owner question "delete Drive files first?": no; keep
+  raw downloads (reused), the dog-gate cache and the v1 export (auto-archived); just replace the code bundle and run
+  Step 2 with REDO = True. Colab bundle rebuilt.

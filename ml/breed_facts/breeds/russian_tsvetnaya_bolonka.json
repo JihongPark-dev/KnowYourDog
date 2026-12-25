@@ -1,0 +1,140 @@
+{
+  "id": "russian_tsvetnaya_bolonka",
+  "status": "verified",
+  "reviewed_by": "JihongPark-dev (owner sign-off after agent line-by-line review, D-012/D-028/D-034)",
+  "reviewed_on": "2026-12-24",
+  "sources": {
+    "akc": {
+      "title": "American Kennel Club: Russian Tsvetnaya Bolonka breed information",
+      "url": "https://www.akc.org/dog-breeds/russian-tsvetnaya-bolonka/"
+    }
+  },
+  "facts": {
+    "lifespan_years": {
+      "value": [14, 20],
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "weight_kg": {
+      "value": [2.7, 4.1],
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "barking": {
+      "value": "low",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "grooming": {
+      "value": "moderate",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "energy": {
+      "value": "moderate",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "shedding": {
+      "value": "moderate",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "trainability": {
+      "value": "high",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "origin": {
+      "value": "Russia",
+      "src": [
+        "akc"
+      ]
+    },
+    "bred_for": {
+      "value": "Companion dog, bred as an ideal apartment pet",
+      "src": [
+        "akc"
+      ]
+    },
+    "temperament": {
+      "value": "Sweet, clever, loyal and sociable",
+      "src": [
+        "akc"
+      ]
+    },
+    "coat": {
+      "value": "Bichon-family coat combed several times a week; the topknot is often tied up to keep hair out of the eyes",
+      "src": [
+        "akc"
+      ]
+    }
+  },
+  "health": [
+    {
+      "condition": "Recommended health screening (US club)",
+      "note": "Routine eye, kneecap and heart checks are recommended; breeders also screen for PRA, liver shunt and Legg-Calve-Perthes disease. Ask the breeder for results. The club also advises not encouraging young dogs to jump until fully grown, to protect the kneecaps.",
+      "src": [
+        "akc"
+      ]
+    }
+  ],
+  "fun_facts": [
+    {
+      "text": "Its name means 'Russian Colored Lapdog'; the plural of Bolonka is Bolonki.",
+      "src": [
+        "akc"
+      ]
+    },
+    {
+      "text": "The breed began in Leningrad in 1951, when two coffee-and-white dogs produced a black puppy named Tin-Tin.",
+      "src": [
+        "akc"
+      ]
+    },
+    {
+      "text": "One founding dog, Zhuzhu, was bought from a circus touring Leningrad.",
+      "src": [
+        "akc"
+      ]
+    },
+    {
+      "text": "Its coat was developed in direct response to a shortage of grooming products in Russia.",
+      "src": [
+        "akc"
+      ]
+    },
+    {
+      "text": "This Bichon-family dog nearly died out, recovering only after the Cold War.",
+      "src": [
+        "akc"
+      ]
+    },
+    {
+      "text": "Some Bolonki are excellent mimics.",
+      "src": [
+        "akc"
+      ]
+    }
+  ],
+  "_review_notes": "W5 2026-12-24: only AKC available; height left out (AKC gives a single figure, 11 in). Coat description is thin (AKC page has no coat-texture text); a human may want to improve it from another trusted source. Agent review 2026-12-24: 1 fixed, 1 removed, 0 conflicts resolved. Coat reworded to describe the coat; the \"don't let puppies jump\" care tip moved from fun facts to the health note.",
+  "_extracted": {
+    "akc_text": {
+      "Summary": "Russkaya Tsvetnaya Bolonka translates to “Russian Colored Lapdog.” Bolonki were originally bred to be the ultimate house pet for apartment living. Sweet, loving, intelligent, and willing to please, he is friendly to all and shows no sign of aggression."
+    }
+  }
+}

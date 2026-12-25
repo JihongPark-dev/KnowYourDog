@@ -1,0 +1,156 @@
+{
+  "id": "boykin_spaniel",
+  "status": "verified",
+  "reviewed_by": "JihongPark-dev (owner sign-off after agent line-by-line review, D-012/D-028/D-034)",
+  "reviewed_on": "2026-12-24",
+  "sources": {
+    "akc": {
+      "title": "American Kennel Club: Boykin Spaniel breed information",
+      "url": "https://www.akc.org/dog-breeds/boykin-spaniel/"
+    }
+  },
+  "facts": {
+    "lifespan_years": {
+      "value": [10, 15],
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "height_cm": {
+      "value": [35.6, 45.7],
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "weight_kg": {
+      "value": [11.3, 18.1],
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "barking": {
+      "value": "moderate",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "grooming": {
+      "value": "moderate",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "energy": {
+      "value": "high",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "shedding": {
+      "value": "moderate",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "trainability": {
+      "value": "high",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "origin": {
+      "value": "United States (South Carolina)",
+      "src": [
+        "akc"
+      ]
+    },
+    "bred_for": {
+      "value": "Flushing and retrieving gundog for waterfowl and wild turkey",
+      "src": [
+        "akc"
+      ]
+    },
+    "temperament": {
+      "value": "Eager, friendly, gentle at home and tireless in the field",
+      "src": [
+        "akc"
+      ]
+    },
+    "coat": {
+      "value": "Medium-length flat to slightly wavy outer coat over a dense undercoat, light feathering; solid liver to chocolate brown",
+      "src": [
+        "akc"
+      ]
+    }
+  },
+  "health": [
+    {
+      "condition": "Recommended health tests (US breed club)",
+      "note": "The AKC breed page lists these recommended tests: patella evaluation, hip evaluation, eye exam by an ophthalmologist, DNA tests for exercise-induced collapse (EIC) and collie eye anomaly (CEA). Ask the breeder for results.",
+      "src": [
+        "akc"
+      ]
+    },
+    {
+      "condition": "Ear infections",
+      "note": "Commonly reported when ears are neglected; the club recommends regular ear cleaning, especially after swimming or bathing.",
+      "src": [
+        "akc"
+      ]
+    }
+  ],
+  "fun_facts": [
+    {
+      "text": "The breed traces back to a stray brown spaniel found outside a church in Spartanburg, South Carolina, around 1900. He was named Dumpy for his short, thick build.",
+      "src": [
+        "akc"
+      ]
+    },
+    {
+      "text": "It is named after Whit Boykin, the local dog trainer who built a breeding program around Dumpy, mixing in Chesapeake Bay Retriever plus Cocker, English Springer and American Water Spaniel lines.",
+      "src": [
+        "akc"
+      ]
+    },
+    {
+      "text": "The Boykin Spaniel is the official state dog of South Carolina, which celebrates Boykin Spaniel Day on September 1.",
+      "src": [
+        "akc"
+      ]
+    },
+    {
+      "text": "It was kept small on purpose: a hunter can lift both the dog and the duck it retrieved into the boat in one go.",
+      "src": [
+        "akc"
+      ]
+    },
+    {
+      "text": "Bred for the lakes and swamps of South Carolina, Boykins have webbed toes and are strong swimmers.",
+      "src": [
+        "akc"
+      ]
+    },
+    {
+      "text": "It is one of the few AKC breeds developed entirely in the 20th century, and gained full AKC recognition in 2009.",
+      "src": [
+        "akc"
+      ]
+    }
+  ],
+  "_extracted": {
+    "akc_text": {
+      "Summary": "A medium-sized flushing and retrieving dog known for its rich brown coat, the Boykin Spaniel is avid, eager, merry, and trainable. This mellow housedog and tenacious bird dog was once South Carolina’s best-kept secret.",
+      "Coat": "The Boykin Spaniel has both an undercoat and an outer coat. The coat can range from flat to slightly wavy, with medium length, on the outer coat. The undercoat is short and dense. The ears, chest, legs and belly are equipped with light fringe or feathering. His coat may be trimmed to have a well groomed appearance and to enhance the dog's natural lines. It is legitimate to trim about the head, throat, ears and feet to give a smart, functional appearance. A rough, curly or harsh coat or no undercoat is to be penalized.",
+      "General Appearance": "The Boykin Spaniel is medium in size, with emphasis placed on his hunting abilities, characterized by flushing and retrieving, with moderate speed and agility. His pendulous ears, intelligent expression, sturdy build and friendly wagging tail proclaim him part of the spaniel family."
+    }
+  },
+  "_review_notes": "W2 writer 2026-12-24: only AKC available; all items from the AKC page.\nAgent review 2026-12-24: 0 fixed, 0 removed, 0 conflicts resolved. all items checked against sources; no changes"
+}

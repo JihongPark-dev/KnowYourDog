@@ -1,0 +1,176 @@
+{
+  "id": "portuguese_sheepdog",
+  "status": "verified",
+  "reviewed_by": "JihongPark-dev (owner sign-off after agent line-by-line review, D-012/D-028/D-034)",
+  "reviewed_on": "2026-12-24",
+  "sources": {
+    "fci": {
+      "title": "FCI breed standard No. 93: Cão Da Serra De Aires",
+      "url": "https://www.fci.be/Nomenclature/Standards/093g01-en.pdf"
+    },
+    "ckc": {
+      "title": "Canadian Kennel Club: Portuguese Sheepdog breed information",
+      "url": "https://www.ckc.ca/en/breed/portuguese-sheepdog/"
+    },
+    "akc": {
+      "title": "American Kennel Club: Portuguese Sheepdog breed information",
+      "url": "https://www.akc.org/dog-breeds/portuguese-sheepdog/"
+    }
+  },
+  "facts": {
+    "origin": {
+      "value": "Portugal",
+      "src": [
+        "fci"
+      ],
+      "auto": true
+    },
+    "bred_for": {
+      "value": "Sheepdog, bred to herd and watch over livestock",
+      "src": [
+        "fci"
+      ]
+    },
+    "lifespan_years": {
+      "value": [12, 13],
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "height_cm": {
+      "value": [42, 55],
+      "src": [
+        "fci"
+      ]
+    },
+    "weight_kg": {
+      "value": [17, 27],
+      "src": [
+        "fci"
+      ]
+    },
+    "barking": {
+      "value": "moderate",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "grooming": {
+      "value": "low",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "energy": {
+      "value": "high",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "shedding": {
+      "value": "low",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "trainability": {
+      "value": "high",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "temperament": {
+      "value": "Very intelligent, lively, devoted and wary of strangers",
+      "src": [
+        "fci",
+        "ckc"
+      ]
+    },
+    "coat": {
+      "value": "Long, straight or slightly wavy goat-like hair with no undercoat, forming a beard, moustache and eyebrows",
+      "src": [
+        "fci"
+      ]
+    }
+  },
+  "health": [],
+  "fun_facts": [
+    {
+      "text": "Its ape-like look and manner earned it the nickname 'monkey dog' (Cão Macaca) in its home region.",
+      "src": [
+        "fci",
+        "akc"
+      ]
+    },
+    {
+      "text": "Back home it goes by Cão da Serra de Aires, named for the mountain area where it has lived since the early 1900s.",
+      "src": [
+        "akc"
+      ]
+    },
+    {
+      "text": "The leading theory says a count imported French Briards in 1909 or later and crossed them with local herding dogs suited to Portugal's terrain.",
+      "src": [
+        "akc"
+      ]
+    },
+    {
+      "text": "It herded sheep, cattle, horses, goats and pigs across the Alentejo plains.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "By the 1970s the breed was so rare it was feared nearly extinct, until breeders teamed up to bring it back.",
+      "src": [
+        "akc"
+      ]
+    },
+    {
+      "text": "Besides herding, it is skilled at tracking down stray animals and warning of nearby predators, staying watchful at night.",
+      "src": [
+        "fci",
+        "akc"
+      ]
+    },
+    {
+      "text": "The FCI formally recognized the breed in 1996; today most Portuguese Sheepdogs are companions rather than herders.",
+      "src": [
+        "akc"
+      ]
+    },
+    {
+      "text": "Its long coat even grows between the toes.",
+      "src": [
+        "fci",
+        "ckc"
+      ]
+    }
+  ],
+  "_review_notes": "W5 2026-12-24: height and weight switched from AKC to FCI (males 45-55, females 42-52 cm; 17-27 kg both sexes). Agent review 2026-12-24: 1 fixed, 0 removed, 0 conflicts resolved. Reworded the Serra de Aires fun fact (8-word copy from AKC).",
+  "_extracted": {
+    "fci": {
+      "brief historical summary": "Sheepdog used in the Alentejo region for herding and watching different kinds of livestock; sheep, cattle, horses, goats and pigs. An austere and rustic dog perfectly adapted to the area’s temperature changes and with great endurance for covering long distances herding livestock through the Alentejo plains.",
+      "temperament": "Exceptionally intelligent and very lively. Very devoted to the shepherd and the herd, it can be somewhat wary of strangers and vigilant at night. Nowadays it is also an excellent companion, sporting and guard dog. It is known for its skilful ability to keep livestock in the pastures and also for searching stray animals. It is always vigilant and successfully alerts for the proximity of predators. The breed is extremely devoted to its work and its shepherd. The work is conducted with joy and pleasure.",
+      "general appearance": "Medium sized dog, medium long (Sub-longilinear), with appreciable rusticity and sobriety, extremely agile and swift, with ample and suspended movement. Long hair of goat-like texture, without undercoat. It has simian-like attitudes and appearance, which is why it is known in its native region as “monkey dog”."
+    },
+    "ckc_text": {
+      "Summary": "The history of the Portuguese Sheepdog is not entirely known.",
+      "Origin": "The history of the Portuguese Sheepdog is not entirely known. Some experts believe that today’s Portuguese Sheepdog is descended from a pair of Briards. His appearance is similar to the Berger des Pyrenees of France and the Calatan Sheepdog of Spain. An all-purpose dog of herding and droving abilities, the breed doubles as a guardian as it works its clutches.",
+      "Temperament": "Intelligent and very lively, the breed is very devoted to the shepherd and flock entrusted to him, but is wary of strangers.",
+      "Activity Level": "Reliable and clever, the Portuguese Sheepdog is the consummate working dog with plenty of energy for work and play.",
+      "Coat": "The dense and evenly distributed coat is very long on the head, body and legs, including between the toes, and of a goat-like texture. There is no undercoat or wool.",
+      "Colour": "Black, Black & tan, Brown, Brown & tan, Fawn, Grey, Grey & tan, Wolfgrey, Yellow",
+      "Grooming": "Weekly sessions with a pin brush and rake should keep the coat healthy and free of mats."
+    },
+    "akc_text": {
+      "Summary": "The Portuguese Sheepdog is exceptionally intelligent and lively. Very devoted to the shepherd and his herd, he can be somewhat wary of strangers and vigilant at night. Today, he is also an excellent companion, sporting and guard dog. He is known for his skillful ability to keep livestock in pastures and also for searching out […]"
+    }
+  }
+}

@@ -7,6 +7,7 @@ import { BreedFactsSection, MixTraitsCard } from '@/components/BreedFacts';
 import { Button, Card, SectionTitle, useColors } from '@/components/ui';
 import { lookupFacts } from '@/lib/breed/facts';
 import { BREED_FACTS } from '@/lib/breed/factsData';
+import { searchBreeds } from '@/lib/breed/breedCatalog';
 import { allBreeds, breedInfo } from '@/lib/breed/catalog';
 import { roundPercents } from '@/lib/breed/share';
 import type { BreedInfo } from '@/lib/breed/types';
@@ -302,7 +303,7 @@ function BreedPicker({
   const [selected, setSelected] = useState<string[]>(initial);
   const breeds = useMemo(() => allBreeds(), []);
   const q = query.trim().toLowerCase();
-  const list = q ? breeds.filter((b) => b.name.toLowerCase().includes(q)) : breeds;
+  const list = useMemo(() => searchBreeds(breeds, q), [breeds, q]);
 
   function toggle(id: string) {
     setSelected((s) => (s.includes(id) ? s.filter((x) => x !== id) : s.length >= MAX_MANUAL_BREEDS ? s : [...s, id]));

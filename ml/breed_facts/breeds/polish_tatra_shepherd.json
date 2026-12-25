@@ -1,0 +1,97 @@
+{
+  "id": "polish_tatra_shepherd",
+  "status": "verified",
+  "reviewed_by": "JihongPark-dev (owner sign-off after agent line-by-line review, D-012/D-028/D-034)",
+  "reviewed_on": "2026-12-24",
+  "sources": {
+    "fci": {
+      "title": "FCI breed standard No. 252: Polski Owczarek Podhalanski",
+      "url": "https://www.fci.be/Nomenclature/Standards/252g01-en.pdf"
+    }
+  },
+  "facts": {
+    "origin": {
+      "value": "Poland",
+      "src": [
+        "fci"
+      ],
+      "auto": true
+    },
+    "bred_for": {
+      "value": "Flock guardian and watchdog; also a companion",
+      "src": [
+        "fci"
+      ]
+    },
+    "height_cm": {
+      "value": [60, 70],
+      "src": [
+        "fci"
+      ]
+    },
+    "coat": {
+      "value": "Long, thick, hard, straight or slightly wavy coat with heavy undercoat and neck ruff; pure white",
+      "src": [
+        "fci"
+      ]
+    },
+    "temperament": {
+      "value": "Calm, alert and intelligent",
+      "src": [
+        "fci"
+      ]
+    }
+  },
+  "health": [],
+  "fun_facts": [
+    {
+      "text": "It was traditionally pure white so shepherds could tell it apart from bears and wolves.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "Its ancestors came with shepherding tribes who settled the Podhale region of the Tatra mountains in the 1400s.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "It was used mainly to guard flocks rather than to herd them.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "Its first standard was drawn up in 1937, after a show held in Zakopane, the heart of Tatra country.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "About 120 dogs, most of them working with sheep, were entered at a 1954 show in Zakopane.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "Its first registered litter arrived in 1957, far from the mountains in the Baltic seaside town of Łeba.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "It is one of the 'mountain dogs' said to descend from the Tibetan Mastiff.",
+      "src": [
+        "fci"
+      ]
+    }
+  ],
+  "_review_notes": "Phase B (FCI only): height = FCI ranges 65-70 / 60-65 cm -> [60, 70] (autofill had none); no weight given.\nAgent review 2026-12-24: 1 fixed, 0 removed, 0 conflicts resolved. Reworded the 1957 litter fun fact (8-word copy). Height [60, 70] confirmed.",
+  "_extracted": {
+    "fci": {
+      "brief historical summary": "Dogs that herd and guard sheep and other livestock have lived in the Carpathian Mountains for centuries. The Polish Tatra Shepherd breed originated from dogs of this type that were bred by the shepherding tribes who settled in the Podhale region of the Tatra range of the Carpathians in the fifteenth century. It is one of the so-called “mountain dogs” descending from the Tibetan Mastiff, and its history follows that of similar dogs from the Czech Republic, Hungary, and Romania. The Polish Tatra Shepherd is an old, local breed, used primarily for flock guarding rather than herding. Its traditional colour was pure white, as white dogs could easily be distinguished from predators such as bear or wolf. According to Hans Räber, the first mention of these dogs outside of Poland occurred in 1938, in the German volume “Die bodenstandigen Hutehundeshlage” by W. Wiland, who named the breed “mountain dog.” St-FCI n°252/ 17.02.2025 First attempts at planned breeding were undertaken after World War I by two existing organizations: The Polish Association of Pedigree Dog Breeders, and The Society of Working Dog Breeders in Poland. The first standard was drafted in 1937, following the first show and breed survey in Zakopane, in the heart of the Tatras, on September 3-5. In May, 1954 the first post-WW II show and assessment took place, also in Zakopane, with some 120 dogs entered, the vast majority of which worked with sheep. A standard was subsequently drawn up, and it was eventually accepted",
+      "general appearance": "Of strong and compact build giving the impression of stamina and mobility."
+    }
+  }
+}

@@ -1,0 +1,184 @@
+{
+  "id": "collie_smooth",
+  "status": "verified",
+  "reviewed_by": "JihongPark-dev (owner sign-off after agent line-by-line review, D-012/D-028/D-034)",
+  "reviewed_on": "2026-12-24",
+  "sources": {
+    "fci": {
+      "title": "FCI breed standard No. 296: Collie Smooth",
+      "url": "https://www.fci.be/Nomenclature/Standards/296g01-en.pdf"
+    },
+    "rkc": {
+      "title": "The Royal Kennel Club: Smooth Collie breed information",
+      "url": "https://www.royalkennelclub.com/search/breeds-a-to-z/breeds/pastoral/collie-smooth/"
+    },
+    "ckc": {
+      "title": "Canadian Kennel Club: Smooth Collie breed information",
+      "url": "https://www.ckc.ca/en/breed/smooth-collie/"
+    }
+  },
+  "facts": {
+    "origin": {
+      "value": "Great Britain",
+      "src": [
+        "fci"
+      ],
+      "auto": true
+    },
+    "bred_for": {
+      "value": "Sheepdog, especially popular for driving sheep",
+      "src": [
+        "fci",
+        "ckc"
+      ]
+    },
+    "height_cm": {
+      "value": [51, 61],
+      "src": [
+        "fci"
+      ],
+      "auto": true
+    },
+    "weight_kg": {
+      "value": [18, 29.5],
+      "src": [
+        "fci"
+      ],
+      "auto": true
+    },
+    "coat": {
+      "value": "Short, flat, harsh top coat over a very dense undercoat; sable and white, tricolour or blue merle",
+      "src": [
+        "fci"
+      ]
+    },
+    "temperament": {
+      "value": "Friendly and steady, never nervous or aggressive",
+      "src": [
+        "fci"
+      ]
+    },
+    "energy": {
+      "value": "moderate",
+      "src": [
+        "rkc"
+      ],
+      "auto": true
+    },
+    "grooming": {
+      "value": "low",
+      "src": [
+        "rkc"
+      ],
+      "auto": true
+    }
+  },
+  "health": [
+    {
+      "condition": "Recommended health screening",
+      "note": "Breeding dogs of this breed are recommended to have: DNA test for Collie eye anomaly/ choroidal hypoplasia (CEA/CH); DNA test for Degenerative myelopathy (DM); DNA test for Multi-drug resistance (MDR1); DNA test for Progressive retinal atrophy (PRA-rcd2); Eye testing using the BVA/KC/ISDS Eye Scheme; Hip testing (for hip dysplasia) using the BVA/KC Hip Dysplasia Scheme. Ask the breeder for results.",
+      "src": [
+        "rkc"
+      ],
+      "auto": true
+    },
+    {
+      "condition": "Collie eye anomaly and MDR1",
+      "note": "The club says it is important to have puppies' eyes checked for Collie eye anomaly (CEA) and to test for the MDR1 (multidrug resistance) mutation. Ask the breeder for results.",
+      "src": [
+        "ckc"
+      ]
+    }
+  ],
+  "fun_facts": [
+    {
+      "text": "In the UK, Smooth and Rough Collies could be interbred until 1994, so both coat types could turn up in one litter.",
+      "src": [
+        "rkc"
+      ]
+    },
+    {
+      "text": "Queen Victoria's favourite dog, Sharp, was a Smooth Collie she took from Balmoral to Windsor Castle.",
+      "src": [
+        "rkc"
+      ]
+    },
+    {
+      "text": "Breeders are thought to have added greyhound blood to make the stockier 19th-century smooth sheepdogs more elegant.",
+      "src": [
+        "rkc"
+      ]
+    },
+    {
+      "text": "The Kennel Club first awarded it challenge certificates as a separate breed in 1979.",
+      "src": [
+        "rkc"
+      ]
+    },
+    {
+      "text": "Smooths were especially popular for driving sheep, so they were called drovers' dogs.",
+      "src": [
+        "ckc"
+      ]
+    },
+    {
+      "text": "Some owners find Smooths a bit more energetic than Roughs, and despite the short coat they shed more.",
+      "src": [
+        "ckc"
+      ]
+    },
+    {
+      "text": "The Royal Kennel Club lists it as a vulnerable native breed.",
+      "src": [
+        "rkc"
+      ]
+    }
+  ],
+  "_review_notes": "Phase B (FCI-only) draft 2026-12-24: levels only from RKC bands, lifespan left out (D-028). Lifespan left out (RKC 'over 10 years'; D-028 AKC only). FCI has no history section; fun facts from RKC/CKC. Agent review 2026-12-24: 1 fixed, 0 removed, 0 conflicts resolved, 1 added. CKC health note reworded (8-word copy). Added sourced fun fact (RKC: vulnerable native breed). Sizes, RKC levels and health tests confirmed.",
+  "_extracted": {
+    "fci": {
+      "temperament": "Friendly disposition with no trace of nervousness or aggressiveness.",
+      "general appearance": "Appears as gifted with intelligence, alertness and activity. Stands with dignity governed by perfect anatomical formation, with no part out of proportion, giving appearance of working capability. Physical structure on lines of strength and activity, free from cloddiness and with no trace of coarseness. Expression most important. In considering relative values, it is obtained by perfect balance and combination of skull and foreface, size and shape, colour and placement of eye, correct position and carriage of ears.",
+      "size and weight": "Height at withers: Males: 56-61 cm Females: 51-56 cm Weight: Males: 20,5-29,5 kg Females: 18,0-25,0 kg"
+    },
+    "rkc": {
+      "Size": "Large",
+      "Exercise": "Up to 1 hour per day",
+      "Grooming": "Once a week",
+      "Coat length": "Short",
+      "Sheds": "Yes",
+      "Lifespan": "Over 10 years",
+      "Town or country": "Either"
+    },
+    "rkc_text": [
+      "The Smooth Collie has always lived in the shadows of its more glamorously coated cousin but the two have always existed side by side and until 1994 they could be interbred so Smooth and Roughs could be born in the same litter.",
+      "It is thought that the Smooth sheepdogs of the 19th century were shorter on the leg and thicker set than the Rough Collie and with this in mind and infusion of greyhound blood to give more elegant and refinement. The resulting stock was mated back to the Rough Collie and the breeds today look almost identical apart from the coat. Amongst the dogs taken from Balmoral to Windsor Castle by Queen Victoria was her favourite dog Sharp who was a Smooth.",
+      "In 1979, The Kennel Club allocated the first challenge certificates for Smooth Collies as a separate breed and in recent years the breed has enjoyed increased popularity in the show ring, with its outgoing temperament, sound movements gaining it many admirers.",
+      "The Pastoral Group consists of herding dogs that are associated with working cattle, sheep, reindeer and other cloven footed animals.",
+      "Usually this type of dog has a weatherproof double coat to protect it from the elements when working in severe conditions. Breeds such as the Collie family, Old English Sheepdogs and Samoyeds who have been herding reindeer for centuries are but a few included in this group.",
+      "Category 2: Breeds with >2 to 10% registered NBS colours Read more about Colour Watch.",
+      "Non-breed-standard colour means that the colour is not accepted within the breed standard and whilst some dogs within the breed may be this colour it is advised to only select a dog that fits within the breed standards for all points.",
+      "Colour is only one consideration when picking a breed or individual dog, health and temperament should always be a priority over colour.",
+      "You can also view the inbreeding coefficient calculation for a puppy's parents, or for a dog you're thinking of breeding from.",
+      "You can read more about the breeding for health framework here, and watch this space as we update and progress this framework to apply to your breed",
+      "Currently no points of concern specific to this breed have been identified for special attention by judges, other than those covered routinely by The Kennel Club's breed standard.",
+      "With effect from 1 January 2013, The Kennel Club will not register puppies whelped from a merle to merle mating born on or after this date. This is due to associated health risks of impaired vision and hearing associated with the merle gene in this breed.",
+      "Collie (Smooth) parents may produce one or more Collie (Rough) puppies in a litter. The option to register online is not available and must be submitted by post on a litter application form. A note should be made next to the relevant puppy or in the form of an accompanying letter.",
+      "Looking for a Collie (Smooth)? Explore our list of puppies and rescue dogs for sale near you.",
+      "Use our Find a Club service to locate a breed club who can offer support and advice for the breed you're interested in.",
+      "The Royal Kennel Club's Find a Puppy service connects you with breeders who have puppies available. Search our register, and let's help you find your new best friend.",
+      "At Royal Kennel Club Pet Insurance, we want you to focus on getting the best possible treatment for your dog without worrying about the cost."
+    ],
+    "ckc_text": {
+      "Summary": "Identical in all respects except coat length, the Smooth Collie is of the same lineage as the Rough variety. They are intelligent and trainable, and enjoy family interaction.",
+      "Origin": "Identical to the Rough Collie in all respects except for coat length, the Smooth Collie is of the same lineage. Although the Smooths were also herding dogs, they proved to be more popular for driving sheep, called “ drovers dogs”.",
+      "Temperament": "Loyal, trainable, affectionate and kindly, the Smooth shares the same temperament traits as the Rough Collie and is reputed to be excellent with children. Some breeders and owners find their energy level to be somewhat higher than Roughs.",
+      "Activity Level": "As a herding and drover dog, the breed likes to keep busy but it possesses a calm nature. Regular outdoor activity is needed to keep the Smooth Collie in condition and because of its size, it is better suited to suburban or country living.",
+      "Coat": "The Smooth Collie carries a short, hard, dense, flat outer coat over an abundance of undercoat. Although the short coat makes grooming easy, the Smooths do tend to shed more than the Roughs.",
+      "Colour": "Blue merle & white, Sable & white, Sable merle & white, Tricolour, White, White & sable merle, White, blue merle markings, White, sable markings, White, tri-colour markings",
+      "Grooming": "Thorough and regular brushing are all that’s required. An occasional bath is fine, but like the Rough, thorough drying is necessary.",
+      "Training, Socialization & Breed Specific Traits": "Smooth Collies are easily trained but require a gentle hand. Collies are easy to live with provided boundaries are well defined (i.e. what is and what is not allowed is consistent).",
+      "Health": "Smooths share the same health issues as Roughs, so testing puppy’s eyes for Collie Eye Anomaly and testing for the Multidrug Resistance Mutation (MDR1) is important."
+    }
+  }
+}

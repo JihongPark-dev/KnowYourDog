@@ -1,0 +1,144 @@
+{
+  "id": "mountain_cur",
+  "status": "verified",
+  "reviewed_by": "JihongPark-dev (owner sign-off after agent line-by-line review, D-012/D-028/D-034)",
+  "reviewed_on": "2026-12-24",
+  "sources": {
+    "akc": {
+      "title": "American Kennel Club: Mountain Cur breed information",
+      "url": "https://www.akc.org/dog-breeds/mountain-cur/"
+    }
+  },
+  "facts": {
+    "lifespan_years": {
+      "value": [10, 13],
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "weight_kg": {
+      "value": [13.6, 27.2],
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "barking": {
+      "value": "high",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "grooming": {
+      "value": "moderate",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "energy": {
+      "value": "high",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "shedding": {
+      "value": "moderate",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "trainability": {
+      "value": "high",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "origin": {
+      "value": "United States (Southern mountains)",
+      "src": [
+        "akc"
+      ]
+    },
+    "bred_for": {
+      "value": "Treeing hunting dog that also guarded pioneer homesteads",
+      "src": [
+        "akc"
+      ]
+    },
+    "temperament": {
+      "value": "Intelligent, strong-willed and watchful; reserved with strangers",
+      "src": [
+        "akc"
+      ]
+    },
+    "coat": {
+      "value": "Short, smooth, easy-care coat that sheds twice a year",
+      "src": [
+        "akc"
+      ]
+    },
+    "height_cm": {
+      "value": [40.6, 66.0],
+      "src": [
+        "akc"
+      ]
+    }
+  },
+  "health": [],
+  "fun_facts": [
+    {
+      "text": "The AKC calls it the true All-American pioneer dog, suggesting the Southern Mountains might not have been settled without it.",
+      "src": [
+        "akc"
+      ]
+    },
+    {
+      "text": "It guarded frontier families and livestock from wild animals and caught or treed game for the family's food.",
+      "src": [
+        "akc"
+      ]
+    },
+    {
+      "text": "Pups were so valued that settlers moved them by wagon or pack animal, or carried them by hand.",
+      "src": [
+        "akc"
+      ]
+    },
+    {
+      "text": "Until the 1940s, families sold the furs their dogs helped hunt to support themselves.",
+      "src": [
+        "akc"
+      ]
+    },
+    {
+      "text": "It was declared a breed in 1957, when the Original Mountain Cur Breeders of America was formed.",
+      "src": [
+        "akc"
+      ]
+    },
+    {
+      "text": "Its main strains, such as McConnell, Stephens, Ledbetter, Arline and York, are named after the dogs' owners.",
+      "src": [
+        "akc"
+      ]
+    },
+    {
+      "text": "It hunts fast with its head in the air and has a clear bark that carries a long way.",
+      "src": [
+        "akc"
+      ]
+    }
+  ],
+  "_review_notes": "W4 writer 2026-12-24: Only an AKC source. height_cm left out: AKC gives '18 - 26 (males), 16 - 24 (females' with no unit (probably inches = 40.6-66.0 cm); decide.\nAgent review 2026-12-24: 0 fixed, 1 removed, 0 conflicts resolved. Removed 'may see cats as prey' (care warning, not a fun fact).\nOWNER: height_cm still left out. AKC gives 18-26 (males), 16-24 (females) with no unit; AKC's structured height fields are inches on every other page, which would give [40.6, 66.0]. Add it only if you accept that inference.\nheight_cm 2026-12-24: AKC prints '18 - 26 (males), 16 - 24 (females)' with no unit; AKC states inches/pounds in 281 of its 282 size fields, so the bare numbers are read as inches/pounds (D-028 note).",
+  "_extracted": {
+    "akc_text": {
+      "Summary": "The Mountain Cur is a hunting dog with a good treeing instinct. It is a very courageous fighter and extremely intelligent, doing whatever job its master desires. The dogs were a crucial part of the cultures of early pioneers, settlers, and homesteaders."
+    }
+  }
+}

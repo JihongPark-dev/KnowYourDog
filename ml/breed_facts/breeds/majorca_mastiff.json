@@ -1,0 +1,100 @@
+{
+  "id": "majorca_mastiff",
+  "status": "verified",
+  "reviewed_by": "JihongPark-dev (owner sign-off after agent line-by-line review, D-012/D-028/D-034)",
+  "reviewed_on": "2026-12-24",
+  "sources": {
+    "fci": {
+      "title": "FCI breed standard No. 249: Perro Dogo Mallorquín",
+      "url": "https://www.fci.be/Nomenclature/Standards/249g02-en.pdf"
+    }
+  },
+  "facts": {
+    "origin": {
+      "value": "Spain (Balearic Islands)",
+      "src": [
+        "fci"
+      ]
+    },
+    "bred_for": {
+      "value": "Watch and guard dog",
+      "src": [
+        "fci"
+      ]
+    },
+    "height_cm": {
+      "value": [52.0, 58.0],
+      "src": [
+        "fci"
+      ],
+      "auto": true
+    },
+    "weight_kg": {
+      "value": [30.0, 38.0],
+      "src": [
+        "fci"
+      ],
+      "auto": true
+    },
+    "coat": {
+      "value": "Short, rough coat; brindle, fawn or black, with limited white and sometimes a black mask",
+      "src": [
+        "fci"
+      ]
+    },
+    "temperament": {
+      "value": "Quiet, self-assured and faithful; can be courageous when needed",
+      "src": [
+        "fci"
+      ]
+    }
+  },
+  "health": [],
+  "fun_facts": [
+    {
+      "text": "Its local name, 'Ca de Bou', means 'bull dog': in the early 1700s British settlers on the islands wanted a dog for bull baiting.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "Its Iberian mastiff ancestors reached the Balearics around 1230, with the conquests of King Jacob I.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "After Minorca came under British rule through the Treaty of Utrecht, British fighting and guard dogs were crossed with the local mastiffs.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "Harbours and coastal villages needed big guard dogs to protect them from pirates and robbers arriving by sea.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "The breed is already recorded in the Spanish stud book for 1923.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "It was shown at a dog show for the first time in Barcelona in 1929.",
+      "src": [
+        "fci"
+      ]
+    }
+  ],
+  "_review_notes": "Phase B (FCI only): sizes = FCI ranges (height 52-58 cm, weight 30-38 kg).\nAgent review 2026-12-24: 1 fixed, 0 removed, 0 conflicts resolved. Temperament: 'brave when roused' merged two separate standard points; reworded. Sizes and history checked.",
+  "_extracted": {
+    "fci": {
+      "brief historical summary": "Since ancient times, seafaring from East to West in the Mediterranean region has led to the exchange of culture and science between nations. These reciprocal relations, even though mainly of a commercial nature, also gave the opportunity for an exchange of domestic animals. Amongst these were watch and guard dogs which were needed in harbours and coastal settlements as a protection against pirates and robbers coming in by sea. Amongst these mostly large, strong, resistant dogs with large heads and powerful teeth, one type distinguished itself. It was the mastiff of the Iberian Peninsula, which, in Spain, was used in various areas as a hunting or as a fighting dog against bulls and other dogs. This breed accompanied King Jacob 1 on his conquests and arrived in the Balearics about the year 1230. In the 17th century, Minorca and others areas came into British possession, following the treaty of Utrecht. The British brought their own fighting and guard dogs with them into the Balearics and crossed them with the native mastiffs of the Iberian Peninsula, which also occurred in the Balearic Isles. In the beginning of the 18th century, fights between dogs and bulls (bull baiting) were very popular and the Britons inhabiting the Island looked for a breed which would be held suited to such fights. These circumstances explain the name “Ca de Bou”, Bull Dog. In the Spanish Stud Book for the year 1923, the existence of this breed is already established. The first official entry was in the",
+      "temperament": "Quiet by nature, he can under some circumstances be courageous and brave. He is at ease with people, faithful and devoted to his master. As a watch and guard dog, he is unsurpassed. In quiet situations, he is trusting and self assured. When roused, his expression is piercing.",
+      "general appearance": "A typical Molossian of somewhat elongated build, strong and powerful, of medium size. The difference between the sexes is apparent in the head, whose circumference is definitely greater in dogs than in bitches.",
+      "size and weight": "Height at the withers: for dogs: from 55 to 58 cm. for bitches: from 52 to 55 cm. Weight: In dogs the weight ranges from 35 to 38 kg. In bitches the weight ranges from 30 to 34 kg."
+    }
+  }
+}

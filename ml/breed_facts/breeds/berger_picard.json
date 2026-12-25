@@ -1,0 +1,240 @@
+{
+  "id": "berger_picard",
+  "status": "verified",
+  "reviewed_by": "JihongPark-dev (owner sign-off after agent line-by-line review, D-012/D-028/D-034)",
+  "reviewed_on": "2026-12-24",
+  "sources": {
+    "fci": {
+      "title": "FCI breed standard No. 176: Berger De Picardie",
+      "url": "https://www.fci.be/Nomenclature/Standards/176g01-en.pdf"
+    },
+    "rkc": {
+      "title": "The Royal Kennel Club: Berger Picard breed information",
+      "url": "https://www.royalkennelclub.com/search/breeds-a-to-z/breeds/pastoral/picardy-sheepdog-imp/"
+    },
+    "ckc": {
+      "title": "Canadian Kennel Club: Berger Picard breed information",
+      "url": "https://www.ckc.ca/en/breed/berger-picard/"
+    },
+    "akc": {
+      "title": "American Kennel Club: Berger Picard breed information",
+      "url": "https://www.akc.org/dog-breeds/berger-picard/"
+    }
+  },
+  "facts": {
+    "origin": {
+      "value": "France",
+      "src": [
+        "fci"
+      ],
+      "auto": true
+    },
+    "bred_for": {
+      "value": "Sheepdog, bred to drive and protect flocks; also a guard dog",
+      "src": [
+        "fci"
+      ]
+    },
+    "lifespan_years": {
+      "value": [12, 13],
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "height_cm": {
+      "value": [54.0, 66.0],
+      "src": [
+        "fci"
+      ]
+    },
+    "weight_kg": {
+      "value": [22.7, 31.8],
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "barking": {
+      "value": "low",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "grooming": {
+      "value": "low",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "energy": {
+      "value": "high",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "shedding": {
+      "value": "moderate",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "trainability": {
+      "value": "high",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "temperament": {
+      "value": "Even-tempered, lively and observant; can be aloof with strangers",
+      "src": [
+        "fci",
+        "ckc"
+      ]
+    },
+    "coat": {
+      "value": "Harsh, crisp, shaggy coat (5 to 6 cm) over a dense undercoat; fawn or grey shades, with eyebrows and beard",
+      "src": [
+        "fci",
+        "akc"
+      ]
+    }
+  },
+  "health": [
+    {
+      "condition": "Recommended health screening",
+      "note": "Breeding dogs of this breed are recommended to have: Elbow testing (for elbow dysplasia) using the BVA/KC Elbow Dysplasia Scheme; Eye testing using the BVA/KC/ISDS Eye Scheme; Hip testing (for hip dysplasia) using the BVA/KC Hip Dysplasia Scheme. Ask the breeder for results.",
+      "src": [
+        "rkc"
+      ],
+      "auto": true
+    },
+    {
+      "condition": "Progressive retinal atrophy and multifocal retinopathy",
+      "note": "Uncommon, but reported in the breed.",
+      "src": [
+        "ckc"
+      ]
+    },
+    {
+      "condition": "Symmetrical lupoid onychodystrophy (SLO)",
+      "note": "Uncommon, but reported in the breed.",
+      "src": [
+        "ckc"
+      ]
+    },
+    {
+      "condition": "Uterine inertia",
+      "note": "Reported in some breeding lines.",
+      "src": [
+        "ckc"
+      ]
+    }
+  ],
+  "fun_facts": [
+    {
+      "text": "The title dog in the 2005 film 'Because of Winn-Dixie' was played by a Berger Picard.",
+      "src": [
+        "akc"
+      ]
+    },
+    {
+      "text": "On screen, Picards are often mistaken for the Wirehaired Portuguese Podengo Medio.",
+      "src": [
+        "akc"
+      ]
+    },
+    {
+      "text": "It may be the oldest French herding dog, reputedly brought to Gaul by Celtic invaders.",
+      "src": [
+        "akc"
+      ]
+    },
+    {
+      "text": "When first shown in 1863, Picards competed in one class alongside Beaucerons and Briards.",
+      "src": [
+        "fci",
+        "rkc"
+      ]
+    },
+    {
+      "text": "Its home region in the Somme valley saw fierce fighting in both World Wars, nearly wiping out the breed.",
+      "src": [
+        "akc"
+      ]
+    },
+    {
+      "text": "Its tail ends in a distinctive J-hook.",
+      "src": [
+        "akc"
+      ]
+    },
+    {
+      "text": "Picards work better for praise and affection than for treats.",
+      "src": [
+        "akc"
+      ]
+    },
+    {
+      "text": "Its crisp coat does not mat and needs brushing only about once a month.",
+      "src": [
+        "ckc"
+      ]
+    }
+  ],
+  "_extracted": {
+    "fci": {
+      "brief historical summary": "The Picardy Sheepdog has very ancient origins. Of course it is not certain that the Picardy Shepherd originates strictly from the Picardie region; it is possible, even probable, that it was widerspread as harsh-coated sheep and cattle dogs were typical throughout north west Europe. In 1863, the first Picardies were judged at a show in the same class as Beaucerons and Briards. In 1898 it became evident that the Picardy was a breed. Paul Megnin drafted the first standard in 1922. The breed obtained definitive recognition in 1925. The breed stagnated somewhat until the second world war and it was only afterwards that fanciers, who wanted to revive interest in the breed, began searching in Picardie, at the source, for the most typical subjects for breeding. After many years, during which the Breed Club had difficulties in obtaining official recognition, Mr Robert Montenot, an eminent dog specialist, created the “Les Amis du Berger Picard” Club in 1955. St-FCI n°176/04.08.2010 The club obtained definitive recognition in 1959 and a new breed standard was approved by the S.C.C. in 1964. The present standard was drawn up by Mr. J.C. Larive, President of the Club, and his committee in collaboration with Mr. R. Triquet.",
+      "temperament": "The Picardy Sheepdog is even tempered. It is neither aggressive, shy nor nervous. It should be both obedient and fearless. These qualities enable it to easily accomplish its work which consists of driving and protecting flocks of sheep. It is also a very good guard for the home and an excellent family dog who enjoys close contact with children.",
+      "general appearance": "The Picardy Shepherd is a medium-sized dog. It is solid, hardy, well muscled and well built without ever being heavy. It remains very elegant whether standing or in action. Its lively and alert expression is characterized by its rugged appearance."
+    },
+    "rkc": {
+      "Size": "Medium",
+      "Exercise": "Up to 1 hour per day",
+      "Grooming": "Once a week",
+      "Coat length": "Medium",
+      "Sheds": "Yes",
+      "Lifespan": "Over 10 years",
+      "Town or country": "Country"
+    },
+    "rkc_text": [
+      "The striking outline of the Picardy sheepdog with its erect ears and harsh coat might bear some resemblance to the Briard and the Beauceron, and probably the breeds share some common ancestry. Indeed, when the first Picardy Sheepdogs were shown in France in 1863, they were shown in the same class as Beauceron and Briards.",
+      "Although this type of sheepdog is seen in artworks from the Middle Ages, the Picardy Sheepdog was not recognised until the first official standard was published in 1922.",
+      "The Pastoral Group consists of herding dogs that are associated with working cattle, sheep, reindeer and other cloven footed animals.",
+      "Usually this type of dog has a weatherproof double coat to protect it from the elements when working in severe conditions. Breeds such as the Collie family, Old English Sheepdogs and Samoyeds who have been herding reindeer for centuries are but a few included in this group.",
+      "Category 0: Breeds with no NBS colour registration options. Read more about Colour Watch.",
+      "Non-breed-standard colour means that the colour is not accepted within the breed standard and whilst some dogs within the breed may be this colour it is advised to only select a dog that fits within the breed standards for all points.",
+      "Colour is only one consideration when picking a breed or individual dog, health and temperament should always be a priority over colour.",
+      "You can also view the inbreeding coefficient calculation for a puppy's parents, or for a dog you're thinking of breeding from.",
+      "You can read more about the breeding for health framework here, and watch this space as we update and progress this framework to apply to your breed",
+      "Currently no points of concern specific to this breed have been identified for special attention by judges, other than those covered routinely by The Kennel Club's breed standard.",
+      "There are not currently any additional breed specific restrictions in place for this breed.",
+      "Looking for a Picardy Sheepdog? Explore our list of puppies and rescue dogs for sale near you.",
+      "Use our Find a Club service to locate a breed club who can offer support and advice for the breed you're interested in.",
+      "The Royal Kennel Club's Find a Puppy service connects you with breeders who have puppies available. Search our register, and let's help you find your new best friend.",
+      "At Royal Kennel Club Pet Insurance, we want you to focus on getting the best possible treatment for your dog without worrying about the cost."
+    ],
+    "ckc_text": {
+      "Summary": "The Berger Picard is a medium-sized, well-muscled dog, slightly longer than tall with a tousled yet elegant appearance. Their ears are naturally erect, eyebrows thick without hiding their expressive eyes, and they have a wiry coat of moderate length.",
+      "Origin": "An ancient French herding breed, the Berger Picard is known as a coated breed without coat problems. Also called the Picardy Shepherd, or Picardy Sheepdog, the Berger Picard is a tousled canine with an air of casual elegance about him. Their crisp, low maintenance coat and easy, efficient, tireless movement enabled them to work all day on the farm and in the fields. This is a rustic, working shepherd’s dog, without exaggeration or refinement. The Picard almost disappeared during World War II but has regained strength since then, though is still somewhat rare today.",
+      "Temperament": "Even tempered, intelligent, lively, observant, and confident, the Picard may be aloof with strangers but should not be timid or nervous. Loyal, sensitive, and protective, with a mischeivious sense of humour, these dogs thrive on human companionship.",
+      "Activity Level": "Berger Picards are athletic and enjoy regular exercise. Their versatility, intelligence, keen sense of initiative, as well as their speed, agility, and endurance are consistent with their origin as a herder. They are happiest with a job to do.",
+      "Coat": "The rustic, weatherproof coat is not excessively long, and should feel harsh and crisp to the touch. The Picard has a fine but dense undercoat for insulation. A griffonage of moderate length on its head and neck give the Picard its distinctive look.",
+      "Colour": "Dark fawn, Dark grey, Fawn, Fawn brindle, Grey, Grey brindle, Light fawn, Light grey, Red, Reddish fawn with black shading, Sand",
+      "Grooming": "The Picard’s rough, double coat does not mat, nor require special care to yield its rustic, tousled appearance. Brushing should be done about once a month; bathing is rarely required. No trimming is necessary although ears can be stripped if desired.",
+      "Training, Socialization & Breed Specific Traits": "Originally bred to work alone, the Berger Picard can be aloof and wary of strangers, yet its rugged, rustic good looks can attract lots of attention. Plenty of positive socialization and reward based training are essential for a well adjusted dog.",
+      "Health": "Although uncommon, Symmetrical Lupoid Onychodystrophy (SLO), Progressive Retinal Atrophy (PRA), and Canine Multifocal Retinopathy are health issues that can affect this breed. Uterine inertia is known to occur in some lines."
+    },
+    "akc_text": {
+      "Summary": "The Berger Picard is a lanky herding dog of strong bone and sturdy build. Picards spent centuries as take-charge independent problem-solvers, so early socialization and positive training are necessary to cope with their stubborn streak.",
+      "Coat": "Harsh and crisp to the touch, neither flat nor curly, often with a slight wave. Undercoat is soft, short, and dense. The shaggy, rough coat of the Picard is distinctive, and should never be wooly, soft, or so profuse that it hides the outline of the dog. Ideal length is 2 to 3 inches over the entire dog, with coat naturally somewhat shorter on the top of the head. The coat accents on the head and neck which give the Picard its distinct look, known as \"griffonage\", include rough eyebrows, moderate beard and moustache, and a slight ruff on the front and sides of the neck, framing the head, all of moderate length.",
+      "General Appearance": "The Berger Picard is an ancient breed developed by the farmers and sheep herders of the Picardy region of northern France. They are medium-sized, sturdily built & well-muscled without being bulky, slightly longer than tall, with distinctive erect natural ears, wiry coat of moderate length, and a tail reaching to the hock and ending in a J-hook. Movement is free and easy, efficient, and tireless to allow them to work all day on the farm and in the fields. They are lively and alert, observant, quietly confident, and can be aloof with strangers, but should not be timid or nervous. This is a rustic, working shepherd's dog, without exaggeration or refinement."
+    }
+  },
+  "_review_notes": "W1 2026-12-24: height fixed to FCI (males 60-65, females 55-60 cm, tolerance 1 cm -> [54, 66]); FCI size sits under a \"HEIGHT\" heading autofill missed. Weight stays AKC. bred_for cleaned (FCI classification text removed). Agent review 2026-12-24: 0 fixed, 0 removed, 0 conflicts resolved. All items match their sources."
+}

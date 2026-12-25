@@ -1,0 +1,69 @@
+{
+  "id": "german_hound",
+  "status": "verified",
+  "reviewed_by": "JihongPark-dev (owner sign-off after agent line-by-line review, D-012/D-028/D-034)",
+  "reviewed_on": "2026-12-24",
+  "sources": {
+    "fci": {
+      "title": "FCI breed standard No. 299: Deutsche Bracke",
+      "url": "https://www.fci.be/Nomenclature/Standards/299g06-en.pdf"
+    }
+  },
+  "facts": {
+    "origin": {
+      "value": "Germany",
+      "src": [
+        "fci"
+      ],
+      "auto": true
+    },
+    "bred_for": {
+      "value": "Scent hound",
+      "src": [
+        "fci"
+      ]
+    },
+    "height_cm": {
+      "value": [40.0, 53.0],
+      "src": [
+        "fci"
+      ],
+      "auto": true
+    },
+    "coat": {
+      "value": "Dense, hard, almost bristly coat, long for a short-haired dog; red to yellow with a black saddle and white markings",
+      "src": [
+        "fci"
+      ]
+    }
+  },
+  "health": [],
+  "fun_facts": [
+    {
+      "text": "Of the many Bracke hound varieties once common in Germany, only the Westphalian Bracke survived.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "Its tricolour local form, the Sauerländer Holzbracke, was blended with local Steinbracken, and the result has been called the Deutsche Bracke since 1900.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "Its tail carries long, bushy hair to protect it from knocks against tree trunks and branches.",
+      "src": [
+        "fci"
+      ]
+    }
+  ],
+  "_review_notes": "Phase B writer 2026-12-24 (FCI-only breed, D-033/D-034): levels only from RKC where present; lifespan left out (no AKC). Height [40, 53] from FCI ('moderate departure from these measurements permitted', not quantified). No temperament section in the FCI standard; temperament left out. Weight: FCI gives none. Agent review 2026-12-24: 0 fixed, 0 removed, 0 conflicts resolved. Height [40, 53] correct (unquantified departure not applied); 3 fun facts match FCI.",
+  "_extracted": {
+    "fci": {
+      "brief historical summary": "From the formerly numerically strong varieties of the Bracken, the only one surviving in Germany is the Westphalian Bracke. Its most significant local variety was the tricolour Sauerländer Holzbracke. Through melting this type with local Steinbracken, one certain type has evolved, which since 1900 has been designated as the Deutsche Bracke (German Bracke / Hound).",
+      "general appearance": "That of a light, high stationed, elegant, yet strongly made hunting dog with a noble, comparatively fine head, good leathers and a well carried but in respect of the noble general appearance, remarkably thick tail. Slightly tucked up abdomen.",
+      "size and weight": "Height at withers: 40 to 53 cm. Moderate departure from these measurements permitted."
+    }
+  }
+}

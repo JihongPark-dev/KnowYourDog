@@ -1,0 +1,157 @@
+{
+  "id": "barbado_da_terceira",
+  "status": "verified",
+  "reviewed_by": "JihongPark-dev (owner sign-off after agent line-by-line review, D-012/D-028/D-034)",
+  "reviewed_on": "2026-12-24",
+  "sources": {
+    "akc": {
+      "title": "American Kennel Club: Barbado da Terceira breed information",
+      "url": "https://www.akc.org/dog-breeds/barbado-da-terceira/"
+    }
+  },
+  "facts": {
+    "lifespan_years": {
+      "value": [12, 14],
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "barking": {
+      "value": "low",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "grooming": {
+      "value": "moderate",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "energy": {
+      "value": "high",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "shedding": {
+      "value": "low",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "trainability": {
+      "value": "high",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "origin": {
+      "value": "Portugal (Terceira Island, Azores)",
+      "src": [
+        "akc"
+      ]
+    },
+    "bred_for": {
+      "value": "Cattle herding and farm guardian dog",
+      "src": [
+        "akc"
+      ]
+    },
+    "height_cm": {
+      "value": [48.3, 55.9],
+      "src": [
+        "akc"
+      ]
+    },
+    "weight_kg": {
+      "value": [20.9, 27.2],
+      "src": [
+        "akc"
+      ]
+    },
+    "temperament": {
+      "value": "Loyal, intelligent and playful; reserved with strangers",
+      "src": [
+        "akc"
+      ]
+    },
+    "coat": {
+      "value": "Double coat that adapts to varied weather, with a beard on the muzzle; shaving can permanently damage it",
+      "src": [
+        "akc"
+      ]
+    }
+  },
+  "health": [
+    {
+      "condition": "Recommended health screening",
+      "note": "US breeders PennHIP-test all dogs. DNA tests show some dogs carry MDR-1 and CDDY, though no affected cases have been reported.",
+      "src": [
+        "akc"
+      ]
+    }
+  ],
+  "fun_facts": [
+    {
+      "text": "In Portuguese the name means roughly \"the bearded ones of the third island\": Terceira is the third of the nine Azores islands.",
+      "src": [
+        "akc"
+      ]
+    },
+    {
+      "text": "Its official English name is the Terceira Cattle Dog.",
+      "src": [
+        "akc"
+      ]
+    },
+    {
+      "text": "Settlers brought its ancestors to Terceira in the 1500s.",
+      "src": [
+        "akc"
+      ]
+    },
+    {
+      "text": "Mainland Portugal did not see the breed until the late 20th century.",
+      "src": [
+        "akc"
+      ]
+    },
+    {
+      "text": "The first registered dogs reached Maryland and Michigan in 2018, and eight puppies made up the first US litter in October 2020.",
+      "src": [
+        "akc"
+      ]
+    },
+    {
+      "text": "It is happiest herding a cow, but will settle for chasing a ball, a squirrel or a windblown paper bag.",
+      "src": [
+        "akc"
+      ]
+    },
+    {
+      "text": "A fence for this breed should be 8 feet tall with no rungs, to stop it climbing out.",
+      "src": [
+        "akc"
+      ]
+    },
+    {
+      "text": "It probably shares ancestry with the Azorean Cattle Dog, although the two look very different.",
+      "src": [
+        "akc"
+      ]
+    }
+  ],
+  "_extracted": {
+    "akc_text": {
+      "Summary": "The Barbado da Terceira is medium-sized herder that is a great companion and family dog. The breed is intelligent, easy to train, docile and willful, joyful, and sensitive. Barbado da Terceira are athletic and need an experienced and loving owner."
+    }
+  },
+  "_review_notes": "autofill height [2.5, 55.9] from ['akc'] was misparsed (tolerance read as a bound); removed, re-check the source W1 2026-12-24: height/weight added from AKC both-sex figures (19-22 in, 46-60 lb). AKC rates barking 1 (low) although its text calls the breed vocal; kept per D-028. AKC FSS date conflicts (Jan 2020 vs Jan 2021); not used. Agent review 2026-12-24: 2 fixed, 0 removed, 0 conflicts resolved. Name meaning matched to AKC; \"shaggy\" (unsourced) removed from coat."
+}

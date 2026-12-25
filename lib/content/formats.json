@@ -1,6 +1,7 @@
 {
   "behavior_guide": { "file": "behavior_guide.json", "format": 1, "min_app": "1.0.0" },
   "breed_care": { "file": "breed_care.json", "format": 1, "min_app": "1.0.0" },
+  "breed_catalog": { "file": "breed_catalog.json", "format": 1, "min_app": "1.0.0" },
   "breed_facts": { "file": "breed_facts.json", "format": 1, "min_app": "1.0.0" },
   "breed_health": { "file": "breed_health.json", "format": 1, "min_app": "1.0.0" },
   "dog_facts": { "file": "dog_facts.json", "format": 1, "min_app": "1.0.0" },

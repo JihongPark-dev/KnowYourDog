@@ -27,6 +27,7 @@ INCLUDE = [
     "ml/train_colab.ipynb",
     "lib/breed/breeds.ts",
     "assets/models/labels_mobilenet_quant_v1_224.txt",
+    "assets/data/breed_catalog.json",  # D-035: the photo pipeline trains every catalog breed (Taxonomy(catalog=True))
 ]
 
 

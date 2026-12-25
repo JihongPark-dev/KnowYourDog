@@ -1,0 +1,234 @@
+{
+  "id": "parson_russell_terrier",
+  "status": "verified",
+  "reviewed_by": "JihongPark-dev (owner sign-off after agent line-by-line review, D-012/D-028/D-034)",
+  "reviewed_on": "2026-12-24",
+  "sources": {
+    "fci": {
+      "title": "FCI breed standard No. 339: Parson Russell Terrier",
+      "url": "https://www.fci.be/Nomenclature/Standards/339g03-en.pdf"
+    },
+    "rkc": {
+      "title": "The Royal Kennel Club: Parson Russell Terrier breed information",
+      "url": "https://www.royalkennelclub.com/search/breeds-a-to-z/breeds/terrier/parson-russell-terrier/"
+    },
+    "ckc": {
+      "title": "Canadian Kennel Club: Parson Russell Terrier breed information",
+      "url": "https://www.ckc.ca/en/breed/parson-russell-terrier/"
+    },
+    "akc": {
+      "title": "American Kennel Club: Parson Russell Terrier breed information",
+      "url": "https://www.akc.org/dog-breeds/parson-russell-terrier/"
+    }
+  },
+  "facts": {
+    "origin": {
+      "value": "Great Britain",
+      "src": [
+        "fci"
+      ],
+      "auto": true
+    },
+    "bred_for": {
+      "value": "Working terrier for fox, able to go to ground",
+      "src": [
+        "fci"
+      ]
+    },
+    "height_cm": {
+      "value": [33.0, 35.6],
+      "src": [
+        "akc"
+      ]
+    },
+    "lifespan_years": {
+      "value": [13, 15],
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "weight_kg": {
+      "value": [5.9, 7.7],
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "barking": {
+      "value": "moderate",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "grooming": {
+      "value": "low",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "energy": {
+      "value": "high",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "shedding": {
+      "value": "low",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "trainability": {
+      "value": "high",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "temperament": {
+      "value": "Bold, friendly, confident and energetic",
+      "src": [
+        "fci"
+      ]
+    },
+    "coat": {
+      "value": "Harsh, dense, weather-resistant coat, smooth or rough/broken; white or mostly white with tan, lemon or black markings",
+      "src": [
+        "fci"
+      ]
+    }
+  },
+  "health": [
+    {
+      "condition": "Recommended health screening",
+      "note": "Breeding dogs of this breed are recommended to have: DNA test for Late onset ataxia (LOA); DNA test for Primary lens luxation (PLL); DNA test for spinocerebellar ataxia (SCA); Eye testing using the BVA/KC/ISDS Eye Scheme. Ask the breeder for results.",
+      "src": [
+        "rkc"
+      ],
+      "auto": true
+    },
+    {
+      "condition": "Recommended health tests (AKC)",
+      "note": "The AKC breed page lists these recommended tests for the breed: Patella Evaluation; Ophthalmologist Evaluation; BAER Testing. Ask the breeder for results.",
+      "src": [
+        "akc"
+      ]
+    },
+    {
+      "condition": "Patellar luxation, deafness, ataxias, eye disorders",
+      "note": "The AKC page says responsible breeders screen for loose kneecaps, congenital deafness, late onset and spinocerebellar ataxia, and certain eye disorders.",
+      "src": [
+        "akc"
+      ]
+    }
+  ],
+  "fun_facts": [
+    {
+      "text": "It is named after the Reverend John Russell, a Victorian clergyman known as 'the Sporting Parson' for his love of hunting.",
+      "src": [
+        "akc",
+        "fci"
+      ]
+    },
+    {
+      "text": "In 1819 Russell bought Trump, a white terrier with head and tail markings, who is regarded as the breed's founder.",
+      "src": [
+        "rkc"
+      ]
+    },
+    {
+      "text": "It had to be small enough to go to ground yet leggy and fast enough to keep up with foxhounds.",
+      "src": [
+        "rkc",
+        "akc"
+      ]
+    },
+    {
+      "text": "It was bred to drive the fox out of its earth or hold it at bay, not to kill it.",
+      "src": [
+        "ckc"
+      ]
+    },
+    {
+      "text": "The standard says an average pair of hands should be able to span its chest behind the shoulders.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "The UK's Kennel Club first recognised it in 1990 under the name Parson Jack Russell Terrier, dropping 'Jack' in 1999.",
+      "src": [
+        "rkc"
+      ]
+    },
+    {
+      "text": "Arthur Heinemann wrote the first standard in 1904 and in 1914 started the Parson Jack Russell Terrier Club.",
+      "src": [
+        "akc"
+      ]
+    },
+    {
+      "text": "The FCI standard allows 'honourable scars' from work.",
+      "src": [
+        "fci"
+      ]
+    }
+  ],
+  "_review_notes": "W4 writer 2026-12-24: height_cm kept at FCI [33, 36] although FCI only gives ideal heights (male 36, female 33); AKC 13-14 in (one figure per sex) agrees. weight_kg from AKC (13-17 lb).\nAgent review 2026-12-24: 1 fixed, 0 removed, 1 conflict resolved. height_cm FCI ideals 33/36 (not a range) -> AKC 13-14 in = [33.0, 35.6].\nOWNER: confirm reading of D-028: FCI gives ideal heights only (no range, no tolerance), so height_cm now uses AKC's both-sex range instead.",
+  "_extracted": {
+    "fci": {
+      "brief historical summary": "For many years, great controversy existed in the ranks of the terrier fanciers over a type of terrier called somewhat vaguely ‘the Jack Russell’. Applications were received by the Kennel Club from a considerable number of devotees of a strain of Fox Terriers bred by a Victorian hunting parson, the Reverend John Russell. Eventually this robust and workmanlike type of terrier was recognised and given the breed name – Parson Russell Terrier.",
+      "temperament": "Originally a terrier bred to work fox, a confident, energetic and happy dog that has the ability and conformation to go to ground. Bold and friendly. HEAD Head wedge shaped. CRANIAL REGION: Skull: Flat, moderately broad, gradually narrowing to the eyes. Stop: Shallow. FACIAL REGION: Nose: Black. Jaws / Teeth: Jaws strong, muscular. Teeth of a good size and set square to the jaws, with a perfect, regular and complete scissor bite, i.e. upper teeth closely overlapping the lower teeth and set square to the jaws. Cheeks: Not prominent. EYES: Dark, almond shaped, never prominent. Keen, intelligent expression. EARS: Size in proportion with the head. V-shaped, dropping forward, tip of ear to be level with outer corner of eye. Fold not above top of skull. Leather of moderate thickness.",
+      "general appearance": "Workmanlike, active and agile, without exaggeration. Built for stamina and endurance, overall picture of balance and flexibility. Honourable scars permissible.",
+      "coat": "Hair: Whether rough, broken or smooth naturally harsh, flat, straight, close and dense with good undercoat. Weather-resistant. Belly and undersides coated. The prepared (i.e. trimmed) coat should appear natural, never clipped. Colour: White or predominantly white with tan, lemon or black markings, or any combination of these colours. The colour preferably confined to the head and/or root of tail, but a little body colour is acceptable. Any other colour or combination of colours unacceptable.",
+      "size and weight": "Height at the withers: Males: Ideal height 36 cm Females: Ideal height 33 cm Most importantly soundness and balance should be maintained whilst taking into account that this terrier, bred to work fox, should be capable of being spanned behind the shoulders by average sized hands."
+    },
+    "rkc": {
+      "Size": "Small",
+      "Exercise": "Up to 1 hour per day",
+      "Grooming": "Once a week",
+      "Coat length": "Short",
+      "Sheds": "Yes",
+      "Lifespan": "Over 12 years",
+      "Town or country": "Either"
+    },
+    "rkc_text": [
+      "The Parson Russell Terrier takes its name from the Reverend John Russell, a hunting clergyman, who inherited his interest in hunting and terriers from his father.",
+      "In 1819, Revd John Russell bought Trump, a white bodied terrier with head and tail markings. She produced a legacy of sporting terriers, and is regarded as the founder of the breed. The Parson Russell Terrier was bred to go to ground and was often used as the earth dog for badger or fox. It is said that he had to be a handy size to go to ground, but also had to possess stamina and be sufficiently racy to keep up with hounds. Devotees of the breed formed clubs, kept their own registry with recorded pedigrees and ran their shows outside The Kennel Club's jurisdiction. However, some fanciers of the breed who wanted to join with The Kennel Club split away, and in 1983 drew up a breed standard based on that of Arthur Heinemann, who had been a disciple of the Reverend John Russell. The new club stated as its aim the promotion of the “genuine Jack Russell”.",
+      "The Breed was formally recognised by The Kennel Club in 1990 as the Parson Jack Russell Terrier. However, in 1999, the breed name was changed to the Parson Russell Terrier to differentiate the two breeds. The Parson Russell is now well established in the show ring and retains its working abilities as a ‘fox’ terrier (see also Jack Russell Terrier).",
+      "Dogs originally bred and used for hunting vermin. 'Terrier' comes from the Latin word Terra, meaning earth. This hardy collection of dogs were selectively bred to be extremely brave and tough, and to pursue fox, badger, rat and otter (to name but a few) above and below ground. Dogs of terrier type have been known here since ancient times, and as early as the Middle Ages, these game breeds were portrayed by writers and painters.",
+      "Category 0: Breeds with no NBS colour registration options. Read more about Colour Watch.",
+      "Non-breed-standard colour means that the colour is not accepted within the breed standard and whilst some dogs within the breed may be this colour it is advised to only select a dog that fits within the breed standards for all points.",
+      "Colour is only one consideration when picking a breed or individual dog, health and temperament should always be a priority over colour.",
+      "You can also view the inbreeding coefficient calculation for a puppy's parents, or for a dog you're thinking of breeding from.",
+      "You can read more about the breeding for health framework here, and watch this space as we update and progress this framework to apply to your breed",
+      "Currently no points of concern specific to this breed have been identified for special attention by judges, other than those covered routinely by The Kennel Club breed standard.",
+      "There are not currently any additional breed specific restrictions in place for this breed.",
+      "Looking for a Parson Russell Terrier? Explore our list of puppies and rescue dogs for sale near you.",
+      "Use our Find a Club service to locate a breed club who can offer support and advice for the breed you're interested in.",
+      "The Royal Kennel Club's Find a Puppy service connects you with breeders who have puppies available. Search our register, and let's help you find your new best friend.",
+      "At Royal Kennel Club Pet Insurance, we want you to focus on getting the best possible treatment for your dog without worrying about the cost."
+    ],
+    "ckc_text": {
+      "Summary": "The Parson Russell’s heritage goes back to the Rev. John Russell, who bred a predominantly white terrier, long in the leg, rangy and racy, with the stamina required to run with hounds in pursuit of fox.",
+      "Origin": "The Parson Russell’s heritage goes back to the Rev. John Russell, who bred a predominantly white terrier, long in the leg, rangy and racy, with the stamina required to run with hounds in pursuit of fox. Descended from the fox-hunting terriers of the late 18th and early 19th centuries and appreciated for its sound working ability, the breed was developed specifically by the reverend to bolt the fox from its earth or hold it at bay rather than kill it. Today, it is kept more for its lively companionship than its innate hunting ability.",
+      "Temperament": "The Parson Russell Terrier is bold and friendly, intelligent and feisty. Proper socialization is key for a well-behaved terrier.",
+      "Activity Level": "Originally bred to run with hounds and go to ground, the Parson Russell requires regular exercise and mental stimulation. Activities such as conformation, agility, obedience and rat events will help meet their needs. It has stores of energy to burn during the day, but is happy as a couch potato at day’s end.",
+      "Coat": "The coat is naturally harsh, close and dense, whether rough or smooth.",
+      "Colour": "White, White, black & tan markings, White, black markings, White, lemon markings, White, tan markings",
+      "Grooming": "Described by owners as the original “wash-and-wear” dog. Both smooth and rough coated versions of the breed need only a good brushing with a harsh brush or ‘terrier pad’ on a day-to-day basis, however rough coated dogs will need regular hand stripping as well, generally done by a professional groomer.",
+      "Training, Socialization & Breed Specific Traits": "If you want to keep a Parson Russell along with small animals (hamster, cat etc) they should be exposed and socialized to them early and carefully. Remember they were bred to chase and hunt!",
+      "Health": "Look for health testing for eyes, hearing, patellas and possibly heart."
+    },
+    "akc_text": {
+      "Summary": "The Parson Russell Terrier is a bold and clever terrier, swift enough to run with horses and fearless enough to dig in and flush a fox from his lair. Independent problem solvers, PRTs can have their own ideas on how to go about things.",
+      "Coat": "Smooth and Broken: Whether smooth or broken, a double coat of good sheen, naturally harsh, close and dense, straight with no suggestion of kink. There is a clear outline with only a hint of eyebrows and beard if natural to the coat. No sculptured furnishings. The terrier is shown in his natural appearance not excessively groomed. Sculpturing is to be severely penalized. Faults - Soft, silky, woolly, or curly topcoat. Lacking undercoat. Excessive grooming and sculpturing.",
+      "General Appearance": "To function as a working terrier, he must possess certain characteristics: a ready attitude, alert and confident; balance in height and length; medium in size and bone, suggesting strength and endurance. Important to breed type is a natural appearance: harsh, weatherproof coat with a compact construction and clean silhouette. The coat is broken or smooth. He has a small, flexible chest to enable him to pursue his quarry underground and sufficient length of leg to follow the hounds."
+    }
+  }
+}

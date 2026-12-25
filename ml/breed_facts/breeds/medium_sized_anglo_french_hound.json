@@ -1,0 +1,49 @@
+{
+  "id": "medium_sized_anglo_french_hound",
+  "status": "verified",
+  "reviewed_by": "JihongPark-dev (owner sign-off after agent line-by-line review, D-012/D-028/D-034)",
+  "reviewed_on": "2026-12-24",
+  "sources": {
+    "fci": {
+      "title": "FCI breed standard No. 325: Anglo-Français De Petite Venerie",
+      "url": "https://www.fci.be/Nomenclature/Standards/325g06-en.pdf"
+    }
+  },
+  "facts": {
+    "origin": {
+      "value": "France",
+      "src": [
+        "fci"
+      ],
+      "auto": true
+    },
+    "bred_for": {
+      "value": "Scenthound for hunting small game",
+      "src": [
+        "fci"
+      ],
+      "auto": true
+    },
+    "height_cm": {
+      "value": [46, 58],
+      "src": [
+        "fci"
+      ]
+    },
+    "coat": {
+      "value": "Short, dense, smooth coat; white, black and tan tricolour, or white and orange",
+      "src": [
+        "fci"
+      ]
+    }
+  },
+  "health": [],
+  "fun_facts": [],
+  "_review_notes": "Phase B (FCI only): FCI standard has no history or temperament section, so no fun facts and no temperament. Height 48-56 cm with stated 2 cm tolerance either way -> [46, 58] (autofill had [48, 56]).\nAgent review 2026-12-24: 0 fixed, 0 removed, 0 conflicts resolved. all facts, sizes and fun facts checked against the FCI standard.",
+  "_extracted": {
+    "fci": {
+      "general appearance": "Balanced and solidly built dog, but without heaviness. Seen in profile, his outline must lean towards that of a well established French hound.",
+      "size and weight": "Height at the withers: 48 - 56 cm. With a minimal and maximum tolerance of 2 cm for the exceptional subjects."
+    }
+  }
+}

@@ -1,0 +1,207 @@
+{
+  "id": "basset_fauve_de_bretagne",
+  "status": "verified",
+  "reviewed_by": "JihongPark-dev (owner sign-off after agent line-by-line review, D-012/D-028/D-034)",
+  "reviewed_on": "2026-12-24",
+  "sources": {
+    "fci": {
+      "title": "FCI breed standard No. 36: Basset Fauve De Bretagne",
+      "url": "https://www.fci.be/Nomenclature/Standards/036g06-en.pdf"
+    },
+    "rkc": {
+      "title": "The Royal Kennel Club: Basset Fauve de Bretagne breed information",
+      "url": "https://www.royalkennelclub.com/search/breeds-a-to-z/breeds/hound/basset-fauve-de-bretagne/"
+    },
+    "akc": {
+      "title": "American Kennel Club: Basset Fauve de Bretagne breed information",
+      "url": "https://www.akc.org/dog-breeds/basset-fauve-de-bretagne/"
+    }
+  },
+  "facts": {
+    "origin": {
+      "value": "France",
+      "src": [
+        "fci"
+      ],
+      "auto": true
+    },
+    "bred_for": {
+      "value": "Scent hound, bred to hunt rabbit and hare as well as fox, roe deer and boar",
+      "src": [
+        "fci"
+      ]
+    },
+    "lifespan_years": {
+      "value": [13, 16],
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "height_cm": {
+      "value": [30.0, 40.0],
+      "src": [
+        "fci"
+      ]
+    },
+    "weight_kg": {
+      "value": [10.4, 17.7],
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "barking": {
+      "value": "moderate",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "grooming": {
+      "value": "low",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "energy": {
+      "value": "high",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "shedding": {
+      "value": "moderate",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "trainability": {
+      "value": "low",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "temperament": {
+      "value": "Cheerful, sociable and affectionate; a determined hunter",
+      "src": [
+        "fci",
+        "akc"
+      ]
+    },
+    "coat": {
+      "value": "Very harsh, rough, fairly short coat in fawn from golden wheaten to brick red",
+      "src": [
+        "akc"
+      ]
+    }
+  },
+  "health": [
+    {
+      "condition": "Recommended health screening",
+      "note": "Breeding dogs of this breed are recommended to have: DNA test (for primary open angle glaucoma (POAG-4). Ask the breeder for results.",
+      "src": [
+        "rkc"
+      ],
+      "auto": true
+    },
+    {
+      "condition": "Recommended health screening (AKC)",
+      "note": "Responsible breeders screen for progressive retinal atrophy, epilepsy, heart muscle disease, skin allergies and age-related thyroid problems.",
+      "src": [
+        "akc"
+      ]
+    }
+  ],
+  "fun_facts": [
+    {
+      "text": "Its roots go back to the 1500s, when King François I hunted with a pack of Breton hounds.",
+      "src": [
+        "akc"
+      ]
+    },
+    {
+      "text": "After the 1789 Revolution let anyone hunt with hounds, peasants without horses needed a shorter-legged dog, giving rise to the bassets.",
+      "src": [
+        "akc"
+      ]
+    },
+    {
+      "text": "\"Basset\" comes from the French \"bas\", meaning low.",
+      "src": [
+        "akc"
+      ]
+    },
+    {
+      "text": "Its larger ancestor, the Grand Fauve de Bretagne, stood 27.5 to 29.5 inches and is now extinct.",
+      "src": [
+        "akc"
+      ]
+    },
+    {
+      "text": "It has taken France's rabbit-hunting cup (the French Cup) several times.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "Its wiry coat repels dirt and resists matting, making it almost \"wash-and-wear.\"",
+      "src": [
+        "akc"
+      ]
+    },
+    {
+      "text": "It isn't a nuisance barker, but a rabbit crossing the yard will set it baying and chasing.",
+      "src": [
+        "akc"
+      ]
+    },
+    {
+      "text": "Many Fauves live to 16 years or more.",
+      "src": [
+        "akc"
+      ]
+    }
+  ],
+  "_extracted": {
+    "fci": {
+      "brief historical summary": "This little basset has the same qualities as the breed from which it is derived: the griffon fauve de Bretagne. Very popular in its region of origin in the XIX century, it earned a national reputation in the course of the last 30 years of the XX century. Its exceptional aptitude for hunting has allowed it to win the French Cup hunting trophy on rabbit a number of times and it has become very popular.",
+      "temperament": "The bassets fauves de Bretagne are impassioned hunters but are also excellent companions of man, sociable, affectionate and equable. They adapt themselves easily to all terrains, even the most difficult, and to all quarry. When hunting they reveal themselves to be courageous, wily, and obstinate, which makes them very successful.",
+      "general appearance": "The basset fauve de Bretagne, is a small, stocky hound, lively, rapid for its size. It benefits from enormous energy coupled with excellent hardiness."
+    },
+    "rkc": {
+      "Size": "Small-Medium",
+      "Exercise": "More than 2 hours per day",
+      "Grooming": "Once a week",
+      "Coat length": "Medium",
+      "Sheds": "Yes",
+      "Lifespan": "Over 12 years",
+      "Town or country": "Either"
+    },
+    "rkc_text": [
+      "Reddish fawn and harsh coated, the Basset Fauve was developed in Brittany. He is a scent hound and is hunted in 'couples' and small packs.",
+      "Breeds originally used for hunting either by scent or by sight. The scent hounds include the Beagle and Bloodhound and the sight hounds such breeds as the Whippet and Greyhound. Many of them enjoy a significant amount of exercise and can be described as dignified, aloof but trustworthy companions.",
+      "Category 0: Breeds with no NBS colour registration options. Read more about Colour Watch.",
+      "Non-breed-standard colour means that the colour is not accepted within the breed standard and whilst some dogs within the breed may be this colour it is advised to only select a dog that fits within the breed standards for all points.",
+      "Colour is only one consideration when picking a breed or individual dog, health and temperament should always be a priority over colour.",
+      "You can also view the inbreeding coefficient calculation for a puppy's parents, or for a dog you're thinking of breeding from.",
+      "You can read more about the breeding for health framework here, and watch this space as we update and progress this framework to apply to your breed",
+      "Currently no points of concern specific to this breed have been identified for special attention by judges, other than those covered routinely by The Kennel Club's breed standard.",
+      "There are not currently any additional breed specific restrictions in place for this breed.",
+      "Looking for a Basset Fauve De Bretagne? Explore our list of puppies and rescue dogs for sale near you.",
+      "Use our Find a Club service to locate a breed club who can offer support and advice for the breed you're interested in.",
+      "The Royal Kennel Club's Find a Puppy service connects you with breeders who have puppies available. Search our register, and let's help you find your new best friend.",
+      "At Royal Kennel Club Pet Insurance, we want you to focus on getting the best possible treatment for your dog without worrying about the cost."
+    ],
+    "akc_text": {
+      "Summary": "Smart, courageous and determined, the Basset Fauve de Bretagne is a serious hunter, easily adaptable to different types of game and terrain. It is equally an excellent companion dog, being cheerful, intelligent and eager to please.",
+      "Coat": "Hair: Coat very rough, harsh, rather short, never woolly or curly. The face shouldn¿t be too bushy. Color: Fawn colored, from golden wheaten to red brick in hue. A few black hairs dispersed on the back and ears are tolerated. Occasionally the presence of a small white star on the chest, something not sought after.",
+      "General Appearance": "The Basset Fauve de Bretagne is a small, stocky hound, lively, rapid for its size. It benefits from enormous energy coupled with excellent hardiness."
+    }
+  },
+  "_review_notes": "W1 2026-12-24: height fixed to FCI (32-38 cm, both sexes, with 2 cm tolerance for exceptional specimens -> [30, 40]); the FCI size is under a \"HEIGHT\" heading that autofill missed. Weight stays AKC. Agent review 2026-12-24: 0 fixed, 0 removed, 0 conflicts resolved. All items match their sources."
+}

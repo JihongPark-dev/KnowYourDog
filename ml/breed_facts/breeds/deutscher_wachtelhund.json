@@ -1,0 +1,167 @@
+{
+  "id": "deutscher_wachtelhund",
+  "status": "verified",
+  "reviewed_by": "JihongPark-dev (owner sign-off after agent line-by-line review, D-012/D-028/D-034)",
+  "reviewed_on": "2026-12-24",
+  "sources": {
+    "fci": {
+      "title": "FCI breed standard No. 104: Deutscher Wachtelhund",
+      "url": "https://www.fci.be/Nomenclature/Standards/104g08-en.pdf"
+    },
+    "akc": {
+      "title": "American Kennel Club: Deutscher Wachtelhund breed information",
+      "url": "https://www.akc.org/dog-breeds/deutscher-wachtelhund/"
+    }
+  },
+  "facts": {
+    "origin": {
+      "value": "Germany",
+      "src": [
+        "fci"
+      ],
+      "auto": true
+    },
+    "bred_for": {
+      "value": "Flushing dog and versatile hunter of forest and water game",
+      "src": [
+        "fci",
+        "akc"
+      ]
+    },
+    "height_cm": {
+      "value": [45.0, 54.0],
+      "src": [
+        "fci"
+      ],
+      "auto": true
+    },
+    "weight_kg": {
+      "value": [18.0, 25.0],
+      "src": [
+        "fci"
+      ],
+      "auto": true
+    },
+    "lifespan_years": {
+      "value": [12, 14],
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "barking": {
+      "value": "moderate",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "grooming": {
+      "value": "low",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "energy": {
+      "value": "moderate",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "shedding": {
+      "value": "low",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "trainability": {
+      "value": "high",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "temperament": {
+      "value": "Lively, friendly, self-assured and docile; a passionate hunter",
+      "src": [
+        "fci"
+      ]
+    },
+    "coat": {
+      "value": "Long, strong, mostly wavy coat with thick undercoat and feathering; solid brown or red, or brown or red roan",
+      "src": [
+        "fci"
+      ]
+    }
+  },
+  "health": [],
+  "fun_facts": [
+    {
+      "text": "In Germany it is bred only by hunters for hunters; puppies are not sold to non-hunters.",
+      "src": [
+        "akc",
+        "fci"
+      ]
+    },
+    {
+      "text": "Its name means 'German quail dog', after its skill at flushing upland birds; in English it is also called the German Spaniel.",
+      "src": [
+        "akc"
+      ]
+    },
+    {
+      "text": "Its nose is compared to a Bloodhound's: it can follow the trail of wounded game that is 40 hours old.",
+      "src": [
+        "akc"
+      ]
+    },
+    {
+      "text": "On a fresh trail it gives voice, so hunters can tell where it is.",
+      "src": [
+        "akc",
+        "fci"
+      ]
+    },
+    {
+      "text": "In the 1880s German hunters set out to recreate the Stöber, an old scenting dog recorded as early as 1719. The Wachtelhund is seen as the last of that type.",
+      "src": [
+        "akc"
+      ]
+    },
+    {
+      "text": "Breeder Rudolf Friess kept browns and roans as separate colour lines, which helped protect a small gene pool from inbreeding.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "In Canada, guides and outfitters have used it to track wounded black bears and hold them at bay.",
+      "src": [
+        "akc"
+      ]
+    },
+    {
+      "text": "Breeders never selected it for pointing; it finds and flushes game instead.",
+      "src": [
+        "fci"
+      ]
+    }
+  ],
+  "_extracted": {
+    "fci": {
+      "brief historical summary": "From hunting literature, it can be proved that hunting dogs resembling the present day Wachtelhund have existed for centuries and have been used for flushing game. The term « Wachtelhund » also has historic origins. Breeding of the German Spaniel, according to a stud book, began at the turn of the century. The progenitor of the breed was « Lord Augusta 1834 L », who came from Staufenberg (Upper Bavaria). Pure breeding began with a few suitable bitches. At first only brown dogs (sometimes with white markings), and white-brown dogs were bred, the latter occasionally with small tan (red) markings on head and legs, the so-called « Brand ». Through the bitch, « Baby auf der Schanze 1838 L », the brown roan colour occurred in the breed. Rudolf Friess (R.F.), who influenced the breeding of the German Spaniel for decades, introduced the separate colour breeding for browns and roans. By carefully planned matings within both colour strains he succeded to establish the important precondition - in spite of the small gene pool - to keep away from the damages through inbreeding. The separation of the colour strains seemed also sensible in view of the somewhat different dispositions of the dogs. The browns as short distance hunters, easier to make them hunt the game towards the guns, the brown roan colour as long distance hunters, especially willing to follow a trail. The difference in disposition can nowadays no longer be regarded as a valid distinction between the two strains, as in the m",
+      "temperament": "Lively, passionate hunter, friendly, assured, very docile and adaptable, neither nervous nor aggressive. Characteristics of the German Spaniel are: • Possessed of a strong desire to find. • Able to pick up scent, firm in tracking. • Reliable at giving tongue. • A fine nose. • Likes retrieving and work in water. • Sharp with game and vermin. • Working independently but still in a controlled manner when appropriately trained and guided; reliable for tracking wounded game, retrieving lost game and flushing; a versatile gundog especially for woodland with heavy cover and water. The trait to point was not given attention since breeding began.",
+      "general appearance": "The German Spaniel is a medium sized, long-haired, very muscular flushing dog with noble head and strong bone. Altogether longer than high, but never looking high on leg.",
+      "size and weight": "Height at the withers: Dogs: 48 to 54 cm, Bitches: 45 to 52 cm. Weight: Varying, according to size, between 18 to 25 kg. Bitches are slightly lighter than dogs."
+    },
+    "akc_text": {
+      "Summary": "The Deutscher Wachtelhund has a scenting and blood tracking ability comparable to a Bloodhound and can track 40-hour-old wounded game. On a fresh game trail, it must vocalize to inform hunters of its location. They are a versatile breed, virtually unknown to the German non-hunting public, and is only owned by hunters, gamekeepers and professional hunters […]",
+      "Coat": "Hair: Strong, close fitting, mostly wavy, sometimes curly (astrakhan) or smooth long coat, with thick undercoat. Hair not too long, much less thin or even silky. On nape, leathers and croup, often curly. Rearside of legs and tail, well feathered. Frequently frill on neck (jabot). Also well coated on belly. Muzzle and cranial region: Hair short but dense. The leathers are covered by curls or dense wavy hair which also reaches beyond their inner edge. Interdigital gaps have dense but not too long hair. Color: The German Spaniel is bred in two colour varieties: Solid brown, and more seldom also red, including all occurring reddish shades (like fox or deer red). Also often with white or ticked markings on chest and toes; Brown roan, more seldom red roan. As basic color, brown or red hair is closely mixed with white hair. Often with the head brown or red, as well as with patches or a saddle over the whole back. To this color variety also belong the pied color patterns with white as basic color and large brown or red patches as well as tiger pattern where the white basic color is in addition sprinkled or ticked with clusters of brown or red hair, even when bred from solid color parents. In both colors, red markings over eyes, on muzzle, legs and round vent can occur.",
+      "General Appearance": "The German Spaniel is a medium sized, long-haired, very muscular flushing dog with noble head and strong bone. Altogether longer than high, but never looking high on leg."
+    }
+  },
+  "_review_notes": "W2 writer 2026-12-24: sizes are FCI (checked). AKC page lists no specific health tests; no health entries.\nAgent review 2026-12-24: 0 fixed, 0 removed, 0 conflicts resolved. all items checked against sources; no changes"
+}

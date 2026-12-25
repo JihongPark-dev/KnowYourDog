@@ -1,0 +1,206 @@
+{
+  "id": "swedish_lapphund",
+  "status": "verified",
+  "reviewed_by": "JihongPark-dev (owner sign-off after agent line-by-line review, D-012/D-028/D-034)",
+  "reviewed_on": "2026-12-24",
+  "sources": {
+    "fci": {
+      "title": "FCI breed standard No. 135: Svensk Lapphund",
+      "url": "https://www.fci.be/Nomenclature/Standards/135g05-en.pdf"
+    },
+    "rkc": {
+      "title": "The Royal Kennel Club: Swedish Lapphund breed information",
+      "url": "https://www.royalkennelclub.com/search/breeds-a-to-z/breeds/pastoral/swedish-lapphund-imp/"
+    },
+    "ckc": {
+      "title": "Canadian Kennel Club: Swedish Lapphund breed information",
+      "url": "https://www.ckc.ca/en/breed/swedish-lapphund/"
+    },
+    "akc": {
+      "title": "American Kennel Club: Swedish Lapphund breed information",
+      "url": "https://www.akc.org/dog-breeds/swedish-lapphund/"
+    }
+  },
+  "facts": {
+    "origin": {
+      "value": "Sweden",
+      "src": [
+        "fci"
+      ],
+      "auto": true
+    },
+    "bred_for": {
+      "value": "Nordic spitz once used by the Sami to herd reindeer, hunt and guard; now mostly a companion",
+      "src": [
+        "fci",
+        "akc"
+      ]
+    },
+    "lifespan_years": {
+      "value": [12, 14],
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "weight_kg": {
+      "value": [13.6, 20.4],
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "barking": {
+      "value": "high",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "grooming": {
+      "value": "low",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "energy": {
+      "value": "high",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "shedding": {
+      "value": "moderate",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "trainability": {
+      "value": "high",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "height_cm": {
+      "value": [40.0, 51.0],
+      "src": [
+        "fci"
+      ]
+    },
+    "temperament": {
+      "value": "Lively, alert, kind and eager to work",
+      "src": [
+        "fci"
+      ]
+    },
+    "coat": {
+      "value": "Profuse, weather-resistant double coat with a neck ruff and bushy tail; usually black, sometimes with brown bronzing",
+      "src": [
+        "fci"
+      ]
+    }
+  },
+  "health": [
+    {
+      "condition": "Recommended health screening",
+      "note": "The AKC says responsible breeders test for hip dysplasia and PRA (progressive retinal atrophy). Ask the breeder for results.",
+      "src": [
+        "akc"
+      ]
+    }
+  ],
+  "fun_facts": [
+    {
+      "text": "The Swedish Kennel Club's very first registered dog was a Swedish Lapphund, now Sweden's national breed.",
+      "src": [
+        "akc"
+      ]
+    },
+    {
+      "text": "The AKC calls it the oldest of the native Swedish breeds.",
+      "src": [
+        "akc"
+      ]
+    },
+    {
+      "text": "The Sami valued its barking: the noise kept predators away, and the reindeer learned the barking dog was a friend.",
+      "src": [
+        "akc"
+      ]
+    },
+    {
+      "text": "It first worked as a hunting and guard dog, and became a herder once the Sami domesticated reindeer.",
+      "src": [
+        "akc"
+      ]
+    },
+    {
+      "text": "The breed nearly died out in the mid-1900s and is still rare, with roughly 1,000 to 1,200 dogs worldwide, most in Sweden.",
+      "src": [
+        "akc"
+      ]
+    },
+    {
+      "text": "Owners talk about the 'Lappie on/off switch': busy and lively outdoors, but able to settle and relax.",
+      "src": [
+        "akc"
+      ]
+    },
+    {
+      "text": "It drops its undercoat heavily at least once or twice a year, yet it should never be shaved.",
+      "src": [
+        "akc",
+        "ckc"
+      ]
+    }
+  ],
+  "_review_notes": "W6 2026-12-24: earlier misparsed-height note resolved: height_cm set from FCI 48/43 cm +/- 3 -> [40, 51]. Agent review 2026-12-24: 2 fixed, 0 removed, 0 conflicts resolved. Reworded copied phrase (national breed); shedding now 'at least' once or twice a year per AKC.",
+  "_extracted": {
+    "fci": {
+      "brief historical summary": "The Swedish Lapphund has been known in the Nordic area for centuries. It is a Nordic Spitz used in the past for reindeer herding, hunting and as a watchdog by the nomadic Laplanders. Nowadays it is mainly kept as a versatile companion dog.",
+      "temperament": "Lively, alert, kind and affectionate. The Lapphund is very receptive, attentive and willing to work. Its abilities as a good herding dog made it very useful in the reindeer trade. It is very versatile, suitable for obedience training, agility, herding, tracking, etc. It is easy to train, full of endurance and toughness.",
+      "general appearance": "Typical Spitz dog of slightly less than medium size and with proud head carriage",
+      "size and weight": "Height at the withers: Ideal size for males: 48 cms. Ideal size for females: 43 cms. Allowance for +/- 3 cm."
+    },
+    "rkc": {
+      "Size": "Medium",
+      "Exercise": "Up to 1 hour per day",
+      "Grooming": "Once a week",
+      "Coat length": "Medium",
+      "Sheds": "Yes",
+      "Lifespan": "Over 10 years",
+      "Town or country": "Either"
+    },
+    "rkc_text": [
+      "This Nordic spitz has been used in the far north for centuries, being used by the nomadic Sami for herding reindeer. Today he is prized in his native country for his intelligence and trainability and is also very popular as a companion dog.",
+      "The Pastoral Group consists of herding dogs that are associated with working cattle, sheep, reindeer and other cloven footed animals.",
+      "Usually this type of dog has a weatherproof double coat to protect it from the elements when working in severe conditions. Breeds such as the Collie family, Old English Sheepdogs and Samoyeds who have been herding reindeer for centuries are but a few included in this group.",
+      "Category 0: Breeds with no NBS colour registration options. Read more about Colour Watch.",
+      "Non-breed-standard colour means that the colour is not accepted within the breed standard and whilst some dogs within the breed may be this colour it is advised to only select a dog that fits within the breed standards for all points.",
+      "Colour is only one consideration when picking a breed or individual dog, health and temperament should always be a priority over colour.",
+      "You can also view the inbreeding coefficient calculation for a puppy's parents, or for a dog you're thinking of breeding from.",
+      "You can read more about the breeding for health framework here, and watch this space as we update and progress this framework to apply to your breed",
+      "Currently no points of concern specific to this breed have been identified for special attention by judges, other than those covered routinely by The Kennel Club breed standard.",
+      "There are not currently any additional breed specific restrictions in place for this breed.",
+      "Looking for a Swedish Lapphund? Explore our list of puppies and rescue dogs for sale near you.",
+      "Use our Find a Club service to locate a breed club who can offer support and advice for the breed you're interested in.",
+      "The Royal Kennel Club's Find a Puppy service connects you with breeders who have puppies available. Search our register, and let's help you find your new best friend.",
+      "At Royal Kennel Club Pet Insurance, we want you to focus on getting the best possible treatment for your dog without worrying about the cost."
+    ],
+    "ckc_text": {
+      "Origin": "The Swedish Lapphund has been known in the Nordic area for centuries. It is a Nordic Spitz used in the past for reindeer herding, hunting and as a watchdog by the nomadic Laplanders. Nowadays it is mainly kept as a versatile companion dog.",
+      "Temperament": "Lively, alert, kind and affectionate. The Lapphund is very receptive, attentive and willing to work. Its abilities as a good herding dog made it very useful in the reindeer trade. It is very versatile, suitable for obedience training, agility, herding, tracking, etc. It is easy to train, full of endurance and toughness.",
+      "Activity Level": "Swedish Lapphunds are energetic and intelligent family companions that thrive with regular physical activity and mental stimulation. They are generally easy to train, playful, and possess endurance and resilience, making them well-suited for a variety of activities such as agility, herding, tracking, and other performance-based tasks.",
+      "Coat": "Profuse double coat. Hair standing straight out from body, undercoat dense and thick. Short hair on head and on front of legs. Longer hair on brisket, backside of legs and on tail. Bushy, long and dense on tail. Forming a ruff round neck. The coat is weather resistant.",
+      "Colour": "Black, Black & White",
+      "Grooming": "The grooming requirements for the Swedish Lapphund are moderate, involving weekly brushing and occasional bathing. The breed sheds its undercoat at least once or twice annually; during these periods, more frequent brushing may be necessary to effectively manage loose fur. Under no circumstances should a Swedish Lapphund be shaved. The coat should be maintained at its natural length throughout the year."
+    },
+    "akc_text": {
+      "Summary": "Lively, alert, kind and affectionate. The Lapphund is very receptive, attentive and willing to work. Its abilities as a good herding dog made it very useful in the reindeer trade. It is very versatile, suitable for obedience training, agility, herding, tracking, etc. It is easy to train, full of endurance and toughness."
+    }
+  }
+}

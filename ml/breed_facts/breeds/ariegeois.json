@@ -1,0 +1,82 @@
+{
+  "id": "ariegeois",
+  "status": "verified",
+  "reviewed_by": "JihongPark-dev (owner sign-off after agent line-by-line review, D-012/D-028/D-034)",
+  "reviewed_on": "2026-12-24",
+  "sources": {
+    "fci": {
+      "title": "FCI breed standard No. 20: Ariegeois",
+      "url": "https://www.fci.be/Nomenclature/Standards/020g06-en.pdf"
+    }
+  },
+  "facts": {
+    "origin": {
+      "value": "France",
+      "src": [
+        "fci"
+      ],
+      "auto": true
+    },
+    "bred_for": {
+      "value": "Scenthound for hare, driving game to the guns; also tracks roe deer and wild boar",
+      "src": [
+        "fci"
+      ]
+    },
+    "height_cm": {
+      "value": [50.0, 58.0],
+      "src": [
+        "fci"
+      ],
+      "auto": true
+    },
+    "temperament": {
+      "value": "Happy, sociable, hardworking and easy to train",
+      "src": [
+        "fci"
+      ]
+    },
+    "coat": {
+      "value": "Short, fine, dense coat; white with jet-black markings and pale tan on the cheeks and brows",
+      "src": [
+        "fci"
+      ]
+    }
+  },
+  "health": [],
+  "fun_facts": [
+    {
+      "text": "It comes from the Ariège, from a cross between a briquet and a pack hound, which may have been a Gascon Saintongeois or a Bleu de Gascogne.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "It kept the look of the big pack hounds it descends from, but is smaller and lighter, which helps it move over difficult ground.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "Hare is its favourite quarry, though hunters also use it to track roe deer and wild boar.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "It has a ringing voice and shows lots of initiative when pushing game toward the waiting hunters.",
+      "src": [
+        "fci"
+      ]
+    }
+  ],
+  "_review_notes": "B00 writer 2026-12-24 (Phase B, FCI-only): height kept (FCI males 52-58, females 50-56). No AKC page, so lifespan left out (D-028); levels left out (no AKC/RKC ratings). Agent review 2026-12-24 (R-B00): 0 fixed, 0 removed, 0 conflicts resolved. Height [50, 58] and fun facts match the FCI.",
+  "_extracted": {
+    "fci": {
+      "brief historical summary": "Originates from the Ariège, product of a crossing of a Briquet with a “chien d’ordre” (scenthound hunting in a pack) which could have been the Bleu de Gascogne or the Gascon Saintongeois. Physically he has kept the typical characteristics of the “chien d’ordre”, with, however, less distinction, less size and more lightness.",
+      "temperament": "Behaviour: From his origins he is hardworking dog being at the same time very good at driving game to the waiting guns and showing proof of much initiative and enterprise. He has a resounding voice and is quick in his plotting. Character: Happy and sociable; easy to train.",
+      "general appearance": "Light dog, medium size, elegant and distinguished.",
+      "size and weight": "Height at the withers: males: 52 to 58 cm. females: 50 to 56 cm."
+    }
+  }
+}

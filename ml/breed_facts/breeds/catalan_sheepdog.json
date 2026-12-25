@@ -1,0 +1,147 @@
+{
+  "id": "catalan_sheepdog",
+  "status": "verified",
+  "reviewed_by": "JihongPark-dev (owner sign-off after agent line-by-line review, D-012/D-028/D-034)",
+  "reviewed_on": "2026-12-24",
+  "sources": {
+    "fci": {
+      "title": "FCI breed standard No. 87: Gos D'Atura Català",
+      "url": "https://www.fci.be/Nomenclature/Standards/087g01-en.pdf"
+    },
+    "rkc": {
+      "title": "The Royal Kennel Club: Catalan Sheepdog breed information",
+      "url": "https://www.royalkennelclub.com/search/breeds-a-to-z/breeds/pastoral/catalan-sheepdog/"
+    }
+  },
+  "facts": {
+    "origin": {
+      "value": "Spain (Catalonia)",
+      "src": [
+        "fci"
+      ]
+    },
+    "bred_for": {
+      "value": "Driving and herding flocks; also guarding and companionship",
+      "src": [
+        "fci"
+      ]
+    },
+    "height_cm": {
+      "value": [45.0, 55.0],
+      "src": [
+        "fci"
+      ],
+      "auto": true
+    },
+    "energy": {
+      "value": "moderate",
+      "src": [
+        "rkc"
+      ],
+      "auto": true
+    },
+    "grooming": {
+      "value": "low",
+      "src": [
+        "rkc"
+      ],
+      "auto": true
+    },
+    "shedding": {
+      "value": "low",
+      "src": [
+        "rkc"
+      ],
+      "auto": true
+    },
+    "temperament": {
+      "value": "Calm, intelligent and devoted; wary of strangers",
+      "src": [
+        "fci"
+      ]
+    },
+    "coat": {
+      "value": "Long, flat or slightly wavy rough coat with beard and eyebrows; fawn, sable or grey blend of hairs",
+      "src": [
+        "fci"
+      ]
+    }
+  },
+  "health": [
+    {
+      "condition": "Recommended health screening",
+      "note": "Breeding dogs of this breed are recommended to have: Eye testing using the BVA/KC/ISDS Eye Scheme; Hip testing (for hip dysplasia) using the BVA/KC Hip Dysplasia Scheme. Ask the breeder for results.",
+      "src": [
+        "rkc"
+      ],
+      "auto": true
+    }
+  ],
+  "fun_facts": [
+    {
+      "text": "When driving a flock it does more than obey the shepherd: it often takes the lead itself and keeps every animal with the group.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "It moults in two stages: first the front half, so it briefly looks like two dogs with different coats, then the back half.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "Its coat looks one colour from afar, but up close it is a mix of fawn, reddish brown, grey, black and white hairs.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "It shrugs off heat and cold and can work in harsh conditions on very little food.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "Called the Gos d'Atura Català at home, it still herds and guards flocks in the Spanish Pyrenees and has become a popular family dog.",
+      "src": [
+        "rkc"
+      ]
+    }
+  ],
+  "_review_notes": "B00 writer 2026-12-24 (Phase B, FCI-only): height kept (FCI dogs 47-55, bitches 45-53); levels kept from RKC bands. No AKC page, so lifespan left out (D-028). Agent review 2026-12-24 (R-B00): 0 fixed, 0 removed, 0 conflicts resolved. Height [45, 55] kept (the 3 cm limit is a disqualification limit, not a tolerance); RKC bands and eye/hip scheme note confirmed; fun facts check out.",
+  "_extracted": {
+    "fci": {
+      "brief historical summary": "Originates from the Catalonian Pyrenees, has propagated in all other pastoral zones of Catalonia.",
+      "temperament": "A very sedate dog, active and intelligent, with a noble expression, with a hardy and pleasant character, really devoted to the shepherd and flocks entrusted to him, wary of strangers, which at times make him seem unsociable. St-FCI n°87/13.09.2004 He is very vigilant, very resistant to heat, cold and all atmospherics. A very frugal alimentation is sufficient for him to work in extreme conditions.",
+      "general appearance": "Of well-balanced medium proportion, medium size, with a beautiful coat.",
+      "coat": "Hair: Long, flat, or very slightly wavy, rough with abundant undercoat on the whole of the posterior third of the body. On the head we notice a beard, moustaches, tuft and eyebrows which do not affect the sight. Tail well covered with hair as are all the extremities. It is noticeable that during the moult we observe a typical phenomenon: the moult occurs in two times. First of all it affects the coat on the front part, giving the impression of two halves of dogs with different coats; then it is the turn of the hind part of the dog and everything becomes uniform again. Colour: Seen from the distance the dog seems to be unicolour and may have lighter shadings at the extremities. Seen close up, it is noticeable that the colour comes from the mixture of hairs of St-FCI n°87/13.09.2004 different tone: fawn, brown more or less reddish, grey, black and white. The basic colours deriving from this mixture are : • Fawn, in its light tones, medium or dark. • Sable, with chestnut hairs, fawn, white and black, also in its light tones, medium and dark. • Grey, made up of white, grey and black with shadings going from silver grey to blackgrey. If black is dominant and is simply combined with white, it gives a black which looks frosty. There are also dogs with a mixture of black, fawn and reddish brown, which can dominate in one or several parts, giving the impression of black and tan subjects. Not admitted are white or black spots. Sometimes a few white hairs, as a star shape on the chest a",
+      "size and weight": "Height at withers: From 47 to 55 cm for dogs. From 45 to 53 cm for bitches."
+    },
+    "rkc": {
+      "Size": "Medium",
+      "Exercise": "Up to 1 hour per day",
+      "Grooming": "Once a week",
+      "Coat length": "Medium",
+      "Sheds": "No",
+      "Lifespan": "Over 10 years",
+      "Town or country": "Either"
+    },
+    "rkc_text": [
+      "Originating in North Eastern Spain as a sheepdog in the Spanish Pyrenees, the breed is still widely used as the flock herd and guard in that region. Known in his native country as the Gos d'atura Català, the breed has also become popular as a family companion.",
+      "The Pastoral Group consists of herding dogs that are associated with working cattle, sheep, reindeer and other cloven footed animals.",
+      "Usually this type of dog has a weatherproof double coat to protect it from the elements when working in severe conditions. Breeds such as the Collie family, Old English Sheepdogs and Samoyeds who have been herding reindeer for centuries are but a few included in this group.",
+      "Category 0: Breeds with no NBS colour registration options. Read more about Colour Watch.",
+      "Non-breed-standard colour means that the colour is not accepted within the breed standard and whilst some dogs within the breed may be this colour it is advised to only select a dog that fits within the breed standards for all points.",
+      "Colour is only one consideration when picking a breed or individual dog, health and temperament should always be a priority over colour.",
+      "You can also view the inbreeding coefficient calculation for a puppy's parents, or for a dog you're thinking of breeding from.",
+      "You can read more about the breeding for health framework here, and watch this space as we update and progress this framework to apply to your breed",
+      "Currently no points of concern specific to this breed have been identified for special attention by judges, other than those covered routinely by The Kennel Club's breed standard.",
+      "There are not currently any additional breed specific restrictions in place for this breed.",
+      "Looking for a Catalan Sheepdog? Explore our list of puppies and rescue dogs for sale near you.",
+      "Use our Find a Club service to locate a breed club who can offer support and advice for the breed you're interested in.",
+      "The Royal Kennel Club's Find a Puppy service connects you with breeders who have puppies available. Search our register, and let's help you find your new best friend.",
+      "At Royal Kennel Club Pet Insurance, we want you to focus on getting the best possible treatment for your dog without worrying about the cost."
+    ]
+  }
+}

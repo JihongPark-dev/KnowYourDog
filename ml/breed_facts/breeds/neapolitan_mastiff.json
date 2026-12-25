@@ -1,0 +1,259 @@
+{
+  "id": "neapolitan_mastiff",
+  "status": "verified",
+  "reviewed_by": "JihongPark-dev (owner sign-off after agent line-by-line review, D-012/D-028/D-034)",
+  "reviewed_on": "2026-12-24",
+  "sources": {
+    "fci": {
+      "title": "FCI breed standard No. 197: Mastino Napoletano",
+      "url": "https://www.fci.be/Nomenclature/Standards/197g02-en.pdf"
+    },
+    "rkc": {
+      "title": "The Royal Kennel Club: Neapolitan Mastiff breed information",
+      "url": "https://www.royalkennelclub.com/search/breeds-a-to-z/breeds/working/neapolitan-mastiff/"
+    },
+    "ckc": {
+      "title": "Canadian Kennel Club: Neapolitan Mastiff breed information",
+      "url": "https://www.ckc.ca/en/breed/neapolitan-mastiff/"
+    },
+    "akc": {
+      "title": "American Kennel Club: Neapolitan Mastiff breed information",
+      "url": "https://www.akc.org/dog-breeds/neapolitan-mastiff/"
+    }
+  },
+  "facts": {
+    "origin": {
+      "value": "Italy",
+      "src": [
+        "fci"
+      ],
+      "auto": true
+    },
+    "bred_for": {
+      "value": "Protection and guard dog",
+      "src": [
+        "fci"
+      ],
+      "auto": true
+    },
+    "height_cm": {
+      "value": [60.0, 75.0],
+      "src": [
+        "fci"
+      ],
+      "auto": true
+    },
+    "weight_kg": {
+      "value": [50.0, 70.0],
+      "src": [
+        "fci"
+      ],
+      "auto": true
+    },
+    "lifespan_years": {
+      "value": [7, 9],
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "barking": {
+      "value": "low",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "grooming": {
+      "value": "low",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "energy": {
+      "value": "low",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "shedding": {
+      "value": "moderate",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "trainability": {
+      "value": "moderate",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "temperament": {
+      "value": "Steady, loyal and watchful; a calm guardian",
+      "src": [
+        "fci"
+      ]
+    },
+    "coat": {
+      "value": "Short, hard, dense coat over loose, heavily wrinkled skin; grey, black, brown or fawn, often brindled",
+      "src": [
+        "fci"
+      ]
+    }
+  },
+  "health": [
+    {
+      "condition": "Recommended health screening",
+      "note": "Breeding dogs of this breed are recommended to have: Elbow testing (for elbow dysplasia) using the BVA/KC Elbow Dysplasia Scheme; Eye testing using the BVA/KC/ISDS Eye Scheme; Hip testing (for hip dysplasia) using the BVA/KC Hip Dysplasia Scheme. Ask the breeder for results.",
+      "src": [
+        "rkc"
+      ],
+      "auto": true
+    },
+    {
+      "condition": "Recommended health tests (AKC)",
+      "note": "The AKC breed page lists these recommended tests for the breed: Hip Evaluation; Elbow Evaluation; Cardiac Exam; Ophthalmologist Exam. Ask the breeder for results.",
+      "src": [
+        "akc"
+      ]
+    },
+    {
+      "condition": "Cherry eye",
+      "note": "The AKC page says red, inflamed tissue in the eye corner often occurs; most cases cause no lasting damage.",
+      "src": [
+        "akc"
+      ]
+    },
+    {
+      "condition": "Bloat",
+      "note": "A sudden, life-threatening stomach condition of deep-chested dogs; the AKC page urges owners to learn the signs.",
+      "src": [
+        "akc"
+      ]
+    },
+    {
+      "condition": "Hip dysplasia",
+      "note": "The AKC page notes the breed can develop it.",
+      "src": [
+        "akc"
+      ]
+    },
+    {
+      "condition": "Anaesthesia sensitivity",
+      "note": "The CKC notes the breed is sensitive to anaesthesia and prone to eye issues.",
+      "src": [
+        "ckc"
+      ]
+    },
+    {
+      "condition": "Heat sensitivity",
+      "note": "The AKC page says this heavily built breed overheats easily; take care in warm weather.",
+      "src": [
+        "akc"
+      ]
+    }
+  ],
+  "fun_facts": [
+    {
+      "text": "The breed may go back to around 700 BC; artifacts from several ancient civilizations show similar dogs.",
+      "src": [
+        "akc"
+      ]
+    },
+    {
+      "text": "It descends from the great Roman mastiff described by Columella in the 1st century AD and spread across Europe with the Roman legions.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "It is said to have led Roman legions into war wearing cropped ears and a broad spiked collar.",
+      "src": [
+        "rkc"
+      ]
+    },
+    {
+      "text": "For centuries it survived in the countryside around Mount Vesuvius and Naples.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "It first appeared in the show ring in Naples in 1946, and Italian painter Piero Scanziani is credited with stabilising the modern breed.",
+      "src": [
+        "rkc"
+      ]
+    },
+    {
+      "text": "Roles in films like Harry Potter made the breed more commercial.",
+      "src": [
+        "rkc"
+      ]
+    },
+    {
+      "text": "Keep a towel handy: it drools, especially after eating or drinking.",
+      "src": [
+        "akc"
+      ]
+    },
+    {
+      "text": "Most settle into calm, laid-back adults by age 3 or 4 and sleep a lot.",
+      "src": [
+        "akc"
+      ]
+    }
+  ],
+  "_review_notes": "W4 writer 2026-12-24: Sizes from FCI. FCI says re-selected since 1947; RKC says first show in Naples 1946 (no direct conflict).\nAgent review 2026-12-24: 0 fixed, 0 removed, 0 conflicts resolved. All items checked against FCI/RKC/CKC/AKC.",
+  "_extracted": {
+    "fci": {
+      "brief historical summary": "The Neapolitan Mastiff is a descendant of the great Roman Mastiff described by Columelle in the first century A.D. in his book de re rustica. Widespread all over Europe by the Roman legions, with which he has fought, he is the ancestor of numerous mastiff breeds in other European countries. The breed has survived for many centuries in the countryside at the foot of the Vesuvius Mountain and in general in the region of Naples. The Neapolitan Mastiff has been re-selected since 1947, thanks to the tenacity and devotion of a group of dog lovers.",
+      "temperament": "Steady and loyal, not aggressive. Guard dog of property and its inhabitants, always vigilant, intelligent, noble and majestic. HEAD Short and massive, with the skull wide at the level of the zygomatic arches; Ample skin with wrinkles and folds, the most typical and best marked goes from the outer palpebral angle down to the lip angle. The upper longitudinal axes of the skull and the muzzle are parallel. CRANIAL REGION: Skull: The skull is broad and flat, particularly between the ears, seen from the front it is slightly convex in its fore part. The zygomatic arches are very prominent, but with flat muscles. The protuberances of the frontal bones are well developed; the frontal furrow is marked; the occipital crest is barely visible. Stop: Well defined. FACIAL REGION: Nose: Set in the prolongation of the muzzle, must not protrude beyond the outer vertical line of the lips; must be voluminous with large, well-opened nostrils. The colour is according to colour of the coat: black for black subjects, dark grey in dogs of other colours, and chestnut for brown coats. Muzzle: Very broad and deep; the width is about equal to the length. The length must be equal to a third of the length of the head. The lateral sides are parallel so that, seen from the front, the shape of the muzzle is practically square. The depth of the muzzle is about twice as much as that of the length. Lips: Fleshy, thick, and full. Upper lips, seen from the front, form an inverted “V” at their meeting point. The l",
+      "general appearance": "Large, heavy and massive dog with a bulky appearance. The length of body to exceed the height at the withers.",
+      "size and weight": "Height at the withers: Males: 65–75 cm. Females: 60–68 cm. Weight: Males: 60–70 kg. Females: 50–60 kg."
+    },
+    "rkc": {
+      "Size": "Large",
+      "Exercise": "Up to 1 hour per day",
+      "Grooming": "Once a week",
+      "Coat length": "Short",
+      "Sheds": "Yes",
+      "Lifespan": "Under 10 years",
+      "Town or country": "Country"
+    },
+    "rkc_text": [
+      "It is said that the Neapolitan Mastiff led legions of the Roman army into war, with his ears cropped and often wearing a broad spiked collar. His appearance would strike fear into the enemy. The forebears of the Neapolitan Mastiff stretch back to ancient civilisation and were used as fighting dogs and as the dogs of war.",
+      "The Italian painter Piero Scanziani is credited as the patron of the modern Neapolitan Mastiff, keeping a large kennel and devising a careful breeding plan to stabilise and improve the breed.",
+      "It was not until 1946 that the Neapolitan Mastiff reached the show ring in Naples, the home of the breed. In recent years the breed's appearance in films such as Harry Potter brought some commercialisation. Modern-day breeders strive in their breeding programme to maintain breed type whilst reducing the exaggeration of loose skin.",
+      "Over the centuries these dogs were selectively bred to become guards and search and rescue dogs. Arguably, the working group consists of some of the most heroic canines in the world, aiding humans in many walks of life, including the Boxer, Great Dane and St. Bernard. This group consists of the real specialists in their field who excel in their line of work.",
+      "Category 0: Breeds with no NBS colour registration options. Read more about Colour Watch.",
+      "Colour is only one consideration when picking a breed or individual dog, health and temperament should always be a priority over colour.",
+      "This breed can be affected by conformational concerns, more information can be found here",
+      "You can also view the inbreeding coefficient calculation for a puppy's parents, or for a dog you're thinking of breeding from.",
+      "You can read more about the breeding for health framework here, and watch this space as we update and progress this framework to apply to your breed",
+      "There are not currently any additional breed specific restrictions in place for this breed.",
+      "Looking for a Neapolitan Mastiff? Explore our list of puppies and rescue dogs for sale near you.",
+      "Use our Find a Club service to locate a breed club who can offer support and advice for the breed you're interested in.",
+      "The Royal Kennel Club's Find a Puppy service connects you with breeders who have puppies available. Search our register, and let's help you find your new best friend.",
+      "At Royal Kennel Club Pet Insurance, we want you to focus on getting the best possible treatment for your dog without worrying about the cost."
+    ],
+    "ckc_text": {
+      "Summary": "This massive and fearsome-looking canine is an ancient breed believed to be descendants of the mighty Mastiffs that went to war with the Romans, fought in their circuses and protected their homes.",
+      "Origin": "This massive canine is an ancient breed that is believed to be descendants of the mighty Mastiffs that went to war with the Romans, fought in their circuses and protected their homes. A few of the breed survived through the centuries in the Naples, Italy, area. Some devoted Italian breeders gathered up the best examples they could find and set about rebuilding the breed around the end of World War II.",
+      "Temperament": "Under normal circumstances, the Neo is generally docile and unaggressive. However, he is known as an exceptional guard dog and may be vigorous in defence of home and family. He is steady and loyal with those he loves.",
+      "Activity Level": "The Neo is an energy-efficient dog, quite content to take it easy unless action is necessary. However, regular outdoor exercise is needed to maintain muscle tone.",
+      "Coat": "The coat is short, dense and of uniform length and smoothness all over the body.",
+      "Colour": "Black, Black, white markings, Blue, Blue, white markings, Brindle, Brindle, white markings, Brown, Brown, white markings, Fawn, Fawn, white markings, Grey, Grey, white markings, Mahogany, Tawney, white markings, Tawney, white markings, Tawny",
+      "Grooming": "Grooming is minimal. Once over with a rubber brush or hound glove will help to remove dead hair and keep shedding under control.",
+      "Training, Socialization & Breed Specific Traits": "The breed has sensitivity to anesthesia and is prone to eye issues"
+    },
+    "akc_text": {
+      "Summary": "The Neapolitan Mastiff is a huge, powerful guarder whose astounding appearance has intimidated intruders since the days of ancient Rome. Wary with strangers, the profusely wrinkled Mastino is sweet, placid, and steady among loved ones.",
+      "Coat": "The coat is short, dense and of uniform length and smoothness all over the body. The hairs are straight and not longer than 1 inch. No fringe anywhere.",
+      "General Appearance": "The Neapolitan Mastiff is a heavy-boned, massive, awe inspiring dog bred for use as a guard and defender of owner and property. He is characterized by loose skin, over his entire body, abundant, hanging wrinkles and folds on the head and a voluminous dewlap. The essence of the Neapolitan is his bestial appearance, astounding head and imposing size and attitude. Due to his massive structure, his characteristic movement is rolling and lumbering, not elegant or showy."
+    }
+  }
+}

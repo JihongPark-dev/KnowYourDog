@@ -1,0 +1,230 @@
+{
+  "id": "skye_terrier",
+  "status": "verified",
+  "reviewed_by": "JihongPark-dev (owner sign-off after agent line-by-line review, D-012/D-028/D-034)",
+  "reviewed_on": "2026-12-24",
+  "sources": {
+    "fci": {
+      "title": "FCI breed standard No. 75: Skye Terrier",
+      "url": "https://www.fci.be/Nomenclature/Standards/075g03-en.pdf"
+    },
+    "rkc": {
+      "title": "The Royal Kennel Club: Skye Terrier breed information",
+      "url": "https://www.royalkennelclub.com/search/breeds-a-to-z/breeds/terrier/skye-terrier/"
+    },
+    "ckc": {
+      "title": "Canadian Kennel Club: Skye Terrier breed information",
+      "url": "https://www.ckc.ca/en/breed/skye-terrier/"
+    },
+    "akc": {
+      "title": "American Kennel Club: Skye Terrier breed information",
+      "url": "https://www.akc.org/dog-breeds/skye-terrier/"
+    }
+  },
+  "facts": {
+    "origin": {
+      "value": "Great Britain (Isle of Skye, Scotland)",
+      "src": [
+        "fci",
+        "akc"
+      ]
+    },
+    "bred_for": {
+      "value": "Terrier, bred to hunt fox, badger and otter",
+      "src": [
+        "rkc",
+        "akc",
+        "ckc"
+      ]
+    },
+    "height_cm": {
+      "value": [24.1, 25.4],
+      "src": [
+        "akc"
+      ]
+    },
+    "lifespan_years": {
+      "value": [12, 14],
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "barking": {
+      "value": "moderate",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "grooming": {
+      "value": "moderate",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "energy": {
+      "value": "moderate",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "shedding": {
+      "value": "moderate",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "trainability": {
+      "value": "moderate",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "temperament": {
+      "value": "Dignified, loyal one-person dog, reserved with strangers",
+      "src": [
+        "fci",
+        "ckc"
+      ]
+    },
+    "coat": {
+      "value": "Long, hard, straight outer coat over a soft woolly undercoat, veiling the eyes; black, grey, fawn or cream",
+      "src": [
+        "fci",
+        "akc"
+      ]
+    }
+  },
+  "health": [
+    {
+      "condition": "Back (disc) injuries",
+      "note": "Its long, low build makes disc injuries a concern; puppies should not climb stairs too much or jump down from heights.",
+      "src": [
+        "akc",
+        "ckc"
+      ]
+    },
+    {
+      "condition": "Cancer",
+      "note": "The breed club advises owners to watch for signs of cancer; mammary cancer and hemangiosarcoma are the types it names.",
+      "src": [
+        "akc"
+      ]
+    }
+  ],
+  "fun_facts": [
+    {
+      "text": "Greyfriars Bobby, the Edinburgh dog who kept watch at his master's grave for 14 years, was a Skye Terrier.",
+      "src": [
+        "rkc",
+        "akc",
+        "fci"
+      ]
+    },
+    {
+      "text": "In 1570 Dr John Caius, physician to Elizabeth I's court, described the Skye in his book on English dogs.",
+      "src": [
+        "rkc",
+        "ckc"
+      ]
+    },
+    {
+      "text": "Queen Victoria took up the breed in 1842, turning a working terrier into a fashionable pet.",
+      "src": [
+        "rkc",
+        "ckc",
+        "akc"
+      ]
+    },
+    {
+      "text": "At the breed's Victorian peak, a historian wrote, a fashionable duchess would hardly stroll in the park without her Skye.",
+      "src": [
+        "akc"
+      ]
+    },
+    {
+      "text": "It is twice as long as it is tall.",
+      "src": [
+        "fci",
+        "akc",
+        "ckc"
+      ]
+    },
+    {
+      "text": "Ears can be prick, standing up like bat wings, or drop; prick ears grew popular partly thanks to Queen Victoria.",
+      "src": [
+        "akc",
+        "fci"
+      ]
+    },
+    {
+      "text": "It was once called the Western Isles terrier, and it played a part in developing all of Scotland's terrier breeds.",
+      "src": [
+        "fci",
+        "rkc"
+      ]
+    },
+    {
+      "text": "Admirers describe it as a heavenly-looking breed with a lion's courage.",
+      "src": [
+        "akc"
+      ]
+    }
+  ],
+  "_review_notes": "W5 2026-12-24: autofill FCI height [25, 26] replaced: FCI gives an ideal for males only (\"females slightly smaller\"). Height now AKC both sexes (male 10, female 9.5 in). Weight left out: AKC gives males only (35-45 lb; females \"slightly lighter\"). Agent review 2026-12-24: 2 fixed, 0 removed, 0 conflicts resolved. Paraphrased two quoted fun facts (duchess, \"heavenly breed\"); added AKC-sourced cancer watch note.",
+  "_extracted": {
+    "fci": {
+      "brief historical summary": "One of the oldest Scottish breeds; The Skye was once known as the Terrier of the Western Isles, evolving into what we now call the Skye Terrier, with a mix of breeds behind him, including Cairn Terrier prototypes. One of the most famed of the breed was Greyfriars Bobby who, in Edinburgh, around 1858 took up a vigil at his master’s grave in Greyfriars Churchyard until he too died. Greyfriars Bobby was buried in un-consecrated ground in the churchyard and his devotion is commemorated by a memorial plaque in the street and by a tablet on his grave. Although the majority of Skye Terriers are prick-eared, there is also a variety known as ‘drop- eared’, and then the ears hang flat against the skull.",
+      "temperament": "Elegant and dignified. A ‘one- man’ dog, distrustful of strangers, never vicious. St-FCI N°75 / 06.10.2026",
+      "general appearance": "Long; twice as long as high, with coat of good length, Moves with seemingly effortless gait. Strong in quarters, body and jaw.",
+      "coat": "Hair: Double. Undercoat short, close, soft and woolly. Outer coat of reasonable length, hard, straight, flat and free from curl, never impeding action. Hair on head shorter, softer, veiling forehead and eyes, but not obscuring vision. Mingling with side locks, surrounding ears like a fringe and allowing their shape to appear. Colour: Black, dark or light grey, fawn, cream, all with black points. Any self colour allowing shading of same colour and lighter undercoat, so long as nose and ears are black. A small white spot on chest may occur. Any other colour or combination of colours unacceptable. St-FCI N°75 / 06.10.2026",
+      "size and weight": "Ideal height at the withers: 25 - 26 cm, length from tip of nose to tip of tail 105 cm. Females slightly smaller in same proportions."
+    },
+    "rkc": {
+      "Size": "Small-Medium",
+      "Exercise": "Up to 1 hour per day",
+      "Grooming": "More than once a week",
+      "Coat length": "Long",
+      "Sheds": "Yes",
+      "Lifespan": "Over 12 years",
+      "Town or country": "Either"
+    },
+    "rkc_text": [
+      "One of the original terriers of the Hebrides, the Skye was described by Dr John Caius, Court physician to Elizabeth I in his book “of English Dogges” in 1570. The Skye plays a part in the development in all the terrier breeds of Scotland.",
+      "He was used to hunt fox and badger so needed to be game and fearless. Despite these qualities in the field, it is the most loyal and devoted of companions – a quality made legendary in the story of Greyfriars Bobby, a dog owned by a Scottish shepherd. When his master died Bobby returned daily to the grave for 14 years and was fed by local residents. When Bobby died in 1872 a monument was erected in Greyfriars churchyard in Edinburgh. Queen Victoria acquired a Skye in 1842 and this helped to widen popularity of the breed.",
+      "Dogs originally bred and used for hunting vermin. 'Terrier' comes from the Latin word Terra, meaning earth. This hardy collection of dogs were selectively bred to be extremely brave and tough, and to pursue fox, badger, rat and otter (to name but a few) above and below ground. Dogs of terrier type have been known here since ancient times, and as early as the Middle Ages, these game breeds were portrayed by writers and painters.",
+      "Category 0: Breeds with no NBS colour registration options. Read more about Colour Watch.",
+      "Non-breed-standard colour means that the colour is not accepted within the breed standard and whilst some dogs within the breed may be this colour it is advised to only select a dog that fits within the breed standards for all points.",
+      "Colour is only one consideration when picking a breed or individual dog, health and temperament should always be a priority over colour.",
+      "You can also view the inbreeding coefficient calculation for a puppy's parents, or for a dog you're thinking of breeding from.",
+      "You can read more about the breeding for health framework here, and watch this space as we update and progress this framework to apply to your breed",
+      "Currently no points of concern specific to this breed have been identified for special attention by judges, other than those covered routinely by The Kennel Club's breed standard.",
+      "There are not currently any additional breed specific restrictions in place for this breed.",
+      "Looking for a Skye Terrier? Explore our list of puppies and rescue dogs for sale near you.",
+      "Use our Find a Club service to locate a breed club who can offer support and advice for the breed you're interested in.",
+      "The Royal Kennel Club's Find a Puppy service connects you with breeders who have puppies available. Search our register, and let's help you find your new best friend.",
+      "At Royal Kennel Club Pet Insurance, we want you to focus on getting the best possible treatment for your dog without worrying about the cost."
+    ],
+    "ckc_text": {
+      "Summary": "Long, low and level are words used to describe this Scottish native considered to be the oldest known breed of terrier. Although short in stature, Skye Terriers are a dog of substance with powerful jaws. Twice as long as tall are the correct proportion",
+      "Origin": "A native of Scotland, the Skye was described in writings dating back to the 16th century. Court physician Johannes Caius wrote that the Skye was “brought out of barbarous borders from the uttermost countries northward… which, by reason of the length of hair, makes show neither of face nor of body.” A fearless working terrier used to track otter, badger and weasel, the long-coated, short-legged Skye was a favourite with Scottish lairds. From 1842, the breed caught the fancy of Queen Victoria and catapulted into the role of fashionable pet. This sturdy, elegant breed is twice as long as he is tall and his ears may be either prick or drop. Note: a true drop ear should have no movement.",
+      "Temperament": "They may be reserved & cautious with strangers, the Skye is friendly & gay with those he knows. Fearless, stubborn, loyal & canny, possessing the temperament of a typical working terrier. His aloof nature deters him from being the ideal pet for every family.",
+      "Activity Level": "Though an active working terrier breed, the Skye is inclined to be a bit more relaxed than most terriers. With his short legs, his exercise needs are minimal, making him a good choice for city life.",
+      "Coat": "The hard, straight, flat outer coat hangs down to a length of 5.5 in (14 cm). The hair on the head is shorter and softer, veiling the forehead and eyes and presenting a moderate beard and apron. There’s a short, soft undercoat.",
+      "Colour": "Black, Blue, Cream, Dark blue, Dark grey, Dark silver, Fawn, Grey, Light grey, Silver, Silver grey",
+      "Grooming": "Regular, thorough brushing is required.",
+      "Training, Socialization & Breed Specific Traits": "Early socialization is very important, introducing them to new situations, dogs & others.",
+      "Health": "Puppies may experience growing pains, causing puppy limp in the front legs and should not be allowed to jump down from any height until at least 12 months."
+    },
+    "akc_text": {
+      "Summary": "“The heavenly breed with the heart of a lion,” the long, low, and level Skye Terrier is among the AKC’s most distinctive-looking breeds. This elegant but sturdy aristocrat was bred as an exterminator on Scotland’s remote Isle of Skye.",
+      "Coat": "Double. Undercoat short, close, soft and woolly. Outer coat hard, straight and flat. 5_ inches long without extra credit granted for greater length. The body coat hangs straight down each side, parting from head to tail. The head hair, which may be shorter, veils forehead and eyes and forms a moderate beard and apron. The long feathering on the ears falls straight down from the tips and outer edges, surrounding the ears like a fringe and outlining their shape. The ends of the hair should mingle with the coat of the neck. Tail well feathered.",
+      "General Appearance": "The Skye Terrier is a dog of style, elegance and dignity: agile and strong with sturdy bone and hard muscle. Long, low and level-he is twice as long as he is high-he is covered with a profuse coat that falls straight down either side of the body over oval-shaped ribs. The hair well feathered on the head veils forehead and eyes to serve as protection from brush and briar as well as amid serious encounters with other animals. He stands with head high and long tail hanging and moves with a seemingly effortless gait. He is strong in body, quarter and jaw."
+    }
+  }
+}

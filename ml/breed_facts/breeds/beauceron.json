@@ -1,0 +1,238 @@
+{
+  "id": "beauceron",
+  "status": "verified",
+  "reviewed_by": "JihongPark-dev (owner sign-off after agent line-by-line review, D-012/D-028/D-034)",
+  "reviewed_on": "2026-12-24",
+  "sources": {
+    "fci": {
+      "title": "FCI breed standard No. 44: Berger De Beauce",
+      "url": "https://www.fci.be/Nomenclature/Standards/044g01-en.pdf"
+    },
+    "rkc": {
+      "title": "The Royal Kennel Club: Beauceron breed information",
+      "url": "https://www.royalkennelclub.com/search/breeds-a-to-z/breeds/pastoral/beauceron/"
+    },
+    "ckc": {
+      "title": "Canadian Kennel Club: Beauceron breed information",
+      "url": "https://www.ckc.ca/en/breed/beauceron/"
+    },
+    "akc": {
+      "title": "American Kennel Club: Beauceron breed information",
+      "url": "https://www.akc.org/dog-breeds/beauceron/"
+    }
+  },
+  "facts": {
+    "origin": {
+      "value": "France",
+      "src": [
+        "fci"
+      ],
+      "auto": true
+    },
+    "bred_for": {
+      "value": "Sheepdog and guard dog, bred to move and guard flocks",
+      "src": [
+        "fci"
+      ]
+    },
+    "lifespan_years": {
+      "value": [10, 12],
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "height_cm": {
+      "value": [61.0, 70.0],
+      "src": [
+        "fci"
+      ]
+    },
+    "weight_kg": {
+      "value": [31.8, 49.9],
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "barking": {
+      "value": "moderate",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "grooming": {
+      "value": "moderate",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "energy": {
+      "value": "high",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "shedding": {
+      "value": "high",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "trainability": {
+      "value": "moderate",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "temperament": {
+      "value": "Gentle, fearless and self-assured; aloof with strangers",
+      "src": [
+        "fci",
+        "ckc"
+      ]
+    },
+    "coat": {
+      "value": "Short, coarse, dense outer coat over a grey downy undercoat; black and tan or harlequin",
+      "src": [
+        "akc",
+        "ckc"
+      ]
+    }
+  },
+  "health": [
+    {
+      "condition": "Recommended health screening",
+      "note": "Breeding dogs of this breed are recommended to have: Hip testing (for hip dysplasia) using the BVA/KC Hip Dysplasia Scheme. Ask the breeder for results.",
+      "src": [
+        "rkc"
+      ],
+      "auto": true
+    },
+    {
+      "condition": "Bloat (GDV)",
+      "note": "Like other large, deep-chested dogs it may suffer bloat, a sudden stomach emergency that can be fatal; learn the signs.",
+      "src": [
+        "akc"
+      ]
+    },
+    {
+      "condition": "Hip, heart and eye problems",
+      "note": "Responsible breeders screen breeding dogs for hip dysplasia, allergies, and heart and eye problems.",
+      "src": [
+        "akc"
+      ]
+    },
+    {
+      "condition": "Vision and hearing risk (tricolour matings)",
+      "note": "The Royal Kennel Club does not register puppies from tricolour-to-tricolour matings because of linked risks of impaired vision and hearing.",
+      "src": [
+        "rkc"
+      ]
+    }
+  ],
+  "fun_facts": [
+    {
+      "text": "Its French nickname, Bas-Rouge (\"red stockings\"), comes from the tan markings on its legs.",
+      "src": [
+        "akc",
+        "rkc"
+      ]
+    },
+    {
+      "text": "Double dewclaws on the hind legs are a hallmark of the breed.",
+      "src": [
+        "ckc"
+      ]
+    },
+    {
+      "text": "The earliest known mention may be a Renaissance manuscript from 1578.",
+      "src": [
+        "ckc"
+      ]
+    },
+    {
+      "text": "In 1896 French experts named the shorter-coated shepherd dogs Beaucerons and the longer-haired ones Briards.",
+      "src": [
+        "akc"
+      ]
+    },
+    {
+      "text": "In both World Wars Beaucerons carried messages and found wounded soldiers and land mines.",
+      "src": [
+        "ckc"
+      ]
+    },
+    {
+      "text": "French novelist Colette likened the Beauceron to a gentleman of the countryside.",
+      "src": [
+        "rkc"
+      ]
+    },
+    {
+      "text": "The AKC describes it as having a Border Collie's mind in a dog weighing about 100 pounds.",
+      "src": [
+        "akc"
+      ]
+    },
+    {
+      "text": "It herds quietly, working wide of the flock, and can move into sheep without spooking them.",
+      "src": [
+        "akc"
+      ]
+    }
+  ],
+  "_extracted": {
+    "fci": {
+      "brief historical summary": "“Beauce Dog”, “Beauceron” and “Red-Stocking” were the names chosen at the end of the XIX century to designate these ancient French Sheepdogs of the plains, all of the same type, with smooth hair on the head, a harsh, short coat and ears normally cropped. The body had tan markings, notably at the extremities of the four legs, which led the breeders at that time to call these dogs “Red-Stockings”. The coat was commonly black and tan but there were also grey, entirely black and even wholly tan dogs. These dogs were bred and selected for their aptitude to conduct and guard flocks of sheep.",
+      "temperament": "Frank approach and self- assured. The expression is candid, never mean timid or worried. The character of the Beauceron should be gentle and fearless.",
+      "general appearance": "The Beauce Sheepdog is big, solid, hardy, powerful, well built and muscular, but without lumber. IMORTANT PROPORTIONS : The Beauce Sheepdog is medium in all its proportions. The length of the body from the point of the shoulder to the point of the buttock should be slightly greater than the height at the withers. The head is long: 2/5 the height at the withers. The height and width of the head are slightly less than half its total length. The skull and muzzle are of equal length. St-FCI n°44/ 19.09.2023",
+      "size and weight": "Height at the withers: Male: from 65 cm to 70 cm. Female: from 61 cm to 68 cm."
+    },
+    "rkc": {
+      "Size": "Large",
+      "Exercise": "More than 2 hours per day",
+      "Grooming": "More than once a week",
+      "Coat length": "Medium",
+      "Sheds": "Yes",
+      "Lifespan": "Over 10 years",
+      "Town or country": "Country"
+    },
+    "rkc_text": [
+      "The breed was developed from the sheepdogs of the French plains of Beauce: hence his name - Quiet and confident the breed is also valued as a loyal companion and guard dog and was described by the French novelist Colette as “a country gentleman” - a very apt epithet. His tan markings on the legs earned him the colloquial title Bas Rouge – the Red Stockings.",
+      "The Pastoral Group consists of herding dogs that are associated with working cattle, sheep, reindeer and other cloven footed animals.",
+      "Usually this type of dog has a weatherproof double coat to protect it from the elements when working in severe conditions. Breeds such as the Collie family, Old English Sheepdogs and Samoyeds who have been herding reindeer for centuries are but a few included in this group.",
+      "Category 0: Breeds with no NBS colour registration options. Read more about Colour Watch.",
+      "Non-breed-standard colour means that the colour is not accepted within the breed standard and whilst some dogs within the breed may be this colour it is advised to only select a dog that fits within the breed standards for all points.",
+      "Colour is only one consideration when picking a breed or individual dog, health and temperament should always be a priority over colour.",
+      "You can also view the inbreeding coefficient calculation for a puppy's parents, or for a dog you're thinking of breeding from.",
+      "You can read more about the breeding for health framework here, and watch this space as we update and progress this framework to apply to your breed",
+      "Currently no points of concern specific to this breed have been identified for special attention by judges, other than those covered routinely by The Kennel Club's breed standard.",
+      "With effect from 6th July 2010, The Kennel Club will no longer register puppies whelped from a tricolour to tricolour mating on or after this date. This is due to associated health risks of impaired vision and hearing associated with the tri-colour gene in this breed.",
+      "Looking for a Beauceron? Explore our list of puppies and rescue dogs for sale near you.",
+      "Use our Find a Club service to locate a breed club who can offer support and advice for the breed you're interested in.",
+      "The Royal Kennel Club's Find a Puppy service connects you with breeders who have puppies available. Search our register, and let's help you find your new best friend.",
+      "At Royal Kennel Club Pet Insurance, we want you to focus on getting the best possible treatment for your dog without worrying about the cost."
+    ],
+    "ckc_text": {
+      "Summary": "The Berger de Beauce or Beauceron was originally used for hunting wild boar but turned to herding and livestock guarding. In more recent times, the breed has been employed for military and police work.",
+      "Origin": "A Renaissance manuscript dated 1578 appears to be the earliest reference to this dog from the La Beauce plains near Paris. The Berger de Beauce or Beauceron was originally used for hunting wild boar but turned to herding and livestock guarding. In more recent times, the breed has been employed for military and police work. During both World Wars, the Beauceron served France as a message carrier and detector of both wounded soldiers and land mines. Double dewclaws on both hind legs are a unique feature of this powerful, muscular breed.",
+      "Temperament": "Aloof with strangers and naturally protective of their charges, Beaucerons are loyal and devoted to their masters. Bold and fearless, this is not a dog for the meek or mild-mannered. Beaucerons are normally calm and intelligent but require a strong (not harsh) master. They tend to become one-person dogs.",
+      "Activity Level": "The Beauceron needs an outlet for its energy and is happiest when it has a job to do. Regular exercise is necessary.",
+      "Coat": "The coat is rough, short, thick and coarse with a slight fringe on the thighs. The head carries a shorter coat than the rest of the body. Beneath the coarse outer coat is a fine, dense and downy undercoat that is usually grey.",
+      "Colour": "Black & tan, Harlequin",
+      "Grooming": "Weekly brushing or combing to remove dead coat is advisable."
+    },
+    "akc_text": {
+      "Summary": "The Beauceron is imposing and powerful, but also remarkably smart, spirited, and a versatile herder—imagine a Border Collie’s brain in a 100-pound body. They are especially beloved by women as a dashing but sensitive companion and protector.",
+      "Coat": "Outer coat is 1_ to 1_ inches, coarse, dense and lying close to the body. It is short and smooth on the head, ears and lower legs. The hair is somewhat longer around the neck. The tail and back of thighs are lightly fringed. The undercoat is short, fine, dense and downy, mouse gray in color and does not show through the outer coat. The Beauceron is exhibited in the natural condition with no trimming. Disqualification - Shaggy coat.",
+      "General Appearance": "The ideal Beauceron is a well balanced, solid dog of good height and well muscled without heaviness or coarseness. The whole conformation gives the impression of depth and solidity without bulkiness, exhibiting the strength, endurance and agility required of the herding dog. He is alert and energetic with a noble carriage. A formidable dog with a frank and unwavering expression, he always demands respect wherever he goes. Male dogs are characteristically larger throughout with a larger frame and heavier bone than bitches. Bitches are distinctly feminine, but without weakness in substance or structure. The Beauceron should be discerning and confident. He is a dog with spirit and initiative, wise and fearless with no trace of timidity. Intelligent, easily trained, faithful, gentle and obedient."
+    }
+  },
+  "_review_notes": "W1 2026-12-24: height fixed to FCI (males 65-70, females 61-68 cm -> [61, 70]); weight stays AKC (FCI gives none). Agent review 2026-12-24: 1 fixed, 0 removed, 0 conflicts resolved. Colette quote paraphrased instead of quoted."
+}

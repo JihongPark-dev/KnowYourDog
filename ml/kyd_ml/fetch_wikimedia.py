@@ -25,7 +25,14 @@ from .taxonomy import Taxonomy
 
 DATA = Path(__file__).resolve().parents[1] / "data"
 API = "https://commons.wikimedia.org/w/api.php"
-FREE_LICENSE = re.compile(r"^(cc0|cc[ -]by(-sa)?([ -][\d.]+)?|public domain|pd\b|attribution)", re.I)
+# Licences that allow commercial use and modification (D-008, paid app): CC0, public domain, CC BY, CC BY-SA.
+# NonCommercial (NC) and NoDerivatives (ND) variants are rejected, whatever else the name says.
+FREE_LICENSE = re.compile(r"^(cc0|cc[ -]by(-sa)?([ -][\d.]+)?( [a-z]{2,3})?$|public domain|pd\b|attribution$|attribution-sharealike)", re.I)
+NOT_FREE = re.compile(r"(\bnc\b|-nc\b|\bnd\b|-nd\b|non-?commercial|no-?deriv)", re.I)
+
+
+def is_free(license_name: str) -> bool:
+    return bool(FREE_LICENSE.search(license_name.strip())) and not NOT_FREE.search(license_name)
 BAD_TITLE = re.compile(r"(drawing|illustration|painting|stamp|logo|statue|sculpture|map|coat of arms|\.svg|\.gif)", re.I)
 
 
@@ -111,7 +118,7 @@ def main() -> None:
     ap.add_argument("--dry-run", action="store_true")
     args = ap.parse_args()
 
-    tax = Taxonomy()
+    tax = Taxonomy(catalog=True)
     counts = {}
     tj = DATA / "taxonomy.json"
     if tj.exists():
@@ -140,7 +147,7 @@ def main() -> None:
             infos = [
                 i for i in file_infos(s, titles)
                 if i.get("mime") == "image/jpeg" and min(i.get("width", 0), i.get("height", 0)) >= 300
-                and FREE_LICENSE.search(i.get("extmetadata", {}).get("LicenseShortName", {}).get("value", ""))
+                and is_free(i.get("extmetadata", {}).get("LicenseShortName", {}).get("value", ""))
             ]
         except (RuntimeError, requests.RequestException) as e:
             print(f"{bid}: skipped after API error: {e}")

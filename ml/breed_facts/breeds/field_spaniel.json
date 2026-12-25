@@ -1,0 +1,221 @@
+{
+  "id": "field_spaniel",
+  "status": "verified",
+  "reviewed_by": "JihongPark-dev (owner sign-off after agent line-by-line review, D-012/D-028/D-034)",
+  "reviewed_on": "2026-12-24",
+  "sources": {
+    "fci": {
+      "title": "FCI breed standard No. 123: Field Spaniel",
+      "url": "https://www.fci.be/Nomenclature/Standards/123g08-en.pdf"
+    },
+    "rkc": {
+      "title": "The Royal Kennel Club: Field Spaniel breed information",
+      "url": "https://www.royalkennelclub.com/search/breeds-a-to-z/breeds/gundog/spaniel-field/"
+    },
+    "ckc": {
+      "title": "Canadian Kennel Club: Field Spaniel breed information",
+      "url": "https://www.ckc.ca/en/breed/field-spaniel/"
+    },
+    "akc": {
+      "title": "American Kennel Club: Field Spaniel breed information",
+      "url": "https://www.akc.org/dog-breeds/field-spaniel/"
+    }
+  },
+  "facts": {
+    "origin": {
+      "value": "Great Britain",
+      "src": [
+        "fci"
+      ],
+      "auto": true
+    },
+    "bred_for": {
+      "value": "Gundog for flushing and retrieving game; suits country life",
+      "src": [
+        "fci"
+      ]
+    },
+    "weight_kg": {
+      "value": [18.0, 25.0],
+      "src": [
+        "fci"
+      ],
+      "auto": true
+    },
+    "lifespan_years": {
+      "value": [12, 13],
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "height_cm": {
+      "value": [43.2, 45.7],
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "barking": {
+      "value": "moderate",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "grooming": {
+      "value": "low",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "energy": {
+      "value": "moderate",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "shedding": {
+      "value": "moderate",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "trainability": {
+      "value": "high",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "temperament": {
+      "value": "Docile, sensitive and independent, yet active and fun-loving",
+      "src": [
+        "fci",
+        "ckc"
+      ]
+    },
+    "coat": {
+      "value": "Long, flat, silky and glossy single coat with feathering; black, liver or roan, with or without tan",
+      "src": [
+        "fci",
+        "akc"
+      ]
+    }
+  },
+  "health": [
+    {
+      "condition": "Recommended health screening",
+      "note": "Breeding dogs of this breed are recommended to have: Elbow testing (for elbow dysplasia) using the BVA/KC Elbow Dysplasia Scheme; Eye testing using the BVA/KC/ISDS Eye Scheme; Hip testing (for hip dysplasia) using the BVA/KC Hip Dysplasia Scheme. Ask the breeder for results.",
+      "src": [
+        "rkc"
+      ],
+      "auto": true
+    },
+    {
+      "condition": "Hip dysplasia, eye and autoimmune disorders",
+      "note": "Commonly reported issues include hip dysplasia, eye disorders, hypothyroidism, autoimmune hemolytic anemia and skin allergies; the club recommends hip, eye and thyroid testing.",
+      "src": [
+        "akc"
+      ]
+    }
+  ],
+  "fun_facts": [
+    {
+      "text": "In the late 1800s land spaniels were sorted by size and colour: smaller ones were Cockers, larger solid-coloured ones were Fields.",
+      "src": [
+        "rkc"
+      ]
+    },
+    {
+      "text": "Show fashion once bred it so long and low that one commentator mocked it as a distorted cartoon of a spaniel.",
+      "src": [
+        "akc"
+      ]
+    },
+    {
+      "text": "The breed almost vanished twice; in the 1950s The Kennel Club withdrew its championship status, which returned only in 1969.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "In the 1940s, on average fewer than 10 Field Spaniels a year were registered.",
+      "src": [
+        "rkc"
+      ]
+    },
+    {
+      "text": "Over its history breeders mixed in Sussex, Springer and Cocker Spaniel blood, and at one point even a Basset Hound.",
+      "src": [
+        "rkc",
+        "akc"
+      ]
+    },
+    {
+      "text": "In America until 1901, size was the only thing separating a show Cocker from a Field Spaniel.",
+      "src": [
+        "akc"
+      ]
+    },
+    {
+      "text": "Owners mention endearingly clumsy habits such as snoring, sloppy drinking and a coat that always seems to shed.",
+      "src": [
+        "akc"
+      ]
+    }
+  ],
+  "_review_notes": "W3 2026-12-24: Height from AKC (male 18 in, female 17 in); FCI gives only 'approximately 46 cm'. Weight from FCI.\nAgent review 2026-12-24: 1 fixed, 0 removed, 0 conflicts resolved. Paraphrased the quoted \"grotesque caricature\" line.",
+  "_extracted": {
+    "fci": {
+      "brief historical summary": "Gundogs that are trained to find live game and/or to retrieve game that has been shot and wounded is a very old tradition, not the least in Great Britain. The Field Spaniel belongs to the category of Flushing Spaniels that earlier was called “Land Spaniels”. - Although Spaniels are capable of doing the same work as Retrievers. The Field Spaniel is a product of crossing the one- time Sussex Springer and the Cocker Spaniel in the late nineteenth century. Twice, the breed nearly disappeared, firstly when fashion fads all but ruined the breed in the early 1900s and, secondly, when in the 1950s breed numbers were so small that the Kennel Club withdrew championship status, this being restored in 1969 only after determined efforts by breeders to maintain the breed. Still not a popular breed by modern standards, but nevertheless makes a good companion for the country dweller.",
+      "temperament": "Unusually docile, active, sensitive, independent.",
+      "general appearance": "Well balanced, noble, upstanding sporting Spaniel, built for activity and endurance.",
+      "size and weight": "Height at the withers: Males and females: Approximately 46 cm at the withers. Weight: Males and females: Between 18–25 kg."
+    },
+    "rkc": {
+      "Size": "Medium",
+      "Exercise": "More than 2 hours per day",
+      "Grooming": "More than once a week",
+      "Coat length": "Medium",
+      "Sheds": "Yes",
+      "Lifespan": "Over 10 years",
+      "Town or country": "Country"
+    },
+    "rkc_text": [
+      "In the late 19th century the term “field spaniel” was used to describe all the land spaniels which were then apportioned with names depending on size and colour: smaller dogs were cockers, larger ones springers. If the larger ones were liver/white and black/white they were deemed springers, if solid coloured they were Fields.",
+      "The breed has a fascinating history from the early days with much use of Sussex Spaniel blood and later outcrossing with Springer Spaniel and even Basset Hound. Breed type fluctuated and the breed fell into decline. The Field Spaniel Society was formed in 1923 and serious breeders worked hard for its survival. In the 1940’s the average annual registration was fewer than 10. Another English Springer outcross was used and from this new blood, there was a resurgence of breeding stock and interest in the breed. The outcross brought coloured dogs into the breed and whilst the solid colours of liver and black (sometimes with tan markings) remain the most popular colours, roans are also permitted.",
+      "Dogs that were originally trained to find live game and/or to retrieve game that had been shot and wounded. This group is divided into four categories - Retrievers, Spaniels, Hunt/Point/Retrieve, Pointers and Setters - although many of the breeds are capable of doing the same work as the other sub-groups. They make good companions, their temperament making them ideal all-round family dogs.",
+      "Category 0: Breeds with no NBS colour registration options. Read more about Colour Watch.",
+      "Non-breed-standard colour means that the colour is not accepted within the breed standard and whilst some dogs within the breed may be this colour it is advised to only select a dog that fits within the breed standards for all points.",
+      "Colour is only one consideration when picking a breed or individual dog, health and temperament should always be a priority over colour.",
+      "You can also view the inbreeding coefficient calculation for a puppy's parents, or for a dog you're thinking of breeding from.",
+      "You can read more about the breeding for health framework here, and watch this space as we update and progress this framework to apply to your breed",
+      "Currently no points of concern specific to this breed have been identified for special attention by judges, other than those covered routinely by The Kennel Club's breed standard.",
+      "There are not currently any additional breed specific restrictions in place for this breed.",
+      "Looking for a Spaniel (Field)? Explore our list of puppies and rescue dogs for sale near you.",
+      "Use our Find a Club service to locate a breed club who can offer support and advice for the breed you're interested in.",
+      "The Royal Kennel Club's Find a Puppy service connects you with breeders who have puppies available. Search our register, and let's help you find your new best friend.",
+      "At Royal Kennel Club Pet Insurance, we want you to focus on getting the best possible treatment for your dog without worrying about the cost."
+    ],
+    "ckc_text": {
+      "Summary": "Both known as Field Spaniels at one time, the English Cocker and the Field Spaniel were classified according to their weights.",
+      "Origin": "At one time, the only thing that distinguished Cocker Spaniels from Field Spaniels was weight, the ‘under 25-pound’ variety being called Cockers and the ‘over 25-pound’ variety Fields. The Cocker advanced in popularity while the Field Spaniel suffered terribly at the hands of breeders who, in attempting to create a sturdier sporting dog, ended up producing a awkward, long-backed, heavy-headed caricature of the original. Springer and Cocker crosses were introduced to get rid of the exaggerations and restore the breed to former type and working ability.",
+      "Temperament": "The Field Spaniel is fun-loving, independent and intelligent with an easygoing attitude. It has a great affinity for human companionship.",
+      "Activity Level": "An upstanding sporting breed of typical spaniel type, the Field Spaniel is fairly active and playful. Fanciers claim he makes a fine family pet for suburban or country living.",
+      "Coat": "The medium-length coat is flat or slightly waved and sufficiently dense to resist weather. It is silky in texture with a good gloss. On the chest, belly and behind the legs there is setter-like feathering.",
+      "Colour": "Black, Black & tan, Blue roan, Blue roan & tan, Liver, Liver & tan, Liver roan, Liver roan & tan",
+      "Grooming": "Weekly brushing to remove dead hair will keep the coat shining. Some tidy-up trimming on the head, throat and feet is required.",
+      "Training, Socialization & Breed Specific Traits": "Respond better to positive training methods. Early socialisation will make for a life long confident dog. Grooming should include ears cleaning. Like to be included in the family activities and not left alone for long hours.",
+      "Health": "Parents should be health tested for genetic disorders as recommended by OFA , including but not limited to: Hip Dysplasia, Elbow Dysplasia, heart , thyroid,eyes"
+    },
+    "akc_text": {
+      "Summary": "The sweet and sensitive Field Spaniel is famously docile, but vigorous and game for anything when at play or in the field. These close cousins to Cocker Spaniels and Springer Spaniels may be small in number, but their charm is enormous.",
+      "Coat": "Single; moderately long; flat or slightly wavy; silky; and glossy; dense and water-repellent. Moderate setter-like feathering adorns the chest, underbody, backs of the legs, buttocks, and may also be present on the second thigh and underside of the tail. Pasterns have clean outlines to the ground. There is short, soft hair between the toes. Overabundance of coat, or cottony texture, impractical for field work should be penalized.",
+      "General Appearance": "The Field Spaniel is a combination of beauty and utility. It is a well balanced, substantial hunter-companion of medium size, built for activity and endurance in a heavy cover and water. It has a noble carriage; a proud but docile attitude; is sound and free moving. Symmetry, gait, attitude and purpose are more important than any one part."
+    }
+  }
+}

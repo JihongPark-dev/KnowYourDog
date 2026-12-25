@@ -1,0 +1,152 @@
+{
+  "id": "jagdterrier",
+  "status": "verified",
+  "reviewed_by": "JihongPark-dev (owner sign-off after agent line-by-line review, D-012/D-028/D-034)",
+  "reviewed_on": "2026-12-24",
+  "sources": {
+    "fci": {
+      "title": "FCI breed standard No. 103: Deutscher Jagdterrier",
+      "url": "https://www.fci.be/Nomenclature/Standards/103g03-en.pdf"
+    },
+    "akc": {
+      "title": "American Kennel Club: Jagdterrier breed information",
+      "url": "https://www.akc.org/dog-breeds/jagdterrier/"
+    }
+  },
+  "facts": {
+    "origin": {
+      "value": "Germany",
+      "src": [
+        "fci"
+      ],
+      "auto": true
+    },
+    "bred_for": {
+      "value": "Versatile hunting terrier, especially for work underground and flushing",
+      "src": [
+        "fci"
+      ]
+    },
+    "height_cm": {
+      "value": [33.0, 40.0],
+      "src": [
+        "fci"
+      ],
+      "auto": true
+    },
+    "lifespan_years": {
+      "value": [10, 12],
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "weight_kg": {
+      "value": [7.7, 10.0],
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "barking": {
+      "value": "low",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "grooming": {
+      "value": "low",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "energy": {
+      "value": "moderate",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "shedding": {
+      "value": "low",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "trainability": {
+      "value": "moderate",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "temperament": {
+      "value": "Courageous, tough and hard-working; reliable and sociable",
+      "src": [
+        "fci"
+      ]
+    },
+    "coat": {
+      "value": "Dense coat, hard and rough or coarse and smooth; black, dark brown or greyish-black with tan markings",
+      "src": [
+        "fci"
+      ]
+    }
+  },
+  "health": [],
+  "fun_facts": [
+    {
+      "text": "It is pronounced 'Yack Terrier'; 'Jagd' means hunt in German, and it is also called the German Hunt Terrier.",
+      "src": [
+        "akc"
+      ]
+    },
+    {
+      "text": "After World War I a group of hunters split from the Fox-Terrier Club to create a terrier bred only for hunting performance.",
+      "src": [
+        "fci",
+        "akc"
+      ]
+    },
+    {
+      "text": "Its foundation was four black-and-tan terriers given by zoo director Lutz Heck, said to come from pure Fox Terrier lines.",
+      "src": [
+        "fci",
+        "akc"
+      ]
+    },
+    {
+      "text": "Crosses with the Old English Wirehaired Terrier and the Welsh Terrier helped fix its look.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "Its founders wanted a dog that is vocal on the trail and happy in water as well as underground.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "The German Hunting Terrier Club was founded in 1926 and still breeds first for usefulness in the hunt.",
+      "src": [
+        "fci"
+      ]
+    }
+  ],
+  "_review_notes": "W3 2026-12-24: Weight from AKC (FCI gives none). Thin sources (FCI + AKC only, mostly the same history text): 6 fun facts. No health specifics stated.\nAgent review 2026-12-24: 0 fixed, 0 removed, 0 conflicts resolved. All items checked.",
+  "_extracted": {
+    "fci": {
+      "brief historical summary": "After the first World War a group of active hunters separated from the numerically strong Fox-Terrier Club. It was their aim to create a breed, the sole purpose of which would be hunting performance. The experienced hunters and cynologists Rudolf Frieß, Walter Zangenberg and Carl-Erich Grünewald decided to select a black and tan hunting dog in particular suitable for the hunt under the ground. A coincidence came in support of their efforts. A zoo director, Lutz Heck / Hagenberg presented Walter Zangenberg with four black and tan terriers which were said to come from pure-bred Fox-Terrier lines. These dogs became the foundation stock of the German Hunting Terrier. At the time Dr Herbert Lackner joined the founders. After many years of intensive breeding efforts, and through skilful crossings with the Old English Wirehaired Terrier as well as with the Welsh Terrier, they succeeded to fix the appearance of their breed. At the same time they put great emphasis on breeding a multitalented, well trainable, hard, tongue-giving and water-happy dog with an explicit hunting instinct. The German Hunting Terrier Club (Deutscher Jagdterrier-Club e.V.) was founded in 1926. As ever, the breeders continued to value most carefully their breed for its usefulness as a hunting dog, its steadiness of character, its courage and drive.",
+      "temperament": "Courageous and hard, takes pleasure in work, enduring, vital, full of temperament, reliable, sociable and trainable, neither shy nor aggressive.",
+      "general appearance": "A smallish, generally black and tan, compact, well proportioned working hunting dog.",
+      "size and weight": "Height at the withers: Males: 33 to 40 cm. Females: 33 to 40 cm. Weight: Weight in males and females should be according to build, not too light nor too heavy."
+    },
+    "akc_text": {
+      "Summary": "Also known as the Deutscher Jagdterrier, the Jagdterrier is courageous, enduring, vital, full of temperament, reliable, sociable and trainable. He always takes pleasure in his work."
+    }
+  }
+}

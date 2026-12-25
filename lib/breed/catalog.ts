@@ -1,20 +1,23 @@
 import { CUSTOM_MODEL } from './customModel';
 import { IMAGENET_BREEDS, infoFromLabels } from './postprocess';
+import { catalogInfos, mergeBreedLists } from './breedCatalog';
+import { BREED_CATALOG } from './catalogData';
 import type { BreedInfo } from './types';
 
 let cached: BreedInfo[] | null = null;
 
 /**
- * Every breed the app knows: the 118 ImageNet breeds, plus the fine-tuned model's labels when one is installed
- * (392 classes incl. Coton de Tulear, Havanese and designer crosses). Sorted by name, unique by id.
- * Used by the manual breed picker and to look up profiles for a saved dog.
+ * Every breed the app knows (D-033): the breed catalog (AKC, Royal Kennel Club, Canadian Kennel Club and FCI lists +
+ * designer crosses), plus profiles of the 118 ImageNet breeds and the fine-tuned model's labels. The catalog name
+ * wins. Sorted by name, unique by id. Used by the manual breed picker and to look up a saved dog's breeds.
  */
 export function allBreeds(): BreedInfo[] {
   if (cached) return cached;
-  const byId = new Map<string, BreedInfo>();
-  for (const b of IMAGENET_BREEDS) byId.set(b.id, b);
-  if (CUSTOM_MODEL) for (const b of infoFromLabels(CUSTOM_MODEL.labels)) byId.set(b.id, { ...byId.get(b.id), ...b });
-  cached = [...byId.values()].sort((a, b) => a.name.localeCompare(b.name));
+  cached = mergeBreedLists(
+    catalogInfos(BREED_CATALOG),
+    IMAGENET_BREEDS,
+    CUSTOM_MODEL ? infoFromLabels(CUSTOM_MODEL.labels) : [],
+  );
   return cached;
 }
 

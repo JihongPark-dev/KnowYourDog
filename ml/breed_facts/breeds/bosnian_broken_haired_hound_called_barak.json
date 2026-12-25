@@ -1,0 +1,82 @@
+{
+  "id": "bosnian_broken_haired_hound_called_barak",
+  "status": "verified",
+  "reviewed_by": "JihongPark-dev (owner sign-off after agent line-by-line review, D-012/D-028/D-034)",
+  "reviewed_on": "2026-12-24",
+  "sources": {
+    "fci": {
+      "title": "FCI breed standard No. 155: Bosanski Ostrodlaki Gonic-Barak",
+      "url": "https://www.fci.be/Nomenclature/Standards/155g06-en.pdf"
+    }
+  },
+  "facts": {
+    "origin": {
+      "value": "Bosnia",
+      "src": [
+        "fci"
+      ]
+    },
+    "bred_for": {
+      "value": "Tough, persistent scenthound with a loud, high-pitched voice",
+      "src": [
+        "fci"
+      ]
+    },
+    "height_cm": {
+      "value": [46.0, 56.0],
+      "src": [
+        "fci"
+      ],
+      "auto": true
+    },
+    "weight_kg": {
+      "value": [16.0, 24.0],
+      "src": [
+        "fci"
+      ],
+      "auto": true
+    },
+    "temperament": {
+      "value": "Lively, brave and persistent",
+      "src": [
+        "fci"
+      ]
+    },
+    "coat": {
+      "value": "Long, hard, shaggy coat with a dense undercoat; wheaten, reddish yellow, earthy grey or blackish, often with white",
+      "src": [
+        "fci"
+      ]
+    }
+  },
+  "health": [],
+  "fun_facts": [
+    {
+      "text": "The FCI first registered it on 19 June 1965 under the name Illyrian Hound.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "A later standard renamed it the Bosnian Broken-Haired Hound, called Barak.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "Bushy eyebrows give it a serious, stern look, though it is described as playful too.",
+      "src": [
+        "fci"
+      ]
+    }
+  ],
+  "_review_notes": "B00 writer 2026-12-24 (Phase B, FCI-only): sizes kept (FCI height 46-56 cm with females a little smaller; weight 16-24 kg). Thin history: 3 fun facts. No AKC page, so lifespan left out (D-028); levels left out (no AKC/RKC ratings). Agent review 2026-12-24 (R-B00): 0 fixed, 0 removed, 0 conflicts resolved. Height [46, 56] and weight [16, 24] match; fun facts check out.",
+  "_extracted": {
+    "fci": {
+      "brief historical summary": "This breed was registered with the F.C.I. on the 19th June 1965, under Standard n° 155 and under the name of Illyrian Hound. In the present standard, apart from a few complements and corrections, the name of the breed is changed to « Bosnian Broken-Haired Hound - called Barak ».",
+      "temperament": "Lively temperament, courageous and persistant dog. HEAD General appearance: Seen in profile the occipital protuberance well pronounced, the forehead slightly convex, moderate stop, nasal bridge straight. Muzzle in rectangle shape, covered with a bushy moustache and beard. Seen from above the head is of medium width narrowing towards the nose. The muzzle is a little longer than the skull. The total length of the head is about 20 to 25 cm. CRANIAL REGION: Skull: Superciliary arches very pronounced. Frontal furrow reveals itself to the touch as moderately developed. Stop: In gentle slope. FACIAL REGION: Nose: Large, nostrils well developed, black or dark brown. Muzzle: Strong, long, deep, wider at the base, narrowing towards the nose. Lips: Tight and somewhat thick. Jaws/Teeth: Teeth strong; scissor bite, dentition complete. EYES: Large, oval, chestnut brown, intelligent and playful expression. EARS: Leathers moderately high set, medium long and broad. Pendulous, quite thick, getting finer and rounded at their tip.",
+      "general appearance": "Robust dog; its coat is long and shaggy; head long and moderately broad, eyebrows pronounced and bushy. The expression serious, severe but playful. The basic colour is reddish-yellow or earthy grey with white markings on the lower parts.",
+      "size and weight": "Height at the withers: From 46 to 56 cm, ideal height 52 cm. The females are little smaller. Weight: From 16 to 24 kg, ideal weight 20 kg."
+    }
+  }
+}

@@ -1,0 +1,171 @@
+{
+  "id": "braque_francais_pyrenean",
+  "status": "verified",
+  "reviewed_by": "JihongPark-dev (owner sign-off after agent line-by-line review, D-012/D-028/D-034)",
+  "reviewed_on": "2026-12-24",
+  "sources": {
+    "fci": {
+      "title": "FCI breed standard No. 134: Braque Français - Type Pyrenees",
+      "url": "https://www.fci.be/Nomenclature/Standards/134g07-en.pdf"
+    },
+    "ckc": {
+      "title": "Canadian Kennel Club: Braque Français (Pyrenean type) breed information",
+      "url": "https://www.ckc.ca/en/breed/pyrenees-braque-francais/"
+    },
+    "akc": {
+      "title": "American Kennel Club: Braque Français (Pyrenean type) breed information",
+      "url": "https://www.akc.org/dog-breeds/braque-francais-pyrenean/"
+    }
+  },
+  "facts": {
+    "origin": {
+      "value": "France",
+      "src": [
+        "fci"
+      ],
+      "auto": true
+    },
+    "bred_for": {
+      "value": "Pointing dog, bred for rugged mountain hunting",
+      "src": [
+        "fci",
+        "akc"
+      ]
+    },
+    "height_cm": {
+      "value": [49.0, 58.0],
+      "src": [
+        "fci"
+      ],
+      "auto": true
+    },
+    "lifespan_years": {
+      "value": [12, 15],
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "weight_kg": {
+      "value": [18.1, 24.9],
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "barking": {
+      "value": "moderate",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "grooming": {
+      "value": "low",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "energy": {
+      "value": "high",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "shedding": {
+      "value": "moderate",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "trainability": {
+      "value": "moderate",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "temperament": {
+      "value": "Gentle, friendly and sociable",
+      "src": [
+        "akc"
+      ]
+    },
+    "coat": {
+      "value": "Short, soft coat, finer and shorter than the Gascony type's",
+      "src": [
+        "fci",
+        "akc"
+      ]
+    }
+  },
+  "health": [],
+  "fun_facts": [
+    {
+      "text": "It was bred to hunt the rugged, dry Pyrenees mountains along the border of France and Spain.",
+      "src": [
+        "akc"
+      ]
+    },
+    {
+      "text": "There are two Braque Français types, Gascony and Pyrenean; the smaller Pyrenean is the more popular, and is today France's most popular French pointing dog.",
+      "src": [
+        "akc"
+      ]
+    },
+    {
+      "text": "The Braque Français is said to come from the Old Spanish Pointer and the extinct Southern Hound, and has existed since the 15th century.",
+      "src": [
+        "akc"
+      ]
+    },
+    {
+      "text": "The AKC calls the Braque Français the common ancestor of all of today's shorthaired pointing breeds.",
+      "src": [
+        "akc"
+      ]
+    },
+    {
+      "text": "When a search for the original dogs began in the late 1800s, two varieties turned up, and the first breed club gave each its own standard.",
+      "src": [
+        "akc"
+      ]
+    },
+    {
+      "text": "Hunters bred the Pyrenean type to be a leaner, faster version of the classic heavy Braque Français.",
+      "src": [
+        "akc"
+      ]
+    },
+    {
+      "text": "It has a natural instinct to retrieve and loves the water.",
+      "src": [
+        "akc"
+      ]
+    },
+    {
+      "text": "The Canadian Kennel Club traces it to dogs that pointed game around the Mediterranean as early as the 1300s.",
+      "src": [
+        "ckc"
+      ]
+    }
+  ],
+  "_extracted": {
+    "fci": {
+      "general appearance": "Rustic dog, not heavy but sufficiently muscled. Skin tighter than that of the Gascogne type.",
+      "coat": "Hair: Finer and shorter than that of the Gascogne Type.",
+      "size and weight": "Male: 51 - 58 cm. Female: 49 - 56 cm."
+    },
+    "ckc_text": {
+      "Summary": "The Braque Français (French Pointer) is believed to have derived from dogs used to point game in the Mediterranean region as early as the 1300s.",
+      "Origin": "The Braque Français (French Pointer) is believed to have derived from dogs used to point game in the Mediterranean region as early as the 1300s."
+    },
+    "akc_text": {
+      "Summary": "The Braque Francais Pyrenean is a rustic breed and hails from France. In English, he is the French Pointing Dog Pyrenean Type."
+    }
+  },
+  "_review_notes": "W2 writer 2026-12-24: thin sources (FCI standard only lists differences from the Gascogne type; CKC one sentence). No coat colour stated in cited sources.\nAgent review 2026-12-24: 0 fixed, 0 removed, 0 conflicts resolved. all items checked against sources; no changes"
+}

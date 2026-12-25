@@ -1,0 +1,166 @@
+{
+  "id": "slovensky_cuvac",
+  "status": "verified",
+  "reviewed_by": "JihongPark-dev (owner sign-off after agent line-by-line review, D-012/D-028/D-034)",
+  "reviewed_on": "2026-12-24",
+  "sources": {
+    "fci": {
+      "title": "FCI breed standard No. 142: Slovenský Cuvac",
+      "url": "https://www.fci.be/Nomenclature/Standards/142g01-en.pdf"
+    },
+    "akc": {
+      "title": "American Kennel Club: Slovensky Cuvac breed information",
+      "url": "https://www.akc.org/dog-breeds/slovensky-cuvac/"
+    }
+  },
+  "facts": {
+    "origin": {
+      "value": "Slovakia",
+      "src": [
+        "fci",
+        "akc"
+      ]
+    },
+    "bred_for": {
+      "value": "Mountain sheepdog and guard dog for farms and borders",
+      "src": [
+        "fci"
+      ]
+    },
+    "weight_kg": {
+      "value": [31.0, 44.0],
+      "src": [
+        "fci"
+      ],
+      "auto": true
+    },
+    "lifespan_years": {
+      "value": [11, 13],
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "height_cm": {
+      "value": [59, 70],
+      "src": [
+        "fci"
+      ]
+    },
+    "barking": {
+      "value": "low",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "grooming": {
+      "value": "low",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "energy": {
+      "value": "moderate",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "shedding": {
+      "value": "high",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "trainability": {
+      "value": "moderate",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "temperament": {
+      "value": "Vigilant, fearless, faithful and lively",
+      "src": [
+        "akc"
+      ]
+    },
+    "coat": {
+      "value": "Dense, wavy white coat over a fine undercoat; males carry a striking mane",
+      "src": [
+        "fci"
+      ]
+    }
+  },
+  "health": [],
+  "fun_facts": [
+    {
+      "text": "By old tradition it is bred only in white, so shepherds can tell it from wild animals at night.",
+      "src": [
+        "akc"
+      ]
+    },
+    {
+      "text": "Its name comes from the Slovak word for 'to hear', a nod to its constant alertness.",
+      "src": [
+        "akc"
+      ]
+    },
+    {
+      "text": "It is always ready to drive off intruders, even bears and wolves.",
+      "src": [
+        "akc"
+      ]
+    },
+    {
+      "text": "Free Slovak mountain people guarded the frontiers and paid their dues in sheep's cheese, always working with these dogs.",
+      "src": [
+        "fci",
+        "akc"
+      ]
+    },
+    {
+      "text": "Holidaymakers buying cheese from mountain farmers fell for the fluffy puppies and carried the breed down to the lowlands.",
+      "src": [
+        "fci",
+        "akc"
+      ]
+    },
+    {
+      "text": "Its Czechoslovak stud book was started by Professor Anton Hruza, of the veterinary college in Brno.",
+      "src": [
+        "fci",
+        "akc"
+      ]
+    },
+    {
+      "text": "Besides guarding sheep and cattle, it was used to drive poultry and other farm animals to pasture.",
+      "src": [
+        "fci",
+        "akc"
+      ]
+    },
+    {
+      "text": "It is also known as the Tatra Chuvach, and it has lived in Slovakia's Tatra Mountains for centuries.",
+      "src": [
+        "akc",
+        "fci"
+      ]
+    }
+  ],
+  "_review_notes": "W5 2026-12-24: height switched from AKC to FCI (dogs 62-70, bitches 59-65 cm); weight kept FCI (dogs 36-44, bitches 31-37 kg). Origin tidied from \"Slovakian Republik\". Agent review 2026-12-24: 1 fixed, 0 removed, 0 conflicts resolved. Tatra Chuvach fun fact no longer claims the name comes from the mountains (not stated). Sizes FCI 59-70 cm, 31-44 kg verified.",
+  "_extracted": {
+    "fci": {
+      "brief historical summary": "The breed group of white mountain dogs is derived from Arctic wolves, whose remains from pre-ice age have been preserved in the mountainous regions of Europe to the edge of the glaciers. These are the north slopes of the Caucasus, the Balkans, specially the Rodope mountains, the Carpathians, specially the Tatra, the northern slopes of the Abruzzi and Alps and finally the Pyrenees. In these colder and damper areas, the alleged type of mountain dog is also accompanied by remains of flora and fauna whose nearest location were still found in Scandinavia by the Swedish explorer Wahlenberg. A similar connection with Nordic domestic animals we can, for example, find in the Tatra and Carpathian region with the Huzul horse, whose nearest relation is the Gudbrandstal horse. So it is with the Tatra Chuvach, whose Nordic analogy is the Pomeranian Shepherd dog (Pommernscher Hütehund) and others. Slovak alpine farming has a very ancient tradition. The Tatra Chuvach, together with the mountain sheep, the Huzul horse and the typical mountain inhabitants, form the basis for an economy which assumes the utilization of the pastures through animal husbandry. St-FCI n°142/ 04.06.1996 The Slovak mountain people were largely free people, not suppressed by medieval forced labour, which protected the frontiers and paid its dues merely in the form of “sheep’s cheese”. Their organization was called “Wallachischer Bund (Union)” (Valasski Opasek), whose centre (until the repeal of forced labour) was in K",
+      "temperament": "He is boundlessly faithful and courageous, always ready to fight off any intruder, be it even bears and wolves. In order to distinguish him from wild beasts in the night, he is, according to ancient tradition, only bred in white.",
+      "general appearance": "The Tatra Chuvach’s breed characteristics conform in type with those of a mountain dog of firm constitution, impressive appearance and thick white coat. He has a strong bone, a lively temperament and is vigilant, fearless and alert. For centuries he has been accustomed to the harsh climate of the Slovakian mountains, especially the Tatra mountains. His format is well within the shape of a moderate rectangle, the body resting on strong rather high limbs. His vigilance and alertness helped to give him his name, as the Slovak word “Cuvat” means to hear.",
+      "size and weight": "Height at the withers: Dogs: 62 to 70 cm. Females: 59 to 65 cm. Weight: Dogs: 36 to 44 kg. Females: 31 to 37 kg. MEASURMENTS: Dogs Bitches Length of head (average) 25 to 28 cm 23 to 26 cm. Length of cranial region 13 to 15 cm 12 to 14 cm. Length of facial region 12 to 14 cm 11 to 13 cm. Height at sternum level 33 to 37 cm 30 to 35 cm. Depth of chest 30 to 34 cm 25 to 30 cm. Length of body 69 to 76 cm 60 to 72 cm. St-FCI n°142/ 04.06.1996 Length of ribcage 40 to 47 cm 37 to 44 cm. Girth of chest behind shoulder 70 to 83 cm 68 to 72 cm. Girth of chest at last floating rib 60 to 70 cm 56 to 65 cm. Angulation of joints: Shoulder joint: 107 degrees. Elbow joint: 145 degrees. Hip joint: 90 degrees. Stifle joint: 110 degrees."
+    },
+    "akc_text": {
+      "Summary": "The Slovensky Cuvac is boundlessly faithful and courageous and always ready to fight off any intruder, even if they are bears and wolves. In order to distinguish him from wild animals in the night, he is, according to ancient tradition, only bred in white."
+    }
+  }
+}

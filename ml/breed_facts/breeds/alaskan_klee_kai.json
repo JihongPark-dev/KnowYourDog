@@ -1,0 +1,159 @@
+{
+  "id": "alaskan_klee_kai",
+  "status": "verified",
+  "reviewed_by": "JihongPark-dev (owner sign-off after agent line-by-line review, D-012/D-028/D-034)",
+  "reviewed_on": "2026-12-24",
+  "sources": {
+    "akc": {
+      "title": "American Kennel Club: Alaskan Klee Kai breed information",
+      "url": "https://www.akc.org/dog-breeds/alaskan-klee-kai/"
+    }
+  },
+  "facts": {
+    "lifespan_years": {
+      "value": [13, 16],
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "height_cm": {
+      "value": [30.5, 43.2],
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "barking": {
+      "value": "moderate",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "grooming": {
+      "value": "moderate",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "energy": {
+      "value": "moderate",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "shedding": {
+      "value": "moderate",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "trainability": {
+      "value": "moderate",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "origin": {
+      "value": "United States (Alaska)",
+      "src": [
+        "akc"
+      ]
+    },
+    "bred_for": {
+      "value": "Companion dog, a smaller version of the Alaskan Husky",
+      "src": [
+        "akc"
+      ]
+    },
+    "weight_kg": {
+      "value": [2.7, 11.3],
+      "src": [
+        "akc"
+      ]
+    },
+    "temperament": {
+      "value": "Alert, energetic and curious; reserved with strangers",
+      "src": [
+        "akc"
+      ]
+    },
+    "coat": {
+      "value": "Double coat (short dense undercoat, longer guard hairs) in black, gray or red with white, with a symmetrical facial mask",
+      "src": [
+        "akc"
+      ]
+    }
+  },
+  "health": [
+    {
+      "condition": "Recommended health screening",
+      "note": "Responsible breeders screen breeding dogs for patellar luxation, autoimmune thyroiditis, heart murmurs, eye disorders and Factor VII deficiency. Ask the breeder for results.",
+      "src": [
+        "akc"
+      ]
+    }
+  ],
+  "fun_facts": [
+    {
+      "text": "The name \"Klee Kai\" was built from Alaskan Athabaskan words meaning \"little dog.\"",
+      "src": [
+        "akc"
+      ]
+    },
+    {
+      "text": "Linda Spurlin and her family started developing the breed in Alaska in the early 1970s as a companion-sized Alaskan Husky.",
+      "src": [
+        "akc"
+      ]
+    },
+    {
+      "text": "Klee Kai \"talk\" with howls, grumbles, yodels, purrs and chirps.",
+      "src": [
+        "akc"
+      ]
+    },
+    {
+      "text": "They are clever escape artists that may dig, climb, squeeze through gaps or even open gates and crates.",
+      "src": [
+        "akc"
+      ]
+    },
+    {
+      "text": "The coat tends to repel dirt, so many need bathing just a few times a year, and they lack the usual doggy smell.",
+      "src": [
+        "akc"
+      ]
+    },
+    {
+      "text": "The undercoat is blown twice a year, and owners joke that each shed lasts six months.",
+      "src": [
+        "akc"
+      ]
+    },
+    {
+      "text": "The breed name has no plural \"s\": one dog or ten are all Alaskan Klee Kai.",
+      "src": [
+        "akc"
+      ]
+    },
+    {
+      "text": "Some Klee Kai do therapy and service work, including diabetic and gluten detection.",
+      "src": [
+        "akc"
+      ]
+    }
+  ],
+  "_extracted": {
+    "akc_text": {
+      "Summary": "The Alaskan Klee Kai is a small-sized companion dog that is alert, energetic, and curious, yet reserved with unfamiliar people and situations. They come in three different sizes.",
+      "General Appearance": "The Alaskan Klee Kai is a small-sized companion dog that is alert, energetic, and curious, yet reserved with unfamiliar people and situations. T"
+    }
+  },
+  "_review_notes": "W1 2026-12-24: weight added from AKC (6-25 lb, both sexes). AKC height covers its three sizes (summary says the breed comes in three sizes); one both-sex range is given, so kept. Health from AKC breed page only. Agent review 2026-12-24: 1 fixed, 0 removed, 0 conflicts resolved. Fun fact on detection work no longer overstates the AKC text."
+}

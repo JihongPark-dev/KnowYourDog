@@ -1,0 +1,76 @@
+{
+  "id": "serbian_tricolour_hound",
+  "status": "verified",
+  "reviewed_by": "JihongPark-dev (owner sign-off after agent line-by-line review, D-012/D-028/D-034)",
+  "reviewed_on": "2026-12-24",
+  "sources": {
+    "fci": {
+      "title": "FCI breed standard No. 229: Srpski Trobojni Gonic",
+      "url": "https://www.fci.be/Nomenclature/Standards/229g06-en.pdf"
+    }
+  },
+  "facts": {
+    "origin": {
+      "value": "Serbia",
+      "src": [
+        "fci"
+      ]
+    },
+    "bred_for": {
+      "value": "Scent hound",
+      "src": [
+        "fci"
+      ],
+      "auto": true
+    },
+    "height_cm": {
+      "value": [44, 55],
+      "src": [
+        "fci"
+      ],
+      "auto": true
+    },
+    "coat": {
+      "value": "Short, glossy coat with good undercoat; red with a black saddle and white on the head, neck and chest",
+      "src": [
+        "fci"
+      ]
+    },
+    "temperament": {
+      "value": "Devoted, kind and lively; dependable and tenacious",
+      "src": [
+        "fci"
+      ]
+    }
+  },
+  "health": [],
+  "fun_facts": [
+    {
+      "text": "Until 1946 it was considered just a variety of the Serbian Hound; then it was recognised as a breed of its own.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "It was presented to dog experts at the Belgrade International Dog Show in June 1950.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "The FCI recognised it in 1961 under the name tricoloured Yugoslav scent hound.",
+      "src": [
+        "fci"
+      ]
+    }
+  ],
+  "_review_notes": "Phase B (FCI-only) draft 2026-12-24: levels only from RKC bands, lifespan left out (D-028). Thin FCI history: 3 fun facts. Agent review 2026-12-24: 0 fixed, 0 removed, 0 conflicts resolved. All facts, sizes and fun facts checked against FCI text.",
+  "_extracted": {
+    "fci": {
+      "brief historical summary": "The tricoloured scent hound has the same origins as the other Balkan scent hounds. In 1946 the theory that this breed was merely a variety of the Serbian scent hound was refuted; it was granted breed status and a first standard was drawn up. This breed was shown to cynological circles at the Belgrade International Dog Show on June 7th and 8th 1950. The F.C.I. recognised the breed and published the standard for the tricoloured Yugoslav scent hound on July 25th, 1961.",
+      "temperament": "Devoted, kind, lively temperament; dependable, showing remarkable tenacity.",
+      "general appearance": "Medium sized dog of robust constitution. Full of character, it is lively and energetic.",
+      "size and weight": "Height at withers: Males: 45 -55 cm, ideal height 51 cm. Females: 44 -54 cm, ideal height 49 cm."
+    }
+  }
+}

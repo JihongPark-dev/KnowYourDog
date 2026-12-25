@@ -1,0 +1,238 @@
+{
+  "id": "cesky_terrier",
+  "status": "verified",
+  "reviewed_by": "JihongPark-dev (owner sign-off after agent line-by-line review, D-012/D-028/D-034)",
+  "reviewed_on": "2026-12-24",
+  "sources": {
+    "fci": {
+      "title": "FCI breed standard No. 246: Ceský Terier",
+      "url": "https://www.fci.be/Nomenclature/Standards/246g03-en.pdf"
+    },
+    "rkc": {
+      "title": "The Royal Kennel Club: Cesky Terrier breed information",
+      "url": "https://www.royalkennelclub.com/search/breeds-a-to-z/breeds/terrier/cesky-terrier/"
+    },
+    "ckc": {
+      "title": "Canadian Kennel Club: Cesky Terrier breed information",
+      "url": "https://www.ckc.ca/en/breed/cesky-terrier/"
+    },
+    "akc": {
+      "title": "American Kennel Club: Cesky Terrier breed information",
+      "url": "https://www.akc.org/dog-breeds/cesky-terrier/"
+    }
+  },
+  "facts": {
+    "origin": {
+      "value": "Czech Republic",
+      "src": [
+        "fci"
+      ],
+      "auto": true
+    },
+    "bred_for": {
+      "value": "Terrier once used to hunt foxes and badgers; now mainly a companion",
+      "src": [
+        "fci"
+      ]
+    },
+    "lifespan_years": {
+      "value": [12, 15],
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "height_cm": {
+      "value": [25.0, 32.0],
+      "src": [
+        "fci"
+      ]
+    },
+    "weight_kg": {
+      "value": [6.0, 10.0],
+      "src": [
+        "fci"
+      ]
+    },
+    "barking": {
+      "value": "moderate",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "grooming": {
+      "value": "low",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "energy": {
+      "value": "moderate",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "shedding": {
+      "value": "low",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "trainability": {
+      "value": "moderate",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "temperament": {
+      "value": "Calm, cheerful and easy to train; reserved with strangers",
+      "src": [
+        "fci"
+      ]
+    },
+    "coat": {
+      "value": "Long, fine, silky, slightly wavy coat, clipped on the body; grey-blue or light coffee-brown",
+      "src": [
+        "fci"
+      ]
+    }
+  },
+  "health": [
+    {
+      "condition": "Recommended health tests (US breed club)",
+      "note": "The AKC breed page lists these recommended tests: patella evaluation, cardiac exam, eye exam by an ophthalmologist and dentition exam. Ask the breeder for results.",
+      "src": [
+        "akc"
+      ]
+    },
+    {
+      "condition": "Scotty cramp",
+      "note": "A neurological condition that causes spasms affecting movement; commonly reported in the breed and not life-threatening, per the AKC page.",
+      "src": [
+        "akc"
+      ]
+    },
+    {
+      "condition": "Patellar luxation",
+      "note": "Slipped stifles; listed among the breed's possible inherited problems.",
+      "src": [
+        "akc"
+      ]
+    },
+    {
+      "condition": "Heart and eye disease",
+      "note": "Cardiac problems, progressive retinal atrophy and cataracts are listed among the breed's possible inherited problems.",
+      "src": [
+        "akc"
+      ]
+    }
+  ],
+  "fun_facts": [
+    {
+      "text": "Czech geneticist František Horák created the breed from 1949 by crossing a Sealyham Terrier with a Scottish Terrier.",
+      "src": [
+        "fci",
+        "rkc"
+      ]
+    },
+    {
+      "text": "Horák wanted one dog that could go to ground like a terrier, hunt in packs like a hound and be as gentle at home as a retriever.",
+      "src": [
+        "akc"
+      ]
+    },
+    {
+      "text": "The Czech Republic counts the Cesky Terrier as its national dog.",
+      "src": [
+        "akc",
+        "rkc"
+      ]
+    },
+    {
+      "text": "Grey-blue Ceskys are born black and only settle into their adult grey shade by about 3 years old.",
+      "src": [
+        "akc",
+        "fci"
+      ]
+    },
+    {
+      "text": "Unlike most terriers, whose coats are hand-stripped, the Cesky has its body coat clipped.",
+      "src": [
+        "rkc",
+        "ckc"
+      ]
+    },
+    {
+      "text": "It was bred with a slimmer chest and a smaller head than both parent breeds so it could follow vermin underground more easily.",
+      "src": [
+        "ckc"
+      ]
+    },
+    {
+      "text": "The breed is rare: the AKC page counts only about 600 living in America.",
+      "src": [
+        "akc"
+      ]
+    },
+    {
+      "text": "In its home country the Cesky Terrier has appeared on postage stamps.",
+      "src": [
+        "akc"
+      ]
+    }
+  ],
+  "_extracted": {
+    "fci": {
+      "brief historical summary": "The Czech Terrier is the result of an appropriate crossbreeding between a Sealyham Terrier dog and a Scotch Terrier bitch, with the aim to develop a light, short legged, well pigmented hunting Terrier, with practical drop ears, easy to groom and easy to train. In 1949 Mr. Frantisek Hork from Kl novice near Prague started to improve the breed by fixing their characteristics. In 1959 these dogs were shown for the first time, and the breed was finally recognized by the FCI in 1963.",
+      "temperament": "Balanced, non-aggressive, pleasant and cheerful companion, easy to train; somewhat reserved towards strangers; of calm and kind disposition. HEAD Shaped like a long, blunt, not too broad wedge, the plane of the forehead forming a distinctive breaking with the bridge of the nose. CRANIAL REGION: Skull: Not too broad between the ears and tapering moderately towards the supraorbital ridges. Occipital protuberance easy to palpate; cheek bones moderately prominent. Frontal furrow only slightly marked. Stop: Not accentuated but apparent. FACIAL REGION: Nose: Dark and well developed. It should be black on Terriers with a grey-blue coat and liver-coloured on light-coffee brown Terriers. Nasal bridge: Straight. Jaws/teeth: Strong jaws. Scissors or level bite; complete dentition (the absence of the 2 M3 in the lower jaw not being penalized). Teeth strong, regularly aligned and set square to the jaw. Lips: Relatively thick, fitting neatly. Cheeks: Cheek bones not too prominent. EYES: Of medium size, slightly deep set, with a friendly expression; well covered by the overhanging eyebrows. Brown or dark brown in grey-blue coated dogs, light brown in light-coffee-brown dogs. Eyelids black in grey-blue dogs, liver-colour in light-coffee-brown dogs. EARS: Of medium size, dropping in such a way as to well cover the orifice. Set on rather high and falling flat along the cheeks. Shaped like a triangle, with the shorter side of the triangle at the fold of the ear. St-FCI n°246/20.01.1998",
+      "general appearance": "Short legged, long haired, well made and well muscled Terrier with smallish drop ears, of a rectangular format. IDEAL MEASURES: Male Female Height at withers 29 cm 27 cm Length of skull 21 cm 20 cm Width of skull 10 cm 9 cm Girth of thorax (behind elbows) 45 cm 44 cm Length of body 43 cm 40cm St-FCI n°246/20.01.1998"
+    },
+    "rkc": {
+      "Size": "Small",
+      "Exercise": "Up to 1 hour per day",
+      "Grooming": "More than once a week",
+      "Coat length": "Medium",
+      "Sheds": "Yes",
+      "Lifespan": "Over 12 years",
+      "Town or country": "Either"
+    },
+    "rkc_text": [
+      "The Cesky Terrier is the national dog of the Czechia and was developed by geneticist František Horák through the crossing of Scottish Terriers with Sealyhams. This is a relatively new breed, Mr Horák starting his breeding programme in the late 1940s. The Cesky Terrier was recognised by the FCI in 1963 and by The Kennel Club in 1990.",
+      "The Cesky has a gentle manner with people, but is still capable of seeing off vermin. Unlike many of the trimmed terriers which have hand stripped wiry coats, the Cesky has his body coat clipped.",
+      "Dogs originally bred and used for hunting vermin. 'Terrier' comes from the Latin word Terra, meaning earth. This hardy collection of dogs were selectively bred to be extremely brave and tough, and to pursue fox, badger, rat and otter (to name but a few) above and below ground. Dogs of terrier type have been known here since ancient times, and as early as the Middle Ages, these game breeds were portrayed by writers and painters.",
+      "Category 0: Breeds with no NBS colour registration options. Read more about Colour Watch.",
+      "Non-breed-standard colour means that the colour is not accepted within the breed standard and whilst some dogs within the breed may be this colour it is advised to only select a dog that fits within the breed standards for all points.",
+      "Colour is only one consideration when picking a breed or individual dog, health and temperament should always be a priority over colour.",
+      "This breed can be affected by conformational concerns, more information can be found here",
+      "You can also view the inbreeding coefficient calculation for a puppy's parents, or for a dog you're thinking of breeding from.",
+      "You can read more about the breeding for health framework here, and watch this space as we update and progress this framework to apply to your breed",
+      "There are not currently any additional breed specific restrictions in place for this breed.",
+      "Looking for a Cesky Terrier? Explore our list of puppies and rescue dogs for sale near you.",
+      "Use our Find a Club service to locate a breed club who can offer support and advice for the breed you're interested in.",
+      "The Royal Kennel Club's Find a Puppy service connects you with breeders who have puppies available. Search our register, and let's help you find your new best friend.",
+      "At Royal Kennel Club Pet Insurance, we want you to focus on getting the best possible treatment for your dog without worrying about the cost."
+    ],
+    "ckc_text": {
+      "Summary": "Sometimes known as the Bohemian or Czech Terrier, the Cesky (chess-key) is of rather recent origin, having been developed by Czechoslovakian geneticist Frantisek Horak around 1949.",
+      "Origin": "Czechoslovakian geneticist Frantisek Horak wanted a breed of terrier that would work well in the open field as well as go to ground so he crossed the Scottish and Sealyham Terriers to create the Cesky Terrier in 1949. Also known as the Bohemian or Czech Terrier, the Cesky was developed with a narrower chest and smaller head than its two ancestors to allow it to go to ground after vermin more easily. It was recognized by the Fédération Cynologique Internationale (FCI) in 1963 and is now finding friends on this continent.",
+      "Temperament": "The Cesky has a calm disposition and is not prone to excessive barking. He is usually attentive and obedient. Though not aggressive, the Cesky makes a good watchdog.",
+      "Activity Level": "Though game and relatively fearless, the Cesky is not a hyper breed. They enjoy regular activity but their small size makes it easy to meet their exercise requirements.",
+      "Coat": "The coat is soft and silky.",
+      "Colour": "Black, Brown, Chocolate, Grey, Grey blue",
+      "Grooming": "The grooming style is similar to that of the Sealyham but unlike the Sealy whose coat is hand-stripped, the Cesky is clipped or scissored.",
+      "Training, Socialization & Breed Specific Traits": "A relatively healthy breed. Just regular maintenance such as nail care, ear care and tooth cleaning."
+    },
+    "akc_text": {
+      "Summary": "The Cesky Terrier, national dog of the Czech Republic, is a clever and adventurous playmate for kids and an eager walking buddy for the folks. They are tenacious at work, but a little more laid back and tractable than the usual terrier.",
+      "Coat": "Long, fine but slight texture. Furnishings slightly wavy with a silky gloss. Shorter hair can have more curl. Not overdone with too much furnishings.",
+      "General Appearance": "The Cesky Terrier was developed to be a well-muscled, short legged and well-pigmented igh-qunting terrier that could be worked in packs. The Cesky Terrier has natural drop ears and a natural tail. The Cesky is longer than it is tall and has a topline that rises slightly higher over the loin and rump. It sports a soft, long, silky coat in shades of gray from charcoal to platinum. The correct coat is clipped to emphasize a slim impression. The hallmarks of the breed should be unique unto itself with a lean body and graceful movement.",
+      "Color": "All puppies are born black, or black and tan. In mature dogs, 3 years or older, the correct color is any shade of gray from charcoal to platinum gray. Black may appear on the head, ears, feet and tail. White, brown and yellow markings are permitted on the head, beard, cheeks, neck, chest, limbs and around the vent. A white collar or white tip is permitted on the tail. The base color must always be predominant."
+    }
+  },
+  "_review_notes": "W2 writer 2026-12-24: height_cm and weight_kg switched from AKC to FCI (25-32 cm, 6-10 kg).\nAgent review 2026-12-24: 2 fixed, 0 removed, 1 conflicts resolved. coat colour: FCI (grey-blue or light coffee-brown) wins over AKC grey-only; puppy-colour fun fact limited to the grey-blue variety"
+}

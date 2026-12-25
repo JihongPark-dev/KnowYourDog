@@ -1,0 +1,229 @@
+{
+  "id": "pharaoh_hound",
+  "status": "verified",
+  "reviewed_by": "JihongPark-dev (owner sign-off after agent line-by-line review, D-012/D-028/D-034)",
+  "reviewed_on": "2026-12-24",
+  "sources": {
+    "fci": {
+      "title": "FCI breed standard No. 248: Pharaoh Hound",
+      "url": "https://www.fci.be/Nomenclature/Standards/248g05-en.pdf"
+    },
+    "rkc": {
+      "title": "The Royal Kennel Club: Pharaoh Hound breed information",
+      "url": "https://www.royalkennelclub.com/search/breeds-a-to-z/breeds/hound/pharaoh-hound/"
+    },
+    "ckc": {
+      "title": "Canadian Kennel Club: Pharaoh Hound breed information",
+      "url": "https://www.ckc.ca/en/breed/pharaoh-hound/"
+    },
+    "akc": {
+      "title": "American Kennel Club: Pharaoh Hound breed information",
+      "url": "https://www.akc.org/dog-breeds/pharaoh-hound/"
+    }
+  },
+  "facts": {
+    "origin": {
+      "value": "Malta",
+      "src": [
+        "fci"
+      ]
+    },
+    "bred_for": {
+      "value": "Rabbit-hunting hound that uses sight, scent and hearing",
+      "src": [
+        "fci",
+        "akc"
+      ]
+    },
+    "lifespan_years": {
+      "value": [12, 14],
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "height_cm": {
+      "value": [53.0, 63.5],
+      "src": [
+        "fci"
+      ]
+    },
+    "weight_kg": {
+      "value": [20.4, 24.9],
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "barking": {
+      "value": "moderate",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "grooming": {
+      "value": "low",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "energy": {
+      "value": "high",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "shedding": {
+      "value": "moderate",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "trainability": {
+      "value": "high",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "temperament": {
+      "value": "Friendly, playful and affectionate; alert and smart",
+      "src": [
+        "fci"
+      ]
+    },
+    "coat": {
+      "value": "Short, glossy coat in tan or rich tan, ideally with a white tail tip; small white marks allowed",
+      "src": [
+        "fci"
+      ]
+    }
+  },
+  "health": [
+    {
+      "condition": "Recommended health tests (AKC)",
+      "note": "The AKC breed page lists these recommended tests for the breed: Patella Evaluation; Hip Evaluation; Ophthalmologist Evaluation; Thyroid Evaluation. Ask the breeder for results.",
+      "src": [
+        "akc"
+      ]
+    },
+    {
+      "condition": "Cancers",
+      "note": "The breed club's health chair, quoted by the AKC, says hemangiosarcoma, mast cell tumours and mammary cancer are the most common cancers; some are likely age-related.",
+      "src": [
+        "akc"
+      ]
+    },
+    {
+      "condition": "Allergies",
+      "note": "The CKC notes thinner-than-average skin can make the breed prone to allergies.",
+      "src": [
+        "ckc"
+      ]
+    }
+  ],
+  "fun_facts": [
+    {
+      "text": "It is known as the 'Blushing Dog' because its face flushes when it is happy or excited; about 3,000 years ago an admirer compared that glow to a god's.",
+      "src": [
+        "akc"
+      ]
+    },
+    {
+      "text": "Phoenician traders are thought to have brought these hounds to Malta and Gozo, where the breed stayed pure for nearly 2,000 years.",
+      "src": [
+        "akc",
+        "ckc"
+      ]
+    },
+    {
+      "text": "Malta named it the national hound in 1979.",
+      "src": [
+        "akc"
+      ]
+    },
+    {
+      "text": "Unlike most sighthounds it also hunts by scent, and it relies heavily on its ears when working close.",
+      "src": [
+        "ckc",
+        "fci"
+      ]
+    },
+    {
+      "text": "It got the name Pharaoh Hound because it resembles Anubis, the Egyptian dog-headed god.",
+      "src": [
+        "ckc"
+      ]
+    },
+    {
+      "text": "Dogs that look like it appear on ancient Egyptian tombs, and mummified dogs found there closely resemble the modern breed.",
+      "src": [
+        "rkc",
+        "akc"
+      ]
+    },
+    {
+      "text": "Even a well-trained Pharaoh often won't come back once loose, so it should never be off lead in open areas.",
+      "src": [
+        "akc"
+      ]
+    },
+    {
+      "text": "It has no doggy odour, even when wet.",
+      "src": [
+        "ckc"
+      ]
+    }
+  ],
+  "_review_notes": "W4 writer 2026-12-24: height_cm changed from AKC to FCI (real range 53-63.5 cm). weight_kg stays AKC (FCI none). Origin: FCI/RKC Malta, CKC says Egypt (developed on Malta); kept Malta. Import date conflict: CKC first imported to Britain in the 1920s, RKC 'appearing here in the 1970s' (left out).\nAgent review 2026-12-24: 1 fixed, 0 removed, 1 conflict resolved. Paraphrased the short ancient quote in the Blushing Dog fun fact. Origin: FCI (Malta) wins over CKC (Egypt).",
+  "_extracted": {
+    "fci": {
+      "general appearance": "Medium sized, of noble bearing with clean-cut lines. Graceful yet powerful. Very fast with free easy movement and alert expression. BEHAVIOUR /TEMPERAMENT : Alert, intelligent, friendly, affectionate and playful."
+    },
+    "rkc": {
+      "Size": "Large",
+      "Exercise": "More than 2 hours per day",
+      "Grooming": "Once a week",
+      "Coat length": "Short",
+      "Sheds": "Yes",
+      "Lifespan": "Over 10 years",
+      "Town or country": "Country"
+    },
+    "rkc_text": [
+      "Venerated by the ruling dynasty of Egypt, the Pharaoh Hound can be seen on their ancient Egyptian tombs. Indeed mummified dogs found in the tombs bear a remarkable resemblance to the modern Pharaoh. The breed was, however, native to Malta where he was used for hunting rabbits. It is thought Phoenician sailors took dogs with them on their travels and reached Egypt where he gained his nomenclature. The Pharaoh hound is relatively new to the UK appearing here in the 1970s.",
+      "Breeds originally used for hunting either by scent or by sight. The scent hounds include the Beagle and Bloodhound and the sight hounds such breeds as the Whippet and Greyhound. Many of them enjoy a significant amount of exercise and can be described as dignified, aloof but trustworthy companions.",
+      "Category 0: Breeds with no NBS colour registration options. Read more about Colour Watch.",
+      "Non-breed-standard colour means that the colour is not accepted within the breed standard and whilst some dogs within the breed may be this colour it is advised to only select a dog that fits within the breed standards for all points.",
+      "Colour is only one consideration when picking a breed or individual dog, health and temperament should always be a priority over colour.",
+      "This breed also has a breed club health scheme, with further information available here",
+      "You can also view the inbreeding coefficient calculation for a puppy's parents, or for a dog you're thinking of breeding from.",
+      "You can read more about the breeding for health framework here, and watch this space as we update and progress this framework to apply to your breed",
+      "Currently no points of concern specific to this breed have been identified for special attention by judges, other than those covered routinely by The Kennel Club breed standard.",
+      "There are not currently any additional breed specific restrictions in place for this breed.",
+      "Looking for a Pharaoh Hound? Explore our list of puppies and rescue dogs for sale near you.",
+      "Use our Find a Club service to locate a breed club who can offer support and advice for the breed you're interested in.",
+      "The Royal Kennel Club's Find a Puppy service connects you with breeders who have puppies available. Search our register, and let's help you find your new best friend.",
+      "At Royal Kennel Club Pet Insurance, we want you to focus on getting the best possible treatment for your dog without worrying about the cost."
+    ],
+    "ckc_text": {
+      "Summary": "This is a lightly built, elegant member of the Greyhound family whose country of origin was Egypt but whose area of development was the Mediterranean islands of Malta and Gozo.",
+      "Origin": "Egypt was this elegant hound’s country of origin but the breed was developed on the Mediterranean islands of Malta and Gozo. The dogs were taken to the islands as objects of barter by Phoenician traders well before the birth of Christ and there they bred pure for almost 2,000 years. On the isolated islands, the breed was utilized to hunt hare and rabbit as well as feathered game. Unlike most gazehounds, the breed hunts by scent as well as sight. The graceful hounds were first imported to Britain in the 1920s and, because of its resemblance to the Egyptian dog-god Anubis, it was given the name Pharaoh Hound.",
+      "Temperament": "The Pharaoh Hound is known to be a friendly, affectionate, intelligent and playful breed. A plus is that the breed has no doggie odour, even when wet.",
+      "Activity Level": "The breed is hardy and active and needs lots of exercise.",
+      "Coat": "The coat is short and glossy, varying from fine to slightly harsh in texture.",
+      "Colour": "Red, Red & white, Tan, Tan & white",
+      "Grooming": "Grooming requires nothing more than a going-over with a hound mitt or curry brush.",
+      "Training, Socialization & Breed Specific Traits": "Being a sight hound they can have a healthy amount of prey drive. Never allow off leash in open areas.",
+      "Health": "Because of their thinner than average skin they can have allergies. Other than that they are a pretty healthy natural breed."
+    },
+    "akc_text": {
+      "Summary": "The Pharaoh Hound, ancient “Blushing Dog” of Malta, is an elegant but rugged sprinting hound bred to course small game over punishing terrain. Quick and tenacious on scent, these friendly, affectionate hounds settle down nicely at home.",
+      "Coat": "Short and glossy, ranging from fine and close to slightly harsh with no feathering. Accident blemishes should not be considered as faults.",
+      "General Appearance": "General Appearance is one of grace, power and speed. The Pharaoh Hound is medium sized, of noble bearing with hard clean-cut lines-graceful, well balanced, very fast with free easy movement and alert expression. The following description is that of the ideal Pharaoh Hound. Any deviation from the below described dog must be penalized to the extent of the deviation."
+    }
+  }
+}

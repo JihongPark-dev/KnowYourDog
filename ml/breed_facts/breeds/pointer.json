@@ -1,0 +1,238 @@
+{
+  "id": "pointer",
+  "status": "verified",
+  "reviewed_by": "JihongPark-dev (owner sign-off after agent line-by-line review, D-012/D-028/D-034)",
+  "reviewed_on": "2026-12-24",
+  "sources": {
+    "fci": {
+      "title": "FCI breed standard No. 1: English Pointer",
+      "url": "https://www.fci.be/Nomenclature/Standards/001g07-en.pdf"
+    },
+    "rkc": {
+      "title": "The Royal Kennel Club: Pointer breed information",
+      "url": "https://www.royalkennelclub.com/search/breeds-a-to-z/breeds/gundog/pointer/"
+    },
+    "ckc": {
+      "title": "Canadian Kennel Club: Pointer breed information",
+      "url": "https://www.ckc.ca/en/breed/pointer/"
+    },
+    "akc": {
+      "title": "American Kennel Club: Pointer breed information",
+      "url": "https://www.akc.org/dog-breeds/pointer/"
+    }
+  },
+  "facts": {
+    "origin": {
+      "value": "Great Britain",
+      "src": [
+        "fci"
+      ],
+      "auto": true
+    },
+    "bred_for": {
+      "value": "Gundog that finds and points game birds",
+      "src": [
+        "fci",
+        "akc"
+      ]
+    },
+    "height_cm": {
+      "value": [61.0, 69.0],
+      "src": [
+        "fci"
+      ],
+      "auto": true
+    },
+    "lifespan_years": {
+      "value": [12, 15],
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "weight_kg": {
+      "value": [20.4, 34.0],
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "barking": {
+      "value": "moderate",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "grooming": {
+      "value": "low",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "energy": {
+      "value": "high",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "shedding": {
+      "value": "moderate",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "trainability": {
+      "value": "high",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "temperament": {
+      "value": "Kind, even-tempered, loyal and alert",
+      "src": [
+        "fci",
+        "ckc"
+      ]
+    },
+    "coat": {
+      "value": "Fine, short, hard, smooth coat with a sheen; usually white with lemon, orange, liver or black",
+      "src": [
+        "fci"
+      ]
+    }
+  },
+  "health": [
+    {
+      "condition": "Recommended health screening",
+      "note": "Breeding dogs of this breed are recommended to have: Hip testing (for hip dysplasia) using the BVA/KC Hip Dysplasia Scheme. Ask the breeder for results.",
+      "src": [
+        "rkc"
+      ],
+      "auto": true
+    },
+    {
+      "condition": "Recommended health tests (AKC)",
+      "note": "The AKC breed page lists these recommended tests for the breed: Hip Evaluation; Elbow Evaluation; Thyroid Evaluation; Eye Evaluation. Ask the breeder for results.",
+      "src": [
+        "akc"
+      ]
+    },
+    {
+      "condition": "Bloat",
+      "note": "Like other large, deep-chested dogs, Pointers can get this sudden, life-threatening stomach condition; the AKC page urges owners to learn the signs.",
+      "src": [
+        "akc"
+      ]
+    },
+    {
+      "condition": "Epilepsy",
+      "note": "The CKC and AKC pages both mention epilepsy among possible health issues.",
+      "src": [
+        "ckc",
+        "akc"
+      ]
+    }
+  ],
+  "fun_facts": [
+    {
+      "text": "Before rifles, British pointing dogs found hares for coursing hounds such as Greyhounds to chase.",
+      "src": [
+        "akc"
+      ]
+    },
+    {
+      "text": "The first Pointers appeared in England around 1650.",
+      "src": [
+        "akc"
+      ]
+    },
+    {
+      "text": "The AKC credits the Pointer with being the first dog used to 'stand' game.",
+      "src": [
+        "akc"
+      ]
+    },
+    {
+      "text": "Pointers can show their hunting instinct at about 2 months of age.",
+      "src": [
+        "akc"
+      ]
+    },
+    {
+      "text": "In 1878 it was among the first eight breeds to be registered in America.",
+      "src": [
+        "akc"
+      ]
+    },
+    {
+      "text": "It hunts with its head held high, lashing its 'bee-sting' tail.",
+      "src": [
+        "rkc"
+      ]
+    },
+    {
+      "text": "Its devotees claim a good Pointer comes in no bad colour.",
+      "src": [
+        "akc"
+      ]
+    },
+    {
+      "text": "Greyhound, Foxhound and setter crosses may have been used to make slower European imports faster and keener.",
+      "src": [
+        "ckc"
+      ]
+    }
+  ],
+  "_review_notes": "W4 writer 2026-12-24: Sizes: height FCI, weight AKC (FCI gives none).\nAgent review 2026-12-24: 0 fixed, 0 removed, 0 conflicts resolved. All items checked.",
+  "_extracted": {
+    "fci": {
+      "temperament": "Aristocratic. Alert with appearance of strength, endurance and speed. Kind, even disposition.",
+      "general appearance": "Symmetrical and well built all over, general outline a series of graceful curves. A strong but lissom appearance.",
+      "size and weight": "Height at the withers: Males: 63 - 69 cm Females: 61 - 66 cm"
+    },
+    "rkc": {
+      "Size": "Large",
+      "Exercise": "More than 2 hours per day",
+      "Grooming": "Once a week",
+      "Coat length": "Short",
+      "Sheds": "Yes",
+      "Lifespan": "Over 12 years",
+      "Town or country": "Either"
+    },
+    "rkc_text": [
+      "The supreme scenting machine, the Pointer is a wonderful example of a breed fit for its original function: to range on large expanses of land to detect the scent of game and then halting, frozen in a “point” in the direction of sitting game. The Pointer is an athlete, a series of flowing curves, with a slightly concave muzzle to lift his nose and aid the scenting powers. His hunting style is with head held high, lashing his bee-sting tail. No wonder then, that the Pointer was much in demand by the gentry of the 18th and 19th centuries as the most stylish of gundogs.",
+      "Dogs that were originally trained to find live game and/or to retrieve game that had been shot and wounded. This group is divided into four categories - Retrievers, Spaniels, Hunt/Point/Retrieve, Pointers and Setters - although many of the breeds are capable of doing the same work as the other sub-groups. They make good companions, their temperament making them ideal all-round family dogs.",
+      "Category 0: Breeds with no NBS colour registration options. Read more about Colour Watch.",
+      "Non-breed-standard colour means that the colour is not accepted within the breed standard and whilst some dogs within the breed may be this colour it is advised to only select a dog that fits within the breed standards for all points.",
+      "Colour is only one consideration when picking a breed or individual dog, health and temperament should always be a priority over colour.",
+      "You can also view the inbreeding coefficient calculation for a puppy's parents, or for a dog you're thinking of breeding from.",
+      "You can read more about the breeding for health framework here, and watch this space as we update and progress this framework to apply to your breed",
+      "Currently no points of concern specific to this breed have been identified for special attention by judges, other than those covered routinely by The Kennel Club's breed standard.",
+      "There are not currently any additional breed specific restrictions in place for this breed.",
+      "Looking for a Pointer? Explore our list of puppies and rescue dogs for sale near you.",
+      "Use our Find a Club service to locate a breed club who can offer support and advice for the breed you're interested in.",
+      "The Royal Kennel Club's Find a Puppy service connects you with breeders who have puppies available. Search our register, and let's help you find your new best friend.",
+      "At Royal Kennel Club Pet Insurance, we want you to focus on getting the best possible treatment for your dog without worrying about the cost."
+    ],
+    "ckc_text": {
+      "Summary": "Among the most efficient of the sporting breeds, the Pointer is named for the work at which he excels – pointing feathered game.",
+      "Origin": "The “gun dog par excellence” was named for the work he does – pointing game for the hunter. Britain is the breed’s country of development though the lineage traces back to a number of imported European sporting breeds. Because European dogs were too slow afield for British tastes, various crosses to other breeds were used to improve speed, scenting power, stamina and concentration. The Greyhound, Foxhound and setter may have contributed. By the mid-19th century, the Pointer had arrived and then, as now, it was a hard-driving hunting dog who has always been a top contender in field trials.",
+      "Temperament": "The Pointer is treasured for his even temperament and alert good sense. He’s dignified but kindly in spirit. Loyalty and devotion are two of his strong points.",
+      "Activity Level": "Bred primarily for the field, the Pointer gives the immediate impression of compact power and agile grace. He is a wide-awake, hard-driving hunting dog that possesses a desire to be on the move. He makes a fine family companion, best suited to country living where he can have lots of safe running room.",
+      "Coat": "The coat is short, dense and smooth with a healthy sheen.",
+      "Colour": "Black, Black & white, Lemon, Lemon & white, Liver, Liver & white, Orange, Orange & white, White black & tan",
+      "Grooming": "A good rubdown keeps the coat shining.",
+      "Health": "Can be known to have epilepsy."
+    },
+    "akc_text": {
+      "Summary": "The Pointer is the ultimate expression of canine power and grace. The breed’s name is its job description: Pointers point game birds, and they have been pointing for centuries. The high-energy Pointer is an excellent runner’s companion.",
+      "Coat": "Short, dense, smooth with a sheen.",
+      "General Appearance": "The Pointer is bred primarily for sport afield; he should unmistakably look and act the part. The ideal specimen gives the immediate impression of compact power and agile grace; the head noble, proudly carried; the expression intelligent and alert; the muscular body bespeaking both staying power and dash. Here is an animal whose every movement shows him to be a wide-awake, hard-driving hunting dog possessing stamina, courage, and the desire to go. And in his expression are the loyalty and devotion of a true friend of man."
+    }
+  }
+}

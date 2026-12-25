@@ -1,0 +1,174 @@
+{
+  "id": "rat_terrier",
+  "status": "verified",
+  "reviewed_by": "JihongPark-dev (owner sign-off after agent line-by-line review, D-012/D-028/D-034)",
+  "reviewed_on": "2026-12-24",
+  "sources": {
+    "ckc": {
+      "title": "Canadian Kennel Club: Rat Terrier breed information",
+      "url": "https://www.ckc.ca/en/breed/rat-terrier/"
+    },
+    "akc": {
+      "title": "American Kennel Club: Rat Terrier breed information",
+      "url": "https://www.akc.org/dog-breeds/rat-terrier/"
+    }
+  },
+  "facts": {
+    "lifespan_years": {
+      "value": [12, 18],
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "weight_kg": {
+      "value": [4.5, 11.3],
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "barking": {
+      "value": "moderate",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "grooming": {
+      "value": "low",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "energy": {
+      "value": "high",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "shedding": {
+      "value": "moderate",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "trainability": {
+      "value": "high",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "origin": {
+      "value": "United States",
+      "src": [
+        "akc",
+        "ckc"
+      ]
+    },
+    "bred_for": {
+      "value": "Farm ratter and all-round hunting dog",
+      "src": [
+        "akc",
+        "ckc"
+      ]
+    },
+    "temperament": {
+      "value": "Playful, intelligent, fearless and reserved with strangers",
+      "src": [
+        "akc",
+        "ckc"
+      ]
+    },
+    "coat": {
+      "value": "Short, close-lying, smooth and shiny coat in pied patterns (large colour patches on white)",
+      "src": [
+        "akc",
+        "ckc"
+      ]
+    }
+  },
+  "health": [
+    {
+      "condition": "Recommended health screening (US club)",
+      "note": "Responsible breeders commonly screen for hip dysplasia, loose kneecaps, Legg-Calve-Perthes disease, and heart and eye disorders. Ask the breeder for results.",
+      "src": [
+        "akc"
+      ]
+    }
+  ],
+  "fun_facts": [
+    {
+      "text": "President Theodore Roosevelt is said to have named the breed after his terrier cleared rats from the White House.",
+      "src": [
+        "ckc",
+        "akc"
+      ]
+    },
+    {
+      "text": "On old farms a good ratter could decide whether the grain lasted through winter.",
+      "src": [
+        "akc"
+      ]
+    },
+    {
+      "text": "During a 1920s rabbit plague that threatened crops, farmers crossed in Whippets and Italian Greyhounds for extra speed.",
+      "src": [
+        "ckc"
+      ]
+    },
+    {
+      "text": "Hunters in some regions added Beagle blood to sharpen the breed's tracking.",
+      "src": [
+        "ckc"
+      ]
+    },
+    {
+      "text": "Rat Terriers come in two sizes: miniatures of 10 to 13 inches and standards of up to 18 inches.",
+      "src": [
+        "akc"
+      ]
+    },
+    {
+      "text": "'Pied', a term borrowed from horse people, describes its large patches of colour on white.",
+      "src": [
+        "akc"
+      ]
+    },
+    {
+      "text": "Scars and a few broken or missing teeth from honest work are not faulted in the show ring.",
+      "src": [
+        "akc"
+      ]
+    },
+    {
+      "text": "It was the AKC's 178th recognized breed.",
+      "src": [
+        "akc"
+      ]
+    }
+  ],
+  "_review_notes": "W5 2026-12-24: height left out: AKC gives per-variety figures only (miniature 10-13 in, standard 13-18 in). Agent review 2026-12-24: 0 fixed, 0 removed, 0 conflicts resolved. All items checked. CKC page Health/Training sections describe \"BRTs\" (apparently Black Russian Terrier text), so nothing is taken from them.",
+  "_extracted": {
+    "ckc_text": {
+      "Summary": "Rat Terriers originated in America as a cross between Fox Terriers and a long list of European Terriers, including Manchester Terriers and Bull Terriers. To stop a rabbit epidemic that threatened crops in the 1920s.",
+      "Origin": "Rat Terriers originated in America as a cross between Fox Terriers and a long list of European Terriers, including Manchester Terriers and Bull Terriers. To stop a rabbit epidemic that threatened crops in the 1920s, farmers increased the speed and agility of these dogs by crossing them with Whippets and Italian Greyhounds. Meanwhile, in other parts of the country, hunters crossed the early Rat Terriers with Beagles to improve their tracking abilities and prey drive. Bred primarily for protection against vermin on the farm or ranch, and not as earth dogs, the Rat Terrier will follow most quarry to ground but are more suited to trailing, flushing, treeing game and hunting rabbits and vermin. President Theodore Roosevelt is said to have given the breed its name after his own terrier had eradicated the rat infestation at the White House.",
+      "Temperament": "A Ratter Terrier is true to its terrier blood. He can be stubborn, independent, fearless, and can be quite a handful if not properly trained, socialized and exercised. He is generally friendly with other dogs and aloof with strangers.",
+      "Activity Level": "The Rat Terrier needs a lot of extensive activity to maintain health, happiness and an even temperament. Their size makes them appealing for apartment dwellers, but a commitment must be made to providing your Rat Terrier with as much outdoor activity as possible. Fortunately these little dogs can catch and chase for hours on end without getting bored.",
+      "Coat": "The coat is short, close lying, smooth and shiny. It may have a slight ruff or wave along the back.",
+      "Colour": "Their coat may come in any variation of pied patterning. Pied is described as comparatively large patches of one or more colours in combination with white. Acceptable colours, with or without “tan points,” include predominately black, chocolate, red, apricot, blue, fawn, tan, lemon or white.",
+      "Grooming": "The Rat Terrier’s smooth coat is easy to groom with a quick weekly brushing to remove dead hairs. During shedding season in spring and fall, you’ll want to brush him more frequently to keep loose hairs under control.",
+      "Training, Socialization & Breed Specific Traits": "BRT will do best with loving, consistent and assertive owners that will provide socialization, controlled exposure & ongoing training by owner & in classes until at least 3 yrs old.",
+      "Health": "BRTs are susceptible to hips and elbows dysplasia, Juvenile laryngeal paralysis and polyneuropathy (JLPP), Hyperuricosuria (HHU)"
+    },
+    "akc_text": {
+      "Summary": "An American original with a breed name said to be coined by Teddy Roosevelt, the Rat Terrier is a compact, tough, smooth-coated exterminator dog. The breed comes in two size varieties and are happy-go-lucky, playful, and portable companions.",
+      "Coat": "Short, close lying, smooth and shiny coat. Texture varies; a very slight ruff or wave along the back is allowed, but undesirable. Any suggestion of kink or curl is cause for disqualification. Whiskers must not be removed. Absence of coat (total genetic hairlessness) is a disqualification.",
+      "General Appearance": "The Rat Terrier was originally bred for ratting and farm work. A multipurpose companion dog that is capable of hunting rodents and vermin above and below ground, and to course small game. He is a sturdy, compact, small-to-medium sized parti-colored dog giving the appearance of elegance and fitness, denoting speed, power and balance. Honorable scars or a couple of broken or missing canines or incisors teeth are not to be faulted. The following is a description of the ideal Rat Terrier. Variations are penalized to the extent of the deviation."
+    }
+  }
+}

@@ -1,0 +1,87 @@
+{
+  "id": "hungarian_greyhound",
+  "status": "verified",
+  "reviewed_by": "JihongPark-dev (owner sign-off after agent line-by-line review, D-012/D-028/D-034)",
+  "reviewed_on": "2026-12-24",
+  "sources": {
+    "fci": {
+      "title": "FCI breed standard No. 240: Magyar Agar",
+      "url": "https://www.fci.be/Nomenclature/Standards/240g10-en.pdf"
+    }
+  },
+  "facts": {
+    "origin": {
+      "value": "Hungary",
+      "src": [
+        "fci"
+      ],
+      "auto": true
+    },
+    "bred_for": {
+      "value": "Sighthound for hunting and coursing; also a companion and watchdog",
+      "src": [
+        "fci"
+      ]
+    },
+    "coat": {
+      "value": "Short, dense, coarse smooth coat that may grow a thick undercoat in winter; most sighthound colours, but not blue, brown, wolf-grey, black and tan or tricolour",
+      "src": [
+        "fci"
+      ]
+    },
+    "temperament": {
+      "value": "Tireless, reserved but not shy, faithful and watchful",
+      "src": [
+        "fci"
+      ]
+    },
+    "height_cm": {
+      "value": [62, 70],
+      "src": [
+        "fci"
+      ]
+    }
+  },
+  "health": [],
+  "fun_facts": [
+    {
+      "text": "Its roots go back to the Magyar conquest of Hungary, shown by skull bones found in archaeological digs.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "In the 1800s it was crossed with other sighthounds to make it faster.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "Over some distances it is faster than the Greyhound, and it does especially well in longer races.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "Although it hunts by sight, the standard notes its sense of smell is also noteworthy.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "It has a natural instinct to protect people and their homes, without being aggressive.",
+      "src": [
+        "fci"
+      ]
+    }
+  ],
+  "_review_notes": "Phase B writer 2026-12-24 (FCI-only breed, D-033/D-034): levels only from RKC where present; lifespan left out (no AKC). Height left out: FCI gives ideal heights only (dogs 65-70, bitches 62-67) and says size matters less than balance; autofill's [62, 70] removed by writer, restored in review. Ideal ranges are usable (D-034 Phase B); see review. Weight: FCI gives none. Agent review 2026-12-24: 2 fixed, 0 removed, 1 conflict resolved. Height [62, 70] added: FCI ideal ranges (dogs 65-70, bitches 62-67) count as ranges per D-034 Phase B rule (owner question closed). Coat: FCI excludes several colours, so not \"any\".",
+  "_extracted": {
+    "fci": {
+      "brief historical summary": "The Magyar Agar is an original hunting breed. His origin goes back to the times when the Magyars conquered the country. This is proved by archeological findings of skull bones. To increase the dog’s speed the breed was crossed with different sighthound breeds in the 19th century.",
+      "temperament": "Untiring, full of stamina, fast, tough and robust. Excellent on the race-course; he is on some distances faster than the Greyhound. Somewhat reserved by nature, but not shy, sensible, intelligent and faithful. He is watchful; his instinct to protect people and their houses and property is developed, yet he is not aggressive or vicious.",
+      "general appearance": "Gives the impression of strength; bone structure and musculature very strongly developed. Elegant.",
+      "size and weight": "Ideal height at withers for dogs: 65 to 70 cm. Ideal height at withers for bitches: 62 to 67 cm. The size measured in centimetres at the withers is less important than the overall balance of the dog."
+    }
+  }
+}

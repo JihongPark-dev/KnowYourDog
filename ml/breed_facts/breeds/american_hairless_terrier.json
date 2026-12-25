@@ -1,0 +1,176 @@
+{
+  "id": "american_hairless_terrier",
+  "status": "verified",
+  "reviewed_by": "JihongPark-dev (owner sign-off after agent line-by-line review, D-012/D-028/D-034)",
+  "reviewed_on": "2026-12-24",
+  "sources": {
+    "ckc": {
+      "title": "Canadian Kennel Club: American Hairless Terrier breed information",
+      "url": "https://www.ckc.ca/en/breed/american-hairless-terrier/"
+    },
+    "akc": {
+      "title": "American Kennel Club: American Hairless Terrier breed information",
+      "url": "https://www.akc.org/dog-breeds/american-hairless-terrier/"
+    }
+  },
+  "facts": {
+    "lifespan_years": {
+      "value": [14, 16],
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "height_cm": {
+      "value": [30.5, 40.6],
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "weight_kg": {
+      "value": [5.4, 12.7],
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "barking": {
+      "value": "moderate",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "grooming": {
+      "value": "low",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "energy": {
+      "value": "moderate",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "shedding": {
+      "value": "low",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "trainability": {
+      "value": "high",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "origin": {
+      "value": "United States (Louisiana)",
+      "src": [
+        "akc"
+      ]
+    },
+    "bred_for": {
+      "value": "Companion dog; descends from rat-hunting terriers",
+      "src": [
+        "akc"
+      ]
+    },
+    "temperament": {
+      "value": "Energetic, alert, curious and intelligent",
+      "src": [
+        "akc",
+        "ckc"
+      ]
+    },
+    "coat": {
+      "value": "Two varieties: hairless with smooth, warm skin, or coated with a short, smooth, shiny coat",
+      "src": [
+        "akc",
+        "ckc"
+      ]
+    }
+  },
+  "health": [
+    {
+      "condition": "Recommended health screening",
+      "note": "Responsible breeders screen for hip dysplasia, heart conditions, luxating patella and Legg-Calve-Perthes disease. Ask the breeder for results.",
+      "src": [
+        "akc"
+      ]
+    },
+    {
+      "condition": "Sunburn",
+      "note": "Hairless dogs burn easily; use sunscreen or protective clothing outdoors.",
+      "src": [
+        "akc",
+        "ckc"
+      ]
+    }
+  ],
+  "fun_facts": [
+    {
+      "text": "It is the only hairless breed native to the United States, a natural offshoot of the Rat Terrier.",
+      "src": [
+        "akc"
+      ]
+    },
+    {
+      "text": "It began with Josephine, a hairless puppy born in 1972 into a Rat Terrier litter in Trout, Louisiana, and raised by Edwin and Willie Scott.",
+      "src": [
+        "akc"
+      ]
+    },
+    {
+      "text": "Hairless puppies have a birth coat that drops out at a few weeks of age.",
+      "src": [
+        "akc"
+      ]
+    },
+    {
+      "text": "It is the only hairless breed with normal teeth.",
+      "src": [
+        "akc"
+      ]
+    },
+    {
+      "text": "These dogs don't shed hair or get fleas, though they do shed skin cells.",
+      "src": [
+        "akc"
+      ]
+    },
+    {
+      "text": "President Theodore Roosevelt, who loved his Feist named Skip, is said to have coined the name Rat Terrier, the breed of its ancestors.",
+      "src": [
+        "akc"
+      ]
+    },
+    {
+      "text": "British miners brought its Feist ancestors to rural America in the late 1800s.",
+      "src": [
+        "akc"
+      ]
+    }
+  ],
+  "_extracted": {
+    "ckc_text": {
+      "Origin": "The American Hairless Terrier originated in the South as a natural variation of the Rat Terrier. The breeding of the American Hairless Terriers (AHT) began in earnest in the early 1970s when a hairless puppy was born into a litter of mid-size Rat Terriers. This was not the first hairless puppy born to these parents, but it was the first to be given to a couple in Louisiana, Edwin and Willie Scott, who immediately fell in love with this female puppy and named her Josephine. Josephine became the foundation for the American Hairless Terrier breed.",
+      "Temperament": "The breed is energetic, alert, curious and intelligent. Given early socialization and training they excel as companions, displaying great affection for their owners and family. American Hairless Terriers should not be sparred during conformation judging.",
+      "Activity Level": "American Hairless Terriers are lively and active dogs that require regular exercise. They also appreciate downtime and bonding with their families. Known for their intelligence and trainability, they are well-suited for a variety of canine activities such as agility and obedience training. Due to their strong prey drive and tendency to chase small animals, it is advisable to supervise them closely when outdoors.",
+      "Coat": "The breed is hairless but has a coated counterpart. Hairless: A mature, hairless dog should be free of hair except for whiskers and guard hairs on the eyebrows and muzzle. The skin is smooth and warm to the touch. Coated: The coated variety is covered with a short, smooth and dense coat that has a sheen. Whiskers are not removed.",
+      "Colour": "Apricot, Black, Black & Tan, Black Brindle & White, Black Tan & White, Blue, Blue & Tan, Blue Brindle, Blue Brindle & White, Blue Fawn, Chocolate, Chocolate & Tan, Lemon, Lemon & White, Red, Red & Tan, Red & White, Red Brindle, Red Brindle & White, Red Sable, Seal, White & Apricot, White & Black, White & Lemon, White & Red",
+      "Grooming": "Although the coated variety requires minimal maintenance, it is recommended to brush them once a week. The hairless variety should follow a regular sunscreen routine to prevent sunburn. Both varieties should be bathed regularly to ensure proper care."
+    },
+    "akc_text": {
+      "Summary": "The American Hairless Terrier, a Louisiana native, is a smart, inquisitive, and playful dog that comes in hairless and coated varieties. He is a fine choice for allergy sufferers who want a dog with true terrier grit and courage.",
+      "General Appearance": "The American Hairless Terrier is a small to medium sized, smoothly muscled and active terrier. Ancestors of the breed were bred to hunt rats and other vermin. The lack of coat on the hairless variety of the American Hairless Terrier renders them unsuited for most hunting activities. They have, however, retained a strong hunting instinct and excel in many other activities and sports. The breed is energetic, alert, curious and intelligent."
+    }
+  },
+  "_review_notes": "W1 2026-12-24: AKC + CKC only. Agent review 2026-12-24: 0 fixed, 0 removed, 0 conflicts resolved. All items match AKC/CKC."
+}

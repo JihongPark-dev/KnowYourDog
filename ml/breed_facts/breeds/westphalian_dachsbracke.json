@@ -1,0 +1,59 @@
+{
+  "id": "westphalian_dachsbracke",
+  "status": "verified",
+  "reviewed_by": "JihongPark-dev (owner sign-off after agent line-by-line review, D-012/D-028/D-034)",
+  "reviewed_on": "2026-12-24",
+  "sources": {
+    "fci": {
+      "title": "FCI breed standard No. 100: Westfälische Dachsbracke",
+      "url": "https://www.fci.be/Nomenclature/Standards/100g06-en.pdf"
+    }
+  },
+  "facts": {
+    "origin": {
+      "value": "Germany",
+      "src": [
+        "fci"
+      ]
+    },
+    "bred_for": {
+      "value": "Short-legged hunting hound",
+      "src": [
+        "fci"
+      ]
+    },
+    "height_cm": {
+      "value": [30, 38],
+      "src": [
+        "fci"
+      ]
+    },
+    "coat": {
+      "value": "Very dense, coarse coat; red to yellow with a black saddle and white blaze, collar, chest, legs and tail tip",
+      "src": [
+        "fci"
+      ]
+    }
+  },
+  "health": [],
+  "fun_facts": [
+    {
+      "text": "It is the short-legged form of the German Hound (Bracke), but looks more compact and powerful.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "Compared with a Dachshund, its chest is narrower and its hind legs are much more strongly developed.",
+      "src": [
+        "fci"
+      ]
+    }
+  ],
+  "_review_notes": "Phase B (FCI-only) draft 2026-12-24: levels only from RKC bands, lifespan left out (D-028). Height from the FCI general appearance ('30-38 cm', both sexes). Temperament left out: FCI has no temperament section (only facial expression). No history section: 2 fun facts. Weight: none, left out. Agent review 2026-12-24: 1 fixed, 0 removed, 0 conflicts resolved. Fun fact: FCI only compares it with the Dachshund; reworded to say exactly that. Height [30, 38] (general appearance) confirmed.",
+  "_extracted": {
+    "fci": {
+      "general appearance": "The Westphalian Dachsbracke is the short-legged variety of the German Hound (Bracke). It corresponds in essential points with the longlegged variety, but gives a compacter, more powerful impression than the former. The Westphalian Dachsbracke is a moderately long, sturdily built, hunting dog, standing 30-38 cm high, with noble head of medium size andwell set on tail which, in quiet movement, is carried upwards in sabre shape or pendant with slight curve at the tip. Facial expression is faithful, friendly, serious and alert."
+    }
+  }
+}

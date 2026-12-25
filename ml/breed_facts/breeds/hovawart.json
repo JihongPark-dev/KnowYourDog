@@ -1,0 +1,226 @@
+{
+  "id": "hovawart",
+  "status": "verified",
+  "reviewed_by": "JihongPark-dev (owner sign-off after agent line-by-line review, D-012/D-028/D-034)",
+  "reviewed_on": "2026-12-24",
+  "sources": {
+    "fci": {
+      "title": "FCI breed standard No. 190: Hovawart",
+      "url": "https://www.fci.be/Nomenclature/Standards/190g02-en.pdf"
+    },
+    "rkc": {
+      "title": "The Royal Kennel Club: Hovawart breed information",
+      "url": "https://www.royalkennelclub.com/search/breeds-a-to-z/breeds/working/hovawart/"
+    },
+    "ckc": {
+      "title": "Canadian Kennel Club: Hovawart breed information",
+      "url": "https://www.ckc.ca/en/breed/hovawart/"
+    },
+    "akc": {
+      "title": "American Kennel Club: Hovawart breed information",
+      "url": "https://www.akc.org/dog-breeds/hovawart/"
+    }
+  },
+  "facts": {
+    "origin": {
+      "value": "Germany",
+      "src": [
+        "fci"
+      ],
+      "auto": true
+    },
+    "bred_for": {
+      "value": "Farm and home guardian; versatile working dog",
+      "src": [
+        "fci",
+        "rkc"
+      ]
+    },
+    "height_cm": {
+      "value": [58.0, 70.0],
+      "src": [
+        "fci"
+      ],
+      "auto": true
+    },
+    "lifespan_years": {
+      "value": [10, 14],
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "weight_kg": {
+      "value": [29.5, 40.8],
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "barking": {
+      "value": "low",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "grooming": {
+      "value": "low",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "energy": {
+      "value": "moderate",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "shedding": {
+      "value": "moderate",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "trainability": {
+      "value": "high",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "temperament": {
+      "value": "Good-natured, even and self-confident, with a protective streak",
+      "src": [
+        "fci"
+      ]
+    },
+    "coat": {
+      "value": "Long, thick, slightly wavy coat lying flat, with feathering; black and tan, black or blond",
+      "src": [
+        "fci"
+      ]
+    }
+  },
+  "health": [
+    {
+      "condition": "Recommended health screening",
+      "note": "Breeding dogs of this breed are recommended to have: Hip testing (for hip dysplasia) using the BVA/KC Hip Dysplasia Scheme. Ask the breeder for results.",
+      "src": [
+        "rkc"
+      ],
+      "auto": true
+    },
+    {
+      "condition": "Recommended screening",
+      "note": "The breed club recommends hip and elbow X-rays, eye exams and thyroid testing, plus a heart ultrasound for breeding dogs.",
+      "src": [
+        "ckc"
+      ]
+    }
+  ],
+  "fun_facts": [
+    {
+      "text": "Its name comes from Middle High German: 'hova' means farm or yard and 'wart' means guardian.",
+      "src": [
+        "fci",
+        "akc"
+      ]
+    },
+    {
+      "text": "Dogs resembling it appear in 13th-century drawings and writings.",
+      "src": [
+        "ckc"
+      ]
+    },
+    {
+      "text": "Nearly extinct in the early 1900s, it was rebuilt from 1922 by Kurt König, starting from old-type dogs still on farms.",
+      "src": [
+        "rkc",
+        "fci",
+        "ckc"
+      ]
+    },
+    {
+      "text": "The rebuild also used outcrosses to German Shepherds, Newfoundlands and Leonbergers.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "Breeders have selected against hip dysplasia since the 1960s; AKC puts the rate at under 5%, very low for a large breed.",
+      "src": [
+        "fci",
+        "akc"
+      ]
+    },
+    {
+      "text": "It matures slowly: AKC says about two years, CKC says three, to grow up in body and mind.",
+      "src": [
+        "akc",
+        "ckc"
+      ]
+    },
+    {
+      "text": "The FCI recognised it in 1937, but World War II soon threatened the breed again.",
+      "src": [
+        "akc"
+      ]
+    },
+    {
+      "text": "In North America Hovawarts work in search and rescue, therapy and service dog roles.",
+      "src": [
+        "akc"
+      ]
+    }
+  ],
+  "_review_notes": "W3 2026-12-24: Weight from AKC (FCI gives none).\nAgent review 2026-12-24: 1 fixed, 0 removed, 0 conflicts resolved. WWII fact toned down to match AKC (\"threatened\", not \"brink\").",
+  "_extracted": {
+    "fci": {
+      "brief historical summary": "The Hovawart is a very old German working dog in its original sense . The name’s origin stems from Middle High German (an old form of German); Hova = Hof (= yard, farm, estate) and wart = Wächter (=guardian). Since 1922 he was developed with the use of dogs similar in type which were still found on farms, and through outcrossing with German Shepherd Dogs, Newfoundlands and Leonbergers among others, as a breed. In 1937 he was recognized as a breed and in 1964 as a working dog. Through persistent selection for breeding, starting as early as the 1960s, on the characteristic “free of hip dysplasia”, the diseases is almost entirely forced back.",
+      "temperament": "The Hovawart is a recognized working dog for versatile usage. His disposition is good natured and even, he has protectiveness, self-confidence and ability to take stress. He has a medium temperament and a very good nose. His balanced proportions and his special devotion to his family make him an outstanding companion-, watch-, guard-, rescue- and tracking-dog.",
+      "general appearance": "The Hovawart is a powerful, medium- large size, slightly longer than the height at the withers, longhaired working dog. The difference in sexes is above all clearly noticeable at shape of head and build of body.",
+      "size and weight": "Height at the withers: Males: 63 - 70 cm. Females: 58 - 65 cm."
+    },
+    "rkc": {
+      "Size": "Large",
+      "Exercise": "More than 2 hours per day",
+      "Grooming": "More than once a week",
+      "Coat length": "Medium",
+      "Sheds": "Yes",
+      "Lifespan": "Over 10 years",
+      "Town or country": "Either"
+    },
+    "rkc_text": [
+      "The breed's function is explained in the German words 'hof' meaning farm or homestead and 'wart' meaning to guard and the breed is mentioned in German chronicles as far back as the Middle Ages. By the start of the 20th Century the breed was almost extinct but was resurrected by enthusiast Kurt König who found some dogs surviving in isolated areas and used these as the basis for his breeding programme. Some believe that König added some different blood to re-invent the breed but nevertheless the German Kennel Club recognised the Hovawart in 1936.",
+      "Over the centuries these dogs were selectively bred to become guards and search and rescue dogs. Arguably, the working group consists of some of the most heroic canines in the world, aiding humans in many walks of life, including the Boxer, Great Dane and St. Bernard. This group consists of the real specialists in their field who excel in their line of work.",
+      "Category 0: Breeds with no NBS colour registration options. Read more about Colour Watch.",
+      "Colour is only one consideration when picking a breed or individual dog, health and temperament should always be a priority over colour.",
+      "This breed also has a breed club health scheme, with further information available here",
+      "You can read more about the breeding for health framework here, and watch this space as we update and progress this framework to apply to your breed",
+      "There are not currently any additional breed specific restrictions in place for this breed.",
+      "Currently no points of concern specific to this breed have been identified for special attention by judges, other than those covered routinely by The Kennel Club breed standard.",
+      "Looking for a Hovawart? Explore our list of puppies and rescue dogs for sale near you.",
+      "Use our Find a Club service to locate a breed club who can offer support and advice for the breed you're interested in.",
+      "The Royal Kennel Club's Find a Puppy service connects you with breeders who have puppies available. Search our register, and let's help you find your new best friend.",
+      "At Royal Kennel Club Pet Insurance, we want you to focus on getting the best possible treatment for your dog without worrying about the cost."
+    ],
+    "ckc_text": {
+      "Summary": "The Hovawart is a medium to large sized working dog that is devoted to its family. The breed's name is derived from an ancient German word that can be translated as guardian of the farm.",
+      "Origin": "Of ancient German origin, the Hovawart takes its name from a word that translates to “guardian of the farm”. References to dogs resembling the Hovawart have been found in drawings and writings as early as the 13th century. After World War I, when the breed was on the verge of extinction, Kurt Konig began a reconstruction of the Hovawart during the 1920’s. Thanks to the strict measures taken in selecting the breeding stock, the original working dog type was restored.",
+      "Temperament": "The Hovawart is good-natured, even tempered and affectionate with its family. It is self-assured with a sturdy character and a strong protective instinct; proper socialization is important and a well-trained Hovawart will make an excellent working and protection dog.",
+      "Activity Level": "As an athletic and versatile dog, the Hovawart needs a good daily level of both physical and mental stimulation. These dogs enjoy high energy activities such as obedience, tracking, nose work, skijoring, carting, search & rescue.",
+      "Coat": "The weatherproof coat is medium long in length, dense, slightly waved and lying close, with undercoat. It is longer on the chest, the belly, and the tail, with feathering on the rear side of the forelegs and the rear side of the thighs; it is short on the head and at the front side of the fore and hind legs.",
+      "Colour": "Black, Black & gold, Blonde",
+      "Grooming": "A weekly brushing is well advised to keep the coat neat and healthy. Coat or feathers should not be clipped.",
+      "Training, Socialization & Breed Specific Traits": "These dogs need an experienced owner who can set clear boundaries. While they must be trained in a firm but positive manner, they cannot withstand heavy-handed treatment, or else they will not respond. The Hovawart requires 3 years to reach their full maturity, both physically and mentally.",
+      "Health": "Hip & elbow Xrays: at 18-24 months for all dogs; CAER Ophthalmology testing: at 18-24 months for breeding dogs; Complete thyroid panel: after the age of 18 months to obtain breeding status plus True T4 & Free T4 thyroid testing within 12 months of any mating; recommended Heart Ultrasound for breeding dogs"
+    },
+    "akc_text": {
+      "Summary": "The Hovawart is a medium-temperament working dog with versatile usage and has a very good nose. He is kind, has an even disposition and protective instinct, is self-confident and has the ability to take stress. His balanced body proportions and special devotion to his family make him an outstanding companion, watch, guard, tracking and rescue-dog."
+    }
+  }
+}

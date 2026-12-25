@@ -1,0 +1,173 @@
+{
+  "id": "dutch_shepherd",
+  "status": "verified",
+  "reviewed_by": "JihongPark-dev (owner sign-off after agent line-by-line review, D-012/D-028/D-034)",
+  "reviewed_on": "2026-12-24",
+  "sources": {
+    "fci": {
+      "title": "FCI breed standard No. 223: Hollandse Herdershond",
+      "url": "https://www.fci.be/Nomenclature/Standards/223g01-en.pdf"
+    },
+    "akc": {
+      "title": "American Kennel Club: Dutch Shepherd breed information",
+      "url": "https://www.akc.org/dog-breeds/dutch-shepherd/"
+    }
+  },
+  "facts": {
+    "origin": {
+      "value": "The Netherlands",
+      "src": [
+        "fci"
+      ],
+      "auto": true
+    },
+    "bred_for": {
+      "value": "Sheepdog and all-purpose farm dog; today a companion and working dog",
+      "src": [
+        "fci",
+        "akc"
+      ]
+    },
+    "height_cm": {
+      "value": [55.0, 62.0],
+      "src": [
+        "fci"
+      ],
+      "auto": true
+    },
+    "lifespan_years": {
+      "value": [11, 14],
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "weight_kg": {
+      "value": [19.1, 34.0],
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "barking": {
+      "value": "low",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "grooming": {
+      "value": "low",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "energy": {
+      "value": "high",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "shedding": {
+      "value": "moderate",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "trainability": {
+      "value": "high",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "temperament": {
+      "value": "Loyal, alert, independent and intelligent; willing to obey",
+      "src": [
+        "fci"
+      ]
+    },
+    "coat": {
+      "value": "Short, long or wire-haired coat over a woolly undercoat; gold or silver brindle",
+      "src": [
+        "fci",
+        "akc"
+      ]
+    }
+  },
+  "health": [
+    {
+      "condition": "Recommended health tests (US breed club)",
+      "note": "The AKC breed page lists these recommended tests: hip and elbow evaluations and an eye exam by an ophthalmologist. Ask the breeder for results.",
+      "src": [
+        "akc"
+      ]
+    },
+    {
+      "condition": "Coat-type screening",
+      "note": "The club recommends hip screening for all coat types, thyroid screening for long-haired dogs and goniodysplasia screening for rough-haired dogs.",
+      "src": [
+        "akc"
+      ]
+    }
+  ],
+  "fun_facts": [
+    {
+      "text": "On Dutch farms it did it all: kept hens out of the kitchen garden, gathered cows for milking, pulled milk carts and warned of strangers.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "Since 1914 the breed has been brindle only, to set it apart from the German and Belgian Shepherds of the time.",
+      "src": [
+        "akc"
+      ]
+    },
+    {
+      "text": "Shepherds once trusted it to take the sheep out to pasture each morning and bring them back each evening on its own.",
+      "src": [
+        "akc"
+      ]
+    },
+    {
+      "text": "It kept flocks out of the crops by patrolling the edges of roads and fields.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "When sheep flocks largely vanished around 1900, it found new work as a police dog, tracking dog and guide dog for the blind.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "It comes in three coats: short, long and rough; the rough coat curls so much that it hides the brindle.",
+      "src": [
+        "akc"
+      ]
+    },
+    {
+      "text": "Its first written breed standard goes back to June 1898.",
+      "src": [
+        "fci"
+      ]
+    }
+  ],
+  "_extracted": {
+    "fci": {
+      "brief historical summary": "Originally the main function of the Dutch Shepherd Dog was that of a shepherd’s dog in the countryside. From early times, the Dutch had an arable culture that was – among other things – maintained by flocks of sheep. The dogs had to keep the flock away from the crops, which they did by patrolling the borders of the road and the fields. They also accompanied the flocks on their way to the common meadows, markets and ports. At the farm, they kept the hens away from the kitchen garden, they herded the cows together for milking and pulled the milk carts. They also alerted the farmers if strangers entered the farmyard. Around 1900, sheep flocks had for the greater part disappeared in the Netherlands. The versatile skills of the Dutch Shepherd Dog made him suitable for dog training, which was then starting to become popular. Thus he started on a new career as a police dog, as a search- and tracking dog and as a guide dog for the blind. He is, however, still capable of herding sheep. The breed’s first standard dates from 12 June 1898.",
+      "temperament": "Very loyal and reliable, always alert, watchful, active, independent, with persistence, intelligence, prepared to be obedient and gifted with the true shepherding temperament. The Dutch Shepherd Dog works willingly together with its owner and he deals independently with any task which is assigned to him. When herding larger flocks he must have the capacity to work together with several other dogs",
+      "general appearance": "A medium-sized, middle-weighted, well-muscled dog of powerful and well-balanced structure. A dog with lots of endurance, a lively temperament and an intelligent expression. Depending on the coat the breed is distinguished in the following varieties: short-, long- and wire haired. St-FCI n°223/ xx.xx.2020",
+      "size and weight": "Height at the withers: Males: 57 - 62 cm. Females: 55- 60 cm."
+    },
+    "akc_text": {
+      "Summary": "The Dutch Shepherd is a lively, athletic, alert and intelligent breed, and has retained its herding instinct for which it was originally developed. Having an independent nature, it can be slightly obstinate and have a mind of its own. Since its original duties were to keep flocks of sheep in a particular location, it is able […]"
+    }
+  },
+  "_review_notes": "W2 writer 2026-12-24: sizes checked (height FCI, weight AKC).\nAgent review 2026-12-24: 1 fixed, 0 removed, 0 conflicts resolved. standard-date fun fact reworded (8-word copy)"
+}

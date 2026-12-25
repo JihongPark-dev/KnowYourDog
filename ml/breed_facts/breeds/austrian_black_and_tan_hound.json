@@ -1,0 +1,80 @@
+{
+  "id": "austrian_black_and_tan_hound",
+  "status": "verified",
+  "reviewed_by": "JihongPark-dev (owner sign-off after agent line-by-line review, D-012/D-028/D-034)",
+  "reviewed_on": "2026-12-24",
+  "sources": {
+    "fci": {
+      "title": "FCI breed standard No. 63: Brandlbracke - (Vieräugl)",
+      "url": "https://www.fci.be/Nomenclature/Standards/063g06-en.pdf"
+    }
+  },
+  "facts": {
+    "origin": {
+      "value": "Austria",
+      "src": [
+        "fci"
+      ],
+      "auto": true
+    },
+    "bred_for": {
+      "value": "Scenthound for hare and for tracking wounded game, in high mountains and lowlands",
+      "src": [
+        "fci"
+      ]
+    },
+    "height_cm": {
+      "value": [48, 56],
+      "src": [
+        "fci"
+      ]
+    },
+    "temperament": {
+      "value": "Agreeable, willing tracker with a keen nose",
+      "src": [
+        "fci"
+      ]
+    },
+    "coat": {
+      "value": "Smooth, dense coat about 2 cm long with a silky sheen; black with fawn markings, including two spots above the eyes",
+      "src": [
+        "fci"
+      ]
+    }
+  },
+  "health": [],
+  "fun_facts": [
+    {
+      "text": "It is counted as a true descendant of the old Celtic Hound (Keltenbracke).",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "There is no reliable history of the breed before the mid-1800s, because there was no controlled breeding until then.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "Every dog must have two fawn marks above the eyes, which give it the extra name 'Vieräugl'.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "It is valued for hard work high in the mountains as well as on flat country, hunting by voice and tracking wounded game.",
+      "src": [
+        "fci"
+      ]
+    }
+  ],
+  "_review_notes": "B00 writer 2026-12-24 (Phase B, FCI-only): height added from FCI (48-56 cm; dogs 50-56, bitches 48-54); no FCI weight. No AKC page, so lifespan left out (D-028); levels left out (no AKC/RKC ratings). Agent review 2026-12-24 (R-B00): 0 fixed, 0 removed, 0 conflicts resolved. Height [48, 56] and fun facts match the FCI.",
+  "_extracted": {
+    "fci": {
+      "temperament": "Sensitive nose; giving tongue, above all, for hare; tracking firmly and willingly with agreeable temperament.",
+      "general appearance": "Medium size. Strong, long cast, supple body.",
+      "size and weight": "Height at withers: 48-56 cm. Dogs 50-56 cm Bitches 48-54 cm"
+    }
+  }
+}

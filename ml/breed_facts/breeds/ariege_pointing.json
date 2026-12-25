@@ -1,0 +1,75 @@
+{
+  "id": "ariege_pointing",
+  "status": "verified",
+  "reviewed_by": "JihongPark-dev (owner sign-off after agent line-by-line review, D-012/D-028/D-034)",
+  "reviewed_on": "2026-12-24",
+  "sources": {
+    "fci": {
+      "title": "FCI breed standard No. 177: Braque De L'Ariège",
+      "url": "https://www.fci.be/Nomenclature/Standards/177g07-en.pdf"
+    }
+  },
+  "facts": {
+    "origin": {
+      "value": "France",
+      "src": [
+        "fci"
+      ],
+      "auto": true
+    },
+    "bred_for": {
+      "value": "Pointing dog for all types of hunting",
+      "src": [
+        "fci"
+      ]
+    },
+    "height_cm": {
+      "value": [54.0, 65.0],
+      "src": [
+        "fci"
+      ],
+      "auto": true
+    },
+    "temperament": {
+      "value": "Stable, sociable, docile and easy to train",
+      "src": [
+        "fci"
+      ]
+    },
+    "coat": {
+      "value": "Short, thick, glossy coat; white with pale to vivid orange-fawn or light brown patches, sometimes ticked",
+      "src": [
+        "fci"
+      ]
+    }
+  },
+  "health": [],
+  "fun_facts": [
+    {
+      "text": "The Ariège Pointer most likely comes from the old French braques, made lighter and livelier in the 1800s by crosses with orange-and-white southern braques.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "Its numbers fell sharply during the World Wars; a few hunters in the Ariège kept working with it, which saved it from vanishing.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "In 1990 a group of breeders committed themselves to saving and renewing the breed.",
+      "src": [
+        "fci"
+      ]
+    }
+  ],
+  "_review_notes": "B00 writer 2026-12-24 (Phase B, FCI-only): height kept (FCI males 58-65, females 54-63; the +/-2 cm applies to the preferred size inside these limits). No AKC page, so lifespan left out (D-028); levels left out (no AKC/RKC ratings). Agent review 2026-12-24 (R-B00): 0 fixed, 0 removed, 0 conflicts resolved. Height [54, 65] kept: the \"tolerance of 2 cm more or less\" sits in the disqualifying-faults list (a disqualification limit, not applied, as for Briard); the +/-2 cm in the size section is around the preferred size.",
+  "_extracted": {
+    "fci": {
+      "brief historical summary": "The Ariège Pointer is most likely issued from the old French Braques. The crossings made during the 19th century with Braques of Meridional (Southern) stock of white and orange coat, gave them more lightness and dynamism . The headcount had shrunk due to the World Wars , but a few Ariégeois huntsmen continued to use him, which avoided a complete disappearance of the breed. In 1990 a team of breeders decided to devote themselves to its survival and its renewal .",
+      "general appearance": "Braccoïd type. His bone structure is powerful but without excessive heaviness, robust and of strong appearance. One prefers subjects with lean legs, prominent muscles, and well -defined lines. His white coat mottled with fawn in its different shades or even flecked with brown, together with his size, give him a distinguished and noble appearance . The skin is supple but not too loose. The females are usually lighter.",
+      "size and weight": "Height at the withers: Males: 58 to 65 cm, with a preferred size of 61 cm, + or – 2 cm. Females: 54 to 63 cm, with a preferred size of 59 cm, + or – 2 cm ."
+    }
+  }
+}

@@ -1,0 +1,4829 @@
+{
+ "version": 1,
+ "sources": {
+  "akc": "https://www.akc.org/dog-breeds/",
+  "rkc": "https://www.royalkennelclub.com/search/breeds-a-to-z/",
+  "ckc": "https://www.ckc.ca/en/breeds/",
+  "fci": "https://www.fci.be/en/nomenclature/"
+ },
+ "breeds": [
+  {
+   "id": "affenpinscher",
+   "name": "Affenpinscher",
+   "kind": "breed",
+   "clubs": {
+    "akc": "https://www.akc.org/dog-breeds/affenpinscher/",
+    "rkc": "https://www.royalkennelclub.com/search/breeds-a-to-z/breeds/toy/affenpinscher/",
+    "ckc": "https://www.ckc.ca/en/breed/affenpinscher/",
+    "fci": "https://www.fci.be/en/nomenclature/AFFENPINSCHER-186.html"
+   }
+  },
+  {
+   "id": "afghan_hound",
+   "name": "Afghan Hound",
+   "kind": "breed",
+   "clubs": {
+    "akc": "https://www.akc.org/dog-breeds/afghan-hound/",
+    "rkc": "https://www.royalkennelclub.com/search/breeds-a-to-z/breeds/hound/afghan-hound/",
+    "ckc": "https://www.ckc.ca/en/breed/afghan-hound/",
+    "fci": "https://www.fci.be/en/nomenclature/AFGHAN-HOUND-228.html"
+   }
+  },
+  {
+   "id": "atlas_mountain_dog_aidi",
+   "name": "Aidi (Atlas Mountain Dog)",
+   "kind": "breed",
+   "aka": [
+    "Aïdi (chien de Montagne de L'atlas)"
+   ],
+   "clubs": {
+    "fci": "https://www.fci.be/en/nomenclature/ATLAS-MOUNTAIN-DOG-AIDI-247.html"
+   }
+  },
+  {
+   "id": "airedale_terrier",
+   "name": "Airedale Terrier",
+   "kind": "breed",
+   "clubs": {
+    "akc": "https://www.akc.org/dog-breeds/airedale-terrier/",
+    "rkc": "https://www.royalkennelclub.com/search/breeds-a-to-z/breeds/terrier/airedale-terrier/",
+    "ckc": "https://www.ckc.ca/en/breed/airedale-terrier/",
+    "fci": "https://www.fci.be/en/nomenclature/AIREDALE-TERRIER-7.html"
+   }
+  },
+  {
+   "id": "american_akita",
+   "name": "Akita (American Akita)",
+   "kind": "breed",
+   "aka": [
+    "Akita",
+    "American Akita"
+   ],
+   "clubs": {
+    "akc": "https://www.akc.org/dog-breeds/akita/",
+    "rkc": "https://www.royalkennelclub.com/search/breeds-a-to-z/breeds/utility/akita/",
+    "ckc": "https://www.ckc.ca/en/breed/akita/",
+    "fci": "https://www.fci.be/en/nomenclature/AMERICAN-AKITA-344.html"
+   }
+  },
+  {
+   "id": "alaskan_klee_kai",
+   "name": "Alaskan Klee Kai",
+   "kind": "breed",
+   "clubs": {
+    "akc": "https://www.akc.org/dog-breeds/alaskan-klee-kai/"
+   }
+  },
+  {
+   "id": "alaskan_malamute",
+   "name": "Alaskan Malamute",
+   "kind": "breed",
+   "clubs": {
+    "akc": "https://www.akc.org/dog-breeds/alaskan-malamute/",
+    "rkc": "https://www.royalkennelclub.com/search/breeds-a-to-z/breeds/working/alaskan-malamute/",
+    "ckc": "https://www.ckc.ca/en/breed/alaskan-malamute/",
+    "fci": "https://www.fci.be/en/nomenclature/ALASKAN-MALAMUTE-243.html"
+   }
+  },
+  {
+   "id": "alpine_dachsbracke",
+   "name": "Alpine Dachsbracke",
+   "kind": "breed",
+   "aka": [
+    "Alpenländische Dachsbracke"
+   ],
+   "clubs": {
+    "fci": "https://www.fci.be/en/nomenclature/ALPINE-DACHSBRACKE-254.html"
+   }
+  },
+  {
+   "id": "american_bulldog",
+   "name": "American Bulldog",
+   "kind": "breed",
+   "clubs": {
+    "akc": "https://www.akc.org/dog-breeds/american-bulldog/"
+   }
+  },
+  {
+   "id": "american_english_coonhound",
+   "name": "American English Coonhound",
+   "kind": "breed",
+   "clubs": {
+    "akc": "https://www.akc.org/dog-breeds/american-english-coonhound/"
+   }
+  },
+  {
+   "id": "american_eskimo",
+   "name": "American Eskimo Dog",
+   "kind": "breed",
+   "clubs": {
+    "akc": "https://www.akc.org/dog-breeds/american-eskimo-dog/",
+    "ckc": "https://www.ckc.ca/en/breed/miniature-american-eskimo-dog/"
+   }
+  },
+  {
+   "id": "american_foxhound",
+   "name": "American Foxhound",
+   "kind": "breed",
+   "clubs": {
+    "akc": "https://www.akc.org/dog-breeds/american-foxhound/",
+    "ckc": "https://www.ckc.ca/en/breed/american-foxhound/",
+    "fci": "https://www.fci.be/en/nomenclature/AMERICAN-FOXHOUND-303.html"
+   }
+  },
+  {
+   "id": "american_hairless_terrier",
+   "name": "American Hairless Terrier",
+   "kind": "breed",
+   "clubs": {
+    "akc": "https://www.akc.org/dog-breeds/american-hairless-terrier/",
+    "ckc": "https://www.ckc.ca/en/breed/american-hairless-terrier/"
+   }
+  },
+  {
+   "id": "american_leopard_hound",
+   "name": "American Leopard Hound",
+   "kind": "breed",
+   "clubs": {
+    "akc": "https://www.akc.org/dog-breeds/american-leopard-hound/"
+   }
+  },
+  {
+   "id": "american_pit_bull_terrier",
+   "name": "American Pit Bull Terrier",
+   "kind": "breed",
+   "clubs": {}
+  },
+  {
+   "id": "american_staffordshire_terrier",
+   "name": "American Staffordshire Terrier",
+   "kind": "breed",
+   "clubs": {
+    "akc": "https://www.akc.org/dog-breeds/american-staffordshire-terrier/",
+    "ckc": "https://www.ckc.ca/en/breed/american-staffordshire-terrier/",
+    "fci": "https://www.fci.be/en/nomenclature/AMERICAN-STAFFORDSHIRE-TERRIER-286.html"
+   }
+  },
+  {
+   "id": "american_water_spaniel",
+   "name": "American Water Spaniel",
+   "kind": "breed",
+   "clubs": {
+    "akc": "https://www.akc.org/dog-breeds/american-water-spaniel/",
+    "rkc": "https://www.royalkennelclub.com/search/breeds-a-to-z/breeds/gundog/spaniel-american-water-imp/",
+    "ckc": "https://www.ckc.ca/en/breed/american-water-spaniel/",
+    "fci": "https://www.fci.be/en/nomenclature/AMERICAN-WATER-SPANIEL-301.html"
+   }
+  },
+  {
+   "id": "anatolian_shepherd",
+   "name": "Anatolian Shepherd Dog",
+   "kind": "breed",
+   "clubs": {
+    "akc": "https://www.akc.org/dog-breeds/anatolian-shepherd-dog/",
+    "rkc": "https://www.royalkennelclub.com/search/breeds-a-to-z/breeds/pastoral/anatolian-shepherd-dog/",
+    "ckc": "https://www.ckc.ca/en/breed/anatolian-shepherd-dog/"
+   }
+  },
+  {
+   "id": "andalusian_terrier_sherry_terrier",
+   "name": "Andalusian Terrier",
+   "kind": "breed",
+   "aka": [
+    "Andalusian Terrier Sherry Terrier",
+    "Ratonero Bodeguero Andaluz"
+   ],
+   "clubs": {
+    "fci": "https://www.fci.be/en/nomenclature/ANDALUSIAN-TERRIER-SHERRY-TERRIER-371.html"
+   }
+  },
+  {
+   "id": "appennine_hound_italian_hare_hunting",
+   "name": "Appennine Hound",
+   "kind": "breed",
+   "aka": [
+    "Appennine Hound Italian Hare Hunting Dog",
+    "Segugio Dell'appennino"
+   ],
+   "clubs": {
+    "fci": "https://www.fci.be/en/nomenclature/APPENNINE-HOUND-ITALIAN-HARE-HUNTING-DOG-375.html"
+   }
+  },
+  {
+   "id": "appenzeller",
+   "name": "Appenzeller Sennenhund",
+   "kind": "breed",
+   "aka": [
+    "Appenzell Cattle Dog"
+   ],
+   "clubs": {
+    "akc": "https://www.akc.org/dog-breeds/appenzeller-sennenhund/",
+    "ckc": "https://www.ckc.ca/en/breed/appenzeller-sennenhund/",
+    "fci": "https://www.fci.be/en/nomenclature/APPENZELL-CATTLE-DOG-46.html"
+   }
+  },
+  {
+   "id": "ariege_pointing",
+   "name": "Ariege Pointing Dog",
+   "kind": "breed",
+   "aka": [
+    "Braque de L'ariège"
+   ],
+   "clubs": {
+    "fci": "https://www.fci.be/en/nomenclature/ARIEGE-POINTING-DOG-177.html"
+   }
+  },
+  {
+   "id": "ariegeois",
+   "name": "Ariegeois",
+   "kind": "breed",
+   "clubs": {
+    "fci": "https://www.fci.be/en/nomenclature/ARIEGEOIS-20.html"
+   }
+  },
+  {
+   "id": "artois_hound",
+   "name": "Artois Hound",
+   "kind": "breed",
+   "aka": [
+    "Chien D'artois"
+   ],
+   "clubs": {
+    "fci": "https://www.fci.be/en/nomenclature/ARTOIS-HOUND-28.html"
+   }
+  },
+  {
+   "id": "aussiedoodle",
+   "name": "Aussiedoodle",
+   "kind": "designer",
+   "parents": [
+    "australian_shepherd",
+    "standard_poodle"
+   ],
+   "clubs": {}
+  },
+  {
+   "id": "australian_cattle_dog",
+   "name": "Australian Cattle Dog",
+   "kind": "breed",
+   "clubs": {
+    "akc": "https://www.akc.org/dog-breeds/australian-cattle-dog/",
+    "rkc": "https://www.royalkennelclub.com/search/breeds-a-to-z/breeds/pastoral/australian-cattle-dog/",
+    "ckc": "https://www.ckc.ca/en/breed/australian-cattle-dog/",
+    "fci": "https://www.fci.be/en/nomenclature/AUSTRALIAN-CATTLE-DOG-287.html"
+   }
+  },
+  {
+   "id": "kelpie",
+   "name": "Australian Kelpie",
+   "kind": "breed",
+   "clubs": {
+    "akc": "https://www.akc.org/dog-breeds/australian-kelpie/",
+    "ckc": "https://www.ckc.ca/en/breed/australian-kelpie/",
+    "fci": "https://www.fci.be/en/nomenclature/AUSTRALIAN-KELPIE-293.html"
+   }
+  },
+  {
+   "id": "australian_shepherd",
+   "name": "Australian Shepherd",
+   "kind": "breed",
+   "clubs": {
+    "akc": "https://www.akc.org/dog-breeds/australian-shepherd/",
+    "rkc": "https://www.royalkennelclub.com/search/breeds-a-to-z/breeds/pastoral/australian-shepherd/",
+    "ckc": "https://www.ckc.ca/en/breed/australian-shepherd/",
+    "fci": "https://www.fci.be/en/nomenclature/AUSTRALIAN-SHEPHERD-342.html"
+   }
+  },
+  {
+   "id": "australian_stumpy_tail_cattle",
+   "name": "Australian Stumpy Tail Cattle Dog",
+   "kind": "breed",
+   "clubs": {
+    "akc": "https://www.akc.org/dog-breeds/australian-stumpy-tail-cattle-dog/",
+    "ckc": "https://www.ckc.ca/en/breed/australian-stumpy-tail-cattle-dog/",
+    "fci": "https://www.fci.be/en/nomenclature/AUSTRALIAN-STUMPY-TAIL-CATTLE-DOG-351.html"
+   }
+  },
+  {
+   "id": "australian_terrier",
+   "name": "Australian Terrier",
+   "kind": "breed",
+   "clubs": {
+    "akc": "https://www.akc.org/dog-breeds/australian-terrier/",
+    "rkc": "https://www.royalkennelclub.com/search/breeds-a-to-z/breeds/terrier/australian-terrier/",
+    "ckc": "https://www.ckc.ca/en/breed/australian-terrier/",
+    "fci": "https://www.fci.be/en/nomenclature/AUSTRALIAN-TERRIER-8.html"
+   }
+  },
+  {
+   "id": "austrian_black_and_tan_hound",
+   "name": "Austrian Black and Tan Hound",
+   "kind": "breed",
+   "aka": [
+    "Brandlbracke (vieräugl)"
+   ],
+   "clubs": {
+    "fci": "https://www.fci.be/en/nomenclature/AUSTRIAN-BLACK-AND-TAN-HOUND-63.html"
+   }
+  },
+  {
+   "id": "austrian_pinscher",
+   "name": "Austrian Pinscher",
+   "kind": "breed",
+   "aka": [
+    "Österreichischer Pinscher"
+   ],
+   "clubs": {
+    "fci": "https://www.fci.be/en/nomenclature/AUSTRIAN-PINSCHER-64.html"
+   }
+  },
+  {
+   "id": "azawakh",
+   "name": "Azawakh",
+   "kind": "breed",
+   "clubs": {
+    "akc": "https://www.akc.org/dog-breeds/azawakh/",
+    "rkc": "https://www.royalkennelclub.com/search/breeds-a-to-z/breeds/hound/azawakh-imp/",
+    "ckc": "https://www.ckc.ca/en/breed/azawakh/",
+    "fci": "https://www.fci.be/en/nomenclature/AZAWAKH-307.html"
+   }
+  },
+  {
+   "id": "barbado_da_terceira",
+   "name": "Barbado da Terceira",
+   "kind": "breed",
+   "clubs": {
+    "akc": "https://www.akc.org/dog-breeds/barbado-da-terceira/"
+   }
+  },
+  {
+   "id": "barbet",
+   "name": "Barbet",
+   "kind": "breed",
+   "aka": [
+    "French Water Dog"
+   ],
+   "clubs": {
+    "akc": "https://www.akc.org/dog-breeds/barbet/",
+    "rkc": "https://www.royalkennelclub.com/search/breeds-a-to-z/breeds/gundog/barbet-imp/",
+    "ckc": "https://www.ckc.ca/en/breed/barbet/",
+    "fci": "https://www.fci.be/en/nomenclature/FRENCH-WATER-DOG-105.html"
+   }
+  },
+  {
+   "id": "basenji",
+   "name": "Basenji",
+   "kind": "breed",
+   "clubs": {
+    "akc": "https://www.akc.org/dog-breeds/basenji/",
+    "rkc": "https://www.royalkennelclub.com/search/breeds-a-to-z/breeds/hound/basenji/",
+    "ckc": "https://www.ckc.ca/en/breed/basenji/",
+    "fci": "https://www.fci.be/en/nomenclature/BASENJI-43.html"
+   }
+  },
+  {
+   "id": "basset_bleu_de_gascogne",
+   "name": "Basset Bleu de Gascogne",
+   "kind": "breed",
+   "aka": [
+    "Blue Gascony Basset"
+   ],
+   "clubs": {
+    "rkc": "https://www.royalkennelclub.com/search/breeds-a-to-z/breeds/hound/basset-bleu-de-gascogne-imp/",
+    "fci": "https://www.fci.be/en/nomenclature/BLUE-GASCONY-BASSET-35.html"
+   }
+  },
+  {
+   "id": "basset_fauve_de_bretagne",
+   "name": "Basset Fauve de Bretagne",
+   "kind": "breed",
+   "clubs": {
+    "akc": "https://www.akc.org/dog-breeds/basset-fauve-de-bretagne/",
+    "rkc": "https://www.royalkennelclub.com/search/breeds-a-to-z/breeds/hound/basset-fauve-de-bretagne/",
+    "fci": "https://www.fci.be/en/nomenclature/BASSET-FAUVE-DE-BRETAGNE-36.html"
+   }
+  },
+  {
+   "id": "basset_hound",
+   "name": "Basset Hound",
+   "kind": "breed",
+   "clubs": {
+    "akc": "https://www.akc.org/dog-breeds/basset-hound/",
+    "rkc": "https://www.royalkennelclub.com/search/breeds-a-to-z/breeds/hound/basset-hound/",
+    "ckc": "https://www.ckc.ca/en/breed/basset-hound/",
+    "fci": "https://www.fci.be/en/nomenclature/BASSET-HOUND-163.html"
+   }
+  },
+  {
+   "id": "bavarian_mountain_scent_hound",
+   "name": "Bavarian Mountain Scent Hound",
+   "kind": "breed",
+   "aka": [
+    "Bavarian Mountain Hound",
+    "Bavarian Mountain Scenthound",
+    "Bayerischer Gebirgsschweisshund"
+   ],
+   "clubs": {
+    "akc": "https://www.akc.org/dog-breeds/bavarian-mountain-scent-hound/",
+    "rkc": "https://www.royalkennelclub.com/search/breeds-a-to-z/breeds/hound/bavarian-mountain-hound/",
+    "ckc": "https://www.ckc.ca/en/breed/bavarian-mountain-scenthound/",
+    "fci": "https://www.fci.be/en/nomenclature/BAVARIAN-MOUNTAIN-SCENT-HOUND-217.html"
+   }
+  },
+  {
+   "id": "beagle",
+   "name": "Beagle",
+   "kind": "breed",
+   "clubs": {
+    "akc": "https://www.akc.org/dog-breeds/beagle/",
+    "rkc": "https://www.royalkennelclub.com/search/breeds-a-to-z/breeds/hound/beagle/",
+    "ckc": "https://www.ckc.ca/en/breed/beagle/",
+    "fci": "https://www.fci.be/en/nomenclature/BEAGLE-161.html"
+   }
+  },
+  {
+   "id": "beagle_harrier",
+   "name": "Beagle Harrier",
+   "kind": "breed",
+   "clubs": {
+    "fci": "https://www.fci.be/en/nomenclature/BEAGLE-HARRIER-290.html"
+   }
+  },
+  {
+   "id": "bearded_collie",
+   "name": "Bearded Collie",
+   "kind": "breed",
+   "clubs": {
+    "akc": "https://www.akc.org/dog-breeds/bearded-collie/",
+    "rkc": "https://www.royalkennelclub.com/search/breeds-a-to-z/breeds/pastoral/bearded-collie/",
+    "ckc": "https://www.ckc.ca/en/breed/bearded-collie/",
+    "fci": "https://www.fci.be/en/nomenclature/BEARDED-COLLIE-271.html"
+   }
+  },
+  {
+   "id": "beauceron",
+   "name": "Beauceron",
+   "kind": "breed",
+   "aka": [
+    "Beauce Sheepdog",
+    "Berger de Beauce"
+   ],
+   "clubs": {
+    "akc": "https://www.akc.org/dog-breeds/beauceron/",
+    "rkc": "https://www.royalkennelclub.com/search/breeds-a-to-z/breeds/pastoral/beauceron/",
+    "ckc": "https://www.ckc.ca/en/breed/beauceron/",
+    "fci": "https://www.fci.be/en/nomenclature/BEAUCE-SHEEPDOG-44.html"
+   }
+  },
+  {
+   "id": "bedlington_terrier",
+   "name": "Bedlington Terrier",
+   "kind": "breed",
+   "clubs": {
+    "akc": "https://www.akc.org/dog-breeds/bedlington-terrier/",
+    "rkc": "https://www.royalkennelclub.com/search/breeds-a-to-z/breeds/terrier/bedlington-terrier/",
+    "ckc": "https://www.ckc.ca/en/breed/bedlington-terrier/",
+    "fci": "https://www.fci.be/en/nomenclature/BEDLINGTON-TERRIER-9.html"
+   }
+  },
+  {
+   "id": "belgian_laekenois",
+   "name": "Belgian Laekenois",
+   "kind": "breed",
+   "aka": [
+    "Belgian Shepherd Dog Laekenois"
+   ],
+   "clubs": {
+    "akc": "https://www.akc.org/dog-breeds/belgian-laekenois/",
+    "rkc": "https://www.royalkennelclub.com/search/breeds-a-to-z/breeds/pastoral/belgian-shepherd-dog-laekenois/"
+   }
+  },
+  {
+   "id": "malinois",
+   "name": "Belgian Malinois",
+   "kind": "breed",
+   "aka": [
+    "Belgian Shepherd Dog Malinois"
+   ],
+   "clubs": {
+    "akc": "https://www.akc.org/dog-breeds/belgian-malinois/",
+    "rkc": "https://www.royalkennelclub.com/search/breeds-a-to-z/breeds/pastoral/belgian-shepherd-dog-malinois/"
+   }
+  },
+  {
+   "id": "groenendael",
+   "name": "Belgian Sheepdog (Groenendael)",
+   "kind": "breed",
+   "aka": [
+    "Belgian Sheepdog",
+    "Belgian Shepherd Dog Groenendael",
+    "Belgian Shepherd Dog",
+    "Chien de Berger Belge"
+   ],
+   "clubs": {
+    "akc": "https://www.akc.org/dog-breeds/belgian-sheepdog/",
+    "rkc": "https://www.royalkennelclub.com/search/breeds-a-to-z/breeds/pastoral/belgian-shepherd-dog-groenendael/",
+    "ckc": "https://www.ckc.ca/en/breed/belgian-shepherd-dog/",
+    "fci": "https://www.fci.be/en/nomenclature/BELGIAN-SHEPHERD-DOG-15.html"
+   }
+  },
+  {
+   "id": "belgian_tervuren",
+   "name": "Belgian Tervuren",
+   "kind": "breed",
+   "aka": [
+    "Belgian Shepherd Dog Tervueren"
+   ],
+   "clubs": {
+    "akc": "https://www.akc.org/dog-breeds/belgian-tervuren/",
+    "rkc": "https://www.royalkennelclub.com/search/breeds-a-to-z/breeds/pastoral/belgian-shepherd-dog-tervueren/"
+   }
+  },
+  {
+   "id": "bergamasco_sheepdog",
+   "name": "Bergamasco Sheepdog",
+   "kind": "breed",
+   "aka": [
+    "Bergamasco",
+    "Bergamasco Shepherd",
+    "Cane da Pastore Bergamasco"
+   ],
+   "clubs": {
+    "akc": "https://www.akc.org/dog-breeds/bergamasco-sheepdog/",
+    "rkc": "https://www.royalkennelclub.com/search/breeds-a-to-z/breeds/pastoral/bergamasco-imp/",
+    "ckc": "https://www.ckc.ca/en/breed/bergamasco-shepherd/",
+    "fci": "https://www.fci.be/en/nomenclature/BERGAMASCO-SHEPHERD-DOG-194.html"
+   }
+  },
+  {
+   "id": "berger_picard",
+   "name": "Berger Picard",
+   "kind": "breed",
+   "aka": [
+    "Picardy Sheepdog",
+    "Berger de Picardie"
+   ],
+   "clubs": {
+    "akc": "https://www.akc.org/dog-breeds/berger-picard/",
+    "rkc": "https://www.royalkennelclub.com/search/breeds-a-to-z/breeds/pastoral/picardy-sheepdog-imp/",
+    "ckc": "https://www.ckc.ca/en/breed/berger-picard/",
+    "fci": "https://www.fci.be/en/nomenclature/PICARDY-SHEEPDOG-176.html"
+   }
+  },
+  {
+   "id": "bernedoodle",
+   "name": "Bernedoodle",
+   "kind": "designer",
+   "parents": [
+    "bernese_mountain_dog",
+    "standard_poodle"
+   ],
+   "clubs": {}
+  },
+  {
+   "id": "bernese_mountain_dog",
+   "name": "Bernese Mountain Dog",
+   "kind": "breed",
+   "aka": [
+    "Berner Sennenhund"
+   ],
+   "clubs": {
+    "akc": "https://www.akc.org/dog-breeds/bernese-mountain-dog/",
+    "rkc": "https://www.royalkennelclub.com/search/breeds-a-to-z/breeds/working/bernese-mountain-dog/",
+    "ckc": "https://www.ckc.ca/en/breed/bernese-mountain-dog/",
+    "fci": "https://www.fci.be/en/nomenclature/BERNESE-MOUNTAIN-DOG-45.html"
+   }
+  },
+  {
+   "id": "bichon_frise",
+   "name": "Bichon Frise",
+   "kind": "breed",
+   "aka": [
+    "Bichon a Poil Frise"
+   ],
+   "clubs": {
+    "akc": "https://www.akc.org/dog-breeds/bichon-frise/",
+    "rkc": "https://www.royalkennelclub.com/search/breeds-a-to-z/breeds/toy/bichon-frise/",
+    "ckc": "https://www.ckc.ca/en/breed/bichon-frise/",
+    "fci": "https://www.fci.be/en/nomenclature/BICHON-FRISE-215.html"
+   }
+  },
+  {
+   "id": "biewer_terrier",
+   "name": "Biewer Terrier",
+   "kind": "breed",
+   "clubs": {
+    "akc": "https://www.akc.org/dog-breeds/biewer-terrier/",
+    "ckc": "https://www.ckc.ca/en/breed/biewer-terrier/"
+   }
+  },
+  {
+   "id": "billy",
+   "name": "Billy",
+   "kind": "breed",
+   "clubs": {
+    "fci": "https://www.fci.be/en/nomenclature/BILLY-25.html"
+   }
+  },
+  {
+   "id": "black_and_tan_coonhound",
+   "name": "Black and Tan Coonhound",
+   "kind": "breed",
+   "clubs": {
+    "akc": "https://www.akc.org/dog-breeds/black-and-tan-coonhound/",
+    "rkc": "https://www.royalkennelclub.com/search/breeds-a-to-z/breeds/hound/black-tan-coonhound-imp/",
+    "ckc": "https://www.ckc.ca/en/breed/black-tan-coonhound/",
+    "fci": "https://www.fci.be/en/nomenclature/BLACK-AND-TAN-COONHOUND-300.html"
+   }
+  },
+  {
+   "id": "black_russian_terrier",
+   "name": "Black Russian Terrier",
+   "kind": "breed",
+   "aka": [
+    "Russkiy Tchiorny Terrier"
+   ],
+   "clubs": {
+    "akc": "https://www.akc.org/dog-breeds/black-russian-terrier/",
+    "rkc": "https://www.royalkennelclub.com/search/breeds-a-to-z/breeds/working/russian-black-terrier/",
+    "ckc": "https://www.ckc.ca/en/breed/black-russian-terrier/",
+    "fci": "https://www.fci.be/en/nomenclature/RUSSIAN-BLACK-TERRIER-327.html"
+   }
+  },
+  {
+   "id": "bloodhound",
+   "name": "Bloodhound",
+   "kind": "breed",
+   "aka": [
+    "Chien de Saint Hubert"
+   ],
+   "clubs": {
+    "akc": "https://www.akc.org/dog-breeds/bloodhound/",
+    "rkc": "https://www.royalkennelclub.com/search/breeds-a-to-z/breeds/hound/bloodhound/",
+    "ckc": "https://www.ckc.ca/en/breed/bloodhound/",
+    "fci": "https://www.fci.be/en/nomenclature/BLOODHOUND-84.html"
+   }
+  },
+  {
+   "id": "blue_gascony_griffon",
+   "name": "Blue Gascony Griffon",
+   "kind": "breed",
+   "aka": [
+    "Griffon Bleu de Gascogne"
+   ],
+   "clubs": {
+    "fci": "https://www.fci.be/en/nomenclature/BLUE-GASCONY-GRIFFON-32.html"
+   }
+  },
+  {
+   "id": "blue_picardy_spaniel",
+   "name": "Blue Picardy Spaniel",
+   "kind": "breed",
+   "aka": [
+    "Epagneul Bleu de Picardie"
+   ],
+   "clubs": {
+    "akc": "https://www.akc.org/dog-breeds/blue-picardy-spaniel/",
+    "ckc": "https://www.ckc.ca/en/breed/blue-picardy-spaniel/",
+    "fci": "https://www.fci.be/en/nomenclature/BLUE-PICARDY-SPANIEL-106.html"
+   }
+  },
+  {
+   "id": "bluetick_coonhound",
+   "name": "Bluetick Coonhound",
+   "kind": "breed",
+   "clubs": {
+    "akc": "https://www.akc.org/dog-breeds/bluetick-coonhound/"
+   }
+  },
+  {
+   "id": "boerboel",
+   "name": "Boerboel",
+   "kind": "breed",
+   "clubs": {
+    "akc": "https://www.akc.org/dog-breeds/boerboel/"
+   }
+  },
+  {
+   "id": "bohemian_shepherd",
+   "name": "Bohemian Shepherd",
+   "kind": "breed",
+   "aka": [
+    "Chodský Pes"
+   ],
+   "clubs": {
+    "akc": "https://www.akc.org/dog-breeds/bohemian-shepherd/",
+    "fci": "https://www.fci.be/en/nomenclature/BOHEMIAN-SHEPHERD-DOG-364.html"
+   }
+  },
+  {
+   "id": "bohemian_wire_haired_pointing_griffon",
+   "name": "Bohemian Wire Haired Pointing Griffon",
+   "kind": "breed",
+   "aka": [
+    "Ceský Fousek"
+   ],
+   "clubs": {
+    "fci": "https://www.fci.be/en/nomenclature/BOHEMIAN-WIRE-HAIRED-POINTING-GRIFFON-245.html"
+   }
+  },
+  {
+   "id": "bolognese",
+   "name": "Bolognese",
+   "kind": "breed",
+   "clubs": {
+    "akc": "https://www.akc.org/dog-breeds/bolognese/",
+    "rkc": "https://www.royalkennelclub.com/search/breeds-a-to-z/breeds/toy/bolognese/",
+    "fci": "https://www.fci.be/en/nomenclature/BOLOGNESE-196.html"
+   }
+  },
+  {
+   "id": "border_collie",
+   "name": "Border Collie",
+   "kind": "breed",
+   "clubs": {
+    "akc": "https://www.akc.org/dog-breeds/border-collie/",
+    "rkc": "https://www.royalkennelclub.com/search/breeds-a-to-z/breeds/pastoral/border-collie/",
+    "fci": "https://www.fci.be/en/nomenclature/BORDER-COLLIE-297.html"
+   }
+  },
+  {
+   "id": "border_terrier",
+   "name": "Border Terrier",
+   "kind": "breed",
+   "clubs": {
+    "akc": "https://www.akc.org/dog-breeds/border-terrier/",
+    "rkc": "https://www.royalkennelclub.com/search/breeds-a-to-z/breeds/terrier/border-terrier/",
+    "ckc": "https://www.ckc.ca/en/breed/border-terrier/",
+    "fci": "https://www.fci.be/en/nomenclature/BORDER-TERRIER-10.html"
+   }
+  },
+  {
+   "id": "borzoi",
+   "name": "Borzoi",
+   "kind": "breed",
+   "aka": [
+    "Borzoi Russian Hunting Sighthound",
+    "Russkaya Psovaya Borzaya"
+   ],
+   "clubs": {
+    "akc": "https://www.akc.org/dog-breeds/borzoi/",
+    "rkc": "https://www.royalkennelclub.com/search/breeds-a-to-z/breeds/hound/borzoi/",
+    "ckc": "https://www.ckc.ca/en/breed/borzoi/",
+    "fci": "https://www.fci.be/en/nomenclature/BORZOI-RUSSIAN-HUNTING-SIGHTHOUND-193.html"
+   }
+  },
+  {
+   "id": "bosnian_broken_haired_hound_called_barak",
+   "name": "Bosnian Coarse-haired Hound (Barak)",
+   "kind": "breed",
+   "aka": [
+    "Bosnian Broken Haired Hound Called Barak",
+    "Bosanski Ostrodlaki Gonic Barak"
+   ],
+   "clubs": {
+    "fci": "https://www.fci.be/en/nomenclature/BOSNIAN-BROKEN-HAIRED-HOUND-CALLED-BARAK-155.html"
+   }
+  },
+  {
+   "id": "boston_terrier",
+   "name": "Boston Terrier",
+   "kind": "breed",
+   "clubs": {
+    "akc": "https://www.akc.org/dog-breeds/boston-terrier/",
+    "rkc": "https://www.royalkennelclub.com/search/breeds-a-to-z/breeds/utility/boston-terrier/",
+    "ckc": "https://www.ckc.ca/en/breed/boston-terrier/",
+    "fci": "https://www.fci.be/en/nomenclature/BOSTON-TERRIER-140.html"
+   }
+  },
+  {
+   "id": "bouvier_des_ardennes",
+   "name": "Bouvier des Ardennes",
+   "kind": "breed",
+   "clubs": {
+    "akc": "https://www.akc.org/dog-breeds/bouvier-de-ardennes/",
+    "fci": "https://www.fci.be/en/nomenclature/BOUVIER-DES-ARDENNES-171.html"
+   }
+  },
+  {
+   "id": "bouvier_des_flandres",
+   "name": "Bouvier des Flandres",
+   "kind": "breed",
+   "aka": [
+    "Bouvier des Flandres Vlaamse Koehond"
+   ],
+   "clubs": {
+    "akc": "https://www.akc.org/dog-breeds/bouvier-des-flandres/",
+    "rkc": "https://www.royalkennelclub.com/search/breeds-a-to-z/breeds/working/bouvier-des-flandres/",
+    "ckc": "https://www.ckc.ca/en/breed/bouvier-des-flandres/",
+    "fci": "https://www.fci.be/en/nomenclature/BOUVIER-DES-FLANDRES-191.html"
+   }
+  },
+  {
+   "id": "boxer",
+   "name": "Boxer",
+   "kind": "breed",
+   "aka": [
+    "Deutscher Boxer"
+   ],
+   "clubs": {
+    "akc": "https://www.akc.org/dog-breeds/boxer/",
+    "rkc": "https://www.royalkennelclub.com/search/breeds-a-to-z/breeds/working/boxer/",
+    "ckc": "https://www.ckc.ca/en/breed/boxer/",
+    "fci": "https://www.fci.be/en/nomenclature/BOXER-144.html"
+   }
+  },
+  {
+   "id": "boykin_spaniel",
+   "name": "Boykin Spaniel",
+   "kind": "breed",
+   "clubs": {
+    "akc": "https://www.akc.org/dog-breeds/boykin-spaniel/"
+   }
+  },
+  {
+   "id": "bracco_italiano",
+   "name": "Bracco Italiano",
+   "kind": "breed",
+   "aka": [
+    "Italian Pointing Dog"
+   ],
+   "clubs": {
+    "akc": "https://www.akc.org/dog-breeds/bracco-italiano/",
+    "rkc": "https://www.royalkennelclub.com/search/breeds-a-to-z/breeds/gundog/bracco-italiano/",
+    "ckc": "https://www.ckc.ca/en/breed/bracco-italiano/",
+    "fci": "https://www.fci.be/en/nomenclature/ITALIAN-POINTING-DOG-202.html"
+   }
+  },
+  {
+   "id": "braque_d_auvergne",
+   "name": "Braque d Auvergne",
+   "kind": "breed",
+   "aka": [
+    "Auvergne Pointer"
+   ],
+   "clubs": {
+    "rkc": "https://www.royalkennelclub.com/search/breeds-a-to-z/breeds/gundog/braque-d-auvergne-imp/",
+    "fci": "https://www.fci.be/en/nomenclature/AUVERGNE-POINTER-180.html"
+   }
+  },
+  {
+   "id": "braque_du_bourbonnais",
+   "name": "Braque du Bourbonnais",
+   "kind": "breed",
+   "aka": [
+    "Bourbonnais Pointing Dog"
+   ],
+   "clubs": {
+    "akc": "https://www.akc.org/dog-breeds/braque-du-bourbonnais/",
+    "rkc": "https://www.royalkennelclub.com/search/breeds-a-to-z/breeds/gundog/braque-du-bourbonnais-imp/",
+    "fci": "https://www.fci.be/en/nomenclature/BOURBONNAIS-POINTING-DOG-179.html"
+   }
+  },
+  {
+   "id": "braque_francais_gascogne",
+   "name": "Braque Français (Gascogne type)",
+   "kind": "breed",
+   "aka": [
+    "Gascogne Braque Francais",
+    "French Pointing Dog Gascogne Type"
+   ],
+   "clubs": {
+    "ckc": "https://www.ckc.ca/en/breed/gascogne-braque-francais/",
+    "fci": "https://www.fci.be/en/nomenclature/FRENCH-POINTING-DOG-GASCOGNE-TYPE-133.html"
+   }
+  },
+  {
+   "id": "braque_francais_pyrenean",
+   "name": "Braque Français (Pyrenean type)",
+   "kind": "breed",
+   "aka": [
+    "Braque Francais Pyrenean",
+    "Pyrenees Braque Francais",
+    "French Pointing Dog Pyrenean Type",
+    "Braque Français Type Pyrenees"
+   ],
+   "clubs": {
+    "akc": "https://www.akc.org/dog-breeds/braque-francais-pyrenean/",
+    "ckc": "https://www.ckc.ca/en/breed/pyrenees-braque-francais/",
+    "fci": "https://www.fci.be/en/nomenclature/FRENCH-POINTING-DOG-PYRENEAN-TYPE-134.html"
+   }
+  },
+  {
+   "id": "braque_saint_germain",
+   "name": "Braque Saint-Germain",
+   "kind": "breed",
+   "aka": [
+    "Saint Germain Pointer"
+   ],
+   "clubs": {
+    "akc": "https://www.akc.org/dog-breeds/braque-saint-germain/",
+    "fci": "https://www.fci.be/en/nomenclature/SAINT-GERMAIN-POINTER-115.html"
+   }
+  },
+  {
+   "id": "brazilian_campeiro_bulldog",
+   "name": "Brazilian Campeiro Bulldog",
+   "kind": "breed",
+   "aka": [
+    "Buldogue Campeiro"
+   ],
+   "clubs": {
+    "fci": "https://www.fci.be/en/nomenclature/BRAZILIAN-CAMPEIRO-BULLDOG-374.html"
+   }
+  },
+  {
+   "id": "brazilian_terrier",
+   "name": "Brazilian Terrier",
+   "kind": "breed",
+   "aka": [
+    "Terrier Brasileiro"
+   ],
+   "clubs": {
+    "akc": "https://www.akc.org/dog-breeds/brazilian-terrier/",
+    "fci": "https://www.fci.be/en/nomenclature/BRAZILIAN-TERRIER-341.html"
+   }
+  },
+  {
+   "id": "brazilian_tracker",
+   "name": "Brazilian Tracker",
+   "kind": "breed",
+   "aka": [
+    "Rastreador Brasileiro"
+   ],
+   "clubs": {
+    "fci": "https://www.fci.be/en/nomenclature/BRAZILIAN-TRACKER-275.html"
+   }
+  },
+  {
+   "id": "briard",
+   "name": "Briard",
+   "kind": "breed",
+   "aka": [
+    "Berger de Brie"
+   ],
+   "clubs": {
+    "akc": "https://www.akc.org/dog-breeds/briard/",
+    "rkc": "https://www.royalkennelclub.com/search/breeds-a-to-z/breeds/pastoral/briard/",
+    "ckc": "https://www.ckc.ca/en/breed/briard/",
+    "fci": "https://www.fci.be/en/nomenclature/BRIARD-113.html"
+   }
+  },
+  {
+   "id": "briquet_griffon_vendeen",
+   "name": "Briquet Griffon Vendeen",
+   "kind": "breed",
+   "clubs": {
+    "fci": "https://www.fci.be/en/nomenclature/BRIQUET-GRIFFON-VENDEEN-19.html"
+   }
+  },
+  {
+   "id": "brittany",
+   "name": "Brittany",
+   "kind": "breed",
+   "aka": [
+    "Brittany Spaniel",
+    "Epagneul Breton"
+   ],
+   "clubs": {
+    "akc": "https://www.akc.org/dog-breeds/brittany/",
+    "rkc": "https://www.royalkennelclub.com/search/breeds-a-to-z/breeds/gundog/brittany/",
+    "ckc": "https://www.ckc.ca/en/breed/brittany-spaniel/",
+    "fci": "https://www.fci.be/en/nomenclature/BRITTANY-SPANIEL-95.html"
+   }
+  },
+  {
+   "id": "broholmer",
+   "name": "Broholmer",
+   "kind": "breed",
+   "clubs": {
+    "akc": "https://www.akc.org/dog-breeds/broholmer/",
+    "fci": "https://www.fci.be/en/nomenclature/BROHOLMER-315.html"
+   }
+  },
+  {
+   "id": "brussels_griffon",
+   "name": "Brussels Griffon",
+   "kind": "breed",
+   "aka": [
+    "Griffon Bruxellois",
+    "Griffon Belge",
+    "Petit Brabancon"
+   ],
+   "clubs": {
+    "akc": "https://www.akc.org/dog-breeds/brussels-griffon/",
+    "rkc": "https://www.royalkennelclub.com/search/breeds-a-to-z/breeds/toy/griffon-bruxellois/",
+    "ckc": "https://www.ckc.ca/en/breed/brussels-griffon/",
+    "fci": "https://www.fci.be/en/nomenclature/GRIFFON-BRUXELLOIS-80.html"
+   }
+  },
+  {
+   "id": "bull_terrier",
+   "name": "Bull Terrier",
+   "kind": "breed",
+   "clubs": {
+    "akc": "https://www.akc.org/dog-breeds/bull-terrier/",
+    "rkc": "https://www.royalkennelclub.com/search/breeds-a-to-z/breeds/terrier/bull-terrier/",
+    "ckc": "https://www.ckc.ca/en/breed/bull-terrier/",
+    "fci": "https://www.fci.be/en/nomenclature/BULL-TERRIER-11.html"
+   }
+  },
+  {
+   "id": "bullmastiff",
+   "name": "Bullmastiff",
+   "kind": "breed",
+   "clubs": {
+    "akc": "https://www.akc.org/dog-breeds/bullmastiff/",
+    "rkc": "https://www.royalkennelclub.com/search/breeds-a-to-z/breeds/working/bullmastiff/",
+    "ckc": "https://www.ckc.ca/en/breed/bullmastiff/",
+    "fci": "https://www.fci.be/en/nomenclature/BULLMASTIFF-157.html"
+   }
+  },
+  {
+   "id": "burgos_pointing",
+   "name": "Burgos Pointing Dog",
+   "kind": "breed",
+   "aka": [
+    "Perdiguero de Burgos"
+   ],
+   "clubs": {
+    "fci": "https://www.fci.be/en/nomenclature/BURGOS-POINTING-DOG-90.html"
+   }
+  },
+  {
+   "id": "cairn_terrier",
+   "name": "Cairn Terrier",
+   "kind": "breed",
+   "clubs": {
+    "akc": "https://www.akc.org/dog-breeds/cairn-terrier/",
+    "rkc": "https://www.royalkennelclub.com/search/breeds-a-to-z/breeds/terrier/cairn-terrier/",
+    "ckc": "https://www.ckc.ca/en/breed/cairn-terrier/",
+    "fci": "https://www.fci.be/en/nomenclature/CAIRN-TERRIER-4.html"
+   }
+  },
+  {
+   "id": "calupoh",
+   "name": "Calupoh",
+   "kind": "breed",
+   "clubs": {
+    "akc": "https://www.akc.org/dog-breeds/calupoh/"
+   }
+  },
+  {
+   "id": "canaan",
+   "name": "Canaan Dog",
+   "kind": "breed",
+   "clubs": {
+    "akc": "https://www.akc.org/dog-breeds/canaan-dog/",
+    "rkc": "https://www.royalkennelclub.com/search/breeds-a-to-z/breeds/utility/canaan-dog/",
+    "ckc": "https://www.ckc.ca/en/breed/canaan-dog/",
+    "fci": "https://www.fci.be/en/nomenclature/CANAAN-DOG-273.html"
+   }
+  },
+  {
+   "id": "canarian_warren_hound",
+   "name": "Canarian Warren Hound",
+   "kind": "breed",
+   "aka": [
+    "Podenco Canario"
+   ],
+   "clubs": {
+    "fci": "https://www.fci.be/en/nomenclature/CANARIAN-WARREN-HOUND-329.html"
+   }
+  },
+  {
+   "id": "cane_corso",
+   "name": "Cane Corso",
+   "kind": "breed",
+   "aka": [
+    "Italian Cane Corso",
+    "Cane Corso Italiano"
+   ],
+   "clubs": {
+    "akc": "https://www.akc.org/dog-breeds/cane-corso/",
+    "ckc": "https://www.ckc.ca/en/breed/cane-corso/",
+    "fci": "https://www.fci.be/en/nomenclature/ITALIAN-CANE-CORSO-343.html"
+   }
+  },
+  {
+   "id": "cardigan_welsh_corgi",
+   "name": "Cardigan Welsh Corgi",
+   "kind": "breed",
+   "clubs": {
+    "akc": "https://www.akc.org/dog-breeds/cardigan-welsh-corgi/",
+    "rkc": "https://www.royalkennelclub.com/search/breeds-a-to-z/breeds/pastoral/welsh-corgi-cardigan/",
+    "ckc": "https://www.ckc.ca/en/breed/cardigan-welsh-corgi/",
+    "fci": "https://www.fci.be/en/nomenclature/WELSH-CORGI-CARDIGAN-38.html"
+   }
+  },
+  {
+   "id": "carolina",
+   "name": "Carolina Dog",
+   "kind": "breed",
+   "clubs": {
+    "akc": "https://www.akc.org/dog-breeds/carolina-dog/"
+   }
+  },
+  {
+   "id": "castro_laboreiro",
+   "name": "Castro Laboreiro Dog",
+   "kind": "breed",
+   "aka": [
+    "Cão de Castro Laboreiro"
+   ],
+   "clubs": {
+    "fci": "https://www.fci.be/en/nomenclature/CASTRO-LABOREIRO-DOG-170.html"
+   }
+  },
+  {
+   "id": "catahoula_leopard",
+   "name": "Catahoula Leopard Dog",
+   "kind": "breed",
+   "clubs": {
+    "akc": "https://www.akc.org/dog-breeds/catahoula-leopard-dog/"
+   }
+  },
+  {
+   "id": "catalan_sheepdog",
+   "name": "Catalan Sheepdog",
+   "kind": "breed",
+   "aka": [
+    "Gos D'atura Català"
+   ],
+   "clubs": {
+    "rkc": "https://www.royalkennelclub.com/search/breeds-a-to-z/breeds/pastoral/catalan-sheepdog/",
+    "fci": "https://www.fci.be/en/nomenclature/CATALAN-SHEEPDOG-87.html"
+   }
+  },
+  {
+   "id": "caucasian_shepherd",
+   "name": "Caucasian Shepherd Dog",
+   "kind": "breed",
+   "aka": [
+    "Kavkazskaïa Ovtcharka"
+   ],
+   "clubs": {
+    "akc": "https://www.akc.org/dog-breeds/caucasian-shepherd-dog/",
+    "fci": "https://www.fci.be/en/nomenclature/CAUCASIAN-SHEPHERD-DOG-328.html"
+   }
+  },
+  {
+   "id": "cavachon",
+   "name": "Cavachon",
+   "kind": "designer",
+   "parents": [
+    "cavalier",
+    "bichon_frise"
+   ],
+   "clubs": {}
+  },
+  {
+   "id": "cavalier",
+   "name": "Cavalier King Charles Spaniel",
+   "kind": "breed",
+   "clubs": {
+    "akc": "https://www.akc.org/dog-breeds/cavalier-king-charles-spaniel/",
+    "rkc": "https://www.royalkennelclub.com/search/breeds-a-to-z/breeds/toy/cavalier-king-charles-spaniel/",
+    "ckc": "https://www.ckc.ca/en/breed/cavalier-king-charles-spaniel/",
+    "fci": "https://www.fci.be/en/nomenclature/CAVALIER-KING-CHARLES-SPANIEL-136.html"
+   }
+  },
+  {
+   "id": "cavapoo",
+   "name": "Cavapoo",
+   "kind": "designer",
+   "parents": [
+    "cavalier",
+    "miniature_poodle"
+   ],
+   "clubs": {}
+  },
+  {
+   "id": "central_asian_shepherd",
+   "name": "Central Asian Shepherd Dog",
+   "kind": "breed",
+   "aka": [
+    "Central Asia Shepherd Dog",
+    "Sredneasiatskaya Ovtcharka"
+   ],
+   "clubs": {
+    "akc": "https://www.akc.org/dog-breeds/central-asian-shepherd-dog/",
+    "fci": "https://www.fci.be/en/nomenclature/CENTRAL-ASIA-SHEPHERD-DOG-335.html"
+   }
+  },
+  {
+   "id": "cesky_terrier",
+   "name": "Cesky Terrier",
+   "kind": "breed",
+   "aka": [
+    "Czech Terrier",
+    "Ceský Terier"
+   ],
+   "clubs": {
+    "akc": "https://www.akc.org/dog-breeds/cesky-terrier/",
+    "rkc": "https://www.royalkennelclub.com/search/breeds-a-to-z/breeds/terrier/cesky-terrier/",
+    "ckc": "https://www.ckc.ca/en/breed/cesky-terrier/",
+    "fci": "https://www.fci.be/en/nomenclature/CZECH-TERRIER-246.html"
+   }
+  },
+  {
+   "id": "chesapeake_bay_retriever",
+   "name": "Chesapeake Bay Retriever",
+   "kind": "breed",
+   "clubs": {
+    "akc": "https://www.akc.org/dog-breeds/chesapeake-bay-retriever/",
+    "rkc": "https://www.royalkennelclub.com/search/breeds-a-to-z/breeds/gundog/retriever-chesapeake-bay/",
+    "ckc": "https://www.ckc.ca/en/breed/chesapeake-bay-retriever/",
+    "fci": "https://www.fci.be/en/nomenclature/CHESAPEAKE-BAY-RETRIEVER-263.html"
+   }
+  },
+  {
+   "id": "chihuahua",
+   "name": "Chihuahua",
+   "kind": "breed",
+   "aka": [
+    "Chihuahua Smooth Coat",
+    "Chihuahua Short Coat",
+    "Chihuahueño"
+   ],
+   "clubs": {
+    "akc": "https://www.akc.org/dog-breeds/chihuahua/",
+    "rkc": "https://www.royalkennelclub.com/search/breeds-a-to-z/breeds/toy/chihuahua-long-coat/",
+    "ckc": "https://www.ckc.ca/en/breed/chihuahua-long-coat/",
+    "fci": "https://www.fci.be/en/nomenclature/CHIHUAHUA-218.html"
+   }
+  },
+  {
+   "id": "chinese_crested",
+   "name": "Chinese Crested",
+   "kind": "breed",
+   "clubs": {
+    "akc": "https://www.akc.org/dog-breeds/chinese-crested/",
+    "rkc": "https://www.royalkennelclub.com/search/breeds-a-to-z/breeds/toy/chinese-crested/",
+    "ckc": "https://www.ckc.ca/en/breed/chinese-crested/",
+    "fci": "https://www.fci.be/en/nomenclature/CHINESE-CRESTED-DOG-288.html"
+   }
+  },
+  {
+   "id": "chinook",
+   "name": "Chinook",
+   "kind": "breed",
+   "clubs": {
+    "akc": "https://www.akc.org/dog-breeds/chinook/"
+   }
+  },
+  {
+   "id": "chiweenie",
+   "name": "Chiweenie",
+   "kind": "designer",
+   "parents": [
+    "chihuahua",
+    "dachshund"
+   ],
+   "clubs": {}
+  },
+  {
+   "id": "chow_chow",
+   "name": "Chow Chow",
+   "kind": "breed",
+   "clubs": {
+    "akc": "https://www.akc.org/dog-breeds/chow-chow/",
+    "rkc": "https://www.royalkennelclub.com/search/breeds-a-to-z/breeds/utility/chow-chow/",
+    "ckc": "https://www.ckc.ca/en/breed/chow-chow/",
+    "fci": "https://www.fci.be/en/nomenclature/CHOW-CHOW-205.html"
+   }
+  },
+  {
+   "id": "cimarron_uruguayo",
+   "name": "Cimarron Uruguayo",
+   "kind": "breed",
+   "clubs": {
+    "fci": "https://www.fci.be/en/nomenclature/CIMARRON-URUGUAYO-353.html"
+   }
+  },
+  {
+   "id": "cirneco_delletna",
+   "name": "Cirneco dell’Etna",
+   "kind": "breed",
+   "clubs": {
+    "akc": "https://www.akc.org/dog-breeds/cirneco-delletna/",
+    "rkc": "https://www.royalkennelclub.com/search/breeds-a-to-z/breeds/hound/cirneco-delletna/",
+    "fci": "https://www.fci.be/en/nomenclature/CIRNECO-DELL-ETNA-199.html"
+   }
+  },
+  {
+   "id": "clumber_spaniel",
+   "name": "Clumber Spaniel",
+   "kind": "breed",
+   "clubs": {
+    "akc": "https://www.akc.org/dog-breeds/clumber-spaniel/",
+    "rkc": "https://www.royalkennelclub.com/search/breeds-a-to-z/breeds/gundog/spaniel-clumber/",
+    "ckc": "https://www.ckc.ca/en/breed/clumber-spaniel/",
+    "fci": "https://www.fci.be/en/nomenclature/CLUMBER-SPANIEL-109.html"
+   }
+  },
+  {
+   "id": "coarse_haired_styrian_hound",
+   "name": "Coarse Haired Styrian Hound",
+   "kind": "breed",
+   "aka": [
+    "Steirische Rauhhaarbracke"
+   ],
+   "clubs": {
+    "fci": "https://www.fci.be/en/nomenclature/COARSE-HAIRED-STYRIAN-HOUND-62.html"
+   }
+  },
+  {
+   "id": "cockapoo",
+   "name": "Cockapoo",
+   "kind": "designer",
+   "parents": [
+    "cocker_spaniel",
+    "miniature_poodle"
+   ],
+   "clubs": {}
+  },
+  {
+   "id": "cocker_spaniel",
+   "name": "Cocker Spaniel",
+   "kind": "breed",
+   "aka": [
+    "Spaniel American Cocker"
+   ],
+   "clubs": {
+    "akc": "https://www.akc.org/dog-breeds/cocker-spaniel/",
+    "rkc": "https://www.royalkennelclub.com/search/breeds-a-to-z/breeds/gundog/spaniel-american-cocker/",
+    "ckc": "https://www.ckc.ca/en/breed/american-cocker-spaniel/",
+    "fci": "https://www.fci.be/en/nomenclature/AMERICAN-COCKER-SPANIEL-167.html"
+   }
+  },
+  {
+   "id": "collie",
+   "name": "Collie",
+   "kind": "breed",
+   "aka": [
+    "Collie Rough"
+   ],
+   "clubs": {
+    "akc": "https://www.akc.org/dog-breeds/collie/",
+    "rkc": "https://www.royalkennelclub.com/search/breeds-a-to-z/breeds/pastoral/collie-rough/",
+    "ckc": "https://www.ckc.ca/en/breed/rough-collie/",
+    "fci": "https://www.fci.be/en/nomenclature/COLLIE-ROUGH-156.html"
+   }
+  },
+  {
+   "id": "colombian_fino_hound",
+   "name": "Colombian Fino Hound",
+   "kind": "breed",
+   "aka": [
+    "Sabueso Fino Colombiano"
+   ],
+   "clubs": {
+    "fci": "https://www.fci.be/en/nomenclature/COLOMBIAN-FINO-HOUND-376.html"
+   }
+  },
+  {
+   "id": "continental_bulldog",
+   "name": "Continental Bulldog",
+   "kind": "breed",
+   "clubs": {
+    "fci": "https://www.fci.be/en/nomenclature/CONTINENTAL-BULLDOG-369.html"
+   }
+  },
+  {
+   "id": "coton_de_tulear",
+   "name": "Coton de Tulear",
+   "kind": "breed",
+   "clubs": {
+    "akc": "https://www.akc.org/dog-breeds/coton-de-tulear/",
+    "rkc": "https://www.royalkennelclub.com/search/breeds-a-to-z/breeds/toy/coton-de-tulear/",
+    "fci": "https://www.fci.be/en/nomenclature/COTON-DE-TULEAR-283.html"
+   }
+  },
+  {
+   "id": "croatian_sheepdog",
+   "name": "Croatian Sheepdog",
+   "kind": "breed",
+   "aka": [
+    "Croatian Shepherd Dog",
+    "Hrvatski Ovcar"
+   ],
+   "clubs": {
+    "akc": "https://www.akc.org/dog-breeds/croatian-sheepdog/",
+    "fci": "https://www.fci.be/en/nomenclature/CROATIAN-SHEPHERD-DOG-277.html"
+   }
+  },
+  {
+   "id": "curly_coated_retriever",
+   "name": "Curly-Coated Retriever",
+   "kind": "breed",
+   "clubs": {
+    "akc": "https://www.akc.org/dog-breeds/curly-coated-retriever/",
+    "rkc": "https://www.royalkennelclub.com/search/breeds-a-to-z/breeds/gundog/retriever-curly-coated/",
+    "ckc": "https://www.ckc.ca/en/breed/curly-coated-retriever/",
+    "fci": "https://www.fci.be/en/nomenclature/CURLY-COATED-RETRIEVER-110.html"
+   }
+  },
+  {
+   "id": "czechoslovakian_vlciak",
+   "name": "Czechoslovakian Vlciak",
+   "kind": "breed",
+   "aka": [
+    "Czechoslovakian Wolfdog",
+    "Ceskoslovenský Vlciak"
+   ],
+   "clubs": {
+    "akc": "https://www.akc.org/dog-breeds/czechoslovakian-vlciak/",
+    "ckc": "https://www.ckc.ca/en/breed/czechoslovakian-vlciak/",
+    "fci": "https://www.fci.be/en/nomenclature/CZECHOSLOVAKIAN-WOLFDOG-332.html"
+   }
+  },
+  {
+   "id": "dachshund",
+   "name": "Dachshund",
+   "kind": "breed",
+   "aka": [
+    "Dachshund Smooth Haired",
+    "Standard Smooth Dachshund"
+   ],
+   "clubs": {
+    "akc": "https://www.akc.org/dog-breeds/dachshund/",
+    "rkc": "https://www.royalkennelclub.com/search/breeds-a-to-z/breeds/hound/dachshund-long-haired/",
+    "ckc": "https://www.ckc.ca/en/breed/miniature-long-haired-dachshund/",
+    "fci": "https://www.fci.be/en/nomenclature/DACHSHUND-148.html"
+   }
+  },
+  {
+   "id": "dalmatian",
+   "name": "Dalmatian",
+   "kind": "breed",
+   "aka": [
+    "Dalmatinski Pas"
+   ],
+   "clubs": {
+    "akc": "https://www.akc.org/dog-breeds/dalmatian/",
+    "rkc": "https://www.royalkennelclub.com/search/breeds-a-to-z/breeds/utility/dalmatian/",
+    "ckc": "https://www.ckc.ca/en/breed/dalmatian/",
+    "fci": "https://www.fci.be/en/nomenclature/DALMATIAN-153.html"
+   }
+  },
+  {
+   "id": "dandie_dinmont_terrier",
+   "name": "Dandie Dinmont Terrier",
+   "kind": "breed",
+   "clubs": {
+    "akc": "https://www.akc.org/dog-breeds/dandie-dinmont-terrier/",
+    "rkc": "https://www.royalkennelclub.com/search/breeds-a-to-z/breeds/terrier/dandie-dinmont-terrier/",
+    "ckc": "https://www.ckc.ca/en/breed/dandie-dinmont-terrier/",
+    "fci": "https://www.fci.be/en/nomenclature/DANDIE-DINMONT-TERRIER-168.html"
+   }
+  },
+  {
+   "id": "danish_swedish_farmdog",
+   "name": "Danish-Swedish Farmdog",
+   "kind": "breed",
+   "aka": [
+    "Dansk Svensk Gårdshund"
+   ],
+   "clubs": {
+    "akc": "https://www.akc.org/dog-breeds/danish-swedish-farmdog/",
+    "fci": "https://www.fci.be/en/nomenclature/DANISH-SWEDISH-FARMDOG-356.html"
+   }
+  },
+  {
+   "id": "deutsch_stichelhaar",
+   "name": "Deutsch Stichelhaar",
+   "kind": "breed",
+   "clubs": {
+    "fci": "https://www.fci.be/en/nomenclature/DEUTSCH-STICHELHAAR-232.html"
+   }
+  },
+  {
+   "id": "deutscher_wachtelhund",
+   "name": "Deutscher Wachtelhund",
+   "kind": "breed",
+   "aka": [
+    "German Spaniel"
+   ],
+   "clubs": {
+    "akc": "https://www.akc.org/dog-breeds/deutscher-wachtelhund/",
+    "fci": "https://www.fci.be/en/nomenclature/GERMAN-SPANIEL-104.html"
+   }
+  },
+  {
+   "id": "doberman",
+   "name": "Doberman Pinscher",
+   "kind": "breed",
+   "aka": [
+    "Dobermann"
+   ],
+   "clubs": {
+    "akc": "https://www.akc.org/dog-breeds/doberman-pinscher/",
+    "rkc": "https://www.royalkennelclub.com/search/breeds-a-to-z/breeds/working/dobermann/",
+    "ckc": "https://www.ckc.ca/en/breed/doberman-pinscher/",
+    "fci": "https://www.fci.be/en/nomenclature/DOBERMANN-143.html"
+   }
+  },
+  {
+   "id": "dogo_argentino",
+   "name": "Dogo Argentino",
+   "kind": "breed",
+   "clubs": {
+    "akc": "https://www.akc.org/dog-breeds/dogo-argentino/",
+    "fci": "https://www.fci.be/en/nomenclature/DOGO-ARGENTINO-292.html"
+   }
+  },
+  {
+   "id": "dogue_de_bordeaux",
+   "name": "Dogue de Bordeaux",
+   "kind": "breed",
+   "clubs": {
+    "akc": "https://www.akc.org/dog-breeds/dogue-de-bordeaux/",
+    "rkc": "https://www.royalkennelclub.com/search/breeds-a-to-z/breeds/working/dogue-de-bordeaux/",
+    "ckc": "https://www.ckc.ca/en/breed/dogue-de-bordeaux/",
+    "fci": "https://www.fci.be/en/nomenclature/DOGUE-DE-BORDEAUX-116.html"
+   }
+  },
+  {
+   "id": "drentsche_patrijshond",
+   "name": "Drentsche Patrijshond",
+   "kind": "breed",
+   "aka": [
+    "Drentsche Partridge Dog"
+   ],
+   "clubs": {
+    "akc": "https://www.akc.org/dog-breeds/drentsche-patrijshond/",
+    "fci": "https://www.fci.be/en/nomenclature/DRENTSCHE-PARTRIDGE-DOG-224.html"
+   }
+  },
+  {
+   "id": "drever",
+   "name": "Drever",
+   "kind": "breed",
+   "clubs": {
+    "akc": "https://www.akc.org/dog-breeds/drever/",
+    "ckc": "https://www.ckc.ca/en/breed/drever/",
+    "fci": "https://www.fci.be/en/nomenclature/DREVER-130.html"
+   }
+  },
+  {
+   "id": "dutch_shepherd",
+   "name": "Dutch Shepherd",
+   "kind": "breed",
+   "aka": [
+    "Hollandse Herdershond"
+   ],
+   "clubs": {
+    "akc": "https://www.akc.org/dog-breeds/dutch-shepherd/",
+    "fci": "https://www.fci.be/en/nomenclature/DUTCH-SHEPHERD-DOG-223.html"
+   }
+  },
+  {
+   "id": "dutch_smoushond",
+   "name": "Dutch Smoushond",
+   "kind": "breed",
+   "aka": [
+    "Hollandse Smoushond"
+   ],
+   "clubs": {
+    "fci": "https://www.fci.be/en/nomenclature/DUTCH-SMOUSHOND-308.html"
+   }
+  },
+  {
+   "id": "east_siberian_laika",
+   "name": "East Siberian Laika",
+   "kind": "breed",
+   "aka": [
+    "Vostotchno Sibirskaïa Laïka"
+   ],
+   "clubs": {
+    "fci": "https://www.fci.be/en/nomenclature/EAST-SIBERIAN-LAIKA-305.html"
+   }
+  },
+  {
+   "id": "english_bulldog",
+   "name": "English Bulldog",
+   "kind": "breed",
+   "aka": [
+    "Bulldog"
+   ],
+   "clubs": {
+    "akc": "https://www.akc.org/dog-breeds/bulldog/",
+    "rkc": "https://www.royalkennelclub.com/search/breeds-a-to-z/breeds/utility/bulldog/",
+    "ckc": "https://www.ckc.ca/en/breed/bulldog/",
+    "fci": "https://www.fci.be/en/nomenclature/BULLDOG-149.html"
+   }
+  },
+  {
+   "id": "english_cocker_spaniel",
+   "name": "English Cocker Spaniel",
+   "kind": "breed",
+   "aka": [
+    "Spaniel Cocker"
+   ],
+   "clubs": {
+    "akc": "https://www.akc.org/dog-breeds/english-cocker-spaniel/",
+    "rkc": "https://www.royalkennelclub.com/search/breeds-a-to-z/breeds/gundog/spaniel-cocker/",
+    "ckc": "https://www.ckc.ca/en/breed/english-cocker-spaniel/",
+    "fci": "https://www.fci.be/en/nomenclature/ENGLISH-COCKER-SPANIEL-5.html"
+   }
+  },
+  {
+   "id": "english_foxhound",
+   "name": "English Foxhound",
+   "kind": "breed",
+   "aka": [
+    "Foxhound"
+   ],
+   "clubs": {
+    "akc": "https://www.akc.org/dog-breeds/english-foxhound/",
+    "rkc": "https://www.royalkennelclub.com/search/breeds-a-to-z/breeds/hound/foxhound/",
+    "ckc": "https://www.ckc.ca/en/breed/english-foxhound/",
+    "fci": "https://www.fci.be/en/nomenclature/ENGLISH-FOXHOUND-159.html"
+   }
+  },
+  {
+   "id": "english_mastiff",
+   "name": "English Mastiff",
+   "kind": "breed",
+   "aka": [
+    "Mastiff"
+   ],
+   "clubs": {
+    "akc": "https://www.akc.org/dog-breeds/mastiff/",
+    "rkc": "https://www.royalkennelclub.com/search/breeds-a-to-z/breeds/working/mastiff/",
+    "ckc": "https://www.ckc.ca/en/breed/mastiff/",
+    "fci": "https://www.fci.be/en/nomenclature/MASTIFF-264.html"
+   }
+  },
+  {
+   "id": "english_setter",
+   "name": "English Setter",
+   "kind": "breed",
+   "clubs": {
+    "akc": "https://www.akc.org/dog-breeds/english-setter/",
+    "rkc": "https://www.royalkennelclub.com/search/breeds-a-to-z/breeds/gundog/english-setter/",
+    "ckc": "https://www.ckc.ca/en/breed/english-setter/",
+    "fci": "https://www.fci.be/en/nomenclature/ENGLISH-SETTER-2.html"
+   }
+  },
+  {
+   "id": "english_springer_spaniel",
+   "name": "English Springer Spaniel",
+   "kind": "breed",
+   "clubs": {
+    "akc": "https://www.akc.org/dog-breeds/english-springer-spaniel/",
+    "rkc": "https://www.royalkennelclub.com/search/breeds-a-to-z/breeds/gundog/spaniel-english-springer/",
+    "ckc": "https://www.ckc.ca/en/breed/english-springer-spaniel/",
+    "fci": "https://www.fci.be/en/nomenclature/ENGLISH-SPRINGER-SPANIEL-125.html"
+   }
+  },
+  {
+   "id": "english_toy_spaniel",
+   "name": "English Toy Spaniel (King Charles Spaniel)",
+   "kind": "breed",
+   "aka": [
+    "English Toy Spaniel",
+    "King Charles Spaniel"
+   ],
+   "clubs": {
+    "akc": "https://www.akc.org/dog-breeds/english-toy-spaniel/",
+    "rkc": "https://www.royalkennelclub.com/search/breeds-a-to-z/breeds/toy/king-charles-spaniel/",
+    "ckc": "https://www.ckc.ca/en/breed/english-toy-spaniel/",
+    "fci": "https://www.fci.be/en/nomenclature/KING-CHARLES-SPANIEL-128.html"
+   }
+  },
+  {
+   "id": "entlebucher",
+   "name": "Entlebucher Mountain Dog",
+   "kind": "breed",
+   "aka": [
+    "Entlebuch Cattle Dog",
+    "Entlebucher Sennenhund"
+   ],
+   "clubs": {
+    "akc": "https://www.akc.org/dog-breeds/entlebucher-mountain-dog/",
+    "rkc": "https://www.royalkennelclub.com/search/breeds-a-to-z/breeds/working/entlebucher-mountain-dog-imp/",
+    "ckc": "https://www.ckc.ca/en/breed/entlebucher-mountain-dog/",
+    "fci": "https://www.fci.be/en/nomenclature/ENTLEBUCH-CATTLE-DOG-47.html"
+   }
+  },
+  {
+   "id": "eskimo_dog",
+   "name": "Eskimo Dog",
+   "kind": "breed",
+   "aka": [
+    "Canadian Eskimo Dog"
+   ],
+   "clubs": {
+    "akc": "https://www.akc.org/dog-breeds/canadian-eskimo-dog/",
+    "rkc": "https://www.royalkennelclub.com/search/breeds-a-to-z/breeds/working/canadian-eskimo-dog/",
+    "ckc": "https://www.ckc.ca/en/breed/canadian-eskimo-dog/",
+    "fci": "https://www.fci.be/en/nomenclature/CANADIAN-ESKIMO-DOG-211.html"
+   }
+  },
+  {
+   "id": "estonian_hound",
+   "name": "Estonian Hound",
+   "kind": "breed",
+   "aka": [
+    "Eesti Hagijas"
+   ],
+   "clubs": {
+    "fci": "https://www.fci.be/en/nomenclature/ESTONIAN-HOUND-366.html"
+   }
+  },
+  {
+   "id": "estrela_mountain",
+   "name": "Estrela Mountain Dog",
+   "kind": "breed",
+   "aka": [
+    "Cão da Serra da Estrela"
+   ],
+   "clubs": {
+    "akc": "https://www.akc.org/dog-breeds/estrela-mountain-dog/",
+    "rkc": "https://www.royalkennelclub.com/search/breeds-a-to-z/breeds/pastoral/estrela-mountain-dog/",
+    "fci": "https://www.fci.be/en/nomenclature/ESTRELA-MOUNTAIN-DOG-173.html"
+   }
+  },
+  {
+   "id": "eurasier",
+   "name": "Eurasier",
+   "kind": "breed",
+   "aka": [
+    "Eurasian"
+   ],
+   "clubs": {
+    "akc": "https://www.akc.org/dog-breeds/eurasier/",
+    "rkc": "https://www.royalkennelclub.com/search/breeds-a-to-z/breeds/utility/eurasier/",
+    "ckc": "https://www.ckc.ca/en/breed/eurasier/",
+    "fci": "https://www.fci.be/en/nomenclature/EURASIAN-291.html"
+   }
+  },
+  {
+   "id": "field_spaniel",
+   "name": "Field Spaniel",
+   "kind": "breed",
+   "clubs": {
+    "akc": "https://www.akc.org/dog-breeds/field-spaniel/",
+    "rkc": "https://www.royalkennelclub.com/search/breeds-a-to-z/breeds/gundog/spaniel-field/",
+    "ckc": "https://www.ckc.ca/en/breed/field-spaniel/",
+    "fci": "https://www.fci.be/en/nomenclature/FIELD-SPANIEL-123.html"
+   }
+  },
+  {
+   "id": "fila_brasileiro",
+   "name": "Fila Brasileiro",
+   "kind": "breed",
+   "clubs": {
+    "fci": "https://www.fci.be/en/nomenclature/FILA-BRASILEIRO-225.html"
+   }
+  },
+  {
+   "id": "finnish_hound",
+   "name": "Finnish Hound",
+   "kind": "breed",
+   "aka": [
+    "Suomenajokoira"
+   ],
+   "clubs": {
+    "fci": "https://www.fci.be/en/nomenclature/FINNISH-HOUND-51.html"
+   }
+  },
+  {
+   "id": "finnish_lapphund",
+   "name": "Finnish Lapphund",
+   "kind": "breed",
+   "aka": [
+    "Finnish Lapponian Dog",
+    "Suomenlapinkoira"
+   ],
+   "clubs": {
+    "akc": "https://www.akc.org/dog-breeds/finnish-lapphund/",
+    "rkc": "https://www.royalkennelclub.com/search/breeds-a-to-z/breeds/pastoral/finnish-lapphund/",
+    "ckc": "https://www.ckc.ca/en/breed/finnish-lapphund/",
+    "fci": "https://www.fci.be/en/nomenclature/FINNISH-LAPPONIAN-DOG-189.html"
+   }
+  },
+  {
+   "id": "finnish_spitz",
+   "name": "Finnish Spitz",
+   "kind": "breed",
+   "aka": [
+    "Suomenpystykorva"
+   ],
+   "clubs": {
+    "akc": "https://www.akc.org/dog-breeds/finnish-spitz/",
+    "rkc": "https://www.royalkennelclub.com/search/breeds-a-to-z/breeds/hound/finnish-spitz/",
+    "ckc": "https://www.ckc.ca/en/breed/finnish-spitz/",
+    "fci": "https://www.fci.be/en/nomenclature/FINNISH-SPITZ-49.html"
+   }
+  },
+  {
+   "id": "flat_coated_retriever",
+   "name": "Flat-Coated Retriever",
+   "kind": "breed",
+   "clubs": {
+    "akc": "https://www.akc.org/dog-breeds/flat-coated-retriever/",
+    "rkc": "https://www.royalkennelclub.com/search/breeds-a-to-z/breeds/gundog/retriever-flat-coated/",
+    "ckc": "https://www.ckc.ca/en/breed/flat-coated-retriever/",
+    "fci": "https://www.fci.be/en/nomenclature/FLAT-COATED-RETRIEVER-121.html"
+   }
+  },
+  {
+   "id": "french_bulldog",
+   "name": "French Bulldog",
+   "kind": "breed",
+   "aka": [
+    "Bouledogue Français"
+   ],
+   "clubs": {
+    "akc": "https://www.akc.org/dog-breeds/french-bulldog/",
+    "rkc": "https://www.royalkennelclub.com/search/breeds-a-to-z/breeds/utility/french-bulldog/",
+    "ckc": "https://www.ckc.ca/en/breed/french-bulldog/",
+    "fci": "https://www.fci.be/en/nomenclature/FRENCH-BULLDOG-101.html"
+   }
+  },
+  {
+   "id": "french_spaniel",
+   "name": "French Spaniel",
+   "kind": "breed",
+   "aka": [
+    "Epagneul Francais"
+   ],
+   "clubs": {
+    "akc": "https://www.akc.org/dog-breeds/french-spaniel/",
+    "rkc": "https://www.royalkennelclub.com/search/breeds-a-to-z/breeds/gundog/epagneul-francais-imp/",
+    "ckc": "https://www.ckc.ca/en/breed/french-spaniel/",
+    "fci": "https://www.fci.be/en/nomenclature/FRENCH-SPANIEL-175.html"
+   }
+  },
+  {
+   "id": "french_tricolour_hound",
+   "name": "French Tricolour Hound",
+   "kind": "breed",
+   "aka": [
+    "Français Tricolore"
+   ],
+   "clubs": {
+    "fci": "https://www.fci.be/en/nomenclature/FRENCH-TRICOLOUR-HOUND-219.html"
+   }
+  },
+  {
+   "id": "french_white_and_orange_hound",
+   "name": "French White and Orange Hound",
+   "kind": "breed",
+   "aka": [
+    "Français Blanc Et Orange"
+   ],
+   "clubs": {
+    "fci": "https://www.fci.be/en/nomenclature/FRENCH-WHITE-AND-ORANGE-HOUND-316.html"
+   }
+  },
+  {
+   "id": "french_white_black_hound",
+   "name": "French White Black Hound",
+   "kind": "breed",
+   "aka": [
+    "Français Blanc Et Noir"
+   ],
+   "clubs": {
+    "fci": "https://www.fci.be/en/nomenclature/FRENCH-WHITE-BLACK-HOUND-220.html"
+   }
+  },
+  {
+   "id": "gascon_saintongeois",
+   "name": "Gascon Saintongeois",
+   "kind": "breed",
+   "clubs": {
+    "fci": "https://www.fci.be/en/nomenclature/GASCON-SAINTONGEOIS-21.html"
+   }
+  },
+  {
+   "id": "german_hound",
+   "name": "German Hound",
+   "kind": "breed",
+   "aka": [
+    "Deutsche Bracke"
+   ],
+   "clubs": {
+    "fci": "https://www.fci.be/en/nomenclature/GERMAN-HOUND-299.html"
+   }
+  },
+  {
+   "id": "german_longhaired_pointer",
+   "name": "German Longhaired Pointer",
+   "kind": "breed",
+   "aka": [
+    "German Long Haired Pointer",
+    "Deutsch Langhaar"
+   ],
+   "clubs": {
+    "akc": "https://www.akc.org/dog-breeds/german-longhaired-pointer/",
+    "rkc": "https://www.royalkennelclub.com/search/breeds-a-to-z/breeds/gundog/german-longhaired-pointer/",
+    "ckc": "https://www.ckc.ca/en/breed/german-long-haired-pointer/",
+    "fci": "https://www.fci.be/en/nomenclature/DEUTSCH-LANGHAAR-117.html"
+   }
+  },
+  {
+   "id": "german_pinscher",
+   "name": "German Pinscher",
+   "kind": "breed",
+   "aka": [
+    "Deutscher Pinscher"
+   ],
+   "clubs": {
+    "akc": "https://www.akc.org/dog-breeds/german-pinscher/",
+    "rkc": "https://www.royalkennelclub.com/search/breeds-a-to-z/breeds/working/german-pinscher/",
+    "ckc": "https://www.ckc.ca/en/breed/german-pinscher/",
+    "fci": "https://www.fci.be/en/nomenclature/GERMAN-PINSCHER-184.html"
+   }
+  },
+  {
+   "id": "german_shepherd",
+   "name": "German Shepherd",
+   "kind": "breed",
+   "aka": [
+    "Deutscher Schäferhund"
+   ],
+   "clubs": {
+    "akc": "https://www.akc.org/dog-breeds/german-shepherd-dog/",
+    "rkc": "https://www.royalkennelclub.com/search/breeds-a-to-z/breeds/pastoral/german-shepherd-dog/",
+    "ckc": "https://www.ckc.ca/en/breed/german-shepherd-dog/",
+    "fci": "https://www.fci.be/en/nomenclature/GERMAN-SHEPHERD-DOG-166.html"
+   }
+  },
+  {
+   "id": "german_shorthaired_pointer",
+   "name": "German Shorthaired Pointer",
+   "kind": "breed",
+   "aka": [
+    "German Short Haired Pointer",
+    "German Short Haired Pointing Dog",
+    "Deutsch Kurzhaar"
+   ],
+   "clubs": {
+    "akc": "https://www.akc.org/dog-breeds/german-shorthaired-pointer/",
+    "rkc": "https://www.royalkennelclub.com/search/breeds-a-to-z/breeds/gundog/german-shorthaired-pointer/",
+    "ckc": "https://www.ckc.ca/en/breed/german-short-haired-pointer/",
+    "fci": "https://www.fci.be/en/nomenclature/GERMAN-SHORT-HAIRED-POINTING-DOG-119.html"
+   }
+  },
+  {
+   "id": "german_spitz",
+   "name": "German Spitz",
+   "kind": "breed",
+   "clubs": {
+    "akc": "https://www.akc.org/dog-breeds/german-spitz/",
+    "rkc": "https://www.royalkennelclub.com/search/breeds-a-to-z/breeds/utility/german-spitz-klein/",
+    "fci": "https://www.fci.be/en/nomenclature/GERMAN-SPITZ-97.html"
+   }
+  },
+  {
+   "id": "german_wirehaired_pointer",
+   "name": "German Wirehaired Pointer",
+   "kind": "breed",
+   "aka": [
+    "German Wire Haired Pointer",
+    "German Wire Haired Pointing Dog",
+    "Deutsch Drahthaar"
+   ],
+   "clubs": {
+    "akc": "https://www.akc.org/dog-breeds/german-wirehaired-pointer/",
+    "rkc": "https://www.royalkennelclub.com/search/breeds-a-to-z/breeds/gundog/german-wirehaired-pointer/",
+    "ckc": "https://www.ckc.ca/en/breed/german-wire-haired-pointer/",
+    "fci": "https://www.fci.be/en/nomenclature/GERMAN-WIRE-HAIRED-POINTING-DOG-98.html"
+   }
+  },
+  {
+   "id": "giant_schnauzer",
+   "name": "Giant Schnauzer",
+   "kind": "breed",
+   "aka": [
+    "Riesenschnauzer"
+   ],
+   "clubs": {
+    "akc": "https://www.akc.org/dog-breeds/giant-schnauzer/",
+    "rkc": "https://www.royalkennelclub.com/search/breeds-a-to-z/breeds/working/giant-schnauzer/",
+    "ckc": "https://www.ckc.ca/en/breed/giant-schnauzer/",
+    "fci": "https://www.fci.be/en/nomenclature/GIANT-SCHNAUZER-181.html"
+   }
+  },
+  {
+   "id": "glen_of_imaal_terrier",
+   "name": "Glen of Imaal Terrier",
+   "kind": "breed",
+   "aka": [
+    "Irish Glen of Imaal Terrier"
+   ],
+   "clubs": {
+    "akc": "https://www.akc.org/dog-breeds/glen-of-imaal-terrier/",
+    "rkc": "https://www.royalkennelclub.com/search/breeds-a-to-z/breeds/terrier/glen-of-imaal-terrier/",
+    "ckc": "https://www.ckc.ca/en/breed/glen-of-imaal-terrier/",
+    "fci": "https://www.fci.be/en/nomenclature/IRISH-GLEN-OF-IMAAL-TERRIER-302.html"
+   }
+  },
+  {
+   "id": "goldador",
+   "name": "Goldador",
+   "kind": "designer",
+   "parents": [
+    "golden_retriever",
+    "labrador_retriever"
+   ],
+   "clubs": {}
+  },
+  {
+   "id": "golden_retriever",
+   "name": "Golden Retriever",
+   "kind": "breed",
+   "clubs": {
+    "akc": "https://www.akc.org/dog-breeds/golden-retriever/",
+    "rkc": "https://www.royalkennelclub.com/search/breeds-a-to-z/breeds/gundog/retriever-golden/",
+    "ckc": "https://www.ckc.ca/en/breed/golden-retriever/",
+    "fci": "https://www.fci.be/en/nomenclature/GOLDEN-RETRIEVER-111.html"
+   }
+  },
+  {
+   "id": "goldendoodle",
+   "name": "Goldendoodle",
+   "kind": "designer",
+   "parents": [
+    "golden_retriever",
+    "standard_poodle"
+   ],
+   "clubs": {}
+  },
+  {
+   "id": "gordon_setter",
+   "name": "Gordon Setter",
+   "kind": "breed",
+   "clubs": {
+    "akc": "https://www.akc.org/dog-breeds/gordon-setter/",
+    "rkc": "https://www.royalkennelclub.com/search/breeds-a-to-z/breeds/gundog/gordon-setter/",
+    "ckc": "https://www.ckc.ca/en/breed/gordon-setter/",
+    "fci": "https://www.fci.be/en/nomenclature/GORDON-SETTER-6.html"
+   }
+  },
+  {
+   "id": "grand_basset_griffon_vendeen",
+   "name": "Grand Basset Griffon Vendéen",
+   "kind": "breed",
+   "clubs": {
+    "akc": "https://www.akc.org/dog-breeds/grand-basset-griffon-vendeen/",
+    "rkc": "https://www.royalkennelclub.com/search/breeds-a-to-z/breeds/hound/basset-griffon-vendeen-grand/",
+    "ckc": "https://www.ckc.ca/en/breed/grand-basset-griffon-vendeen/",
+    "fci": "https://www.fci.be/en/nomenclature/GRAND-BASSET-GRIFFON-VENDEEN-33.html"
+   }
+  },
+  {
+   "id": "grand_bleu_de_gascogne",
+   "name": "Grand Bleu de Gascogne",
+   "kind": "breed",
+   "aka": [
+    "Great Gascony Blue"
+   ],
+   "clubs": {
+    "rkc": "https://www.royalkennelclub.com/search/breeds-a-to-z/breeds/hound/grand-bleu-de-gascogne-imp/",
+    "fci": "https://www.fci.be/en/nomenclature/GREAT-GASCONY-BLUE-22.html"
+   }
+  },
+  {
+   "id": "grand_griffon_vendeen",
+   "name": "Grand Griffon Vendeen",
+   "kind": "breed",
+   "clubs": {
+    "fci": "https://www.fci.be/en/nomenclature/GRAND-GRIFFON-VENDEEN-282.html"
+   }
+  },
+  {
+   "id": "great_anglo_french_tricolour_hound",
+   "name": "Great Anglo French Tricolour Hound",
+   "kind": "breed",
+   "aka": [
+    "Grand Anglo Français Tricolore"
+   ],
+   "clubs": {
+    "fci": "https://www.fci.be/en/nomenclature/GREAT-ANGLO-FRENCH-TRICOLOUR-HOUND-322.html"
+   }
+  },
+  {
+   "id": "great_anglo_french_white_and_black_hound",
+   "name": "Great Anglo French White and Black Hound",
+   "kind": "breed",
+   "aka": [
+    "Grand Anglo Français Blanc Et Noir"
+   ],
+   "clubs": {
+    "fci": "https://www.fci.be/en/nomenclature/GREAT-ANGLO-FRENCH-WHITE-AND-BLACK-HOUND-323.html"
+   }
+  },
+  {
+   "id": "great_anglo_french_white_orange_hound",
+   "name": "Great Anglo French White Orange Hound",
+   "kind": "breed",
+   "aka": [
+    "Grand Anglo Français Blanc Et Orange"
+   ],
+   "clubs": {
+    "fci": "https://www.fci.be/en/nomenclature/GREAT-ANGLO-FRENCH-WHITE-ORANGE-HOUND-324.html"
+   }
+  },
+  {
+   "id": "great_dane",
+   "name": "Great Dane",
+   "kind": "breed",
+   "aka": [
+    "Deutsche Dogge"
+   ],
+   "clubs": {
+    "akc": "https://www.akc.org/dog-breeds/great-dane/",
+    "rkc": "https://www.royalkennelclub.com/search/breeds-a-to-z/breeds/working/great-dane/",
+    "ckc": "https://www.ckc.ca/en/breed/great-dane/",
+    "fci": "https://www.fci.be/en/nomenclature/GREAT-DANE-235.html"
+   }
+  },
+  {
+   "id": "great_pyrenees",
+   "name": "Great Pyrenees",
+   "kind": "breed",
+   "aka": [
+    "Pyrenean Mountain Dog",
+    "Chien de Montagne des Pyrenees"
+   ],
+   "clubs": {
+    "akc": "https://www.akc.org/dog-breeds/great-pyrenees/",
+    "rkc": "https://www.royalkennelclub.com/search/breeds-a-to-z/breeds/pastoral/pyrenean-mountain-dog/",
+    "ckc": "https://www.ckc.ca/en/breed/great-pyrenees/",
+    "fci": "https://www.fci.be/en/nomenclature/PYRENEAN-MOUNTAIN-DOG-137.html"
+   }
+  },
+  {
+   "id": "greater_swiss_mountain_dog",
+   "name": "Greater Swiss Mountain Dog",
+   "kind": "breed",
+   "aka": [
+    "Great Swiss Mountain Dog",
+    "Grosser Schweizer Sennenhund"
+   ],
+   "clubs": {
+    "akc": "https://www.akc.org/dog-breeds/greater-swiss-mountain-dog/",
+    "rkc": "https://www.royalkennelclub.com/search/breeds-a-to-z/breeds/working/great-swiss-mountain-dog/",
+    "ckc": "https://www.ckc.ca/en/breed/greater-swiss-mountain-dog/",
+    "fci": "https://www.fci.be/en/nomenclature/GREAT-SWISS-MOUNTAIN-DOG-58.html"
+   }
+  },
+  {
+   "id": "greenland",
+   "name": "Greenland Dog",
+   "kind": "breed",
+   "aka": [
+    "Grønlandshund"
+   ],
+   "clubs": {
+    "rkc": "https://www.royalkennelclub.com/search/breeds-a-to-z/breeds/working/greenland-dog/",
+    "ckc": "https://www.ckc.ca/en/breed/greenland-dog/",
+    "fci": "https://www.fci.be/en/nomenclature/GREENLAND-DOG-274.html"
+   }
+  },
+  {
+   "id": "greyhound",
+   "name": "Greyhound",
+   "kind": "breed",
+   "clubs": {
+    "akc": "https://www.akc.org/dog-breeds/greyhound/",
+    "rkc": "https://www.royalkennelclub.com/search/breeds-a-to-z/breeds/hound/greyhound/",
+    "ckc": "https://www.ckc.ca/en/breed/greyhound/",
+    "fci": "https://www.fci.be/en/nomenclature/GREYHOUND-158.html"
+   }
+  },
+  {
+   "id": "griffon_fauve_de_bretagne",
+   "name": "Griffon Fauve de Bretagne",
+   "kind": "breed",
+   "aka": [
+    "Fawn Brittany Griffon"
+   ],
+   "clubs": {
+    "rkc": "https://www.royalkennelclub.com/search/breeds-a-to-z/breeds/hound/griffon-fauve-de-bretagne-imp/",
+    "fci": "https://www.fci.be/en/nomenclature/FAWN-BRITTANY-GRIFFON-66.html"
+   }
+  },
+  {
+   "id": "griffon_nivernais",
+   "name": "Griffon Nivernais",
+   "kind": "breed",
+   "clubs": {
+    "fci": "https://www.fci.be/en/nomenclature/GRIFFON-NIVERNAIS-17.html"
+   }
+  },
+  {
+   "id": "halden_hound",
+   "name": "Halden Hound",
+   "kind": "breed",
+   "aka": [
+    "Haldenstøver"
+   ],
+   "clubs": {
+    "fci": "https://www.fci.be/en/nomenclature/HALDEN-HOUND-267.html"
+   }
+  },
+  {
+   "id": "hamiltonstovare",
+   "name": "Hamiltonstovare",
+   "kind": "breed",
+   "clubs": {
+    "akc": "https://www.akc.org/dog-breeds/hamiltonstovare/",
+    "rkc": "https://www.royalkennelclub.com/search/breeds-a-to-z/breeds/hound/hamiltonstovare/",
+    "fci": "https://www.fci.be/en/nomenclature/HAMILTONSTOVARE-132.html"
+   }
+  },
+  {
+   "id": "hanoverian_scenthound",
+   "name": "Hanoverian Scenthound",
+   "kind": "breed",
+   "aka": [
+    "Hanoverian Scent Hound",
+    "Hannoverscher Schweisshund"
+   ],
+   "clubs": {
+    "akc": "https://www.akc.org/dog-breeds/hanoverian-scenthound/",
+    "ckc": "https://www.ckc.ca/en/breed/hanoverian-scenthound/",
+    "fci": "https://www.fci.be/en/nomenclature/HANOVERIAN-SCENT-HOUND-213.html"
+   }
+  },
+  {
+   "id": "harrier",
+   "name": "Harrier",
+   "kind": "breed",
+   "clubs": {
+    "akc": "https://www.akc.org/dog-breeds/harrier/",
+    "rkc": "https://www.royalkennelclub.com/search/breeds-a-to-z/breeds/hound/harrier/",
+    "ckc": "https://www.ckc.ca/en/breed/harrier/",
+    "fci": "https://www.fci.be/en/nomenclature/HARRIER-295.html"
+   }
+  },
+  {
+   "id": "havanese",
+   "name": "Havanese",
+   "kind": "breed",
+   "aka": [
+    "Bichon Havanais"
+   ],
+   "clubs": {
+    "akc": "https://www.akc.org/dog-breeds/havanese/",
+    "rkc": "https://www.royalkennelclub.com/search/breeds-a-to-z/breeds/toy/havanese/",
+    "ckc": "https://www.ckc.ca/en/breed/havanese/",
+    "fci": "https://www.fci.be/en/nomenclature/HAVANESE-250.html"
+   }
+  },
+  {
+   "id": "hellenic_hound",
+   "name": "Hellenic Hound",
+   "kind": "breed",
+   "aka": [
+    "Hellinikos Ichnilatis"
+   ],
+   "clubs": {
+    "fci": "https://www.fci.be/en/nomenclature/HELLENIC-HOUND-214.html"
+   }
+  },
+  {
+   "id": "hokkaido",
+   "name": "Hokkaido",
+   "kind": "breed",
+   "clubs": {
+    "akc": "https://www.akc.org/dog-breeds/hokkaido/",
+    "fci": "https://www.fci.be/en/nomenclature/HOKKAIDO-261.html"
+   }
+  },
+  {
+   "id": "hovawart",
+   "name": "Hovawart",
+   "kind": "breed",
+   "clubs": {
+    "akc": "https://www.akc.org/dog-breeds/hovawart/",
+    "rkc": "https://www.royalkennelclub.com/search/breeds-a-to-z/breeds/working/hovawart/",
+    "ckc": "https://www.ckc.ca/en/breed/hovawart/",
+    "fci": "https://www.fci.be/en/nomenclature/HOVAWART-190.html"
+   }
+  },
+  {
+   "id": "hungarian_greyhound",
+   "name": "Hungarian Greyhound",
+   "kind": "breed",
+   "aka": [
+    "Magyar Agar"
+   ],
+   "clubs": {
+    "fci": "https://www.fci.be/en/nomenclature/HUNGARIAN-GREYHOUND-240.html"
+   }
+  },
+  {
+   "id": "hygen_hound",
+   "name": "Hygen Hound",
+   "kind": "breed",
+   "aka": [
+    "Hygenhund"
+   ],
+   "clubs": {
+    "fci": "https://www.fci.be/en/nomenclature/HYGEN-HOUND-266.html"
+   }
+  },
+  {
+   "id": "ibizan_hound",
+   "name": "Ibizan Hound",
+   "kind": "breed",
+   "aka": [
+    "Ibizan Podenco",
+    "Podenco Ibicenco"
+   ],
+   "clubs": {
+    "akc": "https://www.akc.org/dog-breeds/ibizan-hound/",
+    "rkc": "https://www.royalkennelclub.com/search/breeds-a-to-z/breeds/hound/ibizan-hound/",
+    "ckc": "https://www.ckc.ca/en/breed/ibizan-hound/",
+    "fci": "https://www.fci.be/en/nomenclature/IBIZAN-PODENCO-89.html"
+   }
+  },
+  {
+   "id": "icelandic_sheepdog",
+   "name": "Icelandic Sheepdog",
+   "kind": "breed",
+   "aka": [
+    "Iceland Sheepdog",
+    "Íslenskur Fjárhundur"
+   ],
+   "clubs": {
+    "akc": "https://www.akc.org/dog-breeds/icelandic-sheepdog/",
+    "rkc": "https://www.royalkennelclub.com/search/breeds-a-to-z/breeds/pastoral/icelandic-sheepdog-imp/",
+    "ckc": "https://www.ckc.ca/en/breed/iceland-sheepdog/",
+    "fci": "https://www.fci.be/en/nomenclature/ICELANDIC-SHEEPDOG-289.html"
+   }
+  },
+  {
+   "id": "irish_red_and_white_setter",
+   "name": "Irish Red and White Setter",
+   "kind": "breed",
+   "clubs": {
+    "akc": "https://www.akc.org/dog-breeds/irish-red-and-white-setter/",
+    "rkc": "https://www.royalkennelclub.com/search/breeds-a-to-z/breeds/gundog/irish-red-white-setter/",
+    "ckc": "https://www.ckc.ca/en/breed/irish-red-and-white-setter/",
+    "fci": "https://www.fci.be/en/nomenclature/IRISH-RED-AND-WHITE-SETTER-330.html"
+   }
+  },
+  {
+   "id": "irish_setter",
+   "name": "Irish Setter",
+   "kind": "breed",
+   "aka": [
+    "Irish Red Setter"
+   ],
+   "clubs": {
+    "akc": "https://www.akc.org/dog-breeds/irish-setter/",
+    "rkc": "https://www.royalkennelclub.com/search/breeds-a-to-z/breeds/gundog/irish-setter/",
+    "ckc": "https://www.ckc.ca/en/breed/irish-setter/",
+    "fci": "https://www.fci.be/en/nomenclature/IRISH-RED-SETTER-120.html"
+   }
+  },
+  {
+   "id": "irish_terrier",
+   "name": "Irish Terrier",
+   "kind": "breed",
+   "clubs": {
+    "akc": "https://www.akc.org/dog-breeds/irish-terrier/",
+    "rkc": "https://www.royalkennelclub.com/search/breeds-a-to-z/breeds/terrier/irish-terrier/",
+    "ckc": "https://www.ckc.ca/en/breed/irish-terrier/",
+    "fci": "https://www.fci.be/en/nomenclature/IRISH-TERRIER-139.html"
+   }
+  },
+  {
+   "id": "irish_water_spaniel",
+   "name": "Irish Water Spaniel",
+   "kind": "breed",
+   "clubs": {
+    "akc": "https://www.akc.org/dog-breeds/irish-water-spaniel/",
+    "rkc": "https://www.royalkennelclub.com/search/breeds-a-to-z/breeds/gundog/spaniel-irish-water/",
+    "ckc": "https://www.ckc.ca/en/breed/irish-water-spaniel/",
+    "fci": "https://www.fci.be/en/nomenclature/IRISH-WATER-SPANIEL-124.html"
+   }
+  },
+  {
+   "id": "irish_wolfhound",
+   "name": "Irish Wolfhound",
+   "kind": "breed",
+   "clubs": {
+    "akc": "https://www.akc.org/dog-breeds/irish-wolfhound/",
+    "rkc": "https://www.royalkennelclub.com/search/breeds-a-to-z/breeds/hound/irish-wolfhound/",
+    "ckc": "https://www.ckc.ca/en/breed/irish-wolfhound/",
+    "fci": "https://www.fci.be/en/nomenclature/IRISH-WOLFHOUND-160.html"
+   }
+  },
+  {
+   "id": "istrian_short_haired_hound",
+   "name": "Istrian Short Haired Hound",
+   "kind": "breed",
+   "aka": [
+    "Istarski Kratkodlaki Gonic"
+   ],
+   "clubs": {
+    "fci": "https://www.fci.be/en/nomenclature/ISTRIAN-SHORT-HAIRED-HOUND-151.html"
+   }
+  },
+  {
+   "id": "istrian_wire_haired_hound",
+   "name": "Istrian Wire Haired Hound",
+   "kind": "breed",
+   "aka": [
+    "Istarski Ostrodlaki Gonic"
+   ],
+   "clubs": {
+    "fci": "https://www.fci.be/en/nomenclature/ISTRIAN-WIRE-HAIRED-HOUND-152.html"
+   }
+  },
+  {
+   "id": "italian_greyhound",
+   "name": "Italian Greyhound",
+   "kind": "breed",
+   "aka": [
+    "Italian Sighthound",
+    "Piccolo Levriero Italiano"
+   ],
+   "clubs": {
+    "akc": "https://www.akc.org/dog-breeds/italian-greyhound/",
+    "rkc": "https://www.royalkennelclub.com/search/breeds-a-to-z/breeds/toy/italian-greyhound/",
+    "ckc": "https://www.ckc.ca/en/breed/italian-greyhound/",
+    "fci": "https://www.fci.be/en/nomenclature/ITALIAN-SIGHTHOUND-200.html"
+   }
+  },
+  {
+   "id": "jack_russell_terrier",
+   "name": "Jack Russell Terrier",
+   "kind": "breed",
+   "aka": [
+    "Russell Terrier"
+   ],
+   "clubs": {
+    "akc": "https://www.akc.org/dog-breeds/russell-terrier/",
+    "rkc": "https://www.royalkennelclub.com/search/breeds-a-to-z/breeds/terrier/jack-russell-terrier/",
+    "ckc": "https://www.ckc.ca/en/breed/russell-terrier/",
+    "fci": "https://www.fci.be/en/nomenclature/JACK-RUSSELL-TERRIER-345.html"
+   }
+  },
+  {
+   "id": "jagdterrier",
+   "name": "Jagdterrier",
+   "kind": "breed",
+   "aka": [
+    "German Hunting Terrier",
+    "Deutscher Jagdterrier"
+   ],
+   "clubs": {
+    "akc": "https://www.akc.org/dog-breeds/jagdterrier/",
+    "fci": "https://www.fci.be/en/nomenclature/GERMAN-HUNTING-TERRIER-103.html"
+   }
+  },
+  {
+   "id": "jamthund",
+   "name": "Jamthund",
+   "kind": "breed",
+   "clubs": {
+    "fci": "https://www.fci.be/en/nomenclature/JAMTHUND-42.html"
+   }
+  },
+  {
+   "id": "akita",
+   "name": "Japanese Akita Inu",
+   "kind": "breed",
+   "aka": [
+    "Japanese Akita",
+    "Akita"
+   ],
+   "clubs": {
+    "akc": "https://www.akc.org/dog-breeds/japanese-akitainu/",
+    "rkc": "https://www.royalkennelclub.com/search/breeds-a-to-z/breeds/utility/japanese-akita-inu/",
+    "ckc": "https://www.ckc.ca/en/breed/japanese-akita/",
+    "fci": "https://www.fci.be/en/nomenclature/AKITA-255.html"
+   }
+  },
+  {
+   "id": "japanese_chin",
+   "name": "Japanese Chin",
+   "kind": "breed",
+   "aka": [
+    "Chin"
+   ],
+   "clubs": {
+    "akc": "https://www.akc.org/dog-breeds/japanese-chin/",
+    "rkc": "https://www.royalkennelclub.com/search/breeds-a-to-z/breeds/toy/japanese-chin/",
+    "ckc": "https://www.ckc.ca/en/breed/japanese-chin/",
+    "fci": "https://www.fci.be/en/nomenclature/JAPANESE-CHIN-206.html"
+   }
+  },
+  {
+   "id": "japanese_spitz",
+   "name": "Japanese Spitz",
+   "kind": "breed",
+   "aka": [
+    "Nihon Supittsu"
+   ],
+   "clubs": {
+    "akc": "https://www.akc.org/dog-breeds/japanese-spitz/",
+    "rkc": "https://www.royalkennelclub.com/search/breeds-a-to-z/breeds/utility/japanese-spitz/",
+    "ckc": "https://www.ckc.ca/en/breed/japanese-spitz/",
+    "fci": "https://www.fci.be/en/nomenclature/JAPANESE-SPITZ-262.html"
+   }
+  },
+  {
+   "id": "japanese_terrier",
+   "name": "Japanese Terrier",
+   "kind": "breed",
+   "aka": [
+    "Nihon Teria"
+   ],
+   "clubs": {
+    "akc": "https://www.akc.org/dog-breeds/japanese-terrier/",
+    "fci": "https://www.fci.be/en/nomenclature/JAPANESE-TERRIER-259.html"
+   }
+  },
+  {
+   "id": "kai_ken",
+   "name": "Kai Ken",
+   "kind": "breed",
+   "aka": [
+    "Kai"
+   ],
+   "clubs": {
+    "akc": "https://www.akc.org/dog-breeds/kai-ken/",
+    "fci": "https://www.fci.be/en/nomenclature/KAI-317.html"
+   }
+  },
+  {
+   "id": "karelian_bear",
+   "name": "Karelian Bear Dog",
+   "kind": "breed",
+   "aka": [
+    "Karjalankarhukoira"
+   ],
+   "clubs": {
+    "akc": "https://www.akc.org/dog-breeds/karelian-bear-dog/",
+    "ckc": "https://www.ckc.ca/en/breed/karelian-bear-dog/",
+    "fci": "https://www.fci.be/en/nomenclature/KARELIAN-BEAR-DOG-48.html"
+   }
+  },
+  {
+   "id": "karst_shepherd",
+   "name": "Karst Shepherd Dog",
+   "kind": "breed",
+   "aka": [
+    "Kraski Ovcar"
+   ],
+   "clubs": {
+    "fci": "https://www.fci.be/en/nomenclature/KARST-SHEPHERD-DOG-278.html"
+   }
+  },
+  {
+   "id": "kazakh_tazy",
+   "name": "Kazakh Tazy",
+   "kind": "breed",
+   "clubs": {
+    "fci": "https://www.fci.be/en/nomenclature/KAZAKH-TAZY-372.html"
+   }
+  },
+  {
+   "id": "keeshond",
+   "name": "Keeshond",
+   "kind": "breed",
+   "clubs": {
+    "akc": "https://www.akc.org/dog-breeds/keeshond/",
+    "rkc": "https://www.royalkennelclub.com/search/breeds-a-to-z/breeds/utility/keeshond/",
+    "ckc": "https://www.ckc.ca/en/breed/keeshond/"
+   }
+  },
+  {
+   "id": "kerry_blue_terrier",
+   "name": "Kerry Blue Terrier",
+   "kind": "breed",
+   "clubs": {
+    "akc": "https://www.akc.org/dog-breeds/kerry-blue-terrier/",
+    "rkc": "https://www.royalkennelclub.com/search/breeds-a-to-z/breeds/terrier/kerry-blue-terrier/",
+    "ckc": "https://www.ckc.ca/en/breed/kerry-blue-terrier/",
+    "fci": "https://www.fci.be/en/nomenclature/KERRY-BLUE-TERRIER-3.html"
+   }
+  },
+  {
+   "id": "kintamani_bali",
+   "name": "Kintamani Bali Dog",
+   "kind": "breed",
+   "aka": [
+    "Anjing Kintamani Bali"
+   ],
+   "clubs": {
+    "fci": "https://www.fci.be/en/nomenclature/KINTAMANI-BALI-DOG-362.html"
+   }
+  },
+  {
+   "id": "kishu_ken",
+   "name": "Kishu Ken",
+   "kind": "breed",
+   "aka": [
+    "Kishu"
+   ],
+   "clubs": {
+    "akc": "https://www.akc.org/dog-breeds/kishu-ken/",
+    "fci": "https://www.fci.be/en/nomenclature/KISHU-318.html"
+   }
+  },
+  {
+   "id": "komondor",
+   "name": "Komondor",
+   "kind": "breed",
+   "clubs": {
+    "akc": "https://www.akc.org/dog-breeds/komondor/",
+    "rkc": "https://www.royalkennelclub.com/search/breeds-a-to-z/breeds/pastoral/komondor/",
+    "ckc": "https://www.ckc.ca/en/breed/komondor/",
+    "fci": "https://www.fci.be/en/nomenclature/KOMONDOR-53.html"
+   }
+  },
+  {
+   "id": "korean_jindo",
+   "name": "Korean Jindo",
+   "kind": "breed",
+   "aka": [
+    "Korea Jindo Dog"
+   ],
+   "clubs": {
+    "akc": "https://www.akc.org/dog-breeds/korean-jindo-dog/",
+    "rkc": "https://www.royalkennelclub.com/search/breeds-a-to-z/breeds/utility/korean-jindo-imp/",
+    "fci": "https://www.fci.be/en/nomenclature/KOREA-JINDO-DOG-334.html"
+   }
+  },
+  {
+   "id": "kromfohrlander",
+   "name": "Kromfohrlander",
+   "kind": "breed",
+   "clubs": {
+    "akc": "https://www.akc.org/dog-breeds/kromfohrlander/",
+    "fci": "https://www.fci.be/en/nomenclature/KROMFOHRLANDER-192.html"
+   }
+  },
+  {
+   "id": "kuvasz",
+   "name": "Kuvasz",
+   "kind": "breed",
+   "aka": [
+    "Hungarian Kuvasz"
+   ],
+   "clubs": {
+    "akc": "https://www.akc.org/dog-breeds/kuvasz/",
+    "rkc": "https://www.royalkennelclub.com/search/breeds-a-to-z/breeds/pastoral/hungarian-kuvasz-imp/",
+    "ckc": "https://www.ckc.ca/en/breed/kuvasz/",
+    "fci": "https://www.fci.be/en/nomenclature/KUVASZ-54.html"
+   }
+  },
+  {
+   "id": "labradoodle",
+   "name": "Labradoodle",
+   "kind": "designer",
+   "parents": [
+    "labrador_retriever",
+    "standard_poodle"
+   ],
+   "clubs": {}
+  },
+  {
+   "id": "labrador_retriever",
+   "name": "Labrador Retriever",
+   "kind": "breed",
+   "clubs": {
+    "akc": "https://www.akc.org/dog-breeds/labrador-retriever/",
+    "rkc": "https://www.royalkennelclub.com/search/breeds-a-to-z/breeds/gundog/retriever-labrador/",
+    "ckc": "https://www.ckc.ca/en/breed/labrador-retriever/",
+    "fci": "https://www.fci.be/en/nomenclature/LABRADOR-RETRIEVER-122.html"
+   }
+  },
+  {
+   "id": "lagotto_romagnolo",
+   "name": "Lagotto Romagnolo",
+   "kind": "breed",
+   "aka": [
+    "Romagna Water Dog"
+   ],
+   "clubs": {
+    "akc": "https://www.akc.org/dog-breeds/lagotto-romagnolo/",
+    "rkc": "https://www.royalkennelclub.com/search/breeds-a-to-z/breeds/gundog/lagotto-romagnolo/",
+    "ckc": "https://www.ckc.ca/en/breed/lagotto-romagnolo/",
+    "fci": "https://www.fci.be/en/nomenclature/ROMAGNA-WATER-DOG-298.html"
+   }
+  },
+  {
+   "id": "lakeland_terrier",
+   "name": "Lakeland Terrier",
+   "kind": "breed",
+   "clubs": {
+    "akc": "https://www.akc.org/dog-breeds/lakeland-terrier/",
+    "rkc": "https://www.royalkennelclub.com/search/breeds-a-to-z/breeds/terrier/lakeland-terrier/",
+    "ckc": "https://www.ckc.ca/en/breed/lakeland-terrier/",
+    "fci": "https://www.fci.be/en/nomenclature/LAKELAND-TERRIER-70.html"
+   }
+  },
+  {
+   "id": "lancashire_heeler",
+   "name": "Lancashire Heeler",
+   "kind": "breed",
+   "clubs": {
+    "akc": "https://www.akc.org/dog-breeds/lancashire-heeler/",
+    "rkc": "https://www.royalkennelclub.com/search/breeds-a-to-z/breeds/pastoral/lancashire-heeler/",
+    "ckc": "https://www.ckc.ca/en/breed/lancashire-heeler/",
+    "fci": "https://www.fci.be/en/nomenclature/LANCASHIRE-HEELER-360.html"
+   }
+  },
+  {
+   "id": "landseer_european_continental_type",
+   "name": "Landseer (European Continental type)",
+   "kind": "breed",
+   "aka": [
+    "Landseer (europäisch Kontinentaler Typ)"
+   ],
+   "clubs": {
+    "fci": "https://www.fci.be/en/nomenclature/LANDSEER-EUROPEAN-CONTINENTAL-TYPE-226.html"
+   }
+  },
+  {
+   "id": "lapponian_herder",
+   "name": "Lapponian Herder",
+   "kind": "breed",
+   "aka": [
+    "Lapinporokoira"
+   ],
+   "clubs": {
+    "akc": "https://www.akc.org/dog-breeds/lapponian-herder/",
+    "fci": "https://www.fci.be/en/nomenclature/LAPPONIAN-HERDER-284.html"
+   }
+  },
+  {
+   "id": "large_munsterlander",
+   "name": "Large Munsterlander",
+   "kind": "breed",
+   "aka": [
+    "Grosser Münsterländer Vorstehhund"
+   ],
+   "clubs": {
+    "akc": "https://www.akc.org/dog-breeds/large-munsterlander/",
+    "rkc": "https://www.royalkennelclub.com/search/breeds-a-to-z/breeds/gundog/large-munsterlander/",
+    "fci": "https://www.fci.be/en/nomenclature/LARGE-MUNSTERLANDER-118.html"
+   }
+  },
+  {
+   "id": "leonberger",
+   "name": "Leonberger",
+   "kind": "breed",
+   "clubs": {
+    "akc": "https://www.akc.org/dog-breeds/leonberger/",
+    "rkc": "https://www.royalkennelclub.com/search/breeds-a-to-z/breeds/working/leonberger/",
+    "ckc": "https://www.ckc.ca/en/breed/leonberger/",
+    "fci": "https://www.fci.be/en/nomenclature/LEONBERGER-145.html"
+   }
+  },
+  {
+   "id": "lhasa_apso",
+   "name": "Lhasa Apso",
+   "kind": "breed",
+   "clubs": {
+    "akc": "https://www.akc.org/dog-breeds/lhasa-apso/",
+    "rkc": "https://www.royalkennelclub.com/search/breeds-a-to-z/breeds/utility/lhasa-apso/",
+    "ckc": "https://www.ckc.ca/en/breed/lhasa-apso/",
+    "fci": "https://www.fci.be/en/nomenclature/LHASA-APSO-227.html"
+   }
+  },
+  {
+   "id": "lowchen",
+   "name": "Löwchen",
+   "kind": "breed",
+   "aka": [
+    "Lowchen Little Lion Dog",
+    "Little Lion Dog",
+    "Petit Chien Lion"
+   ],
+   "clubs": {
+    "akc": "https://www.akc.org/dog-breeds/lowchen/",
+    "rkc": "https://www.royalkennelclub.com/search/breeds-a-to-z/breeds/toy/lowchen-little-lion-dog/",
+    "ckc": "https://www.ckc.ca/en/breed/lowchen/",
+    "fci": "https://www.fci.be/en/nomenclature/LITTLE-LION-DOG-233.html"
+   }
+  },
+  {
+   "id": "lucas_terrier",
+   "name": "Lucas Terrier",
+   "kind": "breed",
+   "clubs": {
+    "akc": "https://www.akc.org/dog-breeds/lucas-terrier/"
+   }
+  },
+  {
+   "id": "macedonian_shepherd_dog_karaman",
+   "name": "Macedonian Shepherd Dog Karaman",
+   "kind": "breed",
+   "clubs": {
+    "fci": "https://www.fci.be/en/nomenclature/MACEDONIAN-SHEPHERD-DOG-KARAMAN-378.html"
+   }
+  },
+  {
+   "id": "majorca_mastiff",
+   "name": "Majorca Mastiff",
+   "kind": "breed",
+   "aka": [
+    "Perro Dogo Mallorquín"
+   ],
+   "clubs": {
+    "fci": "https://www.fci.be/en/nomenclature/MAJORCA-MASTIFF-249.html"
+   }
+  },
+  {
+   "id": "majorca_shepherd",
+   "name": "Majorca Shepherd Dog",
+   "kind": "breed",
+   "aka": [
+    "Ca de Bestiar"
+   ],
+   "clubs": {
+    "fci": "https://www.fci.be/en/nomenclature/MAJORCA-SHEPHERD-DOG-321.html"
+   }
+  },
+  {
+   "id": "maltese",
+   "name": "Maltese",
+   "kind": "breed",
+   "clubs": {
+    "akc": "https://www.akc.org/dog-breeds/maltese/",
+    "rkc": "https://www.royalkennelclub.com/search/breeds-a-to-z/breeds/toy/maltese/",
+    "ckc": "https://www.ckc.ca/en/breed/maltese/",
+    "fci": "https://www.fci.be/en/nomenclature/MALTESE-65.html"
+   }
+  },
+  {
+   "id": "maltipoo",
+   "name": "Maltipoo",
+   "kind": "designer",
+   "parents": [
+    "maltese",
+    "toy_poodle"
+   ],
+   "clubs": {}
+  },
+  {
+   "id": "manchester_terrier",
+   "name": "Manchester Terrier (Standard)",
+   "kind": "breed",
+   "aka": [
+    "Manchester Terrier"
+   ],
+   "clubs": {
+    "akc": "https://www.akc.org/dog-breeds/manchester-terrier-standard/",
+    "rkc": "https://www.royalkennelclub.com/search/breeds-a-to-z/breeds/terrier/manchester-terrier/",
+    "ckc": "https://www.ckc.ca/en/breed/manchester-terrier/",
+    "fci": "https://www.fci.be/en/nomenclature/MANCHESTER-TERRIER-71.html"
+   }
+  },
+  {
+   "id": "maremma_sheepdog",
+   "name": "Maremma Sheepdog",
+   "kind": "breed",
+   "aka": [
+    "Abruzzes and Maremma Shepherd Dog",
+    "Cane da Pastore Abruzzese Maremmano"
+   ],
+   "clubs": {
+    "rkc": "https://www.royalkennelclub.com/search/breeds-a-to-z/breeds/pastoral/maremma-sheepdog/",
+    "fci": "https://www.fci.be/en/nomenclature/ABRUZZES-AND-MAREMMA-SHEPHERD-DOG-201.html"
+   }
+  },
+  {
+   "id": "medium_sized_anglo_french_hound",
+   "name": "Medium Sized Anglo French Hound",
+   "kind": "breed",
+   "aka": [
+    "Anglo Français de Petite Venerie"
+   ],
+   "clubs": {
+    "fci": "https://www.fci.be/en/nomenclature/MEDIUM-SIZED-ANGLO-FRENCH-HOUND-325.html"
+   }
+  },
+  {
+   "id": "miniature_american_shepherd",
+   "name": "Miniature American Shepherd",
+   "kind": "breed",
+   "clubs": {
+    "akc": "https://www.akc.org/dog-breeds/miniature-american-shepherd/",
+    "rkc": "https://www.royalkennelclub.com/search/breeds-a-to-z/breeds/pastoral/miniature-american-shepherd-imp/",
+    "ckc": "https://www.ckc.ca/en/breed/miniature-american-shepherd/",
+    "fci": "https://www.fci.be/en/nomenclature/MINIATURE-AMERICAN-SHEPHERD-367.html"
+   }
+  },
+  {
+   "id": "miniature_bull_terrier",
+   "name": "Miniature Bull Terrier",
+   "kind": "breed",
+   "clubs": {
+    "akc": "https://www.akc.org/dog-breeds/miniature-bull-terrier/",
+    "rkc": "https://www.royalkennelclub.com/search/breeds-a-to-z/breeds/terrier/bull-terrier-miniature/",
+    "ckc": "https://www.ckc.ca/en/breed/miniature-bull-terrier/",
+    "fci": "https://www.fci.be/en/nomenclature/MINIATURE-BULL-TERRIER-359.html"
+   }
+  },
+  {
+   "id": "miniature_pinscher",
+   "name": "Miniature Pinscher",
+   "kind": "breed",
+   "aka": [
+    "Zwergpinscher"
+   ],
+   "clubs": {
+    "akc": "https://www.akc.org/dog-breeds/miniature-pinscher/",
+    "rkc": "https://www.royalkennelclub.com/search/breeds-a-to-z/breeds/toy/miniature-pinscher/",
+    "ckc": "https://www.ckc.ca/en/breed/miniature-pinscher/",
+    "fci": "https://www.fci.be/en/nomenclature/MINIATURE-PINSCHER-185.html"
+   }
+  },
+  {
+   "id": "miniature_poodle",
+   "name": "Miniature Poodle",
+   "kind": "breed",
+   "clubs": {
+    "akc": "https://www.akc.org/dog-breeds/poodle-miniature/",
+    "rkc": "https://www.royalkennelclub.com/search/breeds-a-to-z/breeds/utility/poodle-miniature/",
+    "ckc": "https://www.ckc.ca/en/breed/miniature-poodle/"
+   }
+  },
+  {
+   "id": "miniature_schnauzer",
+   "name": "Miniature Schnauzer",
+   "kind": "breed",
+   "aka": [
+    "Zwergschnauzer"
+   ],
+   "clubs": {
+    "akc": "https://www.akc.org/dog-breeds/miniature-schnauzer/",
+    "rkc": "https://www.royalkennelclub.com/search/breeds-a-to-z/breeds/utility/miniature-schnauzer/",
+    "ckc": "https://www.ckc.ca/en/breed/miniature-schnauzer/",
+    "fci": "https://www.fci.be/en/nomenclature/MINIATURE-SCHNAUZER-183.html"
+   }
+  },
+  {
+   "id": "montenegrin_mountain_hound",
+   "name": "Montenegrin Mountain Hound",
+   "kind": "breed",
+   "aka": [
+    "Crnogorski Planinski Gonic"
+   ],
+   "clubs": {
+    "fci": "https://www.fci.be/en/nomenclature/MONTENEGRIN-MOUNTAIN-HOUND-279.html"
+   }
+  },
+  {
+   "id": "morkie",
+   "name": "Morkie",
+   "kind": "designer",
+   "parents": [
+    "maltese",
+    "yorkshire_terrier"
+   ],
+   "clubs": {}
+  },
+  {
+   "id": "mountain_cur",
+   "name": "Mountain Cur",
+   "kind": "breed",
+   "clubs": {
+    "akc": "https://www.akc.org/dog-breeds/mountain-cur/"
+   }
+  },
+  {
+   "id": "mudi",
+   "name": "Mudi",
+   "kind": "breed",
+   "aka": [
+    "Hungarian Mudi"
+   ],
+   "clubs": {
+    "akc": "https://www.akc.org/dog-breeds/mudi/",
+    "rkc": "https://www.royalkennelclub.com/search/breeds-a-to-z/breeds/pastoral/hungarian-mudi-imp/",
+    "ckc": "https://www.ckc.ca/en/breed/mudi/",
+    "fci": "https://www.fci.be/en/nomenclature/MUDI-238.html"
+   }
+  },
+  {
+   "id": "neapolitan_mastiff",
+   "name": "Neapolitan Mastiff",
+   "kind": "breed",
+   "aka": [
+    "Mastino Napoletano"
+   ],
+   "clubs": {
+    "akc": "https://www.akc.org/dog-breeds/neapolitan-mastiff/",
+    "rkc": "https://www.royalkennelclub.com/search/breeds-a-to-z/breeds/working/neapolitan-mastiff/",
+    "ckc": "https://www.ckc.ca/en/breed/neapolitan-mastiff/",
+    "fci": "https://www.fci.be/en/nomenclature/NEAPOLITAN-MASTIFF-197.html"
+   }
+  },
+  {
+   "id": "nederlandse_kooikerhondje",
+   "name": "Nederlandse Kooikerhondje",
+   "kind": "breed",
+   "aka": [
+    "Kooikerhondje"
+   ],
+   "clubs": {
+    "akc": "https://www.akc.org/dog-breeds/nederlandse-kooikerhondje/",
+    "rkc": "https://www.royalkennelclub.com/search/breeds-a-to-z/breeds/utility/kooikerhondje/",
+    "fci": "https://www.fci.be/en/nomenclature/NEDERLANDSE-KOOIKERHONDJE-314.html"
+   }
+  },
+  {
+   "id": "nenets_laika",
+   "name": "Nenets Laika",
+   "kind": "breed",
+   "clubs": {
+    "akc": "https://www.akc.org/dog-breeds/nenets-laika/"
+   }
+  },
+  {
+   "id": "newfoundland",
+   "name": "Newfoundland",
+   "kind": "breed",
+   "clubs": {
+    "akc": "https://www.akc.org/dog-breeds/newfoundland/",
+    "rkc": "https://www.royalkennelclub.com/search/breeds-a-to-z/breeds/working/newfoundland/",
+    "ckc": "https://www.ckc.ca/en/breed/newfoundland/",
+    "fci": "https://www.fci.be/en/nomenclature/NEWFOUNDLAND-50.html"
+   }
+  },
+  {
+   "id": "norfolk_terrier",
+   "name": "Norfolk Terrier",
+   "kind": "breed",
+   "clubs": {
+    "akc": "https://www.akc.org/dog-breeds/norfolk-terrier/",
+    "rkc": "https://www.royalkennelclub.com/search/breeds-a-to-z/breeds/terrier/norfolk-terrier/",
+    "ckc": "https://www.ckc.ca/en/breed/norfolk-terrier/",
+    "fci": "https://www.fci.be/en/nomenclature/NORFOLK-TERRIER-272.html"
+   }
+  },
+  {
+   "id": "norman_artesien_basset",
+   "name": "Norman Artesien Basset",
+   "kind": "breed",
+   "aka": [
+    "Basset Artesien Normand"
+   ],
+   "clubs": {
+    "fci": "https://www.fci.be/en/nomenclature/NORMAN-ARTESIEN-BASSET-34.html"
+   }
+  },
+  {
+   "id": "norrbottenspets",
+   "name": "Norrbottenspets",
+   "kind": "breed",
+   "aka": [
+    "Norrbottenspitz"
+   ],
+   "clubs": {
+    "akc": "https://www.akc.org/dog-breeds/norrbottenspets/",
+    "ckc": "https://www.ckc.ca/en/breed/norrbottenspets/",
+    "fci": "https://www.fci.be/en/nomenclature/NORRBOTTENSPITZ-276.html"
+   }
+  },
+  {
+   "id": "norwegian_buhund",
+   "name": "Norwegian Buhund",
+   "kind": "breed",
+   "aka": [
+    "Norsk Buhund"
+   ],
+   "clubs": {
+    "akc": "https://www.akc.org/dog-breeds/norwegian-buhund/",
+    "rkc": "https://www.royalkennelclub.com/search/breeds-a-to-z/breeds/pastoral/norwegian-buhund/",
+    "ckc": "https://www.ckc.ca/en/breed/norwegian-buhund/",
+    "fci": "https://www.fci.be/en/nomenclature/NORWEGIAN-BUHUND-237.html"
+   }
+  },
+  {
+   "id": "norwegian_elkhound",
+   "name": "Norwegian Elkhound",
+   "kind": "breed",
+   "aka": [
+    "Norwegian Elkhound Grey",
+    "Norsk Elghund Grå"
+   ],
+   "clubs": {
+    "akc": "https://www.akc.org/dog-breeds/norwegian-elkhound/",
+    "rkc": "https://www.royalkennelclub.com/search/breeds-a-to-z/breeds/hound/norwegian-elkhound/",
+    "ckc": "https://www.ckc.ca/en/breed/norwegian-elkhound/",
+    "fci": "https://www.fci.be/en/nomenclature/NORWEGIAN-ELKHOUND-GREY-242.html"
+   }
+  },
+  {
+   "id": "norwegian_elkhound_black",
+   "name": "Norwegian Elkhound (Black)",
+   "kind": "breed",
+   "aka": [
+    "Norsk Elghund Sort"
+   ],
+   "clubs": {
+    "fci": "https://www.fci.be/en/nomenclature/NORWEGIAN-ELKHOUND-BLACK-268.html"
+   }
+  },
+  {
+   "id": "norwegian_hound",
+   "name": "Norwegian Hound",
+   "kind": "breed",
+   "aka": [
+    "Dunker"
+   ],
+   "clubs": {
+    "fci": "https://www.fci.be/en/nomenclature/NORWEGIAN-HOUND-203.html"
+   }
+  },
+  {
+   "id": "norwegian_lundehund",
+   "name": "Norwegian Lundehund",
+   "kind": "breed",
+   "aka": [
+    "Norsk Lundehund"
+   ],
+   "clubs": {
+    "akc": "https://www.akc.org/dog-breeds/norwegian-lundehund/",
+    "ckc": "https://www.ckc.ca/en/breed/norwegian-lundehund/",
+    "fci": "https://www.fci.be/en/nomenclature/NORWEGIAN-LUNDEHUND-265.html"
+   }
+  },
+  {
+   "id": "norwich_terrier",
+   "name": "Norwich Terrier",
+   "kind": "breed",
+   "clubs": {
+    "akc": "https://www.akc.org/dog-breeds/norwich-terrier/",
+    "rkc": "https://www.royalkennelclub.com/search/breeds-a-to-z/breeds/terrier/norwich-terrier/",
+    "ckc": "https://www.ckc.ca/en/breed/norwich-terrier/",
+    "fci": "https://www.fci.be/en/nomenclature/NORWICH-TERRIER-72.html"
+   }
+  },
+  {
+   "id": "nova_scotia_duck_tolling_retriever",
+   "name": "Nova Scotia Duck Tolling Retriever",
+   "kind": "breed",
+   "clubs": {
+    "akc": "https://www.akc.org/dog-breeds/nova-scotia-duck-tolling-retriever/",
+    "rkc": "https://www.royalkennelclub.com/search/breeds-a-to-z/breeds/gundog/retriever-nova-scotia-duck-tolling/",
+    "ckc": "https://www.ckc.ca/en/breed/nova-scotia-duck-tolling-retriever/",
+    "fci": "https://www.fci.be/en/nomenclature/NOVA-SCOTIA-DUCK-TOLLING-RETRIEVER-312.html"
+   }
+  },
+  {
+   "id": "old_danish_pointer",
+   "name": "Old Danish Pointer",
+   "kind": "breed",
+   "aka": [
+    "Old Danish Pointing Dog",
+    "Gammel Dansk Hønsehund"
+   ],
+   "clubs": {
+    "akc": "https://www.akc.org/dog-breeds/old-danish-pointer/",
+    "fci": "https://www.fci.be/en/nomenclature/OLD-DANISH-POINTING-DOG-281.html"
+   }
+  },
+  {
+   "id": "old_english_sheepdog",
+   "name": "Old English Sheepdog",
+   "kind": "breed",
+   "clubs": {
+    "akc": "https://www.akc.org/dog-breeds/old-english-sheepdog/",
+    "rkc": "https://www.royalkennelclub.com/search/breeds-a-to-z/breeds/pastoral/old-english-sheepdog/",
+    "ckc": "https://www.ckc.ca/en/breed/old-english-sheepdog/",
+    "fci": "https://www.fci.be/en/nomenclature/OLD-ENGLISH-SHEEPDOG-16.html"
+   }
+  },
+  {
+   "id": "otterhound",
+   "name": "Otterhound",
+   "kind": "breed",
+   "clubs": {
+    "akc": "https://www.akc.org/dog-breeds/otterhound/",
+    "rkc": "https://www.royalkennelclub.com/search/breeds-a-to-z/breeds/hound/otterhound/",
+    "ckc": "https://www.ckc.ca/en/breed/otterhound/",
+    "fci": "https://www.fci.be/en/nomenclature/OTTERHOUND-294.html"
+   }
+  },
+  {
+   "id": "papillon",
+   "name": "Papillon",
+   "kind": "breed",
+   "aka": [
+    "Continental Toy Spaniel",
+    "Epagneul Nain Continental"
+   ],
+   "clubs": {
+    "akc": "https://www.akc.org/dog-breeds/papillon/",
+    "rkc": "https://www.royalkennelclub.com/search/breeds-a-to-z/breeds/toy/papillon/",
+    "ckc": "https://www.ckc.ca/en/breed/papillon/",
+    "fci": "https://www.fci.be/en/nomenclature/CONTINENTAL-TOY-SPANIEL-77.html"
+   }
+  },
+  {
+   "id": "parson_russell_terrier",
+   "name": "Parson Russell Terrier",
+   "kind": "breed",
+   "clubs": {
+    "akc": "https://www.akc.org/dog-breeds/parson-russell-terrier/",
+    "rkc": "https://www.royalkennelclub.com/search/breeds-a-to-z/breeds/terrier/parson-russell-terrier/",
+    "ckc": "https://www.ckc.ca/en/breed/parson-russell-terrier/",
+    "fci": "https://www.fci.be/en/nomenclature/PARSON-RUSSELL-TERRIER-339.html"
+   }
+  },
+  {
+   "id": "patterdale_terrier",
+   "name": "Patterdale Terrier",
+   "kind": "breed",
+   "clubs": {}
+  },
+  {
+   "id": "pekingese",
+   "name": "Pekingese",
+   "kind": "breed",
+   "clubs": {
+    "akc": "https://www.akc.org/dog-breeds/pekingese/",
+    "rkc": "https://www.royalkennelclub.com/search/breeds-a-to-z/breeds/toy/pekingese/",
+    "ckc": "https://www.ckc.ca/en/breed/pekingese/",
+    "fci": "https://www.fci.be/en/nomenclature/PEKINGESE-207.html"
+   }
+  },
+  {
+   "id": "pembroke_welsh_corgi",
+   "name": "Pembroke Welsh Corgi",
+   "kind": "breed",
+   "clubs": {
+    "akc": "https://www.akc.org/dog-breeds/pembroke-welsh-corgi/",
+    "rkc": "https://www.royalkennelclub.com/search/breeds-a-to-z/breeds/pastoral/welsh-corgi-pembroke/",
+    "ckc": "https://www.ckc.ca/en/breed/pembroke-welsh-corgi/",
+    "fci": "https://www.fci.be/en/nomenclature/WELSH-CORGI-PEMBROKE-39.html"
+   }
+  },
+  {
+   "id": "peruvian_inca_orchid",
+   "name": "Peruvian Inca Orchid",
+   "kind": "breed",
+   "aka": [
+    "Peruvian Hairless Dog",
+    "Perro Sin Pelo del Perú"
+   ],
+   "clubs": {
+    "akc": "https://www.akc.org/dog-breeds/peruvian-inca-orchid/",
+    "ckc": "https://www.ckc.ca/en/breed/peruvian-hairless-dog/",
+    "fci": "https://www.fci.be/en/nomenclature/PERUVIAN-HAIRLESS-DOG-310.html"
+   }
+  },
+  {
+   "id": "petit_basset_griffon_vendeen",
+   "name": "Petit Basset Griffon Vendéen",
+   "kind": "breed",
+   "clubs": {
+    "akc": "https://www.akc.org/dog-breeds/petit-basset-griffon-vendeen/",
+    "rkc": "https://www.royalkennelclub.com/search/breeds-a-to-z/breeds/hound/basset-griffon-vendeen-petit/",
+    "ckc": "https://www.ckc.ca/en/breed/petit-basset-griffon-vendeen/",
+    "fci": "https://www.fci.be/en/nomenclature/PETIT-BASSET-GRIFFON-VENDEEN-67.html"
+   }
+  },
+  {
+   "id": "pharaoh_hound",
+   "name": "Pharaoh Hound",
+   "kind": "breed",
+   "clubs": {
+    "akc": "https://www.akc.org/dog-breeds/pharaoh-hound/",
+    "rkc": "https://www.royalkennelclub.com/search/breeds-a-to-z/breeds/hound/pharaoh-hound/",
+    "ckc": "https://www.ckc.ca/en/breed/pharaoh-hound/",
+    "fci": "https://www.fci.be/en/nomenclature/PHARAOH-HOUND-248.html"
+   }
+  },
+  {
+   "id": "picardy_spaniel",
+   "name": "Picardy Spaniel",
+   "kind": "breed",
+   "aka": [
+    "Epagneul Picard"
+   ],
+   "clubs": {
+    "fci": "https://www.fci.be/en/nomenclature/PICARDY-SPANIEL-108.html"
+   }
+  },
+  {
+   "id": "plott_hound",
+   "name": "Plott Hound",
+   "kind": "breed",
+   "clubs": {
+    "akc": "https://www.akc.org/dog-breeds/plott-hound/"
+   }
+  },
+  {
+   "id": "pointer",
+   "name": "Pointer",
+   "kind": "breed",
+   "aka": [
+    "English Pointer"
+   ],
+   "clubs": {
+    "akc": "https://www.akc.org/dog-breeds/pointer/",
+    "rkc": "https://www.royalkennelclub.com/search/breeds-a-to-z/breeds/gundog/pointer/",
+    "ckc": "https://www.ckc.ca/en/breed/pointer/",
+    "fci": "https://www.fci.be/en/nomenclature/ENGLISH-POINTER-1.html"
+   }
+  },
+  {
+   "id": "poitevin",
+   "name": "Poitevin",
+   "kind": "breed",
+   "clubs": {
+    "fci": "https://www.fci.be/en/nomenclature/POITEVIN-24.html"
+   }
+  },
+  {
+   "id": "polish_greyhound",
+   "name": "Polish Greyhound",
+   "kind": "breed",
+   "aka": [
+    "Chart Polski"
+   ],
+   "clubs": {
+    "fci": "https://www.fci.be/en/nomenclature/POLISH-GREYHOUND-333.html"
+   }
+  },
+  {
+   "id": "polish_hound",
+   "name": "Polish Hound",
+   "kind": "breed",
+   "aka": [
+    "Ogar Polski"
+   ],
+   "clubs": {
+    "fci": "https://www.fci.be/en/nomenclature/POLISH-HOUND-52.html"
+   }
+  },
+  {
+   "id": "polish_hunting",
+   "name": "Polish Hunting Dog",
+   "kind": "breed",
+   "aka": [
+    "Gonczy Polski"
+   ],
+   "clubs": {
+    "rkc": "https://www.royalkennelclub.com/search/breeds-a-to-z/breeds/hound/polish-hunting-dog-imp/",
+    "fci": "https://www.fci.be/en/nomenclature/POLISH-HUNTING-DOG-354.html"
+   }
+  },
+  {
+   "id": "polish_lowland_sheepdog",
+   "name": "Polish Lowland Sheepdog",
+   "kind": "breed",
+   "aka": [
+    "Polski Owczarek Nizinny"
+   ],
+   "clubs": {
+    "akc": "https://www.akc.org/dog-breeds/polish-lowland-sheepdog/",
+    "rkc": "https://www.royalkennelclub.com/search/breeds-a-to-z/breeds/pastoral/polish-lowland-sheepdog/",
+    "ckc": "https://www.ckc.ca/en/breed/polish-lowland-sheepdog/",
+    "fci": "https://www.fci.be/en/nomenclature/POLISH-LOWLAND-SHEEPDOG-251.html"
+   }
+  },
+  {
+   "id": "polish_tatra_shepherd",
+   "name": "Polish Tatra Shepherd",
+   "kind": "breed",
+   "aka": [
+    "Polski Owczarek Podhalanski"
+   ],
+   "clubs": {
+    "fci": "https://www.fci.be/en/nomenclature/POLISH-TATRA-SHEPHERD-252.html"
+   }
+  },
+  {
+   "id": "pomeranian",
+   "name": "Pomeranian",
+   "kind": "breed",
+   "clubs": {
+    "akc": "https://www.akc.org/dog-breeds/pomeranian/",
+    "rkc": "https://www.royalkennelclub.com/search/breeds-a-to-z/breeds/toy/pomeranian/",
+    "ckc": "https://www.ckc.ca/en/breed/pomeranian/"
+   }
+  },
+  {
+   "id": "pomsky",
+   "name": "Pomsky",
+   "kind": "designer",
+   "parents": [
+    "pomeranian",
+    "siberian_husky"
+   ],
+   "clubs": {}
+  },
+  {
+   "id": "pont_audemer_spaniel",
+   "name": "Pont-Audemer Spaniel",
+   "kind": "breed",
+   "aka": [
+    "Epagneul de Pont Audemer"
+   ],
+   "clubs": {
+    "akc": "https://www.akc.org/dog-breeds/pont-audemer-spaniel/",
+    "fci": "https://www.fci.be/en/nomenclature/PONT-AUDEMER-SPANIEL-114.html"
+   }
+  },
+  {
+   "id": "porcelaine",
+   "name": "Porcelaine",
+   "kind": "breed",
+   "clubs": {
+    "akc": "https://www.akc.org/dog-breeds/porcelaine/",
+    "fci": "https://www.fci.be/en/nomenclature/PORCELAINE-30.html"
+   }
+  },
+  {
+   "id": "portuguese_podengo",
+   "name": "Portuguese Podengo",
+   "kind": "breed",
+   "aka": [
+    "Portuguese Warren Hound Portuguese Podengo",
+    "Podengo Português"
+   ],
+   "clubs": {
+    "akc": "https://www.akc.org/dog-breeds/portuguese-podengo/",
+    "rkc": "https://www.royalkennelclub.com/search/breeds-a-to-z/breeds/hound/portuguese-podengo/",
+    "fci": "https://www.fci.be/en/nomenclature/PORTUGUESE-WARREN-HOUND-PORTUGUESE-PODENGO-94.html"
+   }
+  },
+  {
+   "id": "portuguese_podengo_pequeno",
+   "name": "Portuguese Podengo Pequeno",
+   "kind": "breed",
+   "clubs": {
+    "akc": "https://www.akc.org/dog-breeds/portuguese-podengo-pequeno/"
+   }
+  },
+  {
+   "id": "portuguese_pointer",
+   "name": "Portuguese Pointer",
+   "kind": "breed",
+   "aka": [
+    "Portuguese Pointing Dog",
+    "Perdigueiro Português"
+   ],
+   "clubs": {
+    "akc": "https://www.akc.org/dog-breeds/portuguese-pointer/",
+    "rkc": "https://www.royalkennelclub.com/search/breeds-a-to-z/breeds/gundog/portuguese-pointer-imp/",
+    "fci": "https://www.fci.be/en/nomenclature/PORTUGUESE-POINTING-DOG-187.html"
+   }
+  },
+  {
+   "id": "portuguese_sheepdog",
+   "name": "Portuguese Sheepdog",
+   "kind": "breed",
+   "aka": [
+    "Cão da Serra de Aires"
+   ],
+   "clubs": {
+    "akc": "https://www.akc.org/dog-breeds/portuguese-sheepdog/",
+    "ckc": "https://www.ckc.ca/en/breed/portuguese-sheepdog/",
+    "fci": "https://www.fci.be/en/nomenclature/PORTUGUESE-SHEEPDOG-93.html"
+   }
+  },
+  {
+   "id": "portuguese_water_dog",
+   "name": "Portuguese Water Dog",
+   "kind": "breed",
+   "aka": [
+    "Cão de Água Português"
+   ],
+   "clubs": {
+    "akc": "https://www.akc.org/dog-breeds/portuguese-water-dog/",
+    "rkc": "https://www.royalkennelclub.com/search/breeds-a-to-z/breeds/working/portuguese-water-dog/",
+    "ckc": "https://www.ckc.ca/en/breed/portuguese-water-dog/",
+    "fci": "https://www.fci.be/en/nomenclature/PORTUGUESE-WATER-DOG-37.html"
+   }
+  },
+  {
+   "id": "posavatz_hound",
+   "name": "Posavatz Hound",
+   "kind": "breed",
+   "aka": [
+    "Posavski Gonic"
+   ],
+   "clubs": {
+    "fci": "https://www.fci.be/en/nomenclature/POSAVATZ-HOUND-154.html"
+   }
+  },
+  {
+   "id": "prague_ratter",
+   "name": "Prague Ratter",
+   "kind": "breed",
+   "aka": [
+    "Prazsky Krysarik"
+   ],
+   "clubs": {
+    "fci": "https://www.fci.be/en/nomenclature/PRAGUE-RATTER-363.html"
+   }
+  },
+  {
+   "id": "presa_canario",
+   "name": "Presa Canario",
+   "kind": "breed",
+   "clubs": {
+    "akc": "https://www.akc.org/dog-breeds/presa-canario/",
+    "fci": "https://www.fci.be/en/nomenclature/PRESA-CANARIO-346.html"
+   }
+  },
+  {
+   "id": "pudelpointer",
+   "name": "Pudelpointer",
+   "kind": "breed",
+   "clubs": {
+    "akc": "https://www.akc.org/dog-breeds/pudelpointer/",
+    "ckc": "https://www.ckc.ca/en/breed/pudelpointer/",
+    "fci": "https://www.fci.be/en/nomenclature/PUDELPOINTER-216.html"
+   }
+  },
+  {
+   "id": "pug",
+   "name": "Pug",
+   "kind": "breed",
+   "clubs": {
+    "akc": "https://www.akc.org/dog-breeds/pug/",
+    "rkc": "https://www.royalkennelclub.com/search/breeds-a-to-z/breeds/toy/pug/",
+    "ckc": "https://www.ckc.ca/en/breed/pug/",
+    "fci": "https://www.fci.be/en/nomenclature/PUG-253.html"
+   }
+  },
+  {
+   "id": "puggle",
+   "name": "Puggle",
+   "kind": "designer",
+   "parents": [
+    "pug",
+    "beagle"
+   ],
+   "clubs": {}
+  },
+  {
+   "id": "puli",
+   "name": "Puli",
+   "kind": "breed",
+   "aka": [
+    "Hungarian Puli"
+   ],
+   "clubs": {
+    "akc": "https://www.akc.org/dog-breeds/puli/",
+    "rkc": "https://www.royalkennelclub.com/search/breeds-a-to-z/breeds/pastoral/hungarian-puli/",
+    "ckc": "https://www.ckc.ca/en/breed/puli/",
+    "fci": "https://www.fci.be/en/nomenclature/PULI-55.html"
+   }
+  },
+  {
+   "id": "pumi",
+   "name": "Pumi",
+   "kind": "breed",
+   "aka": [
+    "Hungarian Pumi"
+   ],
+   "clubs": {
+    "akc": "https://www.akc.org/dog-breeds/pumi/",
+    "rkc": "https://www.royalkennelclub.com/search/breeds-a-to-z/breeds/pastoral/hungarian-pumi/",
+    "ckc": "https://www.ckc.ca/en/breed/pumi/",
+    "fci": "https://www.fci.be/en/nomenclature/PUMI-56.html"
+   }
+  },
+  {
+   "id": "pyrenean_mastiff",
+   "name": "Pyrenean Mastiff",
+   "kind": "breed",
+   "aka": [
+    "Mastín del Pirineo"
+   ],
+   "clubs": {
+    "akc": "https://www.akc.org/dog-breeds/pyrenean-mastiff/",
+    "rkc": "https://www.royalkennelclub.com/search/breeds-a-to-z/breeds/working/pyrenean-mastiff-imp/",
+    "fci": "https://www.fci.be/en/nomenclature/PYRENEAN-MASTIFF-92.html"
+   }
+  },
+  {
+   "id": "pyrenean_shepherd",
+   "name": "Pyrenean Shepherd",
+   "kind": "breed",
+   "aka": [
+    "Pyrenean Sheepdog Long Haired",
+    "Pyrenean Sheepdog Smooth Faced",
+    "Berger des Pyrenees",
+    "Chien de Berger des Pyrenees a Face Rase",
+    "Chien de Berger des Pyrenees a Poil Long"
+   ],
+   "clubs": {
+    "akc": "https://www.akc.org/dog-breeds/pyrenean-shepherd/",
+    "rkc": "https://www.royalkennelclub.com/search/breeds-a-to-z/breeds/pastoral/pyrenean-sheepdog-long-haired/",
+    "ckc": "https://www.ckc.ca/en/breed/berger-des-pyrenees/",
+    "fci": "https://www.fci.be/en/nomenclature/PYRENEAN-SHEEPDOG-SMOOTH-FACED-138.html"
+   }
+  },
+  {
+   "id": "rafeiro_do_alentejo",
+   "name": "Rafeiro do Alentejo",
+   "kind": "breed",
+   "aka": [
+    "Rafeiro of Alentejo"
+   ],
+   "clubs": {
+    "akc": "https://www.akc.org/dog-breeds/rafeiro-do-alentejo/",
+    "fci": "https://www.fci.be/en/nomenclature/RAFEIRO-OF-ALENTEJO-96.html"
+   }
+  },
+  {
+   "id": "rat_terrier",
+   "name": "Rat Terrier",
+   "kind": "breed",
+   "clubs": {
+    "akc": "https://www.akc.org/dog-breeds/rat-terrier/",
+    "ckc": "https://www.ckc.ca/en/breed/rat-terrier/"
+   }
+  },
+  {
+   "id": "redbone_coonhound",
+   "name": "Redbone Coonhound",
+   "kind": "breed",
+   "clubs": {
+    "akc": "https://www.akc.org/dog-breeds/redbone-coonhound/"
+   }
+  },
+  {
+   "id": "rhodesian_ridgeback",
+   "name": "Rhodesian Ridgeback",
+   "kind": "breed",
+   "clubs": {
+    "akc": "https://www.akc.org/dog-breeds/rhodesian-ridgeback/",
+    "rkc": "https://www.royalkennelclub.com/search/breeds-a-to-z/breeds/hound/rhodesian-ridgeback/",
+    "ckc": "https://www.ckc.ca/en/breed/rhodesian-ridgeback/",
+    "fci": "https://www.fci.be/en/nomenclature/RHODESIAN-RIDGEBACK-146.html"
+   }
+  },
+  {
+   "id": "romanian_bucovina_shepherd",
+   "name": "Romanian Bucovina Shepherd",
+   "kind": "breed",
+   "aka": [
+    "Ciobanesc Românesc de Bucovina"
+   ],
+   "clubs": {
+    "fci": "https://www.fci.be/en/nomenclature/ROMANIAN-BUCOVINA-SHEPHERD-357.html"
+   }
+  },
+  {
+   "id": "romanian_carpathian_shepherd",
+   "name": "Romanian Carpathian Shepherd",
+   "kind": "breed",
+   "aka": [
+    "Ciobanesc Românesc Carpatin"
+   ],
+   "clubs": {
+    "akc": "https://www.akc.org/dog-breeds/romanian-carpathian-shepherd/",
+    "fci": "https://www.fci.be/en/nomenclature/ROMANIAN-CARPATHIAN-SHEPHERD-DOG-350.html"
+   }
+  },
+  {
+   "id": "romanian_mioritic_shepherd",
+   "name": "Romanian Mioritic Shepherd Dog",
+   "kind": "breed",
+   "aka": [
+    "Ciobanesc Românesc Mioritic"
+   ],
+   "clubs": {
+    "akc": "https://www.akc.org/dog-breeds/romanian-mioritic-shepherd-dog/",
+    "fci": "https://www.fci.be/en/nomenclature/ROMANIAN-MIORITIC-SHEPHERD-DOG-349.html"
+   }
+  },
+  {
+   "id": "romanian_raven_shepherd",
+   "name": "Romanian Raven Shepherd Dog",
+   "kind": "breed",
+   "aka": [
+    "Ciobănesc Românesc Corb"
+   ],
+   "clubs": {
+    "fci": "https://www.fci.be/en/nomenclature/ROMANIAN-RAVEN-SHEPHERD-DOG-373.html"
+   }
+  },
+  {
+   "id": "rottweiler",
+   "name": "Rottweiler",
+   "kind": "breed",
+   "clubs": {
+    "akc": "https://www.akc.org/dog-breeds/rottweiler/",
+    "rkc": "https://www.royalkennelclub.com/search/breeds-a-to-z/breeds/working/rottweiler/",
+    "ckc": "https://www.ckc.ca/en/breed/rottweiler/",
+    "fci": "https://www.fci.be/en/nomenclature/ROTTWEILER-147.html"
+   }
+  },
+  {
+   "id": "russian_european_laika",
+   "name": "Russian European Laika",
+   "kind": "breed",
+   "aka": [
+    "Russko Evropeïskaïa Laïka"
+   ],
+   "clubs": {
+    "fci": "https://www.fci.be/en/nomenclature/RUSSIAN-EUROPEAN-LAIKA-304.html"
+   }
+  },
+  {
+   "id": "russian_toy",
+   "name": "Russian Toy",
+   "kind": "breed",
+   "aka": [
+    "Russkiy Toy"
+   ],
+   "clubs": {
+    "akc": "https://www.akc.org/dog-breeds/russian-toy/",
+    "rkc": "https://www.royalkennelclub.com/search/breeds-a-to-z/breeds/toy/russian-toy/",
+    "ckc": "https://www.ckc.ca/en/breed/russkiy-toy/",
+    "fci": "https://www.fci.be/en/nomenclature/RUSSIAN-TOY-352.html"
+   }
+  },
+  {
+   "id": "russian_tsvetnaya_bolonka",
+   "name": "Russian Tsvetnaya Bolonka",
+   "kind": "breed",
+   "clubs": {
+    "akc": "https://www.akc.org/dog-breeds/russian-tsvetnaya-bolonka/"
+   }
+  },
+  {
+   "id": "saarloos_wolfhond",
+   "name": "Saarloos Wolfhond",
+   "kind": "breed",
+   "clubs": {
+    "akc": "https://www.akc.org/dog-breeds/saarloos-wolfhond/",
+    "fci": "https://www.fci.be/en/nomenclature/SAARLOOS-WOLFHOND-311.html"
+   }
+  },
+  {
+   "id": "saint_bernard",
+   "name": "Saint Bernard",
+   "kind": "breed",
+   "aka": [
+    "St Bernard",
+    "St.bernhardshund Bernhardiner"
+   ],
+   "clubs": {
+    "akc": "https://www.akc.org/dog-breeds/st-bernard/",
+    "rkc": "https://www.royalkennelclub.com/search/breeds-a-to-z/breeds/working/st-bernard/",
+    "ckc": "https://www.ckc.ca/en/breed/saint-bernard/",
+    "fci": "https://www.fci.be/en/nomenclature/ST-BERNARD-61.html"
+   }
+  },
+  {
+   "id": "saint_miguel_cattle",
+   "name": "Saint Miguel Cattle Dog",
+   "kind": "breed",
+   "aka": [
+    "Cão Fila de São Miguel"
+   ],
+   "clubs": {
+    "fci": "https://www.fci.be/en/nomenclature/SAINT-MIGUEL-CATTLE-DOG-340.html"
+   }
+  },
+  {
+   "id": "saluki",
+   "name": "Saluki",
+   "kind": "breed",
+   "clubs": {
+    "akc": "https://www.akc.org/dog-breeds/saluki/",
+    "rkc": "https://www.royalkennelclub.com/search/breeds-a-to-z/breeds/hound/saluki/",
+    "ckc": "https://www.ckc.ca/en/breed/saluki/",
+    "fci": "https://www.fci.be/en/nomenclature/SALUKI-269.html"
+   }
+  },
+  {
+   "id": "samoyed",
+   "name": "Samoyed",
+   "kind": "breed",
+   "aka": [
+    "Samoiedskaïa Sabaka"
+   ],
+   "clubs": {
+    "akc": "https://www.akc.org/dog-breeds/samoyed/",
+    "rkc": "https://www.royalkennelclub.com/search/breeds-a-to-z/breeds/pastoral/samoyed/",
+    "ckc": "https://www.ckc.ca/en/breed/samoyed/",
+    "fci": "https://www.fci.be/en/nomenclature/SAMOYED-212.html"
+   }
+  },
+  {
+   "id": "yugoslavian_shepherd_dog_sharplanina",
+   "name": "Šarplaninac (Yugoslavian Shepherd Dog)",
+   "kind": "breed",
+   "aka": [
+    "Yugoslavian Shepherd Dog Sharplanina",
+    "Jugoslovenski Ovcarski Pas Sarplaninac"
+   ],
+   "clubs": {
+    "fci": "https://www.fci.be/en/nomenclature/YUGOSLAVIAN-SHEPHERD-DOG-SHARPLANINA-41.html"
+   }
+  },
+  {
+   "id": "schapendoes",
+   "name": "Schapendoes",
+   "kind": "breed",
+   "aka": [
+    "Dutch Schapendoes",
+    "Nederlandse Schapendoes"
+   ],
+   "clubs": {
+    "akc": "https://www.akc.org/dog-breeds/schapendoes/",
+    "ckc": "https://www.ckc.ca/en/breed/schapendoes/",
+    "fci": "https://www.fci.be/en/nomenclature/DUTCH-SCHAPENDOES-313.html"
+   }
+  },
+  {
+   "id": "schillerstovare",
+   "name": "Schillerstovare",
+   "kind": "breed",
+   "clubs": {
+    "fci": "https://www.fci.be/en/nomenclature/SCHILLERSTOVARE-131.html"
+   }
+  },
+  {
+   "id": "schipperke",
+   "name": "Schipperke",
+   "kind": "breed",
+   "clubs": {
+    "akc": "https://www.akc.org/dog-breeds/schipperke/",
+    "rkc": "https://www.royalkennelclub.com/search/breeds-a-to-z/breeds/utility/schipperke/",
+    "ckc": "https://www.ckc.ca/en/breed/schipperke/",
+    "fci": "https://www.fci.be/en/nomenclature/SCHIPPERKE-83.html"
+   }
+  },
+  {
+   "id": "schnoodle",
+   "name": "Schnoodle",
+   "kind": "designer",
+   "parents": [
+    "miniature_schnauzer",
+    "miniature_poodle"
+   ],
+   "clubs": {}
+  },
+  {
+   "id": "scottish_deerhound",
+   "name": "Scottish Deerhound",
+   "kind": "breed",
+   "aka": [
+    "Deerhound"
+   ],
+   "clubs": {
+    "akc": "https://www.akc.org/dog-breeds/scottish-deerhound/",
+    "rkc": "https://www.royalkennelclub.com/search/breeds-a-to-z/breeds/hound/deerhound/",
+    "ckc": "https://www.ckc.ca/en/breed/scottish-deerhound/",
+    "fci": "https://www.fci.be/en/nomenclature/DEERHOUND-164.html"
+   }
+  },
+  {
+   "id": "scottish_terrier",
+   "name": "Scottish Terrier",
+   "kind": "breed",
+   "clubs": {
+    "akc": "https://www.akc.org/dog-breeds/scottish-terrier/",
+    "rkc": "https://www.royalkennelclub.com/search/breeds-a-to-z/breeds/terrier/scottish-terrier/",
+    "ckc": "https://www.ckc.ca/en/breed/scottish-terrier/",
+    "fci": "https://www.fci.be/en/nomenclature/SCOTTISH-TERRIER-73.html"
+   }
+  },
+  {
+   "id": "sealyham_terrier",
+   "name": "Sealyham Terrier",
+   "kind": "breed",
+   "clubs": {
+    "akc": "https://www.akc.org/dog-breeds/sealyham-terrier/",
+    "rkc": "https://www.royalkennelclub.com/search/breeds-a-to-z/breeds/terrier/sealyham-terrier/",
+    "ckc": "https://www.ckc.ca/en/breed/sealyham-terrier/",
+    "fci": "https://www.fci.be/en/nomenclature/SEALYHAM-TERRIER-74.html"
+   }
+  },
+  {
+   "id": "segugio_italiano",
+   "name": "Segugio Italiano",
+   "kind": "breed",
+   "aka": [
+    "Italian Rough Haired Segugio",
+    "Segugio Italiano a Pelo Forte",
+    "Italian Short Haired Segugio",
+    "Segugio Italiano a Pelo Raso"
+   ],
+   "clubs": {
+    "akc": "https://www.akc.org/dog-breeds/segugio-italiano/",
+    "fci": "https://www.fci.be/en/nomenclature/ITALIAN-ROUGH-HAIRED-SEGUGIO-198.html"
+   }
+  },
+  {
+   "id": "segugio_maremmano",
+   "name": "Segugio Maremmano",
+   "kind": "breed",
+   "clubs": {
+    "fci": "https://www.fci.be/en/nomenclature/SEGUGIO-MAREMMANO-361.html"
+   }
+  },
+  {
+   "id": "serbian_hound",
+   "name": "Serbian Hound",
+   "kind": "breed",
+   "aka": [
+    "Srpski Gonic"
+   ],
+   "clubs": {
+    "fci": "https://www.fci.be/en/nomenclature/SERBIAN-HOUND-150.html"
+   }
+  },
+  {
+   "id": "serbian_tricolour_hound",
+   "name": "Serbian Tricolour Hound",
+   "kind": "breed",
+   "aka": [
+    "Srpski Trobojni Gonic"
+   ],
+   "clubs": {
+    "fci": "https://www.fci.be/en/nomenclature/SERBIAN-TRICOLOUR-HOUND-229.html"
+   }
+  },
+  {
+   "id": "shar_pei",
+   "name": "Shar Pei",
+   "kind": "breed",
+   "aka": [
+    "Chinese Shar-Pei"
+   ],
+   "clubs": {
+    "akc": "https://www.akc.org/dog-breeds/chinese-shar-pei/",
+    "rkc": "https://www.royalkennelclub.com/search/breeds-a-to-z/breeds/utility/shar-pei/",
+    "ckc": "https://www.ckc.ca/en/breed/chinese-shar-pei/",
+    "fci": "https://www.fci.be/en/nomenclature/SHAR-PEI-309.html"
+   }
+  },
+  {
+   "id": "sheepadoodle",
+   "name": "Sheepadoodle",
+   "kind": "designer",
+   "parents": [
+    "old_english_sheepdog",
+    "standard_poodle"
+   ],
+   "clubs": {}
+  },
+  {
+   "id": "shetland_sheepdog",
+   "name": "Shetland Sheepdog",
+   "kind": "breed",
+   "clubs": {
+    "akc": "https://www.akc.org/dog-breeds/shetland-sheepdog/",
+    "rkc": "https://www.royalkennelclub.com/search/breeds-a-to-z/breeds/pastoral/shetland-sheepdog/",
+    "ckc": "https://www.ckc.ca/en/breed/shetland-sheepdog/",
+    "fci": "https://www.fci.be/en/nomenclature/SHETLAND-SHEEPDOG-88.html"
+   }
+  },
+  {
+   "id": "shiba_inu",
+   "name": "Shiba Inu",
+   "kind": "breed",
+   "aka": [
+    "Japanese Shiba Inu",
+    "Shiba"
+   ],
+   "clubs": {
+    "akc": "https://www.akc.org/dog-breeds/shiba-inu/",
+    "rkc": "https://www.royalkennelclub.com/search/breeds-a-to-z/breeds/utility/japanese-shiba-inu/",
+    "ckc": "https://www.ckc.ca/en/breed/shiba-inu/",
+    "fci": "https://www.fci.be/en/nomenclature/SHIBA-257.html"
+   }
+  },
+  {
+   "id": "shih_poo",
+   "name": "Shih-Poo",
+   "kind": "designer",
+   "parents": [
+    "shih_tzu",
+    "toy_poodle"
+   ],
+   "clubs": {}
+  },
+  {
+   "id": "shih_tzu",
+   "name": "Shih Tzu",
+   "kind": "breed",
+   "clubs": {
+    "akc": "https://www.akc.org/dog-breeds/shih-tzu/",
+    "rkc": "https://www.royalkennelclub.com/search/breeds-a-to-z/breeds/utility/shih-tzu/",
+    "ckc": "https://www.ckc.ca/en/breed/shih-tzu/",
+    "fci": "https://www.fci.be/en/nomenclature/SHIH-TZU-208.html"
+   }
+  },
+  {
+   "id": "shikoku_ken",
+   "name": "Shikoku Ken",
+   "kind": "breed",
+   "aka": [
+    "Shikoku"
+   ],
+   "clubs": {
+    "akc": "https://www.akc.org/dog-breeds/shikoku-ken/",
+    "ckc": "https://www.ckc.ca/en/breed/shikoku/",
+    "fci": "https://www.fci.be/en/nomenclature/SHIKOKU-319.html"
+   }
+  },
+  {
+   "id": "siberian_husky",
+   "name": "Siberian Husky",
+   "kind": "breed",
+   "clubs": {
+    "akc": "https://www.akc.org/dog-breeds/siberian-husky/",
+    "rkc": "https://www.royalkennelclub.com/search/breeds-a-to-z/breeds/working/siberian-husky/",
+    "ckc": "https://www.ckc.ca/en/breed/siberian-husky/",
+    "fci": "https://www.fci.be/en/nomenclature/SIBERIAN-HUSKY-270.html"
+   }
+  },
+  {
+   "id": "silken_windhound",
+   "name": "Silken Windhound",
+   "kind": "breed",
+   "clubs": {
+    "akc": "https://www.akc.org/dog-breeds/silken-windhound/",
+    "rkc": "https://www.royalkennelclub.com/search/breeds-a-to-z/breeds/hound/silken-windhound-imp/"
+   }
+  },
+  {
+   "id": "silky_terrier",
+   "name": "Silky Terrier",
+   "kind": "breed",
+   "aka": [
+    "Australian Silky Terrier"
+   ],
+   "clubs": {
+    "akc": "https://www.akc.org/dog-breeds/silky-terrier/",
+    "rkc": "https://www.royalkennelclub.com/search/breeds-a-to-z/breeds/toy/australian-silky-terrier/",
+    "ckc": "https://www.ckc.ca/en/breed/silky-terrier/",
+    "fci": "https://www.fci.be/en/nomenclature/AUSTRALIAN-SILKY-TERRIER-236.html"
+   }
+  },
+  {
+   "id": "skye_terrier",
+   "name": "Skye Terrier",
+   "kind": "breed",
+   "clubs": {
+    "akc": "https://www.akc.org/dog-breeds/skye-terrier/",
+    "rkc": "https://www.royalkennelclub.com/search/breeds-a-to-z/breeds/terrier/skye-terrier/",
+    "ckc": "https://www.ckc.ca/en/breed/skye-terrier/",
+    "fci": "https://www.fci.be/en/nomenclature/SKYE-TERRIER-75.html"
+   }
+  },
+  {
+   "id": "sloughi",
+   "name": "Sloughi",
+   "kind": "breed",
+   "clubs": {
+    "akc": "https://www.akc.org/dog-breeds/sloughi/",
+    "rkc": "https://www.royalkennelclub.com/search/breeds-a-to-z/breeds/hound/sloughi/",
+    "fci": "https://www.fci.be/en/nomenclature/SLOUGHI-188.html"
+   }
+  },
+  {
+   "id": "slovakian_wirehaired_pointer",
+   "name": "Slovakian Wirehaired Pointer",
+   "kind": "breed",
+   "aka": [
+    "Slovakian Rough Haired Pointer",
+    "Slovenský Hrubosrstý Stavac (ohar)"
+   ],
+   "clubs": {
+    "akc": "https://www.akc.org/dog-breeds/slovakian-wirehaired-pointer/",
+    "rkc": "https://www.royalkennelclub.com/search/breeds-a-to-z/breeds/gundog/slovakian-rough-haired-pointer-imp/",
+    "fci": "https://www.fci.be/en/nomenclature/WIREHAIRED-SLOVAKIAN-POINTER-320.html"
+   }
+  },
+  {
+   "id": "slovensky_cuvac",
+   "name": "Slovensky Cuvac",
+   "kind": "breed",
+   "aka": [
+    "Slovakian Chuvach"
+   ],
+   "clubs": {
+    "akc": "https://www.akc.org/dog-breeds/slovensky-cuvac/",
+    "fci": "https://www.fci.be/en/nomenclature/SLOVAKIAN-CHUVACH-142.html"
+   }
+  },
+  {
+   "id": "slovensky_kopov",
+   "name": "Slovensky Kopov",
+   "kind": "breed",
+   "aka": [
+    "Slovakian Hound"
+   ],
+   "clubs": {
+    "akc": "https://www.akc.org/dog-breeds/slovensky-kopov/",
+    "fci": "https://www.fci.be/en/nomenclature/SLOVAKIAN-HOUND-244.html"
+   }
+  },
+  {
+   "id": "smalandsstovare",
+   "name": "Smalandsstovare",
+   "kind": "breed",
+   "clubs": {
+    "fci": "https://www.fci.be/en/nomenclature/SMALANDSSTOVARE-129.html"
+   }
+  },
+  {
+   "id": "small_blue_gascony",
+   "name": "Small Blue Gascony",
+   "kind": "breed",
+   "aka": [
+    "Petit Bleu de Gascogne"
+   ],
+   "clubs": {
+    "fci": "https://www.fci.be/en/nomenclature/SMALL-BLUE-GASCONY-31.html"
+   }
+  },
+  {
+   "id": "small_munsterlander",
+   "name": "Small Munsterlander",
+   "kind": "breed",
+   "aka": [
+    "Kleiner Munsterlander"
+   ],
+   "clubs": {
+    "akc": "https://www.akc.org/dog-breeds/small-munsterlander/",
+    "rkc": "https://www.royalkennelclub.com/search/breeds-a-to-z/breeds/gundog/small-munsterlander-imp/",
+    "fci": "https://www.fci.be/en/nomenclature/KLEINER-MUNSTERLANDER-102.html"
+   }
+  },
+  {
+   "id": "small_swiss_hound",
+   "name": "Small Swiss Hound",
+   "kind": "breed",
+   "aka": [
+    "Schweizer Niederlaufhund"
+   ],
+   "clubs": {
+    "fci": "https://www.fci.be/en/nomenclature/SMALL-SWISS-HOUND-60.html"
+   }
+  },
+  {
+   "id": "collie_smooth",
+   "name": "Smooth Collie",
+   "kind": "breed",
+   "clubs": {
+    "rkc": "https://www.royalkennelclub.com/search/breeds-a-to-z/breeds/pastoral/collie-smooth/",
+    "ckc": "https://www.ckc.ca/en/breed/smooth-collie/",
+    "fci": "https://www.fci.be/en/nomenclature/COLLIE-SMOOTH-296.html"
+   }
+  },
+  {
+   "id": "smooth_fox_terrier",
+   "name": "Smooth Fox Terrier",
+   "kind": "breed",
+   "clubs": {
+    "akc": "https://www.akc.org/dog-breeds/smooth-fox-terrier/",
+    "rkc": "https://www.royalkennelclub.com/search/breeds-a-to-z/breeds/terrier/fox-terrier-smooth/",
+    "ckc": "https://www.ckc.ca/en/breed/smooth-fox-terrier/",
+    "fci": "https://www.fci.be/en/nomenclature/FOX-TERRIER-SMOOTH-12.html"
+   }
+  },
+  {
+   "id": "wheaten_terrier",
+   "name": "Soft Coated Wheaten Terrier",
+   "kind": "breed",
+   "aka": [
+    "Irish Soft Coated Wheaten Terrier"
+   ],
+   "clubs": {
+    "akc": "https://www.akc.org/dog-breeds/soft-coated-wheaten-terrier/",
+    "rkc": "https://www.royalkennelclub.com/search/breeds-a-to-z/breeds/terrier/soft-coated-wheaten-terrier/",
+    "ckc": "https://www.ckc.ca/en/breed/soft-coated-wheaten-terrier/",
+    "fci": "https://www.fci.be/en/nomenclature/IRISH-SOFT-COATED-WHEATEN-TERRIER-40.html"
+   }
+  },
+  {
+   "id": "south_russian_shepherd",
+   "name": "South Russian Shepherd Dog",
+   "kind": "breed",
+   "aka": [
+    "Yuzhnorusskaya Ovcharka"
+   ],
+   "clubs": {
+    "fci": "https://www.fci.be/en/nomenclature/SOUTH-RUSSIAN-SHEPHERD-DOG-326.html"
+   }
+  },
+  {
+   "id": "spanish_greyhound",
+   "name": "Spanish Greyhound",
+   "kind": "breed",
+   "aka": [
+    "Galgo Español"
+   ],
+   "clubs": {
+    "fci": "https://www.fci.be/en/nomenclature/SPANISH-GREYHOUND-285.html"
+   }
+  },
+  {
+   "id": "spanish_hound",
+   "name": "Spanish Hound",
+   "kind": "breed",
+   "aka": [
+    "Sabueso Español"
+   ],
+   "clubs": {
+    "fci": "https://www.fci.be/en/nomenclature/SPANISH-HOUND-204.html"
+   }
+  },
+  {
+   "id": "spanish_mastiff",
+   "name": "Spanish Mastiff",
+   "kind": "breed",
+   "aka": [
+    "Mastín Español"
+   ],
+   "clubs": {
+    "akc": "https://www.akc.org/dog-breeds/spanish-mastiff/",
+    "fci": "https://www.fci.be/en/nomenclature/SPANISH-MASTIFF-91.html"
+   }
+  },
+  {
+   "id": "spanish_water_dog",
+   "name": "Spanish Water Dog",
+   "kind": "breed",
+   "aka": [
+    "Perro de Agua Español"
+   ],
+   "clubs": {
+    "akc": "https://www.akc.org/dog-breeds/spanish-water-dog/",
+    "rkc": "https://www.royalkennelclub.com/search/breeds-a-to-z/breeds/gundog/spanish-water-dog/",
+    "ckc": "https://www.ckc.ca/en/breed/spanish-water-dog/",
+    "fci": "https://www.fci.be/en/nomenclature/SPANISH-WATER-DOG-336.html"
+   }
+  },
+  {
+   "id": "spinone_italiano",
+   "name": "Spinone Italiano",
+   "kind": "breed",
+   "aka": [
+    "Italian Spinone"
+   ],
+   "clubs": {
+    "akc": "https://www.akc.org/dog-breeds/spinone-italiano/",
+    "rkc": "https://www.royalkennelclub.com/search/breeds-a-to-z/breeds/gundog/italian-spinone/",
+    "ckc": "https://www.ckc.ca/en/breed/spinone-italiano/",
+    "fci": "https://www.fci.be/en/nomenclature/ITALIAN-SPINONE-165.html"
+   }
+  },
+  {
+   "id": "stabyhoun",
+   "name": "Stabyhoun",
+   "kind": "breed",
+   "aka": [
+    "Stabijhoun"
+   ],
+   "clubs": {
+    "akc": "https://www.akc.org/dog-breeds/stabyhoun/",
+    "fci": "https://www.fci.be/en/nomenclature/STABIJHOUN-222.html"
+   }
+  },
+  {
+   "id": "staffordshire_bull_terrier",
+   "name": "Staffordshire Bull Terrier",
+   "kind": "breed",
+   "clubs": {
+    "akc": "https://www.akc.org/dog-breeds/staffordshire-bull-terrier/",
+    "rkc": "https://www.royalkennelclub.com/search/breeds-a-to-z/breeds/terrier/staffordshire-bull-terrier/",
+    "ckc": "https://www.ckc.ca/en/breed/staffordshire-bull-terrier/",
+    "fci": "https://www.fci.be/en/nomenclature/STAFFORDSHIRE-BULL-TERRIER-76.html"
+   }
+  },
+  {
+   "id": "standard_poodle",
+   "name": "Standard Poodle",
+   "kind": "breed",
+   "clubs": {
+    "akc": "https://www.akc.org/dog-breeds/poodle-standard/",
+    "rkc": "https://www.royalkennelclub.com/search/breeds-a-to-z/breeds/utility/poodle-standard/",
+    "ckc": "https://www.ckc.ca/en/breed/standard-poodle/"
+   }
+  },
+  {
+   "id": "standard_schnauzer",
+   "name": "Standard Schnauzer",
+   "kind": "breed",
+   "aka": [
+    "Schnauzer"
+   ],
+   "clubs": {
+    "akc": "https://www.akc.org/dog-breeds/standard-schnauzer/",
+    "rkc": "https://www.royalkennelclub.com/search/breeds-a-to-z/breeds/utility/schnauzer/",
+    "ckc": "https://www.ckc.ca/en/breed/standard-schnauzer/",
+    "fci": "https://www.fci.be/en/nomenclature/SCHNAUZER-182.html"
+   }
+  },
+  {
+   "id": "sussex_spaniel",
+   "name": "Sussex Spaniel",
+   "kind": "breed",
+   "clubs": {
+    "akc": "https://www.akc.org/dog-breeds/sussex-spaniel/",
+    "rkc": "https://www.royalkennelclub.com/search/breeds-a-to-z/breeds/gundog/spaniel-sussex/",
+    "ckc": "https://www.ckc.ca/en/breed/sussex-spaniel/",
+    "fci": "https://www.fci.be/en/nomenclature/SUSSEX-SPANIEL-127.html"
+   }
+  },
+  {
+   "id": "swedish_lapphund",
+   "name": "Swedish Lapphund",
+   "kind": "breed",
+   "aka": [
+    "Svensk Lapphund"
+   ],
+   "clubs": {
+    "akc": "https://www.akc.org/dog-breeds/swedish-lapphund/",
+    "rkc": "https://www.royalkennelclub.com/search/breeds-a-to-z/breeds/pastoral/swedish-lapphund-imp/",
+    "ckc": "https://www.ckc.ca/en/breed/swedish-lapphund/",
+    "fci": "https://www.fci.be/en/nomenclature/SWEDISH-LAPPHUND-135.html"
+   }
+  },
+  {
+   "id": "swedish_vallhund",
+   "name": "Swedish Vallhund",
+   "kind": "breed",
+   "aka": [
+    "Västgötaspets"
+   ],
+   "clubs": {
+    "akc": "https://www.akc.org/dog-breeds/swedish-vallhund/",
+    "rkc": "https://www.royalkennelclub.com/search/breeds-a-to-z/breeds/pastoral/swedish-vallhund/",
+    "ckc": "https://www.ckc.ca/en/breed/swedish-vallhund/",
+    "fci": "https://www.fci.be/en/nomenclature/SWEDISH-VALLHUND-14.html"
+   }
+  },
+  {
+   "id": "swiss_hound",
+   "name": "Swiss Hound",
+   "kind": "breed",
+   "aka": [
+    "Schweizer Laufhund Chien Courant Suisse"
+   ],
+   "clubs": {
+    "fci": "https://www.fci.be/en/nomenclature/SWISS-HOUND-59.html"
+   }
+  },
+  {
+   "id": "taiwan",
+   "name": "Taiwan Dog",
+   "kind": "breed",
+   "clubs": {
+    "akc": "https://www.akc.org/dog-breeds/taiwan-dog/",
+    "fci": "https://www.fci.be/en/nomenclature/TAIWAN-DOG-348.html"
+   }
+  },
+  {
+   "id": "tatra_hound",
+   "name": "Tatra Hound",
+   "kind": "breed",
+   "aka": [
+    "Tatranský Durič"
+   ],
+   "clubs": {
+    "fci": "https://www.fci.be/en/nomenclature/TATRA-HOUND-377.html"
+   }
+  },
+  {
+   "id": "teddy_roosevelt_terrier",
+   "name": "Teddy Roosevelt Terrier",
+   "kind": "breed",
+   "clubs": {
+    "akc": "https://www.akc.org/dog-breeds/teddy-roosevelt-terrier/"
+   }
+  },
+  {
+   "id": "thai_bangkaew",
+   "name": "Thai Bangkaew",
+   "kind": "breed",
+   "clubs": {
+    "akc": "https://www.akc.org/dog-breeds/thai-bangkaew/",
+    "fci": "https://www.fci.be/en/nomenclature/THAI-BANGKAEW-DOG-358.html"
+   }
+  },
+  {
+   "id": "thai_ridgeback",
+   "name": "Thai Ridgeback",
+   "kind": "breed",
+   "clubs": {
+    "akc": "https://www.akc.org/dog-breeds/thai-ridgeback/",
+    "fci": "https://www.fci.be/en/nomenclature/THAI-RIDGEBACK-DOG-338.html"
+   }
+  },
+  {
+   "id": "tibetan_mastiff",
+   "name": "Tibetan Mastiff",
+   "kind": "breed",
+   "aka": [
+    "Do Khyi"
+   ],
+   "clubs": {
+    "akc": "https://www.akc.org/dog-breeds/tibetan-mastiff/",
+    "rkc": "https://www.royalkennelclub.com/search/breeds-a-to-z/breeds/working/tibetan-mastiff/",
+    "ckc": "https://www.ckc.ca/en/breed/tibetan-mastiff/",
+    "fci": "https://www.fci.be/en/nomenclature/TIBETAN-MASTIFF-230.html"
+   }
+  },
+  {
+   "id": "tibetan_spaniel",
+   "name": "Tibetan Spaniel",
+   "kind": "breed",
+   "clubs": {
+    "akc": "https://www.akc.org/dog-breeds/tibetan-spaniel/",
+    "rkc": "https://www.royalkennelclub.com/search/breeds-a-to-z/breeds/utility/tibetan-spaniel/",
+    "ckc": "https://www.ckc.ca/en/breed/tibetan-spaniel/",
+    "fci": "https://www.fci.be/en/nomenclature/TIBETAN-SPANIEL-231.html"
+   }
+  },
+  {
+   "id": "tibetan_terrier",
+   "name": "Tibetan Terrier",
+   "kind": "breed",
+   "clubs": {
+    "akc": "https://www.akc.org/dog-breeds/tibetan-terrier/",
+    "rkc": "https://www.royalkennelclub.com/search/breeds-a-to-z/breeds/utility/tibetan-terrier/",
+    "ckc": "https://www.ckc.ca/en/breed/tibetan-terrier/",
+    "fci": "https://www.fci.be/en/nomenclature/TIBETAN-TERRIER-209.html"
+   }
+  },
+  {
+   "id": "tornjak",
+   "name": "Tornjak",
+   "kind": "breed",
+   "aka": [
+    "Bosnian and Herzegovinian Croatian Shepherd Dog"
+   ],
+   "clubs": {
+    "akc": "https://www.akc.org/dog-breeds/tornjak/",
+    "fci": "https://www.fci.be/en/nomenclature/BOSNIAN-AND-HERZEGOVINIAN-CROATIAN-SHEPHERD-DOG-355.html"
+   }
+  },
+  {
+   "id": "tosa",
+   "name": "Tosa",
+   "kind": "breed",
+   "clubs": {
+    "akc": "https://www.akc.org/dog-breeds/tosa/",
+    "fci": "https://www.fci.be/en/nomenclature/TOSA-260.html"
+   }
+  },
+  {
+   "id": "toy_fox_terrier",
+   "name": "Toy Fox Terrier",
+   "kind": "breed",
+   "clubs": {
+    "akc": "https://www.akc.org/dog-breeds/toy-fox-terrier/",
+    "ckc": "https://www.ckc.ca/en/breed/toy-fox-terrier/"
+   }
+  },
+  {
+   "id": "toy_poodle",
+   "name": "Toy Poodle",
+   "kind": "breed",
+   "aka": [
+    "Poodle",
+    "Caniche"
+   ],
+   "clubs": {
+    "akc": "https://www.akc.org/dog-breeds/poodle-toy/",
+    "rkc": "https://www.royalkennelclub.com/search/breeds-a-to-z/breeds/utility/poodle-toy/",
+    "ckc": "https://www.ckc.ca/en/breed/toy-poodle/",
+    "fci": "https://www.fci.be/en/nomenclature/POODLE-172.html"
+   }
+  },
+  {
+   "id": "toy_terrier",
+   "name": "Toy Terrier",
+   "kind": "breed",
+   "aka": [
+    "English Toy Terrier Black Tan",
+    "English Toy Terrier"
+   ],
+   "clubs": {
+    "rkc": "https://www.royalkennelclub.com/search/breeds-a-to-z/breeds/toy/english-toy-terrier-black-tan/",
+    "fci": "https://www.fci.be/en/nomenclature/ENGLISH-TOY-TERRIER-BLACK-TAN-13.html"
+   }
+  },
+  {
+   "id": "transmontano_mastiff",
+   "name": "Transmontano Mastiff",
+   "kind": "breed",
+   "aka": [
+    "Cão de Gado Transmontano"
+   ],
+   "clubs": {
+    "fci": "https://www.fci.be/en/nomenclature/TRANSMONTANO-MASTIFF-368.html"
+   }
+  },
+  {
+   "id": "transylvanian_hound",
+   "name": "Transylvanian Hound",
+   "kind": "breed",
+   "aka": [
+    "Hungarian Hound Transylvanian Scent Hound",
+    "Erdélyi Kopó"
+   ],
+   "clubs": {
+    "akc": "https://www.akc.org/dog-breeds/transylvanian-hound/",
+    "fci": "https://www.fci.be/en/nomenclature/HUNGARIAN-HOUND-TRANSYLVANIAN-SCENT-HOUND-241.html"
+   }
+  },
+  {
+   "id": "treeing_tennessee_brindle",
+   "name": "Treeing Tennessee Brindle",
+   "kind": "breed",
+   "clubs": {
+    "akc": "https://www.akc.org/dog-breeds/treeing-tennessee-brindle/"
+   }
+  },
+  {
+   "id": "treeing_walker_coonhound",
+   "name": "Treeing Walker Coonhound",
+   "kind": "breed",
+   "clubs": {
+    "akc": "https://www.akc.org/dog-breeds/treeing-walker-coonhound/"
+   }
+  },
+  {
+   "id": "turkish_kangal",
+   "name": "Turkish Kangal Dog",
+   "kind": "breed",
+   "aka": [
+    "Kangal Shepherd Dog",
+    "Kangal Çoban Köpegi"
+   ],
+   "clubs": {
+    "rkc": "https://www.royalkennelclub.com/search/breeds-a-to-z/breeds/pastoral/turkish-kangal-dog/",
+    "fci": "https://www.fci.be/en/nomenclature/KANGAL-SHEPHERD-DOG-331.html"
+   }
+  },
+  {
+   "id": "tyrolean_hound",
+   "name": "Tyrolean Hound",
+   "kind": "breed",
+   "aka": [
+    "Tiroler Bracke"
+   ],
+   "clubs": {
+    "fci": "https://www.fci.be/en/nomenclature/TYROLEAN-HOUND-68.html"
+   }
+  },
+  {
+   "id": "valencian_terrier",
+   "name": "Valencian Terrier",
+   "kind": "breed",
+   "aka": [
+    "Gos Rater Valencià"
+   ],
+   "clubs": {
+    "fci": "https://www.fci.be/en/nomenclature/VALENCIAN-TERRIER-370.html"
+   }
+  },
+  {
+   "id": "vizsla",
+   "name": "Vizsla",
+   "kind": "breed",
+   "aka": [
+    "Hungarian Vizsla",
+    "Smooth Vizsla",
+    "Hungarian Short Haired Pointer Vizsla",
+    "Rövidszörü Magyar Vizsla"
+   ],
+   "clubs": {
+    "akc": "https://www.akc.org/dog-breeds/vizsla/",
+    "rkc": "https://www.royalkennelclub.com/search/breeds-a-to-z/breeds/gundog/hungarian-vizsla/",
+    "ckc": "https://www.ckc.ca/en/breed/smooth-vizsla/",
+    "fci": "https://www.fci.be/en/nomenclature/HUNGARIAN-SHORT-HAIRED-POINTER-VIZSLA-57.html"
+   }
+  },
+  {
+   "id": "volpino_italiano",
+   "name": "Volpino Italiano",
+   "kind": "breed",
+   "aka": [
+    "Italian Volpino"
+   ],
+   "clubs": {
+    "akc": "https://www.akc.org/dog-breeds/volpino-italiano/",
+    "fci": "https://www.fci.be/en/nomenclature/ITALIAN-VOLPINO-195.html"
+   }
+  },
+  {
+   "id": "weimaraner",
+   "name": "Weimaraner",
+   "kind": "breed",
+   "clubs": {
+    "akc": "https://www.akc.org/dog-breeds/weimaraner/",
+    "rkc": "https://www.royalkennelclub.com/search/breeds-a-to-z/breeds/gundog/weimaraner/",
+    "ckc": "https://www.ckc.ca/en/breed/weimaraner/",
+    "fci": "https://www.fci.be/en/nomenclature/WEIMARANER-99.html"
+   }
+  },
+  {
+   "id": "welsh_springer_spaniel",
+   "name": "Welsh Springer Spaniel",
+   "kind": "breed",
+   "clubs": {
+    "akc": "https://www.akc.org/dog-breeds/welsh-springer-spaniel/",
+    "rkc": "https://www.royalkennelclub.com/search/breeds-a-to-z/breeds/gundog/spaniel-welsh-springer/",
+    "ckc": "https://www.ckc.ca/en/breed/welsh-springer-spaniel/",
+    "fci": "https://www.fci.be/en/nomenclature/WELSH-SPRINGER-SPANIEL-126.html"
+   }
+  },
+  {
+   "id": "welsh_terrier",
+   "name": "Welsh Terrier",
+   "kind": "breed",
+   "clubs": {
+    "akc": "https://www.akc.org/dog-breeds/welsh-terrier/",
+    "rkc": "https://www.royalkennelclub.com/search/breeds-a-to-z/breeds/terrier/welsh-terrier/",
+    "ckc": "https://www.ckc.ca/en/breed/welsh-terrier/",
+    "fci": "https://www.fci.be/en/nomenclature/WELSH-TERRIER-78.html"
+   }
+  },
+  {
+   "id": "westie",
+   "name": "West Highland White Terrier",
+   "kind": "breed",
+   "clubs": {
+    "akc": "https://www.akc.org/dog-breeds/west-highland-white-terrier/",
+    "rkc": "https://www.royalkennelclub.com/search/breeds-a-to-z/breeds/terrier/west-highland-white-terrier/",
+    "ckc": "https://www.ckc.ca/en/breed/west-highland-white-terrier/",
+    "fci": "https://www.fci.be/en/nomenclature/WEST-HIGHLAND-WHITE-TERRIER-85.html"
+   }
+  },
+  {
+   "id": "west_siberian_laika",
+   "name": "West Siberian Laika",
+   "kind": "breed",
+   "aka": [
+    "Zapadno Sibirskaïa Laïka"
+   ],
+   "clubs": {
+    "fci": "https://www.fci.be/en/nomenclature/WEST-SIBERIAN-LAIKA-306.html"
+   }
+  },
+  {
+   "id": "westphalian_dachsbracke",
+   "name": "Westphalian Dachsbracke",
+   "kind": "breed",
+   "aka": [
+    "Westfälische Dachsbracke"
+   ],
+   "clubs": {
+    "fci": "https://www.fci.be/en/nomenclature/WESTPHALIAN-DACHSBRACKE-100.html"
+   }
+  },
+  {
+   "id": "wetterhoun",
+   "name": "Wetterhoun",
+   "kind": "breed",
+   "clubs": {
+    "akc": "https://www.akc.org/dog-breeds/wetterhoun/",
+    "fci": "https://www.fci.be/en/nomenclature/WETTERHOUN-221.html"
+   }
+  },
+  {
+   "id": "whippet",
+   "name": "Whippet",
+   "kind": "breed",
+   "clubs": {
+    "akc": "https://www.akc.org/dog-breeds/whippet/",
+    "rkc": "https://www.royalkennelclub.com/search/breeds-a-to-z/breeds/hound/whippet/",
+    "ckc": "https://www.ckc.ca/en/breed/whippet/",
+    "fci": "https://www.fci.be/en/nomenclature/WHIPPET-162.html"
+   }
+  },
+  {
+   "id": "white_swiss_shepherd",
+   "name": "White Swiss Shepherd Dog",
+   "kind": "breed",
+   "aka": [
+    "Berger Blanc Suisse"
+   ],
+   "clubs": {
+    "rkc": "https://www.royalkennelclub.com/search/breeds-a-to-z/breeds/pastoral/white-swiss-shepherd-dog-imp/",
+    "fci": "https://www.fci.be/en/nomenclature/WHITE-SWISS-SHEPHERD-DOG-347.html"
+   }
+  },
+  {
+   "id": "wire_fox_terrier",
+   "name": "Wire Fox Terrier",
+   "kind": "breed",
+   "clubs": {
+    "akc": "https://www.akc.org/dog-breeds/wire-fox-terrier/",
+    "rkc": "https://www.royalkennelclub.com/search/breeds-a-to-z/breeds/terrier/fox-terrier-wire/",
+    "ckc": "https://www.ckc.ca/en/breed/wire-fox-terrier/",
+    "fci": "https://www.fci.be/en/nomenclature/FOX-TERRIER-WIRE-169.html"
+   }
+  },
+  {
+   "id": "wirehaired_pointing_griffon",
+   "name": "Wirehaired Pointing Griffon",
+   "kind": "breed",
+   "aka": [
+    "Korthals Griffon",
+    "Wire Haired Pointing Griffon",
+    "Wire Haired Pointing Griffon Korthals",
+    "Griffon a Poil Dur Korthals"
+   ],
+   "clubs": {
+    "akc": "https://www.akc.org/dog-breeds/wirehaired-pointing-griffon/",
+    "rkc": "https://www.royalkennelclub.com/search/breeds-a-to-z/breeds/gundog/korthals-griffon-imp/",
+    "ckc": "https://www.ckc.ca/en/breed/wire-haired-pointing-griffon/",
+    "fci": "https://www.fci.be/en/nomenclature/WIRE-HAIRED-POINTING-GRIFFON-KORTHALS-107.html"
+   }
+  },
+  {
+   "id": "wirehaired_vizsla",
+   "name": "Wirehaired Vizsla",
+   "kind": "breed",
+   "aka": [
+    "Hungarian Wirehaired Vizsla",
+    "Wire Haired Vizsla",
+    "Hungarian Wire Haired Pointer",
+    "Drótzörü Magyar Vizsla"
+   ],
+   "clubs": {
+    "akc": "https://www.akc.org/dog-breeds/wirehaired-vizsla/",
+    "rkc": "https://www.royalkennelclub.com/search/breeds-a-to-z/breeds/gundog/hungarian-wirehaired-vizsla/",
+    "ckc": "https://www.ckc.ca/en/breed/wire-haired-vizsla/",
+    "fci": "https://www.fci.be/en/nomenclature/HUNGARIAN-WIRE-HAIRED-POINTER-239.html"
+   }
+  },
+  {
+   "id": "working_kelpie",
+   "name": "Working Kelpie",
+   "kind": "breed",
+   "clubs": {
+    "akc": "https://www.akc.org/dog-breeds/working-kelpie/"
+   }
+  },
+  {
+   "id": "xoloitzcuintli",
+   "name": "Xoloitzcuintli (Mexican Hairless)",
+   "kind": "breed",
+   "aka": [
+    "Xoloitzcuintli",
+    "Standard Xoloitzcuintli",
+    "Xoloitzcuintle"
+   ],
+   "clubs": {
+    "akc": "https://www.akc.org/dog-breeds/xoloitzcuintli/",
+    "rkc": "https://www.royalkennelclub.com/search/breeds-a-to-z/breeds/utility/xoloitzcuintle-mex-hairless-int-imp/",
+    "ckc": "https://www.ckc.ca/en/breed/miniature-xoloitzcuintli/",
+    "fci": "https://www.fci.be/en/nomenclature/XOLOITZCUINTLE-234.html"
+   }
+  },
+  {
+   "id": "yakutian_laika",
+   "name": "Yakutian Laika",
+   "kind": "breed",
+   "aka": [
+    "Yakutskaya Laika"
+   ],
+   "clubs": {
+    "akc": "https://www.akc.org/dog-breeds/yakutian-laika/",
+    "rkc": "https://www.royalkennelclub.com/search/breeds-a-to-z/breeds/working/yakutian-laika-imp/",
+    "ckc": "https://www.ckc.ca/en/breed/yakutian-laika/",
+    "fci": "https://www.fci.be/en/nomenclature/YAKUTIAN-LAIKA-365.html"
+   }
+  },
+  {
+   "id": "yorkipoo",
+   "name": "Yorkipoo",
+   "kind": "designer",
+   "parents": [
+    "yorkshire_terrier",
+    "toy_poodle"
+   ],
+   "clubs": {}
+  },
+  {
+   "id": "yorkshire_terrier",
+   "name": "Yorkshire Terrier",
+   "kind": "breed",
+   "clubs": {
+    "akc": "https://www.akc.org/dog-breeds/yorkshire-terrier/",
+    "rkc": "https://www.royalkennelclub.com/search/breeds-a-to-z/breeds/toy/yorkshire-terrier/",
+    "ckc": "https://www.ckc.ca/en/breed/yorkshire-terrier/",
+    "fci": "https://www.fci.be/en/nomenclature/YORKSHIRE-TERRIER-86.html"
+   }
+  }
+ ]
+}

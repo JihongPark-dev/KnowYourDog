@@ -1,0 +1,234 @@
+{
+  "id": "english_toy_spaniel",
+  "status": "verified",
+  "reviewed_by": "JihongPark-dev (owner sign-off after agent line-by-line review, D-012/D-028/D-034)",
+  "reviewed_on": "2026-12-24",
+  "sources": {
+    "fci": {
+      "title": "FCI breed standard No. 128: King Charles Spaniel",
+      "url": "https://www.fci.be/Nomenclature/Standards/128g09-en.pdf"
+    },
+    "rkc": {
+      "title": "The Royal Kennel Club: English Toy Spaniel (King Charles Spaniel) breed information",
+      "url": "https://www.royalkennelclub.com/search/breeds-a-to-z/breeds/toy/king-charles-spaniel/"
+    },
+    "ckc": {
+      "title": "Canadian Kennel Club: English Toy Spaniel (King Charles Spaniel) breed information",
+      "url": "https://www.ckc.ca/en/breed/english-toy-spaniel/"
+    },
+    "akc": {
+      "title": "American Kennel Club: English Toy Spaniel (King Charles Spaniel) breed information",
+      "url": "https://www.akc.org/dog-breeds/english-toy-spaniel/"
+    }
+  },
+  "facts": {
+    "bred_for": {
+      "value": "Companion lapdog, bred down in size from small sporting spaniels",
+      "src": [
+        "fci"
+      ]
+    },
+    "weight_kg": {
+      "value": [3.6, 6.3],
+      "src": [
+        "fci"
+      ],
+      "auto": true
+    },
+    "lifespan_years": {
+      "value": [10, 12],
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "height_cm": {
+      "value": [22.9, 25.4],
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "barking": {
+      "value": "low",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "grooming": {
+      "value": "moderate",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "energy": {
+      "value": "moderate",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "shedding": {
+      "value": "moderate",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "trainability": {
+      "value": "moderate",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "origin": {
+      "value": "Great Britain",
+      "src": [
+        "fci"
+      ]
+    },
+    "temperament": {
+      "value": "Happy, gentle and affectionate, but reserved",
+      "src": [
+        "fci"
+      ]
+    },
+    "coat": {
+      "value": "Long, silky coat, straight or slightly wavy, with heavy feathering; black and tan, tricolour, Blenheim or ruby",
+      "src": [
+        "fci"
+      ]
+    }
+  },
+  "health": [
+    {
+      "condition": "Recommended health screening",
+      "note": "Breeding dogs of this breed are recommended to have: Breathing testing (for brachycephalic obstructive airway syndrome (BOAS)) using the KC Respiratory Function Grading scheme.; Eye testing using the BVA/KC/ISDS Eye Scheme. Ask the breeder for results.",
+      "src": [
+        "rkc"
+      ],
+      "auto": true
+    },
+    {
+      "condition": "Eye and heart conditions; patellar luxation",
+      "note": "AKC lists these as screening considerations for the breed; the club recommends a cardiac exam and an eye evaluation.",
+      "src": [
+        "akc"
+      ]
+    },
+    {
+      "condition": "Heat sensitivity",
+      "note": "As a short-faced breed it copes poorly with heat; AKC advises not leaving it outdoors on warm or humid days.",
+      "src": [
+        "akc"
+      ]
+    }
+  ],
+  "fun_facts": [
+    {
+      "text": "In the reign of Charles II, toy spaniels were reportedly the only dogs permitted in the House of Parliament.",
+      "src": [
+        "akc"
+      ]
+    },
+    {
+      "text": "In Shakespeare's day these little dogs were nicknamed the 'Spaniel Gentle' or 'the Comforter'.",
+      "src": [
+        "akc"
+      ]
+    },
+    {
+      "text": "A toy spaniel stayed with Mary Queen of Scots at her execution in 1587; one account says it hid beneath her skirts.",
+      "src": [
+        "akc",
+        "ckc"
+      ]
+    },
+    {
+      "text": "Britain's Kennel Club planned to call it simply the Toy Spaniel, but King Edward VII wanted the royal King Charles name kept.",
+      "src": [
+        "rkc"
+      ]
+    },
+    {
+      "text": "Each colour has its own name: Blenheim (red and white), King Charles (black and tan), Prince Charles (tricolour) and Ruby (solid red).",
+      "src": [
+        "akc"
+      ]
+    },
+    {
+      "text": "In Britain it was shown together with the Cavalier King Charles Spaniel as one breed until 1945.",
+      "src": [
+        "rkc"
+      ]
+    },
+    {
+      "text": "Victorian breeders crossed toy spaniels with Asian toy dogs, likely Pugs and Japanese Chin, giving the domed skull and flat face.",
+      "src": [
+        "akc"
+      ]
+    },
+    {
+      "text": "Despite a pampered lapdog past, the breed is said to keep the hunting instinct of its sporting-spaniel ancestors.",
+      "src": [
+        "akc"
+      ]
+    }
+  ],
+  "_review_notes": "W3 2026-12-24: Height from AKC (FCI gives weight only); weight from FCI. Origin: AKC says England, CKC says probably Japan via Spain (kept AKC).\nAgent review 2026-12-24: 1 fixed, 0 removed, 1 conflicts resolved. Origin set to Great Britain per FCI (FCI wins over AKC England / CKC Japan).",
+  "_extracted": {
+    "fci": {
+      "brief historical summary": "An obvious relative of the Cavalier King Charles Spaniel, this dog is known in some countries as the English Toy Spaniel, and derives his name from a dog which was a great favourite of King Charles II. Toy spaniels have long been treasured as pets both in England and on the Continent and were bred to a smaller and smaller size from setter dogs which established the type for spaniels. Basically these were little gun dogs, but pampered by wealthy owners, admired for their companionship and crossed with toy dogs from the East, giving rise to their facial appearance.",
+      "temperament": "Happy, intelligent, toy spaniel, with distinctive domed head. Reserved, gentle and affectionate.",
+      "general appearance": "Refined, compact and cobby.",
+      "coat": "Hair: Long, silky and straight, slight wave allowed, never curly. Legs, ears and tail profusely feathered. Colour: • Black and Tan: Rich glossy black, with bright mahogany-tan markings on muzzle, legs, chest, linings of ears, under tail and spots over eyes. White patch on chest undesirable. • Tricolour: Ground pearly white, with well distributed black patches, brilliant tan markings on cheeks, linings of ears, under tail and spots over eyes. Wide white blaze between eyes and up forehead. • Blenheim: Ground pearly white, with well distributed chestnut-red patches. Wide, clear blaze with the “spot” in centre of skull should be a clear chestnut red mark about the size of a penny. • Ruby: Whole coloured, rich chestnut red. White patch on chest undesirable. Any other colour or combination of colours unacceptable.",
+      "size and weight": "Weight: 3,6-6,3 kg."
+    },
+    "rkc": {
+      "Size": "Small",
+      "Exercise": "Up to 30 minutes per day",
+      "Grooming": "More than once a week",
+      "Coat length": "Medium",
+      "Sheds": "Yes",
+      "Lifespan": "Over 12 years",
+      "Town or country": "Either"
+    },
+    "rkc_text": [
+      "The two ‘Royal Spaniels’ – the King Charles and the Cavalier – share a common history in the miniaturisation of sporting spaniels (see Cavalier King Charles Spaniel).",
+      "With the advent of the early dog shows, a Toy Spaniel club was formed and with this came the first Breed Standard. The Kennel Club planned to name the breed the Toy Spaniel but King Edward VII was keen to have the royal connection maintained so the King Charles Spaniel was adopted as the title for the breed.",
+      "Today the King Charles with its domed skull, shorter muzzle and slightly smaller stature is easily distinguished as a separate breed from its cousin the Cavalier, but until 1945 they were shown together as one breed. In the early 20th Century, when short-faced Toy breeds were becoming increasingly popular, these features were selectively bred for by some breeders and until World War I this type was more successful in the show ring. In 1926 a group of breeders preferring the ‘old type’ with the flatter skull and the longer tapered muzzle started to break away in a bid to maintain their preferred type. This lead to their separation, and eventually in 1945 The Kennel Club recognised the King Charles and the Cavalier King Charles as two separate breeds, with the smaller variety, with the domed skull and shorter face, retaining the name which had been bestowed on the toy spaniels by King Edward VII.",
+      "From the 1960s the Cavalier became increasing popular and this lead to a decline in the numbers of King Charles. However, in recent years, the King Charles has seen a remarkable revival with breeders working successfully to improve soundness of movement and a more outgoing temperament within the breed.",
+      "The Toy breeds are small companion or lap dogs. Many of the Toy breeds were bred for this capacity although some have been placed into this category simply due to their size. They should have friendly personalities and love attention. They do not need a large amount of exercise and some can be finicky eaters.",
+      "Category 0: Breeds with no NBS colour registration options. Read more about Colour Watch.",
+      "Non-breed-standard colour means that the colour is not accepted within the breed standard and whilst some dogs within the breed may be this colour it is advised to only select a dog that fits within the breed standards for all points.",
+      "Colour is only one consideration when picking a breed or individual dog, health and temperament should always be a priority over colour.",
+      "This breed can be affected by conformational concerns, more information can be found here",
+      "You can also view the inbreeding coefficient calculation for a puppy's parents, or for a dog you're thinking of breeding from.",
+      "You can read more about the breeding for health framework here, and watch this space as we update and progress this framework to apply to your breed",
+      "There are not currently any additional breed specific restrictions in place for this breed.",
+      "Looking for a King Charles Spaniel? Explore our list of puppies and rescue dogs for sale near you.",
+      "Use our Find a Club service to locate a breed club who can offer support and advice for the breed you're interested in.",
+      "The Royal Kennel Club's Find a Puppy service connects you with breeders who have puppies available. Search our register, and let's help you find your new best friend.",
+      "At Royal Kennel Club Pet Insurance, we want you to focus on getting the best possible treatment for your dog without worrying about the cost."
+    ],
+    "ckc_text": {
+      "Summary": "The English Toy Spaniel is believed to have originated in Japan, and to have been brought to Britain via Spain prior to the 16th century.",
+      "Origin": "Dog historians tend to believe the English Toy Spaniel originated in Japan, was taken to Spain and then to England. The breed caught the fancy of nobility there. Mary, Queen of Scots, kept a number of them and one hid beneath her skirts at the time of her execution. King Charles II was the most famous patron of the breed and it reached the peak of its popularity during his reign (1660-1685). After that, oriental breeds became fashion’s darlings and breeders crossed the small spaniels with Pugs, Pekingese and Japanese Spaniels. The result was a smaller dog with a round skull, short muzzle and upturned nose. In Britain, the breed is still known as the King Charles Spaniel.",
+      "Temperament": "Charming in temperament, the breed has a merry and affectionate demeanour.",
+      "Activity Level": "Bred primarily as lapdogs, the English Toy Spaniel fits well in apartment or city living. Its exercise needs are easily met.",
+      "Coat": "The coat is long, soft, silky and wavy with a profuse mane extending down over the chest.",
+      "Colour": "Black & tan, Blenheim, Blenheim (chestnut & white), Ruby, Tricolour",
+      "Grooming": "Regular brushing keeps the English Toy Spaniel looking tidy.",
+      "Training, Socialization & Breed Specific Traits": "It is very important to socialize your English Toy puppy. They are smart but may be stubborn during training or just need time to be accustomed to new things and surrounding.",
+      "Health": "English Toy Spaniels are generally healthy dogs. The health conditions specific to the breed are eye conditions, mitrale valve disease, luxating patellas and syringomelia. Make sure to check the ears on a regular basis, as their long ears make them prone to ear infections. It is advised to brush their teeth regularly, as they tend to suffer from tartar buildup."
+    },
+    "akc_text": {
+      "Summary": "The merry English Toy Spaniel was bred to be the companion of kings. But ETS are spaniels first and pampered lapdogs second, and beneath the patrician exterior beats the heart of a real doggy dog—bright, loving, and willing to please.",
+      "Coat": "Profusely coated, heavy fringing on the ears, body, and on the chest, and with flowing feathering on both the front and hind legs, and feathering on the feet. The coat is straight or only slightly wavy, with a silken, glossy texture. Although the Blenheim and the Ruby rarely gain the length of coat and ears of the Prince Charles and King Charles, good coats and long ear fringes are a desired and prized attribute. Over-trimming of the body, feet or tail fringings should be penalized.",
+      "General Appearance": "The English Toy Spaniel is a compact, cobby and essentially square toy dog possessed of a short-nosed, domed head, a merry and affectionate demeanor and a silky, flowing coat. His compact, sturdy body and charming temperament, together with his rounded head, lustrous dark eye, and well cushioned face, proclaim him a dog of distinction and character. The important characteristics of the breed are exemplified by the head."
+    }
+  }
+}

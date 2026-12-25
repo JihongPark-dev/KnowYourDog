@@ -1,0 +1,81 @@
+{
+  "id": "prague_ratter",
+  "status": "verified",
+  "reviewed_by": "JihongPark-dev (owner sign-off after agent line-by-line review, D-012/D-028/D-034)",
+  "reviewed_on": "2026-12-24",
+  "sources": {
+    "fci": {
+      "title": "FCI breed standard No. 363: Prazsky Krysarik",
+      "url": "https://www.fci.be/Nomenclature/Standards/363g09-en.pdf"
+    }
+  },
+  "facts": {
+    "origin": {
+      "value": "Czech Republic",
+      "src": [
+        "fci"
+      ],
+      "auto": true
+    },
+    "bred_for": {
+      "value": "Companion; historically a rat catcher",
+      "src": [
+        "fci"
+      ]
+    },
+    "height_cm": {
+      "value": [20, 24],
+      "src": [
+        "fci"
+      ]
+    },
+    "coat": {
+      "value": "Short and glossy, or moderately long with fringes; black, brown or blue with tan markings, solid yellow or red, or black-and-tan or brown-and-tan merle",
+      "src": [
+        "fci"
+      ]
+    },
+    "temperament": {
+      "value": "Gentle, curious and affectionate; a little reserved with strangers",
+      "src": [
+        "fci"
+      ]
+    }
+  },
+  "health": [],
+  "fun_facts": [
+    {
+      "text": "Its Czech name, Pražský krysařík, means 'Prague ratter': its speed and sharp nose made it a rat killer.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "It was often seen at the feasts of Czech kings at Prague Castle.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "Bohemian kings gave these little dogs as gifts to other European rulers.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "A revival of the breed began in 1980, and it is now gaining fans worldwide.",
+      "src": [
+        "fci"
+      ]
+    }
+  ],
+  "_review_notes": "Phase B (FCI only): height 21-23 cm with stated +/- 1 cm -> [20, 24] (autofill had [21, 23]). Weight left out: FCI gives only an optimal ~2.6 kg.\nAgent review 2026-12-24: 1 fixed, 0 removed, 0 conflicts resolved. Coat colours listed as the standard groups them. Height [20, 24] confirmed; weight correctly left out.",
+  "_extracted": {
+    "fci": {
+      "brief historical summary": "Historically, this breed has been known since the remote past of the Czech state. Because of its small size, quick movement and highly developed sense of smell it was used for killing rats (which gave it the name \"Krysařík\" = Ratter). This quality was gained during its long historical development. This small active dog was often seen at aristocratic feasts of Czech kings at the Prague castle. It adorned courts of Bohemian aristocracy and as a gift from Bohemian kings it came to other European rulers and later to the ordinary citizens. The search of historical facts resulted in proofs that this breed really is of Bohemian origin and can be traced to the early history of the Czech nation. In 1980 its regeneration successfully started. Pražský krysařík is again a favourite pet that lives as a family dog and is becoming popular also in many other countries worldwide.",
+      "temperament": "Gentle, curious and affectionate. Quick with good movement and steady pace. By nature slightly reserved towards strangers but very friendly in the family. With natural nobility and character.",
+      "general appearance": "A small smooth-haired or medium long coated dog with an almost square and compact body. Despite its small size it is a very active, alert and lively dog. Sexual dimorphism should be clearly defined.",
+      "size and weight": "Height at the withers: Males and females: 21–23cm (tolerance +/- 1cm) Weight: Males and females: optimal approx 2.60 kg FAULTS Any departure from the foregoing points should be considered a fault and the seriousness with which the fault should be regarded should be in exact proportion to its degree and its effect upon the health and welfare of the dog. • Long body with short legs. • Narrow or insufficiently arched skull. • De-pigmented nose. • Asymmetrical bite. • Missing incisor. • Slightly arched back and loins, soft back. • Permanently curled tail, or tail closely laying to one side, low-set tail. • Feet slightly turning out or inwards. • Excessive, not clearly defined tan-markings on head, abdomen and on the chest. • Black hairs in the tan-colour. • Big white spot on the chest (more than 1cm2). • White spots on toes. • The occurrence of blue color in eye up to 50% of the area for merle coloring. • Size over 24cm or under 20cm."
+    }
+  }
+}

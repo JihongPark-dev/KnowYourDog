@@ -1,0 +1,160 @@
+{
+  "id": "thai_bangkaew",
+  "status": "verified",
+  "reviewed_by": "JihongPark-dev (owner sign-off after agent line-by-line review, D-012/D-028/D-034)",
+  "reviewed_on": "2026-12-24",
+  "sources": {
+    "fci": {
+      "title": "FCI breed standard No. 358: Thai Bangkaew Dog",
+      "url": "https://www.fci.be/Nomenclature/Standards/358g05-en.pdf"
+    },
+    "akc": {
+      "title": "American Kennel Club: Thai Bangkaew breed information",
+      "url": "https://www.akc.org/dog-breeds/thai-bangkaew/"
+    }
+  },
+  "facts": {
+    "origin": {
+      "value": "Thailand",
+      "src": [
+        "fci"
+      ],
+      "auto": true
+    },
+    "bred_for": {
+      "value": "Companion and watchdog from Thailand's Phitsanulok province",
+      "src": [
+        "fci",
+        "akc"
+      ]
+    },
+    "height_cm": {
+      "value": [41.0, 55.0],
+      "src": [
+        "fci"
+      ],
+      "auto": true
+    },
+    "lifespan_years": {
+      "value": [14, 17],
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "barking": {
+      "value": "low",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "grooming": {
+      "value": "moderate",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "energy": {
+      "value": "moderate",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "shedding": {
+      "value": "moderate",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "trainability": {
+      "value": "moderate",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "weight_kg": {
+      "value": [15.9, 19.5],
+      "src": [
+        "akc"
+      ]
+    },
+    "temperament": {
+      "value": "Alert, loyal, watchful and obedient; aloof with strangers",
+      "src": [
+        "fci",
+        "akc"
+      ]
+    },
+    "coat": {
+      "value": "Double coat of coarse straight guard hair and soft undercoat, with a ruff and plumed tail; white with coloured patches",
+      "src": [
+        "fci"
+      ]
+    }
+  },
+  "health": [
+    {
+      "condition": "Early-onset eye conditions",
+      "note": "The breed club says early-onset eye conditions such as PRA are currently the main concern; hip testing is also recommended.",
+      "src": [
+        "akc"
+      ]
+    }
+  ],
+  "fun_facts": [
+    {
+      "text": "The breed comes from Bangkaew village in Thailand's Phitsanulok province, where it is regarded as a precious local heritage.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "Its ancestry is traced to a Buddhist abbot's black-and-white female dog crossed with a now-extinct wild dog; some say it was a jackal.",
+      "src": [
+        "fci",
+        "akc"
+      ]
+    },
+    {
+      "text": "Selective breeding from single litters began in 1957 and produced the dogs seen today.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "It nearly died out until a 1983 programme, 'Bang Kaew Goes Home', led by Dr Nisit Tangtrakarnpong, revived it with local villagers.",
+      "src": [
+        "akc"
+      ]
+    },
+    {
+      "text": "Once local to one province, it became so famous that it is now bred all over Thailand.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "Bangkaews have a natural liking for water and may suit sports like dock diving.",
+      "src": [
+        "akc"
+      ]
+    }
+  ],
+  "_review_notes": "W6 2026-12-24: weight_kg added from AKC '40-43 males, 35-40 females' (unit not printed; AKC weights are pounds) -> 35-43 lb = [15.9, 19.5]; FCI gives no weight. Human should confirm the unit. Agent review 2026-12-24: 1 fixed, 1 removed, 0 conflicts resolved. bred_for said 'central Thailand' (not in sources); removed grooming-tool tip (care detail, not a fun fact). OWNER: AKC weight '40-43 males, 35-40 females' prints no unit; kept as pounds -> [15.9, 19.5]; confirm or drop weight_kg.",
+  "_extracted": {
+    "fci": {
+      "brief historical summary": "The Bangkaew Dog is an old breed that originated from the Bangkaew village, in Thanang-ngam area in the Bang-rakam district of Phitsanulok province in Thailand. The breed traces its ancestry back to a cross between a Buddhist abbot’s local black & white female dog and a now extinct wild dog producing today’s breed. In 1957, selective breeding from single litters produced the generations seen today. The Thai Bangkaew Dog is regarded as a precious heritage of Phitsanulok province. The dogs are bred widely in the province and have become so famous nationwide that they now are bred in every part of Thailand.",
+      "temperament": "Alert, intelligent, loyal, watchful and obedient. The breed is easy to train. It could be slightly aloof towards strangers.",
+      "general appearance": "The Thai Bangkaew Dog is a square built, well proportioned dog, never low on legs, with fairly wide and deep chest. It has a double-coat that should form a ruff around the neck and shoulders and a pluming tail, more pronounced in males than females. Males have larger bone than females.",
+      "size and weight": "Ideal height at the withers: Males: Minimum 46 cm, maximum 55 cm. Females: Minimum 41 cm, maximum 50 cm."
+    },
+    "akc_text": {
+      "Summary": "The AKC is the recognized and trusted expert in breed, health and training information for dogs."
+    }
+  }
+}

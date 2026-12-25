@@ -528,6 +528,23 @@ def autofill_doc(doc: dict, fci: dict | None, rkc: dict | None, title: str, fill
     return filled
 
 
+def add_catalog_pages(fci_map: dict, rkc_map: dict, ckc_map: dict, akc_map: dict) -> None:
+    """Club pages for breeds the name matchers don't place, taken from the breed catalog (D-033), which links
+    each breed to the exact club pages after the reviewed merge."""
+    from .breed_facts import CATALOG_JSON
+
+    if not CATALOG_JSON.exists():
+        return
+    fci_by_page = {e["page"]: e for e in fci_index()}
+    for b in json.loads(CATALOG_JSON.read_text(encoding="utf-8"))["breeds"]:
+        clubs, bid = b["clubs"], b["id"]
+        if "fci" in clubs and bid not in fci_map and clubs["fci"] in fci_by_page:
+            fci_map[bid] = fci_by_page[clubs["fci"]]
+        for club, m in (("rkc", rkc_map), ("ckc", ckc_map), ("akc", akc_map)):
+            if club in clubs and bid not in m:
+                m[bid] = clubs[club]
+
+
 def select_ids(a, known) -> list[str]:
     if a.ids:
         return [i.strip() for i in a.ids.split(",") if i.strip()]
@@ -552,6 +569,7 @@ def main(argv: list[str] | None = None) -> int:
     rkc_map = rkc_match(rkc_index(), known)
     ckc_map = ckc_match(ckc_index(), known)
     akc_map = akc_match(akc_index(), known)
+    add_catalog_pages(fci_map, rkc_map, ckc_map, akc_map)
     print(f"{len(ids)} breeds · FCI match {sum(i in fci_map for i in ids)} · RKC match {sum(i in rkc_map for i in ids)}"
           f" · CKC match {sum(i in ckc_map for i in ids)} · AKC match {sum(i in akc_map for i in ids)}")
     missing = [i for i in ids if not any(i in m for m in (fci_map, rkc_map, ckc_map, akc_map))]

@@ -1,0 +1,49 @@
+{
+  "id": "halden_hound",
+  "status": "verified",
+  "reviewed_by": "JihongPark-dev (owner sign-off after agent line-by-line review, D-012/D-028/D-034)",
+  "reviewed_on": "2026-12-24",
+  "sources": {
+    "fci": {
+      "title": "FCI breed standard No. 267: Haldenstøver",
+      "url": "https://www.fci.be/Nomenclature/Standards/267g06-en.pdf"
+    }
+  },
+  "facts": {
+    "origin": {
+      "value": "Norway",
+      "src": [
+        "fci"
+      ],
+      "auto": true
+    },
+    "bred_for": {
+      "value": "Scent hound",
+      "src": [
+        "fci"
+      ]
+    },
+    "height_cm": {
+      "value": [50.0, 60.0],
+      "src": [
+        "fci"
+      ],
+      "auto": true
+    },
+    "coat": {
+      "value": "Harsh, very dense straight coat with dense undercoat; white with black patches and tan shading",
+      "src": [
+        "fci"
+      ]
+    }
+  },
+  "health": [],
+  "fun_facts": [],
+  "_review_notes": "Phase B writer 2026-12-24 (FCI-only breed, D-033/D-034): levels only from RKC where present; lifespan left out (no AKC). Height [50, 60] from FCI (males 52-60, females 50-58). Thin source: the FCI standard has no history, utilization detail or temperament section; no fun facts or temperament written. Weight: FCI gives none. Agent review 2026-12-24: 0 fixed, 0 removed, 0 conflicts resolved. Height [50, 60] and coat match FCI; no history, so no fun facts.",
+  "_extracted": {
+    "fci": {
+      "general appearance": "Rectangular build, proud, strong, but not heavy.",
+      "size and weight": "Height at withers: Males 52-60 cm, ideal 56 cm. Females 50-58 cm, ideal 54 cm."
+    }
+  }
+}

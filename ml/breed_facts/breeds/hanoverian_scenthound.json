@@ -1,0 +1,174 @@
+{
+  "id": "hanoverian_scenthound",
+  "status": "verified",
+  "reviewed_by": "JihongPark-dev (owner sign-off after agent line-by-line review, D-012/D-028/D-034)",
+  "reviewed_on": "2026-12-24",
+  "sources": {
+    "fci": {
+      "title": "FCI breed standard No. 213: Hannoverscher Schweisshund",
+      "url": "https://www.fci.be/Nomenclature/Standards/213g06-en.pdf"
+    },
+    "ckc": {
+      "title": "Canadian Kennel Club: Hanoverian Scenthound breed information",
+      "url": "https://www.ckc.ca/en/breed/hanoverian-scenthound/"
+    },
+    "akc": {
+      "title": "American Kennel Club: Hanoverian Scenthound breed information",
+      "url": "https://www.akc.org/dog-breeds/hanoverian-scenthound/"
+    }
+  },
+  "facts": {
+    "origin": {
+      "value": "Germany",
+      "src": [
+        "fci"
+      ],
+      "auto": true
+    },
+    "bred_for": {
+      "value": "Leash hound, bred to track wounded big game",
+      "src": [
+        "fci"
+      ]
+    },
+    "height_cm": {
+      "value": [48.0, 55.0],
+      "src": [
+        "fci"
+      ],
+      "auto": true
+    },
+    "weight_kg": {
+      "value": [25.0, 40.0],
+      "src": [
+        "fci"
+      ],
+      "auto": true
+    },
+    "lifespan_years": {
+      "value": [10, 14],
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "barking": {
+      "value": "high",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "grooming": {
+      "value": "low",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "energy": {
+      "value": "high",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "shedding": {
+      "value": "moderate",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "trainability": {
+      "value": "high",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "temperament": {
+      "value": "Calm, assured and loyal to its handler; choosy with strangers",
+      "src": [
+        "fci"
+      ]
+    },
+    "coat": {
+      "value": "Short, thick, coarse coat; light to dark deer-red, often brindled, with or without a mask",
+      "src": [
+        "fci"
+      ]
+    }
+  },
+  "health": [],
+  "fun_facts": [
+    {
+      "text": "It has come down almost unchanged from the 'liam hound', the leash hound of the early Middle Ages.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "Its liam-hound ancestors already mattered when Germanic tribes set down their clan laws around 500 AD.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "Firearms changed big-game hunting, creating the need for a dog to find game that had been wounded.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "The hunting service of the Kingdom of Hanover developed the breed further and kept its old handling methods.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "Since 1894 the club Verein Hirschmann has looked after the breed, breeding strictly for working ability.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "It works only in big-game hunting grounds, as a specialist in tracking cloven-hoofed game.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "It tends to bond most closely with one person in the family.",
+      "src": [
+        "akc"
+      ]
+    },
+    {
+      "text": "It matures slowly and stays very puppy-like for several years.",
+      "src": [
+        "akc"
+      ]
+    }
+  ],
+  "_review_notes": "W3 2026-12-24: No AKC/CKC/FCI health specifics; health left empty.\nAgent review 2026-12-24: 0 fixed, 0 removed, 0 conflicts resolved. All items checked.",
+  "_extracted": {
+    "fci": {
+      "brief historical summary": "The Hannoverscher Schweißhund has developed almost unchanged from the so called «liam hound» (leash hound) of the early Middle Ages. The Liam hound, from the breed section of the «Bracke», already played an extraordinary part at the time of the establishment of clan rights of the Germanic tribes (in about 500AD). With the invention of firearms, the methods of hunting big game altered. Dogs were needed to search for wounded game. The liam hound offered the best conditions for this and so he became a « Liam-Scenthound ». This breed description stayed in place until the hunting estate of the Kingdom of Hannover got more involved with this breed The Hanoverian hunting estate in the kingdom of Hannover developed this breed further and preserved the proven methods of handling these hounds. The Deutsche Schweißhund developed into the Hannoversche Schweißhund. Since 1894 the registered «Verein Hirschmann e.V.» has been taking care of the breed, Since then the breeding of these dogs has continued strictly with regard of their working ability and the dogs are used exclusively in hunting grounds for big game as specialists in tracking cloven-hoof game. The dissertation of Dr. Wolf-Eberhardt Barth of the “Forstlichen Fakultät of the Georg- August University in Gőttingen” about the subject “Der Hannoversche Schweißhund as an example of the development of the German Gundogs” (Magazines of the Landesjagdverbands Freie und Hansestadt Hamburg e.V., Landesjägerschaft, Magazine 2, Hamburg 1970,",
+      "temperament": "Calm and assured temperament, at the same time sensitive with his handler, choosy and discerning with strangers. High capabilities of concentration in any tracking work with strong loyalty to the hunter in charge.",
+      "general appearance": "In general appearance the highly efficient Hannoverscher Schweißhund is of medium size, well proportioned and powerful. Well set strongly muscled fore and hind limbs qualify him for tireless work. Too long legs, specially overbuilt forequarters, affect his work with nose to ground and are foreign to his type. The broad, deep chest provides ample room for the lungs and enables long, strenuous chases. The slightly wrinkled forehead and the clear dark eyes produce the serious expression typical of the Hannoverscher Schweißhund. Also typical for the breed is the red primary colour of the coat, which can vary from a pale fawn colour to a dark brindle, almost black appearing colouring.",
+      "size and weight": "Height at the withers: Males: 50–55 cm. Females: 48–53 cm. Weight: Males: 30–40 kg. Females: 25–35 kg."
+    },
+    "ckc_text": {
+      "Origin": "German blood tracking for searching for wounded big game, known as a “Scenthound”. In accordance with his hunting requirements as a highly specialized hunting dog for the tracking of wounded game, the Hanoverian Scenthound has to display all by the FCI-recognized breed club’s required hunting abilities, endurance, potential the working trials and be useful for the more difficult tracking of game.",
+      "Temperament": "Calm and assured temperament, at the same me sensitive with his handler, reserved towards strangers. High capabilities of concentration in any tracking work.",
+      "Activity Level": "The Hanoverian Scenthound is an active working breed that requires regular daily exercise and mental stimulation. Known for its exceptional tracking abilities and endurance, this determined hound enjoys long walks, outdoor activities, and scent-tracking exercises that allow it to use its natural instincts.",
+      "Coat": "Hair: Short, thick, coarse to harsh; somewhat longer and coarser on the rear edges of the upper thighs only. Coat on tail is dense and coarse, a little longer and coarser on the underside. Skin: Thick, rather loose, mostly wrinkled on the head, and occasionally at the throat, too.",
+      "Colour": "Stag Red, Red, Mahogany Brindle, Chestnut Red, Light Red, Rust, Dark Red, Mahogany, Red Brindle",
+      "Grooming": "The Hanoverian Scenthound has a short, dense coat that is relatively easy to maintain. Weekly brushing helps remove loose hair and keeps the coat healthy, while occasional bathing, regular nail trimming, and routine ear cleaning help maintain its overall hygiene."
+    },
+    "akc_text": {
+      "Summary": "The Hanoverian Scenthound has a calm and assured temperament, at the same time sensitive with his handler, and choosy and discerning with strangers. He has high capabilities of concentration in any tracking work with strong loyalty to the hunter in charge."
+    }
+  }
+}

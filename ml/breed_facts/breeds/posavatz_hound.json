@@ -1,0 +1,87 @@
+{
+  "id": "posavatz_hound",
+  "status": "verified",
+  "reviewed_by": "JihongPark-dev (owner sign-off after agent line-by-line review, D-012/D-028/D-034)",
+  "reviewed_on": "2026-12-24",
+  "sources": {
+    "fci": {
+      "title": "FCI breed standard No. 154: Posavski Gonic",
+      "url": "https://www.fci.be/Nomenclature/Standards/154g06-en.pdf"
+    }
+  },
+  "facts": {
+    "origin": {
+      "value": "Croatia",
+      "src": [
+        "fci"
+      ],
+      "auto": true
+    },
+    "bred_for": {
+      "value": "Scent hound for hare, fox and boar; also a leash tracking hound",
+      "src": [
+        "fci"
+      ]
+    },
+    "height_cm": {
+      "value": [45, 58],
+      "src": [
+        "fci"
+      ]
+    },
+    "coat": {
+      "value": "Harsh, dense, glossy coat 2-3 cm long; reddish wheaten with white markings",
+      "src": [
+        "fci"
+      ]
+    },
+    "temperament": {
+      "value": "Docile, lively and very devoted; easy to train",
+      "src": [
+        "fci"
+      ]
+    }
+  },
+  "health": [],
+  "fun_facts": [
+    {
+      "text": "Its name ties it to the Save (Sava) valley in Croatia, where this old scent hound comes from.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "A 1474 fresco in a chapel near Beram in Istria shows a dark wheaten, drop-eared dog, the breed's first known portrayal.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "A 1719 manuscript by Bishop Petar Bakic says these hounds were already well known in the 1300s.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "Franjo Bertic described the breed in 1854, and the FCI published its first standard in 1955.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "It hunts in all kinds of terrain with a clear, melodic voice.",
+      "src": [
+        "fci"
+      ]
+    }
+  ],
+  "_review_notes": "Phase B (FCI only): height 47-56 cm with stated +/- 2 cm tolerance -> [45, 58] (autofill had [47, 56]).\nAgent review 2026-12-24: 0 fixed, 0 removed, 0 conflicts resolved. all facts, sizes and fun facts checked against the FCI standard.",
+  "_extracted": {
+    "fci": {
+      "brief historical summary": "Posavatz, the scent hound from the Save Valley is an old hound breed, which descents from a type of the “Illyrischen Hound of Red Colour with markings”. In the cemetery chapel next to the village of Beram (Istrien) one can find in the fresco, dating from 1474, “The bow of the three Kings” a dark wheaten dog with dropped ears. This was the first portrayal of the Posavatz Hound. The next portrayal is the altar fresco “The motherhood of the Holy Virgin Mary” from the 16th century in the Mother of the Angels Church in Veli Losinj, where the ancestor of today’s Posavatz Hound is depicted. There is also a description of this hound in a manuscript from the year 1719 of the Dakovear Bishop Petar Bakic, where it says, that the breeding of these hounds was already well known in the 14th century. Franjo Bertic describes the Posavatz Hound in the year 1854. The FCI published the first Standard for the Posavatz Hound on April 8th 1955.",
+      "temperament": "The breed is easy to train. This is a universal hound with a clear and melodic voice for hunting in all areas. Docile, neither nervous nor aggressive, reasonably lively temperament. Very devoted to the owner.",
+      "general appearance": "Strong hound-body, medium sized dog with balanced movements. The characteristic red-wheaten colour comes in all shades. The white markings are on head, neck, on the fore chest, the chest, the belly, the lower limbs and at the tip of the tail. The difference between the genders has to be distinctive.",
+      "size and weight": "Height at the withers: Males: 50–56 cm. Females: 47–53 cm. Height difference of +/- 2 cm in males and females of excellent type and conformation will be tolerated."
+    }
+  }
+}

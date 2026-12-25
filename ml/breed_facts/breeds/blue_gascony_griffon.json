@@ -1,0 +1,76 @@
+{
+  "id": "blue_gascony_griffon",
+  "status": "verified",
+  "reviewed_by": "JihongPark-dev (owner sign-off after agent line-by-line review, D-012/D-028/D-034)",
+  "reviewed_on": "2026-12-24",
+  "sources": {
+    "fci": {
+      "title": "FCI breed standard No. 32: Griffon Bleu De Gascogne",
+      "url": "https://www.fci.be/Nomenclature/Standards/032g06-en.pdf"
+    }
+  },
+  "facts": {
+    "origin": {
+      "value": "France",
+      "src": [
+        "fci"
+      ],
+      "auto": true
+    },
+    "bred_for": {
+      "value": "Hare hound for gun hunting; also tracks wild boar",
+      "src": [
+        "fci"
+      ]
+    },
+    "height_cm": {
+      "value": [48.0, 57.0],
+      "src": [
+        "fci"
+      ],
+      "auto": true
+    },
+    "temperament": {
+      "value": "Alert, keen and very lively, yet affectionate",
+      "src": [
+        "fci"
+      ]
+    },
+    "coat": {
+      "value": "Hard, rough, shaggy coat; black-and-white mottling gives a slate-blue look, with tan marks",
+      "src": [
+        "fci"
+      ]
+    }
+  },
+  "health": [],
+  "fun_facts": [
+    {
+      "text": "Of very old Pyrenean origin, it was created by crossing a griffon with a Gascony Blue of medium size.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "It looks halfway between its two parent breeds: a rugged, solidly built griffon.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "It all but vanished from the official dog world, but is now enjoying a strong revival.",
+      "src": [
+        "fci"
+      ]
+    }
+  ],
+  "_review_notes": "B00 writer 2026-12-24 (Phase B, FCI-only): height kept (FCI males 50-57, females 48-55). No AKC page, so lifespan left out (D-028); levels left out (no AKC/RKC ratings). Agent review 2026-12-24 (R-B00): 0 fixed, 0 removed, 0 conflicts resolved. Height [48, 57] and fun facts match the FCI.",
+  "_extracted": {
+    "fci": {
+      "brief historical summary": "Of very ancient Pyrenean origin, he is the offspring of the crossing of a medium sized Gascony Blue with a Griffon. After having practically disappeared from the official dog fancy, the breed is actually experiencing an important revival.",
+      "temperament": "Fine nose, good voice, intent in his way of hunting, but also full of keenness and enterprise. Temperament alert, even overwhelmingly agitated but yet affectionate.",
+      "general appearance": "Griffon of rustic appearance, solidly built, being halfway between the two breeds from which he is issued.",
+      "size and weight": "Height at the withers: Males: 50 to 57 cm. Females: 48 to 55 cm."
+    }
+  }
+}

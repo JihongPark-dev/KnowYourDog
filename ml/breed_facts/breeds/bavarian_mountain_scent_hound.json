@@ -1,0 +1,223 @@
+{
+  "id": "bavarian_mountain_scent_hound",
+  "status": "verified",
+  "reviewed_by": "JihongPark-dev (owner sign-off after agent line-by-line review, D-012/D-028/D-034)",
+  "reviewed_on": "2026-12-24",
+  "sources": {
+    "fci": {
+      "title": "FCI breed standard No. 217: Bayerischer Gebirgsschweisshund",
+      "url": "https://www.fci.be/Nomenclature/Standards/217g06-en.pdf"
+    },
+    "rkc": {
+      "title": "The Royal Kennel Club: Bavarian Mountain Scent Hound breed information",
+      "url": "https://www.royalkennelclub.com/search/breeds-a-to-z/breeds/hound/bavarian-mountain-hound/"
+    },
+    "ckc": {
+      "title": "Canadian Kennel Club: Bavarian Mountain Scent Hound breed information",
+      "url": "https://www.ckc.ca/en/breed/bavarian-mountain-scenthound/"
+    },
+    "akc": {
+      "title": "American Kennel Club: Bavarian Mountain Scent Hound breed information",
+      "url": "https://www.akc.org/dog-breeds/bavarian-mountain-scent-hound/"
+    }
+  },
+  "facts": {
+    "origin": {
+      "value": "Germany",
+      "src": [
+        "fci"
+      ],
+      "auto": true
+    },
+    "bred_for": {
+      "value": "Scent hound, bred to track wounded hoofed game in mountain terrain",
+      "src": [
+        "fci",
+        "rkc"
+      ]
+    },
+    "height_cm": {
+      "value": [44.0, 52.0],
+      "src": [
+        "fci"
+      ],
+      "auto": true
+    },
+    "weight_kg": {
+      "value": [17.0, 30.0],
+      "src": [
+        "fci"
+      ],
+      "auto": true
+    },
+    "lifespan_years": {
+      "value": [12, 15],
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "barking": {
+      "value": "low",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "grooming": {
+      "value": "low",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "energy": {
+      "value": "high",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "shedding": {
+      "value": "moderate",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "trainability": {
+      "value": "high",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "temperament": {
+      "value": "Calm, balanced and devoted; reserved with strangers",
+      "src": [
+        "fci"
+      ]
+    },
+    "coat": {
+      "value": "Dense, close-fitting, moderately harsh coat in reds, fawns, biscuit or brindle",
+      "src": [
+        "fci",
+        "akc"
+      ]
+    }
+  },
+  "health": [
+    {
+      "condition": "Recommended health screening",
+      "note": "Breeding dogs of this breed are recommended to have: Hip testing (for hip dysplasia) using the BVA/KC Hip Dysplasia Scheme. Ask the breeder for results.",
+      "src": [
+        "rkc"
+      ],
+      "auto": true
+    },
+    {
+      "condition": "Epilepsy",
+      "note": "Responsible breeders screen breeding dogs for epilepsy as well as hip dysplasia.",
+      "src": [
+        "akc"
+      ]
+    }
+  ],
+  "fun_facts": [
+    {
+      "text": "In the 1870s Baron Karg-Bebenburg of Reichenhall crossed Hanoverian Scenthounds with red Mountain Scenthounds to get a lighter mountain hound.",
+      "src": [
+        "fci",
+        "akc"
+      ]
+    },
+    {
+      "text": "After 1848, better firearms meant hunters needed a dog to follow wounded game \"after the shot.\"",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "Its \"cold nose\" is so sharp it can tell the injured animal it is tracking from others of the same species.",
+      "src": [
+        "akc"
+      ]
+    },
+    {
+      "text": "Most are owned and worked by foresters and game wardens.",
+      "src": [
+        "akc"
+      ]
+    },
+    {
+      "text": "The breed club was founded in Munich in 1912 and is the only recognized one in Germany.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "When bored, Bavarians may dig holes or climb over fences.",
+      "src": [
+        "akc"
+      ]
+    },
+    {
+      "text": "In German it is called the Bayerischer Gebirgsschweisshund.",
+      "src": [
+        "akc"
+      ]
+    },
+    {
+      "text": "It descends from the old \"Bracken\" hunting dogs; only the most reliable were chosen to work on a leash.",
+      "src": [
+        "fci"
+      ]
+    }
+  ],
+  "_extracted": {
+    "fci": {
+      "brief historical summary": "All Liam Hounds (Leithunde) and Leashhounds (Schweisshunde) are descended from the original hunting dogs, the “Bracken”. All pure “Bracken” have the finest nose for following ground scent and trail; they are firm on scent, have a strongly developed will to follow a trail and are readily giving tongue on scent. Only the most reliable and perseverant Bracken were chosen from the pack to be used on the leash to search for the lost trail of the hunted game. From those most calm and biddable Bracken, the Liam Hounds (Leithunde, working only on natural, cold scent) and the “Scent Hounds” (Schweisshunde, the so called “spoilt Liam Hounds”, working the trial of wounded game) were later bred. Through crossing of genetically fairly close breeds at the end of the 18th and beginning of the 19th century, the present day Hanoverian Scenthound evolved. After the Revolution in 1848, in fact, after the break-up of the large hunting estates and the replacement of the previous hunting methods by stalking and hiding (waiting for the game) and at the same time with the improvement of the firearms, the dog was needed “after the shot”. Specialized in firmly working on the leash, one could not dispense with the loud chase, perseverance and keenness, especially in mountain regions. There the Hanovarian Scenthound proved too heavy. To achieve the desired accomplishments, even in difficult mountain territory, Baron Karg-Bebenburg, Reichenhall, bred the racy and ennobled lighter Mountain Scenthound afte",
+      "temperament": "Calm and balanced, devoted to his owner, reserved with strangers. Required is a sound, self- assured, unafraid, biddable dog, neither shy nor aggressive.",
+      "general appearance": "An altogether balanced, somewhat light, very mobile and muscular, medium size dog. The body is slightly longer than high, slightly higher at rear, standing on not too long legs. Head carried level or slightly upwards, tail level or slanting downwards.",
+      "size and weight": "Height at withers: Males: 47 to 52 cm. Females: 44 to 48 cm. No departure from above permitted in either males or females. Weight in relation to height to withers: males ideally 20 – 30 kg, females ideally 17 – 25 kg."
+    },
+    "rkc": {
+      "Size": "Medium",
+      "Exercise": "More than 2 hours per day",
+      "Grooming": "Once a week",
+      "Coat length": "Short",
+      "Sheds": "Yes",
+      "Lifespan": "Over 10 years",
+      "Town or country": "Country"
+    },
+    "rkc_text": [
+      "The Bavarian Mountain Hound was developed as a scent hound to track down wounded game. Designed to work on steep mountain slopes, the Bavarian Mountain Hound is agile and athletic. It is thought that the breed is, in some respects, a smaller version of the Hanoverian Hound, a small German Bloodhound, which played a large part in its ancestry.",
+      "Breeds originally used for hunting either by scent or by sight. The scent hounds include the Beagle and Bloodhound and the sight hounds such breeds as the Whippet and Greyhound. Many of them enjoy a significant amount of exercise and can be described as dignified, aloof but trustworthy companions.",
+      "Category 0: Breeds with no NBS colour registration options. Read more about Colour Watch.",
+      "Non-breed-standard colour means that the colour is not accepted within the breed standard and whilst some dogs within the breed may be this colour it is advised to only select a dog that fits within the breed standards for all points.",
+      "Colour is only one consideration when picking a breed or individual dog, health and temperament should always be a priority over colour.",
+      "You can also view the inbreeding coefficient calculation for a puppy's parents, or for a dog you're thinking of breeding from.",
+      "You can read more about the breeding for health framework here, and watch this space as we update and progress this framework to apply to your breed",
+      "Currently no points of concern specific to this breed have been identified for special attention by judges, other than those covered routinely by The Kennel Club breed standard.",
+      "There are not currently any additional breed specific restrictions in place for this breed.",
+      "Looking for a Bavarian Mountain Hound? Explore our list of puppies and rescue dogs for sale near you.",
+      "Use our Find a Club service to locate a breed club who can offer support and advice for the breed you're interested in.",
+      "The Royal Kennel Club's Find a Puppy service connects you with breeders who have puppies available. Search our register, and let's help you find your new best friend.",
+      "At Royal Kennel Club Pet Insurance, we want you to focus on getting the best possible treatment for your dog without worrying about the cost."
+    ],
+    "ckc_text": {
+      "Origin": "German blood tracking for searching for wounded big game, known as a “Scenthounds”. In accordance with the hunting requirements as a specialist for the search of hoofed game, the Bavarian Mountain Scenthound has to show all the required abilities to be useful for the more difficult search.",
+      "Temperament": "Calm and balanced, devoted to his owner, reserved with strangers. Required is a sound, self-assured, unafraid, biddable dog, neither shy nor aggressive.",
+      "Activity Level": "The Bavarian Mountain Scenthound is an active, athletic breed that requires plenty of daily exercise and mental stimulation. Originally bred to track game through mountainous terrain, this energetic hound enjoys long walks, hiking, and scent-tracking activities that allow it to use its natural instincts.",
+      "Coat": "Hair: Dense, close fiting, moderately harsh with li le gloss. Finer on head and leathers; harsher and longer on belly, legs and tail. Skin: Strong, tight-fitting.",
+      "Colour": "Light Red, Light Fawn, Fawn Brindle, Red, Dark Red, Reddish Brown, Tan, Fawn, Biscuit, Reddish Grey, Red Brindle, Mahogany, Stag Red, Rust, Chestnut Red",
+      "Grooming": "The Bavarian Mountain Scenthound has a short, dense coat that is relatively easy to maintain. Weekly brushing helps remove loose hair and keeps the coat healthy, while occasional bathing and regular nail trimming complete its basic grooming needs."
+    },
+    "akc_text": {
+      "Summary": "The Bavarian Mountain Scent Hound is calm and balanced, devoted to its owner, and reserved with strangers. He is a sound, self-assured, unafraid, biddable dog, neither shy nor aggressive.",
+      "Coat": "Hair: Dense, close fitting, moderately harsh with little gloss. Finer on head and leathers, harsher and longer on belly, legs and tail. Color: Deep red, deer red, reddish brown, tan, also clear fawn to biscuit color, reddish grey as the winter coat of a deer, also brindled or interspersed with black hairs. The basic color on the back is generally more intense, muzzle and leathers dark. Tail, mostly, interspersed with dark hair. Small light-colored patch on chest (¿Bracken Star¿) permitted.",
+      "General Appearance": "An altogether balanced, somewhat light, very mobile and muscular, medium size dog. The body is slightly longer than high, slightly higher at rear, standing on not too long legs. Head carried level or slightly upwards, tail level or slanting downwards."
+    }
+  },
+  "_review_notes": "W1 2026-12-24: FCI/RKC/CKC/AKC agree. Agent review 2026-12-24: 0 fixed, 0 removed, 0 conflicts resolved. All items match their sources."
+}

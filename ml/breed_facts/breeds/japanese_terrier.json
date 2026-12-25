@@ -1,0 +1,173 @@
+{
+  "id": "japanese_terrier",
+  "status": "verified",
+  "reviewed_by": "JihongPark-dev (owner sign-off after agent line-by-line review, D-012/D-028/D-034)",
+  "reviewed_on": "2026-12-24",
+  "sources": {
+    "fci": {
+      "title": "FCI breed standard No. 259: Nihon Teria",
+      "url": "https://www.fci.be/Nomenclature/Standards/259g03-en.pdf"
+    },
+    "akc": {
+      "title": "American Kennel Club: Japanese Terrier breed information",
+      "url": "https://www.akc.org/dog-breeds/japanese-terrier/"
+    }
+  },
+  "facts": {
+    "origin": {
+      "value": "Japan",
+      "src": [
+        "fci"
+      ],
+      "auto": true
+    },
+    "bred_for": {
+      "value": "Toy companion dog, once kept as a lapdog in port cities",
+      "src": [
+        "fci"
+      ]
+    },
+    "height_cm": {
+      "value": [30.0, 33.0],
+      "src": [
+        "fci"
+      ],
+      "auto": true
+    },
+    "lifespan_years": {
+      "value": [13, 15],
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "barking": {
+      "value": "low",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "grooming": {
+      "value": "low",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "energy": {
+      "value": "moderate",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "shedding": {
+      "value": "moderate",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "trainability": {
+      "value": "low",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "weight_kg": {
+      "value": [4.5, 5.4],
+      "src": [
+        "akc"
+      ]
+    },
+    "temperament": {
+      "value": "Swift, lively and alert; reserved with strangers",
+      "src": [
+        "fci",
+        "akc"
+      ]
+    },
+    "coat": {
+      "value": "Very short (about 2 mm), smooth, dense and glossy; tricolour head, white body with black or tan markings",
+      "src": [
+        "fci"
+      ]
+    }
+  },
+  "health": [
+    {
+      "condition": "Patellar luxation and Legg-Calve-Perthes disease",
+      "note": "AKC notes responsible breeders test their stock for these conditions.",
+      "src": [
+        "akc"
+      ]
+    }
+  ],
+  "fun_facts": [
+    {
+      "text": "It began with smooth Fox Terriers that Dutch ships brought to Nagasaki, crossed with small local dogs.",
+      "src": [
+        "fci",
+        "akc"
+      ]
+    },
+    {
+      "text": "Early on these little dogs were kept mainly as lapdogs in port cities such as Kobe and Yokohama.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "Around 1900 their forerunners on Kobe's streets were called 'Kobe Terriers', also 'Oyuki' or 'Mikado' Terriers.",
+      "src": [
+        "akc"
+      ]
+    },
+    {
+      "text": "Around 1916 a dog named Kuro, meaning black, was born near Kobe from English Toy Terrier and Toy Bull Terrier parents and helped found the breed.",
+      "src": [
+        "akc"
+      ]
+    },
+    {
+      "text": "Its type became fixed around 1930, when the Japan Kennel Club recognised it.",
+      "src": [
+        "fci",
+        "akc"
+      ]
+    },
+    {
+      "text": "It is the only terrier breed that originated in Japan.",
+      "src": [
+        "akc"
+      ]
+    },
+    {
+      "text": "Japanese Terriers are said to have caught mice on merchant ships.",
+      "src": [
+        "akc"
+      ]
+    },
+    {
+      "text": "The breed nearly died out twice: in World War II and around 1948, when Western breeds became fashionable.",
+      "src": [
+        "akc"
+      ]
+    }
+  ],
+  "_review_notes": "W3 2026-12-24: Weight added from AKC '10-12 lbs' (autofill missed the 'lbs' unit). Origin dates differ: AKC says around 1700 (Edo era), FCI says Fox Terriers arrived in the 17th century; fun fact avoids a date.\nAgent review 2026-12-24: 0 fixed, 0 removed, 0 conflicts resolved. All items checked.",
+  "_extracted": {
+    "fci": {
+      "brief historical summary": "This breed was created by mating smooth-haired Fox Terriers, exported to Nagasaki from the Netherlands in the 17th century, to small-sized pointers or small- sized native dogs. Japanese Terriers were kept mainly as lapdogs in ports such as Kobe and Yokohama. The Japanese Terrier has a lively and cheerful character. Its planned breeding started around 1920, and it was not until about 1930 that its type became fixed.",
+      "temperament": "The Japanese Terrier is swift and lively in temperament.",
+      "general appearance": "Small-sized dog of smart appearance with a clear-cut and compact outline. The coat is very short, being about 2 mm in length.",
+      "coat": "Hair: Short, smooth, dense and glossy. Colour: Tricolour with black, tan and white head; white with black spots, black markings or tan markings on body.",
+      "size and weight": "Height at the withers: for both males and females: approximately 30 – 33 cm."
+    },
+    "akc_text": {
+      "Summary": "The AKC is the recognized and trusted expert in breed, health and training information for dogs."
+    }
+  }
+}

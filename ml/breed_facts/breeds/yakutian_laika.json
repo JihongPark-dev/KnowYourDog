@@ -1,0 +1,228 @@
+{
+  "id": "yakutian_laika",
+  "status": "verified",
+  "reviewed_by": "JihongPark-dev (owner sign-off after agent line-by-line review, D-012/D-028/D-034)",
+  "reviewed_on": "2026-12-24",
+  "sources": {
+    "fci": {
+      "title": "FCI breed standard No. 365: Yakutskaya Laika",
+      "url": "https://www.fci.be/Nomenclature/Standards/365g05-en.pdf"
+    },
+    "rkc": {
+      "title": "The Royal Kennel Club: Yakutian Laika breed information",
+      "url": "https://www.royalkennelclub.com/search/breeds-a-to-z/breeds/working/yakutian-laika-imp/"
+    },
+    "ckc": {
+      "title": "Canadian Kennel Club: Yakutian Laika breed information",
+      "url": "https://www.ckc.ca/en/breed/yakutian-laika/"
+    },
+    "akc": {
+      "title": "American Kennel Club: Yakutian Laika breed information",
+      "url": "https://www.akc.org/dog-breeds/yakutian-laika/"
+    }
+  },
+  "facts": {
+    "origin": {
+      "value": "Russia",
+      "src": [
+        "fci"
+      ],
+      "auto": true
+    },
+    "bred_for": {
+      "value": "Arctic sled dog, also used for hunting, reindeer herding and guarding",
+      "src": [
+        "fci",
+        "akc"
+      ]
+    },
+    "height_cm": {
+      "value": [53.0, 59.0],
+      "src": [
+        "fci"
+      ],
+      "auto": true
+    },
+    "lifespan_years": {
+      "value": [10, 12],
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "weight_kg": {
+      "value": [18.1, 24.9],
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "barking": {
+      "value": "high",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "grooming": {
+      "value": "low",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "energy": {
+      "value": "high",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "shedding": {
+      "value": "high",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "trainability": {
+      "value": "moderate",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "temperament": {
+      "value": "Bold, lively, friendly and people-oriented; reserved with strangers",
+      "src": [
+        "fci",
+        "ckc"
+      ]
+    },
+    "coat": {
+      "value": "Thick, coarse, medium-length double coat with a mane and feathered legs and tail; white with patches",
+      "src": [
+        "fci"
+      ]
+    }
+  },
+  "health": [
+    {
+      "condition": "Recommended health screening",
+      "note": "The breed club says responsible breeders check for hip and elbow dysplasia, bloat and certain eye anomalies; hip and eye clearances are advised before breeding.",
+      "src": [
+        "akc",
+        "ckc"
+      ]
+    }
+  ],
+  "fun_facts": [
+    {
+      "text": "Archaeological evidence suggests dogs were already pulling sleds and helping hunters in north-east Russia some 8,000 years ago.",
+      "src": [
+        "fci",
+        "ckc"
+      ]
+    },
+    {
+      "text": "A 1692 book by Nicholas Witsen included an account titled 'How Yakutians travel in winter'.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "Russian statistics from 1856 counted 15,157 sled dogs in the Yakut region.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "According to the AKC, the Sakha were the earliest people known to harness dogs to sleds.",
+      "src": [
+        "akc"
+      ]
+    },
+    {
+      "text": "In the 1800s Yakutian Laikas were used to deliver the mail.",
+      "src": [
+        "akc"
+      ]
+    },
+    {
+      "text": "Pulling a sled is inborn: the breed needs little training to do it.",
+      "src": [
+        "akc"
+      ]
+    },
+    {
+      "text": "They pulled sleds alongside dozens of other dogs, so they tend to accept other dogs well.",
+      "src": [
+        "akc"
+      ]
+    },
+    {
+      "text": "Their coat sheds dirt and has little odour, so a bath two or three times a year is usually enough.",
+      "src": [
+        "akc",
+        "ckc"
+      ]
+    },
+    {
+      "text": "After numbers plummeted in the 1900s, enthusiasts revived the breed from 1998.",
+      "src": [
+        "akc"
+      ]
+    }
+  ],
+  "_review_notes": "W6 2026-12-24: AKC 'did you know' claims these dogs were 'the first dogs photographed skijoring in the 1600s' (photography did not exist then); not used. Minor date difference: AKC says Russian recognition 2004, FCI says RKF standard published 2005. Agent review 2026-12-24: 2 fixed, 0 removed, 0 conflicts resolved. Reworded two copied phrases (8,000 years; Sakha sled dogs).",
+  "_extracted": {
+    "fci": {
+      "brief historical summary": "The Yakutian Laika is an ancient native dog breed which was naturally bred by aboriginal people of the North East of Russia as a sled dog and a hunting dog. Certain archaeological discoveries confirm that the local people used dogs for sledding and hunting as far back as 8000 years ago. The very first references about dogs in this region date back to 1633. The first published account of the Yakutian dogs was entitled “How Yakutians travel in winter” which was included in the book “Northern and Eastern Tartary” by Nicholas Witsen (Amsterdam, 1692). The first description of the Yakutian Laika appeared in the book “Geography of the Russian Empire” (Derpt, 1843), which announced it to be a “dog of a special breed”. The first mention of the Yakutian Laika’s total number found in the book “Statistical tables of the Russian Empire” (St. Petersburg, 1856): “There are 15157 dogs in the Yakut region used for sled work”. The first Breed Standard for the North-East Sled Dog was adopted in 1958 and it formed the basis for the Yakutian Laika Breed Standard published in 2005 by the Russian Kynological Federation. For many centuries, the Yakutian Laika accompanied the northern man in everyday life, helping him to hunt, vigilantly watch his home, herd reindeers and transport goods in the severe conditions of the Far North. These skills have glorified the Yakutian Laika as a versatile breed not only in Russia but also in many countries on different continents.",
+      "temperament": "Yakutian Laika is a bold, lively, close to man, friendly, sociable and energetic dog.",
+      "general appearance": "Yakutian Laika is a dog of medium size, strong, compact, well-muscled, with moderately long legs and thick skin with no signs of looseness. The coat is well developed and should be sufficient for living and working in severe Arctic conditions. Sexual dimorphism is clearly pronounced, males are stronger and more powerful than females.",
+      "coat": "Hair: Thick, glossy, straight, coarse, of medium length, with very well developed thick and dense undercoat. On the neck it forms a mane, especially clearly pronounced in males; thick feathers on the back sides of the front and hind legs; the tail feathered with a small fringe. Coat is shorter on the head and front sides of the legs. Colour: White and any patching (bicolour or tricolour).",
+      "size and weight": "Height at the withers: Males: 55–59 cm. Females: 53–57 cm."
+    },
+    "rkc": {
+      "Size": "Medium-Large",
+      "Exercise": "More than 2 hours per day",
+      "Grooming": "Once a week",
+      "Coat length": "Medium",
+      "Sheds": "Yes",
+      "Lifespan": "Over 10 years",
+      "Town or country": "Country"
+    },
+    "rkc_text": [
+      "An ancient and versatile working breed, the Yakutian Laika was developed by the indigenous peoples of north-eastern Russia, particularly in the Sakha (Yakutia) region. Bred over thousands of years in one of the most extreme climates on earth, the breed was shaped by natural selection and the practical demands of daily life.",
+      "Archaeological evidence indicates that dogs of this type were used for transport and hunting in Arctic regions for many thousands of years, with written references appearing from the 17th century onwards. For generations, the Yakutian Laika played a central role in supporting human survival, working as a sled dog, hunting companion and watchdog, as well as assisting in herding reindeer.",
+      "Built for life in the Arctic, the breed is well equipped to withstand severe cold. Its thick double coat provides protection against harsh weather, while its stamina, agility and problem-solving ability enable it to work efficiently over long distances and sustain effort throughout the day. As with many northern breeds, it is highly social and accustomed to working closely alongside both people and other dogs.",
+      "Despite its strong working heritage, the Yakutian Laika is naturally sociable and forms close bonds within its household. It is alert and even-tempered, though it may show some reserve with unfamiliar people without displaying nervousness. The breed is best suited to homes that can provide sufficient physical exercise and mental stimulation.",
+      "Today, the Yakutian Laika is recognised internationally as a resilient and adaptable breed, valued for its range of abilities and enduring connection to the cultures of the Arctic regions.",
+      "Over the centuries these dogs were selectively bred to become guards and search and rescue dogs. Arguably, the working group consists of some of the most heroic canines in the world, aiding humans in many walks of life, including the Boxer, Great Dane and St. Bernard. This group consists of the real specialists in their field who excel in their line of work.",
+      "Category 0: Breeds with no NBS colour registration options. Read more about Colour Watch.",
+      "Colour is only one consideration when picking a breed or individual dog, health and temperament should always be a priority over colour.",
+      "You can also view the inbreeding coefficient calculation for a puppy's parents, or for a dog you're thinking of breeding from.",
+      "You can read more about the breeding for health framework here, and watch this space as we update and progress this framework to apply to your breed",
+      "There are not currently any additional breed specific restrictions in place for this breed.",
+      "Currently no points of concern specific to this breed have been identified for special attention by judges, other than those covered routinely by The Kennel Club's breed standard.",
+      "Looking for a Yakutian Laika? Explore our list of puppies and rescue dogs for sale near you.",
+      "Use our Find a Club service to locate a breed club who can offer support and advice for the breed you're interested in.",
+      "The Royal Kennel Club's Find a Puppy service connects you with breeders who have puppies available. Search our register, and let's help you find your new best friend.",
+      "At Royal Kennel Club Pet Insurance, we want you to focus on getting the best possible treatment for your dog without worrying about the cost."
+    ],
+    "ckc_text": {
+      "Summary": "The Yakutian Laika is an ancient native dog breed from the Yakutia region of Russian Siberia.",
+      "Origin": "The Yakutian Laika is an ancient native dog breed from the Yakutia region of Russian Siberia. Bred by the aboriginal people of this area as far back as 8000 years ago, they were used for sled pulling, hunting and even reindeer herding, and were highly prized as an irreplaceable assistant of man in some of the coldest conditions in the world. The first Breed Standard for the North-East Sled Dog was adopted in 1958 and it formed the basis for the Yakutian Laika Breed Standard published in 2005 by the Russian Kynological Federation. For many centuries, the Yakutian Laika accompanied the northern man in everyday life, helping him to hunt, vigilantly watch his home, herd reindeers and transport goods in the severe conditions of the Far North.",
+      "Temperament": "While they can be aloof and rather reserved with strangers, particularly on first meeting they are gentle and affectionate with their family and are excellent with children. This breed is very intelligent, but as with many Northern Breeds, they have an independent spirit, so although they are quick to learn, they can be challenging to train. They retain much of their prey drive, so although they can learn to get along with smaller animals such as cats, they need to be introduced slowly and supervised in any interaction.",
+      "Activity Level": "The Yakutian Laika is an active breed that needs plenty of daily exercise. Because they bond closely with their people, they need considerable human interaction and will not be happy sitting on a couch all day.",
+      "Coat": "The outer coat is straight, rather harsh, and the undercoat is woolly, thick and dense, the two of which combine to protect the Yakutian Laika from the harsh Siberian climate.",
+      "Colour": "Black tan & white, Brown, white & tan markings, Grey, tan & white, Red, white markings, tan points, White, White & black, White & brown, White & grey, White & red, White black & tan",
+      "Grooming": "The thick double coat has little to no odour. Regular brushing is required, particularly during seasonal shedding times. The breed is added to the Miscellaneous Breed List Effective July 1, 2022",
+      "Training, Socialization & Breed Specific Traits": "This breed is very intelligent and quick to learn; needs a gentle but firm hand in training. They are very sensitive, strong-willed, and independent. They enjoy close contact with their human family. Their coat sheds dirt easily & has no odor. They require regular grooming weekly with a pin brush & do have a heavy seasonal shed of their undercoat.",
+      "Health": "Hip and eye clearances through PennHIP/OFA should be completed prior to breeding."
+    },
+    "akc_text": {
+      "Summary": "Yakutian Laikas are used for herding, pulling sleds and hunting. They were developed in ancient times for natives of Yakutia as indispensable assistants. This versatile dog will be happy by your side or participating in agility, coursing ability, herding or sledding."
+    }
+  }
+}

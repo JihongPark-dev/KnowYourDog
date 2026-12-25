@@ -1,0 +1,226 @@
+{
+  "id": "mudi",
+  "status": "verified",
+  "reviewed_by": "JihongPark-dev (owner sign-off after agent line-by-line review, D-012/D-028/D-034)",
+  "reviewed_on": "2026-12-24",
+  "sources": {
+    "fci": {
+      "title": "FCI breed standard No. 238: Mudi",
+      "url": "https://www.fci.be/Nomenclature/Standards/238g01-en.pdf"
+    },
+    "rkc": {
+      "title": "The Royal Kennel Club: Mudi breed information",
+      "url": "https://www.royalkennelclub.com/search/breeds-a-to-z/breeds/pastoral/hungarian-mudi-imp/"
+    },
+    "ckc": {
+      "title": "Canadian Kennel Club: Mudi breed information",
+      "url": "https://www.ckc.ca/en/breed/mudi/"
+    },
+    "akc": {
+      "title": "American Kennel Club: Mudi breed information",
+      "url": "https://www.akc.org/dog-breeds/mudi/"
+    }
+  },
+  "facts": {
+    "origin": {
+      "value": "Hungary",
+      "src": [
+        "fci"
+      ],
+      "auto": true
+    },
+    "bred_for": {
+      "value": "Herding dog for large, difficult livestock; also guard and farm dog",
+      "src": [
+        "fci",
+        "ckc"
+      ]
+    },
+    "lifespan_years": {
+      "value": [12, 14],
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "height_cm": {
+      "value": [38.0, 47.0],
+      "src": [
+        "fci"
+      ]
+    },
+    "weight_kg": {
+      "value": [8.2, 13.2],
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "barking": {
+      "value": "high",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "grooming": {
+      "value": "low",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "energy": {
+      "value": "high",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "shedding": {
+      "value": "low",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "trainability": {
+      "value": "high",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "temperament": {
+      "value": "Lively, courageous, watchful and quick to learn",
+      "src": [
+        "fci"
+      ]
+    },
+    "coat": {
+      "value": "Short smooth hair on head and legs; dense, shiny, very wavy to slightly curly coat elsewhere; black, white, fawn, ash, brown or merle",
+      "src": [
+        "fci"
+      ]
+    }
+  },
+  "health": [
+    {
+      "condition": "Recommended health tests (AKC)",
+      "note": "The AKC breed page lists these recommended tests for the breed: Patella Evaluation; Hip Evaluation; Elbow Evaluation; Eye Examination by a board Certified ACVO Ophthalmologist; Basic Cardiac - OFA Evaluation. Ask the breeder for results.",
+      "src": [
+        "akc"
+      ]
+    },
+    {
+      "condition": "Recommended health tests (CKC)",
+      "note": "The CKC page says breeders should screen for hip and elbow dysplasia and patellar luxation, do cardiac exams and have eyes certified clear.",
+      "src": [
+        "ckc"
+      ]
+    }
+  ],
+  "fun_facts": [
+    {
+      "text": "Around 1930 a museum director in Balassagyarmat began breeding it separately and gave it the name Mudi; it was recognised in 1936.",
+      "src": [
+        "akc"
+      ]
+    },
+    {
+      "text": "Hungarian sheepdogs were once just sorted as large or small, so the Mudi's early history is shared with the Puli and Pumi.",
+      "src": [
+        "akc",
+        "ckc"
+      ]
+    },
+    {
+      "text": "It most likely came from crossing Hungarian herding dogs with prick-eared German herding dogs in the 18th-19th centuries.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "Shepherds value its courage for handling big, stubborn livestock, and it has even been used in wild boar drives.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "In Hungary it still herds flocks of up to 500 sheep.",
+      "src": [
+        "akc"
+      ]
+    },
+    {
+      "text": "It appeared on a Hungarian postage stamp in 2004 honouring the country's national-treasure breeds.",
+      "src": [
+        "akc"
+      ]
+    },
+    {
+      "text": "The breed suffered heavy losses in the Second World War and was rebuilt from survivors in the 1960s.",
+      "src": [
+        "akc"
+      ]
+    },
+    {
+      "text": "Though rare worldwide, it has made a name in search and rescue work in Finland and the US.",
+      "src": [
+        "akc"
+      ]
+    }
+  ],
+  "_review_notes": "W4 writer 2026-12-24: height_cm changed from AKC to FCI (real both-sex range 38-47 cm). weight_kg stays AKC (FCI gives none). Founder's name spelled two ways on the AKC page (Fenyes / Fényesi), so the fun fact avoids it.\nAgent review 2026-12-24: 1 fixed, 0 removed, 0 conflicts resolved. coat: FCI says very wavy to slightly curly (was \"very wavy to curly\").",
+  "_extracted": {
+    "fci": {
+      "brief historical summary": "The breed came into being during the 18 th to the 19 th century from cross breeding Hungarian herding dogs most probably with various prick eared German herding dogs.",
+      "temperament": "The Mudi is extremely able to learn, of lively temperament, courageous, watchful, keen to work, alert and adaptable.",
+      "general appearance": "Medium sized herding dog with a wedge-shaped head. Prick ears. Body topline is distinctly sloping towards the rear. The head and the limbs are covered by short, smooth coat. Other parts of the body have a somewhat longer, very wavy to slightly curly coat. There are different variations of colour.",
+      "size and weight": "Height at withers: Males: 41 – 47 cm; Ideal height 43 – 45 cm Females: 38 – 44 cm; Ideal height 40 – 42 cm."
+    },
+    "rkc": {
+      "Size": "Medium",
+      "Exercise": "Up to 1 hour per day",
+      "Grooming": "Once a week",
+      "Coat length": "Medium",
+      "Sheds": "Yes",
+      "Lifespan": "Over 10 years",
+      "Town or country": "Country"
+    },
+    "rkc_text": [
+      "Although dogs resembling the Hungarian Mudi have existed in Hungary since the 18th century, the breed was only formally recognised in 1936. The Mudi is an active and intelligent dog, easily identified by its distinctive wavy or curly coat, pricked ears, and keen expression. It is known for its versatility and enthusiasm for work, thriving on outdoor activity and taking naturally to herding tasks.",
+      "Like many herding breeds, the Mudi is vocal, alert, and courageous. Loyal and affectionate with their families, they form strong bonds with their owners and can make excellent companions in the right home. While relatively low maintenance in terms of grooming, they do require an outlet for their energy and intelligence. The Mudi is best suited to an experienced owner who can provide the stimulation, structure and purpose this spirited breed needs to stay physically fit and mentally fulfilled.",
+      "The Pastoral Group consists of herding dogs that are associated with working cattle, sheep, reindeer and other cloven footed animals.",
+      "Usually this type of dog has a weatherproof double coat to protect it from the elements when working in severe conditions. Breeds such as the Collie family, Old English Sheepdogs and Samoyeds who have been herding reindeer for centuries are but a few included in this group.",
+      "Category 0: Breeds with no NBS colour registration options. Read more about Colour Watch.",
+      "BlackWhiteFawnBlueBrownBlue brownBlack MerleFawn MerleBlue MerleBrown MerleBlue brown merle.",
+      "In this instance you would be directed through our registrations process to contact a breed club and/or council to support you on identifying and correctly listing the new colour.",
+      "Non-breed-standard colour means that the colour is not accepted within the breed standard and whilst some dogs within the breed may be this colour it is advised to only select a dog that fits within the breed standards for all points.",
+      "Colour is only one consideration when picking a breed or individual dog, health and temperament should always be a priority over colour.",
+      "At this time this breed does not have any recommended pre-breeding health screening in place, however breeders and puppy buyers should check frequently as this may change once new evidence and research becomes available",
+      "You can also view the inbreeding coefficient calculation for a puppy's parents, or for a dog you're thinking of breeding from.",
+      "You can read more about the breeding for health framework here, and watch this space as we update and progress this framework to apply to your breed",
+      "Currently no points of concern specific to this breed have been identified for special attention by judges, other than those covered routinely by The Kennel Club's breed standard.",
+      "There are not currently any additional breed specific restrictions in place for this breed.",
+      "Looking for a Hungarian Mudi? Explore our list of puppies and rescue dogs for sale near you.",
+      "Use our Find a Club service to locate a breed club who can offer support and advice for the breed you're interested in.",
+      "The Royal Kennel Club's Find a Puppy service connects you with breeders who have puppies available. Search our register, and let's help you find your new best friend.",
+      "At Royal Kennel Club Pet Insurance, we want you to focus on getting the best possible treatment for your dog without worrying about the cost."
+    ],
+    "ckc_text": {
+      "Summary": "Before the middle of the 19th century, Hungarian sheepdogs were simply divided into two categories: large and small. The small herding dogs consist of the Mudi, the Puli, and the Pumi.",
+      "Origin": "Before the middle of the 19th century, Hungarian sheepdogs were simply divided into two categories: large and small. The Mudi is thought to have come into being when small Hungarian sheepdogs were crossbred with prick-eared German herding dogs.",
+      "Temperament": "This adaptable little breed is courageous, alert, eager to work, lively and intelligent.",
+      "Activity Level": "A keen worker used by farmers in Hungary to drive flocks, guard the house and exterminate small vermin, the Mudi needs plenty of exercise, especially if there is no work to do.",
+      "Coat": "The coat is short, straight and smooth on the head and front of the limbs. Elsewhere, it is uniformly wavy or slightly curled, can be dense or loose waves and curls. Ringlettes can be around the hindquarter. Black coats are always shiny.",
+      "Colour": "Ash, Ash merle, Black, Blue merle, Brown, Brown merle, Fawn, White",
+      "Grooming": "Routine weekly brushing and combing will keep the coat clean and healthy.",
+      "Training, Socialization & Breed Specific Traits": "Early socialization (up to 8 months of age) and setting good boundaries early is important for the Mudi. The breed can be one event learners. Classical conditioning works best when training a Mudi",
+      "Health": "Breeders should screen their dogs for Hip Dysplasia, Elbow Dysplasia, Patella Luxation, and perform Cardiac Exams. Eyes need to be certified clear of genetic defect and disease by the OFA."
+    },
+    "akc_text": {
+      "Summary": "The Mudi is an extremely versatile, intelligent, alert, agile, all-purpose Hungarian farm dog. His courage is useful for working the most stubborn livestock. The breed is a loyal protector of property and family members without being overly aggressive."
+    }
+  }
+}

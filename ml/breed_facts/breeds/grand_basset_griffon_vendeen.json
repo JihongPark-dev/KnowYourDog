@@ -1,0 +1,214 @@
+{
+  "id": "grand_basset_griffon_vendeen",
+  "status": "verified",
+  "reviewed_by": "JihongPark-dev (owner sign-off after agent line-by-line review, D-012/D-028/D-034)",
+  "reviewed_on": "2026-12-24",
+  "sources": {
+    "fci": {
+      "title": "FCI breed standard No. 33: Grand Basset Griffon Vendeen",
+      "url": "https://www.fci.be/Nomenclature/Standards/033g06-en.pdf"
+    },
+    "rkc": {
+      "title": "The Royal Kennel Club: Grand Basset Griffon Vendéen breed information",
+      "url": "https://www.royalkennelclub.com/search/breeds-a-to-z/breeds/hound/basset-griffon-vendeen-grand/"
+    },
+    "ckc": {
+      "title": "Canadian Kennel Club: Grand Basset Griffon Vendéen breed information",
+      "url": "https://www.ckc.ca/en/breed/grand-basset-griffon-vendeen/"
+    },
+    "akc": {
+      "title": "American Kennel Club: Grand Basset Griffon Vendéen breed information",
+      "url": "https://www.akc.org/dog-breeds/grand-basset-griffon-vendeen/"
+    }
+  },
+  "facts": {
+    "origin": {
+      "value": "France",
+      "src": [
+        "fci"
+      ],
+      "auto": true
+    },
+    "bred_for": {
+      "value": "Scent hound for hunting hare and rabbit with the gun; also boar and roe deer",
+      "src": [
+        "fci",
+        "akc"
+      ]
+    },
+    "height_cm": {
+      "value": [38, 45],
+      "src": [
+        "fci"
+      ]
+    },
+    "lifespan_years": {
+      "value": [13, 15],
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "weight_kg": {
+      "value": [18.1, 20.4],
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "barking": {
+      "value": "high",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "grooming": {
+      "value": "low",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "energy": {
+      "value": "high",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "shedding": {
+      "value": "moderate",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "trainability": {
+      "value": "moderate",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "temperament": {
+      "value": "Courageous, passionate hunter; friendly, outgoing and a little stubborn",
+      "src": [
+        "fci",
+        "ckc"
+      ]
+    },
+    "coat": {
+      "value": "Hard, straight rough coat with undercoat, moustache, beard and eyebrows; white with black or orange, tricolour, black and tan, or fawn shades",
+      "src": [
+        "fci",
+        "akc"
+      ]
+    }
+  },
+  "health": [
+    {
+      "condition": "Recommended screening",
+      "note": "The club recommends hip and eye evaluations for breeding dogs.",
+      "src": [
+        "akc"
+      ]
+    }
+  ],
+  "fun_facts": [
+    {
+      "text": "Its name roughly means 'large, low, shaggy dog of the Vendee'.",
+      "src": [
+        "akc"
+      ]
+    },
+    {
+      "text": "It is the tallest of the basset breeds, with the family's longest legs, body and ears.",
+      "src": [
+        "rkc"
+      ]
+    },
+    {
+      "text": "Breeder Paul Dezamy fixed its size at about 43 cm, reasoning that a hare-hunting dog needed some height.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "A Grand Basset team took the 5th European Cup for hare.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "Grands and Petits were interbred until 1977; litters were judged at a year old to decide which each pup was.",
+      "src": [
+        "akc"
+      ]
+    },
+    {
+      "text": "Short legs suited hunters without horses, who needed a slower hound they could keep up with on foot.",
+      "src": [
+        "akc"
+      ]
+    },
+    {
+      "text": "Hair fanning up from the bridge of its nose, together with long eyebrows, guards its eyes; the AKC standard calls this essential.",
+      "src": [
+        "akc"
+      ]
+    },
+    {
+      "text": "In both Europe and the US, GBGVs have been taught mantrailing.",
+      "src": [
+        "akc"
+      ]
+    }
+  ],
+  "_review_notes": "W3 2026-12-24: Height fixed to FCI incl. tolerance (males 40-44, females 39-43, +/-1 cm -> [38, 45]). Weight from AKC (FCI gives none).\nAgent review 2026-12-24: 1 fixed, 0 removed, 0 conflicts resolved. Eye-hair fact no longer adds \"brambles\" (not stated in the cited standard text).",
+  "_extracted": {
+    "fci": {
+      "brief historical summary": "The Grand Basset Griffon Vendéen is derived, like all bassets, from hounds of superior size, in this case the Grand Griffon. The first selections were made at the end of the 19th century by the Comte d’Elva who was looking for subjects with « straight legs ». But it was Paul Dezamy who was especially responsible for fixing the type. He understood that in order to catch a hare, dogs of a certain size were needed. He fixed that size at about 43 cm. Today used primarily when hunting with a gun, it is capable of hunting all furry game, from the rabbit to wild boar. A team of Grand Bassets won the 5th edition of the European Cup for hare.",
+      "temperament": "Behaviour: Fast, well voiced, a passionate hunter; courageous, loves bramble and scrub. Temperament: A little stubborn but nevertheless well behaved. It is up to the master to take command.",
+      "general appearance": "Slightly elongated overall, it has straight forelegs, the structure of a basset, and must not resemble a small Briquet. It is balanced and elegant.",
+      "size and weight": "Height at withers: Males from 40 to 44 cm. Females from 39 to 43 cm. With a tolerance of 1cm more or less."
+    },
+    "rkc": {
+      "Size": "Medium",
+      "Exercise": "More than 2 hours per day",
+      "Grooming": "Every day",
+      "Coat length": "Long",
+      "Sheds": "Yes",
+      "Lifespan": "Over 10 years",
+      "Town or country": "Country"
+    },
+    "rkc_text": [
+      "The tallest of the Basset breeds, the Grand (GBGV) is built on long lines: the longest legs of the Basset family, the longest body, longest ears and a noble head. He is rough coated and should retain a rustic appearance. He was originally used for hunting hare and rabbit.",
+      "Breeds originally used for hunting either by scent or by sight. The scent hounds include the Beagle and Bloodhound and the sight hounds such breeds as the Whippet and Greyhound. Many of them enjoy a significant amount of exercise and can be described as dignified, aloof but trustworthy companions.",
+      "Category 0: Breeds with no NBS colour registration options. Read more about Colour Watch.",
+      "Non-breed-standard colour means that the colour is not accepted within the breed standard and whilst some dogs within the breed may be this colour it is advised to only select a dog that fits within the breed standards for all points.",
+      "Colour is only one consideration when picking a breed or individual dog, health and temperament should always be a priority over colour.",
+      "You can also view the inbreeding coefficient calculation for a puppy's parents, or for a dog you're thinking of breeding from.",
+      "You can read more about the breeding for health framework here, and watch this space as we update and progress this framework to apply to your breed",
+      "Currently no points of concern specific to this breed have been identified for special attention by judges, other than those covered routinely by The Kennel Club's breed standard.",
+      "There are not currently any additional breed specific restrictions in place for this breed.",
+      "Looking for a Basset Griffon Vendeen (Grand)? Explore our list of puppies and rescue dogs for sale near you.",
+      "Use our Find a Club service to locate a breed club who can offer support and advice for the breed you're interested in.",
+      "The Royal Kennel Club's Find a Puppy service connects you with breeders who have puppies available. Search our register, and let's help you find your new best friend.",
+      "At Royal Kennel Club Pet Insurance, we want you to focus on getting the best possible treatment for your dog without worrying about the cost."
+    ],
+    "ckc_text": {
+      "Origin": "The Grand Basset Griffon Vendéen is a rough-coated French scent hound. This breed is one of the four Vendéen French Hounds who are thought to have been bred down from King Louis’ white hounds who hunted different size game. What breeds were combined is not exactly known, but it started with a cross between a Griffon de Bresse (solid wheat coloured rough-coated hound) and the white hunting dogs from King Louis who were smooth coated. This was done by the “Greffier” (archiver of the King) who lived in the Region of Vendée. There he created the first Griffon Vendéen hounds which were rough-coated and orange-white. By the end of the 19th century, the Basset Griffon Vendéen had evolved as part of the French Basset Breeds, combining both the hardiness and a shortened leg. Fanciers worked to produce the exact size and proportions needed for the hounds to hunt different game, and the Club du Griffon Vendéen was established in 1907, which recognized two varieties of the Basset Griffon Vendéen, the Grand Basset Griffon Vendéen and the Petit Basset Griffon Vendéen. The Grand and the Petit Basset Griffon Vendéen both got their own standards and became separate breeds by the 1950s.",
+      "Temperament": "The Grand is a courageous hunter, willing to tackle bramble and scrub. Somewhat independent and a little stubborn in nature, they are friendly, outgoing, not easily agitated by others and should not be aggressive towards other dogs nor humans. They make a wonderful family pet in the right home but must know their place within their pack.",
+      "Activity Level": "A sturdy breed, they are active and possess the stamina for a full day’s hunt. The Grand enjoys daily exercise into their teenage years. A secured fenced-in area is a must as they are enthusiastic hunters who cannot resist a chance to chase.",
+      "Coat": "Harsh in texture and straight with undercoat.",
+      "Colour": "Grizzle & White, White & Lemon, White & Orange, White Black & Tan",
+      "Grooming": "The Grand Basset Griffon Vendéen requires a weekly brushing and combing. Beyond regular weekly grooming, the occasional bath will keep them clean and looking their best."
+    },
+    "akc_text": {
+      "Summary": "The Grand Basset Griffon Vendéen is a French scenthound. Somewhat active and never high-strung, yet GBGVs are busy dogs who don’t tire easily.",
+      "Coat": "Harsh and straight with undercoat. Not too long, fringing not too abundant. Never silky or wooly. Hair from bridge of nose fans up between the eyes without obscuring the eyes; this protective hair along with shielding eyebrows is an indispensable characteristic of the breed.",
+      "General Appearance": "The Grand Basset Griffon Vendéen is a well-balanced, strongly built, rough-coated scent hound of friendly and noble character. He is of medium size with straight legs, deep chest. He is longer than he is tall with a moderately long muzzle, long ears and a long tail. His neck is moderately long and strong, noble head with a mustache and beard, surmounted with protective long eyebrows. His structure was designed to hunt rabbit and hare at a fast pace through the bramble, and over the rough terrain of the Vendee area of France. He is a courageous, passionate and broadly skilled hunter who today is used to hunt not only rabbit and hare but also boar and roe deer. He is active, possessing great stamina for a full days' hunt and uses his voice freely while on the trail. Any feature that detracts from the function is a serious fault."
+    }
+  }
+}

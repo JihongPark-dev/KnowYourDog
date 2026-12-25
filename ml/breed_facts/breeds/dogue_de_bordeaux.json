@@ -1,0 +1,232 @@
+{
+  "id": "dogue_de_bordeaux",
+  "status": "verified",
+  "reviewed_by": "JihongPark-dev (owner sign-off after agent line-by-line review, D-012/D-028/D-034)",
+  "reviewed_on": "2026-12-24",
+  "sources": {
+    "fci": {
+      "title": "FCI breed standard No. 116: Dogue De Bordeaux",
+      "url": "https://www.fci.be/Nomenclature/Standards/116g02-en.pdf"
+    },
+    "rkc": {
+      "title": "The Royal Kennel Club: Dogue de Bordeaux breed information",
+      "url": "https://www.royalkennelclub.com/search/breeds-a-to-z/breeds/working/dogue-de-bordeaux/"
+    },
+    "ckc": {
+      "title": "Canadian Kennel Club: Dogue de Bordeaux breed information",
+      "url": "https://www.ckc.ca/en/breed/dogue-de-bordeaux/"
+    },
+    "akc": {
+      "title": "American Kennel Club: Dogue de Bordeaux breed information",
+      "url": "https://www.akc.org/dog-breeds/dogue-de-bordeaux/"
+    }
+  },
+  "facts": {
+    "origin": {
+      "value": "France",
+      "src": [
+        "fci"
+      ],
+      "auto": true
+    },
+    "bred_for": {
+      "value": "Guard dog; historically hunted boar, guarded estates and drove cattle",
+      "src": [
+        "fci",
+        "akc"
+      ]
+    },
+    "height_cm": {
+      "value": [57.0, 70.0],
+      "src": [
+        "fci"
+      ]
+    },
+    "lifespan_years": {
+      "value": [5, 8],
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "barking": {
+      "value": "moderate",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "grooming": {
+      "value": "low",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "energy": {
+      "value": "moderate",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "shedding": {
+      "value": "high",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "trainability": {
+      "value": "high",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "temperament": {
+      "value": "Calm, courageous guardian; very affectionate with family",
+      "src": [
+        "fci"
+      ]
+    },
+    "coat": {
+      "value": "Fine, short, soft coat in any fawn shade, mahogany through isabella",
+      "src": [
+        "fci"
+      ]
+    }
+  },
+  "health": [
+    {
+      "condition": "Recommended health screening",
+      "note": "Breeding dogs of this breed are recommended to have: Elbow testing (for elbow dysplasia) using the BVA/KC Elbow Dysplasia Scheme; Eye testing using the BVA/KC/ISDS Eye Scheme; Hip testing (for hip dysplasia) using the BVA/KC Hip Dysplasia Scheme. Ask the breeder for results.",
+      "src": [
+        "rkc"
+      ],
+      "auto": true
+    },
+    {
+      "condition": "Recommended health tests (US breed club)",
+      "note": "The AKC breed page lists these recommended tests: hip, elbow and shoulder evaluations and a cardiac exam. Ask the breeder for results.",
+      "src": [
+        "akc"
+      ]
+    },
+    {
+      "condition": "Bloat (gastric dilatation-volvulus)",
+      "note": "Commonly reported as a serious concern in the breed; the club recommends owners learn the warning signs and what to do.",
+      "src": [
+        "akc"
+      ]
+    },
+    {
+      "condition": "Other reported conditions",
+      "note": "The AKC page names heart disease, cancer, hip and elbow problems and epilepsy as issues of concern in the breed.",
+      "src": [
+        "akc"
+      ]
+    }
+  ],
+  "fun_facts": [
+    {
+      "text": "Many people first met the breed in the 1989 film 'Turner & Hooch', where a drooling Dogue co-starred with Tom Hanks.",
+      "src": [
+        "akc",
+        "ckc"
+      ]
+    },
+    {
+      "text": "Relative to its body, it has the largest head of any dog breed, per the AKC.",
+      "src": [
+        "akc"
+      ]
+    },
+    {
+      "text": "In the 14th century Gaston Phébus wrote that its likely ancestor, the alan vautre, had a bite stronger than three sighthounds.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "At France's first dog show, in Paris in 1863, the breed was already entered as the Dogue de Bordeaux.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "After the French Revolution ended its job guarding noble estates, it found work driving livestock, which earned it the nickname 'Butcher's Dog'.",
+      "src": [
+        "akc"
+      ]
+    },
+    {
+      "text": "Butchers' Dogues guarded the stock against poachers and helped haul the meat on big carts.",
+      "src": [
+        "ckc"
+      ]
+    },
+    {
+      "text": "A smaller variety, the Doguin, disappears from historical records after the 1700s.",
+      "src": [
+        "akc"
+      ]
+    },
+    {
+      "text": "The breed nearly died out after the Second World War and got a fresh start in the 1960s.",
+      "src": [
+        "fci"
+      ]
+    }
+  ],
+  "_extracted": {
+    "fci": {
+      "brief historical summary": "The dogue de Bordeaux is one of the most ancient French breeds, probably a descendant of the Alans and, in particular, the alan vautre of which Gaston Phebus (or Febus), Count of Foix, wrote in the 14th century, in his Livre de Chasse that “he holds his bite stronger than three sighthounds”. The word “dogue” appeared at the end of the 14th century. In the middle of the 19th century these ancient dogues were hardly renowned outside the region of Aquitaine. They were used for hunting large game such as boar, for fighting (often codified), for the guarding of houses and cattle and in the service of butchers. In 1863 the first French dog show took place in Paris in the Jardin d’Acclimatation. The Dogues de Bordeaux were entered under their present name. There have been different types : The Toulouse type, the Paris type and the Bordeaux type, which is the origin of today’s Dogue. The breed, which had suffered greatly during the two world wars, to the point of being threat ened with extinction after the second world war, got off to a fresh start in the 1960’s. 1st standard (“Caractère des vrais dogues”) in Pierre Megnin, Le Dogue de Bordeaux, 1896. 2nd standard in J. Kunstler, Etude critique du Dogue de Bordeaux, 1910. 3rd standard by Raymond Triquet, with the collaboration of Vet. Dr. Maurice Luquet, 1971. 4th standard reformulated according to Jerusalem model (FCI) by Raymond Triquet, with the collaboration of Philippe Serouil, President of the French Dogue de Bordeaux Club and ",
+      "temperament": "An ancient fighting dog, the Dogue de Bordeaux is gifted for guarding, which it assumes with vigilance and great courage but without aggressiveness. A good companion, very attached to its master and very affectionate. Calm balanced with a high stimulus threshold. The male normally has a dominant character.",
+      "general appearance": "Typical concave lined brachycephalic molossoid. The Dogue de Bordeaux is a very powerful dog, with a very muscular body yet retaining a harmonious general outline. It is built rather close to the ground, the distance sternum-ground being slightly less than the depth of the chest. Stocky, athletic, and imposing, it has a very dissuasive aspect.",
+      "size and weight": "Height should more or less correspond to the perimeter of the skull. Height at the withers: For males: 60-68 cm. For females: 58-66 cm. 1 cm under and 2 cm over will be tolerated. Weight: Dogs: at least 50 kg. Bitches: at least 45 kg. Females: Identical characteristics but less pronounced."
+    },
+    "rkc": {
+      "Size": "Large",
+      "Exercise": "Up to 1 hour per day",
+      "Grooming": "Once a week",
+      "Coat length": "Short",
+      "Sheds": "Yes",
+      "Lifespan": "Over 10 years",
+      "Town or country": "Country"
+    },
+    "rkc_text": [
+      "The Dogue de Bordeaux was once known as the French Mastiff and, as with many breeds, several theories exist on its origins and development. It is likely that the original dog of this type existed in France as far back as the 14th Century and was used as a guard dog in vineyards and farms. With its traditionally cropped ears the Dogue was an intimidating sight. However, the breed was also used as a hunting dog and as a haulage dog. Sadly, like many of the Molosser breeds, the Dogue de Bordeaux was used in the fighting pits, often against bull or bear. The breed suffered a setback in the French revolution in the 1780s when they were slaughtered alongside their aristocratic owners.",
+      "Documents exist which record the sale of English Bullmastiffs in the Bordeaux area in the late 19th century and it is likely that this blood played its part in the development of the breed. The first Breed Standard was written in 1910.",
+      "The first record of Dogue de Bordeaux in the UK can be seen in The Kennel Club Gazette in 1897 but they fell out of favour when ear cropping was banned and some of the dogs were exported and others died. The breed was not seen again in the UK until late in the 20th Century and sadly suffered from commercialisation, attracting many to the breed for its macho image and some of the stock was very poor and unsound. Today the breed has made headway with the dedication of serious breeders and was awarded championship status by The Kennel Club in 2016",
+      "Over the centuries these dogs were selectively bred to become guards and search and rescue dogs. Arguably, the working group consists of some of the most heroic canines in the world, aiding humans in many walks of life, including the Boxer, Great Dane and St. Bernard. This group consists of the real specialists in their field who excel in their line of work.",
+      "Category 0: Breeds with no NBS colour registration options. Read more about Colour Watch.",
+      "Non-breed-standard colour means that the colour is not accepted within the breed standard and whilst some dogs within the breed may be this colour it is advised to only select a dog that fits within the breed standards for all points.",
+      "Colour is only one consideration when picking a breed or individual dog, health and temperament should always be a priority over colour.",
+      "This breed can be affected by conformational concerns, more information can be found here",
+      "You can also view the inbreeding coefficient calculation for a puppy's parents, or for a dog you're thinking of breeding from",
+      "You can read more about the breeding for health framework here, and watch this space as we update and progress this framework to apply to your breed",
+      "There are not currently any additional breed specific restrictions in place for this breed.",
+      "Looking for a Dogue de Bordeaux? Explore our list of puppies and rescue dogs for sale near you.",
+      "Use our Find a Club service to locate a breed club who can offer support and advice for the breed you're interested in.",
+      "The Royal Kennel Club's Find a Puppy service connects you with breeders who have puppies available. Search our register, and let's help you find your new best friend.",
+      "At Royal Kennel Club Pet Insurance, we want you to focus on getting the best possible treatment for your dog without worrying about the cost."
+    ],
+    "ckc_text": {
+      "Summary": "Most North Americans were alerted to the rather massive charms of the Dogue de Bordeaux when he appeared in the hit movie Turner and Hooch.",
+      "Origin": "This ancient French molosser breed first came to the attention of most North Americans when it starred in the hit movie Turner and Hooch with Tom Hanks. In olden days, the Dogue de Bordeaux was used as a fighting dog and pitted against bears, bulls and wolves. Many dogues were used in the service of butchers where they guarded the stock against poachers and then helped deliver the meat on large carts. The breed now enjoys a gentler lifestyle as a guardian of the home, doing so without aggression.",
+      "Temperament": "The Dogue de Bordeaux is an even-tempered breed that enjoys human companionship, these dogs become very loyal to their families.",
+      "Activity Level": "Calm and quiet by nature, the Dogue de Bordeaux benefits from regular exercise and enjoys long walks with its owner.",
+      "Coat": "The coat is short and smooth.",
+      "Colour": "Amber, Fawn, Fawn & rust, Fawn & white, Fawn & white, black mask, Isabella, Mahogany, Mahogany & black, Mahogany & fawn with black mask, Mahogany & white, Mahogany & white, black mask, Mahogany red, Red, Red & rust, Red & tan, Red & white, Red fawn, Red, black mask",
+      "Grooming": "Grooming is minimal. A soft brush a couple of times per week, and bathing as necessary.",
+      "Training, Socialization & Breed Specific Traits": "Early, and continued, training and socialization will help the young dogue mature into a calm and confident asset to the family."
+    },
+    "akc_text": {
+      "Summary": "The most ancient of French dog breeds, the Dogue de Bordeaux (“Mastiff of Bordeaux”) was around even before France was France. These brawny fawn-coated guardians of considerable courage are famously loyal, affectionate, and protective.",
+      "Coat": "Fine, short and soft to the touch. Skin - Thick and sufficiently loose fitting.",
+      "General Appearance": "The Dogue de Bordeaux is one of the most ancient French breeds. He is a typical brachycephalic molossoid type. He is a very powerful dog, with a very muscular body yet retaining a harmonious general outline. Built rather close to the ground, the distance from the deepest point of the chest to the ground is slightly less than the depth of the chest. A massive head with proper proportions and features is an important characteristic of the breed. His serious expression, stocky and athletic build, and self assurance make him very imposing. Bitches have identical characteristics, but less prominent."
+    }
+  },
+  "_review_notes": "W2 writer 2026-12-24: height_cm widened to FCI's stated tolerance (dogs 60-68, bitches 58-66, 1 cm under/2 cm over -> 57-70). weight_kg left out: FCI and AKC give only minimums (FCI dogs at least 50 kg, bitches at least 45 kg). RKC lifespan 'Over 10 years' vs AKC 5-8 years (AKC used per D-028).\nAgent review 2026-12-24: 1 fixed, 0 removed, 0 conflicts resolved. fun fact: AKC says it worked as a livestock drover (not 'for butchers') to earn the 'Butcher's Dog' name"
+}

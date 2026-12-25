@@ -1,0 +1,149 @@
+{
+  "id": "central_asian_shepherd",
+  "status": "verified",
+  "reviewed_by": "JihongPark-dev (owner sign-off after agent line-by-line review, D-012/D-028/D-034)",
+  "reviewed_on": "2026-12-24",
+  "sources": {
+    "fci": {
+      "title": "FCI breed standard No. 335: Sredneasiatskaya Ovtcharka",
+      "url": "https://www.fci.be/Nomenclature/Standards/335g02-en.pdf"
+    },
+    "akc": {
+      "title": "American Kennel Club: Central Asian Shepherd Dog breed information",
+      "url": "https://www.akc.org/dog-breeds/central-asian-shepherd-dog/"
+    }
+  },
+  "facts": {
+    "origin": {
+      "value": "Central Asia (breed patronage: Russia)",
+      "src": [
+        "fci"
+      ]
+    },
+    "bred_for": {
+      "value": "Guard and watch dog; protected herds, caravans and homes",
+      "src": [
+        "fci"
+      ]
+    },
+    "barking": {
+      "value": "moderate",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "grooming": {
+      "value": "low",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "energy": {
+      "value": "moderate",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "shedding": {
+      "value": "moderate",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "trainability": {
+      "value": "high",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "temperament": {
+      "value": "Self-assured, calm, proud, independent and courageous",
+      "src": [
+        "fci"
+      ]
+    },
+    "coat": {
+      "value": "Abundant, coarse, straight coat with thick undercoat, short or longer with a neck mane; most colours",
+      "src": [
+        "fci"
+      ]
+    }
+  },
+  "health": [
+    {
+      "condition": "Hip dysplasia",
+      "note": "The AKC breed page says breeding dogs still need hip dysplasia clearances.",
+      "src": [
+        "akc"
+      ]
+    }
+  ],
+  "fun_facts": [
+    {
+      "text": "The breed was shaped by natural selection over more than 4,000 years, across a huge area between the Caspian Sea and China, and between the southern Urals and Afghanistan.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "Fearlessness towards large predators is one of the breed's defining traits.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "A hard life and constant fights with predators taught these dogs to save their energy.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "Its once-a-year shed is so heavy that owners call it the 'fur storm'.",
+      "src": [
+        "akc"
+      ]
+    },
+    {
+      "text": "Nomadic peoples still use these dogs to guard their families and their camels or horses.",
+      "src": [
+        "akc"
+      ]
+    },
+    {
+      "text": "It bonds with its people first and the flock second, guarding whatever it sees as its territory.",
+      "src": [
+        "akc"
+      ]
+    },
+    {
+      "text": "Some of these dogs live to 17 years or more.",
+      "src": [
+        "akc"
+      ]
+    },
+    {
+      "text": "It is slow to grow up, reaching full maturity only at about 3 years old.",
+      "src": [
+        "fci"
+      ]
+    }
+  ],
+  "_extracted": {
+    "fci": {
+      "brief historical summary": "Central Asia Shepherd Dog (CASD) is one of the most ancient breed of dogs. They were formed as a breed from natural selection during more than four thousand years in the vast territory, which spreads nowadays from the Caspian Sea to China and from Southern Ural to Afghanistan. Its heritage is from the most ancient dogs of Tibet, Cattle Dogs from various nomad tribes’ dogs that are closely related to the Mongolian Shepherd Dog and the Tibetan Mastiff. The CASD were mainly used to protect cattle, caravans and the owner’s dwellings, and being exposed to rigid natural selection. Hard living conditions and constant struggle against predators have had influence on the shape as well as the dog’s character and it has made it strong, fearless, and taught it to save its energy. In the places of primordial habitation, the CASD were used mainly to protect herds from predators and also as guard dogs. The work with the breed started in the USSR in the 1930s.",
+      "temperament": "Self assured, balanced quiet, proud and independent. The dogs are very courageous and have high working capacity, endurance and a natural instinct of territory. Fearlessness towards large predators is a characteristic feature.",
+      "general appearance": "The Central Asian Shepherd Dog is of harmonious build and large stature, moderately long (neither long nor short in body). Robust, muscular body, voluminous, but not with visible muscles. Sexual dimorphism is clearly defined. The males are more massive and courageous than females with more pronounced withers and a larger head. Full maturity is reached by the age of 3 years.",
+      "coat": "Hair: Abundant, straight coarse and with well developed undercoat. Hair on the head and on the front part of limbs is short and dense. Coat on withers is often longer. The guard coat can be short or slightly longer. Depending on the length of the outer coat there can be either shorter hair (3-5 cm), covering the whole body or with longer hair (7-10 cm) which forms a mane on the neck, feathers behind the ears and on the back parts of the limbs and on the tail. Colour: Any, except genetic blue and genetic brown in any combination and black mantel on tan.",
+      "size and weight": "Height at the withers: Males: Minimum 70 cms. Females: Minimum 65 cms. Large size desirable, but proportional constitution must remain. Weight: Males: Minimum 50 kgs. Females: Minimum 40 kgs."
+    },
+    "akc_text": {
+      "Summary": "The Central Asian Shepherd Dog is self-assured, balanced, quiet, proud and independent. They are very courageous and have a high working capacity, endurance and a natural instinct of territory. This breed is known for its fearlessness towards large predators."
+    }
+  },
+  "_review_notes": "W2 writer 2026-12-24: height_cm/weight_kg left out: FCI gives only minimums (dogs 70 cm/50 kg, bitches 65 cm/40 kg) and AKC lists 'Minimum: 25.5-27.5 in / 88-110 lb'. lifespan_years left out: AKC field is blank. Conflict not used as a fact: FCI says breed work began in the USSR in the 1930s, AKC says the USSR standardised it in the 1920s.\nAgent review 2026-12-24: 0 fixed, 0 removed, 0 conflicts resolved. all items checked against sources; no changes"
+}

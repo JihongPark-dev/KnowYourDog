@@ -1,0 +1,222 @@
+{
+  "id": "bergamasco_sheepdog",
+  "status": "verified",
+  "reviewed_by": "JihongPark-dev (owner sign-off after agent line-by-line review, D-012/D-028/D-034)",
+  "reviewed_on": "2026-12-24",
+  "sources": {
+    "fci": {
+      "title": "FCI breed standard No. 194: Cane Da Pastore Bergamasco",
+      "url": "https://www.fci.be/Nomenclature/Standards/194g01-en.pdf"
+    },
+    "rkc": {
+      "title": "The Royal Kennel Club: Bergamasco Sheepdog breed information",
+      "url": "https://www.royalkennelclub.com/search/breeds-a-to-z/breeds/pastoral/bergamasco-imp/"
+    },
+    "ckc": {
+      "title": "Canadian Kennel Club: Bergamasco Sheepdog breed information",
+      "url": "https://www.ckc.ca/en/breed/bergamasco-shepherd/"
+    },
+    "akc": {
+      "title": "American Kennel Club: Bergamasco Sheepdog breed information",
+      "url": "https://www.akc.org/dog-breeds/bergamasco-sheepdog/"
+    }
+  },
+  "facts": {
+    "origin": {
+      "value": "Italy",
+      "src": [
+        "fci"
+      ],
+      "auto": true
+    },
+    "bred_for": {
+      "value": "Sheepdog, bred to drive and guard flocks in the Alps",
+      "src": [
+        "fci"
+      ]
+    },
+    "height_cm": {
+      "value": [54.0, 62.0],
+      "src": [
+        "fci"
+      ]
+    },
+    "weight_kg": {
+      "value": [26.0, 38.0],
+      "src": [
+        "fci"
+      ],
+      "auto": true
+    },
+    "lifespan_years": {
+      "value": [13, 15],
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "barking": {
+      "value": "low",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "grooming": {
+      "value": "low",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "energy": {
+      "value": "moderate",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "shedding": {
+      "value": "low",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "trainability": {
+      "value": "moderate",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "temperament": {
+      "value": "Calm, patient and watchful; wary of strangers until introduced",
+      "src": [
+        "fci",
+        "akc"
+      ]
+    },
+    "coat": {
+      "value": "Three hair types (undercoat, \"goat hair\", wool) that felt into flat mats called flocks; grey to black",
+      "src": [
+        "akc",
+        "ckc"
+      ]
+    }
+  },
+  "health": [
+    {
+      "condition": "Recommended health screening",
+      "note": "The AKC breed page lists hip and elbow evaluations and a DNA test for degenerative myelopathy as recommended tests. Ask the breeder for results.",
+      "src": [
+        "akc"
+      ]
+    }
+  ],
+  "fun_facts": [
+    {
+      "text": "One expert has called it perhaps the shaggiest dog in the world.",
+      "src": [
+        "akc"
+      ]
+    },
+    {
+      "text": "Its flocks are flat felted layers, unlike the Komondor's round, rope-like cords.",
+      "src": [
+        "akc"
+      ]
+    },
+    {
+      "text": "Once the coat has been split into mats, the dog needs no brushing and only two or three baths a year.",
+      "src": [
+        "akc"
+      ]
+    },
+    {
+      "text": "Very long upper eyelashes keep the curtain of hair out of its eyes, and the hair helps protect against snow blindness.",
+      "src": [
+        "akc"
+      ]
+    },
+    {
+      "text": "For centuries it has been linked with Bergamo, an Alpine town near Milan.",
+      "src": [
+        "akc",
+        "rkc"
+      ]
+    },
+    {
+      "text": "A 16th-century painting by a famous artist shows the breed.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "The first Bergamascos were entered in the Italian Stud Book in 1891.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "It bonds with each person in the household separately, relating to each in its own way.",
+      "src": [
+        "akc"
+      ]
+    },
+    {
+      "text": "It should never be shaved, because the coat helps regulate its body temperature.",
+      "src": [
+        "akc"
+      ]
+    }
+  ],
+  "_extracted": {
+    "fci": {
+      "brief historical summary": "The Bergamasco is an ancient breed of a herd dog widespread across the Italian Alpine and pre- Alpine regions; a particularly large number of the breed could be found in the valleys of the Bergamo region where sheep breeding was carried out on a large scale. The dog was essential in aiding shepherds driving herds during the seasonal movement between the pastures of the Alpine regions and plains of the Po Valley. A painting by a famous artist depicting the breed in the sixteenth century provides evidence of the ancient origins. The first dogs were registered with the Italian Stud Book in 1891.",
+      "temperament": "The function of the Bergamasco shepherd dog is to drive and guard herds and livestock in general, a task for which the breed expresses consummate behaviour thanks to the vigilance, concentration and harmonious built. The capacity for learning and the determination combined with moderation and patience make the dog an excellent guard and companion, suited to various functions. Known to establish a close relationship with man. The breed must never be aggressive or fearful, although a slight natural diffidence is mentioned as a somewhat typical characteristic of some sheepdogs.",
+      "general appearance": "The Bergamasco shepherd is a medium-sized dog of rustic appearance with an abundant coat covering all parts of the body; powerfully constructed but very well proportioned. Conformation is that of a dog of medium proportions (mesomorphic) the body is square in outline, with well-balanced proportions in relation to size and the profiles of the head and body.",
+      "size and weight": "Height at the withers: Males: Ideal height at the withers 60 cm. Females: Ideal height at the withers 56 cm. With a tolerance of 2 cm over or under ideal height. Weight: Males:32 – 38 kg. Females: 26 –32 kg."
+    },
+    "rkc": {
+      "Size": "Large",
+      "Exercise": "Up to 1 hour per day",
+      "Grooming": "More than once a week",
+      "Coat length": "Long",
+      "Sheds": "Yes",
+      "Lifespan": "Over 12 years",
+      "Town or country": "Country"
+    },
+    "rkc_text": [
+      "This ancient breed of sheepdog originates from the Italian Alpine region and takes its name from the town of Bergamo. Its distinguishing feature is its heavy coat which forms naturally into mats.",
+      "The matted coat gives insulation from the extremes of climate they have to endure in the heights of the Alpine pastures. The Bergamasco is an instinctive herder and is used both as flock herd and flock guard.",
+      "The Pastoral Group consists of herding dogs that are associated with working cattle, sheep, reindeer and other cloven footed animals.",
+      "Usually this type of dog has a weatherproof double coat to protect it from the elements when working in severe conditions. Breeds such as the Collie family, Old English Sheepdogs and Samoyeds who have been herding reindeer for centuries are but a few included in this group.",
+      "Category 0: Breeds with no NBS colour registration options. Read more about Colour Watch.",
+      "Non-breed-standard colour means that the colour is not accepted within the breed standard and whilst some dogs within the breed may be this colour it is advised to only select a dog that fits within the breed standards for all points.",
+      "Colour is only one consideration when picking a breed or individual dog, health and temperament should always be a priority over colour.",
+      "You can also view the inbreeding coefficient calculation for a puppy's parents, or for a dog you're thinking of breeding from.",
+      "You can read more about the breeding for health framework here, and watch this space as we update and progress this framework to apply to your breed",
+      "Currently no points of concern specific to this breed have been identified for special attention by judges, other than those covered routinely by The Kennel Club's breed standard.",
+      "There are not currently any additional breed specific restrictions in place for this breed.",
+      "Looking for a Bergamasco? Explore our list of puppies and rescue dogs for sale near you.",
+      "Use our Find a Club service to locate a breed club who can offer support and advice for the breed you're interested in.",
+      "The Royal Kennel Club's Find a Puppy service connects you with breeders who have puppies available. Search our register, and let's help you find your new best friend.",
+      "At Royal Kennel Club Pet Insurance, we want you to focus on getting the best possible treatment for your dog without worrying about the cost."
+    ],
+    "ckc_text": {
+      "Origin": "The Bergamasco Shepherd is a medium-sized rustic breed that originated in the northern Italian and Swiss Alpine regions characterized by its flocked coat, which looks like felts of sheep wool. The Bergamasco Shepherd’s origins date back centuries and are tied to rural traditions and livestock breeding in northern Italy. The Bergamasco is a herding breed that works primarily by tending large flocks of sheep in Alpine mountainous terrain as well as in the plains. After the Second World War, the breed was nearly decimated. Thanks to a few dedicated people, some specimens were found in the mountains that were suitable for breeding, and the first breed standard was drafted in Italy in 1958.",
+      "Temperament": "Intelligent, loyal, and affectionate with their families, the Bergamasco retains its temperament as a herding breed. They are always watchful and alert and can exhibit prey drive. They can be aloof with strangers and require a lot of positive socialization as puppies. They are not aggressive unless provoked and tend to be good with children in their household. Some Bergamascos can be very vocal. They tend to get along well with other pets in the home, but some Bergamascos may be dog aggressive.",
+      "Activity Level": "As a tending breed, the Bergamasco can remain active for long periods of time. While their particular style of tending provides rest while the sheep are not moving or not challenging the boundaries of their grazing area, Bergamascos have the energy and athletic ability to spring into action when needed. They are a trotting breed but are also built for galloping and traversing mountainous terrain. At home, they are mostly inactive indoors but require daily exercise and mental stimulation.",
+      "Coat": "The rustic coat comprises three types of hair: the undercoat, “goat hair,” and the outer coat. These three types of hair weave together to create the flat felted “flocks” that give this breed its unique appearance. The goat hair is a coarser, more wiry hair that is more prominent on the head/neck and front of the dog up to the withers. The coat is woolier towards the rear. This coat progression naturally allows for less coat weight in the front to allow for freedom of reach. The entire head and neck should naturally be less matted. The coat does not begin matting until the dogs are around one year of age. The coat grows long with age.",
+      "Colour": "Black, Grey, Grey & Black",
+      "Grooming": "Puppies require regular brushing until the coat begins matting around 8 months to one year. Once the matting process begins, most of the coat is worked by hand to separate the sections, and during this period, daily attention is needed. The entire head/neck and shoulder area to the withers may not have matting and should remain free of heavy matting. Baths are not detrimental to the coat as long as the coat is fully dried and the insides of the flocks are not left damp. High-velocity fans are necessary for drying, which can take many hours. The coat can be trimmed to any length and should not be allowed to drag on the floor. Feet require trimming and shaping if too long, and the tail should remain brushed. Providing a sanitary clip to prevent urine from soiling the coat is advisable. Regular brushing of the face, chin, head, and ears will prevent matting and keep the beard clean. The coat does not mat directly to the skin, so Bergamascos do not tend to have skin issues."
+    },
+    "akc_text": {
+      "Summary": "Generally happy with kids and other animals, the low-maintenance and robustly healthy Bergamasco is much more than a show-stopping hairdo. Eager to please, smart, and stubbornly devoted to work, Bergamascos are patient but protective.",
+      "Coat": "The Bergamasco coat is made up of three types of hair: Undercoat, \"goat hair,\" and outer coat. The undercoat is short, dense, and of fine texture. It is oily to the touch and forms a waterproof layer against the skin. The \"goat hair\" is long, straight, and rough in texture. The outer coat is woolly and somewhat finer in texture than the \"goat hair.\" The \"goat hair\" and outer coat are not distributed evenly over the dog and it is this pattern of distribution that is responsible for the formation of the characteristic flocks (strands of hair weaved together creating flat layers of felted hair).",
+      "General Appearance": "The Bergamasco Sheepdog is a muscular, heavy-boned herding dog with a large head and a thick tail that hangs down to the hock and curves slightly upward at the end. The entire dog is covered with an abundant coat that forms mats. The Bergamasco is compact in profile but is just slightly longer than tall. The Bergamasco's characteristic feature is its unique coat, made up of three types of hair. The coat forms flocks (strands of hair weaved together creating flat layers of felted hair) or loose mats, which cover the dog's body and legs, and protect the dog from weather and predators. The hair on the head is typically long and hangs over the eyes."
+    }
+  },
+  "_review_notes": "W1 2026-12-24: height fixed to FCI ideals 60/56 cm with the stated 2 cm tolerance ([54, 62]). Health: AKC/CKC give no specific conditions; none added. Agent review 2026-12-24: 1 fixed, 0 removed, 0 conflicts resolved. Added the recommended-test list from the AKC page (writer had none)."
+}

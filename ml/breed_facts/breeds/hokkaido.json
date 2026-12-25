@@ -1,0 +1,177 @@
+{
+  "id": "hokkaido",
+  "status": "verified",
+  "reviewed_by": "JihongPark-dev (owner sign-off after agent line-by-line review, D-012/D-028/D-034)",
+  "reviewed_on": "2026-12-24",
+  "sources": {
+    "fci": {
+      "title": "FCI breed standard No. 261: Hokkaido",
+      "url": "https://www.fci.be/Nomenclature/Standards/261g05-en.pdf"
+    },
+    "akc": {
+      "title": "American Kennel Club: Hokkaido breed information",
+      "url": "https://www.akc.org/dog-breeds/hokkaido/"
+    }
+  },
+  "facts": {
+    "origin": {
+      "value": "Japan",
+      "src": [
+        "fci"
+      ],
+      "auto": true
+    },
+    "bred_for": {
+      "value": "Hunting dog for bear and other game; companion",
+      "src": [
+        "fci"
+      ]
+    },
+    "height_cm": {
+      "value": [45.5, 51.5],
+      "src": [
+        "fci"
+      ],
+      "auto": true
+    },
+    "lifespan_years": {
+      "value": [12, 15],
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "weight_kg": {
+      "value": [20.0, 29.9],
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "barking": {
+      "value": "moderate",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "grooming": {
+      "value": "low",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "energy": {
+      "value": "high",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "shedding": {
+      "value": "moderate",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "trainability": {
+      "value": "high",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "temperament": {
+      "value": "Faithful, docile, alert and bold, with great stamina",
+      "src": [
+        "fci"
+      ]
+    },
+    "coat": {
+      "value": "Harsh, straight outer coat over a soft, dense undercoat; sesame, brindle, red, black, black and tan or white",
+      "src": [
+        "fci"
+      ]
+    }
+  },
+  "health": [
+    {
+      "condition": "Collie eye anomaly, hip dysplasia, patellar luxation",
+      "note": "AKC lists these, plus heart murmurs and idiopathic seizures, among conditions the breed is prone to.",
+      "src": [
+        "akc"
+      ]
+    },
+    {
+      "condition": "Pica and anxiety",
+      "note": "AKC notes the breed can be prone to anxiety and pica; check toys often and remove broken pieces that could be swallowed.",
+      "src": [
+        "akc"
+      ]
+    }
+  ],
+  "fun_facts": [
+    {
+      "text": "Its ancestors are said to have reached Hokkaido with migrants from Honshu in the 1140s.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "It is also called the Ainu-ken, after the Ainu people who bred it to hunt bears.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "Japan named it a natural monument in 1937, and it took the island's name at that time.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "A white Hokkaido became popular in Japan by playing the character Otosan in SoftBank TV commercials.",
+      "src": [
+        "akc"
+      ]
+    },
+    {
+      "text": "It has a longer, thicker coat, a wider chest and smaller ears than the other Japanese breeds.",
+      "src": [
+        "akc"
+      ]
+    },
+    {
+      "text": "It is rare: Japan has an estimated 10,000 to 12,000, with about 900 to 1,000 registered each year.",
+      "src": [
+        "akc"
+      ]
+    },
+    {
+      "text": "It is among the oldest of Japan's six native spitz breeds.",
+      "src": [
+        "akc"
+      ]
+    },
+    {
+      "text": "Its build lets it cope with severe cold and heavy snowfall.",
+      "src": [
+        "fci"
+      ]
+    }
+  ],
+  "_review_notes": "W3 2026-12-24: Weight from AKC (FCI gives none).\nAgent review 2026-12-24: 0 fixed, 0 removed, 0 conflicts resolved. All items checked.",
+  "_extracted": {
+    "fci": {
+      "brief historical summary": "This breed is said to have originated from medium-sized Japanese dogs that accompanied migrants from Honshu (the main island of Japan) to Hokkaido during the Kamakura era (in the 1140s), when exchanges were developing between Hokkaido and the Tohoku District. When the breed was designated as a « natural monument » in 1937, it took an the name of the area. It also came to be known as the « Ainu-ken », since the Ainu-the former inhabitants of Hokkaido-used to breed these dogs for hunting bears and other animals. The physique of the Hokkaido enables it to withstand severe cold and heavy snowfalls.",
+      "temperament": "Dog of noteworthy endurance, showing dignity and naive feeling. The temperament is faithful, docile, very alert and bold. It also shows accurate judgement and great stamina.",
+      "general appearance": "Medium-sized dog with sexual dimorphism strongly marked, well balanced, sturdily built and well boned. Muscles tough and clean cut.",
+      "size and weight": "Height at withers: Males 48,5 - 51,5 cm. Females 45,5 - 48, 5 cm."
+    },
+    "akc_text": {
+      "Summary": "The Hokkaido is a dog of noteworthy endurance and dignity. His temperament is faithful, docile, very alert, and bold. He also shows accurate judgement and great stamina."
+    }
+  }
+}

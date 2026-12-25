@@ -1,0 +1,49 @@
+{
+  "id": "beagle_harrier",
+  "status": "verified",
+  "reviewed_by": "JihongPark-dev (owner sign-off after agent line-by-line review, D-012/D-028/D-034)",
+  "reviewed_on": "2026-12-24",
+  "sources": {
+    "fci": {
+      "title": "FCI breed standard No. 290: Beagle-Harrier",
+      "url": "https://www.fci.be/Nomenclature/Standards/290g06-en.pdf"
+    }
+  },
+  "facts": {
+    "origin": {
+      "value": "France",
+      "src": [
+        "fci"
+      ],
+      "auto": true
+    },
+    "bred_for": {
+      "value": "Scenthound (medium-sized hound)",
+      "src": [
+        "fci"
+      ]
+    },
+    "height_cm": {
+      "value": [45.0, 50.0],
+      "src": [
+        "fci"
+      ],
+      "auto": true
+    },
+    "coat": {
+      "value": "Fairly thick, flat coat, not too short; tricolour fawn, black and white, grey tricolour also allowed",
+      "src": [
+        "fci"
+      ]
+    }
+  },
+  "health": [],
+  "fun_facts": [],
+  "_review_notes": "B00 writer 2026-12-24 (Phase B, FCI-only): bred_for cleaned (autofill had copied the FCI classification). height kept (FCI 45-50 cm). The FCI standard has no history or temperament section, so no temperament and no fun facts (nothing to source). No AKC page, so lifespan left out (D-028); levels left out (no AKC/RKC ratings). Agent review 2026-12-24 (R-B00): 0 fixed, 0 removed, 0 conflicts resolved. Height [45, 50] matches; confirmed the FCI standard has no history or temperament section, so no fun facts.",
+  "_extracted": {
+    "fci": {
+      "general appearance": "Dog of medium proportions, balanced distinguished, agile and vigorous.",
+      "size and weight": "Height at withers: From 45 cm to 50 cm."
+    }
+  }
+}

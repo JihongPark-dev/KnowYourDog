@@ -1,0 +1,236 @@
+{
+  "id": "swedish_vallhund",
+  "status": "verified",
+  "reviewed_by": "JihongPark-dev (owner sign-off after agent line-by-line review, D-012/D-028/D-034)",
+  "reviewed_on": "2026-12-24",
+  "sources": {
+    "fci": {
+      "title": "FCI breed standard No. 14: Västgötaspets",
+      "url": "https://www.fci.be/Nomenclature/Standards/014g05-en.pdf"
+    },
+    "rkc": {
+      "title": "The Royal Kennel Club: Swedish Vallhund breed information",
+      "url": "https://www.royalkennelclub.com/search/breeds-a-to-z/breeds/pastoral/swedish-vallhund/"
+    },
+    "ckc": {
+      "title": "Canadian Kennel Club: Swedish Vallhund breed information",
+      "url": "https://www.ckc.ca/en/breed/swedish-vallhund/"
+    },
+    "akc": {
+      "title": "American Kennel Club: Swedish Vallhund breed information",
+      "url": "https://www.akc.org/dog-breeds/swedish-vallhund/"
+    }
+  },
+  "facts": {
+    "origin": {
+      "value": "Sweden",
+      "src": [
+        "fci"
+      ],
+      "auto": true
+    },
+    "bred_for": {
+      "value": "Herding heeler, bred to drive cattle; also a farm ratter and watchdog",
+      "src": [
+        "fci",
+        "ckc"
+      ]
+    },
+    "lifespan_years": {
+      "value": [12, 15],
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "height_cm": {
+      "value": [30.0, 35.0],
+      "src": [
+        "fci"
+      ]
+    },
+    "weight_kg": {
+      "value": [9.1, 15.9],
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "barking": {
+      "value": "moderate",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "grooming": {
+      "value": "low",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "energy": {
+      "value": "high",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "shedding": {
+      "value": "high",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "trainability": {
+      "value": "high",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "temperament": {
+      "value": "Watchful, energetic, fearless and friendly",
+      "src": [
+        "fci",
+        "akc"
+      ]
+    },
+    "coat": {
+      "value": "Medium-length harsh topcoat over a dense soft undercoat; sable grey or red shades with light 'harness' markings",
+      "src": [
+        "fci",
+        "akc"
+      ]
+    }
+  },
+  "health": [
+    {
+      "condition": "Recommended health screening",
+      "note": "Breeding dogs of this breed are recommended to have: DNA test for retinopathy; Eye testing using the BVA/KC/ISDS Eye Scheme; Hip testing (for hip dysplasia) using the BVA/KC Hip Dysplasia Scheme. Ask the breeder for results.",
+      "src": [
+        "rkc"
+      ],
+      "auto": true
+    },
+    {
+      "condition": "Swedish Vallhund retinopathy",
+      "note": "An inherited eye condition in the breed; a DNA test has existed since 2017 so breeders can identify carriers.",
+      "src": [
+        "akc",
+        "ckc"
+      ]
+    }
+  ],
+  "fun_facts": [
+    {
+      "text": "Nicknamed the 'Viking Dog', it has a debated link to the Welsh Corgi; the FCI says whether Vikings carried such dogs to Britain or back to Sweden will never be settled.",
+      "src": [
+        "fci",
+        "akc"
+      ]
+    },
+    {
+      "text": "In the 1940s Count Björn von Rosen and Karl Gustav Zetterstén found a few dogs of the old type near Vara and rebuilt the nearly extinct breed.",
+      "src": [
+        "fci",
+        "rkc"
+      ]
+    },
+    {
+      "text": "Its long, low build lets it nip at cattle's heels while ducking their kicks.",
+      "src": [
+        "akc"
+      ]
+    },
+    {
+      "text": "Puppies can be born with a full curled tail, a stub or no tail at all.",
+      "src": [
+        "akc"
+      ]
+    },
+    {
+      "text": "Since 2008 the Royal Kennel Club has recorded naturally bobtailed puppies, to help breeders track the tailless gene.",
+      "src": [
+        "rkc"
+      ]
+    },
+    {
+      "text": "It has appeared on postage stamps in Sweden, Nicaragua, Ukraine, Mali and Russia, among others.",
+      "src": [
+        "akc"
+      ]
+    },
+    {
+      "text": "The first US litter was bred in 1986, and the breed became the AKC's 156th breed.",
+      "src": [
+        "akc"
+      ]
+    },
+    {
+      "text": "Twice a year it sheds so much undercoat that the AKC likens the loose hair to snowdrifts.",
+      "src": [
+        "akc"
+      ]
+    },
+    {
+      "text": "Most are 'easy keepers' that gain weight easily, even when very active.",
+      "src": [
+        "akc"
+      ]
+    }
+  ],
+  "_review_notes": "W6 2026-12-24: height_cm switched from AKC to FCI (33/31 cm, +2/-1 cm tolerance -> [30, 35]) per D-028 (FCI gives a real range). Origin conflict: AKC says Scandinavian spitz x Welsh Corgi; CKC says DNA shows no relation to the Pembroke Corgi; FCI says Swedish origin is most likely. Fun fact keeps it as 'debated'. Agent review 2026-12-24: 1 fixed, 0 removed, 0 conflicts resolved. Snowdrift fun fact no longer attributes a joke to owners. Origin: FCI (Sweden) kept; Corgi link stated only as debated (FCI/AKC agree it is uncertain).",
+  "_extracted": {
+    "fci": {
+      "brief historical summary": "The Swedish Vallhund is considered to be an authentic Swedish breed although uncertainty still exists as to the relationship with the type like the Welsh Corgi. Whether or not the Vikings brought Corgi-type dogs back from the British Isles to Sweden or Västgötaspets-like dogs from Sweden to Britain will never be solved. But modern research believes that the Västgötaspets is of Swedish origin. Regardless of the breed’s origin, credit for its recognition goes to Count Björn von Rosen and headmaster Zetterstén. In the early 1940’s von Rosen was told that this old type of herding dog still existed and an investigation took place in the County of West Gotha. Particularly in the planes of Vara specimens of homogeneous type where found; few in numbers but enough for Zetterstén to start the breeding. Breed type was well established without loosing the working ability.",
+      "temperament": "Watchful, energetic, fearless and alert.",
+      "general appearance": "Small, low on legs and sturdy. Appearance and expression denote a watchful, alert and energetic dog.",
+      "size and weight": "Height at the withers: Males: 33 cms (ideal height) Females: 31 cms (ideal height) A tolerance of 2 cms above or 1 cms below these heights is permitted."
+    },
+    "rkc": {
+      "Size": "Small",
+      "Exercise": "Up to 1 hour per day",
+      "Grooming": "Once a week",
+      "Coat length": "Short",
+      "Sheds": "Yes",
+      "Lifespan": "Over 10 years",
+      "Town or country": "Either"
+    },
+    "rkc_text": [
+      "The Swedish Vallhund was originally developed as a cattle droving dog and is supposedly of Viking origin. The Swedish Kennel Cub has named it the Västgötaspets, in recognition of the region in which it was revived in the 1940s, having reached near-extinction.",
+      "It was rescued by the Swedish Count Bjorn von Rosen. Travelling around the district of Vastergotland, and especially near the town of Vara, he recognised a population of dogs of very similar appearance, used primarily for herding cattle. With his colleague Karl Gustav Zettersten, he established a breeding programme to retain both the type and the herding instinct. Like other pastoral breeds, the Swedish Vallhund is hardy, versatile and intelligent.",
+      "The Pastoral Group consists of herding dogs that are associated with working cattle, sheep, reindeer and other cloven footed animals.",
+      "Usually this type of dog has a weatherproof double coat to protect it from the elements when working in severe conditions. Breeds such as the Collie family, Old English Sheepdogs and Samoyeds who have been herding reindeer for centuries are but a few included in this group.",
+      "Category 1: Breeds with >0 to 2% registered NBS coloursRead more about Colour Watch.",
+      "Non-breed-standard colour means that the colour is not accepted within the breed standard and whilst some dogs within the breed may be this colour it is advised to only select a dog that fits within the breed standards for all points.",
+      "Colour is only one consideration when picking a breed or individual dog, health and temperament should always be a priority over colour.",
+      "You can also view the inbreeding coefficient calculation for a puppy's parents, or for a dog you're thinking of breeding from.",
+      "You can read more about the breeding for health framework here, and watch this space as we update and progress this framework to apply to your breed",
+      "Currently no points of concern specific to this breed have been identified for special attention by judges, other than those covered routinely by The Kennel Club's breed standard.",
+      "In October 2008, our Board agreed to record puppies that are born with naturally bobbed tails on registration certificates. The decision was made in order to help breeders identify which dogs or lines carry the tailless gene. The word bobtail is the only description of the tail which is accepted. The description of any other tail length or tails which are not naturally bobbed, such as full tail or legally docked will not be recorded. Confirmation of the tail status of puppies must be accompanied by veterinary certification (on practice headed paper) and sent with the litter registration form. As veterinary certification is required to record the status, this service is not available online.",
+      "Looking for a Swedish Vallhund? Explore our list of puppies and rescue dogs for sale near you.",
+      "Use our Find a Club service to locate a breed club who can offer support and advice for the breed you're interested in.",
+      "The Royal Kennel Club's Find a Puppy service connects you with breeders who have puppies available. Search our register, and let's help you find your new best friend.",
+      "At Royal Kennel Club Pet Insurance, we want you to focus on getting the best possible treatment for your dog without worrying about the cost."
+    ],
+    "ckc_text": {
+      "Summary": "Although one of the most recent breeds to gain full Canadian Kennel Club accreditation (June 13, 1995), the Vallhund has long been treasured in its homeland for its cattle-herding ability, strength and stamina.",
+      "Origin": "The Vallhund has long been treasured in its homeland for its cattle-herding ability, strength and stamina. Over the years, the breed’s beginning has been the subject of heated debate. Modern DNA research shows NO relation to the Pembroke Corgi. The breed has proved its dexterity as an accomplished cattle drover, ratter and watchdog.",
+      "Temperament": "Intelligent, watchful and alert, the Vallhund makes an excellent family pet for any size dwelling. The Vallhund thrives when being a full part of it’s family.",
+      "Activity Level": "The breed is energetic and appreciates plenty of outdoor exercise. They are excelling in many dog sports such as agility, obedience, tracking and conformation.",
+      "Coat": "The medium-length coat is harsh to the touch, close and tight-fitting. There is a soft and woolly undercoat.",
+      "Colour": "Grey, Greyish brown, Greyish yellow, Reddish brown, Reddish yellow",
+      "Grooming": "Grooming chores are minimal with only brushing/ needed on occasion.",
+      "Training, Socialization & Breed Specific Traits": "Adequate exercise and mental stimulation. The breed can be barky. Adequately socialized.",
+      "Health": "So far no major health concerns but it is recommended to DNA test the eyes for breed specific Retinopathy and for OFA hip clearance."
+    },
+    "akc_text": {
+      "Summary": "The long and low Swedish Vallhund, Viking Dog of ancient legend, is a smart and sociable herder of dense coat and boundless energy. These rugged cattle dogs are known for their zest for life, unique vocalizations, and cheerful demeanor.",
+      "Coat": "Medium length hair, harsh; topcoat close and tight. Undercoat is soft and dense. Hair is short on the head and the foreparts of the legs and slightly longer on neck, chest and back parts of the hind legs. Dogs are to be shown in an untrimmed, natural state. Faults include woolly, curly, or open coats. Fluffy coats (longer hair on body and furnishings, with ear fringes) are a serious fault.",
+      "General Appearance": "The Swedish Vallhund is a small, powerful, fearless, sturdily built Spitz herding dog. The correct relationship of height to length of body is 2:3. The SV has a wedge-shaped head, prick ears, and a close-fitting hard coat of medium length and sable coloring. The double coat and the characteristic \"harness markings\" are essential features of this breed. Tail may be natural (long, stub, or bob) or docked. The appearance of the Swedish Vallhund conveys intelligence, alertness and energy. Balance, outline, temperament and movement are of overriding importance."
+    }
+  }
+}

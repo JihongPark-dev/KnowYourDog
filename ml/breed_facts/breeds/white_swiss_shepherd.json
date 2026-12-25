@@ -1,0 +1,160 @@
+{
+  "id": "white_swiss_shepherd",
+  "status": "verified",
+  "reviewed_by": "JihongPark-dev (owner sign-off after agent line-by-line review, D-012/D-028/D-034)",
+  "reviewed_on": "2026-12-24",
+  "sources": {
+    "fci": {
+      "title": "FCI breed standard No. 347: Berger Blanc Suisse",
+      "url": "https://www.fci.be/Nomenclature/Standards/347g01-en.pdf"
+    },
+    "rkc": {
+      "title": "The Royal Kennel Club: White Swiss Shepherd Dog breed information",
+      "url": "https://www.royalkennelclub.com/search/breeds-a-to-z/breeds/pastoral/white-swiss-shepherd-dog-imp/"
+    }
+  },
+  "facts": {
+    "origin": {
+      "value": "Switzerland",
+      "src": [
+        "fci"
+      ],
+      "auto": true
+    },
+    "bred_for": {
+      "value": "Companion and family dog",
+      "src": [
+        "fci"
+      ],
+      "auto": true
+    },
+    "height_cm": {
+      "value": [53, 66],
+      "src": [
+        "fci"
+      ],
+      "auto": true
+    },
+    "weight_kg": {
+      "value": [25, 40],
+      "src": [
+        "fci"
+      ],
+      "auto": true
+    },
+    "coat": {
+      "value": "Dense double coat, medium or long, with hard straight guard hairs; always white",
+      "src": [
+        "fci"
+      ]
+    },
+    "temperament": {
+      "value": "Lively, balanced and friendly; very trainable",
+      "src": [
+        "fci"
+      ]
+    },
+    "energy": {
+      "value": "high",
+      "src": [
+        "rkc"
+      ],
+      "auto": true
+    },
+    "grooming": {
+      "value": "moderate",
+      "src": [
+        "rkc"
+      ],
+      "auto": true
+    }
+  },
+  "health": [
+    {
+      "condition": "Recommended health screening",
+      "note": "Breeding dogs of this breed are recommended to have: Elbow testing (for elbow dysplasia) using the BVA/KC Elbow Dysplasia Scheme; Hip testing (for hip dysplasia) using the BVA/KC Hip Dysplasia Scheme. Ask the breeder for results.",
+      "src": [
+        "rkc"
+      ]
+    }
+  ],
+  "fun_facts": [
+    {
+      "text": "A male named Lobo, born in the USA on 5 March 1966, is considered the founder of the breed in Switzerland.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "The first of these dogs were imported to Switzerland from the USA in the early 1970s.",
+      "src": [
+        "fci",
+        "rkc"
+      ]
+    },
+    {
+      "text": "It comes from a white line of German Shepherd Dogs, a colour long treated as a disqualifying fault in the German standard.",
+      "src": [
+        "rkc"
+      ]
+    },
+    {
+      "text": "The American Kennel Club first registered the white strain in 1917.",
+      "src": [
+        "rkc"
+      ]
+    },
+    {
+      "text": "It has been registered as a breed in the Swiss stud book since June 1991.",
+      "src": [
+        "fci",
+        "rkc"
+      ]
+    },
+    {
+      "text": "The UK Kennel Club granted it breed status in October 2017.",
+      "src": [
+        "rkc"
+      ]
+    }
+  ],
+  "_review_notes": "Phase B (FCI-only) draft 2026-12-24: levels only from RKC bands, lifespan left out (D-028). Weight: FCI gives 'ca.' 30-40 / 25-35 kg, used as is. Health note: removed 'DNA Testing Services' (RKC offers no breed DNA package). Lifespan left out (RKC only). Agent review 2026-12-24: 0 fixed, 0 removed, 0 conflicts resolved. All facts, sizes and fun facts checked against FCI text.",
+  "_extracted": {
+    "fci": {
+      "brief historical summary": "In the USA and Canada White Shepherd dogs have gradually become to be accepted as a distinct breed. The first dogs of this breed were imported to Switzerland in the early 70ies. The American male “Lobo”, whelped on 5th of March 1966, can be considered as the progenitor of the breed in Switzerland. The descendants of this male registered with the Swiss Stud Book (LOS) and other White Shepherd dogs imported from the USA and Canada, gradually multiplied. There now exists a big number of pure-bred over several generations White Shepherd dogs throughout Europe. These dogs have been registered as a new breed in the appendix of the Swiss Stud Book (LOS) since June 1991",
+      "general appearance": "A powerful, well-muscled, medium- sized, White Shepherd dog with erect ears, double coat which is either of medium length or long; elongated shape; medium sized bone and elegant, harmonious outline.",
+      "coat": "Hair: Medium length coat: Dense, close-lying double coat; abundant undercoat covered with hard, straight protection hair; face, ears and front of legs are covered with shorter hair; at the neck and the back of the legs the coat is slightly longer. Slightly wavy, hard hair is permitted. Long coat: Dense, close-lying double coat; abundant undercoat covered with hard, straight protection hair; face, ears and front of legs are covered with shorter hair; at the neck the long coat forms a distinct mane and at the back of the legs it forms trousers and the hair on the tail is bushy. The coat length should never be exaggerated. Slightly wavy, hard hair is permitted. Colour: White.",
+      "size and weight": "Height at the withers: Males: 58 - 66 cms. Females: 53 - 61 cms. St-FCI n°347/12.08.2011 Weight: Males: ca. 30 - 40 kgs. Females: ca. 25 - 35 kgs. Typical dogs slightly under- or oversized should not be disqualified."
+    },
+    "rkc": {
+      "Size": "Large",
+      "Exercise": "More than 2 hours per day",
+      "Grooming": "More than once a week",
+      "Coat length": "Medium & long",
+      "Sheds": "Yes",
+      "Lifespan": "Over 10 years",
+      "Town or country": "Either"
+    },
+    "rkc_text": [
+      "The White Swiss Shepherd Dog was granted breed status by The Kennel Club in October 2017 but was originally recognised as a separate breed in Switzerland in 1991.",
+      "White dogs have always existed within the German Shepherd Dog breed; however, the colour was long frowned upon and listed as a disqualifying fault in the German breed standard. It is generally accepted that the White Swiss Shepherd was developed from a white strain of the German Shepherd Dog, and there remains an obvious similarity between the two breeds.",
+      "It was in the United States that the white strain was first registered by the American Kennel Club in 1917. From there, the first imports arrived in Switzerland in the early 1970s. A male dog named Lobo, born in 1966, is credited as the patriarch of the breed in Switzerland. Further imports from the USA followed to expand the gene pool, and the strain was gradually developed. This ultimately led to its recognition as a separate breed by the Swiss Kennel Club in 1991, and later by the Fédération Cynologique Internationale.",
+      "Today, the breed enjoys popularity in many countries, not only as a show dog but also as a companion, where its devotion to its owners, intelligence, and trainability have endeared it to many.",
+      "The White Swiss Shepherd Dog exists in two coat types: medium coat and long coat.",
+      "The Pastoral Group consists of herding dogs that are associated with working cattle, sheep, reindeer and other cloven footed animals.",
+      "Usually this type of dog has a weatherproof double coat to protect it from the elements when working in severe conditions. Breeds such as the Collie family, Old English Sheepdogs and Samoyeds who have been herding reindeer for centuries are but a few included in this group.",
+      "Category 0: Breeds with no NBS colour registration options. Read more about Colour Watch.",
+      "Non-breed-standard colour means that the colour is not accepted within the breed standard and whilst some dogs within the breed may be this colour it is advised to only select a dog that fits within the breed standards for all points.",
+      "Colour is only one consideration when picking a breed or individual dog, health and temperament should always be a priority over colour.",
+      "You can also view the inbreeding coefficient calculation for a puppy's parents, or for a dog you're thinking of breeding from.",
+      "We don’t currently offer a breed-specific DNA testing package for this breed, but we have a wide selection of individual DNA tests available. To find out more and view our full selection, click here.",
+      "You can read more about the breeding for health framework here, and watch this space as we update and progress this framework to apply to your breed",
+      "Currently no points of concern specific to this breed have been identified for special attention by judges, other than those covered routinely by The Kennel Club's breed standard.",
+      "There are not currently any additional breed specific restrictions in place for this breed.",
+      "Looking for a White Swiss Shepherd? Explore our list of puppies and rescue dogs for sale near you.",
+      "Use our Find a Club service to locate a breed club who can offer support and advice for the breed you're interested in.",
+      "The Royal Kennel Club's Find a Puppy service connects you with breeders who have puppies available. Search our register, and let's help you find your new best friend.",
+      "At Royal Kennel Club Pet Insurance, we want you to focus on getting the best possible treatment for your dog without worrying about the cost."
+    ]
+  }
+}

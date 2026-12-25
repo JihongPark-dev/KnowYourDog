@@ -1,0 +1,87 @@
+{
+  "id": "istrian_short_haired_hound",
+  "status": "verified",
+  "reviewed_by": "JihongPark-dev (owner sign-off after agent line-by-line review, D-012/D-028/D-034)",
+  "reviewed_on": "2026-12-24",
+  "sources": {
+    "fci": {
+      "title": "FCI breed standard No. 151: Istarski Kratkodlaki Gonic",
+      "url": "https://www.fci.be/Nomenclature/Standards/151g06-en.pdf"
+    }
+  },
+  "facts": {
+    "origin": {
+      "value": "Croatia",
+      "src": [
+        "fci"
+      ],
+      "auto": true
+    },
+    "bred_for": {
+      "value": "Hardy scent hound for hare, fox and boar; also a leash tracking hound",
+      "src": [
+        "fci"
+      ]
+    },
+    "height_cm": {
+      "value": [44, 56],
+      "src": [
+        "fci"
+      ]
+    },
+    "coat": {
+      "value": "Short (1-2 cm), hard, dense, glossy coat; snow-white with orange spots on no more than a third of the body",
+      "src": [
+        "fci"
+      ]
+    },
+    "temperament": {
+      "value": "Lively, gentle and docile; devoted to its owner, wary of strangers",
+      "src": [
+        "fci"
+      ]
+    }
+  },
+  "health": [],
+  "fun_facts": [
+    {
+      "text": "Its ancestors are carved on a column capital showing four dogs in Dubrovnik's Franciscan monastery, built between 1327 and 1348.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "The breed appears in a 1474 painting in the cemetery chapel beside the Istrian village of Beram.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "A 1476 altar painting in a Zadar church shows an ancestor in its lower-left corner, back then with a three-coloured coat.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "A 1719 manuscript by Bishop Petar Bakic says people were already breeding this hound before the 1300s.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "It is especially at home hunting rough, stony karst country, and gives a strong, melodic voice on the trail.",
+      "src": [
+        "fci"
+      ]
+    }
+  ],
+  "_review_notes": "Phase B (FCI only): height 47-53 cm with stated +/- 3 cm tolerance -> [44, 56] (autofill had [47, 53]).\nAgent review 2026-12-24: 0 fixed, 0 removed, 0 conflicts resolved. all facts, sizes and fun facts checked against the FCI standard. Height [44, 56] (49-53 / 47-51 cm +/- 3) confirmed.",
+  "_extracted": {
+    "fci": {
+      "brief historical summary": "The breed descents from an old type of the “East Adriatic white hound with markings”. The earliest proof of this can be seen in the Franciscan monastery in Dubrovnik, which originates from the time between 1327 and 1348. The Capital column of four dogs shows the old type of this hound. The Istrian Short Haired Hound can be found on a painting from the year 1474 “The bow of the three kings” in the cemetery chapel next to the village of Beram (Istrien). The altar painting from the year 1476 “The mother of Mercifulness” in the church of the holy Francis in Zadar, where in the left bottom corner an ancestor of today’s Istrian Hound is shown. He was shown then with a three-coloured coat. The description of this hound can be found in the manuscript of the Dakovoe Bishop Petar Bakic from the year 1719, where it says that the breeding of the Istrian Hound was already known before the 14th century. The first Standard for the Short-haired Istrian Hound was published by the FCI on the 2nd of April 1955.",
+      "temperament": "The breed is easy to train for hunting and is very popular with the huntsmen due to its excellent hunting abilities. This hound is particularly suited for hunting in rough, stony areas (Karst-areas) but also in all other hunting areas. The voice is strong and melodic. Of lively temperament, gentle, docile, obedient, neither nervous nor aggressive. Devoted to his owner. Wary of strangers.",
+      "general appearance": "A dog of noble appearance with a hound-like strong body, of medium size. Slender, elegant body without any coarseness, with harmonic movements and short, fine hair of snow-white colour with orange markings on the head and body. The difference between male and female has to be distinctive.",
+      "size and weight": "Height at the withers: Males: 49–53 cm. Females: 47–51 cm. Height differences of +/- 3 cm in males and females of excellent type and conformation will be tolerated."
+    }
+  }
+}

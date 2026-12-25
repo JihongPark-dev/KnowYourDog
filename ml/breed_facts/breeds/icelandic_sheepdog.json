@@ -1,0 +1,221 @@
+{
+  "id": "icelandic_sheepdog",
+  "status": "verified",
+  "reviewed_by": "JihongPark-dev (owner sign-off after agent line-by-line review, D-012/D-028/D-034)",
+  "reviewed_on": "2026-12-24",
+  "sources": {
+    "fci": {
+      "title": "FCI breed standard No. 289: Íslenskur Fjárhundur",
+      "url": "https://www.fci.be/Nomenclature/Standards/289g05-en.pdf"
+    },
+    "rkc": {
+      "title": "The Royal Kennel Club: Icelandic Sheepdog breed information",
+      "url": "https://www.royalkennelclub.com/search/breeds-a-to-z/breeds/pastoral/icelandic-sheepdog-imp/"
+    },
+    "ckc": {
+      "title": "Canadian Kennel Club: Icelandic Sheepdog breed information",
+      "url": "https://www.ckc.ca/en/breed/iceland-sheepdog/"
+    },
+    "akc": {
+      "title": "American Kennel Club: Icelandic Sheepdog breed information",
+      "url": "https://www.akc.org/dog-breeds/icelandic-sheepdog/"
+    }
+  },
+  "facts": {
+    "origin": {
+      "value": "Iceland",
+      "src": [
+        "fci"
+      ],
+      "auto": true
+    },
+    "bred_for": {
+      "value": "Herding dog for sheep and other livestock; barks while it works",
+      "src": [
+        "fci"
+      ]
+    },
+    "height_cm": {
+      "value": [41.9, 45.7],
+      "src": [
+        "akc"
+      ]
+    },
+    "lifespan_years": {
+      "value": [12, 14],
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "weight_kg": {
+      "value": [11.3, 13.6],
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "barking": {
+      "value": "high",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "grooming": {
+      "value": "low",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "energy": {
+      "value": "high",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "shedding": {
+      "value": "moderate",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "trainability": {
+      "value": "high",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "temperament": {
+      "value": "Cheerful, friendly, playful and confident; alert",
+      "src": [
+        "fci"
+      ]
+    },
+    "coat": {
+      "value": "Thick, weatherproof double coat, short or long; several main colours, always with white markings",
+      "src": [
+        "fci",
+        "akc"
+      ]
+    }
+  },
+  "health": [
+    {
+      "condition": "Hip and elbow dysplasia, patellar luxation",
+      "note": "Commonly reported in the breed; the club recommends hip and eye evaluations.",
+      "src": [
+        "akc"
+      ]
+    }
+  ],
+  "fun_facts": [
+    {
+      "text": "It descends from dogs brought to Iceland by Viking settlers between AD 870 and 930.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "It is Iceland's only native dog breed and a much-loved national symbol.",
+      "src": [
+        "akc"
+      ]
+    },
+    {
+      "text": "The breed is mentioned in ancient Icelandic Sagas.",
+      "src": [
+        "rkc"
+      ]
+    },
+    {
+      "text": "The first known picture of the breed was published by the French naturalist Buffon in 1754.",
+      "src": [
+        "rkc"
+      ]
+    },
+    {
+      "text": "In the late 1800s a distemper outbreak almost wiped it out in Iceland.",
+      "src": [
+        "ckc",
+        "rkc"
+      ]
+    },
+    {
+      "text": "An Icelandic Sheepdog named Chuck was registered with The Kennel Club as a 'Foreign Dog' in 1905.",
+      "src": [
+        "rkc"
+      ]
+    },
+    {
+      "text": "Shakespeare mentions the breed in Henry IV, though not kindly.",
+      "src": [
+        "ckc"
+      ]
+    },
+    {
+      "text": "It can recognise individual sheep and will travel long distances to bring lost ones back.",
+      "src": [
+        "rkc"
+      ]
+    }
+  ],
+  "_review_notes": "W3 2026-12-24: Height kept from FCI, but FCI gives only ideal heights (male 46, female 42 cm), not a range; AKC alternative 16.5-18 in = [41.9, 45.7]. Human to decide. Weight from AKC (male 30, female 25 lb).\nAgent review 2026-12-24: 1 fixed, 0 removed, 1 conflicts resolved. Height: FCI gives ideal heights only (no range), so per D-028 AKC both-sex figures are used (16.5-18 in -> [41.9, 45.7]).",
+  "_extracted": {
+    "fci": {
+      "brief historical summary": "The Icelandic Sheepdog is Iceland’s native breed of dog. It is the descendant of the dogs brought to Iceland by the original Viking settlers (AD 870-930). The dogs became indispensable in the rounding up of livestock and in the daily work on the farms. Their method of working adapted to the local terrain, farming methods and the people’s hard struggle for survival over the centuries.",
+      "temperament": "The Icelandic Sheepdog is a hardy and agile herding spitz, which barks, making it extremely useful for herding or driving sheep and other livestock. The Icelandic Sheepdog is by nature very alert and will announce the arrival of visitors without being aggressive. The breed is cheerful, friendly, inquisitive, playful and confident with a gentle temperament.",
+      "general appearance": "The Icelandic Sheepdog is a Nordic Herding Spitz, slightly under medium size, sturdy, with erect ears and a curled tail. Seen from the side the dog is rectangular. The expression is gentle, intelligent and happy. A confident and lively bearing is typical for the breed. There are two types of coat, short and long, both thick and very weather-resistant. There is a marked difference in appearance between the sexes.",
+      "coat": "Double coat, thick and extremely weather resistant. Hair: There are two variants: Short-haired: The outer coat is fairly coarse, with a thick, soft undercoat. The hair is shorter on the face, top of head, ears and front of legs. It is longer on the neck, chest and back of thighs. The tail is bushy and the hair length is in proportion to the coat. Long-haired: The outer coat is longer and fairly coarse, with a thick, soft undercoat. The hair is shorter on the face, top of head, ears and front of legs. It is longer behind the ears, on the neck, withers, chest and back of thighs and with fringes on the back of the forelegs. The tail is very bushy and the hair length is in proportion to the coat. Colour: • Fawn and red in various shades, ranging from cream to reddish brown • Grey shaded • Chocolate brown in various shades • Black White markings always accompany the main colour, lighter shading often occurs on the underside of the dog, from throat to tip of tail. On grey shaded dogs and quite often on fawn and red dogs a dark mask, dark tips to the outer hairs and dark hairs in the coat occur (dark overlay/sable). Black and chocolate brown dogs most often have traditional tan markings in any of the various fawn colours on the cheeks, over the eyes (eyebrows), below the tail, on the underside of the tail and on the legs. Pied dogs have patches of colour on the body on a white background, and can also have the accompanying white markings. The patches of colour, which can vary in siz",
+      "size and weight": "Ideal height at withers: Male: 46 cm. Female: 42 cm."
+    },
+    "rkc": {
+      "Size": "Medium",
+      "Exercise": "Up to 1 hour per day",
+      "Grooming": "Once a week",
+      "Coat length": "Medium",
+      "Sheds": "Yes",
+      "Lifespan": "Over 10 years",
+      "Town or country": "Either"
+    },
+    "rkc_text": [
+      "The Icelandic Sheepdog’s ancestors arrived in Iceland with Scandinavian settlers in the ninth century, and the breed is even mentioned in ancient Icelandic Sagas. Over the centuries, travellers returning from Iceland described a hardy, double-coated spitz breed—well-adapted to herding flocks in harsh landscapes and unforgiving weather. The first known illustration of the breed was published in 1754 by the French naturalist Buffon, showing a dog strikingly similar to the one we recognize today.",
+      "In the 19th century, contagious disease nearly drove the breed to extinction, making them a rare and valuable asset for Icelandic farmers. Although not a UK recognised breed at that time, a single specimen named Chuck was registered as a Foreign Dog with The Kennel Club in 1905, followed by two more in the 1920s.",
+      "By nature, Icelandic Sheepdogs are gentle, intelligent, lively, and confident, capable of recognising individual sheep and travelling long distances to locate and return lost members of the flock.",
+      "The Pastoral Group consists of herding dogs that are associated with working cattle, sheep, reindeer and other cloven footed animals.",
+      "Usually this type of dog has a weatherproof double coat to protect it from the elements when working in severe conditions. Breeds such as the Collie family, Old English Sheepdogs and Samoyeds who have been herding reindeer for centuries are but a few included in this group.",
+      "Category 0: Breeds with no NBS colour registration options. Read more about Colour Watch.",
+      "Non-breed-standard colour means that the colour is not accepted within the breed standard and whilst some dogs within the breed may be this colour it is advised to only select a dog that fits within the breed standards for all points.",
+      "Colour is only one consideration when picking a breed or individual dog, health and temperament should always be a priority over colour.",
+      "At this time this breed does not have any recommended pre-breeding health screening in place, however breeders and puppy buyers should check frequently as this may change once new evidence and research becomes available",
+      "You can also view the inbreeding coefficient calculation for a puppy's parents, or for a dog you're thinking of breeding from.",
+      "You can read more about the breeding for health framework here, and watch this space as we update and progress this framework to apply to your breed",
+      "Currently no points of concern specific to this breed have been identified for special attention by judges, other than those covered routinely by The Kennel Club's breed standard.",
+      "There are not currently any additional breed specific restrictions in place for this breed.",
+      "Looking for an Icelandic Sheepdog? Explore our list of puppies and rescue dogs for sale near you.",
+      "Use our Find a Club service to locate a breed club who can offer support and advice for the breed you're interested in.",
+      "The Royal Kennel Club's Find a Puppy service connects you with breeders who have puppies available. Search our register, and let's help you find your new best friend.",
+      "At Royal Kennel Club Pet Insurance, we want you to focus on getting the best possible treatment for your dog without worrying about the cost."
+    ],
+    "ckc_text": {
+      "Summary": "This lively, affectionate Nordic Spitz breed is a descendant of the small herding dogs that accompanied the Vikings in AD 880 when they colonized Iceland.",
+      "Origin": "The Iceland Sheepdog is thought to be a descendant of the small herding dogs that accompanied the Vikings in AD 880 when they colonized Iceland. The Nordic Spitz breed was introduced into England in the Middle Ages and developed a following there in the 1500s. Even Shakespeare refers to the breed in Henry IV, though in less-than-complimentary terms. A distemper epidemic in the late 1800s nearly wiped out the breed in Iceland but determined English and Icelandic fanciers helped to revive it.",
+      "Temperament": "Lively and affectionate, the Iceland Sheepdog is intelligent, sociable, reliable, good with children and easily trainable for farm work, obedience, agility and rehabilitation.",
+      "Activity Level": "Like most Nordic Spitz breeds, the Iceland Sheepdog enjoys the outdoors and regular exercise. Smaller in size than most Northern breeds, the breed adapts to suburban or country living.",
+      "Coat": "Iceland Sheepdogs have a dual coat which can be short, medium or long and lie flat or stand up.",
+      "Colour": "Black & white, Black white & tan, Chocolate brown & white, Chocolate, white & tan, Cream & white, Cream, black mask & markings, Grey & white, Grey, tan & white, Reddish brown & white, Reddish brown, black mask, Tan & white, Tan, black mask & markings",
+      "Grooming": "The coat, depending on the length, benefits from regular grooming. Males shed once a year, females twice.",
+      "Training, Socialization & Breed Specific Traits": "Icelandic sheepdogs are so sociable, healthy and learn so quickly, there are very few challenges! They love lots of excercise but are equally happy curled up on the couch. One challenge can be excessive barking, which requires the owner to determine the cause and formulate a corrective plan.",
+      "Health": "Iceland Sheepdogs are hardy and very healthy. They benefit from lots of exercise as family companions."
+    },
+    "akc_text": {
+      "Summary": "The Icelandic Sheepdog, Iceland’s only native dog breed, is a charmingly friendly and faithful all-around herder of small-to-medium size. A densely coated Nordic spitz-type breed, Icelandics are enthusiastically devoted to their humans.",
+      "Coat": "Double coat, thick and weatherproof. There are two types: Short-haired - The outer coat of medium length, fairly coarse, with a thick, soft undercoat. The tail is bushy and the hair length is in proportion to the coat. Long-haired - The outer coat is longer than the above, fairly coarse, with a thick, soft undercoat. The tail is very bushy and the hair length is in proportion to the coat. In both lengths, the hair is shorter on the face, top of the head, ears and front of the legs; and longer on the neck, chest and back of the thighs.",
+      "General Appearance": "The Icelandic Sheepdog is a Nordic herding Spitz, slightly under medium sized with prick ears and a curled tail. Seen from the side the dog is rectangular. The expression is gentle, intelligent and happy. A confident and lively bearing is typical for this dog. There are two types of coat, long and short, both thick and extremely weatherproof. There is a marked difference in appearance between the sexes."
+    }
+  }
+}

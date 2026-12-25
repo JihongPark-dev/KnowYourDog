@@ -1,0 +1,167 @@
+{
+  "id": "catahoula_leopard",
+  "status": "verified",
+  "reviewed_by": "JihongPark-dev (owner sign-off after agent line-by-line review, D-012/D-028/D-034)",
+  "reviewed_on": "2026-12-24",
+  "sources": {
+    "akc": {
+      "title": "American Kennel Club: Catahoula Leopard Dog breed information",
+      "url": "https://www.akc.org/dog-breeds/catahoula-leopard-dog/"
+    }
+  },
+  "facts": {
+    "lifespan_years": {
+      "value": [10, 14],
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "height_cm": {
+      "value": [55.9, 61.0],
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "weight_kg": {
+      "value": [22.7, 43.1],
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "barking": {
+      "value": "low",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "grooming": {
+      "value": "low",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "energy": {
+      "value": "high",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "shedding": {
+      "value": "moderate",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "trainability": {
+      "value": "high",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "origin": {
+      "value": "United States (Louisiana)",
+      "src": [
+        "akc"
+      ]
+    },
+    "bred_for": {
+      "value": "Stock dog for catching and penning wild hogs and cattle",
+      "src": [
+        "akc"
+      ]
+    },
+    "temperament": {
+      "value": "Loyal, watchful and independent; playful at home",
+      "src": [
+        "akc"
+      ]
+    },
+    "coat": {
+      "value": "Short coat in many varied colours and patterns, often paired with striking eye colours",
+      "src": [
+        "akc"
+      ]
+    }
+  },
+  "health": [
+    {
+      "condition": "Hip dysplasia",
+      "note": "Occasionally reported in the breed, per the AKC breed page.",
+      "src": [
+        "akc"
+      ]
+    },
+    {
+      "condition": "Deafness",
+      "note": "Occasionally reported in the breed, per the AKC breed page.",
+      "src": [
+        "akc"
+      ]
+    },
+    {
+      "condition": "Eye problems",
+      "note": "Occasionally reported in the breed, per the AKC breed page.",
+      "src": [
+        "akc"
+      ]
+    }
+  ],
+  "fun_facts": [
+    {
+      "text": "'Catahoula' comes from the Choctaw language and means 'sacred lake'.",
+      "src": [
+        "akc"
+      ]
+    },
+    {
+      "text": "It became Louisiana's state dog in 1979, and is the only breed historically developed in that state.",
+      "src": [
+        "akc"
+      ]
+    },
+    {
+      "text": "In 1539 Hernando de Soto's scribes recorded wolf-like Native American dogs that barked like dogs. These were crossed with the Spanish explorers' dogs and later French hounds, leading to the Catahoula.",
+      "src": [
+        "akc"
+      ]
+    },
+    {
+      "text": "Instead of driving stock, Catahoulas form a 'canine fence' around a wild herd while their owner directs it.",
+      "src": [
+        "akc"
+      ]
+    },
+    {
+      "text": "Settlers around Catahoula Lake in central Louisiana relied on these dogs to round up and catch the wild hogs and cattle that roamed there.",
+      "src": [
+        "akc"
+      ]
+    },
+    {
+      "text": "Catahoulas have been taken to Venezuela to round up wild Brahman cattle on huge ranches.",
+      "src": [
+        "akc"
+      ]
+    },
+    {
+      "text": "Catahoulas have even done well in sled-dog races in Canada.",
+      "src": [
+        "akc"
+      ]
+    }
+  ],
+  "_extracted": {
+    "akc_text": {
+      "Summary": "The Catahoula Leopard Dog is a multi-purpose working dog that is well-muscled and powerful, but with a sense of agility and endurance. They are serious while working and playful at home."
+    }
+  },
+  "_review_notes": "W2 writer 2026-12-24: only AKC available; all items from the AKC page.\nAgent review 2026-12-24: 1 fixed, 0 removed, 0 conflicts resolved. fun fact: Spanish dogs were bloodhounds, mastiffs and greyhounds, not just 'hounds'"
+}

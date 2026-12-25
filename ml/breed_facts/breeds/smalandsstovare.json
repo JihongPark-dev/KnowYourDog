@@ -1,0 +1,87 @@
+{
+  "id": "smalandsstovare",
+  "status": "verified",
+  "reviewed_by": "JihongPark-dev (owner sign-off after agent line-by-line review, D-012/D-028/D-034)",
+  "reviewed_on": "2026-12-24",
+  "sources": {
+    "fci": {
+      "title": "FCI breed standard No. 129: Smålandsstövare",
+      "url": "https://www.fci.be/Nomenclature/Standards/129g06-en.pdf"
+    }
+  },
+  "facts": {
+    "origin": {
+      "value": "Sweden (Smaland)",
+      "src": [
+        "fci"
+      ]
+    },
+    "bred_for": {
+      "value": "Scent hound that bays while hunting hare and fox",
+      "src": [
+        "fci"
+      ]
+    },
+    "height_cm": {
+      "value": [42, 54],
+      "src": [
+        "fci"
+      ],
+      "auto": true
+    },
+    "coat": {
+      "value": "Medium-length, harsh coat over a short soft undercoat; black or liver with tan markings",
+      "src": [
+        "fci"
+      ]
+    },
+    "temperament": {
+      "value": "Calm, friendly, loyal and keen",
+      "src": [
+        "fci"
+      ]
+    }
+  },
+  "health": [],
+  "fun_facts": [
+    {
+      "text": "Some of its ancestors came home to Småland with soldiers returning from the great wars of 1611-1718; those hounds had German, Polish and Baltic roots.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "Local spitz-type farm dogs and English hounds also went into the breed.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "Some of the old local hounds were born with short tails, and early-1900s breeders worked mainly to revive this bobtailed type.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "Its first standard, from 1921, allowed both a natural short tail and a long one.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "It has hunted various small game, but traditionally never deer.",
+      "src": [
+        "fci"
+      ]
+    }
+  ],
+  "_review_notes": "Phase B (FCI-only) draft 2026-12-24: levels only from RKC bands, lifespan left out (D-028). Weight: FCI gives none, left out. Agent review 2026-12-24: 2 fixed, 0 removed, 0 conflicts resolved. Fun facts: the FCI says the soldiers' hounds had German/Polish/Baltic ancestry (not that they were those breeds); short tails described as a trait of the old dogs, as the FCI does.",
+  "_extracted": {
+    "fci": {
+      "brief historical summary": "A great variety of scent hounds existed in the county of Småland during the 19th century. Some, whose ancestry came from German, Polish and Baltic hounds, had accompanied soldiers returning to Småland from the great wars (1611–1718). Those hounds together with local farm dogs of spitz type with an addition of English hounds became the foundation of the Smålandsstövare. Size as well as colour varied, as did the length of tail. Some were black-and-tan, others red or yellow. White markings were common. Some dogs were born with short tails. In the early 20th century great efforts were made to re-establish the old Smålandsstövare, mainly the bobtailed variety, although the first standard drawn in 1921 allowed both the natural short and long tail. The standard has been revised several times since. The breed is a hardy, versatile hound with a good tongue and is mainly used for hunting fox and hare. It has also traditionally been used for different small game, but never deer.",
+      "temperament": "Calm, friendly dog with a faithful and keen temperament.",
+      "general appearance": "Robust dog with a somewhat elegant look. It should be strong but not heavy in built. Coat should be harsh. Tail to be naturally short or long.",
+      "size and weight": "Height at the withers: Males: 46–54 cm. Ideal size 50 cm. Females: 42–50 cm. Ideal size 46 cm."
+    }
+  }
+}

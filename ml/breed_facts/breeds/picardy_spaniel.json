@@ -1,0 +1,87 @@
+{
+  "id": "picardy_spaniel",
+  "status": "verified",
+  "reviewed_by": "JihongPark-dev (owner sign-off after agent line-by-line review, D-012/D-028/D-034)",
+  "reviewed_on": "2026-12-24",
+  "sources": {
+    "fci": {
+      "title": "FCI breed standard No. 108: Epagneul Picard",
+      "url": "https://www.fci.be/Nomenclature/Standards/108g07-en.pdf"
+    }
+  },
+  "facts": {
+    "origin": {
+      "value": "France",
+      "src": [
+        "fci"
+      ],
+      "auto": true
+    },
+    "bred_for": {
+      "value": "Versatile pointing dog for small game",
+      "src": [
+        "fci"
+      ]
+    },
+    "height_cm": {
+      "value": [53, 64],
+      "src": [
+        "fci"
+      ]
+    },
+    "coat": {
+      "value": "Dense, slightly wavy coat; grey mottling with dark brown patches and tan, the 'autumn leaves' colouring",
+      "src": [
+        "fci"
+      ]
+    },
+    "temperament": {
+      "value": "Gentle, even-tempered and family-friendly; athletic",
+      "src": [
+        "fci"
+      ]
+    }
+  },
+  "health": [],
+  "fun_facts": [
+    {
+      "text": "Its brown-mottled coat with tan and white is traditionally nicknamed 'autumn leaves'.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "It and the Blue Picardy Spaniel are two separate breeds that differ mainly in coat colour.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "Local hunters shaped it for Picardy's varied landscapes, wanting a sturdy, versatile and generous dog.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "Its standard calls it a real kid lover that joins in children's games without overpowering them.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "Long neglected and kept mostly within Picardy, it is now being rediscovered by small-game hunters.",
+      "src": [
+        "fci"
+      ]
+    }
+  ],
+  "_review_notes": "Phase B (FCI only): height 55-62 cm with stated +/- 2 cm tolerance -> [53, 64] (autofill had [55, 62]).\nAgent review 2026-12-24: 0 fixed, 0 removed, 0 conflicts resolved. all facts, sizes and fun facts checked against the FCI standard.",
+  "_extracted": {
+    "fci": {
+      "brief historical summary": "The diverse biotope of the Picardy region led local hunters to look for a sturdy, versatile and generous dog. This ancient breed has mainly been used locally, which explains why it has never quite expanded outside of Picardy. And yet, going on a hunt with him is utterly delightful! His ability at work is legendary. Both firm and cheerful while pointing, with a keen sense of smell that leaves no chance to his prey. The main difference between the Blue Picardy Spaniel and the Spaniel of Picardy (the two PICARDY breeds) is the colour of the coat. The breed has gained some renewed interest, with many hunters happily rediscovering this long-neglected ally, the perfect match for those seeking an auxiliary adapted to small game hunting… His kindness also makes him an ideal companion at home. A real kid lover, he will happily join in their games without ever outplaying them.",
+      "temperament": "Flexible and gentle dog, with an even temperament, well adapted to family life. An athletic dog, the Picardy Spaniel enjoys a daily walk in order to work off his energy.",
+      "general appearance": "Dog of medium size and a Continental spaniel-type (“Braque” in French), well boned with strong limbs; gentle expression; head carriage gay and striking. Very well constructed forequarters.",
+      "size and weight": "Height at the withers: Males: 57 to 62 cm Females: 55 to 60 cm A tolerance of ± 2 cm is permitted yet undesirable ."
+    }
+  }
+}

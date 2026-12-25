@@ -497,6 +497,7 @@ Cute hand-drawn illustration in a soft storybook style: gentle flat colors, thin
 ### 162. frozen_chicken_rice_toy_filling: Frozen chicken & rice toy filling
 Cute hand-drawn illustration in a soft storybook style: gentle flat colors, thin warm-brown outlines, subtle paper grain, soft shadows, cream background, centered, viewed from slightly above. A red hollow rubber dog toy stuffed with a frozen mix of shredded chicken, rice and orange pumpkin, on a kitchen counter. Keep the setting simple (a plain dish, tray, rack or board, as described) with a small, dog-treat-sized amount. No people, no hands, no dogs, no text, no letters, no logos, no candles, no frosting, no chocolate, no grapes or raisins, no onions, no garnish or extra foods that are not described. Aspect ratio 1:1 square.
 
+Resume from here
 ### 163. frozen_chicken_squash_drops: Frozen chicken & squash drops
 Cute hand-drawn illustration in a soft storybook style: gentle flat colors, thin warm-brown outlines, subtle paper grain, soft shadows, cream background, centered, viewed from slightly above. Smooth golden frozen drops of squash and chicken lined up on a parchment tray. Keep the setting simple (a plain dish, tray, rack or board, as described) with a small, dog-treat-sized amount. No people, no hands, no dogs, no text, no letters, no logos, no candles, no frosting, no chocolate, no grapes or raisins, no onions, no garnish or extra foods that are not described. Aspect ratio 1:1 square.
 

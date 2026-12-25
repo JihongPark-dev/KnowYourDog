@@ -1,0 +1,171 @@
+{
+  "id": "old_danish_pointer",
+  "status": "verified",
+  "reviewed_by": "JihongPark-dev (owner sign-off after agent line-by-line review, D-012/D-028/D-034)",
+  "reviewed_on": "2026-12-24",
+  "sources": {
+    "fci": {
+      "title": "FCI breed standard No. 281: Gammel Dansk Hønsehund",
+      "url": "https://www.fci.be/Nomenclature/Standards/281g07-en.pdf"
+    },
+    "akc": {
+      "title": "American Kennel Club: Old Danish Pointer breed information",
+      "url": "https://www.akc.org/dog-breeds/old-danish-pointer/"
+    }
+  },
+  "facts": {
+    "origin": {
+      "value": "Denmark",
+      "src": [
+        "fci"
+      ],
+      "auto": true
+    },
+    "bred_for": {
+      "value": "Versatile gundog for birds",
+      "src": [
+        "fci"
+      ],
+      "auto": true
+    },
+    "height_cm": {
+      "value": [50.0, 60.0],
+      "src": [
+        "fci"
+      ],
+      "auto": true
+    },
+    "weight_kg": {
+      "value": [26.0, 35.0],
+      "src": [
+        "fci"
+      ],
+      "auto": true
+    },
+    "barking": {
+      "value": "moderate",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "grooming": {
+      "value": "low",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "energy": {
+      "value": "moderate",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "shedding": {
+      "value": "moderate",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "trainability": {
+      "value": "high",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "lifespan_years": {
+      "value": [10, 13],
+      "src": [
+        "akc"
+      ]
+    },
+    "temperament": {
+      "value": "Quiet, stable and cooperative; determined and courageous",
+      "src": [
+        "fci",
+        "akc"
+      ]
+    },
+    "coat": {
+      "value": "Short, dense, somewhat hard coat; white with brown markings or brown freckles",
+      "src": [
+        "fci"
+      ]
+    }
+  },
+  "health": [
+    {
+      "condition": "Hip dysplasia and progressive retinal atrophy (PRA)",
+      "note": "The AKC page names these as concerns; PRA was identified in the breed through Danish research. Responsible breeders screen for both.",
+      "src": [
+        "akc"
+      ]
+    }
+  ],
+  "fun_facts": [
+    {
+      "text": "Around 1710, Morten Bak of Glenstrup, near Randers and Hobro, created the breed over eight generations of crossing.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "The early dogs were called Bakhounds after him.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "Its Danish name, Gammel Dansk Hønsehund, translates to 'Old Danish Chicken Dog'.",
+      "src": [
+        "akc"
+      ]
+    },
+    {
+      "text": "St. Hubert Hounds (Bloodhounds) probably contributed to the breed through local scent hounds.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "It hunts slowly on purpose, staying in touch with the hunter and disturbing the ground as little as possible.",
+      "src": [
+        "fci",
+        "akc"
+      ]
+    },
+    {
+      "text": "Males and females look strikingly different: the male powerful, the female lighter and more spirited.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "It switches easily from work mode in the field to calm, quiet mode at home.",
+      "src": [
+        "akc"
+      ]
+    },
+    {
+      "text": "It is one of Europe's oldest pointing breeds, dating to the early 1700s.",
+      "src": [
+        "akc"
+      ]
+    }
+  ],
+  "_review_notes": "W4 writer 2026-12-24: lifespan_years added from AKC breed_data (10-13 yr; page attribute block was empty). Ancestry conflict: FCI says travellers' ('gypsy') dogs crossed with farm dogs; AKC says farm dogs crossed with Spanish pointing breeds; fun fact avoids it.\nAgent review 2026-12-24: 0 fixed, 0 removed, 1 conflict resolved. Ancestry (gypsy dogs vs Spanish pointers) left out of fun facts.",
+  "_extracted": {
+    "fci": {
+      "brief historical summary": "The origin of the breed can be traced back to the year about 1710 when a man named Morten Bak, living in Glenstrup near the towns of Randers and Hobro, through 8 generations was crossing gypsy dogs with local farmdogs and in this way established a pure breed of piebald white and brown dogs called Bakhounds or Old Danish Pointing Dogs. The local farmers called their farmdogs « Bloodhounds », but it seems more likely that these hounds were offspring from the Squire’s scent hounds, which in their turn were descendants from mainly St. Hubert Hounds (Bloodhounds). Likewise it is probable that the gypsy dogs generally descended from Spanish pointing Dogs and other breeds of scent hounds like the ones mentioned above, so in many ways St.Hubert Hounds have contributed to the breed Old Danish Pointing Dog.",
+      "general appearance": "Medium sized dog, rectangular and strongly built. One of the most charming features of the breed is the great difference between male and female. While the dog is powerful and substantial, the bitch is characterized by being lighter, more spirited and capricious.",
+      "size and weight": "Height at the withers: Male : 54-60 cm, above 56 cm preferred, Bitch : 50-56 cm, above 52 cm preferred. Weight: Mature male 30-35 kg, Bitch 26-31 kg."
+    },
+    "akc_text": {
+      "Summary": "The AKC is the recognized and trusted expert in breed, health and training information for dogs."
+    }
+  }
+}

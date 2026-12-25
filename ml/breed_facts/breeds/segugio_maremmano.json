@@ -1,0 +1,87 @@
+{
+  "id": "segugio_maremmano",
+  "status": "verified",
+  "reviewed_by": "JihongPark-dev (owner sign-off after agent line-by-line review, D-012/D-028/D-034)",
+  "reviewed_on": "2026-12-24",
+  "sources": {
+    "fci": {
+      "title": "FCI breed standard No. 361: Segugio Maremmano",
+      "url": "https://www.fci.be/Nomenclature/Standards/361g06-en.pdf"
+    }
+  },
+  "facts": {
+    "origin": {
+      "value": "Italy (Maremma, southern Tuscany)",
+      "src": [
+        "fci"
+      ]
+    },
+    "bred_for": {
+      "value": "Scent hound mainly for wild boar; also hare and other game",
+      "src": [
+        "fci"
+      ]
+    },
+    "height_cm": {
+      "value": [44, 56],
+      "src": [
+        "fci"
+      ]
+    },
+    "weight_kg": {
+      "value": [13, 23],
+      "src": [
+        "fci"
+      ],
+      "auto": true
+    },
+    "coat": {
+      "value": "Short and harsh, or rough at about 3-4 cm; fawn, black and tan, or brindle, sometimes with white",
+      "src": [
+        "fci"
+      ]
+    },
+    "temperament": {
+      "value": "Confident, strong-willed hunter with high drive",
+      "src": [
+        "fci"
+      ]
+    }
+  },
+  "health": [],
+  "fun_facts": [
+    {
+      "text": "It descends from unregistered hunting dogs of the Maremma, in southern Tuscany.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "Tuscan wild boar hunters created it, suiting it to boar hunting and to their local landscape.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "It has been present in its home area since the 1930s, when fans first pushed for official recognition.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "Its voice changes with each phase of the hunt, and it bays steadily once it has found the boar.",
+      "src": [
+        "fci"
+      ]
+    }
+  ],
+  "_review_notes": "Phase B (FCI-only) draft 2026-12-24: levels only from RKC bands, lifespan left out (D-028). Height: FCI 48-54 / 46-52 cm with stated tolerance +/- 2 cm (in excellent specimens) -> [44, 56] (autofill had [46, 54]). Agent review 2026-12-24: 0 fixed, 0 removed, 0 conflicts resolved. All facts, sizes and fun facts checked against FCI text.",
+  "_extracted": {
+    "fci": {
+      "brief historical summary": "Segugio Maremmano originated from unregistered hunting dog population located in Maremma Toscana (southern part of Tuscany region, Central Italy). The breed is present in the original diffusion area since 1930s, the attempt of an official recognition by dog lovers and specialized club members traces back to those years. Thank to Dr Bosio, Veterinary and President of the specialized club for scenthounds in Italy, and to many people interested in Segugio Maremmano breed, and official standard was officially recognized. Tuscan wild board hunters created this Italian breed adapted to wild boar hunting and to the biotope of that southern area of Tuscany.",
+      "temperament": "Scenthound specialized in wild boar hunting. Characterized by high hunting drive and strong temperament, pleasing voice well differentiated in accordance to hunting phases, self-confident and easy going near the prey, excellent, careful and self-confident barker when the prey is found, strong chaser. It’s an excellent hunter, either alone or as pack member.",
+      "general appearance": "A breed without excess, easy, with a natural look, easy mover, rectangular in body, head with quite large skull, skull/foreface upper axes slightly divergent, high set ears, expressive and fierce eye. Dark iris and attentive and smart expression.",
+      "size and weight": "Height at the withers: Males: 48-54 cm, Females: 46-52 cm A tolerance of ± 2 cm in excellent specimens is accepted. Weight: Males: 16-23 kg, Females:13-20 Kg"
+    }
+  }
+}

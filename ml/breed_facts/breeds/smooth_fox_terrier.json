@@ -1,0 +1,228 @@
+{
+  "id": "smooth_fox_terrier",
+  "status": "verified",
+  "reviewed_by": "JihongPark-dev (owner sign-off after agent line-by-line review, D-012/D-028/D-034)",
+  "reviewed_on": "2026-12-24",
+  "sources": {
+    "fci": {
+      "title": "FCI breed standard No. 12: Fox Terrier (Smooth)",
+      "url": "https://www.fci.be/Nomenclature/Standards/012g03-en.pdf"
+    },
+    "rkc": {
+      "title": "The Royal Kennel Club: Smooth Fox Terrier breed information",
+      "url": "https://www.royalkennelclub.com/search/breeds-a-to-z/breeds/terrier/fox-terrier-smooth/"
+    },
+    "ckc": {
+      "title": "Canadian Kennel Club: Smooth Fox Terrier breed information",
+      "url": "https://www.ckc.ca/en/breed/smooth-fox-terrier/"
+    },
+    "akc": {
+      "title": "American Kennel Club: Smooth Fox Terrier breed information",
+      "url": "https://www.akc.org/dog-breeds/smooth-fox-terrier/"
+    }
+  },
+  "facts": {
+    "origin": {
+      "value": "Great Britain",
+      "src": [
+        "fci"
+      ],
+      "auto": true
+    },
+    "bred_for": {
+      "value": "Terrier, bred to bolt foxes from their earths for the hunt",
+      "src": [
+        "fci",
+        "rkc",
+        "akc"
+      ]
+    },
+    "weight_kg": {
+      "value": [7.0, 8.0],
+      "src": [
+        "fci"
+      ],
+      "auto": true
+    },
+    "lifespan_years": {
+      "value": [12, 15],
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "barking": {
+      "value": "high",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "grooming": {
+      "value": "low",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "energy": {
+      "value": "high",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "shedding": {
+      "value": "moderate",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "trainability": {
+      "value": "moderate",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "temperament": {
+      "value": "Lively, alert, friendly and fearless",
+      "src": [
+        "fci"
+      ]
+    },
+    "coat": {
+      "value": "Short, flat, hard, dense coat; mainly white, marked with black, tan, or both",
+      "src": [
+        "fci",
+        "akc"
+      ]
+    }
+  },
+  "health": [
+    {
+      "condition": "Recommended health screening",
+      "note": "Breeding dogs of this breed are recommended to have: Eye testing using the BVA/KC/ISDS Eye Scheme. Ask the breeder for results.",
+      "src": [
+        "rkc"
+      ],
+      "auto": true
+    },
+    {
+      "condition": "Recommended health screening",
+      "note": "The breed club recommends a patella evaluation and a cardiac exam for breeding dogs. Ask the breeder for results.",
+      "src": [
+        "akc"
+      ]
+    }
+  ],
+  "fun_facts": [
+    {
+      "text": "Hunt terriers rode along in saddlebags and were let out when the fox went to ground, to drive it out so the chase could go on.",
+      "src": [
+        "akc",
+        "rkc"
+      ]
+    },
+    {
+      "text": "Breeders added white-bodied dogs so working terriers would be easy to tell apart from the fox.",
+      "src": [
+        "rkc"
+      ]
+    },
+    {
+      "text": "The Smooth was the first fox terrier variety to be recognised; Smooths and Wires were once classed as one breed.",
+      "src": [
+        "rkc",
+        "akc"
+      ]
+    },
+    {
+      "text": "Ten years after an 1863 Birmingham show, the Fox Terrier class there drew 276 entries.",
+      "src": [
+        "rkc"
+      ]
+    },
+    {
+      "text": "By the start of the 1900s, no breed in England was more popular than the Fox Terrier.",
+      "src": [
+        "rkc"
+      ]
+    },
+    {
+      "text": "The first standard was written in 1876 by the Fox Terrier Club and has changed little since.",
+      "src": [
+        "akc",
+        "fci"
+      ]
+    },
+    {
+      "text": "US President Herbert Hoover owned two Fox Terriers, Big Ben and Sonnie.",
+      "src": [
+        "akc"
+      ]
+    },
+    {
+      "text": "When it reached North America in the early 1900s, it caught the public's eye as a record company's mascot listening to 'His Master's Voice'.",
+      "src": [
+        "ckc"
+      ]
+    },
+    {
+      "text": "It is nicknamed the 'gentleman of the terrier world'.",
+      "src": [
+        "akc"
+      ]
+    }
+  ],
+  "_review_notes": "W6 2026-12-24: height_cm left out: FCI gives only a maximum (39 cm males) and AKC a single figure (15.5 in). Early show history differs slightly: RKC says the first Fox Terrier class was at Islington 1862, CKC says Smooths debuted at Birmingham 1862; neither used in fun facts. Agent review 2026-12-24: 3 fixed, 0 removed, 0 conflicts resolved. Reworded copied phrases (popularity fun fact, coat); toned 'became famous' down to the CKC's 'caught the public's eye'.",
+  "_extracted": {
+    "fci": {
+      "brief historical summary": "The Fox Terrier in booth forms, Smooth and Wire, is from British origins and probably owes its existence to the same types of dog which produced both the Bull Terrier and the Black and Tan (now Manchester) Terrier. Uniformity of type was established in the late 1800s and the original standard for the Fox Terrier drawn up in 1876. One of the most lively and alert of terriers, refinement to his present show excellence has not allowed him to become unsound. Capable of standing up to any amount of exercise, always ready to deal with rats, rabbits, and, of course, foxes.",
+      "temperament": "Alert, quick of movement, keen of expression, on tiptoe of expectation. Friendly, forthcoming and fearless.",
+      "general appearance": "Active and lively, bone and strength in small compass, never cloddy or coarse. Neither leggy nor too short in the leg, standing like a well made, short-backed hunter, covering a lot of ground.",
+      "coat": "Hair: Straight, flat, smooth, hard, dense and abundant. Belly and underside of thighs not bare. Colour: White should predominate, all white, white with tan, black and tan or black markings. Brindle, red or liver markings highly undesirable. Any other colour or combination of colours unacceptable. St-FCI n° 12/ 06.10.2026",
+      "size and weight": "Height at the withers: Not exceeding 39 cm in males, females slightly less. Weight: Dogs: 7,5 - 8 kg Bitches: 7 - 7,5 kg"
+    },
+    "rkc": {
+      "Size": "Small",
+      "Exercise": "Up to 1 hour per day",
+      "Grooming": "Once a week",
+      "Coat length": "Short",
+      "Sheds": "Yes",
+      "Lifespan": "Over 12 years",
+      "Town or country": "Either"
+    },
+    "rkc_text": [
+      "The Smooth Fox Terrier was the first variety of the fox terriers to be recognised. From the early days of fox hunting, terriers have been kept by the hunts as earth dogs, to dig out when the fox went to ground. The terriers could run with the hounds or were carried in saddle panniers by huntsmen. The early dogs were often brown or black and tan – but there was a move to make the terriers more easily distinguished from the fox when working and this led to the introduction of the Old English White Terrier (now extinct), Bull Terrier and Beagle to produce terriers which were predominately white bodied with small patches of black and tan (hound marked).",
+      "The result was the Smooth Fox Terrier which in its evolution became the short backed, long headed dog we see today. The first class for Fox Terriers was seen at Islington London in 1862. In 1863 at Birmingham Dog Show three dogs who were to become influential in the breed competed – Old Jock, Old Tartar and Old Trap, 10 years later the Fox Terrier class at Birmingham drew 276 entries. By 1876 the first Fox Terrier Club of England had been formed and had drawn up the first breed standard. By the start of the 20th century the Fox Terrier was the most popular breed in England.",
+      "Dogs originally bred and used for hunting vermin. 'Terrier' comes from the Latin word Terra, meaning earth. This hardy collection of dogs were selectively bred to be extremely brave and tough, and to pursue fox, badger, rat and otter (to name but a few) above and below ground. Dogs of terrier type have been known here since ancient times, and as early as the Middle Ages, these game breeds were portrayed by writers and painters.",
+      "Category 0: Breeds with no NBS colour registration options. Read more about Colour Watch.",
+      "Non-breed-standard colour means that the colour is not accepted within the breed standard and whilst some dogs within the breed may be this colour it is advised to only select a dog that fits within the breed standards for all points.",
+      "Colour is only one consideration when picking a breed or individual dog, health and temperament should always be a priority over colour.",
+      "You can also view the inbreeding coefficient calculation for a puppy's parents, or for a dog you're thinking of breeding from.",
+      "You can read more about the breeding for health framework here, and watch this space as we update and progress this framework to apply to your breed",
+      "Currently no points of concern specific to this breed have been identified for special attention by judges, other than those covered routinely by The Kennel Club's breed standard.",
+      "There are not currently any additional breed specific restrictions in place for this breed.",
+      "Looking for a Fox Terrier (Smooth)? Explore our list of puppies and rescue dogs for sale near you.",
+      "Use our Find a Club service to locate a breed club who can offer support and advice for the breed you're interested in.",
+      "The Royal Kennel Club's Find a Puppy service connects you with breeders who have puppies available. Search our register, and let's help you find your new best friend.",
+      "At Royal Kennel Club Pet Insurance, we want you to focus on getting the best possible treatment for your dog without worrying about the cost."
+    ],
+    "ckc_text": {
+      "Summary": "Hailing from Britain, the original Fox Terrier, the smooth-coated, was developed in the hunt kennels according to the preferences of the hunt masters.",
+      "Origin": "Terriers have been known in Britain since the 15th century. The small, sturdy dogs were used to go to earth for their quarry. When fox hunting became the rage in the 18th century, terriers became members of the hunt whose job it was to kill the fox. So most terriers were bred in hunt kennels and developed to the hunt master’s taste. The genes of several working terrier breeds went into the makeup of the Fox Terrier but breeding records were not kept until the introduction of dog shows in the 1860s. Smooth Fox Terriers first debuted at the Birmingham show in 1862 and quickly became the working man’s favourite breed. When introduced to North America in the early 1900s, the breed caught the public’s eye when it appeared as a record company’s mascot pictured listening to ‘His Master’s Voice’ on the company logo.",
+      "Temperament": "Generally happy and lively, the Smooth Fox makes a challenging housepet who is always ready for a bit of fun.",
+      "Activity Level": "Active by nature, the Smooth Fox Terrier relishes action. He’s well suited to both city and country living provided he gets his daily walk.",
+      "Coat": "The coat is smooth, flat, hard, dense and abundant.",
+      "Colour": "White, White, black & tan markings, White, black markings, White, brown markings, White, tan markings",
+      "Grooming": "Some hand-stripping may be necessary to keep the coat fitting neatly for the show ring. Otherwise, grooming is minimal."
+    },
+    "akc_text": {
+      "Summary": "The Smooth Fox Terrier, called the “gentleman of the terrier world,” is a lively, gregarious terrier with a devil-may-care attitude, originally developed for Britain’s traditional foxhunts. They are close relatives to Wire Fox Terriers.",
+      "Coat": "Should be smooth, flat, but hard, dense and abundant. The belly and underside of the thighs should not be bare.",
+      "General Appearance": "The Terrier, like the Hound, must on no account be leggy, nor must he be too short in the leg. He should stand like a cleverly made hunter, covering a lot of ground, yet with a short back, as stated below. He will then attain the highest degree of propelling power, together with the greatest length of stride that is compatible with the length of his body. Weight is not a certain criterion of a Terrier's fitness for his work-general shape, size and contour are the main points; and if a dog can gallop and stay, and follow his fox up a drain, it matters little what his weight is to a pound or so."
+    }
+  }
+}

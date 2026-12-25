@@ -1,0 +1,158 @@
+{
+  "id": "romanian_carpathian_shepherd",
+  "status": "verified",
+  "reviewed_by": "JihongPark-dev (owner sign-off after agent line-by-line review, D-012/D-028/D-034)",
+  "reviewed_on": "2026-12-24",
+  "sources": {
+    "fci": {
+      "title": "FCI breed standard No. 350: Ciobanesc Românesc Carpatin",
+      "url": "https://www.fci.be/Nomenclature/Standards/350g01-en.pdf"
+    },
+    "akc": {
+      "title": "American Kennel Club: Romanian Carpathian Shepherd breed information",
+      "url": "https://www.akc.org/dog-breeds/romanian-carpathian-shepherd/"
+    }
+  },
+  "facts": {
+    "origin": {
+      "value": "Romania",
+      "src": [
+        "fci"
+      ],
+      "auto": true
+    },
+    "bred_for": {
+      "value": "Flock guardian, bred to protect herds from wolves and bears",
+      "src": [
+        "fci",
+        "akc"
+      ]
+    },
+    "height_cm": {
+      "value": [57, 75],
+      "src": [
+        "fci"
+      ]
+    },
+    "lifespan_years": {
+      "value": [12, 14],
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "barking": {
+      "value": "moderate",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "grooming": {
+      "value": "low",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "energy": {
+      "value": "low",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "shedding": {
+      "value": "moderate",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "trainability": {
+      "value": "low",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "weight_kg": {
+      "value": [31.8, 45.4],
+      "src": [
+        "akc"
+      ]
+    },
+    "temperament": {
+      "value": "Courageous, calm, dignified and devoted to family",
+      "src": [
+        "fci",
+        "akc"
+      ]
+    },
+    "coat": {
+      "value": "Harsh, dense, straight double coat, longer on neck, legs and tail; wolf-grey (fawn overlaid with black)",
+      "src": [
+        "fci"
+      ]
+    }
+  },
+  "health": [],
+  "fun_facts": [
+    {
+      "text": "Shepherds in Romania's Carpathian Mountains have used it for centuries to guard herds, homes and even tourist cabins.",
+      "src": [
+        "fci",
+        "akc"
+      ]
+    },
+    {
+      "text": "Its home mountains hold over half of Europe's brown bears and over a third of its grey wolves.",
+      "src": [
+        "akc"
+      ]
+    },
+    {
+      "text": "Carpathians work in packs and split up the tasks, so losses in the herds they guard are usually close to zero.",
+      "src": [
+        "akc"
+      ]
+    },
+    {
+      "text": "Puppies are born black and white; the wolf-grey adult coat keeps developing until about age two.",
+      "src": [
+        "akc"
+      ]
+    },
+    {
+      "text": "Its first standard was written in 1934 by Romania's National Zootechnical Institute.",
+      "src": [
+        "fci",
+        "akc"
+      ]
+    },
+    {
+      "text": "It tends to eat less than you would expect for its size and usually stops when full.",
+      "src": [
+        "akc"
+      ]
+    },
+    {
+      "text": "Most Carpathians still work in the Romanian mountains, doing the same job they were selected for centuries ago.",
+      "src": [
+        "akc"
+      ]
+    }
+  ],
+  "_review_notes": "W5 2026-12-24: height corrected to include FCI tolerances (males 65-73, females 59-67 cm, each +/- 2 cm). Weight from AKC (70-100 lb, both sexes; FCI gives no figure). Agent review 2026-12-24: 0 fixed, 0 removed, 0 conflicts resolved. All items checked; FCI height 57-75 cm incl. +/-2 and AKC weight conversion correct.",
+  "_extracted": {
+    "fci": {
+      "brief historical summary": "The Romanian Carpathian Shepherd Dog was selected from an endemic breed present in the Carpathian-Danubian area. For centuries the principle criteria for selection has been utilization, this dog having conserved its character intact to the present day. The first standard was written in 1934 by the Zootechnical National Institute. This standard was modified and updated in 1982, 1999 and 2001 by the Romanian Kennel Club. The Technical Committee of the R.K.C. adapted the standard on 30.03.2002 to conform to the model proposed by the FCI.",
+      "temperament": "A natural guardian and courageous, he distinguishes himself by his instinctive and unconditional attachment to the herd and his master. He is a dignified, calm and stable dog.",
+      "general appearance": "Relatively large-sized dog, agile, never heavy, the general appearance being that of a vigorous dog. The body is rectangular, the croup is broad, slightly sloping, the chest is large and deep, the shoulder long and slightly sloping. Sexual dimorphism is well defined; the males should be taller and stronger than the females.",
+      "size and weight": "Height at the withers: Males: Ideally 65 – 73 cm (+- 2 cm). Females: Ideally 59 – 67 cm (+- 2 cm). However, the overall impression is always more important. Weight: In harmony with the size, giving the impression of a powerful but not heavy dog."
+    },
+    "akc_text": {
+      "Summary": "The Romanian Carpathian Shepherd dog is a natural guardian, very courageous and loyal, distinguishing itself by its unconditional attachment and devotion to the whole family, or the herd it protects and to its master. The Carpathian is a dignified, proud, calm, and balanced dog."
+    }
+  }
+}

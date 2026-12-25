@@ -1,0 +1,48 @@
+{
+  "id": "french_white_and_orange_hound",
+  "status": "verified",
+  "reviewed_by": "JihongPark-dev (owner sign-off after agent line-by-line review, D-012/D-028/D-034)",
+  "reviewed_on": "2026-12-24",
+  "sources": {
+    "fci": {
+      "title": "FCI breed standard No. 316: Français Blanc Et Orange",
+      "url": "https://www.fci.be/Nomenclature/Standards/316g06-en.pdf"
+    }
+  },
+  "facts": {
+    "origin": {
+      "value": "France",
+      "src": [
+        "fci"
+      ],
+      "auto": true
+    },
+    "bred_for": {
+      "value": "Scent hound",
+      "src": [
+        "fci"
+      ]
+    },
+    "height_cm": {
+      "value": [62, 72],
+      "src": [
+        "fci"
+      ]
+    },
+    "coat": {
+      "value": "Short, fine coat; white with lemon or orange (not too dark)",
+      "src": [
+        "fci"
+      ]
+    }
+  },
+  "health": [],
+  "fun_facts": [],
+  "_review_notes": "Phase B writer 2026-12-24 (FCI-only breed, D-033/D-034): levels only from RKC where present; lifespan left out (no AKC). Height [62, 72] from FCI: 62-70 cm plus a 2 cm tolerance on the maximum. Thin source: the FCI standard has no history or temperament section; no fun facts or temperament written (nothing beyond dull standard details). Agent review 2026-12-24: 0 fixed, 0 removed, 0 conflicts resolved. Height [62, 72] (+2 cm on max only) correct; no fun facts available.",
+  "_extracted": {
+    "fci": {
+      "general appearance": "Typical French hound, distinguished, giving an impression of being rustic.",
+      "size and weight": "Height at the withers: 62-70 cm with 2 cm tolerance for the maximum size."
+    }
+  }
+}

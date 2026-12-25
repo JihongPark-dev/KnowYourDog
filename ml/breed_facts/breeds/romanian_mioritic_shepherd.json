@@ -1,0 +1,164 @@
+{
+  "id": "romanian_mioritic_shepherd",
+  "status": "verified",
+  "reviewed_by": "JihongPark-dev (owner sign-off after agent line-by-line review, D-012/D-028/D-034)",
+  "reviewed_on": "2026-12-24",
+  "sources": {
+    "fci": {
+      "title": "FCI breed standard No. 349: Ciobanesc Românesc Mioritic",
+      "url": "https://www.fci.be/Nomenclature/Standards/349g01-en.pdf"
+    },
+    "akc": {
+      "title": "American Kennel Club: Romanian Mioritic Shepherd Dog breed information",
+      "url": "https://www.akc.org/dog-breeds/romanian-mioritic-shepherd-dog/"
+    }
+  },
+  "facts": {
+    "origin": {
+      "value": "Romania",
+      "src": [
+        "fci"
+      ],
+      "auto": true
+    },
+    "bred_for": {
+      "value": "Livestock guardian and herding dog of the Carpathian mountains",
+      "src": [
+        "fci",
+        "akc"
+      ]
+    },
+    "height_cm": {
+      "value": [57.2, 73.7],
+      "src": [
+        "akc"
+      ]
+    },
+    "lifespan_years": {
+      "value": [12, 14],
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "barking": {
+      "value": "low",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "grooming": {
+      "value": "low",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "energy": {
+      "value": "moderate",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "shedding": {
+      "value": "low",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "trainability": {
+      "value": "moderate",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "weight_kg": {
+      "value": [45.4, 59.0],
+      "src": [
+        "akc"
+      ]
+    },
+    "temperament": {
+      "value": "Calm, loyal, independent and wary of strangers",
+      "src": [
+        "fci",
+        "akc"
+      ]
+    },
+    "coat": {
+      "value": "Long, harsh, straight coat with a dense, lighter undercoat; white, grey, or white with black or grey patches",
+      "src": [
+        "fci"
+      ]
+    }
+  },
+  "health": [
+    {
+      "condition": "Bloat and hip dysplasia",
+      "note": "Little medical data exists for this recently revived breed; the US club notes bloat is a risk as in any large dog, and hip dysplasia has been reported.",
+      "src": [
+        "akc"
+      ]
+    }
+  ],
+  "fun_facts": [
+    {
+      "text": "It was selected from a natural dog of the Carpathian mountains, chosen above all for its usefulness.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "It is a brave guardian against bears, wolves and lynx.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "Mioritics guard everything they can see from a lookout, usually picked on high ground.",
+      "src": [
+        "akc"
+      ]
+    },
+    {
+      "text": "Even as puppies they tend to prefer sleeping on hard ground rather than in dog beds.",
+      "src": [
+        "akc"
+      ]
+    },
+    {
+      "text": "Its ideal home, it seems to think, would be a house with no doors, so it can stay close to its people.",
+      "src": [
+        "akc"
+      ]
+    },
+    {
+      "text": "Gentle with children, it will happily act as a cuddly blanket but is not very fond of playing.",
+      "src": [
+        "akc"
+      ]
+    },
+    {
+      "text": "Ear tips are dark grey or black, a feature the standard calls 'earrings'.",
+      "src": [
+        "fci"
+      ]
+    }
+  ],
+  "_review_notes": "W5 2026-12-24: autofill FCI height [65, 75] removed: FCI gives only minimums plus ideal heights. Height and weight now AKC both sexes (males 27-29, females 22.5-28 in; 100-130 lb). Agent review 2026-12-24: 1 fixed, 0 removed, 0 conflicts resolved. Health note reworded to \"reported\" wording; AKC size conversions verified.",
+  "_extracted": {
+    "fci": {
+      "brief historical summary": "The Romanian Mioritic Shepherd Dog was selected from a natural breed of the Carpathian mountains, the principle reason being utility. This breed has many fanciers in Romania because of its vigorous appearance. The standard was drafted by the Romanian Kennel Club in 1981. The Technical Commission of the R.K.C. adapted and revised the Standard on 29.03.2002 to conform to the F.C.I model established in Jerusalem.",
+      "temperament": "A calm and stable dog. A good herd dog, very courageous and efficient fighter against possible animal prey (bear, wolf, lynx). Wary of strangers.",
+      "general appearance": "A large dog but never heavy; vigorous and spectacular. The coat is long and well-furnished on the head, all of the body and the limbs. Males are taller and stronger than females showing clear sexual dimorphism.",
+      "size and weight": "Height at the withers: Males: Minimum 70 cm, ideal height is 75 cm. Females: Minimum 65 cm, ideal height is 70 cm. Weight: In proportion to the size."
+    },
+    "akc_text": {
+      "Summary": "The Romanian Mioritic Shepherd Dog origins come from near the Carpathian Mountains. The breed is very impressive in size and character."
+    }
+  }
+}

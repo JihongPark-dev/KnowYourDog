@@ -1,0 +1,190 @@
+{
+  "id": "australian_stumpy_tail_cattle",
+  "status": "verified",
+  "reviewed_by": "JihongPark-dev (owner sign-off after agent line-by-line review, D-012/D-028/D-034)",
+  "reviewed_on": "2026-12-24",
+  "sources": {
+    "fci": {
+      "title": "FCI breed standard No. 351: Australian Stumpy Tail Cattle Dog",
+      "url": "https://www.fci.be/Nomenclature/Standards/351g01-en.pdf"
+    },
+    "ckc": {
+      "title": "Canadian Kennel Club: Australian Stumpy Tail Cattle Dog breed information",
+      "url": "https://www.ckc.ca/en/breed/australian-stumpy-tail-cattle-dog/"
+    },
+    "akc": {
+      "title": "American Kennel Club: Australian Stumpy Tail Cattle Dog breed information",
+      "url": "https://www.akc.org/dog-breeds/australian-stumpy-tail-cattle-dog/"
+    }
+  },
+  "facts": {
+    "origin": {
+      "value": "Australia",
+      "src": [
+        "fci"
+      ],
+      "auto": true
+    },
+    "bred_for": {
+      "value": "Cattle dog, bred to control and herd cattle in harsh conditions",
+      "src": [
+        "fci"
+      ]
+    },
+    "height_cm": {
+      "value": [43.0, 51.0],
+      "src": [
+        "fci"
+      ],
+      "auto": true
+    },
+    "lifespan_years": {
+      "value": [12, 15],
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "barking": {
+      "value": "low",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "grooming": {
+      "value": "moderate",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "energy": {
+      "value": "high",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "shedding": {
+      "value": "moderate",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "trainability": {
+      "value": "moderate",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "weight_kg": {
+      "value": [14.5, 20.4],
+      "src": [
+        "akc"
+      ]
+    },
+    "temperament": {
+      "value": "Alert, loyal and courageous; suspicious of strangers",
+      "src": [
+        "fci"
+      ]
+    },
+    "coat": {
+      "value": "Moderately short, straight, dense and harsh outer coat over a soft undercoat; blue (or blue mottled) or red speckle",
+      "src": [
+        "fci",
+        "ckc"
+      ]
+    }
+  },
+  "health": [
+    {
+      "condition": "Recommended health screening",
+      "note": "The AKC page recommends screening for hip and elbow dysplasia, progressive retinal atrophy, rod-cone atrophy and primary lens luxation. Ask the breeder for results.",
+      "src": [
+        "akc"
+      ]
+    },
+    {
+      "condition": "Deafness",
+      "note": "The breed carries deafness, so all puppies are recommended to have a BAER hearing test.",
+      "src": [
+        "akc"
+      ]
+    }
+  ],
+  "fun_facts": [
+    {
+      "text": "The Stumpy is not a docked Australian Cattle Dog: its short tail is natural.",
+      "src": [
+        "akc"
+      ]
+    },
+    {
+      "text": "Some Stumpy puppies are still born with long tails.",
+      "src": [
+        "akc"
+      ]
+    },
+    {
+      "text": "It stands as tall as the Australian Cattle Dog but has longer legs.",
+      "src": [
+        "akc"
+      ]
+    },
+    {
+      "text": "One founding story says drover Timmins of Bathurst crossed Smithfield dogs with dingoes around 1830; the pups, \"Timmins Biters\", were too rough on stock.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "The bob-tail came from the Smithfield, the red colour from the dingo and the blue from a blue merle Collie.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "By the 1960s just one registered breeder was left; the Australian National Kennel Council began a redevelopment programme in 1988.",
+      "src": [
+        "akc"
+      ]
+    },
+    {
+      "text": "A blue Stumpy named Betcha, of the Vermont Sheriff's Department, was among the first winners of the AKC Paw of Courage award.",
+      "src": [
+        "akc"
+      ]
+    },
+    {
+      "text": "Unlike the Australian Cattle Dog, it has no Kelpie blood.",
+      "src": [
+        "ckc"
+      ]
+    }
+  ],
+  "_extracted": {
+    "fci": {
+      "brief historical summary": "The “Stumpy Tail” has a long history in Australia and was carefully bred for herding cattle in the early-19th Century. There are two schools of thought as to the actual founder of the breed. The first version is a Thomas Simpson Hall; cross-mated the Northern English herding dogs, Smithfields with the indigenous Australian Dingos creating the first Australian cattle dog to be known as Hall’s Heeler (circa 1830). The second version a drover named Timmins of Bathurst New South Wales in 1830 mated a Smithfields with the Australian Native Dog, the Dingo, the progeny, red bob-tailed dogs were known as “TIMMINS BITERS”. The dogs were great workers, but proved to be too severe on the stock. Another cross was needed. A smooth haired blue merle Collie was introduced, this established an excellent all round dog, the ancestor of the present day Stumpy Tail Cattle Dog. St-FCI n°351/13.07.2005 The Smithfield introduced the natural bob-tail, the Dingo the red colouring as well as a natural acceptance of the harsh outback conditions. The blue colouring came from the blue merle Collie, which were also known as German Coolies. Generally “Stumpy Tails” were bred in the spacious rural areas of Australia and only a small number were registered in the Stud Books. In 2001, this long-standing breed was renamed the Australian Stumpy Tail Cattle Dog.",
+      "temperament": "The \"Stumpy\" possesses a natural aptitude in the working and control of cattle, and a loyal, courageous and devoted disposition. It is ever alert, watchful and obedient, though suspicious of strangers. At all times it must be amenable to handling in the Show ring.",
+      "general appearance": "Shall be that of a well proportioned working dog, rather square in profile with a hard-bitten, rugged appearance, and sufficient substance to convey the impression of the ability to endure long periods of arduous work under whatsoever conditions may prevail.",
+      "size and weight": "Height: Dogs 46-51 cms (18-20 ins) at withers. Bitches 43-48 cms (17-19 ins) at withers. Dogs or bitches over or under these specified sizes are undesirable. St-FCI n°351/13.07.2005"
+    },
+    "ckc_text": {
+      "Summary": "The Stumpy Tail shares its early history with the Australian Cattle Dog – both were developed by 19th-century Australian farmers to protect, herd and drive livestock over long distances.",
+      "Origin": "The Stumpy Tail shares its early history with the Australian Cattle Dog – both were developed by 19th-century Australian farmers to protect, herd and drive livestock over long distances. The difference between them is that unlike the Australian Cattle Dog, the Stumpy Tail has no Kelpie blood.",
+      "Temperament": "The ever-alert Stumpy is fearless, loyal, intelligent and self-assured.",
+      "Activity Level": "Bred to endure long periods of arduous work under any conditions, this tireless breed thrives on activity and likes to be kept busy.",
+      "Coat": "The straight, dense, moderately short, medium-harsh outer coat covers a soft, dense undercoat.",
+      "Colour": "Blue, Blue speckled, Blue, tan markings, Red, Red speckled, Red, tan markings",
+      "Grooming": "Regular brushing will keep the coat neat and healthy."
+    },
+    "akc_text": {
+      "Summary": "The Australian Stumpy Tail Cattle Dog is not an Australian Cattle Dog with a docked tail. He is a naturally bob-tailed breed and stands square with plenty of leg length under the body."
+    }
+  },
+  "_review_notes": "W1 2026-12-24: weight added from AKC both-sex figures (32-45 lb); FCI gives no weight. bred_for shortened from FCI. Agent review 2026-12-24: 3 fixed, 0 removed, 0 conflicts resolved. Coat colours now per FCI (blue/blue mottled or red speckle); \"rescue\" -> \"redevelopment\" programme; test name per AKC (rod-cone atrophy)."
+}

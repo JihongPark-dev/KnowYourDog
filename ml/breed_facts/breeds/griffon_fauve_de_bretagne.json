@@ -1,0 +1,137 @@
+{
+  "id": "griffon_fauve_de_bretagne",
+  "status": "verified",
+  "reviewed_by": "JihongPark-dev (owner sign-off after agent line-by-line review, D-012/D-028/D-034)",
+  "reviewed_on": "2026-12-24",
+  "sources": {
+    "fci": {
+      "title": "FCI breed standard No. 66: Griffon Fauve De Bretagne",
+      "url": "https://www.fci.be/Nomenclature/Standards/066g06-en.pdf"
+    },
+    "rkc": {
+      "title": "The Royal Kennel Club: Griffon Fauve de Bretagne breed information",
+      "url": "https://www.royalkennelclub.com/search/breeds-a-to-z/breeds/hound/griffon-fauve-de-bretagne-imp/"
+    }
+  },
+  "facts": {
+    "origin": {
+      "value": "France",
+      "src": [
+        "fci"
+      ],
+      "auto": true
+    },
+    "bred_for": {
+      "value": "Scent hound for hare, fox, roe deer and wild boar",
+      "src": [
+        "fci"
+      ]
+    },
+    "height_cm": {
+      "value": [46, 58],
+      "src": [
+        "fci"
+      ]
+    },
+    "coat": {
+      "value": "Very rough, harsh, fairly short coat, never woolly; fawn from golden wheaten to brick red",
+      "src": [
+        "fci"
+      ]
+    },
+    "temperament": {
+      "value": "Keen hunter; good-natured, sociable, affectionate and even-tempered",
+      "src": [
+        "fci"
+      ]
+    },
+    "energy": {
+      "value": "moderate",
+      "src": [
+        "rkc"
+      ],
+      "auto": true
+    },
+    "grooming": {
+      "value": "low",
+      "src": [
+        "rkc"
+      ],
+      "auto": true
+    }
+  },
+  "health": [],
+  "fun_facts": [
+    {
+      "text": "It is one of the oldest French scent hounds: in the 1300s a man named Huet des Ventes already kept a pack of them.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "It hunted wolves in Brittany until the 1800s, and its numbers fell when the wolves disappeared.",
+      "src": [
+        "fci",
+        "rkc"
+      ]
+    },
+    {
+      "text": "Marcel Pambrun founded the breed club in 1949 to save the hound, which had become rare.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "The club still follows the motto 'hunting first'.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "Its voice is that of a 'chopper': short, repeated notes.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "It shares its home region of Brittany and its rough red-wheaten coat with the smaller Basset Fauve de Bretagne.",
+      "src": [
+        "rkc"
+      ]
+    }
+  ],
+  "_review_notes": "Phase B writer 2026-12-24 (FCI-only breed, D-033/D-034): levels only from RKC where present; lifespan left out (no AKC). Height [46, 58] from FCI: 48-56 cm for both sexes, 'with a tolerance of 2 cm for exceptional specimens' (direction not stated; applied both ways). Unsigned tolerance applied both ways (D-034). Energy and grooming from RKC bands (no AKC). Weight: FCI gives none. Agent review 2026-12-24: 0 fixed, 0 removed, 1 conflict resolved. Unsigned 2 cm tolerance applies both ways per D-034 (settled, owner question closed): height [46, 58] correct. RKC energy moderate / grooming low checked.",
+  "_extracted": {
+    "fci": {
+      "brief historical summary": "The fauve de Bretagne is one of the oldest French scent hound breeds and as early as the XIV century a gentleman by the name of Huet des Ventes had a pack of these dogs. Much used until the XIX century for wolf hunting in Brittany, it suffered a decline when these animals disappeared. Striving to maintain the quality of these hounds, which had become rare, Marcel Pambrun founded the Club de Fauve de Bretagne in 1949. Since the 1980’s, under the direction of Bernard Vallée, the griffon fauve de Bretagne (as well as the derived breed, the basset fauve de Bretagne) has established a place among the French scent hound breeds. The motto “hunting first” continues to guide the club’s conduct.",
+      "temperament": "Fauves de Bretagne are impassioned hunters but are good natured with people, sociable, affectionate and equable. They adapt themselves easily to all terrains and to all quarry. When hunting they reveal themselves to be courageous, wily, tenacious and steady. They are enterprising and efficient but show themselves equally capable of harking in. When well conducted, they are obedient and return readily.",
+      "general appearance": "A bony and muscular dog, very resistant to weather and fatigue. A quite active hound, particularly suitable to difficult terrain. It has good scenting ability and the sustained voice of a “chopper” (short and repeated notes).",
+      "coat": "Hair: Coat very rough, harsh, rather short, never woolly or curly. The face shouldn’t be too bushy. Colour: Fawn coloured, from golden wheaten to red brick in hue. A few black hairs dispersed on the back and ears are tolerated. Occasionally the presence of a small white star on the chest, something not sought after.",
+      "size and weight": "MALES and FEMALES: 48 cm minimum (19”) 56 cm maximum (22”) with a tolerance of 2 cm (0.8”) for exceptional specimens."
+    },
+    "rkc": {
+      "Size": "Medium",
+      "Exercise": "Up to 1 hour per day",
+      "Grooming": "Once a week",
+      "Coat length": "Medium",
+      "Sheds": "Yes",
+      "Lifespan": "Over 10 years",
+      "Town or country": "Country"
+    },
+    "rkc_text": [
+      "Another of the rich diversity of French Hounds, the large Griffon Fauve shares his place of origin in Brittany, and his rough red wheaten coat with the Basset Fauve. From the 14th century the Griffon Fauve was used for hunting wolves. As wolves died out, numbers of the breed declined but in 1949 a few dedicated enthusiasts revived interest in the breed. He is a relative newcomer to the show ring in the UK.",
+      "Breeds originally used for hunting either by scent or by sight. The scent hounds include the Beagle and Bloodhound and the sight hounds such breeds as the Whippet and Greyhound. Many of them enjoy a significant amount of exercise and can be described as dignified, aloof but trustworthy companions.",
+      "Category 0: Breeds with no NBS colour registration options. Read more about Colour Watch.",
+      "Non-breed-standard colour means that the colour is not accepted within the breed standard and whilst some dogs within the breed may be this colour it is advised to only select a dog that fits within the breed standards for all points.",
+      "Colour is only one consideration when picking a breed or individual dog, health and temperament should always be a priority over colour.",
+      "You can also view the inbreeding coefficient calculation for a puppy's parents, or for a dog you're thinking of breeding from.",
+      "You can read more about the breeding for health framework here, and watch this space as we update and progress this framework to apply to your breed",
+      "Currently no points of concern specific to this breed have been identified for special attention by judges, other than those covered routinely by The Kennel Club's breed standard.",
+      "There are not currently any additional breed specific restrictions in place for this breed.",
+      "Looking for a Griffon Fauve De Bretagne? Explore our list of puppies and rescue dogs for sale near you.",
+      "Use our Find a Club service to locate a breed club who can offer support and advice for the breed you're interested in.",
+      "The Royal Kennel Club's Find a Puppy service connects you with breeders who have puppies available. Search our register, and let's help you find your new best friend.",
+      "At Royal Kennel Club Pet Insurance, we want you to focus on getting the best possible treatment for your dog without worrying about the cost."
+    ]
+  }
+}

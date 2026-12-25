@@ -1,0 +1,88 @@
+{
+  "id": "east_siberian_laika",
+  "status": "verified",
+  "reviewed_by": "JihongPark-dev (owner sign-off after agent line-by-line review, D-012/D-028/D-034)",
+  "reviewed_on": "2026-12-24",
+  "sources": {
+    "fci": {
+      "title": "FCI breed standard No. 305: Vostotchno-Sibirskaïa Laïka",
+      "url": "https://www.fci.be/Nomenclature/Standards/305g05-en.pdf"
+    }
+  },
+  "facts": {
+    "origin": {
+      "value": "Russia",
+      "src": [
+        "fci"
+      ],
+      "auto": true
+    },
+    "bred_for": {
+      "value": "All-round hunting dog, especially for larger game",
+      "src": [
+        "fci"
+      ]
+    },
+    "height_cm": {
+      "value": [53.0, 64.0],
+      "src": [
+        "fci"
+      ],
+      "auto": true
+    },
+    "coat": {
+      "value": "Harsh straight outer coat over a thick woolly undercoat, with a collar; black and tan, black, black and white, white or piebald",
+      "src": [
+        "fci"
+      ]
+    },
+    "temperament": {
+      "value": "Steady, independent hunter; friendly and trusting with people",
+      "src": [
+        "fci"
+      ]
+    }
+  },
+  "health": [],
+  "fun_facts": [
+    {
+      "text": "It is one of the main hunting dogs of the Siberian taiga and of the mountains of Central and East Siberia.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "Its ancestors include several local Laika types (Tungus, Yakut, pre-Baikal, pre-Amur); an early-1900s description of the pre-Amur Laika became the basis of its standard.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "It was recognised as a breed in 1947; a provisional standard followed in 1949 and the final one in 1981.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "Large numbers also live in European Russia, notably around Leningrad, Smolensk and Tver, and the breed is valued in Scandinavia.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "A protective growth of brush-like hair grows between its toes.",
+      "src": [
+        "fci"
+      ]
+    }
+  ],
+  "_review_notes": "Phase B writer 2026-12-24 (FCI-only breed, D-033/D-034): levels only from RKC where present; lifespan left out (no AKC). Height [53, 64] from FCI (males 57-64, females 53-60); FCI also calls a size deviation of more than 2 cm a severe fault (not a tolerance, not applied). Weight left out: FCI gives none. Agent review 2026-12-24: 1 fixed, 0 removed, 0 conflicts resolved. Coat colours: added black and white (FCI). Height [53, 64] checked; +-2 cm is a severe-fault limit, not a tolerance.",
+  "_extracted": {
+    "fci": {
+      "brief historical summary": "This native Russian hunting breed is one of the principle hunting dogs of the Taiga region as well as mountain areas in Central and East Siberia. The breed evolved from off-spring of Tungus, Yakut, pre-Baikal and pre-Amur Laikas. The first description of the pre-Amur Laika, which later become the basis of the breed standard, dates from the beginning of the 20th century. In 1947 East-Siberian Laika achieved breed status. In 1949 the provisional standard was published and in 1981 the final standard for was approved. Nowadays the East-Siberian Laika is widespread in its native/original areas. Foundation stock from kennels with dogs well established in type and ability to work has been introduced to the Irkutsk region of the Russian Federation. There is a vast population of the breed in the European part of Russia, especially in the Leningrad, Smolensk, and Tver regions and part of the Moscow region. The East-Siberian Laika is also appreciated in Scandinavia.",
+      "temperament": "Steady, balanced temperament. A vigorous dog with a very well developed sense of scent and detection of game and a pronounced passion for hunting, especially larger prey. Very independent when hunting. Friendly, kind and trustful towards people.",
+      "general appearance": "Dog of medium size with strong and compact built. The length of the body, from the forechest to the buttocks, is slightly superior to the height at the withers. The head is rather big and very strong. The muscles are well developed. Strong bone structure; more powerful in males than in females. Sexual dimorphism is clearly pronounced.",
+      "size and weight": "Height at the withers: Males 57 - 64 cms. Females 53 - 60 cms."
+    }
+  }
+}

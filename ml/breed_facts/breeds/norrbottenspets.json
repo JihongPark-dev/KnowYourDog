@@ -1,0 +1,187 @@
+{
+  "id": "norrbottenspets",
+  "status": "verified",
+  "reviewed_by": "JihongPark-dev (owner sign-off after agent line-by-line review, D-012/D-028/D-034)",
+  "reviewed_on": "2026-12-24",
+  "sources": {
+    "fci": {
+      "title": "FCI breed standard No. 276: Norrbottenspets",
+      "url": "https://www.fci.be/Nomenclature/Standards/276g05-en.pdf"
+    },
+    "ckc": {
+      "title": "Canadian Kennel Club: Norrbottenspets breed information",
+      "url": "https://www.ckc.ca/en/breed/norrbottenspets/"
+    },
+    "akc": {
+      "title": "American Kennel Club: Norrbottenspets breed information",
+      "url": "https://www.akc.org/dog-breeds/norrbottenspets/"
+    }
+  },
+  "facts": {
+    "origin": {
+      "value": "Sweden",
+      "src": [
+        "fci"
+      ],
+      "auto": true
+    },
+    "bred_for": {
+      "value": "Hunting dog for forest grouse and other game; also a farm dog",
+      "src": [
+        "fci",
+        "ckc"
+      ]
+    },
+    "lifespan_years": {
+      "value": [14, 17],
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "height_cm": {
+      "value": [40.0, 47.0],
+      "src": [
+        "fci"
+      ]
+    },
+    "weight_kg": {
+      "value": [9.1, 13.6],
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "barking": {
+      "value": "moderate",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "grooming": {
+      "value": "low",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "energy": {
+      "value": "high",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "shedding": {
+      "value": "moderate",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "trainability": {
+      "value": "high",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "temperament": {
+      "value": "Keen, bold, self-confident and kind",
+      "src": [
+        "fci"
+      ]
+    },
+    "coat": {
+      "value": "Short, hard, close-lying double coat; white with red or yellow patches covering the head and ears",
+      "src": [
+        "fci"
+      ]
+    }
+  },
+  "health": [
+    {
+      "condition": "Recommended health tests (AKC)",
+      "note": "The AKC breed page lists these recommended tests for the breed: Hip Evaluation; Ophthalmologist Evaluation. Ask the breeder for results.",
+      "src": [
+        "akc"
+      ]
+    }
+  ],
+  "fun_facts": [
+    {
+      "text": "Its name means 'spitz from North Bothnia' (Norrbotten), Sweden's northernmost province.",
+      "src": [
+        "fci",
+        "akc"
+      ]
+    },
+    {
+      "text": "It probably descends from small Laika-type spitz that lived with hunters around the North Cape in prehistoric times.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "In the far north, precious furs like sable, marten and ermine served as currency for centuries, so a good hunting dog was vital.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "After fur prices crashed post-war, the Swedish Kennel Club declared the breed extinct; about ten years later, true-to-type dogs turned up on remote homesteads.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "It re-entered the Swedish registry in 1967, and most of the dogs used to rebuild it came from Finland.",
+      "src": [
+        "akc"
+      ]
+    },
+    {
+      "text": "It mainly hunts large forest grouse such as capercaillie, but can also hold an elk at bay.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "It holds game in place and summons the hunter with high-pitched barks.",
+      "src": [
+        "akc"
+      ]
+    },
+    {
+      "text": "Its coat is unusually short for a northern breed but still protects it in all weather.",
+      "src": [
+        "ckc"
+      ]
+    }
+  ],
+  "_review_notes": "W4 writer 2026-12-24: height_cm changed from AKC to FCI ideals with +/-2 cm tolerance (45/42 -> 40-47). weight_kg stays AKC (FCI gives none). AKC lists origin as Norway; FCI/CKC say Sweden (kept Sweden).\nAgent review 2026-12-24: 0 fixed, 0 removed, 1 conflict resolved. Origin: FCI (Sweden) wins over AKC (Norway).",
+  "_extracted": {
+    "fci": {
+      "brief historical summary": "The Norrbottenspitz (Spitz from the county of North Bothnia) probably originates from small Laika type spitz that were known to live with hunting people in the North Cape area already in prehistoric time. Small hunting spitz have survived for thousands of years through natural selection - the survival of the fittest. In the very harsh areas of the northern parts of the Scandinavian Peninsula, hunting for food and fur was a necessity for survival. Precious furs like sable, marten-skin and ermine were the only valid currency for centuries. When fur prices dropped drastically after World War II, so did the interest for the Norrbottenspitz. The breed vanished and had no registrations for many years; hence the Swedish Kennel Club (SKK) declared it extinct. But only a decade later news came that some true to type specimens had been found living as pets and watch dogs on small homesteads in the inland North Bothnia. Due to the very dedicated work of a few men, this old type hunting spitz was saved. In 1967 the Norrbottenspitz was re-introduced to the Registry and a new standard was drawn up.",
+      "temperament": "In its capacity as hunting dog the breed should be attentive and bold. It is a keen, lively, self confident dog with a kind disposition. Although the breed is mainly used for hunting large forest grouse (caper-caillie and black grouse) it is still capable of hunting fur game as well as baying elk.",
+      "general appearance": "Small, slightly rectangular spitzdog, well poised, with sinewy and well developed muscles. Alert with head carried high, a fearless attitude and extremely agile. Sexual diphormism should be clearly visible.",
+      "coat": "Hair: Double coat. Undercoat fine and dense, guardhair hard, short and straight. Topcoat rather close laying with different lengths; shortest on nose bridge, top of skull, ears and front of legs. Longest on neck, backside of thighs and under side of tail. Colour: Pure white, always with well defined and well distributed patches with the ideal colour that is in all nuances of red and yellow. Patches on body should be fairly big. Colour should cover the sides of head and ears. Patches in black, any nuance of fawn or agouti are tolerated but the ideal colours are always to be preferred. HEIGHT/WEIGHT: Height at withers: Ideal size for males: 45 cm. Ideal size for females: 42 cm. Tolerance of +/- 2 cm"
+    },
+    "ckc_text": {
+      "Summary": "This small Swedish hunting dog that closely resembles the Finnish Spitz and Norwegian Lundehund has a spitz’s typical small erect ears, wedge-shaped head and squarely built body.",
+      "Origin": "This small Swedish hunting dog closely resembles the Finnish Spitz and Norwegian Lundehund with the typical small erect ears, wedge-shaped head and square build of the Spitz breeds. Originally used to hunt small game and as an all-around farm helper, the breed is now more popular as a companion.",
+      "Temperament": "The breed is known to be alert and self-confident.",
+      "Activity Level": "As a former hunting and farm dog, the Norrbottenspets enjoys outside activity and happily engages in any exercise offered.",
+      "Coat": "The hard, straight, close-fitting double coat is uncharacteristically short for a northern breed but it gives adequate all-weather protection.",
+      "Colour": "White, black markings, White, brown markings, White, orange markings, White, red markings, White, tan markings, White, yellow markings",
+      "Grooming": "Regular, thorough brushing is required."
+    },
+    "akc_text": {
+      "Summary": "The Norrbottenspets is a small, slightly rectangular spitzdog, well poised, with sinewy and well-developed muscles. Alert with head carried high, they have a fearless attitude and are extremely agile. They are calm, keen, and attentive, with a kind disposition.",
+      "Coat": "The Norrbottenspets is double coated. Topcoat - The topcoat is hard, short, and straight, rather close lying with different lengths: shortest on the nose bridge, the top of skull, the ears and the front of the legs; longest on the neck, the backside of the thighs and the underside of tail. An erect coat is a serious fault. Undercoat - The undercoat is fine and dense. Grooming - The Norrbottenspets is shown naturally with no trimming or fluffing of the coat. A dog exhibiting an erect coat instead of a rather close lying coat, whether the erect coat has been produced by grooming or by a naturally occurring coat fault is to be penalized as to be effectively eliminated from competition.",
+      "General Appearance": "The Norrbottenspets is a small, spitz-type hound of Nordic origin that uses sight, scent, and hearing to hunt forest game and then holds the game at bay and calls the hunter with high-pitched vocalizations. To navigate the rough terrain and climate of Scandinavian forests and hold large dangerous game, like moose, Norrbottenspets are extremely agile, rugged, and weatherproof with a fearless attitude, while at the same time kind and affectionate companions at fireside and home. Norrbottenspets exhibit no extremes in physical characteristics because they must do all things well. The ideal Norrbottenspets is a compact, well-muscled, yet agile dog standing no greater than 18_ inches at the withers. The ideal Norrbottenspets has brown, almond shaped eyes, slightly over medium size upright ears, an unaltered and naturally presented close-fitting double coat of white with a red or yellow mask and spots, a loosely curled tail with the tip touching the hip, bold movement, and a self-confident and daring demeanor. Norrbottenspets are never nervous, shy, or aggressive. Norrbottenspets vocalize when excited. Sexual dimorphism is clearly apparent in Norrbottenspets.",
+      "Color": "The Norrbottenspets has a base color of pure white overlaid with a colored mask covering the sides of the head and the ears and with well-defined and well-distributed body patches. The ideal overlay color is any nuance of red or yellow. Patches on the body are fairly big."
+    }
+  }
+}

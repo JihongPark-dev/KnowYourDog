@@ -1,0 +1,87 @@
+{
+  "id": "istrian_wire_haired_hound",
+  "status": "verified",
+  "reviewed_by": "JihongPark-dev (owner sign-off after agent line-by-line review, D-012/D-028/D-034)",
+  "reviewed_on": "2026-12-24",
+  "sources": {
+    "fci": {
+      "title": "FCI breed standard No. 152: Istarski  Ostrodlaki  Gonic",
+      "url": "https://www.fci.be/Nomenclature/Standards/152g06-en.pdf"
+    }
+  },
+  "facts": {
+    "origin": {
+      "value": "Croatia",
+      "src": [
+        "fci"
+      ],
+      "auto": true
+    },
+    "bred_for": {
+      "value": "Hardy scent hound for hare, fox and boar; also a leash tracking hound",
+      "src": [
+        "fci"
+      ]
+    },
+    "height_cm": {
+      "value": [45, 57],
+      "src": [
+        "fci"
+      ]
+    },
+    "coat": {
+      "value": "Harsh, dull, slightly wavy wiry topcoat (5-8 cm) over a dense undercoat; snow-white with orange spots",
+      "src": [
+        "fci"
+      ]
+    },
+    "temperament": {
+      "value": "Gentle and even-tempered with a stern look; devoted to its owner",
+      "src": [
+        "fci"
+      ]
+    }
+  },
+  "health": [],
+  "fun_facts": [
+    {
+      "text": "Its wiry coat comes from the cold mountain areas along the eastern Adriatic coast where it was bred.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "The earliest written description, in a bishop's manuscript from 1719, says the breed was known before the 1300s.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "The oldest known picture of the breed is in the cathedral of Mark the Evangelist in Makarska, Croatia.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "On its face the coat forms a moustache, a beard and bushy eyebrows.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "Its sturdy build lets it hunt in any weather, even on rough, stony or hilly ground.",
+      "src": [
+        "fci"
+      ]
+    }
+  ],
+  "_review_notes": "Phase B (FCI only): height 48-54 cm with stated +/- 3 cm tolerance -> [45, 57] (autofill had none).\nAgent review 2026-12-24: 0 fixed, 0 removed, 0 conflicts resolved. all facts, sizes and fun facts checked against the FCI standard. Height [45, 57] (50-54 / 48-52 cm +/- 3) confirmed.",
+  "_extracted": {
+    "fci": {
+      "brief historical summary": "The breed descends from the “East Adriatic white hound with markings”. The hair is wire-haired due to the climate, where the breed was bred. These are mountain areas at the east Adriatic coast, where temperatures are low. The earliest description of the wire-haired Istrian Hound can be found in the manuscript of the Dakovoe Bishop Petar Bakic from the year 1719, where it says that the breeding of this breed was already known before the 14th century. The earliest picture document of this breed can be found in the cathedral of the Evangelist Markus in Makarska. The FCI published the first standard for the Istrian Wire- Haired Hound on the 6th of April 1955.",
+      "temperament": "The breed is easy to train for hunting and its constitution makes it possible to use him for hunting in any weather condition and also in rough, stony or hilly terrain. His voice is of medium tone but it also has deeper sounds. Gentle, even temperament, with a stern expression. Devoted to his owner.",
+      "general appearance": "A dog of rustic appearance and strong hound-like body, of medium size with characteristic longer coarse hair of snow-white colour with orange coloured markings on the head and on the body. Due to the wire-haired coat this breed appears robust. The difference between male and female has to be distinctive.",
+      "coat": "Hair: The topcoat is wiry, harsh and slightly wavy, without shine but dull, about 5–8 cms long. It should not lay flat on the body. The hair must not be curly or form locks. On the muzzle it forms moustaches and a beard and above the eyes well pronounced eyebrows, where it is a little softer than on the body. On the ears the hair is shorter and straighter. Under the topcoat is a shorter more dense undercoat, which lies close to the body and is more evident during the wintertime. Colour: The basic colour is snow-white with orange coloured markings on the body and the head. The orange coloured markings can be found in all shades, but shades must be even. The total amount of orange coloured markings must not exceed one third of the whole body. On the head the markings can be found on the ears, on the skull and on the foreface but the head must not be completely orange coloured. A symmetrical spread of the markings on the head is desirable. The markings on the body can be anywhere, mostly on the back, on the ribcage and around the tail set. Markings have the shape of spots, which have to be clearly separated. They must not get uneven or paler towards the edge of the markings. Small spots, if visible through white basic colour, can usually be found on ears."
+    }
+  }
+}

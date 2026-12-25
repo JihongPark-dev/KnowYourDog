@@ -30,6 +30,7 @@ TRUSTED_FILE = FACTS_DIR / "trusted_sources.json"
 OUT = REPO / "assets" / "data" / "breed_facts.json"
 TAXONOMY_JSON = REPO / "ml" / "data" / "taxonomy.json"  # includes "auto" classes found in the datasets
 LABELS_JSON = REPO / "assets" / "models" / "breed_labels.json"  # the installed model's classes, if any
+CATALOG_JSON = REPO / "assets" / "data" / "breed_catalog.json"  # every breed the picker offers (D-033)
 
 LEVELS = ("low", "moderate", "high")
 TEXT_FACTS = ("origin", "bred_for", "coat", "temperament")
@@ -73,13 +74,17 @@ GROUP BY ?b ?bLabel
 
 # ---------------------------------------------------------------------------------------------- known breeds
 def known_breeds() -> dict[str, dict]:
-    """id → {name, kind, parents} for every breed the app can show: taxonomy + dataset 'auto' classes + model."""
+    """id → {name, kind, parents} for every breed the app can show: taxonomy + dataset 'auto' classes + model +
+    the breed catalog (D-033)."""
     out = {b.id: {"name": b.name, "kind": b.kind, "parents": list(b.parents)} for b in Taxonomy().breeds.values()}
     for path, key in ((TAXONOMY_JSON, None), (LABELS_JSON, "labels")):
         if path.exists():
             rows = json.loads(path.read_text())
             for r in rows[key] if key else rows:
                 out.setdefault(r["id"], {"name": r["name"], "kind": r.get("kind", "breed"), "parents": r.get("parents", [])})
+    if CATALOG_JSON.exists():
+        for r in json.loads(CATALOG_JSON.read_text(encoding="utf-8"))["breeds"]:
+            out.setdefault(r["id"], {"name": r["name"], "kind": r["kind"], "parents": r.get("parents", [])})
     return out
 
 
@@ -232,12 +237,85 @@ def model_coverage(docs: list[dict], known: dict[str, dict], labels_path: Path |
     return out
 
 
+COPY_RUN = 8  # our own words: no run of this many words copied from a source
+SOURCE_CACHE = REPO / "ml" / "data" / "fact_sources"  # pages saved by kyd_ml.fact_sources (git-ignored)
+# A run made only of these words is a list of coat colours ("black and tan, blue and tan, red"), not copied prose.
+COLOUR_WORDS = set("""and or with white black tan red brown blue grey gray fawn wolf wheaten cream gold golden yellow
+orange liver chocolate sable brindle silver merle tricolour tricolor bicolour bicolor pied ticked roan isabella lemon
+apricot mahogany rust beige dark light pale deep""".split())
+
+
+def _words(text: str) -> list[str]:
+    return re.findall(r"[a-z0-9]+", text.lower())
+
+
+def _strings(x) -> list[str]:
+    if isinstance(x, str):
+        return [x]
+    if isinstance(x, dict):
+        return [s for v in x.values() for s in _strings(v)]
+    if isinstance(x, list):
+        return [s for v in x for s in _strings(v)]
+    return []
+
+
+def source_texts(doc: dict, cache: Path = SOURCE_CACHE) -> list[str]:
+    """Source text for one breed: the file's `_extracted` block plus the cached club pages, when present."""
+    import html as htmllib
+
+    texts = _strings(doc.get("_extracted") or {})
+    for club in ("akc", "rkc", "ckc"):
+        page = cache / club / f"{doc.get('id')}.html"
+        if not page.exists():
+            continue
+        raw = page.read_text(errors="replace")
+        texts.append(re.sub(r"<[^>]+>", " ", htmllib.unescape(re.sub(r"<[^>]+>", " ", raw))))
+        # AKC keeps its history text in a JSON attribute, which the tag strip above drops.
+        for attr in re.findall(r'data-js-props="([^"]*)"', raw):
+            texts.append(re.sub(r"<[^>]+>", " ", htmllib.unescape(htmllib.unescape(attr))))
+    # The full FCI standard (the file's `_extracted` block holds only excerpts). Its text is cached next to the PDF.
+    m = re.search(r"No\.?\s*(\d+)", ((doc.get("sources") or {}).get("fci") or {}).get("title", ""))
+    pdf = cache / "fci" / f"std_{m.group(1)}.pdf" if m else None
+    if pdf and pdf.exists():
+        txt = pdf.with_suffix(".txt")
+        if not txt.exists() or txt.stat().st_mtime < pdf.stat().st_mtime:
+            try:
+                from .fact_sources import pdf_text
+
+                txt.write_text(pdf_text(pdf.read_bytes()))
+            except Exception:  # unreadable PDF or pypdf missing: check against the excerpts only
+                return texts
+        texts.append(txt.read_text())
+    return texts
+
+
+def copied_runs(doc: dict, cache: Path = SOURCE_CACHE, n: int = COPY_RUN) -> list[str]:
+    """Our text (text facts + fun facts) that repeats a run of n+ words from a source. Health notes are not
+    checked: they name conditions and tests, whose lists legitimately match the source."""
+    grams: set[tuple[str, ...]] = set()
+    for t in source_texts(doc, cache):
+        w = _words(t)
+        grams.update(tuple(w[i:i + n]) for i in range(len(w) - n + 1))
+    if not grams:
+        return []
+    ours = [(name, f.get("value")) for name, f in (doc.get("facts") or {}).items() if name in TEXT_FACTS]
+    ours += [(f"fun_facts[{i}]", ff.get("text")) for i, ff in enumerate(doc.get("fun_facts") or [])]
+    out = []
+    for where, text in ours:
+        w = _words(text if isinstance(text, str) else "")
+        hit = next((w[i:i + n] for i in range(len(w) - n + 1)
+                    if tuple(w[i:i + n]) in grams and not set(w[i:i + n]) <= COLOUR_WORDS), None)
+        if hit:
+            out.append(f"{where}: copies {n}+ words from a source (\"{' '.join(hit)}\"); use our own words")
+    return out
+
+
 def cmd_check(write: bool) -> int:
     known, domains = known_breeds(), trusted_domains()
     files = load_all()
     bad = 0
     for path, doc in files:
-        for e in validate(doc, known, domains, filename=path.stem):
+        for e in validate(doc, known, domains, filename=path.stem) + copied_runs(doc):
             print(f"✖ {path.relative_to(REPO)}: {e}")
             bad += 1
     if bad:

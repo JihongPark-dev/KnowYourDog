@@ -1,0 +1,169 @@
+{
+  "id": "dogo_argentino",
+  "status": "verified",
+  "reviewed_by": "JihongPark-dev (owner sign-off after agent line-by-line review, D-012/D-028/D-034)",
+  "reviewed_on": "2026-12-24",
+  "sources": {
+    "fci": {
+      "title": "FCI breed standard No. 292: Dogo Argentino",
+      "url": "https://www.fci.be/Nomenclature/Standards/292g02-en.pdf"
+    },
+    "akc": {
+      "title": "American Kennel Club: Dogo Argentino breed information",
+      "url": "https://www.akc.org/dog-breeds/dogo-argentino/"
+    }
+  },
+  "facts": {
+    "origin": {
+      "value": "Argentina",
+      "src": [
+        "fci"
+      ],
+      "auto": true
+    },
+    "bred_for": {
+      "value": "Big-game hunting dog for boar and puma, working in packs",
+      "src": [
+        "fci",
+        "akc"
+      ]
+    },
+    "weight_kg": {
+      "value": [40.0, 45.0],
+      "src": [
+        "fci"
+      ],
+      "auto": true
+    },
+    "lifespan_years": {
+      "value": [9, 15],
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "height_cm": {
+      "value": [60.0, 68.0],
+      "src": [
+        "fci"
+      ]
+    },
+    "barking": {
+      "value": "moderate",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "grooming": {
+      "value": "low",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "energy": {
+      "value": "high",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "shedding": {
+      "value": "high",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "trainability": {
+      "value": "high",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "temperament": {
+      "value": "Brave, loyal and loving with its family",
+      "src": [
+        "fci",
+        "akc"
+      ]
+    },
+    "coat": {
+      "value": "Short, smooth, all-white coat; a single dark patch on the head is allowed",
+      "src": [
+        "fci"
+      ]
+    }
+  },
+  "health": [
+    {
+      "condition": "Recommended health tests (US breed club)",
+      "note": "The AKC breed page lists these recommended tests: hip evaluation, cardiac exam and BAER testing. Ask the breeder for results.",
+      "src": [
+        "akc"
+      ]
+    }
+  ],
+  "fun_facts": [
+    {
+      "text": "Surgeon Dr. Antonio Nores Martínez created the breed in Córdoba province, starting from the powerful 'Old Fighting Dog of Córdoba'.",
+      "src": [
+        "fci",
+        "akc"
+      ]
+    },
+    {
+      "text": "That fighting dog was crossed with breeds including the English Bulldog, Great Dane, Pyrenean Mastiff, Boxer, Pointer, Irish Wolfhound and Dogue de Bordeaux.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "Antonio and his brother Agustín began the project as teenagers in the 1920s; Agustín later became a diplomat and promoted the breed around the world.",
+      "src": [
+        "akc"
+      ]
+    },
+    {
+      "text": "When the FCI accepted it in 1973, it became the first and only Argentine breed recognised by the FCI.",
+      "src": [
+        "akc"
+      ]
+    },
+    {
+      "text": "A Dogo is meant to hunt silently, never barking on the trail.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "The standard was presented in 1947 at the Hunters' Club in Buenos Aires, once the breed was stable.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "Whiteness matters: if two dogs are otherwise equal, judges should prefer the whiter one.",
+      "src": [
+        "fci",
+        "akc"
+      ]
+    }
+  ],
+  "_extracted": {
+    "fci": {
+      "brief historical summary": "This breed is native to the province of Cordoba, in the Mediterranean region of Argentina. Its creator was Dr. Antonio Nores Martinez, a prominent and active surgeon (1907 – 1956). His work was based upon the methodical crossbreeding of the “Old Fighting Dog of Cordoba”, a breed of great power and strength, which was the product of crossbreeding among dog of the breeds Bulldogs and Bull Terriers. He selected completely white dogs for breeding, not undershot, with heavy heads and long muzzle. After a thorough and minute character study and selection, through different generations, his aim was accomplished forming different families always using as a start the Old Fighting Dog of Cordoba which was crossed at first with English Bull Dog, Great Dane, Pyrenean Mastiff, Bull Terrier, Boxer, Pointer, Dogue de Bordeaux and Irish Wolfhound. In 1947 the breed was already created and its genotype and phenotype were stabilized. The same year the breed standard was presented at the Hunter’s Club in the City of Buenos Aires. Its strength, tenacity, sense of smell and bravery make it the best in the pack of dogs to hunt wild boars, peccaries, pumas and other predators of agriculture and livestock that inhabit the vast and diverse regions of Argentina. This is the traditional activity for which Antonio Nores created this breed. In 1964 it was recognized as a breed by the FCA (Federación Cinologica Argentina) and the Sociedad Rural Argentina, which opened their studbook to initiate registry. ",
+      "temperament": "It should be silent, never barking on the trail, with a keen nose and excellent flair, vent, agile, strong, robust and especially brave. Should never be aggressive toward humans, a feature that will be severely observed. It must give you love without conditions or reservations.",
+      "general appearance": "It is an athletic dog, mesomorphic, normal type, of harmonious proportions. With powerful muscles and agile, his appearance gives the impression of power, energy and strength, in contrast to its expression of friendship and gentleness. All-white; can have a single dark spot on the skull.",
+      "size and weight": "Height at the withers: Dogs: 60 to 68 cm. Bitches: 60 to 65 cm. Ideal height: Dogs: 64 to 65 cm. Bitches: 62 to 64 cm. Weight: Approximately: Males: 40 to 45 kg. Bitches: 40 to 43 kg."
+    },
+    "akc_text": {
+      "Summary": "The Dogo Argentino is a pack-hunting dog, bred for the pursuit of big-game such as wild boar and puma, and possesses the strength, intelligence and quick responsiveness of a serious athlete. His short, plain and smooth coat is completely white, but a dark patch near the eye is permitted as long as it doesn’t cover more […]",
+      "Coat": "Coat: Uniform, short, plain and smooth to the touch, with an average length of 1¿2 to 3¿4 inch. Variable density and thickness according to different climates. In tropical climates the coat is sparse and thin (letting the skin shine through and making pigmented regions visible which is not a cause of penalty). In a cold climate it is thicker and denser and may present an undercoat. Color: Completely white; only one black or dark colored patch around the eye may be admitted, provided that it does not cover more than 10 percent of the head. Between two dogs of equal conformation, the judge should always choose the whiter one.",
+      "General Appearance": "Molossian normal type, mesomorphic and macrothalic, within the desirable proportions without gigantic dimensions. Its aspect is harmonic and vigorous due to its powerful muscles which stand out under the consistent and elastic skin adhered to the body through a not very lax subcutaneous tissue. It walks quietly but firmly, showing its intelligence and quick responsiveness and revealing by means of its movement its permanent happy natural disposition. Of a kind and loving nature, of a striking whiteness, its physical virtues turn it into a real athlete. Size, Proportion, Substance: As a mesomorphic animal, no part stands out from the whole body which is harmonic and balanced. Mesocephalic, its muzzle should be as long as its skull. The height at the withers is equal to the height at the croup. The depth of the thorax equals 50 percent of the height at the withers. The length of the body exceeds the height at the withers by 10 percent."
+    }
+  },
+  "_review_notes": "W2 writer 2026-12-24: height_cm switched from AKC to FCI (dogs 60-68, bitches 60-65). weight_kg kept from FCI, which gives 'approximately' 40-45 kg (dogs) and 40-43 kg (bitches); a human may prefer AKC 80-100 lb (36.3-45.4 kg).\nAgent review 2026-12-24: 0 fixed, 0 removed, 0 conflicts resolved. all items checked against sources; no changes"
+}

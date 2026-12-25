@@ -1,0 +1,171 @@
+{
+  "id": "kromfohrlander",
+  "status": "verified",
+  "reviewed_by": "JihongPark-dev (owner sign-off after agent line-by-line review, D-012/D-028/D-034)",
+  "reviewed_on": "2026-12-24",
+  "sources": {
+    "fci": {
+      "title": "FCI breed standard No. 192: Kromfohrländer",
+      "url": "https://www.fci.be/Nomenclature/Standards/192g09-en.pdf"
+    },
+    "akc": {
+      "title": "American Kennel Club: Kromfohrlander breed information",
+      "url": "https://www.akc.org/dog-breeds/kromfohrlander/"
+    }
+  },
+  "facts": {
+    "origin": {
+      "value": "Germany",
+      "src": [
+        "fci"
+      ],
+      "auto": true
+    },
+    "bred_for": {
+      "value": "Companion and house dog",
+      "src": [
+        "fci"
+      ]
+    },
+    "lifespan_years": {
+      "value": [13, 15],
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "height_cm": {
+      "value": [38, 46],
+      "src": [
+        "fci"
+      ]
+    },
+    "weight_kg": {
+      "value": [9, 16],
+      "src": [
+        "fci"
+      ]
+    },
+    "barking": {
+      "value": "moderate",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "grooming": {
+      "value": "low",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "energy": {
+      "value": "high",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "shedding": {
+      "value": "low",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "trainability": {
+      "value": "high",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "temperament": {
+      "value": "Adaptable, docile and high-spirited; a little reserved with strangers",
+      "src": [
+        "fci"
+      ]
+    },
+    "coat": {
+      "value": "Rough coat with beard or smooth coat; white with light to dark brown patches and a brown head mask split by a white blaze",
+      "src": [
+        "fci",
+        "akc"
+      ]
+    }
+  },
+  "health": [
+    {
+      "condition": "Hyperkeratosis and von Willebrand's disease",
+      "note": "The breed has a very small gene pool; DNA tests exist for both conditions, and autoimmune problems have been noted.",
+      "src": [
+        "akc"
+      ]
+    }
+  ],
+  "fun_facts": [
+    {
+      "text": "Its founding dog, 'Original Peter', was a scruffy terrier mix adopted as a mascot by US troops in France.",
+      "src": [
+        "akc"
+      ]
+    },
+    {
+      "text": "Peter was lost in Germany and found by Ilse Schleifenbaum; his litter with a Fox Terrier named Fifi all looked like him.",
+      "src": [
+        "akc"
+      ]
+    },
+    {
+      "text": "The name comes from a local district called 'krom Fohr', meaning crooked furrow.",
+      "src": [
+        "fci",
+        "akc"
+      ]
+    },
+    {
+      "text": "One of Germany's newest breeds, it has been recognised internationally since 1955.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "Kromis are known for a greeting 'grin', and some sneeze to say hello.",
+      "src": [
+        "akc"
+      ]
+    },
+    {
+      "text": "The FCI standard names the wire-haired Fox Terrier and Grand Griffon Vendeen as its ancestors.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "Despite its terrier roots it has very little hunting instinct, but loves to climb and jump.",
+      "src": [
+        "akc"
+      ]
+    },
+    {
+      "text": "Kromfohrlanders are very picky about mates and need a while to warm up to a partner.",
+      "src": [
+        "akc"
+      ]
+    }
+  ],
+  "_review_notes": "W3 2026-12-24: Sizes switched from AKC to FCI (height 38-46 cm, weight 9-16 kg over both sexes). Ancestry differs: AKC says terrier mix x Fox Terrier, FCI says wire-haired Fox Terrier and Grand Griffon Vendeen.\nAgent review 2026-12-24: 0 fixed, 0 removed, 1 conflicts resolved. Ancestry conflict handled by attribution: Peter/Fifi story cites AKC, the FCI ancestry fact names FCI.",
+  "_extracted": {
+    "fci": {
+      "brief historical summary": "The Kromfohrländer is one of the most recent German breeds and has been recognized internationally since 1955. Ilse Schleifenbaum who first bred it, lived near Siegen in southern Nordrhein-Westphalia near the district « krom Fohr » (in modern German « crooked furrow »), hence the name « Kromfohrländer ». The breed ows its lovable temperament and character to its ancestors, the wire-haired Fox Terrier and the Grand Griffon Vendeen.",
+      "temperament": "Adaptable, docile and high- spirited companion and house-dog, somewhat reserved about strangers, with a little hunting instinct. Aggressiveness and timidity not desired.",
+      "general appearance": "Medium size. There are two separate varieties, distinguished by coat type: • Rough coat. • Smooth coat. IMPORTANT PROPORTION: The length of the body is slightly greater than the height at withers."
+    },
+    "akc_text": {
+      "Summary": "The Kromfohrlander is a medium-sized companion breed that is sensitive, loving and loyal to its owners. He has a distinctive ‘smile’ and will sneeze to greet you. Pronunciation of the breed is “krome-for-lahn-dair.”",
+      "Coat": "Hair: Rough coat: Thick, rough texture, with beard. At withers and on back hair not longer than 7 cm. Shorter on the sides, about 3 cm. The hair on the back and the fore-and hindquarters is harsher than on the sides. Longer hair on face and muzzle. Hair on ears according to type of coat on body. Undercoat short and soft. Smooth coat: Thick, smooth texture, without beard. At withers and on back hair not longer than 7 cm. Shorter on sides, about 3 cm. Coat lying close to body. The hair is longer on ears, lower side of neck and on the chest. Tail with good plume. Distinct feathering at rear side of forelegs and upper thighs desirable. On face and muzzle hair short. Undercoat short and soft. Color: On body: Basic colour white with light brown, tan to very dark brown markings in shape of variously large patches or saddle. With a brown undercoat the tips of hairs may be black. On head: Light brown, tan to very dark brown markings on cheeks, above eyes and on ears; divided as symmetrically as possible by a white blaze which reaches up to the forehead or to the nape of neck without any interruption (symmetrical mask with blaze).",
+      "General Appearance": "Medium size. There are two separate varieties, distinguished by coat type: rough coat and smooth coat. Important Proportion: The length of the body is slightly greater than the height at withers. Height at withers: 15 to 18 inches. Weight: Males: 24 to 35 pounds. Females: 20 to 31 pounds."
+    }
+  }
+}

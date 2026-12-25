@@ -11,6 +11,10 @@ export interface BreedInfo {
   size?: Size;
   energy?: Energy;
   blurb?: string;
+  /** Other names clubs use (D-033 catalog), for search: "Alsatian", "Deutsch Drahthaar". */
+  aka?: string[];
+  /** The scan model learned this breed from few photos (D-035): shown only when the model is fairly sure. */
+  limited?: boolean;
 }
 
 export interface BreedShare {

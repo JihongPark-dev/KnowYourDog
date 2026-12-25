@@ -1,0 +1,81 @@
+{
+  "id": "cimarron_uruguayo",
+  "status": "verified",
+  "reviewed_by": "JihongPark-dev (owner sign-off after agent line-by-line review, D-012/D-028/D-034)",
+  "reviewed_on": "2026-12-24",
+  "sources": {
+    "fci": {
+      "title": "FCI breed standard No. 353: Cimarrón Uruguayo",
+      "url": "https://www.fci.be/Nomenclature/Standards/353g02-en.pdf"
+    }
+  },
+  "facts": {
+    "origin": {
+      "value": "Uruguay",
+      "src": [
+        "fci"
+      ],
+      "auto": true
+    },
+    "bred_for": {
+      "value": "Cattle herding, big-game hunting and guarding",
+      "src": [
+        "fci"
+      ]
+    },
+    "height_cm": {
+      "value": [53, 63],
+      "src": [
+        "fci"
+      ]
+    },
+    "weight_kg": {
+      "value": [33.0, 45.0],
+      "src": [
+        "fci"
+      ],
+      "auto": true
+    },
+    "temperament": {
+      "value": "Balanced, intelligent and very brave",
+      "src": [
+        "fci"
+      ]
+    },
+    "coat": {
+      "value": "Short, smooth, close coat with undercoat; brindle or fawn, including bluish shades",
+      "src": [
+        "fci"
+      ]
+    }
+  },
+  "health": [],
+  "fun_facts": [
+    {
+      "text": "It descends from dogs brought to Uruguay by the Spanish and Portuguese conquerors.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "Left behind, those dogs bred among themselves, and only the fittest, strongest and cleverest survived; that is how the Cimarrón began.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "Local people saw their worth, tamed them and put them to work guarding estates and herding cattle.",
+      "src": [
+        "fci"
+      ]
+    }
+  ],
+  "_review_notes": "B00 writer 2026-12-24 (Phase B, FCI-only): height widened to FCI incl. tolerance (males 58-61, females 55-58, 2 cm tolerance -> [53, 63]); weight kept (FCI 33-45 kg). Thin history: 3 fun facts. No AKC page, so lifespan left out (D-028); levels left out (no AKC/RKC ratings). Agent review 2026-12-24 (R-B00): 0 fixed, 0 removed, 0 conflicts resolved. Height [53, 63] (2 cm tolerance) and weight [33, 45] match; fun facts check out.",
+  "_extracted": {
+    "fci": {
+      "brief historical summary": "The origin of the Cimarrón Uruguayo is uncertain. It is known to be descended from the dogs introduced by the Spanish and Portuguese conquerors. These dogs left in the country crossed among themselves. Natural selection had as a result that only the fitter, the stronger and more clever individuals survived. This is how the Cimarrón was born. The inhabitants of the time, recognizing the value of these dogs, domesticated them and progressively began to use them successfully as guards of their estates and as herding dogs in their daily work with cattle.",
+      "general appearance": "The Cimarrón Uruguayo is a medium sized dog of dogue type, strong, compact, with good bone, well muscled and agile.",
+      "size and weight": "Height at the withers: Males: 58–61cm (2 cm tolerance). Females: 55–58 cm (2 cm tolerance). Weight: Males: 38–45 kg. Females: 33–40 kg."
+    }
+  }
+}

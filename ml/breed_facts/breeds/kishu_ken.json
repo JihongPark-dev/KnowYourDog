@@ -1,0 +1,171 @@
+{
+  "id": "kishu_ken",
+  "status": "verified",
+  "reviewed_by": "JihongPark-dev (owner sign-off after agent line-by-line review, D-012/D-028/D-034)",
+  "reviewed_on": "2026-12-24",
+  "sources": {
+    "fci": {
+      "title": "FCI breed standard No. 318: Kishu",
+      "url": "https://www.fci.be/Nomenclature/Standards/318g05-en.pdf"
+    },
+    "akc": {
+      "title": "American Kennel Club: Kishu Ken breed information",
+      "url": "https://www.akc.org/dog-breeds/kishu-ken/"
+    }
+  },
+  "facts": {
+    "origin": {
+      "value": "Japan",
+      "src": [
+        "fci"
+      ],
+      "auto": true
+    },
+    "bred_for": {
+      "value": "Hunting dog for wild boar, once also deer; companion",
+      "src": [
+        "fci"
+      ]
+    },
+    "height_cm": {
+      "value": [46, 55],
+      "src": [
+        "fci"
+      ]
+    },
+    "lifespan_years": {
+      "value": [12, 15],
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "weight_kg": {
+      "value": [13.6, 27.2],
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "barking": {
+      "value": "low",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "grooming": {
+      "value": "low",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "energy": {
+      "value": "moderate",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "shedding": {
+      "value": "moderate",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "trainability": {
+      "value": "moderate",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "temperament": {
+      "value": "Faithful, docile and very alert, with great endurance",
+      "src": [
+        "fci"
+      ]
+    },
+    "coat": {
+      "value": "Harsh, straight outer coat over a soft, dense undercoat; white, red or sesame",
+      "src": [
+        "fci"
+      ]
+    }
+  },
+  "health": [
+    {
+      "condition": "Autoimmune conditions",
+      "note": "AKC reports allergies, autoimmune thyroiditis, Addison's disease and forms of lupus in the breed.",
+      "src": [
+        "akc"
+      ]
+    }
+  ],
+  "fun_facts": [
+    {
+      "text": "It is named after the Kishu region (Wakayama and Mie prefectures), where the breed took shape.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "Hunters favoured white dogs because they were easy to see.",
+      "src": [
+        "akc"
+      ]
+    },
+    {
+      "text": "From 1934 only solid colours were accepted, and spotted Kishus had vanished by 1945.",
+      "src": [
+        "fci",
+        "akc"
+      ]
+    },
+    {
+      "text": "Japan designated it a natural monument in 1934.",
+      "src": [
+        "fci",
+        "akc"
+      ]
+    },
+    {
+      "text": "The police mascot of Wakayama is a Kishu Ken called Kishu Kun.",
+      "src": [
+        "akc"
+      ]
+    },
+    {
+      "text": "AKC says part of its ancestry comes from the extinct Honshu wolf.",
+      "src": [
+        "akc"
+      ]
+    },
+    {
+      "text": "It was the dog of the matagi hunters, used to pursue boar and deer in the mountains.",
+      "src": [
+        "akc"
+      ]
+    },
+    {
+      "text": "Kishus are rarely exported because Japanese owners treasure them so highly.",
+      "src": [
+        "akc"
+      ]
+    }
+  ],
+  "_review_notes": "W3 2026-12-24: Height fixed to FCI incl. tolerance (male 52, female 49, +3 cm -> [49, 55]). Weight from AKC (FCI gives none).\nAgent review 2026-12-24: 0 fixed, 0 removed, 0 conflicts resolved. All items checked.\nHeight 2026-12-24: the FCI PDF prints the tolerance as '+ 3 cm' with an underline under the '+' (drawn as a separate line), i.e. ±3 cm; height set to the ideal heights ± 3.",
+  "_extracted": {
+    "fci": {
+      "brief historical summary": "This breed originated from medium-sized dogs that existed in Japan in ancient times. It became established as a breed in the mountainous districts in Kishu (Wakayama and Mie Prefecture). Initially, these dogs’coats were often marked with conspicuous colours such as red, sesame or brindle. From 1934, however, only solid colours were accepted for this breed; conspicuously marked coats had disappeared by 1945, never to reappear. Currently, white coats may be found in this breed. These dogs are used for hunting, now mainly wild boar, but at one time also deer. The breed took on the name of the region where it was bred. It was designated as a « natural monument » in 1934.",
+      "temperament": "Dog of noteworthy endurance, showing nobility, dignity and naive feeling. The temperament is faithful, docile and very alert.",
+      "general appearance": "Medium-sized dog, well balanced and muscles well developed. The dog has pricked ears and a curled or sickle tail. The conformation is strong, well boned and compact.",
+      "size and weight": "Height at withers: Males 52 cm. Females 49 cm. There is a tolerance of + 3 cm."
+    },
+    "akc_text": {
+      "Summary": "The Kishu Ken is a dog of noteworthy endurance, showing nobility, dignity, and naive feeling. His temperament is faithful, docile, and very alert."
+    }
+  }
+}

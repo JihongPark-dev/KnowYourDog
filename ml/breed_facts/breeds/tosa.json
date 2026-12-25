@@ -1,0 +1,158 @@
+{
+  "id": "tosa",
+  "status": "verified",
+  "reviewed_by": "JihongPark-dev (owner sign-off after agent line-by-line review, D-012/D-028/D-034)",
+  "reviewed_on": "2026-12-24",
+  "sources": {
+    "fci": {
+      "title": "FCI breed standard No. 260: Tosa",
+      "url": "https://www.fci.be/Nomenclature/Standards/260g02-en.pdf"
+    },
+    "akc": {
+      "title": "American Kennel Club: Tosa breed information",
+      "url": "https://www.akc.org/dog-breeds/tosa/"
+    }
+  },
+  "facts": {
+    "origin": {
+      "value": "Japan",
+      "src": [
+        "fci"
+      ],
+      "auto": true
+    },
+    "bred_for": {
+      "value": "Japanese mastiff, formerly a fighting dog, now a watchdog and companion",
+      "src": [
+        "fci",
+        "akc"
+      ]
+    },
+    "lifespan_years": {
+      "value": [10, 12],
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "weight_kg": {
+      "value": [45.4, 90.7],
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "barking": {
+      "value": "moderate",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "grooming": {
+      "value": "low",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "energy": {
+      "value": "moderate",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "shedding": {
+      "value": "low",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "trainability": {
+      "value": "moderate",
+      "src": [
+        "akc"
+      ],
+      "auto": true
+    },
+    "temperament": {
+      "value": "Patient, calm, bold and quietly affectionate; aloof with strangers",
+      "src": [
+        "fci",
+        "akc"
+      ]
+    },
+    "coat": {
+      "value": "Short, hard, dense coat in red, fawn, apricot, black or brindle",
+      "src": [
+        "fci"
+      ]
+    }
+  },
+  "health": [],
+  "fun_facts": [
+    {
+      "text": "It is named after Tosa Province, now Kochi Prefecture, on the Japanese island of Shikoku.",
+      "src": [
+        "akc"
+      ]
+    },
+    {
+      "text": "After Commodore Perry's arrival in 1854, Japanese breeders began crossing native Shikoku dogs with Western breeds.",
+      "src": [
+        "akc"
+      ]
+    },
+    {
+      "text": "Western breeds were mixed in step by step: Bulldogs in 1872, Mastiffs in 1874, German Pointers in 1876 and Great Danes in 1924.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "The AKC likens Tosas to Japan's sumo wrestlers: they are treated with great honour and ceremony and often pictured in full ceremonial dress.",
+      "src": [
+        "akc"
+      ]
+    },
+    {
+      "text": "The breed came very close to extinction during World War II.",
+      "src": [
+        "akc"
+      ]
+    },
+    {
+      "text": "The AKC calls it the largest of the Japanese dog breeds.",
+      "src": [
+        "akc"
+      ]
+    },
+    {
+      "text": "Tosas mature slowly, and some do not reach their prime until about four years old.",
+      "src": [
+        "akc"
+      ]
+    },
+    {
+      "text": "It goes by many names, including Tosa Inu, Tosa Ken and Japanese Mastiff.",
+      "src": [
+        "akc",
+        "fci"
+      ]
+    }
+  ],
+  "_review_notes": "W6 2026-12-24: height_cm removed: FCI gives only minimums (60/55 cm) and AKC says 'Minimum 21.5-23.5 inches'; no usable range. Agent review 2026-12-24: 2 fixed, 0 removed, 0 conflicts resolved. Reworded copied breed-cross sequence; added the AKC sumo comparison to the ceremony fun fact.",
+  "_extracted": {
+    "fci": {
+      "brief historical summary": "Japan has a long history of dog fighting, beginning in the 14th century. With such a history in the background, this breed was produced as a hybrid of Shikoku-ken and Western breeds. Named after the area where they were bred, these dogs are sometimes called \"Japanese Mastiffs\". The Western dogs used for creating the breed were Bulldogs (1872), Mastiffs (1874), German Pointers (1876) and Great Danes (1924), all of which were used to improve the breed by sequential mating. According to some accounts, St.Bernards and Bull Terriers were also involved, but it is not known in what years they were used. The Tosa's established features of stamina and the fighting instinct typically found in Mastiffs may be attributed to the involvement of such breeds.",
+      "temperament": "The temperament is marked by patience, composure, boldness and courage.",
+      "general appearance": "Large-sized dog with a stately manner and robust build. The dog has hanging ears, short hair, a square muzzle and hanging tail thick at the root.",
+      "size and weight": "Minimum height at withers for dogs 60 cm for bitches 55 cm."
+    },
+    "akc_text": {
+      "Summary": "The Tosa’s temperament is marked by patience, composure, boldness and courage. He is normally a tranquil, quiet, and obedient dog, with a calm but vigilant demeanor. With a stately manner and robust build, they were formerly bred for fighting, but are now used as watchdogs."
+    }
+  }
+}

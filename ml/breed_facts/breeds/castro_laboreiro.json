@@ -1,0 +1,92 @@
+{
+  "id": "castro_laboreiro",
+  "status": "verified",
+  "reviewed_by": "JihongPark-dev (owner sign-off after agent line-by-line review, D-012/D-028/D-034)",
+  "reviewed_on": "2026-12-24",
+  "sources": {
+    "fci": {
+      "title": "FCI breed standard No. 170: Cão De Castro Laboreiro",
+      "url": "https://www.fci.be/Nomenclature/Standards/170g02-en.pdf"
+    }
+  },
+  "facts": {
+    "origin": {
+      "value": "Portugal",
+      "src": [
+        "fci"
+      ],
+      "auto": true
+    },
+    "bred_for": {
+      "value": "Guard and watchdog; protects flocks from wolves",
+      "src": [
+        "fci"
+      ]
+    },
+    "height_cm": {
+      "value": [55, 66],
+      "src": [
+        "fci"
+      ]
+    },
+    "weight_kg": {
+      "value": [25, 40],
+      "src": [
+        "fci"
+      ]
+    },
+    "temperament": {
+      "value": "Loyal and docile with family; ever-watchful guard",
+      "src": [
+        "fci"
+      ]
+    },
+    "coat": {
+      "value": "Short, thick, slightly dull coat with no undercoat; grey brindle ('mountain colour') or wolf colour",
+      "src": [
+        "fci"
+      ]
+    }
+  },
+  "health": [],
+  "fun_facts": [
+    {
+      "text": "One of the oldest breeds on the Iberian Peninsula, it is named after the village of Castro Laboreiro in Portugal's far north.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "Its homeland is rugged mountain country that rises to about 1,400 m.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "It still protects flocks from wolves, which attack often in its home region.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "Its alarm bark is distinctive: it starts deep and climbs to long, high-pitched sounds.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "Locals call its favourite brindle coat the 'mountain colour', and breeders see it as a mark of the breed.",
+      "src": [
+        "fci"
+      ]
+    }
+  ],
+  "_review_notes": "B00 writer 2026-12-24 (Phase B, FCI-only): sizes added from FCI (height males 58-64, females 55-61, tolerance '+ 2 cm' -> [55, 66]; weight 25-40 kg). The PDF was checked for a lost '±' underline: none is drawn near the '+', so read as +2 only. No AKC page, so lifespan left out (D-028); levels left out (no AKC/RKC ratings). Agent review 2026-12-24 (R-B00): 0 fixed, 0 removed, 0 conflicts resolved. Re-checked the PDF drawing commands: no underline rectangle under either \"+ 2 cm\" line, so the one-sided reading [55, 66] stands; weight [25, 40] and fun facts check out.",
+  "_extracted": {
+    "fci": {
+      "brief historical summary": "One of the most ancient breeds in the Iberian Peninsula, it owes its name to the village of Castro Laboreiro, located in the Melgaço municipality in the extreme north of Portugal, where it comes from. It is a rustic mountainous area, ranging from the M-inho River to the Peneda and Soajo Mountains with altitudes of up to 1400 m. It is delimited by the Minho, Trancoso, Laboreiro and Mouro rivers.",
+      "temperament": "A loyal and docile companion to its family, it is essential in flock protection against wolf attacks which, in the breed’s area of origin, are still very frequent. Due to its constant vigilance, it is an ideal sentinel of property entrusted to it, patrolling it frequently. Of noble nature. Very agile and active, it can show some hostility, without being quarrelsome. It has a characteristic alarm bark, starting with a deep sound, rising to low- pitched and ending in prolonged high-pitched sounds.",
+      "general appearance": "The breed has a slight mastiff type. A vigorous animal, of attractive morphology and often of striking coat. It has a severe and serious expression and the rusticity of a mountaineer."
+    }
+  }
+}

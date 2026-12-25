@@ -1,0 +1,88 @@
+{
+  "id": "saint_miguel_cattle",
+  "status": "verified",
+  "reviewed_by": "JihongPark-dev (owner sign-off after agent line-by-line review, D-012/D-028/D-034)",
+  "reviewed_on": "2026-12-24",
+  "sources": {
+    "fci": {
+      "title": "FCI breed standard No. 340: Cão Fila De São Miguel",
+      "url": "https://www.fci.be/Nomenclature/Standards/340g02-en.pdf"
+    }
+  },
+  "facts": {
+    "origin": {
+      "value": "Portugal (Sao Miguel island, Azores)",
+      "src": [
+        "fci"
+      ]
+    },
+    "bred_for": {
+      "value": "Cattle-driving dog and guard for property and people",
+      "src": [
+        "fci"
+      ]
+    },
+    "height_cm": {
+      "value": [48, 60],
+      "src": [
+        "fci"
+      ],
+      "auto": true
+    },
+    "weight_kg": {
+      "value": [20, 35],
+      "src": [
+        "fci"
+      ],
+      "auto": true
+    },
+    "coat": {
+      "value": "Short, dense, harsh coat; always brindled, in fawn or grey shades, sometimes with small white marks",
+      "src": [
+        "fci"
+      ]
+    },
+    "temperament": {
+      "value": "Intelligent and receptive; docile with its owner, firm with strangers",
+      "src": [
+        "fci"
+      ]
+    }
+  },
+  "health": [],
+  "fun_facts": [
+    {
+      "text": "It is also nicknamed the 'Cow Dog' and comes from the island of Sao Miguel in the Azores.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "Its history is tied to the Terceira Dog, a breed that is now extinct.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "Records of the breed go back to the early 1800s.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "When driving dairy cows it nips low so it won't hurt their udders, but with runaway cattle it may grab higher.",
+      "src": [
+        "fci"
+      ]
+    }
+  ],
+  "_review_notes": "Phase B (FCI-only) draft 2026-12-24: levels only from RKC bands, lifespan left out (D-028). Agent review 2026-12-24: 0 fixed, 0 removed, 0 conflicts resolved. All facts, sizes and fun facts checked against FCI text.",
+  "_extracted": {
+    "fci": {
+      "brief historical summary": "A cattle dog originating in the island of Saint Miguel in the Azores, also known as the « Cow Dog ». Its history is linked to that of the now extinct Terceira Dog. The existence of the Saint Miguel Cattle Dog has been documented since the beginning of the 19th century.",
+      "temperament": "A cattle dog par excellence, it is equally a good guard dog for properties and people. A very determined character towards strangers but docile with its owner. Very intelligent and very receptive. While carrying out its duties driving dairy herds it bites low to avoid harming the cows’ udders. However when dealing with stray cattle it may bite higher.",
+      "general appearance": "Robust and hardy.",
+      "size and weight": "Height at the withers: Males: 50 - 60 cm. Females: 48 - 58 cm. Weight: Males: 25 - 35 kg. Females: 20 - 30 kg."
+    }
+  }
+}

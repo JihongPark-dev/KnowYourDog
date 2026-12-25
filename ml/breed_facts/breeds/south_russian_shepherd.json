@@ -1,0 +1,86 @@
+{
+  "id": "south_russian_shepherd",
+  "status": "verified",
+  "reviewed_by": "JihongPark-dev (owner sign-off after agent line-by-line review, D-012/D-028/D-034)",
+  "reviewed_on": "2026-12-24",
+  "sources": {
+    "fci": {
+      "title": "FCI breed standard No. 326: Yuzhnorusskaya Ovcharka",
+      "url": "https://www.fci.be/Nomenclature/Standards/326g01-en.pdf"
+    }
+  },
+  "facts": {
+    "origin": {
+      "value": "Russia",
+      "src": [
+        "fci"
+      ]
+    },
+    "bred_for": {
+      "value": "Herding dog and guardian of livestock, property and owner",
+      "src": [
+        "fci"
+      ]
+    },
+    "coat": {
+      "value": "Long (10 cm or more), coarse, shaggy coat with a soft undercoat; mostly white, grey or pale ivory",
+      "src": [
+        "fci"
+      ]
+    },
+    "temperament": {
+      "value": "Self-assured, independent and devoted; aloof with strangers",
+      "src": [
+        "fci"
+      ]
+    }
+  },
+  "health": [],
+  "fun_facts": [
+    {
+      "text": "Its ancestors are thought to be bearded, rough-coated dogs brought from Spain with fine-wool sheep, as an 1830 volume of Russian imperial law records.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "A Russian Shepherd Dog won a gold medal for beauty at the 1867 World's Fair in Paris.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "Serious breeding began in 1898 at Askania-Nova in Crimea, the estate of Baron Friedrich von Falz-Fein, who named it the South-Russian Shepherd.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "Crossing with local sighthounds made it taller and whiter, with a lighter build.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "Its shaggy coat makes it look clumsy and heavy, but it is actually quick and agile.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "Its final coat colour only settles at 18-24 months, so puppies look more strongly coloured.",
+      "src": [
+        "fci"
+      ]
+    }
+  ],
+  "_review_notes": "Phase B (FCI-only) draft 2026-12-24: levels only from RKC bands, lifespan left out (D-028). Sizes left out: FCI gives only minimums (height not less than 66 / 62 cm, weight not less than 35 / 30 kg); autofill's [62, 66] / [30, 35] removed. Agent review 2026-12-24: 0 fixed, 0 removed, 0 conflicts resolved. All facts, sizes and fun facts checked against FCI text.",
+  "_extracted": {
+    "fci": {
+      "brief historical summary": "The ancestry of the South Russian Shepherd Dog is historically thought to be from bearded coarse-haired dogs which were brought together with fine-wool sheeps to steppe regions of the South from Spain. This fact is mentioned in the XXVI volume (1830 y., St.-Petersburg) of complete collection of the Russian Empire laws. These agile dogs of medium size, looking like modern Gos d’Atura Catala dogs, were able to round up the flocks of sheep and to protect them. These dogs brought from Spain spontaneously mated with local shepherd and sighthound -like dogs, who had being kept there sheep from ancient times. Later these cross-breed dogs became widespread in the southern regions of Russia and even were known abroad, in Western countries or Europe as “Russian shepherd”. In 1867, a golden medal was awarded to the Russian Shepherd Dog at the World's fair in Paris for the beauty. However the real selection began in 1898, in the Crimea, in Askania – Nova, the demesne of Russian baron of a German origin Mr. Friedrich von Falz-Fein. He was the person to give the breed modern typical features and to call it “South-Russian Shepherd”. Numerous breeding with local sighthounds had led to increasing the height and dominance of the white colour, added some lightness of confirmation and a few flattened chest typical for fast running dogs, as well as tucked-up belly and more pronounced hindquarters angulations. Last typical characteristics of conformation and the name “South- Russian Shepherd” were",
+      "temperament": "Well-balanced, self- confident and independent. The South Russian Shepherd Dog is devoted to its owner but mistrustful and aloof towards the strangers. The South Russian Shepherd Dog is a perfect guard dog both when watching the cattle and when protecting the owner and his property.",
+      "general appearance": "The South Russian Shepherd Dog is the dog of an above-medium to a large size, moderately long bodied, not stocky, with strong bones and dry powerful muscles. The sexual dimorphism is well-defined, the males are more massive compared to the females and have larger heads. The topline is a characteristic feature of the breed; it forms a slight curve over the loin. The body, head, limbs and tail are covered with coarse, long, thick and shaggy coat which creates a deceptive impression of clumsiness and heaviness but in fact the South Russian Shepherd Dog is a quick and agile dog.",
+      "size and weight": "Height at the withers: Males: not less than 66 cm. Females: not less than 62 cm. Larger size is preferable, if general conformation is well proportioned. Weight: Males: not less than 35 kg. Females: not less than 30 kg."
+    }
+  }
+}

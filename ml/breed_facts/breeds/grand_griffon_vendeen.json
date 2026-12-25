@@ -1,0 +1,87 @@
+{
+  "id": "grand_griffon_vendeen",
+  "status": "verified",
+  "reviewed_by": "JihongPark-dev (owner sign-off after agent line-by-line review, D-012/D-028/D-034)",
+  "reviewed_on": "2026-12-24",
+  "sources": {
+    "fci": {
+      "title": "FCI breed standard No. 282: Grand Griffon Vendeen",
+      "url": "https://www.fci.be/Nomenclature/Standards/282g06-en.pdf"
+    }
+  },
+  "facts": {
+    "origin": {
+      "value": "France",
+      "src": [
+        "fci"
+      ],
+      "auto": true
+    },
+    "bred_for": {
+      "value": "Scent hound for stag, roe deer, wild boar and fox, in a pack or as a leashed tracker",
+      "src": [
+        "fci"
+      ]
+    },
+    "height_cm": {
+      "value": [59, 69],
+      "src": [
+        "fci"
+      ]
+    },
+    "coat": {
+      "value": "Long, rough, sometimes bushy coat with dense undercoat; black and white, black and tan, white and orange or tricolour",
+      "src": [
+        "fci"
+      ]
+    },
+    "temperament": {
+      "value": "Docile but wilful and passionate; needs firm handling",
+      "src": [
+        "fci"
+      ]
+    }
+  },
+  "health": [],
+  "fun_facts": [
+    {
+      "text": "At first there was only the Grand Vendéen, a short-haired hound descended from the 'Greffier', also called the King's white hound, of the early 1500s.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "The Griffon Fauve de Bretagne also played a part, as it makes up much of the Greffier's bloodline.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "Two other old hounds, the Griffon de Bresse and the grey St. Louis dog, also helped create the Grand Griffon.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "It doesn't shy away from thorny undergrowth and needs plenty of room to roam.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "Its colours go by old names such as hare, wolf, badger and wild boar colour.",
+      "src": [
+        "fci"
+      ]
+    }
+  ],
+  "_review_notes": "Phase B writer 2026-12-24 (FCI-only breed, D-033/D-034): levels only from RKC where present; lifespan left out (no AKC). Height [59, 69] from FCI: males 62-68, females 60-65, tolerance 1 cm more or less. Weight left out: FCI gives none. Agent review 2026-12-24: 0 fixed, 0 removed, 0 conflicts resolved. Height [59, 69] incl. +/-1 cm and 5 fun facts match FCI.",
+  "_extracted": {
+    "fci": {
+      "brief historical summary": "Initially only the Grand Vendéen existed. It was a short-haired variety of Vendéen descending from the « Greffier » * or from the so-called « King ’s white hound »*. Neither should we forget mentioning the « griffon fauve de Bretagne » in its origins because the former enters for an important part into the bloodlines of the « Greffier ». The « Chien Gris de St. Louis » and the « Griffon de Bresse » (descendant of Segusian ancestors) brought as well their contribution to the creation of the Grand Griffon. (* Early 16th century - Translator’s note.)",
+      "temperament": "Behaviour: Fine nose, has a beautiful voice; assiduous on the track, does not refuse thorny undergrowth, needs large territories. Temperament: Docile, but wilful and passionate, needs to be kept well in hand.",
+      "general appearance": "A very old breed, French in type, receptive and determined, distinguished in its shapes and gaits. Well proportioned construction, robust without heaviness.",
+      "size and weight": "Height at withers: Male from 62 cm to 68 cm. Female from 60 cm to 65 cm. With a tolerance of 1 cm more or less."
+    }
+  }
+}

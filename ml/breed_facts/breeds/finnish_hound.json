@@ -1,0 +1,81 @@
+{
+  "id": "finnish_hound",
+  "status": "verified",
+  "reviewed_by": "JihongPark-dev (owner sign-off after agent line-by-line review, D-012/D-028/D-034)",
+  "reviewed_on": "2026-12-24",
+  "sources": {
+    "fci": {
+      "title": "FCI breed standard No. 51: Suomenajokoira",
+      "url": "https://www.fci.be/Nomenclature/Standards/051g06-en.pdf"
+    }
+  },
+  "facts": {
+    "origin": {
+      "value": "Finland",
+      "src": [
+        "fci"
+      ],
+      "auto": true
+    },
+    "bred_for": {
+      "value": "Scent hound that tracks hare and fox independently, chasing with a ringing bark",
+      "src": [
+        "fci"
+      ]
+    },
+    "height_cm": {
+      "value": [52, 61],
+      "src": [
+        "fci"
+      ]
+    },
+    "coat": {
+      "value": "Dense, rather harsh, medium-length outer coat over a soft undercoat; black mantle with tan and white",
+      "src": [
+        "fci"
+      ]
+    },
+    "temperament": {
+      "value": "Calm, energetic, friendly, never aggressive",
+      "src": [
+        "fci"
+      ]
+    }
+  },
+  "health": [],
+  "fun_facts": [
+    {
+      "text": "In the early 1800s Finland had its own country dogs as well as many dogs that looked like European hound breeds.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "Work on the breed began after the Finnish Kennel Club was founded in 1889, and its first standard was written in 1932.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "Regional breeding associations across Finland played a key part in shaping the breed.",
+      "src": [
+        "fci"
+      ]
+    },
+    {
+      "text": "It is keen to hunt even in hard conditions and pursues its quarry with a resonant bark.",
+      "src": [
+        "fci"
+      ]
+    }
+  ],
+  "_review_notes": "Phase B writer 2026-12-24 (FCI-only breed, D-033/D-034): levels only from RKC where present; lifespan left out (no AKC). Height [52, 61] from FCI (males 55-61, females 52-58). Weight left out: FCI gives none. Agent review 2026-12-24: 0 fixed, 0 removed, 0 conflicts resolved. Height [52, 61] correct (1 cm deviation is a fault, not a tolerance); 4 fun facts match FCI.",
+  "_extracted": {
+    "fci": {
+      "brief historical summary": "In Finland in the beginning of 19th century there were in addition to the finnish country dogs also many dogs resembling the European hound breeds. After the establishment of the Finnish Kennel Club in 1889 the development of the Finnish Hound began. The first standard was written in 1932. The breeding associations in different parts of the country were very important to the development of the breed. The crosses made in the beginning of the 20Th century have also helped to create the stock from which the Finnish Hound descends.",
+      "temperament": "Calm, energetic and friendly, never aggressive.",
+      "general appearance": "Tricoloured, medium in size, evenly high; clearly longer in body than the height at the withers, strongly built but not heavy. The supporting area of standing is as long as the body or slightly longer, in front it is as broad as the chest and in rear at least as broad as in the front. The sex should be clearly stamped.",
+      "size and weight": "Height at the withers: Males from 55 cm to 61 cm. Bitches from 52 cm to 58 cm. Ideal height: Males from 57 cm to 59 cm. Bitches from 54 cm to 56 cm."
+    }
+  }
+}
