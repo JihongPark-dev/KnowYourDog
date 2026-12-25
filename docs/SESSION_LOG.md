@@ -688,3 +688,12 @@ photo-quality check; Petfinder (API terms unverified).
   checked and appended (tested: 15 cached + 6 new → 21 kept). Owner question "delete Drive files first?": no; keep
   raw downloads (reused), the dog-gate cache and the v1 export (auto-archived); just replace the code bundle and run
   Step 2 with REDO = True. Colab bundle rebuilt.
+
+## 2026-12-25
+- **Planned (owner): health check-up guide by age + automatic age.** Added to the PROGRESS roadmap (priority 3, next
+  to the breed health watchlist): check-ups/tests recommended per life stage, common age-related signs to watch and
+  when to see the vet, merged with breed tests; age already auto-advances from the stored birth date, so the work is
+  year-change events (birthday, new life stage) that refresh the plan / remind. Not built yet; design not ready.
+
+- Fix: the notebook's Step 2 cell still passed `--min-per-breed 60` to `build_manifest` (missed in the D-035 edit). Changed both calls to 15. This only changed the report's "trainable" labels; the manifest keeps every image and `train.py` picks classes with its own `--min-per-breed` (default 15), so a Step 2 already run with 60 doesn't need re-running. The "need 200" in the Wikimedia log is the fill target (`--target 200`), not a minimum.
+- Fix: Wikimedia fill resume (`fetch_wikimedia.py`). (1) It counted its own earlier downloads twice: `taxonomy.json` counts already include Wikimedia, and the photos on disk were subtracted again. It now counts other sources from `manifest.csv` (`other_source_counts`) and Wikimedia from disk. (2) Earlier downloads used up slots in `infos[:need]`; it now counts only new downloads. (3) It writes the licence `.json` first and the photo via a `.part` rename, so a stop never leaves a photo without its licence. Test added; ML tests 100 OK. Resume = Step 1, then Step 2 with REDO = True: downloads, extraction and clones skip what is already on Drive.

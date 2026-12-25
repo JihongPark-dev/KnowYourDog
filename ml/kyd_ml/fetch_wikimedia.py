@@ -13,6 +13,7 @@ want Wikimedia to use), keep requests sequential, and respect maxlag.
 from __future__ import annotations
 
 import argparse
+import csv
 import json
 import os
 import re
@@ -110,6 +111,18 @@ def file_infos(s: requests.Session, titles: list[str]) -> list[dict]:
     return out
 
 
+def other_source_counts(manifest: Path) -> dict[str, int]:
+    """Images per breed from every source except Wikimedia. Photos already in data/raw/wikimedia are counted
+    from disk instead, so a re-run after a stop resumes the fill without counting them twice."""
+    counts: dict[str, int] = {}
+    if manifest.exists():
+        with open(manifest, newline="") as f:
+            for r in csv.DictReader(f):
+                if r.get("source") != "wikimedia":
+                    counts[r["breed_id"]] = counts.get(r["breed_id"], 0) + 1
+    return counts
+
+
 def main() -> None:
     ap = argparse.ArgumentParser()
     ap.add_argument("--target", type=int, default=200, help="fill breeds up to this many images")
@@ -119,10 +132,7 @@ def main() -> None:
     args = ap.parse_args()
 
     tax = Taxonomy(catalog=True)
-    counts = {}
-    tj = DATA / "taxonomy.json"
-    if tj.exists():
-        counts = {t["id"]: t["count"] for t in json.loads(tj.read_text())}
+    counts = other_source_counts(DATA / "manifest.csv")
     ids = args.breeds.split(",") if args.breeds else [b.id for b in tax.breeds.values() if b.commons]
 
     s = session()
@@ -157,22 +167,29 @@ def main() -> None:
             continue
 
         out_dir.mkdir(parents=True, exist_ok=True)
-        for info in infos[:need]:
+        added = 0
+        for info in infos:
+            if added >= need:
+                break
             name = re.sub(r"[^A-Za-z0-9._-]+", "_", info["title"].removeprefix("File:"))[:120]
             dest = out_dir / (Path(name).stem + ".jpg")
             if dest.exists():
-                continue
+                continue  # from an earlier run: already counted in `existing`, so it doesn't use a slot
             r = s.get(info.get("thumburl") or info["url"], timeout=60)
             if r.status_code != 200:
                 continue
-            dest.write_bytes(r.content)
             meta = info.get("extmetadata", {})
+            # Licence note first, then the photo via a temp name: a stop mid-way never leaves a photo without its licence.
             dest.with_suffix(".json").write_text(json.dumps({
                 "title": info["title"],
                 "url": info.get("descriptionurl", ""),
                 "license": meta.get("LicenseShortName", {}).get("value", ""),
                 "author": re.sub("<[^>]+>", "", meta.get("Artist", {}).get("value", ""))[:200],
             }))
+            tmp = dest.with_suffix(".part")
+            tmp.write_bytes(r.content)
+            tmp.rename(dest)
+            added += 1
             time.sleep(0.2)
 
 

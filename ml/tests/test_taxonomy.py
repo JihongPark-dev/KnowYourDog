@@ -69,6 +69,17 @@ class TaxonomyTest(unittest.TestCase):
         for bad in ["CC BY-NC 2.0", "CC BY-NC-SA 3.0", "CC BY-ND 4.0", "Attribution-NonCommercial", "GFDL"]:
             self.assertFalse(is_free(bad), bad)
 
+    def test_wikimedia_fill_does_not_count_its_own_photos_twice(self):
+        import tempfile
+
+        from kyd_ml.fetch_wikimedia import other_source_counts
+
+        with tempfile.TemporaryDirectory() as d:
+            m = Path(d) / "manifest.csv"
+            self.assertEqual(other_source_counts(m), {})
+            m.write_text("path,breed_id,source\na,mudi,fci\nb,mudi,wikimedia\nc,mudi,stanford\nd,pumi,wikimedia\n")
+            self.assertEqual(other_source_counts(m), {"mudi": 2})
+
     def test_split_is_deterministic_and_roughly_80_10_10(self):
         import hashlib
 
