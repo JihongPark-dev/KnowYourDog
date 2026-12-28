@@ -90,3 +90,35 @@ class TaxonomyTest(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class HashCacheTest(unittest.TestCase):
+    def test_cache_reuses_unchanged_files_and_survives_a_cut_off_line(self):
+        import os
+        import tempfile
+
+        from PIL import Image
+
+        from kyd_ml.build_manifest import HashCache
+
+        with tempfile.TemporaryDirectory() as d:
+            d = Path(d)
+            img = d / "a.jpg"
+            Image.new("RGB", (120, 100), (200, 50, 50)).save(img)
+            (d / "bad.jpg").write_bytes(b"not an image")
+            c = HashCache(d / "cache.csv")
+            first = c.info(img, "a.jpg")
+            self.assertEqual(first[1:3], (120, 100))
+            self.assertEqual(c.info(d / "bad.jpg", "bad.jpg")[3], "")
+            c.close()
+            with open(d / "cache.csv", "a") as f:
+                f.write("half_written.jpg,12")  # a disconnect mid-write
+            c = HashCache(d / "cache.csv")
+            self.assertEqual(c.info(img, "a.jpg"), first)
+            self.assertEqual(c.added, 0)  # read from the cache, not the file
+            Image.new("RGB", (130, 100), (0, 0, 0)).save(img)  # file changed: new size → re-read
+            os.utime(img, (1, 1))
+            self.assertEqual(c.info(img, "a.jpg")[1], 130)
+            self.assertEqual(c.added, 1)
+            c.close()
+            self.assertEqual(HashCache(d / "cache.csv").rows["a.jpg"]["w"], "130")  # new line not glued to the cut one

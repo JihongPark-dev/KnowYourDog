@@ -7,6 +7,8 @@ Outputs (in ml/data/):
   manifest.csv   one row per kept image: path, breed_id, split, source, license, url, md5, phash, w, h
   taxonomy.json  every class: id, name, kind, parents, origin, counts
   report.md      per-breed counts by source, thin breeds, duplicates removed, auto-created classes
+  hash_cache.csv md5 / size / phash per file, saved as it goes: a rebuild (or a re-run after a Colab disconnect)
+                 only reads photos it hasn't seen, instead of all ~40k from Google Drive again
 """
 from __future__ import annotations
 
@@ -28,6 +30,56 @@ DATA = Path(__file__).resolve().parents[1] / "data"
 # (cleanest license first). Stanford before dog.ceo because dog.ceo re-hosts Stanford photos.
 SOURCE_PRIORITY = ["oxford", "wikimedia", "stanford", "dogceo", "fci"]
 MIN_SIDE = 96
+HASH_CACHE = DATA / "hash_cache.csv"
+CACHE_FIELDS = ["path", "size", "mtime", "md5", "w", "h", "phash"]
+
+
+class HashCache:
+    """md5, size and perceptual hash per image file, keyed by path + file size + mtime, appended as it goes."""
+
+    def __init__(self, path: Path):
+        self.path = path
+        self.rows: dict[str, dict] = {}
+        if path.exists():
+            with open(path, newline="") as f:
+                for r in csv.DictReader(f):
+                    self.rows[r["path"]] = r
+        path.parent.mkdir(parents=True, exist_ok=True)
+        new = not path.exists() or path.stat().st_size == 0
+        cut_off = not new and not path.read_bytes().endswith(b"\n")  # last line cut by a disconnect
+        self.f = open(path, "a", newline="")
+        if cut_off:
+            self.f.write("\n")
+        self.w = csv.DictWriter(self.f, fieldnames=CACHE_FIELDS)
+        if new:
+            self.w.writeheader()
+        self.added = 0
+
+    def info(self, file: Path, key: str) -> tuple[str, int, int, str]:
+        """(md5, w, h, phash); phash is '' for an unreadable image (w, h are 0 then)."""
+        st = file.stat()
+        r = self.rows.get(key)
+        if r and r["size"] == str(st.st_size) and r["mtime"] == str(int(st.st_mtime)):
+            return r["md5"], int(r["w"]), int(r["h"]), r["phash"]
+        data = file.read_bytes()
+        md5, w, h, ph = hashlib.md5(data).hexdigest(), 0, 0, ""
+        try:
+            with Image.open(file) as im:
+                im = im.convert("RGB")
+                w, h = im.size
+                ph = str(imagehash.phash(im))
+        except (UnidentifiedImageError, OSError):
+            pass
+        r = {"path": key, "size": st.st_size, "mtime": int(st.st_mtime), "md5": md5, "w": w, "h": h, "phash": ph}
+        self.rows[key] = {k: str(v) for k, v in r.items()}
+        self.w.writerow(r)
+        self.added += 1
+        if self.added % 200 == 0:
+            self.f.flush()
+        return md5, w, h, ph
+
+    def close(self) -> None:
+        self.f.close()
 
 
 def split_for(md5: str) -> str:
@@ -53,6 +105,8 @@ def main() -> None:
     dupes = Counter()
     label_conflicts = 0
     bad_images = 0
+    seen = 0
+    cache = HashCache(HASH_CACHE)
 
     for name in wanted:
         src = ALL_SOURCES[name](raw_root)
@@ -65,21 +119,16 @@ def main() -> None:
             if bid is None:
                 skipped_labels[f"{name}:{rec.raw_label}"] += 1
                 continue
-            data = rec.path.read_bytes()
-            md5 = hashlib.md5(data).hexdigest()
+            key = str(rec.path.relative_to(DATA))
+            md5, w, h, ph = cache.info(rec.path, key)
+            seen += 1
+            if seen % 2000 == 0:
+                print(f"  … {seen} photos checked ({cache.added} new this run)", flush=True)
             if md5 in seen_md5:
                 dupes[name] += 1
                 label_conflicts += seen_md5[md5][1] != bid
                 continue
-            try:
-                with Image.open(rec.path) as im:
-                    im = im.convert("RGB")
-                    w, h = im.size
-                    if min(w, h) < MIN_SIDE:
-                        bad_images += 1
-                        continue
-                    ph = str(imagehash.phash(im))
-            except (UnidentifiedImageError, OSError):
+            if not ph or min(w, h) < MIN_SIDE:
                 bad_images += 1
                 continue
             if ph in seen_phash:
@@ -90,7 +139,7 @@ def main() -> None:
             seen_phash[ph] = (name, bid)
             rows.append(
                 {
-                    "path": str(rec.path.relative_to(DATA)),
+                    "path": key,
                     "breed_id": bid,
                     "split": split_for(md5),
                     "source": name,
@@ -102,7 +151,8 @@ def main() -> None:
                     "h": h,
                 }
             )
-        print(f"[{name}] kept {len(rows) - n_before} images, {dupes[name]} duplicates dropped")
+        print(f"[{name}] kept {len(rows) - n_before} images, {dupes[name]} duplicates dropped", flush=True)
+    cache.close()
 
     counts = Counter(r["breed_id"] for r in rows)
     by_source: dict[str, Counter] = defaultdict(Counter)
