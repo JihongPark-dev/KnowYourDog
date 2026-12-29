@@ -61,6 +61,13 @@ class TaxonomyTest(unittest.TestCase):
         self.assertIn("Ca de Bestiar", full.breeds["majorca_shepherd"].commons)
         self.assertNotIn("majorca_shepherd", self.t.breeds)  # default taxonomy unchanged
 
+    def test_fci_folder_names_land_on_catalog_breeds_or_are_dropped(self):
+        t = Taxonomy(catalog=True)
+        self.assertEqual(t.resolve("italian_segugio"), "segugio_italiano")
+        self.assertIsNone(t.resolve("corgi"))  # Pembroke or Cardigan: unknown
+        self.assertIsNone(t.resolve("pinscher"))
+        self.assertEqual(t.resolve("miniature_pinscher"), "miniature_pinscher")
+
     def test_free_licence_filter_rejects_nc_and_nd(self):
         from kyd_ml.fetch_wikimedia import is_free
 

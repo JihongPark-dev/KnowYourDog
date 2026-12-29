@@ -19,6 +19,17 @@ class QuizImagesTest(unittest.TestCase):
             for banned in ("ghibli", "disney", "pixar", "sanrio", "in the style of"):
                 self.assertNotIn(banned, low)
 
+    def test_every_result_breed_has_one_colour_and_the_set_varies(self):
+        quiz = json.loads(q.QUIZ.read_text(encoding="utf-8"))
+        colors = json.loads(q.COLORS.read_text(encoding="utf-8"))["colors"]
+        self.assertEqual(sorted(colors), sorted(b["id"] for b in quiz["pool"]))
+        self.assertGreaterEqual(len(set(colors.values())), 40)  # not all the same tan
+        style = json.loads(q.STYLE.read_text(encoding="utf-8"))
+        p = q.build_prompt("Labrador Retriever", "Short, dense coat; black, yellow or liver", style, style["chosen"],
+                           "solid black")
+        self.assertIn("Coat colour: solid black", p)
+        self.assertNotIn("yellow or liver", p)  # the colour list can't contradict the chosen colour
+
     def test_coat_hint_is_short(self):
         long = "Double coat; " + "very dense and harsh outer coat with a soft undercoat, " * 6
         self.assertLessEqual(len(q.coat_hint(long)), 160)

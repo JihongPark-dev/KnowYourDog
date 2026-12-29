@@ -61,7 +61,14 @@ SKIP = {
         "german spitz",  # FCI lumps Pomeranian/Keeshond/etc.
         "poodle", "medium poodle",  # size-ambiguous; we keep toy/miniature/standard
         "coonhound",  # dog.ceo generic coonhound: could be any of several breeds
+        "corgi",  # FCI photo set: Pembroke or Cardigan, can't tell which
+        "pinscher",  # FCI photo set: German or another pinscher; too risky to guess
     ]
+}
+
+# Extra spellings for catalog breeds, seen as photo-folder names (catalog mode only)
+CATALOG_ALIASES = {
+    "segugio_italiano": ["italian segugio"],  # FCI photo set folder "italian_segugio"
 }
 
 # --- breeds ImageNet doesn't have ----------------------------------------------------------
@@ -250,7 +257,8 @@ class Taxonomy:
                 self.breeds[b.id] = b
             else:
                 b.commons = tuple(dict.fromkeys([*b.commons, *names]))
-            for a in {normalize(n) for n in names} | {normalize(c["id"])}:
+            extra = CATALOG_ALIASES.get(c["id"], [])
+            for a in {normalize(n) for n in [*names, *extra]} | {normalize(c["id"])}:
                 if a and a not in SKIP and a not in self._alias:
                     self._alias[a] = b.id
                     b.aliases.add(a)
