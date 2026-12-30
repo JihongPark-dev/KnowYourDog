@@ -1,7 +1,7 @@
 {
  "version": 1,
  "source": {
-  "name": "American Kennel Club breed pages (care sections)",
+  "name": "American Kennel Club breed pages (care sections); breeds without an AKC page: The Royal Kennel Club or Canadian Kennel Club breed pages (each entry's url)",
   "url": "https://www.akc.org/dog-breeds/"
  },
  "breeds": {
@@ -5981,6 +5981,188 @@
     "training": [
      "Lavish praise and treats work much better than harshness with this eager-to-please breed.",
      "Introduce new people, dogs, and places slowly in a calm, happy setting from puppyhood."
+    ]
+   }
+  },
+  "basset_bleu_de_gascogne": {
+   "name": "Basset Bleu de Gascogne",
+   "breed_id": "basset_bleu_de_gascogne",
+   "url": "https://www.royalkennelclub.com/search/breeds-a-to-z/breeds/hound/basset-bleu-de-gascogne-imp/",
+   "care": {
+    "grooming": [
+     "A brush-through about once a week keeps the coat in good order. The coat is short."
+    ],
+    "exercise": [
+     "A very active breed: plan on more than two hours of exercise every day. It does best with country space."
+    ]
+   }
+  },
+  "braque_d_auvergne": {
+   "name": "Braque d Auvergne",
+   "breed_id": "braque_d_auvergne",
+   "url": "https://www.royalkennelclub.com/search/breeds-a-to-z/breeds/gundog/braque-d-auvergne-imp/",
+   "care": {
+    "grooming": [
+     "A brush-through about once a week keeps the coat in good order. The coat is short."
+    ],
+    "exercise": [
+     "A very active breed: plan on more than two hours of exercise every day. It does best with country space."
+    ]
+   }
+  },
+  "catalan_sheepdog": {
+   "name": "Catalan Sheepdog",
+   "breed_id": "catalan_sheepdog",
+   "url": "https://www.royalkennelclub.com/search/breeds-a-to-z/breeds/pastoral/catalan-sheepdog/",
+   "care": {
+    "grooming": [
+     "A brush-through about once a week keeps the coat in good order. The coat is medium length."
+    ],
+    "exercise": [
+     "Up to about an hour of exercise a day suits this breed. It can live in town or country."
+    ]
+   }
+  },
+  "grand_bleu_de_gascogne": {
+   "name": "Grand Bleu de Gascogne",
+   "breed_id": "grand_bleu_de_gascogne",
+   "url": "https://www.royalkennelclub.com/search/breeds-a-to-z/breeds/hound/grand-bleu-de-gascogne-imp/",
+   "care": {
+    "grooming": [
+     "A brush-through about once a week keeps the coat in good order. The coat is short."
+    ],
+    "exercise": [
+     "A very active breed: plan on more than two hours of exercise every day. It can live in town or country."
+    ]
+   }
+  },
+  "griffon_fauve_de_bretagne": {
+   "name": "Griffon Fauve de Bretagne",
+   "breed_id": "griffon_fauve_de_bretagne",
+   "url": "https://www.royalkennelclub.com/search/breeds-a-to-z/breeds/hound/griffon-fauve-de-bretagne-imp/",
+   "care": {
+    "grooming": [
+     "A brush-through about once a week keeps the coat in good order. The coat is medium length."
+    ],
+    "exercise": [
+     "Up to about an hour of exercise a day suits this breed. It does best with country space."
+    ]
+   }
+  },
+  "maremma_sheepdog": {
+   "name": "Maremma Sheepdog",
+   "breed_id": "maremma_sheepdog",
+   "url": "https://www.royalkennelclub.com/search/breeds-a-to-z/breeds/pastoral/maremma-sheepdog/",
+   "care": {
+    "grooming": [
+     "Plan to brush the coat more than once a week. The coat is medium length."
+    ],
+    "exercise": [
+     "A very active breed: plan on more than two hours of exercise every day. It does best with country space."
+    ]
+   }
+  },
+  "polish_hunting": {
+   "name": "Polish Hunting Dog",
+   "breed_id": "polish_hunting",
+   "url": "https://www.royalkennelclub.com/search/breeds-a-to-z/breeds/hound/polish-hunting-dog-imp/",
+   "care": {
+    "grooming": [
+     "A brush-through about once a week keeps the coat in good order. The coat is short."
+    ],
+    "exercise": [
+     "A very active breed: plan on more than two hours of exercise every day. It can live in town or country."
+    ]
+   }
+  },
+  "toy_terrier": {
+   "name": "Toy Terrier",
+   "breed_id": "toy_terrier",
+   "url": "https://www.royalkennelclub.com/search/breeds-a-to-z/breeds/toy/english-toy-terrier-black-tan/",
+   "care": {
+    "grooming": [
+     "A brush-through about once a week keeps the coat in good order. The coat is short."
+    ],
+    "exercise": [
+     "A small, easy-going exerciser: up to about 30 minutes of activity a day is enough. It can live in town or country."
+    ]
+   }
+  },
+  "turkish_kangal": {
+   "name": "Turkish Kangal Dog",
+   "breed_id": "turkish_kangal",
+   "url": "https://www.royalkennelclub.com/search/breeds-a-to-z/breeds/pastoral/turkish-kangal-dog/",
+   "care": {
+    "grooming": [
+     "Plan to brush the coat more than once a week. The coat is short."
+    ],
+    "exercise": [
+     "A very active breed: plan on more than two hours of exercise every day. It does best with country space."
+    ]
+   }
+  },
+  "white_swiss_shepherd": {
+   "name": "White Swiss Shepherd Dog",
+   "breed_id": "white_swiss_shepherd",
+   "url": "https://www.royalkennelclub.com/search/breeds-a-to-z/breeds/pastoral/white-swiss-shepherd-dog-imp/",
+   "care": {
+    "grooming": [
+     "Plan to brush the coat more than once a week. The coat is medium to long."
+    ],
+    "exercise": [
+     "A very active breed: plan on more than two hours of exercise every day. It can live in town or country."
+    ]
+   }
+  },
+  "greenland": {
+   "name": "Greenland Dog",
+   "breed_id": "greenland",
+   "url": "https://www.royalkennelclub.com/search/breeds-a-to-z/breeds/working/greenland-dog/",
+   "care": {
+    "grooming": [
+     "A brush-through about once a week keeps the coat in good order. The coat is medium length.",
+     "Rake out dead hair from the thick double coat regularly, and more often while it sheds each season."
+    ],
+    "exercise": [
+     "A very active breed: plan on more than two hours of exercise every day. It does best with country space.",
+     "Built for pulling sleds in the Arctic, this playful, tough breed is an outdoor dog that needs a lot of exercise."
+    ]
+   },
+   "also": [
+    "https://www.ckc.ca/en/breed/greenland-dog/"
+   ]
+  },
+  "collie_smooth": {
+   "name": "Smooth Collie",
+   "breed_id": "collie_smooth",
+   "url": "https://www.royalkennelclub.com/search/breeds-a-to-z/breeds/pastoral/collie-smooth/",
+   "care": {
+    "grooming": [
+     "A brush-through about once a week keeps the coat in good order. The coat is short.",
+     "Regular thorough brushing is all the short coat needs; after an occasional bath, dry it completely. Expect shedding."
+    ],
+    "exercise": [
+     "Up to about an hour of exercise a day suits this breed. It can live in town or country.",
+     "Calm but likes to stay busy: regular outdoor activity keeps it fit, and suburbs or country suit its size."
+    ],
+    "training": [
+     "Learns easily but needs a gentle approach. Keep house rules consistent so it always knows what is allowed."
+    ]
+   },
+   "also": [
+    "https://www.ckc.ca/en/breed/smooth-collie/"
+   ]
+  },
+  "braque_francais_gascogne": {
+   "name": "Braque Français (Gascogne type)",
+   "breed_id": "braque_francais_gascogne",
+   "url": "https://www.ckc.ca/en/breed/gascogne-braque-francais/",
+   "care": {
+    "grooming": [
+     "Rub the dense coat down with a hound mitt now and then to keep it healthy."
+    ],
+    "exercise": [
+     "Calm and easy in the house, it wakes up outdoors: give it regular time in the field or open country."
     ]
    }
   }

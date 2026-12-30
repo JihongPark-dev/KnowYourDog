@@ -132,7 +132,85 @@ def assemble() -> tuple[dict, list[str], list[str]]:
     missing = [s for s, r in breeds.items() if s not in tips and r.get("has_health")]
     if missing:
         warnings.append(f"{len(missing)} AKC breeds have no tip file entry, e.g. {', '.join(missing[:5])}")
+    add_other_sources(out, errors, {e["breed_id"] for e in out.values() if e.get("breed_id")})
     return out, errors, warnings
+
+
+# --- breeds without an AKC page: Royal Kennel Club / Canadian Kennel Club text (2026-12-29) ---------------------
+# Tip files in tips_other/*.json: {"breeds": {breed_id: {topic: [{"tip", "evidence", "src": "rkc"|"ckc"}]}}}.
+# Evidence is checked against that club's text cached in the breed's facts file (ml/breed_facts/breeds/<id>.json,
+# `_extracted`, filled by `kyd_ml.fact_sources`), so every tip still points at a trusted page (D-011).
+OTHER_DIR = ROOT / "tips_other"
+FACTS_DIR = REPO / "ml" / "breed_facts" / "breeds"
+OTHER_FIELDS = {
+    "rkc": {"grooming": ["Grooming", "Coat length", "Sheds"], "exercise": ["Exercise", "Size", "Town or country"]},
+    "ckc": {"grooming": ["Grooming", "Coat"], "exercise": ["Activity Level"],
+            "training": ["Training, Socialization & Breed Specific Traits"]},
+}
+
+
+def catalog_names() -> dict[str, str]:
+    data = json.loads((REPO / "assets" / "data" / "breed_catalog.json").read_text(encoding="utf-8"))
+    return {b["id"]: b["name"] for b in data["breeds"]}
+
+
+def other_source_text(facts: dict, src: str, topic: str) -> str:
+    """The club text a tip of this topic may quote: RKC fields as "Field: value", CKC paragraphs as they are."""
+    ex = facts.get("_extracted", {})
+    fields = OTHER_FIELDS.get(src, {}).get(topic, [])
+    if src == "rkc":
+        rkc = ex.get("rkc", {})
+        return "\n".join(f"{k}: {rkc[k]}" for k in fields if rkc.get(k))
+    ckc = ex.get("ckc_text", {})
+    return "\n".join(ckc[k] for k in fields if ckc.get(k))
+
+
+def add_other_sources(out: dict, errors: list[str], akc_ids: set[str]) -> None:
+    if not OTHER_DIR.exists():
+        return
+    for f in sorted(OTHER_DIR.glob("*.json")):
+        for bid, topics in json.loads(f.read_text(encoding="utf-8"))["breeds"].items():
+            path = FACTS_DIR / f"{bid}.json"
+            if bid in akc_ids or bid in out:
+                errors.append(f"{f.name} {bid}: already has AKC care tips")
+                continue
+            if not path.exists():
+                errors.append(f"{f.name} {bid}: no breed facts file (needs its cached club text)")
+                continue
+            facts = json.loads(path.read_text(encoding="utf-8"))
+            used: list[str] = []
+            entry = {"name": bid, "breed_id": bid, "url": "", "care": {}}
+            for topic, items in topics.items():
+                if topic not in TOPICS:
+                    errors.append(f"{f.name} {bid}: unknown topic {topic!r}")
+                    continue
+                if len(items) > MAX_TIPS[topic]:
+                    errors.append(f"{f.name} {bid}.{topic}: {len(items)} tips (max {MAX_TIPS[topic]})")
+                kept = []
+                for i, t in enumerate(items):
+                    src = t.get("src")
+                    page = facts.get("sources", {}).get(src, {}).get("url")
+                    if src not in OTHER_FIELDS or not page:
+                        errors.append(f"{f.name} {bid}.{topic}[{i}]: src must be rkc or ckc with a page in the facts file")
+                        continue
+                    errs = validate_tip(t, topic, other_source_text(facts, src, topic))
+                    errs = [e.replace("the AKC", f"the {src.upper()}") for e in errs]
+                    for j in range(i):
+                        if _jaccard(t.get("tip", ""), items[j].get("tip", "")) >= DUP_JACCARD:
+                            errs.append(f"near-duplicate of tip {j}")
+                    for e in errs:
+                        errors.append(f"{f.name} {bid}.{topic}[{i}]: {e}")
+                    if not errs:
+                        kept.append(t["tip"])
+                        used.append(page)
+                if kept:
+                    entry["care"][topic] = kept
+            if entry["care"]:
+                entry["name"] = catalog_names().get(bid, bid)
+                entry["url"] = used[0]
+                if len(set(used)) > 1:  # tips from both clubs: credit every page
+                    entry["also"] = sorted(set(used) - {used[0]})
+                out[bid] = entry
 
 
 def run_check(write: bool) -> int:
@@ -149,7 +227,9 @@ def run_check(write: bool) -> int:
             return 1
         OUT.write_text(json.dumps({
             "version": 1,
-            "source": {"name": "American Kennel Club breed pages (care sections)", "url": "https://www.akc.org/dog-breeds/"},
+            "source": {"name": "American Kennel Club breed pages (care sections); breeds without an AKC page: "
+                       "The Royal Kennel Club or Canadian Kennel Club breed pages (each entry's url)",
+                       "url": "https://www.akc.org/dog-breeds/"},
             "breeds": breeds,
         }, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
         print(f"wrote {OUT.relative_to(REPO)} ({OUT.stat().st_size // 1024} KB)")

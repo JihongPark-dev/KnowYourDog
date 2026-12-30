@@ -47,3 +47,19 @@ class ValidateTipTest(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class OtherSourceTest(unittest.TestCase):
+    FACTS = {"_extracted": {"rkc": {"Exercise": "Up to 1 hour per day", "Grooming": "Once a week", "Size": "Large"},
+                            "ckc_text": {"Grooming": "A good rubdown with a hound mitt will keep the coat healthy.",
+                                         "Health": "not a care topic"}}}
+
+    def test_text_per_club_and_topic(self):
+        self.assertEqual(C.other_source_text(self.FACTS, "rkc", "exercise"), "Exercise: Up to 1 hour per day\nSize: Large")
+        self.assertIn("hound mitt", C.other_source_text(self.FACTS, "ckc", "grooming"))
+        self.assertEqual(C.other_source_text(self.FACTS, "ckc", "training"), "")
+
+    def test_evidence_must_be_in_that_club_text(self):
+        t = {"tip": "Up to about an hour of exercise a day suits this breed.", "evidence": ["Exercise: More than 2 hours per day"]}
+        errs = C.validate_tip(t, "exercise", C.other_source_text(self.FACTS, "rkc", "exercise"))
+        self.assertTrue(any("not found" in e for e in errs))

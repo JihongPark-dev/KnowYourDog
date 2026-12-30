@@ -720,3 +720,14 @@ The originals are 281 MB; the owner wants the app to stay small.
   special diets), never paywalled, and the same point goes in the Terms of Use. Don't market recipes as
   "vet-reviewed".
 
+
+## D-038: Breed info for breeds without an AKC page (2026-12-29)
+- **Care tips and health watchlist** may also come from The Royal Kennel Club or Canadian Kennel Club breed pages (both
+  already trusted, D-011), with the same word-for-word evidence check as AKC, against the club text cached in each
+  breed's facts file. 13 breeds got care tips; Smooth Collie got its two conditions (CKC). FCI-only breeds (about 90)
+  have no care or health text in their standards and stay on general guidance.
+- **A standard only in another language** (Majorca Shepherd, FCI No. 321, Spanish) may be used: facts in our own
+  English words, cited to the official FCI file.
+- **Trusted list unchanged** (owner: "as you recommend"): the Kennel Club of India is not added; the six Indian breeds
+  in the model (auto classes) show "more info coming soon" until a trusted source is found. American Pit Bull Terrier
+  and Patterdale Terrier (UKC only; UKC can't be fetched automatically) stay drafts.

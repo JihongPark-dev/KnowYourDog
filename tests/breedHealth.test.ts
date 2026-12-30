@@ -44,7 +44,8 @@ test('bundled breed health data is well formed', () => {
   assert.ok(breeds.length >= 250, `only ${breeds.length} breeds`);
   assert.ok(breeds.filter((b) => b.conditions.length).length >= 200, 'too few breeds with a watchlist');
   for (const b of breeds) {
-    assert.match(b.url, /^https:\/\/www\.akc\.org\/dog-breeds\//);
+    // AKC page, or the Royal / Canadian Kennel Club page for breeds without one (trusted sources, D-011)
+    assert.match(b.url, /^https:\/\/www\.(akc\.org\/dog-breeds|royalkennelclub\.com|ckc\.ca)\//);
     for (const t of b.tests) assert.ok(t.what.length > 0, `${b.name}: test ${t.name} unexplained`);
     const keys = new Set(b.conditions.map((c) => c.key));
     assert.equal(keys.size, b.conditions.length, `${b.name}: duplicate condition key`);

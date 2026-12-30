@@ -68,7 +68,7 @@ lib/plants/              Plant safety for dogs (D-023); data = assets/data/plant
                         `python -m kyd_ml.plants build` (never hand-edit; see ml/plants/README.md)
 lib/health/              Breed health watchlist + recommended tests (D-024); data = assets/data/breed_health.json, generated
                         from AKC breed pages by `python -m kyd_ml.breed_health build` (never hand-edit; see ml/breed_health/README.md)
-lib/care/                Breed care tips (D-025); data = assets/data/breed_care.json, generated from AKC breed pages by
+lib/care/                Breed care tips (D-025); data = assets/data/breed_care.json, generated from AKC breed pages (RKC/CKC for 13 non-AKC breeds) by
                         `python -m kyd_ml.breed_care build` (never hand-edit; see ml/breed_care/README.md)
 lib/seasonal/            Seasonal safety (D-026); data = assets/data/seasonal.json, generated from ml/seasonal/ by
                         `python -m kyd_ml.seasonal build` (never hand-edit; see ml/seasonal/README.md)

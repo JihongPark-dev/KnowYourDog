@@ -25,5 +25,8 @@ cd ml
   - `area`: one of `AREAS` in `kyd_ml/breed_health.py`.
   - `[]` = the text names no specific condition ("generally healthy").
 - **Mapping:** AKC slugs map to our taxonomy ids (`breed_id`) via `fact_sources.AKC_ALIASES` + the taxonomy resolver.
+- **Breeds without an AKC page** (2026-12-29): `conditions_other/*.json` = `{"breeds": {breed_id: {"src": "rkc"|"ckc",
+  "conditions": [...]}}}`; evidence is checked against that club's health text cached in `ml/breed_facts/breeds/<id>.json`.
+  So far only Smooth Collie (CKC); the other club pages checked name no breed conditions.
 - AKC text is written with the breed clubs; it is not prevalence research. Vet sources (OFA, RVC VetCompass, Merck)
   can be added later to confirm and add how common each condition is.

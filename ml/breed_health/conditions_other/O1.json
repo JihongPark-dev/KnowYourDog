@@ -1,0 +1,23 @@
+{
+ "breeds": {
+  "collie_smooth": {
+   "src": "ckc",
+   "conditions": [
+    {
+     "key": "collie_eye_anomaly",
+     "condition": "Collie eye anomaly (CEA)",
+     "area": "eyes",
+     "note": "Smooth Collies can carry the same inherited eye problem as Rough Collies. Ask whether the puppy's eyes were checked for it.",
+     "evidence": ["Smooths share the same health issues as Roughs", "testing puppy’s eyes for Collie Eye Anomaly"]
+    },
+    {
+     "key": "mdr1_drug_sensitivity",
+     "condition": "Drug sensitivity (MDR1)",
+     "area": "other",
+     "note": "Some dogs carry a gene change that makes certain medicines risky. A DNA test can show it; tell your vet the breed before any treatment.",
+     "evidence": ["testing for the Multidrug Resistance Mutation (MDR1) is important"]
+    }
+   ]
+  }
+ }
+}

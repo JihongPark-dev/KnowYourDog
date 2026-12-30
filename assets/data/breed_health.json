@@ -1,7 +1,7 @@
 {
  "version": 1,
  "source": {
-  "name": "American Kennel Club breed pages (health section; tests recommended by each national breed club)",
+  "name": "American Kennel Club breed pages (health section; tests recommended by each national breed club); breeds without an AKC page: The Royal Kennel Club or Canadian Kennel Club breed pages (each entry's url)",
   "url": "https://www.akc.org/dog-breeds/"
  },
  "breeds": {
@@ -13013,6 +13013,29 @@
      "condition": "Eye problems",
      "area": "eyes",
      "note": "Eye conditions are screened for in the breed; ask your vet about any changes in the eyes."
+    }
+   ]
+  },
+  "collie_smooth": {
+   "name": "Smooth Collie",
+   "breed_id": "collie_smooth",
+   "url": "https://www.ckc.ca/en/breed/smooth-collie/",
+   "club": "",
+   "club_url": "",
+   "health_statement": "",
+   "tests": [],
+   "conditions": [
+    {
+     "key": "collie_eye_anomaly",
+     "condition": "Collie eye anomaly (CEA)",
+     "area": "eyes",
+     "note": "Smooth Collies can carry the same inherited eye problem as Rough Collies. Ask whether the puppy's eyes were checked for it."
+    },
+    {
+     "key": "mdr1_drug_sensitivity",
+     "condition": "Drug sensitivity (MDR1)",
+     "area": "other",
+     "note": "Some dogs carry a gene change that makes certain medicines risky. A DNA test can show it; tell your vet the breed before any treatment."
     }
    ]
   }

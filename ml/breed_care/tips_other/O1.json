@@ -1,0 +1,330 @@
+{
+ "breeds": {
+  "basset_bleu_de_gascogne": {
+   "grooming": [
+    {
+     "tip": "A brush-through about once a week keeps the coat in good order. The coat is short.",
+     "evidence": [
+      "Grooming: Once a week",
+      "Coat length: Short"
+     ],
+     "src": "rkc"
+    }
+   ],
+   "exercise": [
+    {
+     "tip": "A very active breed: plan on more than two hours of exercise every day. It does best with country space.",
+     "evidence": [
+      "Exercise: More than 2 hours per day",
+      "Town or country: Country"
+     ],
+     "src": "rkc"
+    }
+   ]
+  },
+  "braque_d_auvergne": {
+   "grooming": [
+    {
+     "tip": "A brush-through about once a week keeps the coat in good order. The coat is short.",
+     "evidence": [
+      "Grooming: Once a week",
+      "Coat length: Short"
+     ],
+     "src": "rkc"
+    }
+   ],
+   "exercise": [
+    {
+     "tip": "A very active breed: plan on more than two hours of exercise every day. It does best with country space.",
+     "evidence": [
+      "Exercise: More than 2 hours per day",
+      "Town or country: Country"
+     ],
+     "src": "rkc"
+    }
+   ]
+  },
+  "catalan_sheepdog": {
+   "grooming": [
+    {
+     "tip": "A brush-through about once a week keeps the coat in good order. The coat is medium length.",
+     "evidence": [
+      "Grooming: Once a week",
+      "Coat length: Medium"
+     ],
+     "src": "rkc"
+    }
+   ],
+   "exercise": [
+    {
+     "tip": "Up to about an hour of exercise a day suits this breed. It can live in town or country.",
+     "evidence": [
+      "Exercise: Up to 1 hour per day",
+      "Town or country: Either"
+     ],
+     "src": "rkc"
+    }
+   ]
+  },
+  "grand_bleu_de_gascogne": {
+   "grooming": [
+    {
+     "tip": "A brush-through about once a week keeps the coat in good order. The coat is short.",
+     "evidence": [
+      "Grooming: Once a week",
+      "Coat length: Short"
+     ],
+     "src": "rkc"
+    }
+   ],
+   "exercise": [
+    {
+     "tip": "A very active breed: plan on more than two hours of exercise every day. It can live in town or country.",
+     "evidence": [
+      "Exercise: More than 2 hours per day",
+      "Town or country: Either"
+     ],
+     "src": "rkc"
+    }
+   ]
+  },
+  "griffon_fauve_de_bretagne": {
+   "grooming": [
+    {
+     "tip": "A brush-through about once a week keeps the coat in good order. The coat is medium length.",
+     "evidence": [
+      "Grooming: Once a week",
+      "Coat length: Medium"
+     ],
+     "src": "rkc"
+    }
+   ],
+   "exercise": [
+    {
+     "tip": "Up to about an hour of exercise a day suits this breed. It does best with country space.",
+     "evidence": [
+      "Exercise: Up to 1 hour per day",
+      "Town or country: Country"
+     ],
+     "src": "rkc"
+    }
+   ]
+  },
+  "maremma_sheepdog": {
+   "grooming": [
+    {
+     "tip": "Plan to brush the coat more than once a week. The coat is medium length.",
+     "evidence": [
+      "Grooming: More than once a week",
+      "Coat length: Medium"
+     ],
+     "src": "rkc"
+    }
+   ],
+   "exercise": [
+    {
+     "tip": "A very active breed: plan on more than two hours of exercise every day. It does best with country space.",
+     "evidence": [
+      "Exercise: More than 2 hours per day",
+      "Town or country: Country"
+     ],
+     "src": "rkc"
+    }
+   ]
+  },
+  "polish_hunting": {
+   "grooming": [
+    {
+     "tip": "A brush-through about once a week keeps the coat in good order. The coat is short.",
+     "evidence": [
+      "Grooming: Once a week",
+      "Coat length: Short"
+     ],
+     "src": "rkc"
+    }
+   ],
+   "exercise": [
+    {
+     "tip": "A very active breed: plan on more than two hours of exercise every day. It can live in town or country.",
+     "evidence": [
+      "Exercise: More than 2 hours per day",
+      "Town or country: Either"
+     ],
+     "src": "rkc"
+    }
+   ]
+  },
+  "toy_terrier": {
+   "grooming": [
+    {
+     "tip": "A brush-through about once a week keeps the coat in good order. The coat is short.",
+     "evidence": [
+      "Grooming: Once a week",
+      "Coat length: Short"
+     ],
+     "src": "rkc"
+    }
+   ],
+   "exercise": [
+    {
+     "tip": "A small, easy-going exerciser: up to about 30 minutes of activity a day is enough. It can live in town or country.",
+     "evidence": [
+      "Exercise: Up to 30 minutes per day",
+      "Town or country: Either"
+     ],
+     "src": "rkc"
+    }
+   ]
+  },
+  "turkish_kangal": {
+   "grooming": [
+    {
+     "tip": "Plan to brush the coat more than once a week. The coat is short.",
+     "evidence": [
+      "Grooming: More than once a week",
+      "Coat length: Short"
+     ],
+     "src": "rkc"
+    }
+   ],
+   "exercise": [
+    {
+     "tip": "A very active breed: plan on more than two hours of exercise every day. It does best with country space.",
+     "evidence": [
+      "Exercise: More than 2 hours per day",
+      "Town or country: Country"
+     ],
+     "src": "rkc"
+    }
+   ]
+  },
+  "white_swiss_shepherd": {
+   "grooming": [
+    {
+     "tip": "Plan to brush the coat more than once a week. The coat is medium to long.",
+     "evidence": [
+      "Grooming: More than once a week",
+      "Coat length: Medium & long"
+     ],
+     "src": "rkc"
+    }
+   ],
+   "exercise": [
+    {
+     "tip": "A very active breed: plan on more than two hours of exercise every day. It can live in town or country.",
+     "evidence": [
+      "Exercise: More than 2 hours per day",
+      "Town or country: Either"
+     ],
+     "src": "rkc"
+    }
+   ]
+  },
+  "greenland": {
+   "grooming": [
+    {
+     "tip": "A brush-through about once a week keeps the coat in good order. The coat is medium length.",
+     "evidence": [
+      "Grooming: Once a week",
+      "Coat length: Medium"
+     ],
+     "src": "rkc"
+    },
+    {
+     "tip": "Rake out dead hair from the thick double coat regularly, and more often while it sheds each season.",
+     "evidence": [
+      "The dense double coat should be raked regularly – and especially during seasonal shedding – to remove dead hair"
+     ],
+     "src": "ckc"
+    }
+   ],
+   "exercise": [
+    {
+     "tip": "A very active breed: plan on more than two hours of exercise every day. It does best with country space.",
+     "evidence": [
+      "Exercise: More than 2 hours per day",
+      "Town or country: Country"
+     ],
+     "src": "rkc"
+    },
+    {
+     "tip": "Built for pulling sleds in the Arctic, this playful, tough breed is an outdoor dog that needs a lot of exercise.",
+     "evidence": [
+      "ideally suited for pulling sleds",
+      "This is definitely an outdoor dog that requires lot of exercise"
+     ],
+     "src": "ckc"
+    }
+   ]
+  },
+  "collie_smooth": {
+   "grooming": [
+    {
+     "tip": "A brush-through about once a week keeps the coat in good order. The coat is short.",
+     "evidence": [
+      "Grooming: Once a week",
+      "Coat length: Short"
+     ],
+     "src": "rkc"
+    },
+    {
+     "tip": "Regular thorough brushing is all the short coat needs; after an occasional bath, dry it completely. Expect shedding.",
+     "evidence": [
+      "Thorough and regular brushing are all that’s required",
+      "An occasional bath is fine, but like the Rough, thorough drying is necessary",
+      "the Smooths do tend to shed more than the Roughs"
+     ],
+     "src": "ckc"
+    }
+   ],
+   "exercise": [
+    {
+     "tip": "Up to about an hour of exercise a day suits this breed. It can live in town or country.",
+     "evidence": [
+      "Exercise: Up to 1 hour per day",
+      "Town or country: Either"
+     ],
+     "src": "rkc"
+    },
+    {
+     "tip": "Calm but likes to stay busy: regular outdoor activity keeps it fit, and suburbs or country suit its size.",
+     "evidence": [
+      "the breed likes to keep busy but it possesses a calm nature",
+      "Regular outdoor activity is needed to keep the Smooth Collie in condition"
+     ],
+     "src": "ckc"
+    }
+   ],
+   "training": [
+    {
+     "tip": "Learns easily but needs a gentle approach. Keep house rules consistent so it always knows what is allowed.",
+     "evidence": [
+      "Smooth Collies are easily trained but require a gentle hand",
+      "boundaries are well defined"
+     ],
+     "src": "ckc"
+    }
+   ]
+  },
+  "braque_francais_gascogne": {
+   "grooming": [
+    {
+     "tip": "Rub the dense coat down with a hound mitt now and then to keep it healthy.",
+     "evidence": [
+      "A good rubdown with a hound mitt will keep the coat healthy"
+     ],
+     "src": "ckc"
+    }
+   ],
+   "exercise": [
+    {
+     "tip": "Calm and easy in the house, it wakes up outdoors: give it regular time in the field or open country.",
+     "evidence": [
+      "A biddable housedog that comes alive in the field"
+     ],
+     "src": "ckc"
+    }
+   ]
+  }
+ }
+}

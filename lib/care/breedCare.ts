@@ -14,7 +14,10 @@ export interface BreedCare {
   name: string;
   /** Our taxonomy id (lib/breed ids), when the AKC breed maps to one. */
   breed_id: string | null;
+  /** Source page: AKC, or the Royal / Canadian Kennel Club page for breeds without an AKC page. */
   url: string;
+  /** Other source pages when the tips come from more than one club. */
+  also?: string[];
   care: Partial<Record<CareTopic, string[]>>;
 }
 

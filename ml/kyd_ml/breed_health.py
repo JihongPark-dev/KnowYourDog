@@ -278,7 +278,61 @@ def assemble() -> tuple[dict, list[str], list[str]]:
                 if not errs:
                     entry["conditions"].append({k: c[k] for k in ("key", "condition", "area", "note")})
         out[slug] = entry
+    add_other_sources(out, errors, {e["breed_id"] for e in out.values() if e.get("breed_id")})
     return out, errors, warnings
+
+
+# --- breeds without an AKC page: Royal / Canadian Kennel Club health text (2026-12-29) --------------------------
+# conditions_other/*.json = {"breeds": {breed_id: {"src": "rkc"|"ckc", "conditions": [..same shape..]}}}. Evidence
+# must be in that club's text cached in ml/breed_facts/breeds/<id>.json (`_extracted`), so it stays sourced (D-011).
+OTHER_DIR = ROOT / "conditions_other"
+FACTS_DIR = REPO / "ml" / "breed_facts" / "breeds"
+
+
+def other_health_text(facts: dict, src: str) -> str:
+    ex = facts.get("_extracted", {})
+    if src == "ckc":
+        return ex.get("ckc_text", {}).get("Health", "")
+    if src == "rkc":
+        return "\n".join(ex.get("rkc_text", []))
+    return ""
+
+
+def add_other_sources(out: dict, errors: list[str], akc_ids: set[str]) -> None:
+    if not OTHER_DIR.exists():
+        return
+    names = {b["id"]: b["name"] for b in json.loads(
+        (REPO / "assets" / "data" / "breed_catalog.json").read_text(encoding="utf-8"))["breeds"]}
+    for f in sorted(OTHER_DIR.glob("*.json")):
+        for bid, rec in json.loads(f.read_text(encoding="utf-8"))["breeds"].items():
+            path = FACTS_DIR / f"{bid}.json"
+            if bid in akc_ids or bid in out:
+                errors.append(f"{f.name} {bid}: already has AKC health data")
+                continue
+            if not path.exists():
+                errors.append(f"{f.name} {bid}: no breed facts file (needs its cached club text)")
+                continue
+            facts = json.loads(path.read_text(encoding="utf-8"))
+            src = rec.get("src")
+            page = facts.get("sources", {}).get(src, {}).get("url")
+            text = other_health_text(facts, src)
+            if not page or not text:
+                errors.append(f"{f.name} {bid}: src must be rkc or ckc with a page and cached health text")
+                continue
+            entry = {"name": names.get(bid, bid), "breed_id": bid, "url": page, "club": "", "club_url": "",
+                     "health_statement": "", "tests": [], "conditions": []}
+            keys = set()
+            for i, c in enumerate(rec.get("conditions", [])):
+                errs = [e.replace("the AKC", f"the {src.upper()}") for e in validate_condition(c, text)]
+                if c.get("key") in keys:
+                    errs.append(f"duplicate key {c['key']}")
+                keys.add(c.get("key"))
+                for e in errs:
+                    errors.append(f"{f.name} {bid}[{i}] {c.get('key', '?')}: {e}")
+                if not errs:
+                    entry["conditions"].append({k: c[k] for k in ("key", "condition", "area", "note")})
+            if entry["conditions"]:
+                out[bid] = entry
 
 
 def run_check(write: bool) -> int:
@@ -302,7 +356,8 @@ def run_check(write: bool) -> int:
         OUT.write_text(json.dumps({
             "version": 1,
             "source": {"name": "American Kennel Club breed pages (health section; tests recommended by each "
-                               "national breed club)", "url": AKC + "/dog-breeds/"},
+                               "national breed club); breeds without an AKC page: The Royal Kennel Club or Canadian Kennel "
+                               "Club breed pages (each entry's url)", "url": AKC + "/dog-breeds/"},
             "breeds": breeds,
         }, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
         print(f"wrote {OUT.relative_to(REPO)} ({OUT.stat().st_size // 1024} KB)")

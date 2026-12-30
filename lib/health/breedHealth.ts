@@ -33,6 +33,7 @@ export interface BreedHealth {
   name: string;
   /** Our taxonomy id (lib/breed ids), when the AKC breed maps to one. */
   breed_id: string | null;
+  /** Source page: AKC, or the Royal / Canadian Kennel Club page for breeds without an AKC page. */
   url: string;
   club: string;
   club_url: string;
@@ -44,7 +45,7 @@ export interface BreedHealth {
 export interface BreedHealthFile {
   version: number;
   source: { name: string; url: string };
-  /** Keyed by AKC slug. */
+  /** Keyed by AKC slug (our breed id for breeds sourced from another club). */
   breeds: Record<string, BreedHealth>;
 }
 

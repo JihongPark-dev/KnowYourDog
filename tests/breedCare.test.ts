@@ -38,7 +38,8 @@ test('bundled breed care data is well formed', () => {
   const breeds = Object.values(BREED_CARE.breeds);
   assert.ok(breeds.length >= 250, `only ${breeds.length} breeds`);
   for (const b of breeds) {
-    assert.match(b.url, /^https:\/\/www\.akc\.org\/dog-breeds\//);
+    // AKC page, or the Royal / Canadian Kennel Club page for breeds without one (trusted sources, D-011)
+    assert.match(b.url, /^https:\/\/www\.(akc\.org\/dog-breeds|royalkennelclub\.com|ckc\.ca)\//);
     for (const [topic, tips] of Object.entries(b.care)) {
       assert.ok(CARE_TOPICS.includes(topic as never), `${b.name}: topic ${topic}`);
       for (const t of tips ?? []) assert.ok(t.length >= 30 && t.length <= 200, `${b.name}: tip length`);
