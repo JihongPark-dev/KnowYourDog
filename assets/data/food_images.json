@@ -1,0 +1,733 @@
+{
+ "version": 1,
+ "images": {
+  "Chocolate": {
+   "url": "content/images/food/chocolate.0d850458b270.webp",
+   "license": "ai_illustration",
+   "generator": "Google Flow",
+   "terms_url": "https://support.google.com/flow/answer/16353333",
+   "generated_on": "2026-12-28"
+  },
+  "Grapes & raisins": {
+   "url": "content/images/food/grapes_and_raisins.36bf526faf5c.webp",
+   "license": "ai_illustration",
+   "generator": "Google Flow",
+   "terms_url": "https://support.google.com/flow/answer/16353333",
+   "generated_on": "2026-12-28"
+  },
+  "Xylitol (sugar-free gum, some peanut butters)": {
+   "url": "content/images/food/xylitol.50bd081f8e96.webp",
+   "license": "ai_illustration",
+   "generator": "Google Flow",
+   "terms_url": "https://support.google.com/flow/answer/16353333",
+   "generated_on": "2026-12-28"
+  },
+  "Onions": {
+   "url": "content/images/food/onions.da21d564b05b.webp",
+   "license": "ai_illustration",
+   "generator": "Google Flow",
+   "terms_url": "https://support.google.com/flow/answer/16353333",
+   "generated_on": "2026-12-28"
+  },
+  "Garlic": {
+   "url": "content/images/food/garlic.ddb25c147bea.webp",
+   "license": "ai_illustration",
+   "generator": "Google Flow",
+   "terms_url": "https://support.google.com/flow/answer/16353333",
+   "generated_on": "2026-12-28"
+  },
+  "Leeks & chives": {
+   "url": "content/images/food/leeks_and_chives.34aa1a9e888c.webp",
+   "license": "ai_illustration",
+   "generator": "Google Flow",
+   "terms_url": "https://support.google.com/flow/answer/16353333",
+   "generated_on": "2026-12-28"
+  },
+  "Macadamia nuts": {
+   "url": "content/images/food/macadamia_nuts.7b51197f85a8.webp",
+   "license": "ai_illustration",
+   "generator": "Google Flow",
+   "terms_url": "https://support.google.com/flow/answer/16353333",
+   "generated_on": "2026-12-28"
+  },
+  "Alcohol": {
+   "url": "content/images/food/alcohol.9db644bdbb0e.webp",
+   "license": "ai_illustration",
+   "generator": "Google Flow",
+   "terms_url": "https://support.google.com/flow/answer/16353333",
+   "generated_on": "2026-12-28"
+  },
+  "Coffee, tea & energy drinks": {
+   "url": "content/images/food/coffee_tea_and_energy_drinks.c7a8079b4be8.webp",
+   "license": "ai_illustration",
+   "generator": "Google Flow",
+   "terms_url": "https://support.google.com/flow/answer/16353333",
+   "generated_on": "2026-12-28"
+  },
+  "Raw yeast dough": {
+   "url": "content/images/food/raw_yeast_dough.64ed59c1d982.webp",
+   "license": "ai_illustration",
+   "generator": "Google Flow",
+   "terms_url": "https://support.google.com/flow/answer/16353333",
+   "generated_on": "2026-12-28"
+  },
+  "Avocado (pit, skin, leaves)": {
+   "url": "content/images/food/avocado.8329430242a7.webp",
+   "license": "ai_illustration",
+   "generator": "Google Flow",
+   "terms_url": "https://support.google.com/flow/answer/16353333",
+   "generated_on": "2026-12-28"
+  },
+  "Cooked bones": {
+   "url": "content/images/food/cooked_bones.02ba22fb5cef.webp",
+   "license": "ai_illustration",
+   "generator": "Google Flow",
+   "terms_url": "https://support.google.com/flow/answer/16353333",
+   "generated_on": "2026-12-28"
+  },
+  "Fruit pits & seeds (cherry, peach, plum, apple)": {
+   "url": "content/images/food/fruit_pits_and_seeds.84bf38ed96d1.webp",
+   "license": "ai_illustration",
+   "generator": "Google Flow",
+   "terms_url": "https://support.google.com/flow/answer/16353333",
+   "generated_on": "2026-12-28"
+  },
+  "Nutmeg": {
+   "url": "content/images/food/nutmeg.3392758f9714.webp",
+   "license": "ai_illustration",
+   "generator": "Google Flow",
+   "terms_url": "https://support.google.com/flow/answer/16353333",
+   "generated_on": "2026-12-28"
+  },
+  "Acorns & oak leaves": {
+   "url": "content/images/food/acorns_and_oak_leaves.121e033b3792.webp",
+   "license": "ai_illustration",
+   "generator": "Google Flow",
+   "terms_url": "https://support.google.com/flow/answer/16353333",
+   "generated_on": "2026-12-28"
+  },
+  "Grapefruit": {
+   "url": "content/images/food/grapefruit.a3d362203f10.webp",
+   "license": "ai_illustration",
+   "generator": "Google Flow",
+   "terms_url": "https://support.google.com/flow/answer/16353333",
+   "generated_on": "2026-12-28"
+  },
+  "Lemons": {
+   "url": "content/images/food/lemons.49abea676720.webp",
+   "license": "ai_illustration",
+   "generator": "Google Flow",
+   "terms_url": "https://support.google.com/flow/answer/16353333",
+   "generated_on": "2026-12-28"
+  },
+  "Limes": {
+   "url": "content/images/food/limes.35dfcbb05961.webp",
+   "license": "ai_illustration",
+   "generator": "Google Flow",
+   "terms_url": "https://support.google.com/flow/answer/16353333",
+   "generated_on": "2026-12-28"
+  },
+  "Marshmallows": {
+   "url": "content/images/food/marshmallows.68c85b0a9dbf.webp",
+   "license": "ai_illustration",
+   "generator": "Google Flow",
+   "terms_url": "https://support.google.com/flow/answer/16353333",
+   "generated_on": "2026-12-28"
+  },
+  "Pecans": {
+   "url": "content/images/food/pecans.ecd867634218.webp",
+   "license": "ai_illustration",
+   "generator": "Google Flow",
+   "terms_url": "https://support.google.com/flow/answer/16353333",
+   "generated_on": "2026-12-28"
+  },
+  "Pepperoni": {
+   "url": "content/images/food/pepperoni.cdadae7c3d51.webp",
+   "license": "ai_illustration",
+   "generator": "Google Flow",
+   "terms_url": "https://support.google.com/flow/answer/16353333",
+   "generated_on": "2026-12-28"
+  },
+  "Walnuts": {
+   "url": "content/images/food/walnuts.0581a9c405d1.webp",
+   "license": "ai_illustration",
+   "generator": "Google Flow",
+   "terms_url": "https://support.google.com/flow/answer/16353333",
+   "generated_on": "2026-12-28"
+  },
+  "Wild mushrooms": {
+   "url": "content/images/food/wild_mushrooms.085dab53d1e9.webp",
+   "license": "ai_illustration",
+   "generator": "Google Flow",
+   "terms_url": "https://support.google.com/flow/answer/16353333",
+   "generated_on": "2026-12-28"
+  },
+  "Cheese": {
+   "url": "content/images/food/cheese.5906c0f00cce.webp",
+   "license": "ai_illustration",
+   "generator": "Google Flow",
+   "terms_url": "https://support.google.com/flow/answer/16353333",
+   "generated_on": "2026-12-28"
+  },
+  "Milk": {
+   "url": "content/images/food/milk.734bd415ceb6.webp",
+   "license": "ai_illustration",
+   "generator": "Google Flow",
+   "terms_url": "https://support.google.com/flow/answer/16353333",
+   "generated_on": "2026-12-28"
+  },
+  "Peanut butter": {
+   "url": "content/images/food/peanut_butter.6dda0a5bb04a.webp",
+   "license": "ai_illustration",
+   "generator": "Google Flow",
+   "terms_url": "https://support.google.com/flow/answer/16353333",
+   "generated_on": "2026-12-28"
+  },
+  "Ham & bacon": {
+   "url": "content/images/food/ham_and_bacon.36a06991f50d.webp",
+   "license": "ai_illustration",
+   "generator": "Google Flow",
+   "terms_url": "https://support.google.com/flow/answer/16353333",
+   "generated_on": "2026-12-28"
+  },
+  "Corn": {
+   "url": "content/images/food/corn.ab9513b5e7cc.webp",
+   "license": "ai_illustration",
+   "generator": "Google Flow",
+   "terms_url": "https://support.google.com/flow/answer/16353333",
+   "generated_on": "2026-12-28"
+  },
+  "Tomatoes": {
+   "url": "content/images/food/tomatoes.384532af7c4c.webp",
+   "license": "ai_illustration",
+   "generator": "Google Flow",
+   "terms_url": "https://support.google.com/flow/answer/16353333",
+   "generated_on": "2026-12-28"
+  },
+  "Cashews": {
+   "url": "content/images/food/cashews.23bcb1b130b1.webp",
+   "license": "ai_illustration",
+   "generator": "Google Flow",
+   "terms_url": "https://support.google.com/flow/answer/16353333",
+   "generated_on": "2026-12-28"
+  },
+  "Almonds": {
+   "url": "content/images/food/almonds.6d6eb6887ff1.webp",
+   "license": "ai_illustration",
+   "generator": "Google Flow",
+   "terms_url": "https://support.google.com/flow/answer/16353333",
+   "generated_on": "2026-12-28"
+  },
+  "Raw eggs": {
+   "url": "content/images/food/raw_eggs.0ba02e552201.webp",
+   "license": "ai_illustration",
+   "generator": "Google Flow",
+   "terms_url": "https://support.google.com/flow/answer/16353333",
+   "generated_on": "2026-12-28"
+  },
+  "Raw meat & fish": {
+   "url": "content/images/food/raw_meat_and_fish.07ce4a037d44.webp",
+   "license": "ai_illustration",
+   "generator": "Google Flow",
+   "terms_url": "https://support.google.com/flow/answer/16353333",
+   "generated_on": "2026-12-28"
+  },
+  "Salt & salty snacks": {
+   "url": "content/images/food/salt_and_salty_snacks.66609b5d0428.webp",
+   "license": "ai_illustration",
+   "generator": "Google Flow",
+   "terms_url": "https://support.google.com/flow/answer/16353333",
+   "generated_on": "2026-12-28"
+  },
+  "Plain yogurt": {
+   "url": "content/images/food/plain_yogurt.d6336167f8a0.webp",
+   "license": "ai_illustration",
+   "generator": "Google Flow",
+   "terms_url": "https://support.google.com/flow/answer/16353333",
+   "generated_on": "2026-12-28"
+  },
+  "Asparagus (cooked, chopped)": {
+   "url": "content/images/food/asparagus.0648a3ec9e1a.webp",
+   "license": "ai_illustration",
+   "generator": "Google Flow",
+   "terms_url": "https://support.google.com/flow/answer/16353333",
+   "generated_on": "2026-12-28"
+  },
+  "Bread (plain, baked)": {
+   "url": "content/images/food/bread.303b6928afb7.webp",
+   "license": "ai_illustration",
+   "generator": "Google Flow",
+   "terms_url": "https://support.google.com/flow/answer/16353333",
+   "generated_on": "2026-12-28"
+  },
+  "Broccoli": {
+   "url": "content/images/food/broccoli.368c8bb6b4d6.webp",
+   "license": "ai_illustration",
+   "generator": "Google Flow",
+   "terms_url": "https://support.google.com/flow/answer/16353333",
+   "generated_on": "2026-12-28"
+  },
+  "Cabbage (plain, chopped)": {
+   "url": "content/images/food/cabbage.b4b219c435a5.webp",
+   "license": "ai_illustration",
+   "generator": "Google Flow",
+   "terms_url": "https://support.google.com/flow/answer/16353333",
+   "generated_on": "2026-12-28"
+  },
+  "Cherries (flesh only)": {
+   "url": "content/images/food/cherries.f4aec2b4cdf8.webp",
+   "license": "ai_illustration",
+   "generator": "Google Flow",
+   "terms_url": "https://support.google.com/flow/answer/16353333",
+   "generated_on": "2026-12-28"
+  },
+  "Cinnamon": {
+   "url": "content/images/food/cinnamon.d0efb5d784b5.webp",
+   "license": "ai_illustration",
+   "generator": "Google Flow",
+   "terms_url": "https://support.google.com/flow/answer/16353333",
+   "generated_on": "2026-12-28"
+  },
+  "Coconut (unsweetened flesh)": {
+   "url": "content/images/food/coconut.f29534af4dda.webp",
+   "license": "ai_illustration",
+   "generator": "Google Flow",
+   "terms_url": "https://support.google.com/flow/answer/16353333",
+   "generated_on": "2026-12-28"
+  },
+  "Cranberries (plain)": {
+   "url": "content/images/food/cranberries.909980da152c.webp",
+   "license": "ai_illustration",
+   "generator": "Google Flow",
+   "terms_url": "https://support.google.com/flow/answer/16353333",
+   "generated_on": "2026-12-28"
+  },
+  "Dates (pitted)": {
+   "url": "content/images/food/dates.ee0658cbe961.webp",
+   "license": "ai_illustration",
+   "generator": "Google Flow",
+   "terms_url": "https://support.google.com/flow/answer/16353333",
+   "generated_on": "2026-12-28"
+  },
+  "Edamame (plain, shelled)": {
+   "url": "content/images/food/edamame.ac3422c14505.webp",
+   "license": "ai_illustration",
+   "generator": "Google Flow",
+   "terms_url": "https://support.google.com/flow/answer/16353333",
+   "generated_on": "2026-12-28"
+  },
+  "Ginger (small amounts)": {
+   "url": "content/images/food/ginger.2ddfd6e750cb.webp",
+   "license": "ai_illustration",
+   "generator": "Google Flow",
+   "terms_url": "https://support.google.com/flow/answer/16353333",
+   "generated_on": "2026-12-28"
+  },
+  "Honey": {
+   "url": "content/images/food/honey.49fd93e8bbe6.webp",
+   "license": "ai_illustration",
+   "generator": "Google Flow",
+   "terms_url": "https://support.google.com/flow/answer/16353333",
+   "generated_on": "2026-12-28"
+  },
+  "Hot dogs": {
+   "url": "content/images/food/hot_dogs.5f1536226e27.webp",
+   "license": "ai_illustration",
+   "generator": "Google Flow",
+   "terms_url": "https://support.google.com/flow/answer/16353333",
+   "generated_on": "2026-12-28"
+  },
+  "Ice cream": {
+   "url": "content/images/food/ice_cream.0e783ed850eb.webp",
+   "license": "ai_illustration",
+   "generator": "Google Flow",
+   "terms_url": "https://support.google.com/flow/answer/16353333",
+   "generated_on": "2026-12-28"
+  },
+  "Kale": {
+   "url": "content/images/food/kale.2b5afcf3d7bc.webp",
+   "license": "ai_illustration",
+   "generator": "Google Flow",
+   "terms_url": "https://support.google.com/flow/answer/16353333",
+   "generated_on": "2026-12-28"
+  },
+  "Olives (plain, pitted)": {
+   "url": "content/images/food/olives.7025d1b881e8.webp",
+   "license": "ai_illustration",
+   "generator": "Google Flow",
+   "terms_url": "https://support.google.com/flow/answer/16353333",
+   "generated_on": "2026-12-28"
+  },
+  "Parsley (curly only)": {
+   "url": "content/images/food/parsley.44d67115bf8e.webp",
+   "license": "ai_illustration",
+   "generator": "Google Flow",
+   "terms_url": "https://support.google.com/flow/answer/16353333",
+   "generated_on": "2026-12-28"
+  },
+  "Peanuts (plain, unsalted, shelled)": {
+   "url": "content/images/food/peanuts.dd3d9a07aa98.webp",
+   "license": "ai_illustration",
+   "generator": "Google Flow",
+   "terms_url": "https://support.google.com/flow/answer/16353333",
+   "generated_on": "2026-12-28"
+  },
+  "Pickles": {
+   "url": "content/images/food/pickles.9cba22eaa5ba.webp",
+   "license": "ai_illustration",
+   "generator": "Google Flow",
+   "terms_url": "https://support.google.com/flow/answer/16353333",
+   "generated_on": "2026-12-28"
+  },
+  "Pistachios": {
+   "url": "content/images/food/pistachios.5e8db9cc0c38.webp",
+   "license": "ai_illustration",
+   "generator": "Google Flow",
+   "terms_url": "https://support.google.com/flow/answer/16353333",
+   "generated_on": "2026-12-28"
+  },
+  "Pomegranates": {
+   "url": "content/images/food/pomegranates.f1e239e1332e.webp",
+   "license": "ai_illustration",
+   "generator": "Google Flow",
+   "terms_url": "https://support.google.com/flow/answer/16353333",
+   "generated_on": "2026-12-28"
+  },
+  "Popcorn (plain, air-popped)": {
+   "url": "content/images/food/popcorn.1b3eac4825a1.webp",
+   "license": "ai_illustration",
+   "generator": "Google Flow",
+   "terms_url": "https://support.google.com/flow/answer/16353333",
+   "generated_on": "2026-12-28"
+  },
+  "Pork (plain, cooked, lean)": {
+   "url": "content/images/food/pork.e4ac09c68be6.webp",
+   "license": "ai_illustration",
+   "generator": "Google Flow",
+   "terms_url": "https://support.google.com/flow/answer/16353333",
+   "generated_on": "2026-12-28"
+  },
+  "Pumpkin spice treats & drinks": {
+   "url": "content/images/food/pumpkin_spice_treats_and_drinks.53c85a2af3a8.webp",
+   "license": "ai_illustration",
+   "generator": "Google Flow",
+   "terms_url": "https://support.google.com/flow/answer/16353333",
+   "generated_on": "2026-12-28"
+  },
+  "Spinach": {
+   "url": "content/images/food/spinach.efd3c8dca7d8.webp",
+   "license": "ai_illustration",
+   "generator": "Google Flow",
+   "terms_url": "https://support.google.com/flow/answer/16353333",
+   "generated_on": "2026-12-28"
+  },
+  "Sunflower seeds (shelled, unsalted)": {
+   "url": "content/images/food/sunflower_seeds.2287a5cc677f.webp",
+   "license": "ai_illustration",
+   "generator": "Google Flow",
+   "terms_url": "https://support.google.com/flow/answer/16353333",
+   "generated_on": "2026-12-28"
+  },
+  "Tofu (plain, cooked)": {
+   "url": "content/images/food/tofu.8c97119eecc9.webp",
+   "license": "ai_illustration",
+   "generator": "Google Flow",
+   "terms_url": "https://support.google.com/flow/answer/16353333",
+   "generated_on": "2026-12-28"
+  },
+  "Tuna": {
+   "url": "content/images/food/tuna.1a1b38515cd8.webp",
+   "license": "ai_illustration",
+   "generator": "Google Flow",
+   "terms_url": "https://support.google.com/flow/answer/16353333",
+   "generated_on": "2026-12-28"
+  },
+  "White potatoes (plain, cooked)": {
+   "url": "content/images/food/white_potatoes.323b4d0cf0ca.webp",
+   "license": "ai_illustration",
+   "generator": "Google Flow",
+   "terms_url": "https://support.google.com/flow/answer/16353333",
+   "generated_on": "2026-12-28"
+  },
+  "Carrots": {
+   "url": "content/images/food/carrots.fc4b36836749.webp",
+   "license": "ai_illustration",
+   "generator": "Google Flow",
+   "terms_url": "https://support.google.com/flow/answer/16353333",
+   "generated_on": "2026-12-28"
+  },
+  "Blueberries": {
+   "url": "content/images/food/blueberries.eabf0a06dd84.webp",
+   "license": "ai_illustration",
+   "generator": "Google Flow",
+   "terms_url": "https://support.google.com/flow/answer/16353333",
+   "generated_on": "2026-12-28"
+  },
+  "Apples (no core or seeds)": {
+   "url": "content/images/food/apples.e793505ce43f.webp",
+   "license": "ai_illustration",
+   "generator": "Google Flow",
+   "terms_url": "https://support.google.com/flow/answer/16353333",
+   "generated_on": "2026-12-28"
+  },
+  "Bananas": {
+   "url": "content/images/food/bananas.d9d840f69b7d.webp",
+   "license": "ai_illustration",
+   "generator": "Google Flow",
+   "terms_url": "https://support.google.com/flow/answer/16353333",
+   "generated_on": "2026-12-28"
+  },
+  "Watermelon (seedless, no rind)": {
+   "url": "content/images/food/watermelon.2e57b55ee18b.webp",
+   "license": "ai_illustration",
+   "generator": "Google Flow",
+   "terms_url": "https://support.google.com/flow/answer/16353333",
+   "generated_on": "2026-12-28"
+  },
+  "Strawberries": {
+   "url": "content/images/food/strawberries.514864580b7f.webp",
+   "license": "ai_illustration",
+   "generator": "Google Flow",
+   "terms_url": "https://support.google.com/flow/answer/16353333",
+   "generated_on": "2026-12-28"
+  },
+  "Pumpkin (plain, cooked)": {
+   "url": "content/images/food/pumpkin.190e1ed5a81c.webp",
+   "license": "ai_illustration",
+   "generator": "Google Flow",
+   "terms_url": "https://support.google.com/flow/answer/16353333",
+   "generated_on": "2026-12-28"
+  },
+  "Sweet potato (cooked)": {
+   "url": "content/images/food/sweet_potato.54a1f7cf71cf.webp",
+   "license": "ai_illustration",
+   "generator": "Google Flow",
+   "terms_url": "https://support.google.com/flow/answer/16353333",
+   "generated_on": "2026-12-28"
+  },
+  "Green beans": {
+   "url": "content/images/food/green_beans.0604902e9d2b.webp",
+   "license": "ai_illustration",
+   "generator": "Google Flow",
+   "terms_url": "https://support.google.com/flow/answer/16353333",
+   "generated_on": "2026-12-28"
+  },
+  "Cucumber": {
+   "url": "content/images/food/cucumber.5c40851fac61.webp",
+   "license": "ai_illustration",
+   "generator": "Google Flow",
+   "terms_url": "https://support.google.com/flow/answer/16353333",
+   "generated_on": "2026-12-28"
+  },
+  "Plain cooked chicken": {
+   "url": "content/images/food/plain_cooked_chicken.ba36789bc947.webp",
+   "license": "ai_illustration",
+   "generator": "Google Flow",
+   "terms_url": "https://support.google.com/flow/answer/16353333",
+   "generated_on": "2026-12-28"
+  },
+  "Plain cooked turkey": {
+   "url": "content/images/food/plain_cooked_turkey.fb7d9fff8561.webp",
+   "license": "ai_illustration",
+   "generator": "Google Flow",
+   "terms_url": "https://support.google.com/flow/answer/16353333",
+   "generated_on": "2026-12-28"
+  },
+  "Cooked salmon": {
+   "url": "content/images/food/cooked_salmon.12504fd6c700.webp",
+   "license": "ai_illustration",
+   "generator": "Google Flow",
+   "terms_url": "https://support.google.com/flow/answer/16353333",
+   "generated_on": "2026-12-28"
+  },
+  "Cooked eggs": {
+   "url": "content/images/food/cooked_eggs.8a10b411ef79.webp",
+   "license": "ai_illustration",
+   "generator": "Google Flow",
+   "terms_url": "https://support.google.com/flow/answer/16353333",
+   "generated_on": "2026-12-28"
+  },
+  "White rice (cooked)": {
+   "url": "content/images/food/white_rice.1dc5dcbee573.webp",
+   "license": "ai_illustration",
+   "generator": "Google Flow",
+   "terms_url": "https://support.google.com/flow/answer/16353333",
+   "generated_on": "2026-12-28"
+  },
+  "Plain oatmeal (cooked)": {
+   "url": "content/images/food/plain_oatmeal.66c0f7c4ed57.webp",
+   "license": "ai_illustration",
+   "generator": "Google Flow",
+   "terms_url": "https://support.google.com/flow/answer/16353333",
+   "generated_on": "2026-12-28"
+  },
+  "Beets (plain, peeled)": {
+   "url": "content/images/food/beets.23815a484c79.webp",
+   "license": "ai_illustration",
+   "generator": "Google Flow",
+   "terms_url": "https://support.google.com/flow/answer/16353333",
+   "generated_on": "2026-12-28"
+  },
+  "Bell peppers": {
+   "url": "content/images/food/bell_peppers.02d06c2ba1b0.webp",
+   "license": "ai_illustration",
+   "generator": "Google Flow",
+   "terms_url": "https://support.google.com/flow/answer/16353333",
+   "generated_on": "2026-12-28"
+  },
+  "Blackberries": {
+   "url": "content/images/food/blackberries.d71a6e6e4061.webp",
+   "license": "ai_illustration",
+   "generator": "Google Flow",
+   "terms_url": "https://support.google.com/flow/answer/16353333",
+   "generated_on": "2026-12-28"
+  },
+  "Brussels sprouts (cooked)": {
+   "url": "content/images/food/brussels_sprouts.b766fb15b301.webp",
+   "license": "ai_illustration",
+   "generator": "Google Flow",
+   "terms_url": "https://support.google.com/flow/answer/16353333",
+   "generated_on": "2026-12-28"
+  },
+  "Cantaloupe (no rind or seeds)": {
+   "url": "content/images/food/cantaloupe.8798b4d9f036.webp",
+   "license": "ai_illustration",
+   "generator": "Google Flow",
+   "terms_url": "https://support.google.com/flow/answer/16353333",
+   "generated_on": "2026-12-28"
+  },
+  "Celery": {
+   "url": "content/images/food/celery.f8fdf179a9f6.webp",
+   "license": "ai_illustration",
+   "generator": "Google Flow",
+   "terms_url": "https://support.google.com/flow/answer/16353333",
+   "generated_on": "2026-12-28"
+  },
+  "Cilantro (leaves only)": {
+   "url": "content/images/food/cilantro.5c0db8993656.webp",
+   "license": "ai_illustration",
+   "generator": "Google Flow",
+   "terms_url": "https://support.google.com/flow/answer/16353333",
+   "generated_on": "2026-12-28"
+  },
+  "Eggplant (cooked, peeled)": {
+   "url": "content/images/food/eggplant.e574f89b15b1.webp",
+   "license": "ai_illustration",
+   "generator": "Google Flow",
+   "terms_url": "https://support.google.com/flow/answer/16353333",
+   "generated_on": "2026-12-28"
+  },
+  "Fish (cooked, plain, boneless)": {
+   "url": "content/images/food/fish.5bec1ec8001e.webp",
+   "license": "ai_illustration",
+   "generator": "Google Flow",
+   "terms_url": "https://support.google.com/flow/answer/16353333",
+   "generated_on": "2026-12-28"
+  },
+  "Hamburger meat (plain, cooked)": {
+   "url": "content/images/food/hamburger_meat.5c0126aca978.webp",
+   "license": "ai_illustration",
+   "generator": "Google Flow",
+   "terms_url": "https://support.google.com/flow/answer/16353333",
+   "generated_on": "2026-12-28"
+  },
+  "Kiwi (peeled, cut up)": {
+   "url": "content/images/food/kiwi.319a31cb6b10.webp",
+   "license": "ai_illustration",
+   "generator": "Google Flow",
+   "terms_url": "https://support.google.com/flow/answer/16353333",
+   "generated_on": "2026-12-28"
+  },
+  "Lettuce (plain, chopped)": {
+   "url": "content/images/food/lettuce.3602048bc7fe.webp",
+   "license": "ai_illustration",
+   "generator": "Google Flow",
+   "terms_url": "https://support.google.com/flow/answer/16353333",
+   "generated_on": "2026-12-28"
+  },
+  "Mango (no skin or pit)": {
+   "url": "content/images/food/mango.01ece27a97ce.webp",
+   "license": "ai_illustration",
+   "generator": "Google Flow",
+   "terms_url": "https://support.google.com/flow/answer/16353333",
+   "generated_on": "2026-12-28"
+  },
+  "Oranges (peeled, no seeds)": {
+   "url": "content/images/food/oranges.ac0ba2716eb0.webp",
+   "license": "ai_illustration",
+   "generator": "Google Flow",
+   "terms_url": "https://support.google.com/flow/answer/16353333",
+   "generated_on": "2026-12-28"
+  },
+  "Peaches (fresh, no pit or stem)": {
+   "url": "content/images/food/peaches.447a840dd499.webp",
+   "license": "ai_illustration",
+   "generator": "Google Flow",
+   "terms_url": "https://support.google.com/flow/answer/16353333",
+   "generated_on": "2026-12-28"
+  },
+  "Pears (no seeds or core)": {
+   "url": "content/images/food/pears.00bb2e0c4d01.webp",
+   "license": "ai_illustration",
+   "generator": "Google Flow",
+   "terms_url": "https://support.google.com/flow/answer/16353333",
+   "generated_on": "2026-12-28"
+  },
+  "Peas (fresh or frozen, not canned)": {
+   "url": "content/images/food/peas.506fc58a4ae8.webp",
+   "license": "ai_illustration",
+   "generator": "Google Flow",
+   "terms_url": "https://support.google.com/flow/answer/16353333",
+   "generated_on": "2026-12-28"
+  },
+  "Pineapple (fresh, no skin or core)": {
+   "url": "content/images/food/pineapple.ebe5fb37a4e9.webp",
+   "license": "ai_illustration",
+   "generator": "Google Flow",
+   "terms_url": "https://support.google.com/flow/answer/16353333",
+   "generated_on": "2026-12-28"
+  },
+  "Quinoa (plain, cooked)": {
+   "url": "content/images/food/quinoa.56a7bd2a1d8f.webp",
+   "license": "ai_illustration",
+   "generator": "Google Flow",
+   "terms_url": "https://support.google.com/flow/answer/16353333",
+   "generated_on": "2026-12-28"
+  },
+  "Radishes (no greens, chopped)": {
+   "url": "content/images/food/radishes.764dc19a09b6.webp",
+   "license": "ai_illustration",
+   "generator": "Google Flow",
+   "terms_url": "https://support.google.com/flow/answer/16353333",
+   "generated_on": "2026-12-28"
+  },
+  "Seaweed / nori (plain)": {
+   "url": "content/images/food/seaweed_nori.5a7daea6523d.webp",
+   "license": "ai_illustration",
+   "generator": "Google Flow",
+   "terms_url": "https://support.google.com/flow/answer/16353333",
+   "generated_on": "2026-12-28"
+  },
+  "Shrimp (cooked, peeled)": {
+   "url": "content/images/food/shrimp.a9f5daf785c4.webp",
+   "license": "ai_illustration",
+   "generator": "Google Flow",
+   "terms_url": "https://support.google.com/flow/answer/16353333",
+   "generated_on": "2026-12-28"
+  },
+  "Squash (cooked, no seeds or skin)": {
+   "url": "content/images/food/squash.f49423c2f352.webp",
+   "license": "ai_illustration",
+   "generator": "Google Flow",
+   "terms_url": "https://support.google.com/flow/answer/16353333",
+   "generated_on": "2026-12-28"
+  },
+  "Zucchini": {
+   "url": "content/images/food/zucchini.13ebdbe69575.webp",
+   "license": "ai_illustration",
+   "generator": "Google Flow",
+   "terms_url": "https://support.google.com/flow/answer/16353333",
+   "generated_on": "2026-12-28"
+  }
+ }
+}

@@ -5,9 +5,9 @@ Status legend: ✅ done · 🟡 in progress / partially verified · ⬜ not star
 _Last updated: 2026-12-29 (phone database + premium checks D-037; recipe + food images D-036; model v2 in Colab)_
 
 **Now:** model v1 installed (141 breeds, top-1 85%, top-3 96%); **model v2 (D-035) training in Colab** (owner sends the
-reports when done). Breed catalog 416 breeds (D-033), facts 396/416. **Recipe images 405/405 and food images 104/104 are
+reports when done). Breed catalog 416 breeds (D-033), facts 397/416. **Recipe images 405/405 and food images 104/104 are
 app-size** (D-036: 640 px WebP, ~30 KB, downloaded from the content server, not bundled; `python -m kyd_ml.content_images`)
-and every recipe has its `image` record; **all 405 recipes verified** (owner sign-off). Owner next: 52 quiz images; push `taxonomy.py` (corgi/pinscher/segugio fix, used at
+and every recipe has its `image` record; **all 405 recipes verified** (owner sign-off). Owner next: push `taxonomy.py` (corgi/pinscher/segugio fix, used at
 the next training). **Phone database + data layer + premium checks done (D-037)**: screens read user data through `lib/db/hooks.ts`.
 Agent next: v2 report review/install; Open Images importer (per-image licence + author) for the final run. Needs a device check of the database start-up.
 
@@ -16,7 +16,7 @@ Agent next: v2 report review/install; Open Images importer (per-image licence + 
 |---|---|---|
 | Expo SDK 58 project (TS, Expo Router, tabs) | ✅ | Node ≥ 22.13 required |
 | Today tab: dog name, meal/walk/play checklist, per-day log, routine settings | ✅ | Persists via expo-sqlite kv-store; resets daily by date key |
-| Food Guide tab: food safety list (toxic / caution / safe), search + filter | ✅ | 42 items in `lib/data/foods.ts` |
+| Food Guide tab: food safety list (toxic / caution / safe), search + filter | ✅ | 104 items in `lib/data/foods.ts`. Pictures linked 2026-12-29 (`assets/data/food_images.json`, D-036); they appear once `EXPO_PUBLIC_CONTENT_BASE_URL` is set (needs the domain + hosting of `ml/dist/content/`) |
 | Calorie estimate (RER × factor), lb/kg | ✅ | `lib/data/nutrition.ts` |
 | Breed Scan UI: camera/upload, square crop, donut chart, legend, breed cards, disclaimer | ✅ | |
 | Breed engine: TFLite MobileNet v1 (ImageNet, 118 dog classes) | 🟡 | Bundles OK; **not yet run on a real device**. Verify preprocessing and index offset on device |
@@ -83,7 +83,7 @@ Build in this order. Everything stays on-device (local storage + local notificat
 | 4 | Multiple dogs | Premium | ⬜ | Storage shape change → bump keys / migration |
 | 5 | Paywall + subscriptions (RevenueCat), 7-day trial, monthly + yearly | n/a | ⬜ | Needs bundle IDs, store accounts, dev build |
 | 1 | Save cards to own lists + notes (facts, tips, recipes, care tips) | Premium | ⬜ | D-029. Uses the `favorites` table (sync) / local storage; free users read today's card but can't save |
-| 4 | **"What dog would you be?" quiz** (~6 questions → one of ~40–60 breeds via trait levels; style A breed illustration + sourced facts; shareable card; "just for fun") | Free | 🟡 | D-032 (replaces the face-scan idea). **Data + logic done (2026-12-24):** `lib/quiz/quiz.json` (6 questions: energy, trainability, barking, grooming, shedding, size; 52 result breeds, one per distinct trait profile, from 71 popular candidates), `lib/quiz/dogQuiz.ts` (`matchQuiz`: weighted distance to breed_facts levels, stable tie-break, 2 "also like"), `tests/quiz.test.ts` (all 729 answer sets checked: every breed reachable). Illustration prompts: `python -m kyd_ml.quiz_images` → `ml/quiz/prompts_style_A.md` (52); owner generates → `ml/quiz/images_raw/<id>.png`. Next: image processing (with recipes), screen last |
+| 4 | **"What dog would you be?" quiz** (~6 questions → one of ~40–60 breeds via trait levels; style A breed illustration + sourced facts; shareable card; "just for fun") | Free | 🟡 | D-032 (replaces the face-scan idea). **Data + logic done (2026-12-24):** `lib/quiz/quiz.json` (6 questions: energy, trainability, barking, grooming, shedding, size; 52 result breeds, one per distinct trait profile, from 71 popular candidates), `lib/quiz/dogQuiz.ts` (`matchQuiz`: weighted distance to breed_facts levels, stable tie-break, 2 "also like"), `tests/quiz.test.ts` (all 729 answer sets checked: every breed reachable). Illustration prompts: `python -m kyd_ml.quiz_images` → `ml/quiz/prompts_style_A.md` (52); owner generated all 52 (Google Flow, 2026-12-30), reviewed (breed look + prompt colour, no text) → `ml/quiz/images_raw/<id>.jpg`; `content_images build --set quiz --records` → 52 WebP (1.5 MB) + `assets/data/quiz_images.json`, lookup `lib/quiz/quizImages.ts` (`quizImageUri`, shown once `EXPO_PUBLIC_CONTENT_BASE_URL` is set). Next: quiz screen (last, UI provisional) |
 | – | DNA-test affiliate link on scan result | Free | ⬜ | Non-subscription revenue (D-006) |
 | later | AI chat assistant | Premium | ⬜ | Deferred: per-message cloud cost |
 | later | Family sharing / cloud sync | Premium | ⬜ | Deferred: needs backend + accounts |

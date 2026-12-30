@@ -1,7 +1,9 @@
 import { useMemo, useState } from 'react';
-import { Linking, Pressable, ScrollView, StyleSheet, Text, TextInput, View } from 'react-native';
+import { Image, Linking, Pressable, ScrollView, StyleSheet, Text, TextInput, View } from 'react-native';
 
 import { Card, SectionTitle, useColors } from '@/components/ui';
+import { CONTENT_BASE_URL } from '@/lib/config';
+import { foodImageUri } from '@/lib/data/foodImages';
 import { FOODS, type FoodStatus } from '@/lib/data/foods';
 import { dailyCalories, LB_PER_KG, LIFE_STAGES, type LifeStage } from '@/lib/data/nutrition';
 import { suggestedLifeStage } from '@/lib/dog';
@@ -110,6 +112,9 @@ export default function FoodScreen() {
         {foods.map((f, i) => (
           <View key={f.name} style={[styles.foodRow, i > 0 && { borderTopColor: c.border, borderTopWidth: StyleSheet.hairlineWidth }]}>
             <View style={styles.foodHeader}>
+              {foodImageUri(f.name, CONTENT_BASE_URL) && (
+                <Image source={{ uri: foodImageUri(f.name, CONTENT_BASE_URL) }} style={styles.foodImage} accessibilityIgnoresInvertColors />
+              )}
               <Text style={[styles.foodName, { color: c.text }]}>{f.name}</Text>
               <View style={[styles.badge, { backgroundColor: statusColor[f.status] }]}>
                 <Text style={styles.badgeText}>{STATUS_LABEL[f.status]}</Text>
@@ -149,6 +154,7 @@ const styles = StyleSheet.create({
   foodRow: { paddingVertical: 12 },
   foodHeader: { flexDirection: 'row', alignItems: 'center', gap: 8 },
   foodName: { flex: 1, fontSize: 16, fontWeight: '600' },
+  foodImage: { width: 44, height: 44, borderRadius: 8, marginRight: 10 },
   badge: { borderRadius: 999, paddingHorizontal: 10, paddingVertical: 3 },
   badgeText: { color: '#fff', fontSize: 12, fontWeight: '700' },
   footer: { fontSize: 12, lineHeight: 17, marginTop: 16, textAlign: 'center' },

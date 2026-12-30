@@ -58,3 +58,36 @@ class ContentImagesTest(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class FoodRecordsTest(unittest.TestCase):
+    def test_keyed_by_food_name(self):
+        import json
+        import tempfile
+        from pathlib import Path
+
+        from kyd_ml import content_images as CI
+
+        with tempfile.TemporaryDirectory() as d:
+            ts = Path(d) / "foods.ts"
+            ts.write_text("{ name: 'Chocolate', status: 'toxic', }\n{ name: 'Apples (no seeds)', status: 'safe', }\n")
+            out = Path(d) / "food_images.json"
+            done = {"chocolate": {"url": "content/images/food/chocolate.abc.webp", "generated_on": "2026-12-28"}}
+            missing = CI.write_food_records(done, CI.SETS["food"], ts, out)
+            self.assertEqual(missing, ["Apples (no seeds)"])
+            data = json.loads(out.read_text())
+            self.assertEqual(data["images"]["Chocolate"]["url"], "content/images/food/chocolate.abc.webp")
+
+
+class QuizRecordsTest(unittest.TestCase):
+    def test_keyed_by_breed_id(self):
+        with tempfile.TemporaryDirectory() as d:
+            q = Path(d) / "quiz.json"
+            q.write_text(json.dumps({"pool": [{"id": "pug", "name": "Pug"}, {"id": "akita", "name": "Akita"}]}))
+            out = Path(d) / "quiz_images.json"
+            done = {"pug": {"url": "content/images/quiz/pug.abc.webp", "generated_on": "2026-12-30"}}
+            missing = ci.write_quiz_records(done, ci.SETS["quiz"], q, out)
+            self.assertEqual(missing, ["akita"])
+            data = json.loads(out.read_text())
+            self.assertEqual(list(data["images"]), ["pug"])
+            self.assertEqual(data["images"]["pug"]["license"], "ai_illustration")

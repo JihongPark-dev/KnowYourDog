@@ -14,6 +14,10 @@ ml/recipes/recipes/<id>.json:
     "image": {"url": "content/images/recipes/<id>.<sha12>.webp", "license": "ai_illustration",
               "generator": "Google Flow", "terms_url": "…", "generated_on": "YYYY-MM-DD"}
 `url` is relative to the content base URL (the same base that holds manifest.json).
+`--set food --records` writes assets/data/food_images.json: {"version": 1, "images": {<food name>: record}}, keyed
+by the exact item name in lib/data/foods.ts (ids come from kyd_ml.food_images.food_id).
+`--set quiz --records` writes assets/data/quiz_images.json: {"version": 1, "images": {<breed id>: record}} for the
+quiz result pool in lib/quiz/quiz.json (originals: ml/quiz/images_raw/<breed_id>.jpg|png).
 """
 from __future__ import annotations
 
@@ -31,6 +35,10 @@ from PIL import Image
 REPO = Path(__file__).resolve().parents[2]
 OUT = REPO / "ml" / "dist" / "content" / "images"
 RECIPES = REPO / "ml" / "recipes" / "recipes"
+FOODS_TS = REPO / "lib" / "data" / "foods.ts"
+FOOD_IMAGES_JSON = REPO / "assets" / "data" / "food_images.json"
+QUIZ_JSON = REPO / "lib" / "quiz" / "quiz.json"
+QUIZ_IMAGES_JSON = REPO / "assets" / "data" / "quiz_images.json"
 SIZE, QUALITY = 640, 82
 FLOW_TERMS = "https://support.google.com/flow/answer/16353333"
 
@@ -38,6 +46,8 @@ SETS = {
     "recipes": {"raw": REPO / "ml" / "recipes" / "images_raw", "generator": "Google Flow", "plan": "free",
                 "terms_url": FLOW_TERMS},
     "food": {"raw": REPO / "ml" / "food" / "images_raw", "generator": "Google Flow", "plan": "free",
+             "terms_url": FLOW_TERMS},
+    "quiz": {"raw": REPO / "ml" / "quiz" / "images_raw", "generator": "Google Flow", "plan": "free",
              "terms_url": FLOW_TERMS},
 }
 ID_RE = re.compile(r"^[a-z0-9_]+$")
@@ -103,11 +113,42 @@ def write_recipe_records(done: dict[str, dict], cfg: dict, recipes: Path = RECIP
     return changed, missing
 
 
+def write_food_records(done: dict[str, dict], cfg: dict, foods_ts: Path = FOODS_TS,
+                       out: Path = FOOD_IMAGES_JSON) -> list[str]:
+    """Write the food name → image record file; returns food names without an image."""
+    from .food_images import food_id, food_names
+
+    images, missing = {}, []
+    for name in food_names(foods_ts.read_text(encoding="utf-8")):
+        info = done.get(food_id(name))
+        if info is None:
+            missing.append(name)
+        else:
+            images[name] = image_record(info, cfg)
+    out.write_text(json.dumps({"version": 1, "images": images}, indent=1, ensure_ascii=False) + "\n", encoding="utf-8")
+    return missing
+
+
+def write_quiz_records(done: dict[str, dict], cfg: dict, quiz_json: Path = QUIZ_JSON,
+                       out: Path = QUIZ_IMAGES_JSON) -> list[str]:
+    """Write the quiz result breed id → image record file; returns pool breed ids without an image."""
+    images, missing = {}, []
+    for b in json.loads(quiz_json.read_text(encoding="utf-8"))["pool"]:
+        info = done.get(b["id"])
+        if info is None:
+            missing.append(b["id"])
+        else:
+            images[b["id"]] = image_record(info, cfg)
+    out.write_text(json.dumps({"version": 1, "images": images}, indent=1, ensure_ascii=False) + "\n", encoding="utf-8")
+    return missing
+
+
 def main(argv: list[str] | None = None) -> int:
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("cmd", choices=["build"])
     ap.add_argument("--set", required=True, choices=sorted(SETS))
-    ap.add_argument("--records", action="store_true", help="recipes: write each recipe's image record")
+    ap.add_argument("--records", action="store_true",
+                    help="recipes: write each recipe's image record; food/quiz: write assets/data/<set>_images.json")
     args = ap.parse_args(argv)
 
     cfg = SETS[args.set]
@@ -116,9 +157,14 @@ def main(argv: list[str] | None = None) -> int:
     print(f"{args.set}: {len(done)} images → {OUT / args.set} ({total / 1e6:.1f} MB, "
           f"avg {total / max(1, len(done)) / 1e3:.0f} KB)")
     if args.records:
-        if args.set != "recipes":
-            print("--records is for recipes only (food images are matched by food name in the app)")
-            return 1
+        if args.set == "food":
+            missing = write_food_records(done, cfg)
+            print(f"wrote {FOOD_IMAGES_JSON.relative_to(REPO)}; {len(missing)} foods without an image {missing[:10]}")
+            return 1 if missing else 0
+        if args.set == "quiz":
+            missing = write_quiz_records(done, cfg)
+            print(f"wrote {QUIZ_IMAGES_JSON.relative_to(REPO)}; {len(missing)} quiz breeds without an image {missing[:10]}")
+            return 1 if missing else 0
         changed, missing = write_recipe_records(done, cfg)
         print(f"recipe image records: {changed} updated; {len(missing)} recipes without an image {missing[:10]}")
     return 0
