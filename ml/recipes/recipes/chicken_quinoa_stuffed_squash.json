@@ -1,6 +1,8 @@
 {
   "id": "chicken_quinoa_stuffed_squash",
-  "status": "draft",
+  "status": "verified",
+  "reviewed_by": "JihongPark-dev (owner sign-off after automated safety checks D-019 and image review D-031)",
+  "reviewed_on": "2026-12-29",
   "title": "Chicken, quinoa & apple stuffed squash",
   "summary": "Halved butternut squash filled with chicken, quinoa and apple bits, a cozy autumn dish to serve occasionally as part of a meal.",
   "kind": "special_meal",
@@ -82,5 +84,12 @@
       ]
     }
   ],
-  "image_prompt": "A roasted butternut squash half filled with shredded chicken, fluffy quinoa and small apple pieces, on a wooden board in autumn light."
+  "image_prompt": "A roasted butternut squash half filled with shredded chicken, fluffy quinoa and small apple pieces, on a wooden board in autumn light.",
+  "image": {
+    "url": "content/images/recipes/chicken_quinoa_stuffed_squash.fa693bc33874.webp",
+    "license": "ai_illustration",
+    "generator": "Google Flow",
+    "terms_url": "https://support.google.com/flow/answer/16353333",
+    "generated_on": "2026-12-25"
+  }
 }

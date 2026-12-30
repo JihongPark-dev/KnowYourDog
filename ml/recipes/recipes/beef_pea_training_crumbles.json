@@ -1,6 +1,8 @@
 {
   "id": "beef_pea_training_crumbles",
-  "status": "draft",
+  "status": "verified",
+  "reviewed_by": "JihongPark-dev (owner sign-off after automated safety checks D-019 and image review D-031)",
+  "reviewed_on": "2026-12-29",
   "title": "Beef & pea training crumbles",
   "summary": "A thin baked beef, pea and oat sheet broken into tiny crumbles for rapid-fire rewards.",
   "kind": "treat",
@@ -71,5 +73,12 @@
       ]
     }
   ],
-  "image_prompt": "A pile of small brown crumbles with green flecks beside a broken baked sheet."
+  "image_prompt": "A pile of small brown crumbles with green flecks beside a broken baked sheet.",
+  "image": {
+    "url": "content/images/recipes/beef_pea_training_crumbles.78edcb5ff78c.webp",
+    "license": "ai_illustration",
+    "generator": "Google Flow",
+    "terms_url": "https://support.google.com/flow/answer/16353333",
+    "generated_on": "2026-12-25"
+  }
 }

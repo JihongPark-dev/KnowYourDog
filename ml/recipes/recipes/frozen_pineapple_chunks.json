@@ -1,6 +1,8 @@
 {
   "id": "frozen_pineapple_chunks",
-  "status": "draft",
+  "status": "verified",
+  "reviewed_by": "JihongPark-dev (owner sign-off after automated safety checks D-019 and image review D-031)",
+  "reviewed_on": "2026-12-29",
   "title": "Frozen pineapple chunks",
   "summary": "Fresh pineapple cut into small chunks and frozen, a simple sweet summer bite.",
   "kind": "treat",
@@ -46,5 +48,12 @@
       ]
     }
   ],
-  "image_prompt": "Small golden pineapple chunks with a frosty surface, piled in a small bowl."
+  "image_prompt": "Small golden pineapple chunks with a frosty surface, piled in a small bowl.",
+  "image": {
+    "url": "content/images/recipes/frozen_pineapple_chunks.746bd4cd1abc.webp",
+    "license": "ai_illustration",
+    "generator": "Google Flow",
+    "terms_url": "https://support.google.com/flow/answer/16353333",
+    "generated_on": "2026-12-25"
+  }
 }

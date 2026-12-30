@@ -1,6 +1,8 @@
 {
   "id": "steamed_egg_pea_training_cubes",
-  "status": "draft",
+  "status": "verified",
+  "reviewed_by": "JihongPark-dev (owner sign-off after automated safety checks D-019 and image review D-031)",
+  "reviewed_on": "2026-12-29",
   "title": "Steamed egg & pea training cubes",
   "summary": "Silky steamed egg set with a few peas and cut into small soft cubes; plain and gentle.",
   "kind": "treat",
@@ -68,5 +70,12 @@
       ]
     }
   ],
-  "image_prompt": "Soft pale-yellow cubes dotted with green peas on a small white plate."
+  "image_prompt": "Soft pale-yellow cubes dotted with green peas on a small white plate.",
+  "image": {
+    "url": "content/images/recipes/steamed_egg_pea_training_cubes.45ae3fa14d92.webp",
+    "license": "ai_illustration",
+    "generator": "Google Flow",
+    "terms_url": "https://support.google.com/flow/answer/16353333",
+    "generated_on": "2026-12-25"
+  }
 }

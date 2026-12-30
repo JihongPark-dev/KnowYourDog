@@ -1,6 +1,8 @@
 {
   "id": "holiday_turkey_plate",
-  "status": "draft",
+  "status": "verified",
+  "reviewed_by": "JihongPark-dev (owner sign-off after automated safety checks D-019 and image review D-031)",
+  "reviewed_on": "2026-12-29",
   "title": "Holiday turkey plate",
   "summary": "A small festive plate of plain turkey, mashed sweet potato and green beans, for sharing the occasion safely.",
   "kind": "special_meal",
@@ -77,5 +79,12 @@
       ]
     }
   ],
-  "image_prompt": "A small plate with diced white turkey, a scoop of orange mashed sweet potato and short green beans, festive table setting, warm light."
+  "image_prompt": "A small plate with diced white turkey, a scoop of orange mashed sweet potato and short green beans, festive table setting, warm light.",
+  "image": {
+    "url": "content/images/recipes/holiday_turkey_plate.8d50c8b9d7b3.webp",
+    "license": "ai_illustration",
+    "generator": "Google Flow",
+    "terms_url": "https://support.google.com/flow/answer/16353333",
+    "generated_on": "2026-12-25"
+  }
 }

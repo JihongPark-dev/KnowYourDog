@@ -1,6 +1,8 @@
 {
   "id": "harvest_turkey_brussels_plate",
-  "status": "draft",
+  "status": "verified",
+  "reviewed_by": "JihongPark-dev (owner sign-off after automated safety checks D-019 and image review D-031)",
+  "reviewed_on": "2026-12-29",
   "title": "Harvest turkey, squash & sprouts plate",
   "summary": "Turkey with roasted squash, a couple of sprouts and apple bits, a fall harvest plate served occasionally in place of part of a meal.",
   "kind": "special_meal",
@@ -82,5 +84,12 @@
       ]
     }
   ],
-  "image_prompt": "An autumn plate of diced turkey, roasted orange squash cubes, quartered Brussels sprouts and small apple pieces."
+  "image_prompt": "An autumn plate of diced turkey, roasted orange squash cubes, quartered Brussels sprouts and small apple pieces.",
+  "image": {
+    "url": "content/images/recipes/harvest_turkey_brussels_plate.3025b2fe7c6d.webp",
+    "license": "ai_illustration",
+    "generator": "Google Flow",
+    "terms_url": "https://support.google.com/flow/answer/16353333",
+    "generated_on": "2026-12-25"
+  }
 }

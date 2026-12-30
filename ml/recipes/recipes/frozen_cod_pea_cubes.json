@@ -1,6 +1,8 @@
 {
   "id": "frozen_cod_pea_cubes",
-  "status": "draft",
+  "status": "verified",
+  "reviewed_by": "JihongPark-dev (owner sign-off after automated safety checks D-019 and image review D-031)",
+  "reviewed_on": "2026-12-29",
   "title": "Frozen cod & pea cubes",
   "summary": "Flaked white fish and green peas set in their own cooking water and frozen into savoury cubes.",
   "kind": "treat",
@@ -68,5 +70,12 @@
       ]
     }
   ],
-  "image_prompt": "Ice cubes with white flakes of fish and whole green peas frozen inside, on a pale tray."
+  "image_prompt": "Ice cubes with white flakes of fish and whole green peas frozen inside, on a pale tray.",
+  "image": {
+    "url": "content/images/recipes/frozen_cod_pea_cubes.fa70dc607ae7.webp",
+    "license": "ai_illustration",
+    "generator": "Google Flow",
+    "terms_url": "https://support.google.com/flow/answer/16353333",
+    "generated_on": "2026-12-25"
+  }
 }

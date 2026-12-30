@@ -1,6 +1,8 @@
 {
   "id": "zucchini_ribbon_salad_topper",
-  "status": "draft",
+  "status": "verified",
+  "reviewed_by": "JihongPark-dev (owner sign-off after automated safety checks D-019 and image review D-031)",
+  "reviewed_on": "2026-12-29",
   "title": "Zucchini & carrot ribbon salad",
   "summary": "Thin raw ribbons of zucchini, carrot and cucumber, chopped short and spooned over a meal.",
   "kind": "topper",
@@ -65,5 +67,12 @@
       ]
     }
   ],
-  "image_prompt": "A small heap of thin green zucchini, orange carrot and pale cucumber ribbons, cut short."
+  "image_prompt": "A small heap of thin green zucchini, orange carrot and pale cucumber ribbons, cut short.",
+  "image": {
+    "url": "content/images/recipes/zucchini_ribbon_salad_topper.2958a06ebd97.webp",
+    "license": "ai_illustration",
+    "generator": "Google Flow",
+    "terms_url": "https://support.google.com/flow/answer/16353333",
+    "generated_on": "2026-12-25"
+  }
 }

@@ -1,6 +1,8 @@
 {
   "id": "frozen_peas_and_carrots_cups",
-  "status": "draft",
+  "status": "verified",
+  "reviewed_by": "JihongPark-dev (owner sign-off after automated safety checks D-019 and image review D-031)",
+  "reviewed_on": "2026-12-29",
   "title": "Frozen peas & carrots cups",
   "summary": "Mini muffin-tin cups of green peas and diced carrot set in ice.",
   "kind": "treat",
@@ -66,5 +68,12 @@
       ]
     }
   ],
-  "image_prompt": "Round ice pucks packed with green peas and little orange carrot cubes, popped out of a mini muffin tin."
+  "image_prompt": "Round ice pucks packed with green peas and little orange carrot cubes, popped out of a mini muffin tin.",
+  "image": {
+    "url": "content/images/recipes/frozen_peas_and_carrots_cups.acc8f9bd8867.webp",
+    "license": "ai_illustration",
+    "generator": "Google Flow",
+    "terms_url": "https://support.google.com/flow/answer/16353333",
+    "generated_on": "2026-12-25"
+  }
 }

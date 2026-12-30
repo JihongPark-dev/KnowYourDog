@@ -1,6 +1,8 @@
 {
   "id": "apple_celery_crunch",
-  "status": "draft",
+  "status": "verified",
+  "reviewed_by": "JihongPark-dev (owner sign-off after automated safety checks D-019 and image review D-031)",
+  "reviewed_on": "2026-12-29",
   "title": "Apple, celery & carrot crunch",
   "summary": "Crisp slices of apple, celery and carrot for a crunchy snack.",
   "kind": "treat",
@@ -66,5 +68,12 @@
       ]
     }
   ],
-  "image_prompt": "Thin crisp apple slices with celery and carrot sticks arranged on a small plate, clean bright background."
+  "image_prompt": "Thin crisp apple slices with celery and carrot sticks arranged on a small plate, clean bright background.",
+  "image": {
+    "url": "content/images/recipes/apple_celery_crunch.7ea203e70f5b.webp",
+    "license": "ai_illustration",
+    "generator": "Google Flow",
+    "terms_url": "https://support.google.com/flow/answer/16353333",
+    "generated_on": "2026-12-25"
+  }
 }

@@ -1,6 +1,8 @@
 {
   "id": "oven_dried_peach_slices",
-  "status": "draft",
+  "status": "verified",
+  "reviewed_by": "JihongPark-dev (owner sign-off after automated safety checks D-019 and image review D-031)",
+  "reviewed_on": "2026-12-29",
   "title": "Oven-dried peach slices",
   "summary": "Fresh peach slices dried low until chewy, an occasional summery treat.",
   "kind": "treat",
@@ -47,5 +49,12 @@
       ]
     }
   ],
-  "image_prompt": "Wrinkled golden-orange dried peach slices in a small glass jar and on a linen cloth, summer daylight."
+  "image_prompt": "Wrinkled golden-orange dried peach slices in a small glass jar and on a linen cloth, summer daylight.",
+  "image": {
+    "url": "content/images/recipes/oven_dried_peach_slices.77430d5a332c.webp",
+    "license": "ai_illustration",
+    "generator": "Google Flow",
+    "terms_url": "https://support.google.com/flow/answer/16353333",
+    "generated_on": "2026-12-25"
+  }
 }

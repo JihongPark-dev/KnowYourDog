@@ -1,6 +1,8 @@
 {
   "id": "beef_eggplant_rice_bowl",
-  "status": "draft",
+  "status": "verified",
+  "reviewed_by": "JihongPark-dev (owner sign-off after automated safety checks D-019 and image review D-031)",
+  "reviewed_on": "2026-12-29",
   "title": "Beef, eggplant & rice bowl",
   "summary": "An occasional special dinner of lean beef, soft peeled eggplant and white rice.",
   "kind": "special_meal",
@@ -70,5 +72,12 @@
       ]
     }
   ],
-  "image_prompt": "A wide bowl of crumbled browned beef mixed with white rice and soft pale eggplant cubes on a wooden table."
+  "image_prompt": "A wide bowl of crumbled browned beef mixed with white rice and soft pale eggplant cubes on a wooden table.",
+  "image": {
+    "url": "content/images/recipes/beef_eggplant_rice_bowl.5a41c5fbf1b5.webp",
+    "license": "ai_illustration",
+    "generator": "Google Flow",
+    "terms_url": "https://support.google.com/flow/answer/16353333",
+    "generated_on": "2026-12-25"
+  }
 }

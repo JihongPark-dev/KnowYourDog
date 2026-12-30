@@ -1,6 +1,8 @@
 {
   "id": "cucumber_shrimp_rounds",
-  "status": "draft",
+  "status": "verified",
+  "reviewed_by": "JihongPark-dev (owner sign-off after automated safety checks D-019 and image review D-031)",
+  "reviewed_on": "2026-12-29",
   "title": "Cucumber rounds with shrimp",
   "summary": "Cool cucumber slices, each topped with a tiny piece of cooked shrimp, for a light special snack.",
   "kind": "treat",
@@ -60,5 +62,12 @@
       ]
     }
   ],
-  "image_prompt": "Thin pale green cucumber rounds each topped with a small pink piece of shrimp, on a white plate."
+  "image_prompt": "Thin pale green cucumber rounds each topped with a small pink piece of shrimp, on a white plate.",
+  "image": {
+    "url": "content/images/recipes/cucumber_shrimp_rounds.9a075ff3e697.webp",
+    "license": "ai_illustration",
+    "generator": "Google Flow",
+    "terms_url": "https://support.google.com/flow/answer/16353333",
+    "generated_on": "2026-12-25"
+  }
 }

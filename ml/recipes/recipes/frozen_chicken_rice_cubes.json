@@ -1,6 +1,8 @@
 {
   "id": "frozen_chicken_rice_cubes",
-  "status": "draft",
+  "status": "verified",
+  "reviewed_by": "JihongPark-dev (owner sign-off after automated safety checks D-019 and image review D-031)",
+  "reviewed_on": "2026-12-29",
   "title": "Frozen chicken & rice cubes",
   "summary": "Plain chicken and white rice frozen in small cubes, ready to thaw a few at a time.",
   "kind": "topper",
@@ -78,5 +80,12 @@
       ]
     }
   ],
-  "image_prompt": "An ice cube tray filled with pale cubes of shredded chicken and white rice, a few cubes on a small plate."
+  "image_prompt": "An ice cube tray filled with pale cubes of shredded chicken and white rice, a few cubes on a small plate.",
+  "image": {
+    "url": "content/images/recipes/frozen_chicken_rice_cubes.390dca964361.webp",
+    "license": "ai_illustration",
+    "generator": "Google Flow",
+    "terms_url": "https://support.google.com/flow/answer/16353333",
+    "generated_on": "2026-12-25"
+  }
 }

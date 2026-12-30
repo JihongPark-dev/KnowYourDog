@@ -1,6 +1,8 @@
 {
   "id": "dried_apple_rings",
-  "status": "draft",
+  "status": "verified",
+  "reviewed_by": "JihongPark-dev (owner sign-off after automated safety checks D-019 and image review D-031)",
+  "reviewed_on": "2026-12-29",
   "title": "Dried apple rings",
   "summary": "Thin apple rings, cored and seed-free, dried slowly in the oven into chewy treats.",
   "kind": "treat",
@@ -48,5 +50,12 @@
       ]
     }
   ],
-  "image_prompt": "Pale golden dried apple rings with slightly curled edges stacked on a wooden board, autumn light."
+  "image_prompt": "Pale golden dried apple rings with slightly curled edges stacked on a wooden board, autumn light.",
+  "image": {
+    "url": "content/images/recipes/dried_apple_rings.363f317c3a12.webp",
+    "license": "ai_illustration",
+    "generator": "Google Flow",
+    "terms_url": "https://support.google.com/flow/answer/16353333",
+    "generated_on": "2026-12-25"
+  }
 }

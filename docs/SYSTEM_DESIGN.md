@@ -139,8 +139,8 @@ The phone stays the primary copy (local-first); Postgres is the backup and the l
 - **Photos:** dog profile photos upload only if the user turns on "back up photos"; EXIF/GPS stripped first;
   private bucket, path `<household_id>/<dog_id>.jpg`, signed URLs. Scan photos are never uploaded except under the
   separate opt-in training program (AGENTS.md rule).
-- **Local storage migration:** move from the kv-store blobs (`kyd.v1.*`) to SQLite tables with the same shapes,
-  with a one-time migration. Needed for multiple dogs and sync anyway.
+- **Local storage migration:** done (D-037): `lib/db/sqliteStore.ts` keeps the rows in `kyd.db`, `lib/db/userData.ts`
+  copies the old `kyd.v1.*` blobs in once at start-up, screens use `lib/db/hooks.ts`.
 
 No paid sync service (PowerSync, etc.): the tables are few and conflicts are simple. Revisit if that changes.
 

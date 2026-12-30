@@ -1,6 +1,8 @@
 {
   "id": "frozen_blackberry_banana_bites",
-  "status": "draft",
+  "status": "verified",
+  "reviewed_by": "JihongPark-dev (owner sign-off after automated safety checks D-019 and image review D-031)",
+  "reviewed_on": "2026-12-29",
   "title": "Frozen blackberry & banana bites",
   "summary": "Mashed banana with chopped fresh blackberries, spooned into little mounds and frozen.",
   "kind": "treat",
@@ -62,5 +64,12 @@
       ]
     }
   ],
-  "image_prompt": "Small frozen mounds of creamy banana speckled with dark purple blackberry pieces on parchment paper."
+  "image_prompt": "Small frozen mounds of creamy banana speckled with dark purple blackberry pieces on parchment paper.",
+  "image": {
+    "url": "content/images/recipes/frozen_blackberry_banana_bites.8660008d52b1.webp",
+    "license": "ai_illustration",
+    "generator": "Google Flow",
+    "terms_url": "https://support.google.com/flow/answer/16353333",
+    "generated_on": "2026-12-25"
+  }
 }

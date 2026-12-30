@@ -1,6 +1,8 @@
 {
   "id": "senior_turkey_squash_soft_loaf",
-  "status": "draft",
+  "status": "verified",
+  "reviewed_by": "JihongPark-dev (owner sign-off after automated safety checks D-019 and image review D-031)",
+  "reviewed_on": "2026-12-29",
   "title": "Turkey & squash soft loaf cubes",
   "summary": "A tender baked mini loaf of turkey and butternut squash, cut into soft little cubes.",
   "kind": "treat",
@@ -83,5 +85,12 @@
       ]
     }
   ],
-  "image_prompt": "Small soft cubes of a golden turkey and orange squash loaf arranged on a wooden board, a few crumbs around them."
+  "image_prompt": "Small soft cubes of a golden turkey and orange squash loaf arranged on a wooden board, a few crumbs around them.",
+  "image": {
+    "url": "content/images/recipes/senior_turkey_squash_soft_loaf.c8d381170c37.webp",
+    "license": "ai_illustration",
+    "generator": "Google Flow",
+    "terms_url": "https://support.google.com/flow/answer/16353333",
+    "generated_on": "2026-12-25"
+  }
 }

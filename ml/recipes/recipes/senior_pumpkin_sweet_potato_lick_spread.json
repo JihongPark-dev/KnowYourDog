@@ -1,6 +1,8 @@
 {
   "id": "senior_pumpkin_sweet_potato_lick_spread",
-  "status": "draft",
+  "status": "verified",
+  "reviewed_by": "JihongPark-dev (owner sign-off after automated safety checks D-019 and image review D-031)",
+  "reviewed_on": "2026-12-29",
   "title": "Pumpkin & sweet potato lick-mat spread",
   "summary": "A smooth orange spread of pumpkin and sweet potato, thin enough to spread across a lick mat.",
   "kind": "treat",
@@ -65,5 +67,12 @@
       ]
     }
   ],
-  "image_prompt": "A smooth orange purée spread thinly across a textured rubber lick mat, close-up, bright kitchen counter."
+  "image_prompt": "A smooth orange purée spread thinly across a textured rubber lick mat, close-up, bright kitchen counter.",
+  "image": {
+    "url": "content/images/recipes/senior_pumpkin_sweet_potato_lick_spread.51d61875684a.webp",
+    "license": "ai_illustration",
+    "generator": "Google Flow",
+    "terms_url": "https://support.google.com/flow/answer/16353333",
+    "generated_on": "2026-12-25"
+  }
 }

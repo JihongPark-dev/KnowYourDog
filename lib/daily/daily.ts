@@ -29,6 +29,29 @@ export function tipForDay(tips: TrainingTip[], date: Date, opts: { stage?: LifeS
   return itemForDay(pool, date, opts.offset ?? 0);
 }
 
+/**
+ * The featured item for a period of `days` local days (D-036: a recipe card every few days). Every day in the same
+ * period gives the same item; periods are counted from the local-day epoch, so they don't depend on install date.
+ */
+export function itemForPeriod<T>(items: readonly T[], date: Date, days: number, offset = 0): T | undefined {
+  if (items.length === 0) return undefined;
+  const period = Math.floor(localDayNumber(date) / Math.max(1, Math.floor(days)));
+  return items[mod(period + offset, items.length)];
+}
+
+/** Days between featured recipes (D-036); the owner may switch this to 7 (weekly). */
+export const RECIPE_EVERY_DAYS = 3;
+
+/** The featured recipe for this period, for the dog's life stage when known (recipes for any stage otherwise). */
+export function recipeForPeriod<R extends { life_stages: readonly string[] }>(
+  recipes: readonly R[],
+  date: Date,
+  opts: { stage?: string; days?: number; offset?: number } = {},
+): R | undefined {
+  const pool = opts.stage ? recipes.filter((r) => r.life_stages.includes(opts.stage!)) : recipes;
+  return itemForPeriod(pool, date, opts.days ?? RECIPE_EVERY_DAYS, opts.offset ?? 0);
+}
+
 /** Deterministic number in [0, 1) for a day (integer hash), so the breed choice looks random but is stable. */
 export function dayFraction(day: number): number {
   let x = (day | 0) ^ 0x9e3779b9;

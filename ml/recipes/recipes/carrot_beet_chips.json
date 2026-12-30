@@ -1,6 +1,8 @@
 {
   "id": "carrot_beet_chips",
-  "status": "draft",
+  "status": "verified",
+  "reviewed_by": "JihongPark-dev (owner sign-off after automated safety checks D-019 and image review D-031)",
+  "reviewed_on": "2026-12-29",
   "title": "Carrot & beet chips",
   "summary": "Thin carrot coins with a few beet slices, oven-dried into colorful crunchy chips.",
   "kind": "treat",
@@ -63,5 +65,12 @@
       ]
     }
   ],
-  "image_prompt": "Crinkly orange carrot chips mixed with a few deep magenta beet chips on a wooden board, autumn light."
+  "image_prompt": "Crinkly orange carrot chips mixed with a few deep magenta beet chips on a wooden board, autumn light.",
+  "image": {
+    "url": "content/images/recipes/carrot_beet_chips.c0678250e81e.webp",
+    "license": "ai_illustration",
+    "generator": "Google Flow",
+    "terms_url": "https://support.google.com/flow/answer/16353333",
+    "generated_on": "2026-12-25"
+  }
 }

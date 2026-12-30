@@ -1,6 +1,8 @@
 {
   "id": "baked_oat_pumpkin_crumble",
-  "status": "draft",
+  "status": "verified",
+  "reviewed_by": "JihongPark-dev (owner sign-off after automated safety checks D-019 and image review D-031)",
+  "reviewed_on": "2026-12-29",
   "title": "Baked oat & pumpkin crumble",
   "summary": "Oats and pumpkin baked into a dry, crumbly topping to scatter over food for a little crunch.",
   "kind": "topper",
@@ -62,5 +64,12 @@
       ]
     }
   ],
-  "image_prompt": "Golden, crumbly baked oat and pumpkin clusters scattered on a baking tray."
+  "image_prompt": "Golden, crumbly baked oat and pumpkin clusters scattered on a baking tray.",
+  "image": {
+    "url": "content/images/recipes/baked_oat_pumpkin_crumble.94b27d12bdb8.webp",
+    "license": "ai_illustration",
+    "generator": "Google Flow",
+    "terms_url": "https://support.google.com/flow/answer/16353333",
+    "generated_on": "2026-12-25"
+  }
 }

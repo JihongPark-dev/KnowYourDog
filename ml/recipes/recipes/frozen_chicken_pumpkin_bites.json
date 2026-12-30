@@ -1,6 +1,8 @@
 {
   "id": "frozen_chicken_pumpkin_bites",
-  "status": "draft",
+  "status": "verified",
+  "reviewed_by": "JihongPark-dev (owner sign-off after automated safety checks D-019 and image review D-031)",
+  "reviewed_on": "2026-12-29",
   "title": "Frozen chicken & pumpkin bites",
   "summary": "Blended chicken and pumpkin frozen in tiny molds for a cool, plain treat.",
   "kind": "treat",
@@ -77,5 +79,12 @@
       ]
     }
   ],
-  "image_prompt": "Tiny frozen orange paw-shaped bites popped out of a silicone mold onto a cold plate, summer light."
+  "image_prompt": "Tiny frozen orange paw-shaped bites popped out of a silicone mold onto a cold plate, summer light.",
+  "image": {
+    "url": "content/images/recipes/frozen_chicken_pumpkin_bites.3055f32c50c6.webp",
+    "license": "ai_illustration",
+    "generator": "Google Flow",
+    "terms_url": "https://support.google.com/flow/answer/16353333",
+    "generated_on": "2026-12-25"
+  }
 }

@@ -1,6 +1,8 @@
 {
   "id": "chicken_rice_radish_lettuce_cups",
-  "status": "draft",
+  "status": "verified",
+  "reviewed_by": "JihongPark-dev (owner sign-off after automated safety checks D-019 and image review D-031)",
+  "reviewed_on": "2026-12-29",
   "title": "Chicken & radish lettuce cups",
   "summary": "Crisp lettuce cups of chicken, rice, cucumber and a little radish, a cool summer plate served now and then as part of a meal.",
   "kind": "special_meal",
@@ -87,5 +89,12 @@
       ]
     }
   ],
-  "image_prompt": "Pale green lettuce cups filled with diced chicken, white rice, cucumber and tiny white radish pieces, on a summer table."
+  "image_prompt": "Pale green lettuce cups filled with diced chicken, white rice, cucumber and tiny white radish pieces, on a summer table.",
+  "image": {
+    "url": "content/images/recipes/chicken_rice_radish_lettuce_cups.f880cce5b7b2.webp",
+    "license": "ai_illustration",
+    "generator": "Google Flow",
+    "terms_url": "https://support.google.com/flow/answer/16353333",
+    "generated_on": "2026-12-25"
+  }
 }

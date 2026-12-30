@@ -1,6 +1,8 @@
 {
   "id": "chicken_training_bites",
-  "status": "draft",
+  "status": "verified",
+  "reviewed_by": "JihongPark-dev (owner sign-off after automated safety checks D-019 and image review D-031)",
+  "reviewed_on": "2026-12-29",
   "title": "Chicken training bites",
   "summary": "Tiny soft cubes of plain cooked chicken, lightly baked so they are easy to carry on walks and training sessions.",
   "kind": "treat",
@@ -53,5 +55,12 @@
       ]
     }
   ],
-  "image_prompt": "A small pile of tiny pale-golden chicken cubes in a treat pouch and on a wooden surface, soft daylight."
+  "image_prompt": "A small pile of tiny pale-golden chicken cubes in a treat pouch and on a wooden surface, soft daylight.",
+  "image": {
+    "url": "content/images/recipes/chicken_training_bites.d76b420e6760.webp",
+    "license": "ai_illustration",
+    "generator": "Google Flow",
+    "terms_url": "https://support.google.com/flow/answer/16353333",
+    "generated_on": "2026-12-25"
+  }
 }

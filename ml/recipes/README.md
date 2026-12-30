@@ -74,7 +74,7 @@ Rules (enforced by `check`; the app test `tests/recipes.test.ts` re-checks the b
 - **Workflow:** generate in the tool (1:1) → save originals as `ml/recipes/images_raw/<id>.png` (pilot: `<id>__<style>.png`)
   (git-ignored) → review each image: only the listed ingredients visible, nothing that looks like a toxic food
   (grapes/raisins, chocolate, onion), no text or watermark, shape matches the recipe (cookie, cube, mash, ...) →
-  processed web images (later step) → `image` record in the recipe.
+  app-size images + `image` records: `python -m kyd_ml.content_images build --set recipes --records` (D-036).
 - **Before shipping:** confirm the generator's terms allow commercial use in an app; save that URL in
   `terms_url`. If not allowed, re-run the same prompts in a tool that allows it.
 - Enums: `kind` treat / topper / special_meal; `life_stages` puppy / adult / senior; `yield.unit` bite / piece /

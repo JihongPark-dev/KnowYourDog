@@ -1,6 +1,8 @@
 {
   "id": "blackberry_oat_thumbprints",
-  "status": "draft",
+  "status": "verified",
+  "reviewed_by": "JihongPark-dev (owner sign-off after automated safety checks D-019 and image review D-031)",
+  "reviewed_on": "2026-12-29",
   "title": "Blackberry oat thumbprint cookies",
   "summary": "Little oat cookies with a thumb-pressed dip, each holding a single fresh blackberry.",
   "kind": "treat",
@@ -84,5 +86,12 @@
       ]
     }
   ],
-  "image_prompt": "Round oat thumbprint cookies, each with a glossy dark blackberry half in the centre, on a cooling rack."
+  "image_prompt": "Round oat thumbprint cookies, each with a glossy dark blackberry half in the centre, on a cooling rack.",
+  "image": {
+    "url": "content/images/recipes/blackberry_oat_thumbprints.631c3ccf35ea.webp",
+    "license": "ai_illustration",
+    "generator": "Google Flow",
+    "terms_url": "https://support.google.com/flow/answer/16353333",
+    "generated_on": "2026-12-25"
+  }
 }

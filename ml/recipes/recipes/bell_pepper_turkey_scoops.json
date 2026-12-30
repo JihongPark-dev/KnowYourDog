@@ -1,6 +1,8 @@
 {
   "id": "bell_pepper_turkey_scoops",
-  "status": "draft",
+  "status": "verified",
+  "reviewed_by": "JihongPark-dev (owner sign-off after automated safety checks D-019 and image review D-031)",
+  "reviewed_on": "2026-12-29",
   "title": "Bell pepper scoops with turkey",
   "summary": "Small curved pieces of sweet pepper used as scoops for shredded plain turkey.",
   "kind": "treat",
@@ -60,5 +62,12 @@
       ]
     }
   ],
-  "image_prompt": "Small red and yellow pepper squares each holding a little pile of shredded turkey."
+  "image_prompt": "Small red and yellow pepper squares each holding a little pile of shredded turkey.",
+  "image": {
+    "url": "content/images/recipes/bell_pepper_turkey_scoops.844b752def1b.webp",
+    "license": "ai_illustration",
+    "generator": "Google Flow",
+    "terms_url": "https://support.google.com/flow/answer/16353333",
+    "generated_on": "2026-12-25"
+  }
 }

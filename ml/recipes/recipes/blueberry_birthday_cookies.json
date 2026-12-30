@@ -1,6 +1,8 @@
 {
   "id": "blueberry_birthday_cookies",
-  "status": "draft",
+  "status": "verified",
+  "reviewed_by": "JihongPark-dev (owner sign-off after automated safety checks D-019 and image review D-031)",
+  "reviewed_on": "2026-12-29",
   "title": "Blueberry birthday cookies",
   "summary": "Soft-baked banana and oat cookies dotted with blueberries for a birthday treat.",
   "kind": "treat",
@@ -81,5 +83,12 @@
       ]
     }
   ],
-  "image_prompt": "Small round golden oat cookies studded with blueberries on a cooling rack, festive and bright."
+  "image_prompt": "Small round golden oat cookies studded with blueberries on a cooling rack, festive and bright.",
+  "image": {
+    "url": "content/images/recipes/blueberry_birthday_cookies.9457384a9999.webp",
+    "license": "ai_illustration",
+    "generator": "Google Flow",
+    "terms_url": "https://support.google.com/flow/answer/16353333",
+    "generated_on": "2026-12-25"
+  }
 }

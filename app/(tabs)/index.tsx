@@ -2,18 +2,19 @@ import { router } from 'expo-router';
 import { Image, Pressable, ScrollView, StyleSheet, Text, View } from 'react-native';
 
 import { Card, SectionTitle, useColors } from '@/components/ui';
-import { ageInMonths, breedSummary, DEFAULT_DOG, formatAge, type DogProfile } from '@/lib/dog';
-import { DEFAULT_ROUTINE, slotsFor, type DayLog, type Routine, type TaskKind } from '@/lib/routine';
-import { KEYS, todayIso, usePersistentState } from '@/lib/storage';
+import { ageInMonths, breedSummary, formatAge } from '@/lib/dog';
+import { slotsFor, type Routine, type TaskKind } from '@/lib/routine';
+import { useDayLog, useDog, useRoutine } from '@/lib/db/hooks';
+import { todayIso } from '@/lib/storage';
 
 const EMOJI: Record<TaskKind, string> = { meal: '🍖', walk: '🦮', play: '🎾' };
 
 export default function TodayScreen() {
   const c = useColors();
   const today = todayIso();
-  const [dog] = usePersistentState<DogProfile>(KEYS.dog, DEFAULT_DOG);
-  const [routine, setRoutine] = usePersistentState<Routine>(KEYS.routine, DEFAULT_ROUTINE);
-  const [log, setLog] = usePersistentState<DayLog>(KEYS.day(today), {});
+  const [dog] = useDog();
+  const [routine, setRoutine] = useRoutine();
+  const [log, setLog] = useDayLog(today);
 
   const slots = slotsFor(routine);
   const done = slots.filter((s) => log[s.id]).length;

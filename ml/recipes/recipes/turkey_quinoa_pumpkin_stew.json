@@ -1,6 +1,8 @@
 {
   "id": "turkey_quinoa_pumpkin_stew",
-  "status": "draft",
+  "status": "verified",
+  "reviewed_by": "JihongPark-dev (owner sign-off after automated safety checks D-019 and image review D-031)",
+  "reviewed_on": "2026-12-29",
   "title": "Turkey, quinoa & pumpkin stew",
   "summary": "Turkey and zucchini simmered with quinoa and stirred through with pumpkin for a cosy winter bowl.",
   "kind": "special_meal",
@@ -87,5 +89,12 @@
       ]
     }
   ],
-  "image_prompt": "A cosy bowl of shredded turkey, fluffy quinoa and golden pumpkin with green zucchini cubes."
+  "image_prompt": "A cosy bowl of shredded turkey, fluffy quinoa and golden pumpkin with green zucchini cubes.",
+  "image": {
+    "url": "content/images/recipes/turkey_quinoa_pumpkin_stew.206f63de9c7c.webp",
+    "license": "ai_illustration",
+    "generator": "Google Flow",
+    "terms_url": "https://support.google.com/flow/answer/16353333",
+    "generated_on": "2026-12-25"
+  }
 }

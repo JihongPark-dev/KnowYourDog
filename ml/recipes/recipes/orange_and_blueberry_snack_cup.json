@@ -1,6 +1,8 @@
 {
   "id": "orange_and_blueberry_snack_cup",
-  "status": "draft",
+  "status": "verified",
+  "reviewed_by": "JihongPark-dev (owner sign-off after automated safety checks D-019 and image review D-031)",
+  "reviewed_on": "2026-12-29",
   "title": "Orange & blueberry snack cup",
   "summary": "Fresh blueberries with a small piece of peeled orange in each little cup.",
   "kind": "treat",
@@ -61,5 +63,12 @@
       ]
     }
   ],
-  "image_prompt": "A small cup of fresh blueberries with a few bright orange segment pieces on top."
+  "image_prompt": "A small cup of fresh blueberries with a few bright orange segment pieces on top.",
+  "image": {
+    "url": "content/images/recipes/orange_and_blueberry_snack_cup.dd6767852bbf.webp",
+    "license": "ai_illustration",
+    "generator": "Google Flow",
+    "terms_url": "https://support.google.com/flow/answer/16353333",
+    "generated_on": "2026-12-25"
+  }
 }

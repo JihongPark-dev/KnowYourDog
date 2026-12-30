@@ -1,6 +1,8 @@
 {
   "id": "cod_training_crisps",
-  "status": "draft",
+  "status": "verified",
+  "reviewed_by": "JihongPark-dev (owner sign-off after automated safety checks D-019 and image review D-031)",
+  "reviewed_on": "2026-12-29",
   "title": "Cod training crisps",
   "summary": "Thin baked crisps of plain cod and oats, broken into small crunchy training pieces.",
   "kind": "treat",
@@ -69,5 +71,12 @@
       ]
     }
   ],
-  "image_prompt": "Thin pale golden fish crisps snapped into small pieces on a baking tray, bright daylight."
+  "image_prompt": "Thin pale golden fish crisps snapped into small pieces on a baking tray, bright daylight.",
+  "image": {
+    "url": "content/images/recipes/cod_training_crisps.8b95772802b7.webp",
+    "license": "ai_illustration",
+    "generator": "Google Flow",
+    "terms_url": "https://support.google.com/flow/answer/16353333",
+    "generated_on": "2026-12-25"
+  }
 }

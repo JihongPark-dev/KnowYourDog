@@ -1,6 +1,8 @@
 {
   "id": "beef_dried_soft_training_cubes",
-  "status": "draft",
+  "status": "verified",
+  "reviewed_by": "JihongPark-dev (owner sign-off after automated safety checks D-019 and image review D-031)",
+  "reviewed_on": "2026-12-29",
   "title": "Dried-soft beef training cubes",
   "summary": "Plain lean beef cooked as a thin patty, cut tiny and gently dried so the cubes stay chewy and pocket-friendly.",
   "kind": "treat",
@@ -48,5 +50,12 @@
       ]
     }
   ],
-  "image_prompt": "Small dark-brown beef cubes scattered on a wire rack, slightly glossy and firm."
+  "image_prompt": "Small dark-brown beef cubes scattered on a wire rack, slightly glossy and firm.",
+  "image": {
+    "url": "content/images/recipes/beef_dried_soft_training_cubes.ac90b12f5d3c.webp",
+    "license": "ai_illustration",
+    "generator": "Google Flow",
+    "terms_url": "https://support.google.com/flow/answer/16353333",
+    "generated_on": "2026-12-25"
+  }
 }

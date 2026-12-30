@@ -1,6 +1,8 @@
 {
   "id": "cod_pea_cilantro_flakes",
-  "status": "draft",
+  "status": "verified",
+  "reviewed_by": "JihongPark-dev (owner sign-off after automated safety checks D-019 and image review D-031)",
+  "reviewed_on": "2026-12-29",
   "title": "Cod flakes with peas & cilantro",
   "summary": "Mild white cod flakes with soft green peas and a few cilantro leaves.",
   "kind": "topper",
@@ -80,5 +82,12 @@
       ]
     }
   ],
-  "image_prompt": "Flaky white cod with bright green peas and a few cilantro leaves in a small dish."
+  "image_prompt": "Flaky white cod with bright green peas and a few cilantro leaves in a small dish.",
+  "image": {
+    "url": "content/images/recipes/cod_pea_cilantro_flakes.993640a2c2d2.webp",
+    "license": "ai_illustration",
+    "generator": "Google Flow",
+    "terms_url": "https://support.google.com/flow/answer/16353333",
+    "generated_on": "2026-12-25"
+  }
 }

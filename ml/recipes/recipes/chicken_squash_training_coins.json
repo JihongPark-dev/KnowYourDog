@@ -1,6 +1,8 @@
 {
   "id": "chicken_squash_training_coins",
-  "status": "draft",
+  "status": "verified",
+  "reviewed_by": "JihongPark-dev (owner sign-off after automated safety checks D-019 and image review D-031)",
+  "reviewed_on": "2026-12-29",
   "title": "Chicken & butternut training coins",
   "summary": "Little flat coins of chicken and butternut squash, baked until just firm for training pockets.",
   "kind": "treat",
@@ -73,5 +75,12 @@
       ]
     }
   ],
-  "image_prompt": "Small round golden coins in rows on a baking tray, one broken in half."
+  "image_prompt": "Small round golden coins in rows on a baking tray, one broken in half.",
+  "image": {
+    "url": "content/images/recipes/chicken_squash_training_coins.d05399db2f78.webp",
+    "license": "ai_illustration",
+    "generator": "Google Flow",
+    "terms_url": "https://support.google.com/flow/answer/16353333",
+    "generated_on": "2026-12-25"
+  }
 }

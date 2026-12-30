@@ -1,6 +1,8 @@
 {
   "id": "dried_pear_chips",
-  "status": "draft",
+  "status": "verified",
+  "reviewed_by": "JihongPark-dev (owner sign-off after automated safety checks D-019 and image review D-031)",
+  "reviewed_on": "2026-12-29",
   "title": "Oven-dried pear chips",
   "summary": "Thin pear slices dried slowly in a low oven into small crisp chips, with nothing added.",
   "kind": "treat",
@@ -51,5 +53,12 @@
       ]
     }
   ],
-  "image_prompt": "Thin pale-gold dried pear chips with a star-shaped core outline, scattered on parchment paper."
+  "image_prompt": "Thin pale-gold dried pear chips with a star-shaped core outline, scattered on parchment paper.",
+  "image": {
+    "url": "content/images/recipes/dried_pear_chips.f083e57e20c1.webp",
+    "license": "ai_illustration",
+    "generator": "Google Flow",
+    "terms_url": "https://support.google.com/flow/answer/16353333",
+    "generated_on": "2026-12-25"
+  }
 }

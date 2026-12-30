@@ -1,6 +1,8 @@
 {
   "id": "turkey_jerky_strips",
-  "status": "draft",
+  "status": "verified",
+  "reviewed_by": "JihongPark-dev (owner sign-off after automated safety checks D-019 and image review D-031)",
+  "reviewed_on": "2026-12-29",
   "title": "Turkey jerky strips",
   "summary": "Roasted turkey breast sliced thin and dried in a low oven into pale, chewy strips.",
   "kind": "treat",
@@ -47,5 +49,12 @@
       ]
     }
   ],
-  "image_prompt": "Pale golden turkey jerky strips fanned out on parchment paper in soft daylight."
+  "image_prompt": "Pale golden turkey jerky strips fanned out on parchment paper in soft daylight.",
+  "image": {
+    "url": "content/images/recipes/turkey_jerky_strips.0c7c2a893fd8.webp",
+    "license": "ai_illustration",
+    "generator": "Google Flow",
+    "terms_url": "https://support.google.com/flow/answer/16353333",
+    "generated_on": "2026-12-25"
+  }
 }

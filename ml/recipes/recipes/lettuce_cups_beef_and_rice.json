@@ -1,6 +1,8 @@
 {
   "id": "lettuce_cups_beef_and_rice",
-  "status": "draft",
+  "status": "verified",
+  "reviewed_by": "JihongPark-dev (owner sign-off after automated safety checks D-019 and image review D-031)",
+  "reviewed_on": "2026-12-29",
   "title": "Mini lettuce cups with beef & rice",
   "summary": "Small lettuce cups filled with crumbled plain beef and soft rice, chopped up just before serving.",
   "kind": "treat",
@@ -72,5 +74,12 @@
       ]
     }
   ],
-  "image_prompt": "Tiny pale green lettuce cups filled with crumbled brown beef and white rice, on a simple plate."
+  "image_prompt": "Tiny pale green lettuce cups filled with crumbled brown beef and white rice, on a simple plate.",
+  "image": {
+    "url": "content/images/recipes/lettuce_cups_beef_and_rice.867ce6c5e93d.webp",
+    "license": "ai_illustration",
+    "generator": "Google Flow",
+    "terms_url": "https://support.google.com/flow/answer/16353333",
+    "generated_on": "2026-12-25"
+  }
 }

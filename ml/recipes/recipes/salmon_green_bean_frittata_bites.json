@@ -1,6 +1,8 @@
 {
   "id": "salmon_green_bean_frittata_bites",
-  "status": "draft",
+  "status": "verified",
+  "reviewed_by": "JihongPark-dev (owner sign-off after automated safety checks D-019 and image review D-031)",
+  "reviewed_on": "2026-12-29",
   "title": "Salmon & green bean frittata bites",
   "summary": "Soft mini frittatas with flaked salmon and finely chopped green beans.",
   "kind": "treat",
@@ -78,5 +80,12 @@
       ]
     }
   ],
-  "image_prompt": "Mini egg bites with pink salmon flakes and small green bean pieces on a white plate."
+  "image_prompt": "Mini egg bites with pink salmon flakes and small green bean pieces on a white plate.",
+  "image": {
+    "url": "content/images/recipes/salmon_green_bean_frittata_bites.ff2d8bad9d87.webp",
+    "license": "ai_illustration",
+    "generator": "Google Flow",
+    "terms_url": "https://support.google.com/flow/answer/16353333",
+    "generated_on": "2026-12-25"
+  }
 }

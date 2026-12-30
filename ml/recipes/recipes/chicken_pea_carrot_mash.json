@@ -1,6 +1,8 @@
 {
   "id": "chicken_pea_carrot_mash",
-  "status": "draft",
+  "status": "verified",
+  "reviewed_by": "JihongPark-dev (owner sign-off after automated safety checks D-019 and image review D-031)",
+  "reviewed_on": "2026-12-29",
   "title": "Chicken, pea & carrot mash",
   "summary": "Soft mashed chicken with peas and carrot, easy to eat for little and older mouths.",
   "kind": "topper",
@@ -72,5 +74,12 @@
       ]
     }
   ],
-  "image_prompt": "Soft mashed shredded chicken with green peas and orange carrot pieces in a small bowl, simple background."
+  "image_prompt": "Soft mashed shredded chicken with green peas and orange carrot pieces in a small bowl, simple background.",
+  "image": {
+    "url": "content/images/recipes/chicken_pea_carrot_mash.734b4f27145d.webp",
+    "license": "ai_illustration",
+    "generator": "Google Flow",
+    "terms_url": "https://support.google.com/flow/answer/16353333",
+    "generated_on": "2026-12-25"
+  }
 }

@@ -1,6 +1,8 @@
 {
   "id": "berry_trio_cup",
-  "status": "draft",
+  "status": "verified",
+  "reviewed_by": "JihongPark-dev (owner sign-off after automated safety checks D-019 and image review D-031)",
+  "reviewed_on": "2026-12-29",
   "title": "Berry trio cup",
   "summary": "A little cup of fresh blueberries, strawberries and blackberries, cut small.",
   "kind": "treat",
@@ -66,5 +68,12 @@
       ]
     }
   ],
-  "image_prompt": "A small bowl of mixed fresh blueberries, quartered strawberries and halved blackberries."
+  "image_prompt": "A small bowl of mixed fresh blueberries, quartered strawberries and halved blackberries.",
+  "image": {
+    "url": "content/images/recipes/berry_trio_cup.e6896c014d4b.webp",
+    "license": "ai_illustration",
+    "generator": "Google Flow",
+    "terms_url": "https://support.google.com/flow/answer/16353333",
+    "generated_on": "2026-12-25"
+  }
 }

@@ -1,6 +1,8 @@
 {
   "id": "sweet_potato_training_cubes",
-  "status": "draft",
+  "status": "verified",
+  "reviewed_by": "JihongPark-dev (owner sign-off after automated safety checks D-019 and image review D-031)",
+  "reviewed_on": "2026-12-29",
   "title": "Sweet potato training cubes",
   "summary": "Small soft cubes of plain steamed sweet potato, a low-calorie training reward.",
   "kind": "treat",
@@ -51,5 +53,12 @@
       ]
     }
   ],
-  "image_prompt": "Small neat orange cubes of steamed sweet potato in a shallow dish, soft daylight."
+  "image_prompt": "Small neat orange cubes of steamed sweet potato in a shallow dish, soft daylight.",
+  "image": {
+    "url": "content/images/recipes/sweet_potato_training_cubes.8d433c62c04f.webp",
+    "license": "ai_illustration",
+    "generator": "Google Flow",
+    "terms_url": "https://support.google.com/flow/answer/16353333",
+    "generated_on": "2026-12-25"
+  }
 }

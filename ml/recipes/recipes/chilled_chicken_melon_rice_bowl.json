@@ -1,6 +1,8 @@
 {
   "id": "chilled_chicken_melon_rice_bowl",
-  "status": "draft",
+  "status": "verified",
+  "reviewed_by": "JihongPark-dev (owner sign-off after automated safety checks D-019 and image review D-031)",
+  "reviewed_on": "2026-12-29",
   "title": "Chilled chicken & melon rice bowl",
   "summary": "A cool summer bowl of chicken and rice with cucumber and a few cantaloupe cubes, for an occasional swap for part of a meal.",
   "kind": "special_meal",
@@ -82,5 +84,12 @@
       ]
     }
   ],
-  "image_prompt": "A chilled bowl of rice and diced chicken topped with pale green cucumber cubes and orange cantaloupe pieces."
+  "image_prompt": "A chilled bowl of rice and diced chicken topped with pale green cucumber cubes and orange cantaloupe pieces.",
+  "image": {
+    "url": "content/images/recipes/chilled_chicken_melon_rice_bowl.9275c51fe0e6.webp",
+    "license": "ai_illustration",
+    "generator": "Google Flow",
+    "terms_url": "https://support.google.com/flow/answer/16353333",
+    "generated_on": "2026-12-25"
+  }
 }

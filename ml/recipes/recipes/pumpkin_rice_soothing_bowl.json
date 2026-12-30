@@ -1,6 +1,8 @@
 {
   "id": "pumpkin_rice_soothing_bowl",
-  "status": "draft",
+  "status": "verified",
+  "reviewed_by": "JihongPark-dev (owner sign-off after automated safety checks D-019 and image review D-031)",
+  "reviewed_on": "2026-12-29",
   "title": "Pumpkin & rice bland bowl",
   "summary": "Plain white rice stirred together with plain pumpkin for a simple, gentle spoonful on top of the usual food.",
   "kind": "topper",
@@ -71,5 +73,12 @@
       ]
     }
   ],
-  "image_prompt": "A small bowl of white rice swirled with bright orange pumpkin purée, soft texture, on a plain kitchen counter."
+  "image_prompt": "A small bowl of white rice swirled with bright orange pumpkin purée, soft texture, on a plain kitchen counter.",
+  "image": {
+    "url": "content/images/recipes/pumpkin_rice_soothing_bowl.0b59709258d7.webp",
+    "license": "ai_illustration",
+    "generator": "Google Flow",
+    "terms_url": "https://support.google.com/flow/answer/16353333",
+    "generated_on": "2026-12-25"
+  }
 }

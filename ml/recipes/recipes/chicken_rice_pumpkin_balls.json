@@ -1,6 +1,8 @@
 {
   "id": "chicken_rice_pumpkin_balls",
-  "status": "draft",
+  "status": "verified",
+  "reviewed_by": "JihongPark-dev (owner sign-off after automated safety checks D-019 and image review D-031)",
+  "reviewed_on": "2026-12-29",
   "title": "Chicken, rice & pumpkin balls",
   "summary": "Soft little balls of plain chicken, rice and pumpkin made from leftovers, no cooking needed.",
   "kind": "treat",
@@ -87,5 +89,12 @@
       ]
     }
   ],
-  "image_prompt": "Small soft pale-orange balls of rice, chicken and pumpkin on a plate."
+  "image_prompt": "Small soft pale-orange balls of rice, chicken and pumpkin on a plate.",
+  "image": {
+    "url": "content/images/recipes/chicken_rice_pumpkin_balls.3b44df34f2a0.webp",
+    "license": "ai_illustration",
+    "generator": "Google Flow",
+    "terms_url": "https://support.google.com/flow/answer/16353333",
+    "generated_on": "2026-12-25"
+  }
 }

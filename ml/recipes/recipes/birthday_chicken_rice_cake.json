@@ -1,6 +1,8 @@
 {
   "id": "birthday_chicken_rice_cake",
-  "status": "draft",
+  "status": "verified",
+  "reviewed_by": "JihongPark-dev (owner sign-off after automated safety checks D-019 and image review D-031)",
+  "reviewed_on": "2026-12-29",
   "title": "Birthday chicken & rice cake",
   "summary": "A small savory celebration cake of chicken and rice, topped with a sweet potato frosting.",
   "kind": "special_meal",
@@ -88,5 +90,12 @@
       ]
     }
   ],
-  "image_prompt": "A small round savory dog cake with smooth orange sweet potato frosting, one wedge cut out, on a cake stand."
+  "image_prompt": "A small round savory dog cake with smooth orange sweet potato frosting, one wedge cut out, on a cake stand.",
+  "image": {
+    "url": "content/images/recipes/birthday_chicken_rice_cake.b4b59c1ecedb.webp",
+    "license": "ai_illustration",
+    "generator": "Google Flow",
+    "terms_url": "https://support.google.com/flow/answer/16353333",
+    "generated_on": "2026-12-25"
+  }
 }

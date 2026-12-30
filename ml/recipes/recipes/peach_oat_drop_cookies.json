@@ -1,6 +1,8 @@
 {
   "id": "peach_oat_drop_cookies",
-  "status": "draft",
+  "status": "verified",
+  "reviewed_by": "JihongPark-dev (owner sign-off after automated safety checks D-019 and image review D-031)",
+  "reviewed_on": "2026-12-29",
   "title": "Peach & oat drop cookies",
   "summary": "Soft little oat cookies studded with tiny cubes of fresh peach.",
   "kind": "treat",
@@ -68,5 +70,12 @@
       ]
     }
   ],
-  "image_prompt": "Small round oat cookies flecked with orange peach pieces cooling on a wire rack beside half a fresh peach."
+  "image_prompt": "Small round oat cookies flecked with orange peach pieces cooling on a wire rack beside half a fresh peach.",
+  "image": {
+    "url": "content/images/recipes/peach_oat_drop_cookies.d70800fecf9a.webp",
+    "license": "ai_illustration",
+    "generator": "Google Flow",
+    "terms_url": "https://support.google.com/flow/answer/16353333",
+    "generated_on": "2026-12-25"
+  }
 }

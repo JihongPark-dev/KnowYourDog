@@ -1,6 +1,8 @@
 {
   "id": "frozen_blueberry_pumpkin_drops",
-  "status": "draft",
+  "status": "verified",
+  "reviewed_by": "JihongPark-dev (owner sign-off after automated safety checks D-019 and image review D-031)",
+  "reviewed_on": "2026-12-29",
   "title": "Frozen blueberry & pumpkin drops",
   "summary": "Plain pumpkin dotted with blueberries and frozen in little drops, an easy two-ingredient cool snack.",
   "kind": "treat",
@@ -62,5 +64,12 @@
       ]
     }
   ],
-  "image_prompt": "Small orange frozen drops speckled with purple blueberry pieces on parchment paper, a few whole blueberries scattered nearby, soft daylight."
+  "image_prompt": "Small orange frozen drops speckled with purple blueberry pieces on parchment paper, a few whole blueberries scattered nearby, soft daylight.",
+  "image": {
+    "url": "content/images/recipes/frozen_blueberry_pumpkin_drops.872db62a6017.webp",
+    "license": "ai_illustration",
+    "generator": "Google Flow",
+    "terms_url": "https://support.google.com/flow/answer/16353333",
+    "generated_on": "2026-12-25"
+  }
 }

@@ -1,6 +1,8 @@
 {
   "id": "chicken_lettuce_cilantro_shreds",
-  "status": "draft",
+  "status": "verified",
+  "reviewed_by": "JihongPark-dev (owner sign-off after automated safety checks D-019 and image review D-031)",
+  "reviewed_on": "2026-12-29",
   "title": "Chicken shreds with lettuce & cilantro",
   "summary": "Plain shredded chicken tossed with chopped lettuce and a few cilantro leaves for a fresh protein topper.",
   "kind": "topper",
@@ -80,5 +82,12 @@
       ]
     }
   ],
-  "image_prompt": "Fine strands of white shredded chicken mixed with chopped green lettuce and cilantro leaves in a small bowl."
+  "image_prompt": "Fine strands of white shredded chicken mixed with chopped green lettuce and cilantro leaves in a small bowl.",
+  "image": {
+    "url": "content/images/recipes/chicken_lettuce_cilantro_shreds.029490712a15.webp",
+    "license": "ai_illustration",
+    "generator": "Google Flow",
+    "terms_url": "https://support.google.com/flow/answer/16353333",
+    "generated_on": "2026-12-25"
+  }
 }

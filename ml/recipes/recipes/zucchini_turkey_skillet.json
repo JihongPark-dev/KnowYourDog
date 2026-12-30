@@ -1,6 +1,8 @@
 {
   "id": "zucchini_turkey_skillet",
-  "status": "draft",
+  "status": "verified",
+  "reviewed_by": "JihongPark-dev (owner sign-off after automated safety checks D-019 and image review D-031)",
+  "reviewed_on": "2026-12-29",
   "title": "Zucchini & turkey skillet",
   "summary": "Diced turkey, zucchini and carrot cooked together in a dry pan with a splash of water, no oil needed.",
   "kind": "topper",
@@ -70,5 +72,12 @@
       ]
     }
   ],
-  "image_prompt": "A small skillet of diced turkey with green zucchini and orange carrot pieces, lightly steamed, no oil sheen."
+  "image_prompt": "A small skillet of diced turkey with green zucchini and orange carrot pieces, lightly steamed, no oil sheen.",
+  "image": {
+    "url": "content/images/recipes/zucchini_turkey_skillet.e0bbdd3284d2.webp",
+    "license": "ai_illustration",
+    "generator": "Google Flow",
+    "terms_url": "https://support.google.com/flow/answer/16353333",
+    "generated_on": "2026-12-25"
+  }
 }

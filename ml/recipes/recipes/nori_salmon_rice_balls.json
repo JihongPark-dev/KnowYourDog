@@ -1,6 +1,8 @@
 {
   "id": "nori_salmon_rice_balls",
-  "status": "draft",
+  "status": "verified",
+  "reviewed_by": "JihongPark-dev (owner sign-off after automated safety checks D-019 and image review D-031)",
+  "reviewed_on": "2026-12-29",
   "title": "Nori salmon rice balls",
   "summary": "Tiny balls of plain rice and cooked salmon, each wrapped in a small strip of unseasoned nori.",
   "kind": "treat",
@@ -71,5 +73,12 @@
       ]
     }
   ],
-  "image_prompt": "Small white rice balls flecked with pink salmon, each wrapped with a thin dark green nori strip."
+  "image_prompt": "Small white rice balls flecked with pink salmon, each wrapped with a thin dark green nori strip.",
+  "image": {
+    "url": "content/images/recipes/nori_salmon_rice_balls.c47788b28011.webp",
+    "license": "ai_illustration",
+    "generator": "Google Flow",
+    "terms_url": "https://support.google.com/flow/answer/16353333",
+    "generated_on": "2026-12-25"
+  }
 }

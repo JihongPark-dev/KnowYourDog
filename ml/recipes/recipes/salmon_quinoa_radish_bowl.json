@@ -1,6 +1,8 @@
 {
   "id": "salmon_quinoa_radish_bowl",
-  "status": "draft",
+  "status": "verified",
+  "reviewed_by": "JihongPark-dev (owner sign-off after automated safety checks D-019 and image review D-031)",
+  "reviewed_on": "2026-12-29",
   "title": "Salmon, quinoa & radish garden bowl",
   "summary": "Salmon on quinoa with peas, shredded lettuce and a little radish, a fresh garden bowl to serve occasionally as part of a meal.",
   "kind": "special_meal",
@@ -87,5 +89,12 @@
       ]
     }
   ],
-  "image_prompt": "A bowl of fluffy quinoa topped with pink salmon flakes, green peas, shredded lettuce and tiny white radish pieces."
+  "image_prompt": "A bowl of fluffy quinoa topped with pink salmon flakes, green peas, shredded lettuce and tiny white radish pieces.",
+  "image": {
+    "url": "content/images/recipes/salmon_quinoa_radish_bowl.8e65ee4e9c74.webp",
+    "license": "ai_illustration",
+    "generator": "Google Flow",
+    "terms_url": "https://support.google.com/flow/answer/16353333",
+    "generated_on": "2026-12-25"
+  }
 }

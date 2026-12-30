@@ -1,6 +1,8 @@
 {
   "id": "frozen_chicken_sweet_potato_toy_filling",
-  "status": "draft",
+  "status": "verified",
+  "reviewed_by": "JihongPark-dev (owner sign-off after automated safety checks D-019 and image review D-031)",
+  "reviewed_on": "2026-12-29",
   "title": "Frozen chicken & sweet potato toy filling",
   "summary": "Shredded chicken, sweet potato and peas packed into a hollow chew toy and frozen for a long-lasting job.",
   "kind": "treat",
@@ -80,5 +82,12 @@
       ]
     }
   ],
-  "image_prompt": "A red hollow rubber chew toy packed with a frozen mix of shredded chicken, orange sweet potato and green peas."
+  "image_prompt": "A red hollow rubber chew toy packed with a frozen mix of shredded chicken, orange sweet potato and green peas.",
+  "image": {
+    "url": "content/images/recipes/frozen_chicken_sweet_potato_toy_filling.9d892fc5d9ed.webp",
+    "license": "ai_illustration",
+    "generator": "Google Flow",
+    "terms_url": "https://support.google.com/flow/answer/16353333",
+    "generated_on": "2026-12-25"
+  }
 }

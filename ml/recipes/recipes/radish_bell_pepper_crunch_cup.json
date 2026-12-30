@@ -1,6 +1,8 @@
 {
   "id": "radish_bell_pepper_crunch_cup",
-  "status": "draft",
+  "status": "verified",
+  "reviewed_by": "JihongPark-dev (owner sign-off after automated safety checks D-019 and image review D-031)",
+  "reviewed_on": "2026-12-29",
   "title": "Radish, pepper & zucchini crunch cup",
   "summary": "A low-calorie cup of finely diced radish, sweet bell pepper and raw zucchini.",
   "kind": "treat",
@@ -77,5 +79,12 @@
       ]
     }
   ],
-  "image_prompt": "A small cup of tiny white radish cubes, red pepper pieces and green zucchini dice."
+  "image_prompt": "A small cup of tiny white radish cubes, red pepper pieces and green zucchini dice.",
+  "image": {
+    "url": "content/images/recipes/radish_bell_pepper_crunch_cup.db8954a9edf9.webp",
+    "license": "ai_illustration",
+    "generator": "Google Flow",
+    "terms_url": "https://support.google.com/flow/answer/16353333",
+    "generated_on": "2026-12-25"
+  }
 }

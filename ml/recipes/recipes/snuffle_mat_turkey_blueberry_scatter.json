@@ -1,6 +1,8 @@
 {
   "id": "snuffle_mat_turkey_blueberry_scatter",
-  "status": "draft",
+  "status": "verified",
+  "reviewed_by": "JihongPark-dev (owner sign-off after automated safety checks D-019 and image review D-031)",
+  "reviewed_on": "2026-12-29",
   "title": "Snuffle-mat turkey & blueberry scatter",
   "summary": "Little cubes of turkey and carrot with blueberries, scattered for a nose-work snack.",
   "kind": "treat",
@@ -65,5 +67,12 @@
       ]
     }
   ],
-  "image_prompt": "A snuffle mat with small turkey cubes, blueberries and tiny carrot pieces tucked into it."
+  "image_prompt": "A snuffle mat with small turkey cubes, blueberries and tiny carrot pieces tucked into it.",
+  "image": {
+    "url": "content/images/recipes/snuffle_mat_turkey_blueberry_scatter.2e850a689a3f.webp",
+    "license": "ai_illustration",
+    "generator": "Google Flow",
+    "terms_url": "https://support.google.com/flow/answer/16353333",
+    "generated_on": "2026-12-25"
+  }
 }

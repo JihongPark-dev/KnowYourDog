@@ -1,6 +1,8 @@
 {
   "id": "carrot_oat_crunch_sticks",
-  "status": "draft",
+  "status": "verified",
+  "reviewed_by": "JihongPark-dev (owner sign-off after automated safety checks D-019 and image review D-031)",
+  "reviewed_on": "2026-12-29",
   "title": "Carrot & oat crunch sticks",
   "summary": "Thin oat sticks with finely grated carrot, baked twice over low heat for a dry, snappable chew.",
   "kind": "treat",
@@ -80,5 +82,12 @@
       ]
     }
   ],
-  "image_prompt": "Thin golden-orange oat sticks arranged in a neat row on parchment, with a whole carrot beside them."
+  "image_prompt": "Thin golden-orange oat sticks arranged in a neat row on parchment, with a whole carrot beside them.",
+  "image": {
+    "url": "content/images/recipes/carrot_oat_crunch_sticks.87c421885756.webp",
+    "license": "ai_illustration",
+    "generator": "Google Flow",
+    "terms_url": "https://support.google.com/flow/answer/16353333",
+    "generated_on": "2026-12-25"
+  }
 }

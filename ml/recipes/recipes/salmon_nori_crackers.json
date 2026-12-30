@@ -1,6 +1,8 @@
 {
   "id": "salmon_nori_crackers",
-  "status": "draft",
+  "status": "verified",
+  "reviewed_by": "JihongPark-dev (owner sign-off after automated safety checks D-019 and image review D-031)",
+  "reviewed_on": "2026-12-29",
   "title": "Salmon & nori crackers",
   "summary": "Thin, crisp salmon crackers with a few flecks of plain nori, snapped into small training pieces.",
   "kind": "treat",
@@ -87,5 +89,12 @@
       ]
     }
   ],
-  "image_prompt": "Thin pinkish crackers with tiny dark green nori flecks, snapped into small squares in a bowl."
+  "image_prompt": "Thin pinkish crackers with tiny dark green nori flecks, snapped into small squares in a bowl.",
+  "image": {
+    "url": "content/images/recipes/salmon_nori_crackers.50997c916ff9.webp",
+    "license": "ai_illustration",
+    "generator": "Google Flow",
+    "terms_url": "https://support.google.com/flow/answer/16353333",
+    "generated_on": "2026-12-25"
+  }
 }

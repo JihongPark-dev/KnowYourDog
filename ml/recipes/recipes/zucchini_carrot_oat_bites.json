@@ -1,6 +1,8 @@
 {
   "id": "zucchini_carrot_oat_bites",
-  "status": "draft",
+  "status": "verified",
+  "reviewed_by": "JihongPark-dev (owner sign-off after automated safety checks D-019 and image review D-031)",
+  "reviewed_on": "2026-12-29",
   "title": "Zucchini & carrot oat bites",
   "summary": "Little baked oat bites flecked with grated zucchini and carrot.",
   "kind": "treat",
@@ -71,5 +73,12 @@
       ]
     }
   ],
-  "image_prompt": "Small round oat bites speckled with green and orange shreds, cooling on parchment beside a zucchini and a carrot."
+  "image_prompt": "Small round oat bites speckled with green and orange shreds, cooling on parchment beside a zucchini and a carrot.",
+  "image": {
+    "url": "content/images/recipes/zucchini_carrot_oat_bites.19b785da24a1.webp",
+    "license": "ai_illustration",
+    "generator": "Google Flow",
+    "terms_url": "https://support.google.com/flow/answer/16353333",
+    "generated_on": "2026-12-25"
+  }
 }

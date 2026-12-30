@@ -1,6 +1,8 @@
 {
   "id": "pear_oat_cookies",
-  "status": "draft",
+  "status": "verified",
+  "reviewed_by": "JihongPark-dev (owner sign-off after automated safety checks D-019 and image review D-031)",
+  "reviewed_on": "2026-12-29",
   "title": "Pear oat cookies",
   "summary": "Soft-centred oat cookies sweetened only with grated fresh pear.",
   "kind": "treat",
@@ -66,5 +68,12 @@
       ]
     }
   ],
-  "image_prompt": "Small round golden oat cookies on a wire rack, with a fresh green pear cut in half next to them."
+  "image_prompt": "Small round golden oat cookies on a wire rack, with a fresh green pear cut in half next to them.",
+  "image": {
+    "url": "content/images/recipes/pear_oat_cookies.6b9d0f50c6bf.webp",
+    "license": "ai_illustration",
+    "generator": "Google Flow",
+    "terms_url": "https://support.google.com/flow/answer/16353333",
+    "generated_on": "2026-12-25"
+  }
 }

@@ -1,6 +1,8 @@
 {
   "id": "chicken_carrot_frittata_bites",
-  "status": "draft",
+  "status": "verified",
+  "reviewed_by": "JihongPark-dev (owner sign-off after automated safety checks D-019 and image review D-031)",
+  "reviewed_on": "2026-12-29",
   "title": "Chicken & carrot frittata bites",
   "summary": "Mini egg bites with shredded chicken and grated carrot, baked in a muffin tin.",
   "kind": "treat",
@@ -68,5 +70,12 @@
       ]
     }
   ],
-  "image_prompt": "Mini yellow frittata bites flecked with orange carrot and chicken shreds, on a cooling rack."
+  "image_prompt": "Mini yellow frittata bites flecked with orange carrot and chicken shreds, on a cooling rack.",
+  "image": {
+    "url": "content/images/recipes/chicken_carrot_frittata_bites.a2ff0e5b557c.webp",
+    "license": "ai_illustration",
+    "generator": "Google Flow",
+    "terms_url": "https://support.google.com/flow/answer/16353333",
+    "generated_on": "2026-12-25"
+  }
 }

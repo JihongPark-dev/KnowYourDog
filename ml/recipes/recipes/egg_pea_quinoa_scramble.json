@@ -1,6 +1,8 @@
 {
   "id": "egg_pea_quinoa_scramble",
-  "status": "draft",
+  "status": "verified",
+  "reviewed_by": "JihongPark-dev (owner sign-off after automated safety checks D-019 and image review D-031)",
+  "reviewed_on": "2026-12-29",
   "title": "Egg, pea & quinoa scramble",
   "summary": "Fully set scrambled egg tossed with green peas and quinoa for a protein-rich spoonful.",
   "kind": "topper",
@@ -75,5 +77,12 @@
       ]
     }
   ],
-  "image_prompt": "Yellow scrambled egg pieces with green peas and fluffy quinoa in a bowl."
+  "image_prompt": "Yellow scrambled egg pieces with green peas and fluffy quinoa in a bowl.",
+  "image": {
+    "url": "content/images/recipes/egg_pea_quinoa_scramble.82700a50621a.webp",
+    "license": "ai_illustration",
+    "generator": "Google Flow",
+    "terms_url": "https://support.google.com/flow/answer/16353333",
+    "generated_on": "2026-12-25"
+  }
 }

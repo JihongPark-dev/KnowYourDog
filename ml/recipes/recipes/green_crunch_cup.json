@@ -1,6 +1,8 @@
 {
   "id": "green_crunch_cup",
-  "status": "draft",
+  "status": "verified",
+  "reviewed_by": "JihongPark-dev (owner sign-off after automated safety checks D-019 and image review D-031)",
+  "reviewed_on": "2026-12-29",
   "title": "All-green crunch cup",
   "summary": "A very light cup of chopped lettuce, celery, cucumber and zucchini.",
   "kind": "treat",
@@ -80,5 +82,12 @@
       ]
     }
   ],
-  "image_prompt": "A small cup of all-green chopped vegetables: lettuce, celery, cucumber and zucchini pieces."
+  "image_prompt": "A small cup of all-green chopped vegetables: lettuce, celery, cucumber and zucchini pieces.",
+  "image": {
+    "url": "content/images/recipes/green_crunch_cup.86511d9a27bf.webp",
+    "license": "ai_illustration",
+    "generator": "Google Flow",
+    "terms_url": "https://support.google.com/flow/answer/16353333",
+    "generated_on": "2026-12-25"
+  }
 }

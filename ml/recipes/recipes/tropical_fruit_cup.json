@@ -1,6 +1,8 @@
 {
   "id": "tropical_fruit_cup",
-  "status": "draft",
+  "status": "verified",
+  "reviewed_by": "JihongPark-dev (owner sign-off after automated safety checks D-019 and image review D-031)",
+  "reviewed_on": "2026-12-29",
   "title": "Tropical fruit cup",
   "summary": "Tiny pieces of mango, pineapple and kiwi in a small summery cup.",
   "kind": "treat",
@@ -76,5 +78,12 @@
       ]
     }
   ],
-  "image_prompt": "A small cup of diced golden mango, yellow pineapple and green kiwi pieces."
+  "image_prompt": "A small cup of diced golden mango, yellow pineapple and green kiwi pieces.",
+  "image": {
+    "url": "content/images/recipes/tropical_fruit_cup.ebcf118a6bde.webp",
+    "license": "ai_illustration",
+    "generator": "Google Flow",
+    "terms_url": "https://support.google.com/flow/answer/16353333",
+    "generated_on": "2026-12-25"
+  }
 }

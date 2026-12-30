@@ -1,6 +1,8 @@
 {
   "id": "shrimp_and_zucchini_rice",
-  "status": "draft",
+  "status": "verified",
+  "reviewed_by": "JihongPark-dev (owner sign-off after automated safety checks D-019 and image review D-031)",
+  "reviewed_on": "2026-12-29",
   "title": "Shrimp & zucchini rice",
   "summary": "A small, occasional dish of white rice and zucchini with just two cooked, peeled shrimp, chopped small.",
   "kind": "special_meal",
@@ -65,5 +67,12 @@
       ]
     }
   ],
-  "image_prompt": "White rice with soft green zucchini and a few tiny pink shrimp pieces in a small bowl, light coastal feel, simple background."
+  "image_prompt": "White rice with soft green zucchini and a few tiny pink shrimp pieces in a small bowl, light coastal feel, simple background.",
+  "image": {
+    "url": "content/images/recipes/shrimp_and_zucchini_rice.832ac91cea79.webp",
+    "license": "ai_illustration",
+    "generator": "Google Flow",
+    "terms_url": "https://support.google.com/flow/answer/16353333",
+    "generated_on": "2026-12-25"
+  }
 }

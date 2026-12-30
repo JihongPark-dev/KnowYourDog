@@ -1,6 +1,8 @@
 {
   "id": "plain_pumpkin_freezer_cubes",
-  "status": "draft",
+  "status": "verified",
+  "reviewed_by": "JihongPark-dev (owner sign-off after automated safety checks D-019 and image review D-031)",
+  "reviewed_on": "2026-12-29",
   "title": "Plain pumpkin freezer cubes",
   "summary": "Plain pumpkin portioned into small frozen cubes so a spoonful is always ready.",
   "kind": "topper",
@@ -63,5 +65,12 @@
       ]
     }
   ],
-  "image_prompt": "Bright orange frozen pumpkin cubes in a white silicone ice tray, frosty surface, clean background."
+  "image_prompt": "Bright orange frozen pumpkin cubes in a white silicone ice tray, frosty surface, clean background.",
+  "image": {
+    "url": "content/images/recipes/plain_pumpkin_freezer_cubes.4135af9f5e74.webp",
+    "license": "ai_illustration",
+    "generator": "Google Flow",
+    "terms_url": "https://support.google.com/flow/answer/16353333",
+    "generated_on": "2026-12-25"
+  }
 }

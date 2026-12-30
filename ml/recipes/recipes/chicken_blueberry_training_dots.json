@@ -1,6 +1,8 @@
 {
   "id": "chicken_blueberry_training_dots",
-  "status": "draft",
+  "status": "verified",
+  "reviewed_by": "JihongPark-dev (owner sign-off after automated safety checks D-019 and image review D-031)",
+  "reviewed_on": "2026-12-29",
   "title": "Chicken & blueberry training dots",
   "summary": "Soft chicken dots with a little mashed blueberry, a sweet-and-savory reward for lots of reps.",
   "kind": "treat",
@@ -87,5 +89,12 @@
       ]
     }
   ],
-  "image_prompt": "Small lavender-tinted dots on parchment with a few fresh blueberries scattered around."
+  "image_prompt": "Small lavender-tinted dots on parchment with a few fresh blueberries scattered around.",
+  "image": {
+    "url": "content/images/recipes/chicken_blueberry_training_dots.6374c18ca30a.webp",
+    "license": "ai_illustration",
+    "generator": "Google Flow",
+    "terms_url": "https://support.google.com/flow/answer/16353333",
+    "generated_on": "2026-12-25"
+  }
 }

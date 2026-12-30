@@ -1,6 +1,8 @@
 {
   "id": "shrimp_and_quinoa_bowl",
-  "status": "draft",
+  "status": "verified",
+  "reviewed_by": "JihongPark-dev (owner sign-off after automated safety checks D-019 and image review D-031)",
+  "reviewed_on": "2026-12-29",
   "title": "Shrimp & quinoa bowl",
   "summary": "Fluffy quinoa with peas, carrot and one finely chopped shrimp per portion, an occasional seaside-style dish.",
   "kind": "special_meal",
@@ -79,5 +81,12 @@
       ]
     }
   ],
-  "image_prompt": "A small bowl of fluffy quinoa dotted with green peas, orange carrot and a few tiny pink shrimp pieces."
+  "image_prompt": "A small bowl of fluffy quinoa dotted with green peas, orange carrot and a few tiny pink shrimp pieces.",
+  "image": {
+    "url": "content/images/recipes/shrimp_and_quinoa_bowl.299fcfdd64db.webp",
+    "license": "ai_illustration",
+    "generator": "Google Flow",
+    "terms_url": "https://support.google.com/flow/answer/16353333",
+    "generated_on": "2026-12-25"
+  }
 }

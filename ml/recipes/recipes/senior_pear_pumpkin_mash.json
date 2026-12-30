@@ -1,6 +1,8 @@
 {
   "id": "senior_pear_pumpkin_mash",
-  "status": "draft",
+  "status": "verified",
+  "reviewed_by": "JihongPark-dev (owner sign-off after automated safety checks D-019 and image review D-031)",
+  "reviewed_on": "2026-12-29",
   "title": "Soft pear & pumpkin mash",
   "summary": "Peeled pear simmered until tender and mashed into plain pumpkin for a soft fruity spoonful.",
   "kind": "topper",
@@ -65,5 +67,12 @@
       ]
     }
   ],
-  "image_prompt": "A pale orange mash of soft pear and pumpkin in a small ceramic dish, a halved pear beside it."
+  "image_prompt": "A pale orange mash of soft pear and pumpkin in a small ceramic dish, a halved pear beside it.",
+  "image": {
+    "url": "content/images/recipes/senior_pear_pumpkin_mash.643e189ca1ee.webp",
+    "license": "ai_illustration",
+    "generator": "Google Flow",
+    "terms_url": "https://support.google.com/flow/answer/16353333",
+    "generated_on": "2026-12-25"
+  }
 }

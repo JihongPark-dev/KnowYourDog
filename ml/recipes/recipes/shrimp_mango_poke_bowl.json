@@ -1,6 +1,8 @@
 {
   "id": "shrimp_mango_poke_bowl",
-  "status": "draft",
+  "status": "verified",
+  "reviewed_by": "JihongPark-dev (owner sign-off after automated safety checks D-019 and image review D-031)",
+  "reviewed_on": "2026-12-29",
   "title": "Shrimp & mango poke-style bowl",
   "summary": "A summery bowl of rice, cucumber, a little mango and one cooked shrimp per serving with nori flakes, for an occasional meal swap.",
   "kind": "special_meal",
@@ -92,5 +94,12 @@
       ]
     }
   ],
-  "image_prompt": "A small bowl of white rice topped with diced cucumber, orange mango cubes, chopped pink shrimp and a sprinkle of dark nori flakes."
+  "image_prompt": "A small bowl of white rice topped with diced cucumber, orange mango cubes, chopped pink shrimp and a sprinkle of dark nori flakes.",
+  "image": {
+    "url": "content/images/recipes/shrimp_mango_poke_bowl.b6b7b4d1859f.webp",
+    "license": "ai_illustration",
+    "generator": "Google Flow",
+    "terms_url": "https://support.google.com/flow/answer/16353333",
+    "generated_on": "2026-12-25"
+  }
 }

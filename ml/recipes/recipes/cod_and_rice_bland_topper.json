@@ -1,6 +1,8 @@
 {
   "id": "cod_and_rice_bland_topper",
-  "status": "draft",
+  "status": "verified",
+  "reviewed_by": "JihongPark-dev (owner sign-off after automated safety checks D-019 and image review D-031)",
+  "reviewed_on": "2026-12-29",
   "title": "Plain cod & rice topper",
   "summary": "Flaky poached cod folded into white rice, a soft and simple fish topper.",
   "kind": "topper",
@@ -59,5 +61,12 @@
       ]
     }
   ],
-  "image_prompt": "White flakes of poached cod mixed into white rice in a small ceramic bowl, soft daylight."
+  "image_prompt": "White flakes of poached cod mixed into white rice in a small ceramic bowl, soft daylight.",
+  "image": {
+    "url": "content/images/recipes/cod_and_rice_bland_topper.010ee66cbb57.webp",
+    "license": "ai_illustration",
+    "generator": "Google Flow",
+    "terms_url": "https://support.google.com/flow/answer/16353333",
+    "generated_on": "2026-12-25"
+  }
 }

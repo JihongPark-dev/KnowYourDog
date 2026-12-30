@@ -1,6 +1,8 @@
 {
   "id": "beef_quinoa_power_bowl",
-  "status": "draft",
+  "status": "verified",
+  "reviewed_by": "JihongPark-dev (owner sign-off after automated safety checks D-019 and image review D-031)",
+  "reviewed_on": "2026-12-29",
   "title": "Beef, quinoa & pepper bowl",
   "summary": "Lean beef crumbles over quinoa with soft carrot and red bell pepper, a colorful occasional special meal.",
   "kind": "special_meal",
@@ -80,5 +82,12 @@
       ]
     }
   ],
-  "image_prompt": "A bowl of fluffy quinoa topped with browned beef crumbles, red pepper and orange carrot pieces."
+  "image_prompt": "A bowl of fluffy quinoa topped with browned beef crumbles, red pepper and orange carrot pieces.",
+  "image": {
+    "url": "content/images/recipes/beef_quinoa_power_bowl.bd1a63c9c04b.webp",
+    "license": "ai_illustration",
+    "generator": "Google Flow",
+    "terms_url": "https://support.google.com/flow/answer/16353333",
+    "generated_on": "2026-12-25"
+  }
 }

@@ -1,6 +1,8 @@
 {
   "id": "frozen_pineapple_carrot_cubes",
-  "status": "draft",
+  "status": "verified",
+  "reviewed_by": "JihongPark-dev (owner sign-off after automated safety checks D-019 and image review D-031)",
+  "reviewed_on": "2026-12-29",
   "title": "Frozen pineapple & carrot cubes",
   "summary": "Fresh pineapple and finely grated carrot frozen in water into bright little summer cubes.",
   "kind": "treat",
@@ -67,5 +69,12 @@
       ]
     }
   ],
-  "image_prompt": "Clear ice cubes packed with tiny yellow pineapple pieces and orange carrot shreds, in a blue ice tray."
+  "image_prompt": "Clear ice cubes packed with tiny yellow pineapple pieces and orange carrot shreds, in a blue ice tray.",
+  "image": {
+    "url": "content/images/recipes/frozen_pineapple_carrot_cubes.d3077b807cfd.webp",
+    "license": "ai_illustration",
+    "generator": "Google Flow",
+    "terms_url": "https://support.google.com/flow/answer/16353333",
+    "generated_on": "2026-12-25"
+  }
 }

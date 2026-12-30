@@ -20,17 +20,16 @@ import {
   formatAge,
   manualBreed,
   MAX_MANUAL_BREEDS,
-  type DogProfile,
 } from '@/lib/dog';
 import { deleteDogPhoto, saveDogPhoto } from '@/lib/dogPhoto';
-import { KEYS, usePersistentState } from '@/lib/storage';
+import { useDog } from '@/lib/db/hooks';
 
 const ENERGY_LABEL = { low: 'Low energy', moderate: 'Moderate energy', high: 'High energy' } as const;
 const SIZE_LABEL = { toy: 'Toy', small: 'Small', medium: 'Medium', large: 'Large', giant: 'Giant' } as const;
 
 export default function DogProfileScreen() {
   const c = useColors();
-  const [dog, setDog] = usePersistentState<DogProfile>(KEYS.dog, DEFAULT_DOG);
+  const [dog, setDog] = useDog();
   const [pickerOpen, setPickerOpen] = useState(false);
   const [unit, setUnit] = useState<'lb' | 'kg'>('lb');
   const [weightText, setWeightText] = useState<string | null>(null);

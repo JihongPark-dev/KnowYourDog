@@ -1,6 +1,8 @@
 {
   "id": "green_bean_turkey_topper",
-  "status": "draft",
+  "status": "verified",
+  "reviewed_by": "JihongPark-dev (owner sign-off after automated safety checks D-019 and image review D-031)",
+  "reviewed_on": "2026-12-29",
   "title": "Green bean & turkey topper",
   "summary": "Chopped green beans mixed with lean diced turkey make a light, crunchy-soft spoonful for the bowl.",
   "kind": "topper",
@@ -61,5 +63,12 @@
       ]
     }
   ],
-  "image_prompt": "Short bright green bean pieces mixed with small white turkey cubes in a simple bowl."
+  "image_prompt": "Short bright green bean pieces mixed with small white turkey cubes in a simple bowl.",
+  "image": {
+    "url": "content/images/recipes/green_bean_turkey_topper.78342cd72983.webp",
+    "license": "ai_illustration",
+    "generator": "Google Flow",
+    "terms_url": "https://support.google.com/flow/answer/16353333",
+    "generated_on": "2026-12-25"
+  }
 }

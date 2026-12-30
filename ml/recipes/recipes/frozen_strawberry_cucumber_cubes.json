@@ -1,6 +1,8 @@
 {
   "id": "frozen_strawberry_cucumber_cubes",
-  "status": "draft",
+  "status": "verified",
+  "reviewed_by": "JihongPark-dev (owner sign-off after automated safety checks D-019 and image review D-031)",
+  "reviewed_on": "2026-12-29",
   "title": "Frozen strawberry & cucumber cubes",
   "summary": "Blended cucumber with pieces of strawberry, frozen into light pink-green cubes.",
   "kind": "treat",
@@ -62,5 +64,12 @@
       ]
     }
   ],
-  "image_prompt": "Pale green cucumber ice cubes with red strawberry pieces frozen inside, in a glass bowl."
+  "image_prompt": "Pale green cucumber ice cubes with red strawberry pieces frozen inside, in a glass bowl.",
+  "image": {
+    "url": "content/images/recipes/frozen_strawberry_cucumber_cubes.224fdce87de5.webp",
+    "license": "ai_illustration",
+    "generator": "Google Flow",
+    "terms_url": "https://support.google.com/flow/answer/16353333",
+    "generated_on": "2026-12-25"
+  }
 }

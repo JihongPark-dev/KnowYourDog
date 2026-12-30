@@ -1,6 +1,8 @@
 {
   "id": "watermelon_jerky",
-  "status": "draft",
+  "status": "verified",
+  "reviewed_by": "JihongPark-dev (owner sign-off after automated safety checks D-019 and image review D-031)",
+  "reviewed_on": "2026-12-29",
   "title": "Watermelon jerky",
   "summary": "Seedless watermelon strips dried for hours into surprisingly chewy, candy-like bites.",
   "kind": "treat",
@@ -48,5 +50,12 @@
       ]
     }
   ],
-  "image_prompt": "Dark pink chewy strips of dried watermelon on parchment, a fresh watermelon wedge in the background."
+  "image_prompt": "Dark pink chewy strips of dried watermelon on parchment, a fresh watermelon wedge in the background.",
+  "image": {
+    "url": "content/images/recipes/watermelon_jerky.7fd56681a776.webp",
+    "license": "ai_illustration",
+    "generator": "Google Flow",
+    "terms_url": "https://support.google.com/flow/answer/16353333",
+    "generated_on": "2026-12-25"
+  }
 }

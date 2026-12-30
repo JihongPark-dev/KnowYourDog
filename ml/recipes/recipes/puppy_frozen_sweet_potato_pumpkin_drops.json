@@ -1,6 +1,8 @@
 {
   "id": "puppy_frozen_sweet_potato_pumpkin_drops",
-  "status": "draft",
+  "status": "verified",
+  "reviewed_by": "JihongPark-dev (owner sign-off after automated safety checks D-019 and image review D-031)",
+  "reviewed_on": "2026-12-29",
   "title": "Sweet potato & pumpkin puppy drops",
   "summary": "Two plain orange purées swirled together and frozen into tiny meat-free drops.",
   "kind": "treat",
@@ -63,5 +65,12 @@
       ]
     }
   ],
-  "image_prompt": "Bright orange frozen drops in a silicone mold with a soft swirl pattern."
+  "image_prompt": "Bright orange frozen drops in a silicone mold with a soft swirl pattern.",
+  "image": {
+    "url": "content/images/recipes/puppy_frozen_sweet_potato_pumpkin_drops.f332dffc6539.webp",
+    "license": "ai_illustration",
+    "generator": "Google Flow",
+    "terms_url": "https://support.google.com/flow/answer/16353333",
+    "generated_on": "2026-12-25"
+  }
 }

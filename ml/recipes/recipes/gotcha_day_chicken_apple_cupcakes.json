@@ -1,6 +1,8 @@
 {
   "id": "gotcha_day_chicken_apple_cupcakes",
-  "status": "draft",
+  "status": "verified",
+  "reviewed_by": "JihongPark-dev (owner sign-off after automated safety checks D-019 and image review D-031)",
+  "reviewed_on": "2026-12-29",
   "title": "Gotcha day chicken & apple pupcakes",
   "summary": "Mini savory cupcakes of chicken and apple with a swirl of sweet potato on top, for an adoption anniversary.",
   "kind": "treat",
@@ -88,5 +90,12 @@
       ]
     }
   ],
-  "image_prompt": "Mini cupcakes with orange sweet potato swirls on top in festive paper cases, arranged on a tray."
+  "image_prompt": "Mini cupcakes with orange sweet potato swirls on top in festive paper cases, arranged on a tray.",
+  "image": {
+    "url": "content/images/recipes/gotcha_day_chicken_apple_cupcakes.1d5ce7b8326a.webp",
+    "license": "ai_illustration",
+    "generator": "Google Flow",
+    "terms_url": "https://support.google.com/flow/answer/16353333",
+    "generated_on": "2026-12-25"
+  }
 }

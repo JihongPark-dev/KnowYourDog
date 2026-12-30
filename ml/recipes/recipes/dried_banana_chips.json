@@ -1,6 +1,8 @@
 {
   "id": "dried_banana_chips",
-  "status": "draft",
+  "status": "verified",
+  "reviewed_by": "JihongPark-dev (owner sign-off after automated safety checks D-019 and image review D-031)",
+  "reviewed_on": "2026-12-29",
   "title": "Oven-dried banana chips",
   "summary": "Thin coins of banana dried in a low oven, with no sugar or oil like shop-bought chips.",
   "kind": "treat",
@@ -45,5 +47,12 @@
       ]
     }
   ],
-  "image_prompt": "Small golden banana coins, dried and slightly curled, piled on parchment next to a fresh banana."
+  "image_prompt": "Small golden banana coins, dried and slightly curled, piled on parchment next to a fresh banana.",
+  "image": {
+    "url": "content/images/recipes/dried_banana_chips.2d4e6a4b02a0.webp",
+    "license": "ai_illustration",
+    "generator": "Google Flow",
+    "terms_url": "https://support.google.com/flow/answer/16353333",
+    "generated_on": "2026-12-25"
+  }
 }

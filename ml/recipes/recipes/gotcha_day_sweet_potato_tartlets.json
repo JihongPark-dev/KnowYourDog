@@ -1,6 +1,8 @@
 {
   "id": "gotcha_day_sweet_potato_tartlets",
-  "status": "draft",
+  "status": "verified",
+  "reviewed_by": "JihongPark-dev (owner sign-off after automated safety checks D-019 and image review D-031)",
+  "reviewed_on": "2026-12-29",
   "title": "Gotcha day sweet potato tartlets",
   "summary": "Mini tartlets with a pressed oat and pumpkin crust and a baked sweet potato and egg filling.",
   "kind": "treat",
@@ -82,5 +84,12 @@
       ]
     }
   ],
-  "image_prompt": "Small round tartlets with oat crusts and smooth orange filling, arranged on a celebration platter."
+  "image_prompt": "Small round tartlets with oat crusts and smooth orange filling, arranged on a celebration platter.",
+  "image": {
+    "url": "content/images/recipes/gotcha_day_sweet_potato_tartlets.a7a39e575fc7.webp",
+    "license": "ai_illustration",
+    "generator": "Google Flow",
+    "terms_url": "https://support.google.com/flow/answer/16353333",
+    "generated_on": "2026-12-25"
+  }
 }

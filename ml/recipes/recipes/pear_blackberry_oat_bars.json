@@ -1,6 +1,8 @@
 {
   "id": "pear_blackberry_oat_bars",
-  "status": "draft",
+  "status": "verified",
+  "reviewed_by": "JihongPark-dev (owner sign-off after automated safety checks D-019 and image review D-031)",
+  "reviewed_on": "2026-12-29",
   "title": "Pear & blackberry oat bars",
   "summary": "Fruity oat bars with grated pear and a scattering of fresh blackberries, cut into bite-size squares.",
   "kind": "treat",
@@ -83,5 +85,12 @@
       ]
     }
   ],
-  "image_prompt": "Golden oat bar squares studded with purple-black blackberries, on a light wooden board."
+  "image_prompt": "Golden oat bar squares studded with purple-black blackberries, on a light wooden board.",
+  "image": {
+    "url": "content/images/recipes/pear_blackberry_oat_bars.6de8e9e4770b.webp",
+    "license": "ai_illustration",
+    "generator": "Google Flow",
+    "terms_url": "https://support.google.com/flow/answer/16353333",
+    "generated_on": "2026-12-25"
+  }
 }

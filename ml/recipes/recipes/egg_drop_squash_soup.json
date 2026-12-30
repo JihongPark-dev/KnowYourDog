@@ -1,6 +1,8 @@
 {
   "id": "egg_drop_squash_soup",
-  "status": "draft",
+  "status": "verified",
+  "reviewed_by": "JihongPark-dev (owner sign-off after automated safety checks D-019 and image review D-031)",
+  "reviewed_on": "2026-12-29",
   "title": "Egg drop squash soup",
   "summary": "A soft soup of butternut squash and zucchini with ribbons of cooked egg, a warm bowl served now and then as part of a meal.",
   "kind": "special_meal",
@@ -83,5 +85,12 @@
       ]
     }
   ],
-  "image_prompt": "A bowl of golden squash soup with soft yellow egg ribbons and green zucchini pieces, steam rising."
+  "image_prompt": "A bowl of golden squash soup with soft yellow egg ribbons and green zucchini pieces, steam rising.",
+  "image": {
+    "url": "content/images/recipes/egg_drop_squash_soup.0dcc932fc723.webp",
+    "license": "ai_illustration",
+    "generator": "Google Flow",
+    "terms_url": "https://support.google.com/flow/answer/16353333",
+    "generated_on": "2026-12-25"
+  }
 }

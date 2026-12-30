@@ -1,6 +1,8 @@
 {
   "id": "puppy_egg_sweet_potato_squares",
-  "status": "draft",
+  "status": "verified",
+  "reviewed_by": "JihongPark-dev (owner sign-off after automated safety checks D-019 and image review D-031)",
+  "reviewed_on": "2026-12-29",
   "title": "Puppy egg & sweet potato squares",
   "summary": "A soft baked slab of egg and mashed sweet potato cut into small squares.",
   "kind": "treat",
@@ -63,5 +65,12 @@
       ]
     }
   ],
-  "image_prompt": "Neat soft orange-yellow squares on a cutting board, a parchment sheet beneath."
+  "image_prompt": "Neat soft orange-yellow squares on a cutting board, a parchment sheet beneath.",
+  "image": {
+    "url": "content/images/recipes/puppy_egg_sweet_potato_squares.bf1ef65ec679.webp",
+    "license": "ai_illustration",
+    "generator": "Google Flow",
+    "terms_url": "https://support.google.com/flow/answer/16353333",
+    "generated_on": "2026-12-25"
+  }
 }

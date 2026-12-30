@@ -1,6 +1,8 @@
 {
   "id": "strawberry_banana_leather",
-  "status": "draft",
+  "status": "verified",
+  "reviewed_by": "JihongPark-dev (owner sign-off after automated safety checks D-019 and image review D-031)",
+  "reviewed_on": "2026-12-29",
   "title": "Strawberry & banana leather bites",
   "summary": "Strawberries and banana blended and dried into a chewy sheet, then cut into tiny pieces.",
   "kind": "treat",
@@ -62,5 +64,12 @@
       ]
     }
   ],
-  "image_prompt": "Small pinkish-red squares of fruit leather scattered beside a few fresh strawberries on a white plate."
+  "image_prompt": "Small pinkish-red squares of fruit leather scattered beside a few fresh strawberries on a white plate.",
+  "image": {
+    "url": "content/images/recipes/strawberry_banana_leather.48cd12de6cd2.webp",
+    "license": "ai_illustration",
+    "generator": "Google Flow",
+    "terms_url": "https://support.google.com/flow/answer/16353333",
+    "generated_on": "2026-12-25"
+  }
 }

@@ -8,16 +8,18 @@
 import type { DogProfile } from '../dog';
 import type { DayLog, Routine } from '../routine';
 
-export type Table = 'dogs' | 'routine_settings' | 'checklist_days' | 'scans';
+export type Table = 'dogs' | 'routine_settings' | 'checklist_days' | 'scans' | 'favorites' | 'health_events';
 
 /** Push order respects foreign keys (dogs first). */
-export const SYNC_TABLES: Table[] = ['dogs', 'routine_settings', 'checklist_days', 'scans'];
+export const SYNC_TABLES: Table[] = ['dogs', 'routine_settings', 'checklist_days', 'scans', 'favorites', 'health_events'];
 
 export const KEY_COLUMNS: Record<Table, string[]> = {
   dogs: ['id'],
   routine_settings: ['dog_id'],
   checklist_days: ['dog_id', 'day'],
   scans: ['id'],
+  favorites: ['id'],
+  health_events: ['id'],
 };
 
 export const SERVER_COLUMNS = ['server_updated_at', 'updated_by', 'created_at'] as const;
@@ -51,6 +53,39 @@ export interface ChecklistRow extends Row {
   dog_id: string;
   day: string; // YYYY-MM-DD (local date)
   done: DayLog;
+}
+
+/** Breed shares + model only; never the photo (AGENTS.md). Matches public.scans. */
+export interface ScanRow extends Row {
+  id: string;
+  dog_id: string | null;
+  result: {
+    shares: { id: string | null; name: string; share: number }[];
+    engine?: string;
+    model?: string;
+  };
+  scanned_at: string;
+}
+
+export type FavoriteKind = 'recipe' | 'tip' | 'fact' | 'plant' | 'seasonal';
+
+/** A saved card (premium, D-029). One live row per (household, kind, ref); unsaving soft-deletes it. */
+export interface FavoriteRow extends Row {
+  id: string;
+  kind: FavoriteKind;
+  ref: string;
+}
+
+export type HealthKind = 'vaccine' | 'medication' | 'vet_visit' | 'weight' | 'other';
+
+/** Health log entry (premium, D-009). `details` e.g. { weight_kg: 12.3 } for kind 'weight'. */
+export interface HealthEventRow extends Row {
+  id: string;
+  dog_id: string;
+  kind: HealthKind;
+  occurred_on: string; // YYYY-MM-DD
+  title: string;
+  details: Record<string, unknown>;
 }
 
 export function rowKey(table: Table, row: Record<string, unknown>): string {

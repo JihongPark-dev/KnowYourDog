@@ -1,6 +1,8 @@
 {
   "id": "nori_lettuce_sprinkle",
-  "status": "draft",
+  "status": "verified",
+  "reviewed_by": "JihongPark-dev (owner sign-off after automated safety checks D-019 and image review D-031)",
+  "reviewed_on": "2026-12-29",
   "title": "Nori & lettuce sprinkle",
   "summary": "Chopped lettuce with a few crumbled flakes of plain nori, a light, savory-smelling sprinkle.",
   "kind": "topper",
@@ -60,5 +62,12 @@
       ]
     }
   ],
-  "image_prompt": "Finely chopped green lettuce scattered with tiny dark green flakes of nori in a small dish."
+  "image_prompt": "Finely chopped green lettuce scattered with tiny dark green flakes of nori in a small dish.",
+  "image": {
+    "url": "content/images/recipes/nori_lettuce_sprinkle.2612ab846460.webp",
+    "license": "ai_illustration",
+    "generator": "Google Flow",
+    "terms_url": "https://support.google.com/flow/answer/16353333",
+    "generated_on": "2026-12-25"
+  }
 }

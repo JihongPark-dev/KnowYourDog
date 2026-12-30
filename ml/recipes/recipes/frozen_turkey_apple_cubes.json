@@ -1,6 +1,8 @@
 {
   "id": "frozen_turkey_apple_cubes",
-  "status": "draft",
+  "status": "verified",
+  "reviewed_by": "JihongPark-dev (owner sign-off after automated safety checks D-019 and image review D-031)",
+  "reviewed_on": "2026-12-29",
   "title": "Frozen turkey & apple cubes",
   "summary": "Finely chopped turkey and crisp apple frozen into small savoury-sweet ice cubes.",
   "kind": "treat",
@@ -67,5 +69,12 @@
       ]
     }
   ],
-  "image_prompt": "Frozen cubes with small pieces of pale turkey and crisp apple inside, in a white bowl."
+  "image_prompt": "Frozen cubes with small pieces of pale turkey and crisp apple inside, in a white bowl.",
+  "image": {
+    "url": "content/images/recipes/frozen_turkey_apple_cubes.9252a8f4c755.webp",
+    "license": "ai_illustration",
+    "generator": "Google Flow",
+    "terms_url": "https://support.google.com/flow/answer/16353333",
+    "generated_on": "2026-12-25"
+  }
 }

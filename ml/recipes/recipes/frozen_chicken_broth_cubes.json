@@ -1,6 +1,8 @@
 {
   "id": "frozen_chicken_broth_cubes",
-  "status": "draft",
+  "status": "verified",
+  "reviewed_by": "JihongPark-dev (owner sign-off after automated safety checks D-019 and image review D-031)",
+  "reviewed_on": "2026-12-29",
   "title": "Frozen chicken broth cubes",
   "summary": "A plain homemade chicken and carrot broth, with no salt or onion, frozen into savoury ice cubes.",
   "kind": "treat",
@@ -69,5 +71,12 @@
       ]
     }
   ],
-  "image_prompt": "Golden frozen broth cubes with tiny pieces of chicken and orange carrot inside, stacked in a small bowl, clean kitchen background."
+  "image_prompt": "Golden frozen broth cubes with tiny pieces of chicken and orange carrot inside, stacked in a small bowl, clean kitchen background.",
+  "image": {
+    "url": "content/images/recipes/frozen_chicken_broth_cubes.170278c58aaf.webp",
+    "license": "ai_illustration",
+    "generator": "Google Flow",
+    "terms_url": "https://support.google.com/flow/answer/16353333",
+    "generated_on": "2026-12-25"
+  }
 }

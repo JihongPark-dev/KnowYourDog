@@ -1,6 +1,8 @@
 {
   "id": "pear_banana_mini_muffins",
-  "status": "draft",
+  "status": "verified",
+  "reviewed_by": "JihongPark-dev (owner sign-off after automated safety checks D-019 and image review D-031)",
+  "reviewed_on": "2026-12-29",
   "title": "Pear & banana mini muffins",
   "summary": "Soft, naturally sweet oat mini muffins made with grated pear and ripe banana.",
   "kind": "treat",
@@ -82,5 +84,12 @@
       ]
     }
   ],
-  "image_prompt": "Golden domed mini muffins in paper cases next to a fresh pear on a kitchen counter."
+  "image_prompt": "Golden domed mini muffins in paper cases next to a fresh pear on a kitchen counter.",
+  "image": {
+    "url": "content/images/recipes/pear_banana_mini_muffins.96df286ccaf5.webp",
+    "license": "ai_illustration",
+    "generator": "Google Flow",
+    "terms_url": "https://support.google.com/flow/answer/16353333",
+    "generated_on": "2026-12-25"
+  }
 }

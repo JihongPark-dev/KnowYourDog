@@ -1,6 +1,8 @@
 {
   "id": "steamed_zucchini_cilantro_ribbons",
-  "status": "draft",
+  "status": "verified",
+  "reviewed_by": "JihongPark-dev (owner sign-off after automated safety checks D-019 and image review D-031)",
+  "reviewed_on": "2026-12-29",
   "title": "Zucchini ribbons with cilantro",
   "summary": "Thin steamed zucchini ribbons, chopped short, with a little cilantro on top for a fresh-looking garnish.",
   "kind": "topper",
@@ -67,5 +69,12 @@
       ]
     }
   ],
-  "image_prompt": "Short, soft ribbons of steamed green zucchini with a few chopped cilantro leaves on top, in a small white bowl."
+  "image_prompt": "Short, soft ribbons of steamed green zucchini with a few chopped cilantro leaves on top, in a small white bowl.",
+  "image": {
+    "url": "content/images/recipes/steamed_zucchini_cilantro_ribbons.ae12990ece80.webp",
+    "license": "ai_illustration",
+    "generator": "Google Flow",
+    "terms_url": "https://support.google.com/flow/answer/16353333",
+    "generated_on": "2026-12-25"
+  }
 }

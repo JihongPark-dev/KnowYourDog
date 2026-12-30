@@ -1,6 +1,8 @@
 {
   "id": "puppy_pumpkin_oat_lick_mat",
-  "status": "draft",
+  "status": "verified",
+  "reviewed_by": "JihongPark-dev (owner sign-off after automated safety checks D-019 and image review D-031)",
+  "reviewed_on": "2026-12-29",
   "title": "Pumpkin & oat lick-mat spread",
   "summary": "A smooth pumpkin and oatmeal paste to spread thin on a lick mat, plain or frozen.",
   "kind": "treat",
@@ -62,5 +64,12 @@
       ]
     }
   ],
-  "image_prompt": "A silicone lick mat with a thin swirl of smooth orange pumpkin paste in its grooves."
+  "image_prompt": "A silicone lick mat with a thin swirl of smooth orange pumpkin paste in its grooves.",
+  "image": {
+    "url": "content/images/recipes/puppy_pumpkin_oat_lick_mat.b6d3dcc4fe04.webp",
+    "license": "ai_illustration",
+    "generator": "Google Flow",
+    "terms_url": "https://support.google.com/flow/answer/16353333",
+    "generated_on": "2026-12-25"
+  }
 }

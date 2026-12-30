@@ -48,6 +48,15 @@ export interface RecipesFile {
   recipes: Recipe[];
 }
 
+/**
+ * Shown with every recipe (D-037; owner: no vet review, the recipes come from trusted sources, so say plainly that
+ * dogs differ). Never paywalled. The same point goes in the Terms of Use.
+ */
+export const RECIPE_NOTE =
+  'Every dog is different. A food that is safe for most dogs can still upset some, and some dogs are allergic to ' +
+  'common ingredients such as chicken, beef, eggs or wheat. Start with a small amount and stop if you see itching, ' +
+  'vomiting or diarrhea. Ask your vet first if your dog is a puppy, has a health condition or is on a special diet.';
+
 /** D-010: treats and toppers stay within 10% of the dog's daily calories. */
 export const TREAT_SHARE = 0.1;
 
@@ -68,6 +77,18 @@ export function treatPortion(recipe: Pick<Recipe, 'kcal_per_unit' | 'yield'>, da
     kcalPerUnit: recipe.kcal_per_unit,
     budgetKcal: Math.round(budget),
   };
+}
+
+/**
+ * Where to load a recipe image from (D-036). Downloaded images use a `url` relative to the content base URL
+ * (the folder that holds manifest.json); an absolute https URL is used as is. Undefined for a bundled `file`
+ * or when there is no base URL yet (the screen shows no picture rather than a broken one).
+ */
+export function imageUri(img: Pick<RecipeImage, 'url'>, baseUrl?: string): string | undefined {
+  if (!img.url) return undefined;
+  if (/^https:\/\//.test(img.url)) return img.url;
+  if (!baseUrl) return undefined;
+  return (baseUrl.endsWith('/') ? baseUrl : `${baseUrl}/`) + img.url.replace(/^\/+/, '');
 }
 
 /** Image credit line for the recipe screen (CC BY / Unsplash / Pexels require attribution). */

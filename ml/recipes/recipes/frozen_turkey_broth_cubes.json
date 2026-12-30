@@ -1,6 +1,8 @@
 {
   "id": "frozen_turkey_broth_cubes",
-  "status": "draft",
+  "status": "verified",
+  "reviewed_by": "JihongPark-dev (owner sign-off after automated safety checks D-019 and image review D-031)",
+  "reviewed_on": "2026-12-29",
   "title": "Frozen turkey broth cubes",
   "summary": "A plain homemade turkey and zucchini broth with no salt or onion, frozen into savoury cubes.",
   "kind": "treat",
@@ -68,5 +70,12 @@
       ]
     }
   ],
-  "image_prompt": "Light golden frozen broth cubes with fine shreds of turkey and flecks of green zucchini, piled in a small bowl."
+  "image_prompt": "Light golden frozen broth cubes with fine shreds of turkey and flecks of green zucchini, piled in a small bowl.",
+  "image": {
+    "url": "content/images/recipes/frozen_turkey_broth_cubes.b40154892774.webp",
+    "license": "ai_illustration",
+    "generator": "Google Flow",
+    "terms_url": "https://support.google.com/flow/answer/16353333",
+    "generated_on": "2026-12-25"
+  }
 }

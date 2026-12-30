@@ -1,6 +1,8 @@
 {
   "id": "frozen_pumpkin_green_bean_topper_cubes",
-  "status": "draft",
+  "status": "verified",
+  "reviewed_by": "JihongPark-dev (owner sign-off after automated safety checks D-019 and image review D-031)",
+  "reviewed_on": "2026-12-29",
   "title": "Pumpkin & green bean topper cubes",
   "summary": "Blended pumpkin and green beans frozen in an ice cube tray, so one ready-made topper cube thaws for each meal.",
   "kind": "topper",
@@ -62,5 +64,12 @@
       ]
     }
   ],
-  "image_prompt": "Neat orange-green frozen cubes of pumpkin and green bean purée in an ice cube tray."
+  "image_prompt": "Neat orange-green frozen cubes of pumpkin and green bean purée in an ice cube tray.",
+  "image": {
+    "url": "content/images/recipes/frozen_pumpkin_green_bean_topper_cubes.e104d9a47edd.webp",
+    "license": "ai_illustration",
+    "generator": "Google Flow",
+    "terms_url": "https://support.google.com/flow/answer/16353333",
+    "generated_on": "2026-12-25"
+  }
 }

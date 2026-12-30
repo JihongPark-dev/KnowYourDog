@@ -4,6 +4,9 @@ import { useCallback, useEffect, useState } from 'react';
 /**
  * Local-first persistence (no backend). Values are JSON in expo-sqlite's key-value store.
  * Keys are versioned (`kyd.v1.*`) so we can migrate later.
+ *
+ * D-037: the user's data (dog, routine, checklist) moved to the database (lib/db, hooks in lib/db/hooks.ts). The
+ * old `kyd.v1.*` values are read once at start-up and copied in; screens must not use these keys for that data.
  */
 /**
  * Values are shared per key across every mounted screen: tabs stay mounted, so without this a change saved on

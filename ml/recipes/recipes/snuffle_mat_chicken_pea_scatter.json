@@ -1,6 +1,8 @@
 {
   "id": "snuffle_mat_chicken_pea_scatter",
-  "status": "draft",
+  "status": "verified",
+  "reviewed_by": "JihongPark-dev (owner sign-off after automated safety checks D-019 and image review D-031)",
+  "reviewed_on": "2026-12-29",
   "title": "Snuffle-mat chicken & pea scatter",
   "summary": "Tiny cubes of plain chicken and thawed peas to scatter in a snuffle mat for a sniffing game.",
   "kind": "treat",
@@ -61,5 +63,12 @@
       ]
     }
   ],
-  "image_prompt": "A snuffle mat with small white chicken cubes and green peas hidden among the fabric strips."
+  "image_prompt": "A snuffle mat with small white chicken cubes and green peas hidden among the fabric strips.",
+  "image": {
+    "url": "content/images/recipes/snuffle_mat_chicken_pea_scatter.82ea684f9e52.webp",
+    "license": "ai_illustration",
+    "generator": "Google Flow",
+    "terms_url": "https://support.google.com/flow/answer/16353333",
+    "generated_on": "2026-12-25"
+  }
 }

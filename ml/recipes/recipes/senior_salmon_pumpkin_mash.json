@@ -1,6 +1,8 @@
 {
   "id": "senior_salmon_pumpkin_mash",
-  "status": "draft",
+  "status": "verified",
+  "reviewed_by": "JihongPark-dev (owner sign-off after automated safety checks D-019 and image review D-031)",
+  "reviewed_on": "2026-12-29",
   "title": "Salmon & pumpkin mash",
   "summary": "Flaked cooked salmon stirred into plain pumpkin for a soft, colorful topper.",
   "kind": "topper",
@@ -60,5 +62,12 @@
       ]
     }
   ],
-  "image_prompt": "Bright orange pumpkin mash with flakes of pink salmon mixed through, in a small ceramic bowl."
+  "image_prompt": "Bright orange pumpkin mash with flakes of pink salmon mixed through, in a small ceramic bowl.",
+  "image": {
+    "url": "content/images/recipes/senior_salmon_pumpkin_mash.27f79afb90af.webp",
+    "license": "ai_illustration",
+    "generator": "Google Flow",
+    "terms_url": "https://support.google.com/flow/answer/16353333",
+    "generated_on": "2026-12-25"
+  }
 }

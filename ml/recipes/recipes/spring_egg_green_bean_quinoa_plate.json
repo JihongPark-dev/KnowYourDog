@@ -1,6 +1,8 @@
 {
   "id": "spring_egg_green_bean_quinoa_plate",
-  "status": "draft",
+  "status": "verified",
+  "reviewed_by": "JihongPark-dev (owner sign-off after automated safety checks D-019 and image review D-031)",
+  "reviewed_on": "2026-12-29",
   "title": "Spring egg, green bean & quinoa plate",
   "summary": "Chopped boiled egg with quinoa, tender green beans and a little lettuce, a spring-holiday plate served now and then in place of part of a meal.",
   "kind": "special_meal",
@@ -81,5 +83,12 @@
       ]
     }
   ],
-  "image_prompt": "A pastel spring plate of fluffy quinoa with chopped boiled egg, short green beans and shredded lettuce."
+  "image_prompt": "A pastel spring plate of fluffy quinoa with chopped boiled egg, short green beans and shredded lettuce.",
+  "image": {
+    "url": "content/images/recipes/spring_egg_green_bean_quinoa_plate.5695e37e052d.webp",
+    "license": "ai_illustration",
+    "generator": "Google Flow",
+    "terms_url": "https://support.google.com/flow/answer/16353333",
+    "generated_on": "2026-12-25"
+  }
 }

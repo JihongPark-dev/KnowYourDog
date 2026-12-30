@@ -1,6 +1,8 @@
 {
   "id": "valentine_salmon_beet_rice_hearts",
-  "status": "draft",
+  "status": "verified",
+  "reviewed_by": "JihongPark-dev (owner sign-off after automated safety checks D-019 and image review D-031)",
+  "reviewed_on": "2026-12-29",
   "title": "Valentine salmon & pink rice hearts",
   "summary": "Heart-shaped mounds of beet-tinted pink rice with salmon, a Valentine's plate served now and then in place of part of a meal.",
   "kind": "special_meal",
@@ -82,5 +84,12 @@
       ]
     }
   ],
-  "image_prompt": "Pink heart-shaped mounds of rice with flakes of salmon, beside thin cucumber slices on a white plate."
+  "image_prompt": "Pink heart-shaped mounds of rice with flakes of salmon, beside thin cucumber slices on a white plate.",
+  "image": {
+    "url": "content/images/recipes/valentine_salmon_beet_rice_hearts.64af6d689320.webp",
+    "license": "ai_illustration",
+    "generator": "Google Flow",
+    "terms_url": "https://support.google.com/flow/answer/16353333",
+    "generated_on": "2026-12-25"
+  }
 }

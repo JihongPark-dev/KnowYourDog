@@ -1,6 +1,8 @@
 {
   "id": "cantaloupe_blackberry_cup",
-  "status": "draft",
+  "status": "verified",
+  "reviewed_by": "JihongPark-dev (owner sign-off after automated safety checks D-019 and image review D-031)",
+  "reviewed_on": "2026-12-29",
   "title": "Cantaloupe & blackberry cup",
   "summary": "Small cubes of cantaloupe with halved blackberries, a sweet summer cup in small portions.",
   "kind": "treat",
@@ -60,5 +62,12 @@
       ]
     }
   ],
-  "image_prompt": "A small cup of pale orange cantaloupe cubes and dark purple blackberries."
+  "image_prompt": "A small cup of pale orange cantaloupe cubes and dark purple blackberries.",
+  "image": {
+    "url": "content/images/recipes/cantaloupe_blackberry_cup.4fb7b5380581.webp",
+    "license": "ai_illustration",
+    "generator": "Google Flow",
+    "terms_url": "https://support.google.com/flow/answer/16353333",
+    "generated_on": "2026-12-25"
+  }
 }

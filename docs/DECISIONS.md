@@ -675,3 +675,48 @@ breeds apart as precisely as possible and doesn't want breeds ignored just for h
 - The app names a "limited" breed only at ≥ 25% share (`POSTPROCESS.minLimitedShare`); unsure ones go to "Other".
 - Still to do: **dog cropping** (find the dog before classifying, in training and on the phone; needs a small
   on-device detector), and confirming the DINOv2 licence on its model card before the next run.
+
+## D-036: Recipe and food images are downloaded, not bundled; a featured recipe every few days (2026-12-29)
+**Context:** 405 recipe and 104 food illustrations (Google Flow, free plan; recipes made 2026-12-25, food 2026-12-28).
+The originals are 281 MB; the owner wants the app to stay small.
+**Decision:**
+- Images live on the content server next to the JSON (D-022/D-027), never in the app bundle. `python -m kyd_ml.content_images
+  build --set recipes|food` makes 640 px square WebP (quality 82, no metadata; recipes 12.2 MB total, food 2.4 MB) named
+  `<id>.<sha12>.webp`, so each file is immutable and the phone can cache it forever. With `--records` it writes each recipe's
+  `image` record: relative `url`, `license: ai_illustration`, `generator: Google Flow`, Flow terms URL, `generated_on`
+  (the original's file date). The app joins the url to the content base URL (`imageUri` in `lib/recipes/recipes.ts`); with
+  no base URL or offline before the first download it shows no picture, never a broken one.
+- Food images are matched by food id (`food_images.food_id`); the Food Guide hook-up comes with the screen work.
+- **Featured recipe:** one recipe per period, shown as a card or popup (UI provisional). `recipeForPeriod` in
+  `lib/daily/daily.ts`, default every **3 days** (`RECIPE_EVERY_DAYS`; owner may choose 7 = weekly), filtered by the dog's
+  life stage. Only verified recipes ship, so this shows nothing until recipes are reviewed.
+- Free Flow plan: Google claims no ownership of generated content and allows commercial use under its prohibited-use
+  policy (support.google.com/flow/answer/16353333). Pure AI images may not be copyrightable, so others could reuse them.
+- Kept the six Indian breeds from the FCI photo set (Rajapalayam, Indian Pariah, Mudhol Hound, Chippiparai, Kombai,
+  Indian Spitz) as scan classes (owner, 2026-12-29); their info pages come later from trusted sources.
+
+## D-037: User data in the phone's database behind one data layer; premium checks in one place; no vet review (2026-12-29)
+**Context:** the owner wants the data side ready before the UI is designed. User data lived as key-value blobs
+(`kyd.v1.*`), which can't hold scan history, several dogs, saved cards or a health log, and the free/premium table
+(D-029) wasn't connected to anything.
+**Decision:**
+- **Phone database** (`lib/db/sqliteStore.ts`, file `kyd.db`, expo-sqlite): synced rows stored as JSON with the same
+  columns as Postgres (D-022 §3), plus a `dirty` flag and a `meta` table; schema versions via `PRAGMA user_version`.
+  It implements the sync engine's `LocalStore`, so the P2 sync runs on it unchanged. Tables: dogs, routine_settings,
+  checklist_days, scans, and now favorites and health_events (the server already has both, with RLS).
+- **Data layer** (`lib/db/userData.ts`, pure, tested on Node's built-in SQLite): dogs (active dog, add/remove),
+  routine, checklist days and ranges, scans (results only, never the photo), saved cards, health log, plan. Every
+  edit stamps `updated_at` and marks the row for sync; deletes are soft. The old `kyd.v1.*` data is copied in once
+  at start-up. A fresh install gets one blank dog that isn't sent to the server until it's filled in.
+- **Hooks for screens** (`lib/db/hooks.ts`): `useDog`, `useDogs`, `useRoutine`, `useDayLog`, `useTier`, `useGate`, all
+  tabs kept in step through change events. Today, Dog profile, Food and Scan now use them; Scan saves each result.
+- **Premium checks** (`lib/premium/gate.ts`): `gate(tier, feature, ctx)` answers open/closed with a reason
+  (premium, quota, not today's item, not the featured recipe). The data layer refuses premium-only additions for free
+  users (second dog, saved cards, health log); data saved while premium stays readable after a downgrade. Deleting a
+  scan doesn't give the free scan back. The plan is a local setting for now; RevenueCat sets it later (D-009).
+  The access level `weekly` became `featured` (recipes: one every 3 days, D-036).
+- **No vet review** (owner): recipes come from trusted sources and pass the automated checks. Instead every recipe
+  shows `RECIPE_NOTE` (dogs differ; allergies to common ingredients; start small; ask a vet for puppies, illness or
+  special diets), never paywalled, and the same point goes in the Terms of Use. Don't market recipes as
+  "vet-reviewed".
+

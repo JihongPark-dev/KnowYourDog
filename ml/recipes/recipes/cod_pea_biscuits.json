@@ -1,6 +1,8 @@
 {
   "id": "cod_pea_biscuits",
-  "status": "draft",
+  "status": "verified",
+  "reviewed_by": "JihongPark-dev (owner sign-off after automated safety checks D-019 and image review D-031)",
+  "reviewed_on": "2026-12-29",
   "title": "Cod & pea biscuits",
   "summary": "Mild fish biscuits made with flaked cooked cod and mashed green peas.",
   "kind": "treat",
@@ -84,5 +86,12 @@
       ]
     }
   ],
-  "image_prompt": "Small pale fish-shaped biscuits speckled with green pea, laid out on baking paper."
+  "image_prompt": "Small pale fish-shaped biscuits speckled with green pea, laid out on baking paper.",
+  "image": {
+    "url": "content/images/recipes/cod_pea_biscuits.9f3c8f13f196.webp",
+    "license": "ai_illustration",
+    "generator": "Google Flow",
+    "terms_url": "https://support.google.com/flow/answer/16353333",
+    "generated_on": "2026-12-25"
+  }
 }

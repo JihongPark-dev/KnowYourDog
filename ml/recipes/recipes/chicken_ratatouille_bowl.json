@@ -1,6 +1,8 @@
 {
   "id": "chicken_ratatouille_bowl",
-  "status": "draft",
+  "status": "verified",
+  "reviewed_by": "JihongPark-dev (owner sign-off after automated safety checks D-019 and image review D-031)",
+  "reviewed_on": "2026-12-29",
   "title": "Chicken ratatouille-style bowl",
   "summary": "Soft simmered zucchini, eggplant and red pepper with chicken over rice, a tomato-free ratatouille to serve occasionally as part of a meal.",
   "kind": "special_meal",
@@ -87,5 +89,12 @@
       ]
     }
   ],
-  "image_prompt": "A bowl of rice topped with soft diced zucchini, pale eggplant, red pepper and white chicken pieces."
+  "image_prompt": "A bowl of rice topped with soft diced zucchini, pale eggplant, red pepper and white chicken pieces.",
+  "image": {
+    "url": "content/images/recipes/chicken_ratatouille_bowl.a30b1f13472b.webp",
+    "license": "ai_illustration",
+    "generator": "Google Flow",
+    "terms_url": "https://support.google.com/flow/answer/16353333",
+    "generated_on": "2026-12-25"
+  }
 }

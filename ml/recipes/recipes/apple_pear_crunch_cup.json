@@ -1,6 +1,8 @@
 {
   "id": "apple_pear_crunch_cup",
-  "status": "draft",
+  "status": "verified",
+  "reviewed_by": "JihongPark-dev (owner sign-off after automated safety checks D-019 and image review D-031)",
+  "reviewed_on": "2026-12-29",
   "title": "Apple, pear & carrot crunch cup",
   "summary": "Crisp diced apple, pear and carrot mixed into a crunchy fresh snack cup.",
   "kind": "treat",
@@ -75,5 +77,12 @@
       ]
     }
   ],
-  "image_prompt": "A small cup of crisp diced apple, pale pear and orange carrot pieces on a wooden board."
+  "image_prompt": "A small cup of crisp diced apple, pale pear and orange carrot pieces on a wooden board.",
+  "image": {
+    "url": "content/images/recipes/apple_pear_crunch_cup.3693651f37d7.webp",
+    "license": "ai_illustration",
+    "generator": "Google Flow",
+    "terms_url": "https://support.google.com/flow/answer/16353333",
+    "generated_on": "2026-12-25"
+  }
 }

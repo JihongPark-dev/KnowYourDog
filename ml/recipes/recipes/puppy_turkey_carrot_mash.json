@@ -1,6 +1,8 @@
 {
   "id": "puppy_turkey_carrot_mash",
-  "status": "draft",
+  "status": "verified",
+  "reviewed_by": "JihongPark-dev (owner sign-off after automated safety checks D-019 and image review D-031)",
+  "reviewed_on": "2026-12-29",
   "title": "Puppy turkey & carrot mash",
   "summary": "Finely shredded turkey with soft-boiled carrot, mashed into a gentle topper for small mouths.",
   "kind": "topper",
@@ -67,5 +69,12 @@
       ]
     }
   ],
-  "image_prompt": "A shallow bowl of finely shredded turkey mixed with bright orange mashed carrot."
+  "image_prompt": "A shallow bowl of finely shredded turkey mixed with bright orange mashed carrot.",
+  "image": {
+    "url": "content/images/recipes/puppy_turkey_carrot_mash.ff62b25e7b19.webp",
+    "license": "ai_illustration",
+    "generator": "Google Flow",
+    "terms_url": "https://support.google.com/flow/answer/16353333",
+    "generated_on": "2026-12-25"
+  }
 }

@@ -1,6 +1,8 @@
 {
   "id": "beef_bibimbap_bowl",
-  "status": "draft",
+  "status": "verified",
+  "reviewed_by": "JihongPark-dev (owner sign-off after automated safety checks D-019 and image review D-031)",
+  "reviewed_on": "2026-12-29",
   "title": "Beef bibimbap-style bowl",
   "summary": "Rice topped with plain beef, carrot, cucumber and a cooked egg in neat sections, a sauce-free bowl for an occasional meal swap.",
   "kind": "special_meal",
@@ -87,5 +89,12 @@
       ]
     }
   ],
-  "image_prompt": "A round bowl of white rice with neat sections of browned beef, orange carrot and green cucumber matchsticks, and chopped cooked egg in the centre."
+  "image_prompt": "A round bowl of white rice with neat sections of browned beef, orange carrot and green cucumber matchsticks, and chopped cooked egg in the centre.",
+  "image": {
+    "url": "content/images/recipes/beef_bibimbap_bowl.7c7dda085e05.webp",
+    "license": "ai_illustration",
+    "generator": "Google Flow",
+    "terms_url": "https://support.google.com/flow/answer/16353333",
+    "generated_on": "2026-12-25"
+  }
 }

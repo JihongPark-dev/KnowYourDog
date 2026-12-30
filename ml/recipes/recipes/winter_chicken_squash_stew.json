@@ -1,6 +1,8 @@
 {
   "id": "winter_chicken_squash_stew",
-  "status": "draft",
+  "status": "verified",
+  "reviewed_by": "JihongPark-dev (owner sign-off after automated safety checks D-019 and image review D-031)",
+  "reviewed_on": "2026-12-29",
   "title": "Winter chicken & squash stew",
   "summary": "A thick, gentle stew of chicken, butternut squash and peas simmered in plain water.",
   "kind": "topper",
@@ -82,5 +84,12 @@
       ]
     }
   ],
-  "image_prompt": "A thick golden stew of shredded chicken, soft butternut squash and green peas in a small bowl, cozy winter light."
+  "image_prompt": "A thick golden stew of shredded chicken, soft butternut squash and green peas in a small bowl, cozy winter light.",
+  "image": {
+    "url": "content/images/recipes/winter_chicken_squash_stew.9c1c7a11c2c6.webp",
+    "license": "ai_illustration",
+    "generator": "Google Flow",
+    "terms_url": "https://support.google.com/flow/answer/16353333",
+    "generated_on": "2026-12-25"
+  }
 }

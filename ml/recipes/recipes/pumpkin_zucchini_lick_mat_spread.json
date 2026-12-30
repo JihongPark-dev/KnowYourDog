@@ -1,6 +1,8 @@
 {
   "id": "pumpkin_zucchini_lick_mat_spread",
-  "status": "draft",
+  "status": "verified",
+  "reviewed_by": "JihongPark-dev (owner sign-off after automated safety checks D-019 and image review D-031)",
+  "reviewed_on": "2026-12-29",
   "title": "Pumpkin & zucchini lick-mat spread",
   "summary": "Smooth pumpkin blended with soft cooked zucchini, spread thin on a lick mat or swirled over food.",
   "kind": "topper",
@@ -62,5 +64,12 @@
       ]
     }
   ],
-  "image_prompt": "A rubber lick mat thinly coated with a smooth orange pumpkin and pale green zucchini spread."
+  "image_prompt": "A rubber lick mat thinly coated with a smooth orange pumpkin and pale green zucchini spread.",
+  "image": {
+    "url": "content/images/recipes/pumpkin_zucchini_lick_mat_spread.3ca04530c578.webp",
+    "license": "ai_illustration",
+    "generator": "Google Flow",
+    "terms_url": "https://support.google.com/flow/answer/16353333",
+    "generated_on": "2026-12-25"
+  }
 }

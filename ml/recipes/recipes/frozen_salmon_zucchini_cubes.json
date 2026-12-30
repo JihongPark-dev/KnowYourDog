@@ -1,6 +1,8 @@
 {
   "id": "frozen_salmon_zucchini_cubes",
-  "status": "draft",
+  "status": "verified",
+  "reviewed_by": "JihongPark-dev (owner sign-off after automated safety checks D-019 and image review D-031)",
+  "reviewed_on": "2026-12-29",
   "title": "Frozen salmon & zucchini cubes",
   "summary": "Cooked salmon and grated zucchini frozen in water for a savoury summer cube.",
   "kind": "treat",
@@ -68,5 +70,12 @@
       ]
     }
   ],
-  "image_prompt": "Frozen cubes with pink salmon flakes and green zucchini shreds, stacked in a glass dish."
+  "image_prompt": "Frozen cubes with pink salmon flakes and green zucchini shreds, stacked in a glass dish.",
+  "image": {
+    "url": "content/images/recipes/frozen_salmon_zucchini_cubes.60a6a772fed2.webp",
+    "license": "ai_illustration",
+    "generator": "Google Flow",
+    "terms_url": "https://support.google.com/flow/answer/16353333",
+    "generated_on": "2026-12-25"
+  }
 }

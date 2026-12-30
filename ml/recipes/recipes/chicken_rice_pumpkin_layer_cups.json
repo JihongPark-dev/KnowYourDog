@@ -1,6 +1,8 @@
 {
   "id": "chicken_rice_pumpkin_layer_cups",
-  "status": "draft",
+  "status": "verified",
+  "reviewed_by": "JihongPark-dev (owner sign-off after automated safety checks D-019 and image review D-031)",
+  "reviewed_on": "2026-12-29",
   "title": "Chicken, rice & pumpkin layer cups",
   "summary": "Three plain layers of pumpkin, soft rice and shredded chicken, portioned into small cups for an easy special meal.",
   "kind": "special_meal",
@@ -83,5 +85,12 @@
       ]
     }
   ],
-  "image_prompt": "Four small clear cups showing neat layers of orange pumpkin, white rice and shredded chicken, on a light counter."
+  "image_prompt": "Four small clear cups showing neat layers of orange pumpkin, white rice and shredded chicken, on a light counter.",
+  "image": {
+    "url": "content/images/recipes/chicken_rice_pumpkin_layer_cups.71f909b2d0d5.webp",
+    "license": "ai_illustration",
+    "generator": "Google Flow",
+    "terms_url": "https://support.google.com/flow/answer/16353333",
+    "generated_on": "2026-12-25"
+  }
 }

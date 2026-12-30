@@ -1,6 +1,8 @@
 {
   "id": "frozen_cantaloupe_strawberry_bites",
-  "status": "draft",
+  "status": "verified",
+  "reviewed_by": "JihongPark-dev (owner sign-off after automated safety checks D-019 and image review D-031)",
+  "reviewed_on": "2026-12-29",
   "title": "Frozen cantaloupe & strawberry bites",
   "summary": "Cantaloupe and strawberries blended and frozen into small peachy-pink bites.",
   "kind": "treat",
@@ -62,5 +64,12 @@
       ]
     }
   ],
-  "image_prompt": "Small peach-pink frozen bites popped from a silicone mould, with a slice of cantaloupe beside them."
+  "image_prompt": "Small peach-pink frozen bites popped from a silicone mould, with a slice of cantaloupe beside them.",
+  "image": {
+    "url": "content/images/recipes/frozen_cantaloupe_strawberry_bites.c47f81d6abbd.webp",
+    "license": "ai_illustration",
+    "generator": "Google Flow",
+    "terms_url": "https://support.google.com/flow/answer/16353333",
+    "generated_on": "2026-12-25"
+  }
 }

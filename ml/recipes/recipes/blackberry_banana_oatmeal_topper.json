@@ -1,6 +1,8 @@
 {
   "id": "blackberry_banana_oatmeal_topper",
-  "status": "draft",
+  "status": "verified",
+  "reviewed_by": "JihongPark-dev (owner sign-off after automated safety checks D-019 and image review D-031)",
+  "reviewed_on": "2026-12-29",
   "title": "Blackberry & banana oatmeal topper",
   "summary": "Warm plain oatmeal swirled with mashed banana and a few chopped blackberries.",
   "kind": "topper",
@@ -77,5 +79,12 @@
       ]
     }
   ],
-  "image_prompt": "Creamy oatmeal in a small ceramic bowl marbled with purple blackberry streaks and banana, warm morning light."
+  "image_prompt": "Creamy oatmeal in a small ceramic bowl marbled with purple blackberry streaks and banana, warm morning light.",
+  "image": {
+    "url": "content/images/recipes/blackberry_banana_oatmeal_topper.25703d16eae7.webp",
+    "license": "ai_illustration",
+    "generator": "Google Flow",
+    "terms_url": "https://support.google.com/flow/answer/16353333",
+    "generated_on": "2026-12-25"
+  }
 }

@@ -1,6 +1,8 @@
 {
   "id": "frozen_mango_blueberry_drops",
-  "status": "draft",
+  "status": "verified",
+  "reviewed_by": "JihongPark-dev (owner sign-off after automated safety checks D-019 and image review D-031)",
+  "reviewed_on": "2026-12-29",
   "title": "Frozen mango & blueberry drops",
   "summary": "Smooth mango purée dotted with a blueberry in each drop, frozen into bite-sized gems.",
   "kind": "treat",
@@ -61,5 +63,12 @@
       ]
     }
   ],
-  "image_prompt": "Round golden mango drops, each with a blueberry pressed in the centre, in a silicone mould."
+  "image_prompt": "Round golden mango drops, each with a blueberry pressed in the centre, in a silicone mould.",
+  "image": {
+    "url": "content/images/recipes/frozen_mango_blueberry_drops.5336a2f93e02.webp",
+    "license": "ai_illustration",
+    "generator": "Google Flow",
+    "terms_url": "https://support.google.com/flow/answer/16353333",
+    "generated_on": "2026-12-25"
+  }
 }

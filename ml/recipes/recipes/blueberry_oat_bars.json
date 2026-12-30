@@ -1,6 +1,8 @@
 {
   "id": "blueberry_oat_bars",
-  "status": "draft",
+  "status": "verified",
+  "reviewed_by": "JihongPark-dev (owner sign-off after automated safety checks D-019 and image review D-031)",
+  "reviewed_on": "2026-12-29",
   "title": "Blueberry oat bars",
   "summary": "A tray of soft banana-oat bake studded with blueberries, cut into small squares.",
   "kind": "treat",
@@ -81,5 +83,12 @@
       ]
     }
   ],
-  "image_prompt": "Small square oat bars with purple blueberries pressed in, stacked on baking paper, soft morning light."
+  "image_prompt": "Small square oat bars with purple blueberries pressed in, stacked on baking paper, soft morning light.",
+  "image": {
+    "url": "content/images/recipes/blueberry_oat_bars.47361e72df00.webp",
+    "license": "ai_illustration",
+    "generator": "Google Flow",
+    "terms_url": "https://support.google.com/flow/answer/16353333",
+    "generated_on": "2026-12-25"
+  }
 }

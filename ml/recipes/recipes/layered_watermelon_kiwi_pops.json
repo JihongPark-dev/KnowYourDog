@@ -1,6 +1,8 @@
 {
   "id": "layered_watermelon_kiwi_pops",
-  "status": "draft",
+  "status": "verified",
+  "reviewed_by": "JihongPark-dev (owner sign-off after automated safety checks D-019 and image review D-031)",
+  "reviewed_on": "2026-12-29",
   "title": "Layered watermelon & kiwi pops",
   "summary": "Two-tone paper-cup pops: a pink watermelon layer topped with a green kiwi layer.",
   "kind": "treat",
@@ -62,5 +64,12 @@
       ]
     }
   ],
-  "image_prompt": "Small two-layer frozen pops, pink watermelon below and green kiwi on top, paper cups peeled back."
+  "image_prompt": "Small two-layer frozen pops, pink watermelon below and green kiwi on top, paper cups peeled back.",
+  "image": {
+    "url": "content/images/recipes/layered_watermelon_kiwi_pops.9b539f7a40cb.webp",
+    "license": "ai_illustration",
+    "generator": "Google Flow",
+    "terms_url": "https://support.google.com/flow/answer/16353333",
+    "generated_on": "2026-12-25"
+  }
 }

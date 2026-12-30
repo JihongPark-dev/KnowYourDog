@@ -1,6 +1,8 @@
 {
   "id": "plain_chicken_shreds",
-  "status": "draft",
+  "status": "verified",
+  "reviewed_by": "JihongPark-dev (owner sign-off after automated safety checks D-019 and image review D-031)",
+  "reviewed_on": "2026-12-29",
   "title": "Plain chicken shreds",
   "summary": "Simmered chicken breast pulled into fine shreds, an easy plain topper to keep in the fridge.",
   "kind": "topper",
@@ -62,5 +64,12 @@
       ]
     }
   ],
-  "image_prompt": "A small bowl of finely pulled plain white chicken shreds on a wooden board, soft kitchen light."
+  "image_prompt": "A small bowl of finely pulled plain white chicken shreds on a wooden board, soft kitchen light.",
+  "image": {
+    "url": "content/images/recipes/plain_chicken_shreds.4d4dc4f26523.webp",
+    "license": "ai_illustration",
+    "generator": "Google Flow",
+    "terms_url": "https://support.google.com/flow/answer/16353333",
+    "generated_on": "2026-12-25"
+  }
 }

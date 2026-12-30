@@ -1,6 +1,8 @@
 {
   "id": "frozen_strawberry_banana_pops",
-  "status": "draft",
+  "status": "verified",
+  "reviewed_by": "JihongPark-dev (owner sign-off after automated safety checks D-019 and image review D-031)",
+  "reviewed_on": "2026-12-29",
   "title": "Frozen strawberry & banana pops",
   "summary": "A pink, smoothie-style frozen treat made from just strawberries, banana and a splash of water.",
   "kind": "treat",
@@ -67,5 +69,12 @@
       ]
     }
   ],
-  "image_prompt": "Small pink frozen treats shaped like rounded drops on a white plate, with a halved strawberry and banana slices beside them, bright clean background."
+  "image_prompt": "Small pink frozen treats shaped like rounded drops on a white plate, with a halved strawberry and banana slices beside them, bright clean background.",
+  "image": {
+    "url": "content/images/recipes/frozen_strawberry_banana_pops.4fe537542237.webp",
+    "license": "ai_illustration",
+    "generator": "Google Flow",
+    "terms_url": "https://support.google.com/flow/answer/16353333",
+    "generated_on": "2026-12-25"
+  }
 }

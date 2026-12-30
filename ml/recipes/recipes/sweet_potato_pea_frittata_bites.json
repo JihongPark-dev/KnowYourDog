@@ -1,6 +1,8 @@
 {
   "id": "sweet_potato_pea_frittata_bites",
-  "status": "draft",
+  "status": "verified",
+  "reviewed_by": "JihongPark-dev (owner sign-off after automated safety checks D-019 and image review D-031)",
+  "reviewed_on": "2026-12-29",
   "title": "Sweet potato & pea frittata bites",
   "summary": "Mini egg bites baked with little cubes of sweet potato and green peas.",
   "kind": "treat",
@@ -77,5 +79,12 @@
       ]
     }
   ],
-  "image_prompt": "Mini yellow egg bites with orange sweet potato cubes and green peas, in paper cases."
+  "image_prompt": "Mini yellow egg bites with orange sweet potato cubes and green peas, in paper cases.",
+  "image": {
+    "url": "content/images/recipes/sweet_potato_pea_frittata_bites.a70c4a71e3d8.webp",
+    "license": "ai_illustration",
+    "generator": "Google Flow",
+    "terms_url": "https://support.google.com/flow/answer/16353333",
+    "generated_on": "2026-12-25"
+  }
 }

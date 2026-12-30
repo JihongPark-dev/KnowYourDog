@@ -1,6 +1,8 @@
 {
   "id": "turkey_pear_stuffing_bake",
-  "status": "draft",
+  "status": "verified",
+  "reviewed_by": "JihongPark-dev (owner sign-off after automated safety checks D-019 and image review D-031)",
+  "reviewed_on": "2026-12-29",
   "title": "Turkey & pear holiday stuffing bake",
   "summary": "An onion-free holiday 'stuffing' of oats, celery, pear and turkey baked with egg, to share occasionally in place of part of a meal.",
   "kind": "special_meal",
@@ -92,5 +94,12 @@
       ]
     }
   ],
-  "image_prompt": "Golden squares of oat stuffing bake studded with diced turkey, celery and pear, on a festive plate with a sprig of greenery."
+  "image_prompt": "Golden squares of oat stuffing bake studded with diced turkey, celery and pear, on a festive plate with a sprig of greenery.",
+  "image": {
+    "url": "content/images/recipes/turkey_pear_stuffing_bake.da58051ee73c.webp",
+    "license": "ai_illustration",
+    "generator": "Google Flow",
+    "terms_url": "https://support.google.com/flow/answer/16353333",
+    "generated_on": "2026-12-25"
+  }
 }

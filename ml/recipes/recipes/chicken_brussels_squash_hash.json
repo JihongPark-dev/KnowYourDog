@@ -1,6 +1,8 @@
 {
   "id": "chicken_brussels_squash_hash",
-  "status": "draft",
+  "status": "verified",
+  "reviewed_by": "JihongPark-dev (owner sign-off after automated safety checks D-019 and image review D-031)",
+  "reviewed_on": "2026-12-29",
   "title": "Chicken, Brussels sprout & squash hash",
   "summary": "Diced chicken with soft butternut squash and a little shredded sprout, cooked in water.",
   "kind": "topper",
@@ -81,5 +83,12 @@
       ]
     }
   ],
-  "image_prompt": "A rustic hash of white chicken cubes, orange squash and shredded green sprouts in a small cast-iron pan."
+  "image_prompt": "A rustic hash of white chicken cubes, orange squash and shredded green sprouts in a small cast-iron pan.",
+  "image": {
+    "url": "content/images/recipes/chicken_brussels_squash_hash.65b4bbcbc3eb.webp",
+    "license": "ai_illustration",
+    "generator": "Google Flow",
+    "terms_url": "https://support.google.com/flow/answer/16353333",
+    "generated_on": "2026-12-25"
+  }
 }

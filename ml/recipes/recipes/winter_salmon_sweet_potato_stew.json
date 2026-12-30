@@ -1,6 +1,8 @@
 {
   "id": "winter_salmon_sweet_potato_stew",
-  "status": "draft",
+  "status": "verified",
+  "reviewed_by": "JihongPark-dev (owner sign-off after automated safety checks D-019 and image review D-031)",
+  "reviewed_on": "2026-12-29",
   "title": "Winter salmon & sweet potato stew",
   "summary": "Salmon, sweet potato and green beans simmered into a chunky stew, a winter warmer served now and then as part of a meal.",
   "kind": "special_meal",
@@ -81,5 +83,12 @@
       ]
     }
   ],
-  "image_prompt": "A bowl of chunky stew with orange sweet potato cubes, green beans and pink salmon flakes, winter kitchen."
+  "image_prompt": "A bowl of chunky stew with orange sweet potato cubes, green beans and pink salmon flakes, winter kitchen.",
+  "image": {
+    "url": "content/images/recipes/winter_salmon_sweet_potato_stew.2f9b5785d201.webp",
+    "license": "ai_illustration",
+    "generator": "Google Flow",
+    "terms_url": "https://support.google.com/flow/answer/16353333",
+    "generated_on": "2026-12-25"
+  }
 }

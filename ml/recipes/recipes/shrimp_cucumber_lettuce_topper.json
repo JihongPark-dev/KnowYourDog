@@ -1,6 +1,8 @@
 {
   "id": "shrimp_cucumber_lettuce_topper",
-  "status": "draft",
+  "status": "verified",
+  "reviewed_by": "JihongPark-dev (owner sign-off after automated safety checks D-019 and image review D-031)",
+  "reviewed_on": "2026-12-29",
   "title": "Shrimp, cucumber & lettuce topper",
   "summary": "One chopped steamed shrimp per serving over crisp cucumber and lettuce, an occasional seafood treat.",
   "kind": "topper",
@@ -77,5 +79,12 @@
       ]
     }
   ],
-  "image_prompt": "Small pink pieces of steamed shrimp over diced cucumber and chopped lettuce in a little bowl."
+  "image_prompt": "Small pink pieces of steamed shrimp over diced cucumber and chopped lettuce in a little bowl.",
+  "image": {
+    "url": "content/images/recipes/shrimp_cucumber_lettuce_topper.46ddacad5227.webp",
+    "license": "ai_illustration",
+    "generator": "Google Flow",
+    "terms_url": "https://support.google.com/flow/answer/16353333",
+    "generated_on": "2026-12-25"
+  }
 }

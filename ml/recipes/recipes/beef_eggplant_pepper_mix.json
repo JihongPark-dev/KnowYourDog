@@ -1,6 +1,8 @@
 {
   "id": "beef_eggplant_pepper_mix",
-  "status": "draft",
+  "status": "verified",
+  "reviewed_by": "JihongPark-dev (owner sign-off after automated safety checks D-019 and image review D-031)",
+  "reviewed_on": "2026-12-29",
   "title": "Beef, eggplant & pepper mix",
   "summary": "Lean beef crumbles with soft peeled eggplant and a little red bell pepper.",
   "kind": "topper",
@@ -75,5 +77,12 @@
       ]
     }
   ],
-  "image_prompt": "Brown beef crumbles with soft cream eggplant cubes and small red pepper pieces in a skillet."
+  "image_prompt": "Brown beef crumbles with soft cream eggplant cubes and small red pepper pieces in a skillet.",
+  "image": {
+    "url": "content/images/recipes/beef_eggplant_pepper_mix.335fd68ac293.webp",
+    "license": "ai_illustration",
+    "generator": "Google Flow",
+    "terms_url": "https://support.google.com/flow/answer/16353333",
+    "generated_on": "2026-12-25"
+  }
 }

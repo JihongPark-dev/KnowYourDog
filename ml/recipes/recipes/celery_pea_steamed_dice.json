@@ -1,6 +1,8 @@
 {
   "id": "celery_pea_steamed_dice",
-  "status": "draft",
+  "status": "verified",
+  "reviewed_by": "JihongPark-dev (owner sign-off after automated safety checks D-019 and image review D-031)",
+  "reviewed_on": "2026-12-29",
   "title": "Steamed celery & pea dice",
   "summary": "Soft steamed celery dice with green peas, an easy low-calorie spoonful to stir into dinner.",
   "kind": "topper",
@@ -65,5 +67,12 @@
       ]
     }
   ],
-  "image_prompt": "Small cubes of soft pale green celery mixed with bright green peas in a little ceramic bowl."
+  "image_prompt": "Small cubes of soft pale green celery mixed with bright green peas in a little ceramic bowl.",
+  "image": {
+    "url": "content/images/recipes/celery_pea_steamed_dice.32714d0ad5bc.webp",
+    "license": "ai_illustration",
+    "generator": "Google Flow",
+    "terms_url": "https://support.google.com/flow/answer/16353333",
+    "generated_on": "2026-12-25"
+  }
 }

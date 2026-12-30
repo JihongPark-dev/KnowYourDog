@@ -1,6 +1,8 @@
 {
   "id": "cod_rice_training_pearls",
-  "status": "draft",
+  "status": "verified",
+  "reviewed_by": "JihongPark-dev (owner sign-off after automated safety checks D-019 and image review D-031)",
+  "reviewed_on": "2026-12-29",
   "title": "Cod & rice training pearls",
   "summary": "Tiny pearls of blended cod and white rice, lightly baked so they hold their shape; plain and mild.",
   "kind": "treat",
@@ -67,5 +69,12 @@
       ]
     }
   ],
-  "image_prompt": "Small white pearl-like balls lined up on parchment, smooth and matte."
+  "image_prompt": "Small white pearl-like balls lined up on parchment, smooth and matte.",
+  "image": {
+    "url": "content/images/recipes/cod_rice_training_pearls.41bdb30e4056.webp",
+    "license": "ai_illustration",
+    "generator": "Google Flow",
+    "terms_url": "https://support.google.com/flow/answer/16353333",
+    "generated_on": "2026-12-25"
+  }
 }

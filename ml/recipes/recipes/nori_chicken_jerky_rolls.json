@@ -1,6 +1,8 @@
 {
   "id": "nori_chicken_jerky_rolls",
-  "status": "draft",
+  "status": "verified",
+  "reviewed_by": "JihongPark-dev (owner sign-off after automated safety checks D-019 and image review D-031)",
+  "reviewed_on": "2026-12-29",
   "title": "Nori-wrapped chicken jerky rolls",
   "summary": "Thin strips of cooked chicken wrapped in a sliver of plain nori and dried until chewy.",
   "kind": "treat",
@@ -66,5 +68,12 @@
       ]
     }
   ],
-  "image_prompt": "Golden chicken jerky strips each banded with a thin dark green seaweed ribbon, arranged on a slate board."
+  "image_prompt": "Golden chicken jerky strips each banded with a thin dark green seaweed ribbon, arranged on a slate board.",
+  "image": {
+    "url": "content/images/recipes/nori_chicken_jerky_rolls.9e7bfbab35d5.webp",
+    "license": "ai_illustration",
+    "generator": "Google Flow",
+    "terms_url": "https://support.google.com/flow/answer/16353333",
+    "generated_on": "2026-12-25"
+  }
 }

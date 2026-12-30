@@ -1,6 +1,8 @@
 {
   "id": "frozen_orange_watermelon_cubes",
-  "status": "draft",
+  "status": "verified",
+  "reviewed_by": "JihongPark-dev (owner sign-off after automated safety checks D-019 and image review D-031)",
+  "reviewed_on": "2026-12-29",
   "title": "Frozen orange & watermelon cubes",
   "summary": "Blended watermelon cubes with a small piece of orange segment in each.",
   "kind": "treat",
@@ -62,5 +64,12 @@
       ]
     }
   ],
-  "image_prompt": "Pink watermelon ice cubes with small orange segment pieces frozen inside."
+  "image_prompt": "Pink watermelon ice cubes with small orange segment pieces frozen inside.",
+  "image": {
+    "url": "content/images/recipes/frozen_orange_watermelon_cubes.1f6bf4263d48.webp",
+    "license": "ai_illustration",
+    "generator": "Google Flow",
+    "terms_url": "https://support.google.com/flow/answer/16353333",
+    "generated_on": "2026-12-25"
+  }
 }

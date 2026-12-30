@@ -1,6 +1,8 @@
 {
   "id": "turkey_green_bean_training_crisps",
-  "status": "draft",
+  "status": "verified",
+  "reviewed_by": "JihongPark-dev (owner sign-off after automated safety checks D-019 and image review D-031)",
+  "reviewed_on": "2026-12-29",
   "title": "Turkey & green bean training crisps",
   "summary": "Turkey and green beans blended and baked thin into crunchy shards that break into tiny rewards.",
   "kind": "treat",
@@ -88,5 +90,12 @@
       ]
     }
   ],
-  "image_prompt": "Thin pale-green and golden crisp shards piled in a small jar."
+  "image_prompt": "Thin pale-green and golden crisp shards piled in a small jar.",
+  "image": {
+    "url": "content/images/recipes/turkey_green_bean_training_crisps.3263b0c45b01.webp",
+    "license": "ai_illustration",
+    "generator": "Google Flow",
+    "terms_url": "https://support.google.com/flow/answer/16353333",
+    "generated_on": "2026-12-25"
+  }
 }

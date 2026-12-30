@@ -1,6 +1,8 @@
 {
   "id": "puppy_chicken_rice_balls",
-  "status": "draft",
+  "status": "verified",
+  "reviewed_by": "JihongPark-dev (owner sign-off after automated safety checks D-019 and image review D-031)",
+  "reviewed_on": "2026-12-29",
   "title": "Puppy chicken & rice balls",
   "summary": "Sticky white rice rolled around finely chopped chicken into tiny soft balls.",
   "kind": "treat",
@@ -67,5 +69,12 @@
       ]
     }
   ],
-  "image_prompt": "Tiny white rice balls speckled with chicken arranged on a small plate."
+  "image_prompt": "Tiny white rice balls speckled with chicken arranged on a small plate.",
+  "image": {
+    "url": "content/images/recipes/puppy_chicken_rice_balls.e903f5a7cb90.webp",
+    "license": "ai_illustration",
+    "generator": "Google Flow",
+    "terms_url": "https://support.google.com/flow/answer/16353333",
+    "generated_on": "2026-12-25"
+  }
 }

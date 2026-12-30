@@ -1,6 +1,8 @@
 {
   "id": "peach_kiwi_ice_cubes",
-  "status": "draft",
+  "status": "verified",
+  "reviewed_by": "JihongPark-dev (owner sign-off after automated safety checks D-019 and image review D-031)",
+  "reviewed_on": "2026-12-29",
   "title": "Peach & kiwi ice cubes",
   "summary": "Orange and green fruit bits frozen in water for a crunchy, cooling summer lick.",
   "kind": "treat",
@@ -67,5 +69,12 @@
       ]
     }
   ],
-  "image_prompt": "Clear ice cubes holding flecks of orange peach and green kiwi, piled in a small glass bowl with frost on the rim."
+  "image_prompt": "Clear ice cubes holding flecks of orange peach and green kiwi, piled in a small glass bowl with frost on the rim.",
+  "image": {
+    "url": "content/images/recipes/peach_kiwi_ice_cubes.781a4b0ecbf5.webp",
+    "license": "ai_illustration",
+    "generator": "Google Flow",
+    "terms_url": "https://support.google.com/flow/answer/16353333",
+    "generated_on": "2026-12-25"
+  }
 }

@@ -1,6 +1,8 @@
 {
   "id": "cod_carrot_nori_rolls",
-  "status": "draft",
+  "status": "verified",
+  "reviewed_by": "JihongPark-dev (owner sign-off after automated safety checks D-019 and image review D-031)",
+  "reviewed_on": "2026-12-29",
   "title": "Cod & carrot nori rolls",
   "summary": "Mild cooked cod and soft carrot rolled in rice and plain nori, a sushi-night plate to share occasionally as part of a meal.",
   "kind": "special_meal",
@@ -88,5 +90,12 @@
       ]
     }
   ],
-  "image_prompt": "Small rice-and-nori rolls showing white flaked fish and orange carrot centres, arranged in a row on a wooden board."
+  "image_prompt": "Small rice-and-nori rolls showing white flaked fish and orange carrot centres, arranged in a row on a wooden board.",
+  "image": {
+    "url": "content/images/recipes/cod_carrot_nori_rolls.f98c9b5c8557.webp",
+    "license": "ai_illustration",
+    "generator": "Google Flow",
+    "terms_url": "https://support.google.com/flow/answer/16353333",
+    "generated_on": "2026-12-25"
+  }
 }

@@ -1,6 +1,8 @@
 {
   "id": "pumpkin_apple_leather",
-  "status": "draft",
+  "status": "verified",
+  "reviewed_by": "JihongPark-dev (owner sign-off after automated safety checks D-019 and image review D-031)",
+  "reviewed_on": "2026-12-29",
   "title": "Pumpkin & apple fruit leather",
   "summary": "Plain pumpkin and cooked apple spread thin and dried into a chewy sheet, cut into strips.",
   "kind": "treat",
@@ -63,5 +65,12 @@
       ]
     }
   ],
-  "image_prompt": "Rolled-up strips of glossy orange fruit leather tied in a small bundle on a parchment sheet, warm tones."
+  "image_prompt": "Rolled-up strips of glossy orange fruit leather tied in a small bundle on a parchment sheet, warm tones.",
+  "image": {
+    "url": "content/images/recipes/pumpkin_apple_leather.c520dd1609ef.webp",
+    "license": "ai_illustration",
+    "generator": "Google Flow",
+    "terms_url": "https://support.google.com/flow/answer/16353333",
+    "generated_on": "2026-12-25"
+  }
 }

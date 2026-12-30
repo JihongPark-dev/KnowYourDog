@@ -5,14 +5,14 @@
  * Access for the free tier:
  * - 'full':    everything, searchable (safety and welfare info is always here).
  * - 'daily':   today's item only (the daily drip); premium gets the whole library at once.
- * - 'weekly':  one item a week.
+ * - 'featured': the current period's featured item only (recipes: one every RECIPE_EVERY_DAYS days, D-036).
  * - 'limited': usable with a quota (see FREE_SCANS_PER_DAY).
  * - 'locked':  premium only.
  * Premium always gets 'full'.
  */
 
 export type Tier = 'free' | 'premium';
-export type Access = 'full' | 'daily' | 'weekly' | 'limited' | 'locked';
+export type Access = 'full' | 'daily' | 'featured' | 'limited' | 'locked';
 
 export const FEATURES = {
   // Safety + welfare: never paywalled, never dripped (D-009, D-021, D-029).
@@ -35,7 +35,7 @@ export const FEATURES = {
   training_tip: 'daily',
   breed_fun_fact: 'daily',
   breed_care_tip: 'daily',
-  recipe: 'weekly',
+  recipe: 'featured',
 
   // Premium.
   saved_items: 'locked', // save any card (fact, tip, recipe, care tip) to the user's own lists, with notes

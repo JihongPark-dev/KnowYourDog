@@ -1,6 +1,8 @@
 {
   "id": "sweet_potato_apple_oat_bars",
-  "status": "draft",
+  "status": "verified",
+  "reviewed_by": "JihongPark-dev (owner sign-off after automated safety checks D-019 and image review D-031)",
+  "reviewed_on": "2026-12-29",
   "title": "Sweet potato & apple oat bars",
   "summary": "Soft baked bars of sweet potato, grated apple and oats, cut into small squares.",
   "kind": "treat",
@@ -83,5 +85,12 @@
       ]
     }
   ],
-  "image_prompt": "Small orange oat bar squares with flecks of apple, stacked on baking paper."
+  "image_prompt": "Small orange oat bar squares with flecks of apple, stacked on baking paper.",
+  "image": {
+    "url": "content/images/recipes/sweet_potato_apple_oat_bars.2230f4fd82c8.webp",
+    "license": "ai_illustration",
+    "generator": "Google Flow",
+    "terms_url": "https://support.google.com/flow/answer/16353333",
+    "generated_on": "2026-12-25"
+  }
 }

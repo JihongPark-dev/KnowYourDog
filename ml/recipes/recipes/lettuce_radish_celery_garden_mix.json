@@ -1,6 +1,8 @@
 {
   "id": "lettuce_radish_celery_garden_mix",
-  "status": "draft",
+  "status": "verified",
+  "reviewed_by": "JihongPark-dev (owner sign-off after automated safety checks D-019 and image review D-031)",
+  "reviewed_on": "2026-12-29",
   "title": "Lettuce, radish & celery garden mix",
   "summary": "A crunchy chopped garden mix of lettuce, peeled radish and celery to scatter over dinner.",
   "kind": "topper",
@@ -77,5 +79,12 @@
       ]
     }
   ],
-  "image_prompt": "A bowl of finely chopped green lettuce, white radish bits and pale celery, fresh and crisp."
+  "image_prompt": "A bowl of finely chopped green lettuce, white radish bits and pale celery, fresh and crisp.",
+  "image": {
+    "url": "content/images/recipes/lettuce_radish_celery_garden_mix.d9754ece96e7.webp",
+    "license": "ai_illustration",
+    "generator": "Google Flow",
+    "terms_url": "https://support.google.com/flow/answer/16353333",
+    "generated_on": "2026-12-25"
+  }
 }

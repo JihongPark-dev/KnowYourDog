@@ -1,6 +1,8 @@
 {
   "id": "beef_birthday_mini_loaves",
-  "status": "draft",
+  "status": "verified",
+  "reviewed_by": "JihongPark-dev (owner sign-off after automated safety checks D-019 and image review D-031)",
+  "reviewed_on": "2026-12-29",
   "title": "Beef birthday mini loaves",
   "summary": "Little baked beef and carrot loaves, a savoury way to celebrate a birthday.",
   "kind": "special_meal",
@@ -72,5 +74,12 @@
       ]
     }
   ],
-  "image_prompt": "Small round browned beef loaves flecked with carrot, on a plate with a little paper party flag, warm celebratory light."
+  "image_prompt": "Small round browned beef loaves flecked with carrot, on a plate with a little paper party flag, warm celebratory light.",
+  "image": {
+    "url": "content/images/recipes/beef_birthday_mini_loaves.c9966373de3a.webp",
+    "license": "ai_illustration",
+    "generator": "Google Flow",
+    "terms_url": "https://support.google.com/flow/answer/16353333",
+    "generated_on": "2026-12-25"
+  }
 }

@@ -37,7 +37,7 @@ donut chart of which breeds the dog resembles, with percentages and breed descri
   `styleText is not a function`.
 - On-device ML: `react-native-fast-tflite` (Nitro modules) + `expo-image-manipulator` + `jpeg-js`.
 - Charts: `react-native-svg` (custom donut in `components/DonutChart.tsx`).
-- Storage: `expo-sqlite/kv-store` via `usePersistentState` in `lib/storage.ts`.
+- Storage: expo-sqlite database `kyd.db` via the data layer in `lib/db/` (hooks in `lib/db/hooks.ts`, D-037).
 - **Native modules mean Expo Go is not enough** for the real model: use a dev build
   (`npx expo run:ios|android` or `eas build --profile development`). In Expo Go and on web, the scan
   automatically falls back to a clearly-labeled **demo classifier**.
@@ -80,7 +80,10 @@ lib/content/             Over-the-air content (D-022/D-027): manifest checks, Co
                         fallback); datasets + formats in lib/content/formats.json; files made by `python -m kyd_ml.publish`
 lib/dog.ts              Dog profile model (pure: breed from scan/manual, age, life stage) + lib/dogPhoto.ts
 lib/routine.ts          Checklist model
-lib/storage.ts          Local persistence + keys (versioned `kyd.v1.*`)
+lib/db/                 Phone database (D-037): sqliteStore.ts (kyd.db, rows + meta), userData.ts (data layer: dogs, routine,
+                        checklist, scans, saved cards, health log, plan), hooks.ts (useDog, useDayLog, useGate, ...)
+lib/premium/gate.ts     gate(tier, feature) → open or why not (premium / quota / not today / not featured)
+lib/storage.ts          Old key-value store (`kyd.v1.*`): now only read once to copy into lib/db
 assets/models/          .tflite model + ImageNet labels
 tests/                  node:test unit tests (pure logic only)
 supabase/               Postgres migrations + row-level security (D-022/D-027), applied to the live project (us-east-2);
@@ -113,8 +116,9 @@ Run `npm run typecheck` and `npm test` before declaring work done.
 
 ## Conventions
 - Keep pure logic (e.g. `lib/breed/postprocess.ts`) free of React Native imports so it's unit-testable in Node.
-- Storage keys are versioned. If you change a stored shape, bump the key or add a migration (adding optional
-  fields is fine). `usePersistentState` shares one value per key across all mounted screens.
+- User data goes through `lib/db/userData.ts` (screens use `lib/db/hooks.ts`), never raw storage keys. Row columns
+  match Postgres (`lib/sync/rows.ts`, `supabase/migrations`); a new column needs a server migration too. A local
+  schema change = bump `SCHEMA_VERSION` with a new step in `MIGRATIONS` (`lib/db/sqliteStore.ts`).
 - `lib/breed/breeds.ts` row order is tied to the ImageNet gate model; don't reorder it.
 - A fine-tuned model is installed with `python -m kyd_ml.install_model` (rewrites `lib/breed/customModel.ts`).
   Never hand-edit that file. Breed names must come from `ml/kyd_ml/taxonomy.py` ids.

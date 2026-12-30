@@ -1,6 +1,8 @@
 {
   "id": "puppy_egg_rice_scramble",
-  "status": "draft",
+  "status": "verified",
+  "reviewed_by": "JihongPark-dev (owner sign-off after automated safety checks D-019 and image review D-031)",
+  "reviewed_on": "2026-12-29",
   "title": "Puppy egg & rice scramble",
   "summary": "Soft scrambled egg stirred through plain white rice for a quick, mild spoonful.",
   "kind": "topper",
@@ -62,5 +64,12 @@
       ]
     }
   ],
-  "image_prompt": "Fluffy yellow scrambled egg folded through white rice in a small bowl."
+  "image_prompt": "Fluffy yellow scrambled egg folded through white rice in a small bowl.",
+  "image": {
+    "url": "content/images/recipes/puppy_egg_rice_scramble.b8e8eefb9ca8.webp",
+    "license": "ai_illustration",
+    "generator": "Google Flow",
+    "terms_url": "https://support.google.com/flow/answer/16353333",
+    "generated_on": "2026-12-25"
+  }
 }

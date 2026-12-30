@@ -1,6 +1,8 @@
 {
   "id": "frozen_cantaloupe_banana_pops",
-  "status": "draft",
+  "status": "verified",
+  "reviewed_by": "JihongPark-dev (owner sign-off after automated safety checks D-019 and image review D-031)",
+  "reviewed_on": "2026-12-29",
   "title": "Frozen cantaloupe & banana pops",
   "summary": "Ripe cantaloupe blended with banana and frozen into small pastel pops for hot afternoons.",
   "kind": "treat",
@@ -62,5 +64,12 @@
       ]
     }
   ],
-  "image_prompt": "Small pale-orange frozen melon and banana pops in a silicone mould, with a cantaloupe wedge beside them on a summer table."
+  "image_prompt": "Small pale-orange frozen melon and banana pops in a silicone mould, with a cantaloupe wedge beside them on a summer table.",
+  "image": {
+    "url": "content/images/recipes/frozen_cantaloupe_banana_pops.a6ab2086a927.webp",
+    "license": "ai_illustration",
+    "generator": "Google Flow",
+    "terms_url": "https://support.google.com/flow/answer/16353333",
+    "generated_on": "2026-12-25"
+  }
 }

@@ -1,6 +1,8 @@
 {
   "id": "cod_sweet_potato_fish_pie",
-  "status": "draft",
+  "status": "verified",
+  "reviewed_by": "JihongPark-dev (owner sign-off after automated safety checks D-019 and image review D-031)",
+  "reviewed_on": "2026-12-29",
   "title": "Cod fish pie with sweet potato mash",
   "summary": "Flaked cod, peas and chopped egg under sweet potato mash, a British-style fish pie for an occasional meal swap.",
   "kind": "special_meal",
@@ -83,5 +85,12 @@
       ]
     }
   ],
-  "image_prompt": "A fish pie in a white dish with an orange sweet potato top, a portion lifted out showing flaky white cod, green peas and chopped egg."
+  "image_prompt": "A fish pie in a white dish with an orange sweet potato top, a portion lifted out showing flaky white cod, green peas and chopped egg.",
+  "image": {
+    "url": "content/images/recipes/cod_sweet_potato_fish_pie.5cddabb384fc.webp",
+    "license": "ai_illustration",
+    "generator": "Google Flow",
+    "terms_url": "https://support.google.com/flow/answer/16353333",
+    "generated_on": "2026-12-25"
+  }
 }

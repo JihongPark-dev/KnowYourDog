@@ -4,7 +4,8 @@ import { test } from 'node:test';
 
 import { isTrustedFoodUrl } from '../lib/data/foodSources';
 import { FOODS } from '../lib/data/foods';
-import { imageCredit, treatPortion, type Recipe } from '../lib/recipes/recipes';
+import { recipeForPeriod, RECIPE_EVERY_DAYS } from '../lib/daily/daily';
+import { imageCredit, imageUri, RECIPE_NOTE, treatPortion, type Recipe } from '../lib/recipes/recipes';
 import { RECIPES } from '../lib/recipes/recipesData';
 
 const LICENSES = ['own', 'ai_illustration', 'CC0-1.0', 'CC-BY-4.0', 'CC-BY-SA-4.0', 'Unsplash', 'Pexels'];
@@ -40,4 +41,37 @@ test('every bundled recipe is sourced, licensed and within the easy-recipe rules
       assert.equal(f?.status, 'safe', `${r.id}: ${i.name} maps to ${i.food} (${f?.status ?? 'missing'}); safe foods only (D-010)`);
     }
   }
+});
+
+test('imageUri joins a downloaded image to the content base URL (D-036)', () => {
+  const img = { url: 'content/images/recipes/pumpkin_bites.abc123def456.webp' };
+  assert.equal(
+    imageUri(img, 'https://cdn.example.com/kyd/'),
+    'https://cdn.example.com/kyd/content/images/recipes/pumpkin_bites.abc123def456.webp',
+  );
+  assert.equal(imageUri(img, 'https://cdn.example.com/kyd'), 'https://cdn.example.com/kyd/' + img.url);
+  assert.equal(imageUri(img), undefined); // no base URL yet: show no picture
+  assert.equal(imageUri({ url: 'https://other.example.com/a.webp' }), 'https://other.example.com/a.webp');
+  assert.equal(imageUri({}), undefined);
+});
+
+test('a recipe stays featured for the whole period, then changes (D-036)', () => {
+  const recipes = [
+    { id: 'a', life_stages: ['adult'] },
+    { id: 'b', life_stages: ['puppy', 'adult'] },
+    { id: 'c', life_stages: ['senior'] },
+  ];
+  const day = (n: number) => new Date(2027, 0, n, 12);
+  const picks = Array.from({ length: 12 }, (_, i) => recipeForPeriod(recipes, day(i + 1))!.id);
+  const changes = picks.filter((p, i) => i > 0 && p !== picks[i - 1]).length;
+  assert.ok(changes >= 3 && changes <= 4, `changes every ${RECIPE_EVERY_DAYS} days: ${picks.join('')}`);
+  const weekly = Array.from({ length: 14 }, (_, i) => recipeForPeriod(recipes, day(i + 1), { days: 7 })!.id);
+  assert.ok(weekly.filter((p, i) => i > 0 && p !== weekly[i - 1]).length <= 2);
+  for (let i = 1; i <= 10; i++) assert.notEqual(recipeForPeriod(recipes, day(i), { stage: 'puppy' })?.id, 'c');
+  assert.equal(recipeForPeriod([], day(1)), undefined);
+});
+
+test('every recipe screen can show the "every dog is different" note (D-037)', () => {
+  assert.match(RECIPE_NOTE, /allergic/);
+  assert.match(RECIPE_NOTE, /vet/);
 });

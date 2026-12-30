@@ -1,6 +1,8 @@
 {
   "id": "lickmat_chicken_rice_puree",
-  "status": "draft",
+  "status": "verified",
+  "reviewed_by": "JihongPark-dev (owner sign-off after automated safety checks D-019 and image review D-031)",
+  "reviewed_on": "2026-12-29",
   "title": "Chicken & rice lick-mat purée",
   "summary": "Plain chicken and rice blended smooth with water, a bland spread for a lick mat.",
   "kind": "treat",
@@ -76,5 +78,12 @@
       ]
     }
   ],
-  "image_prompt": "A lick mat with a smooth pale cream chicken and rice purée spread into its grooves."
+  "image_prompt": "A lick mat with a smooth pale cream chicken and rice purée spread into its grooves.",
+  "image": {
+    "url": "content/images/recipes/lickmat_chicken_rice_puree.d80c03deda0a.webp",
+    "license": "ai_illustration",
+    "generator": "Google Flow",
+    "terms_url": "https://support.google.com/flow/answer/16353333",
+    "generated_on": "2026-12-25"
+  }
 }

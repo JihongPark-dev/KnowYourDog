@@ -1,6 +1,8 @@
 {
   "id": "butternut_squash_crisps",
-  "status": "draft",
+  "status": "verified",
+  "reviewed_by": "JihongPark-dev (owner sign-off after automated safety checks D-019 and image review D-031)",
+  "reviewed_on": "2026-12-29",
   "title": "Butternut squash crisps",
   "summary": "Thin slices of peeled butternut squash baked slowly until they turn into crunchy crisps.",
   "kind": "treat",
@@ -49,5 +51,12 @@
       ]
     }
   ],
-  "image_prompt": "Thin round orange squash crisps with slightly curled edges in a small bowl, winter kitchen table, soft light."
+  "image_prompt": "Thin round orange squash crisps with slightly curled edges in a small bowl, winter kitchen table, soft light.",
+  "image": {
+    "url": "content/images/recipes/butternut_squash_crisps.3e73415a582a.webp",
+    "license": "ai_illustration",
+    "generator": "Google Flow",
+    "terms_url": "https://support.google.com/flow/answer/16353333",
+    "generated_on": "2026-12-25"
+  }
 }

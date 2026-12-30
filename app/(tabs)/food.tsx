@@ -4,8 +4,8 @@ import { Linking, Pressable, ScrollView, StyleSheet, Text, TextInput, View } fro
 import { Card, SectionTitle, useColors } from '@/components/ui';
 import { FOODS, type FoodStatus } from '@/lib/data/foods';
 import { dailyCalories, LB_PER_KG, LIFE_STAGES, type LifeStage } from '@/lib/data/nutrition';
-import { DEFAULT_DOG, suggestedLifeStage, type DogProfile } from '@/lib/dog';
-import { KEYS, usePersistentState } from '@/lib/storage';
+import { suggestedLifeStage } from '@/lib/dog';
+import { useDog } from '@/lib/db/hooks';
 
 const STATUS_LABEL: Record<FoodStatus, string> = { safe: 'Okay', caution: 'Caution', toxic: "Don't feed" };
 const FILTERS: (FoodStatus | 'all')[] = ['all', 'toxic', 'caution', 'safe'];
@@ -14,7 +14,7 @@ export default function FoodScreen() {
   const c = useColors();
   const [query, setQuery] = useState('');
   const [filter, setFilter] = useState<FoodStatus | 'all'>('all');
-  const [dog, setDog] = usePersistentState<DogProfile>(KEYS.dog, DEFAULT_DOG);
+  const [dog, setDog] = useDog();
   // Defaults from the dog's profile (age, spayed/neutered); a tap on a chip overrides it for this session.
   const [stageOverride, setStage] = useState<LifeStage | null>(null);
   const stage: LifeStage = stageOverride ?? suggestedLifeStage(dog) ?? 'adult_neutered';

@@ -1,6 +1,8 @@
 {
   "id": "zucchini_chicken_mini_muffins",
-  "status": "draft",
+  "status": "verified",
+  "reviewed_by": "JihongPark-dev (owner sign-off after automated safety checks D-019 and image review D-031)",
+  "reviewed_on": "2026-12-29",
   "title": "Zucchini & chicken mini muffins",
   "summary": "Savoury soft mini muffins of shredded chicken, grated zucchini, egg and oats.",
   "kind": "treat",
@@ -87,5 +89,12 @@
       ]
     }
   ],
-  "image_prompt": "Small golden mini muffins flecked with green zucchini, sitting in a mini muffin tin, simple kitchen background."
+  "image_prompt": "Small golden mini muffins flecked with green zucchini, sitting in a mini muffin tin, simple kitchen background.",
+  "image": {
+    "url": "content/images/recipes/zucchini_chicken_mini_muffins.b742c43c3219.webp",
+    "license": "ai_illustration",
+    "generator": "Google Flow",
+    "terms_url": "https://support.google.com/flow/answer/16353333",
+    "generated_on": "2026-12-25"
+  }
 }

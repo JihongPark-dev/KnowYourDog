@@ -1,6 +1,8 @@
 {
   "id": "carrot_pumpkin_smooth_mash",
-  "status": "draft",
+  "status": "verified",
+  "reviewed_by": "JihongPark-dev (owner sign-off after automated safety checks D-019 and image review D-031)",
+  "reviewed_on": "2026-12-29",
   "title": "Smooth carrot & pumpkin mash",
   "summary": "Soft cooked carrot blended with plain pumpkin into a smooth, mild mash that is easy to stir in.",
   "kind": "topper",
@@ -67,5 +69,12 @@
       ]
     }
   ],
-  "image_prompt": "A bowl of silky bright orange carrot and pumpkin mash with a spoon resting in it."
+  "image_prompt": "A bowl of silky bright orange carrot and pumpkin mash with a spoon resting in it.",
+  "image": {
+    "url": "content/images/recipes/carrot_pumpkin_smooth_mash.a3d3c87c00b2.webp",
+    "license": "ai_illustration",
+    "generator": "Google Flow",
+    "terms_url": "https://support.google.com/flow/answer/16353333",
+    "generated_on": "2026-12-25"
+  }
 }

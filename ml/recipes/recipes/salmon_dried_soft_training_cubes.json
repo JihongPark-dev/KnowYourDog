@@ -1,6 +1,8 @@
 {
   "id": "salmon_dried_soft_training_cubes",
-  "status": "draft",
+  "status": "verified",
+  "reviewed_by": "JihongPark-dev (owner sign-off after automated safety checks D-019 and image review D-031)",
+  "reviewed_on": "2026-12-29",
   "title": "Dried-soft salmon training cubes",
   "summary": "Plain baked salmon cut into tiny cubes and dried low and slow into chewy, very tempting rewards.",
   "kind": "treat",
@@ -48,5 +50,12 @@
       ]
     }
   ],
-  "image_prompt": "Tiny pink-orange salmon cubes on parchment, dried and firm at the edges."
+  "image_prompt": "Tiny pink-orange salmon cubes on parchment, dried and firm at the edges.",
+  "image": {
+    "url": "content/images/recipes/salmon_dried_soft_training_cubes.a55e12c605ec.webp",
+    "license": "ai_illustration",
+    "generator": "Google Flow",
+    "terms_url": "https://support.google.com/flow/answer/16353333",
+    "generated_on": "2026-12-25"
+  }
 }

@@ -1,6 +1,8 @@
 {
   "id": "crunchy_green_bean_sticks",
-  "status": "draft",
+  "status": "verified",
+  "reviewed_by": "JihongPark-dev (owner sign-off after automated safety checks D-019 and image review D-031)",
+  "reviewed_on": "2026-12-29",
   "title": "Crunchy green bean sticks",
   "summary": "Plain green beans blanched and slowly baked until they snap, a light low-calorie crunch.",
   "kind": "treat",
@@ -52,5 +54,12 @@
       ]
     }
   ],
-  "image_prompt": "Dried, slightly shrivelled green bean sticks in a small jar and scattered on a board, clean background."
+  "image_prompt": "Dried, slightly shrivelled green bean sticks in a small jar and scattered on a board, clean background.",
+  "image": {
+    "url": "content/images/recipes/crunchy_green_bean_sticks.550280be2fbe.webp",
+    "license": "ai_illustration",
+    "generator": "Google Flow",
+    "terms_url": "https://support.google.com/flow/answer/16353333",
+    "generated_on": "2026-12-25"
+  }
 }

@@ -9,9 +9,9 @@ import { shareSupported, ShareResultModal, sliceColor } from '@/components/Share
 import { Button, Card, SectionTitle, useColors } from '@/components/ui';
 import { getBreedClassifier, type BreedResult } from '@/lib/breed';
 import { roundPercents } from '@/lib/breed/share';
-import { breedFromScan, breedSummary, DEFAULT_DOG, type DogProfile } from '@/lib/dog';
+import { breedFromScan, breedSummary } from '@/lib/dog';
 import { saveDogPhoto } from '@/lib/dogPhoto';
-import { KEYS, usePersistentState } from '@/lib/storage';
+import { useDog, userData } from '@/lib/db/hooks';
 
 const ENERGY_LABEL = { low: 'Low energy', moderate: 'Moderate energy', high: 'High energy' } as const;
 const SIZE_LABEL = { toy: 'Toy', small: 'Small', medium: 'Medium', large: 'Large', giant: 'Giant' } as const;
@@ -22,7 +22,7 @@ export default function ScanScreen() {
   const [busy, setBusy] = useState(false);
   const [result, setResult] = useState<BreedResult | null>(null);
   const [shareOpen, setShareOpen] = useState(false);
-  const [dog, setDog] = usePersistentState<DogProfile>(KEYS.dog, DEFAULT_DOG);
+  const [dog, setDog] = useDog();
   /** Photo URI of the scan that was saved to the profile (so the button flips to "Saved"). */
   const [savedPhoto, setSavedPhoto] = useState<string | null>(null);
 
@@ -50,7 +50,10 @@ export default function ScanScreen() {
     setBusy(true);
     try {
       const classifier = await getBreedClassifier();
-      setResult(await classifier.classify(uri));
+      const r = await classifier.classify(uri);
+      setResult(r);
+      // Keep the result (never the photo): scan history and the free daily scan count (D-037).
+      if (r.kind === 'ok') userData().then((d) => d.addScan(r)).catch((e) => console.warn('[scan] not saved', e));
     } catch (e) {
       console.warn('[scan] classify failed', e);
       Alert.alert('Something went wrong', 'We could not analyze that photo. Please try another one.');

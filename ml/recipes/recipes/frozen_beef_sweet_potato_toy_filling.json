@@ -1,6 +1,8 @@
 {
   "id": "frozen_beef_sweet_potato_toy_filling",
-  "status": "draft",
+  "status": "verified",
+  "reviewed_by": "JihongPark-dev (owner sign-off after automated safety checks D-019 and image review D-031)",
+  "reviewed_on": "2026-12-29",
   "title": "Frozen beef & sweet potato toy filling",
   "summary": "Plain cooked beef with sweet potato and carrot, packed into a chew toy and frozen solid.",
   "kind": "treat",
@@ -79,5 +81,12 @@
       ]
     }
   ],
-  "image_prompt": "A chew toy filled with a frozen mix of crumbled beef, orange sweet potato and grated carrot."
+  "image_prompt": "A chew toy filled with a frozen mix of crumbled beef, orange sweet potato and grated carrot.",
+  "image": {
+    "url": "content/images/recipes/frozen_beef_sweet_potato_toy_filling.6379ac9735eb.webp",
+    "license": "ai_illustration",
+    "generator": "Google Flow",
+    "terms_url": "https://support.google.com/flow/answer/16353333",
+    "generated_on": "2026-12-25"
+  }
 }

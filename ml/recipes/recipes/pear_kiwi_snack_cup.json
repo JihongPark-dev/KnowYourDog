@@ -1,6 +1,8 @@
 {
   "id": "pear_kiwi_snack_cup",
-  "status": "draft",
+  "status": "verified",
+  "reviewed_by": "JihongPark-dev (owner sign-off after automated safety checks D-019 and image review D-031)",
+  "reviewed_on": "2026-12-29",
   "title": "Pear & kiwi snack cup",
   "summary": "Small cubes of fresh pear and peeled kiwi in a bright green and white cup.",
   "kind": "treat",
@@ -60,5 +62,12 @@
       ]
     }
   ],
-  "image_prompt": "A small cup of pale pear cubes and bright green kiwi pieces with tiny black seeds."
+  "image_prompt": "A small cup of pale pear cubes and bright green kiwi pieces with tiny black seeds.",
+  "image": {
+    "url": "content/images/recipes/pear_kiwi_snack_cup.8817e5584254.webp",
+    "license": "ai_illustration",
+    "generator": "Google Flow",
+    "terms_url": "https://support.google.com/flow/answer/16353333",
+    "generated_on": "2026-12-25"
+  }
 }

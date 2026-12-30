@@ -1,6 +1,8 @@
 {
   "id": "scrambled_egg_veggie_topper",
-  "status": "draft",
+  "status": "verified",
+  "reviewed_by": "JihongPark-dev (owner sign-off after automated safety checks D-019 and image review D-031)",
+  "reviewed_on": "2026-12-29",
   "title": "Scrambled egg & veggie topper",
   "summary": "A soft, plain scramble with finely chopped zucchini and red bell pepper.",
   "kind": "topper",
@@ -77,5 +79,12 @@
       ]
     }
   ],
-  "image_prompt": "Fluffy plain scrambled egg dotted with small green zucchini and red pepper pieces in a small bowl, simple background."
+  "image_prompt": "Fluffy plain scrambled egg dotted with small green zucchini and red pepper pieces in a small bowl, simple background.",
+  "image": {
+    "url": "content/images/recipes/scrambled_egg_veggie_topper.6500401a68ad.webp",
+    "license": "ai_illustration",
+    "generator": "Google Flow",
+    "terms_url": "https://support.google.com/flow/answer/16353333",
+    "generated_on": "2026-12-25"
+  }
 }

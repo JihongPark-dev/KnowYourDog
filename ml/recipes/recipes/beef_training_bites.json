@@ -1,6 +1,8 @@
 {
   "id": "beef_training_bites",
-  "status": "draft",
+  "status": "verified",
+  "reviewed_by": "JihongPark-dev (owner sign-off after automated safety checks D-019 and image review D-031)",
+  "reviewed_on": "2026-12-29",
   "title": "Beef training bites",
   "summary": "Little baked balls of plain ground beef and oats, small enough for training.",
   "kind": "treat",
@@ -68,5 +70,12 @@
       ]
     }
   ],
-  "image_prompt": "Dozens of tiny brown baked beef balls on parchment paper, a few in a small dish."
+  "image_prompt": "Dozens of tiny brown baked beef balls on parchment paper, a few in a small dish.",
+  "image": {
+    "url": "content/images/recipes/beef_training_bites.ee7dec6ead5f.webp",
+    "license": "ai_illustration",
+    "generator": "Google Flow",
+    "terms_url": "https://support.google.com/flow/answer/16353333",
+    "generated_on": "2026-12-25"
+  }
 }

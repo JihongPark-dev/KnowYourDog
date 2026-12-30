@@ -1,6 +1,8 @@
 {
   "id": "banana_oat_mini_pancakes",
-  "status": "draft",
+  "status": "verified",
+  "reviewed_by": "JihongPark-dev (owner sign-off after automated safety checks D-019 and image review D-031)",
+  "reviewed_on": "2026-12-29",
   "title": "Banana oat mini pancakes",
   "summary": "Coin-size pancakes made from banana, egg and oats, cooked in a dry nonstick pan.",
   "kind": "treat",
@@ -67,5 +69,12 @@
       ]
     }
   ],
-  "image_prompt": "A small stack of golden coin-size pancakes with banana slices on the side, on a white plate."
+  "image_prompt": "A small stack of golden coin-size pancakes with banana slices on the side, on a white plate.",
+  "image": {
+    "url": "content/images/recipes/banana_oat_mini_pancakes.0c62f2ba1cce.webp",
+    "license": "ai_illustration",
+    "generator": "Google Flow",
+    "terms_url": "https://support.google.com/flow/answer/16353333",
+    "generated_on": "2026-12-25"
+  }
 }

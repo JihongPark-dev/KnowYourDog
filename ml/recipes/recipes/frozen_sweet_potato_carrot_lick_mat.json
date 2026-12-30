@@ -1,6 +1,8 @@
 {
   "id": "frozen_sweet_potato_carrot_lick_mat",
-  "status": "draft",
+  "status": "verified",
+  "reviewed_by": "JihongPark-dev (owner sign-off after automated safety checks D-019 and image review D-031)",
+  "reviewed_on": "2026-12-29",
   "title": "Frozen sweet potato & carrot lick-mat spread",
   "summary": "Soft cooked sweet potato and carrot whipped into a bright orange spread for a frozen lick mat.",
   "kind": "treat",
@@ -68,5 +70,12 @@
       ]
     }
   ],
-  "image_prompt": "A lick mat swirled with a bright orange sweet potato and carrot spread, frozen with a light frost."
+  "image_prompt": "A lick mat swirled with a bright orange sweet potato and carrot spread, frozen with a light frost.",
+  "image": {
+    "url": "content/images/recipes/frozen_sweet_potato_carrot_lick_mat.515290fe9ebe.webp",
+    "license": "ai_illustration",
+    "generator": "Google Flow",
+    "terms_url": "https://support.google.com/flow/answer/16353333",
+    "generated_on": "2026-12-25"
+  }
 }

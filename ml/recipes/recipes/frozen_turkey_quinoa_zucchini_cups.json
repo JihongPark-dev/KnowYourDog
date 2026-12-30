@@ -1,6 +1,8 @@
 {
   "id": "frozen_turkey_quinoa_zucchini_cups",
-  "status": "draft",
+  "status": "verified",
+  "reviewed_by": "JihongPark-dev (owner sign-off after automated safety checks D-019 and image review D-031)",
+  "reviewed_on": "2026-12-29",
   "title": "Frozen turkey, quinoa & zucchini cups",
   "summary": "Mini frozen cups of turkey, fluffy quinoa and grated zucchini.",
   "kind": "treat",
@@ -82,5 +84,12 @@
       ]
     }
   ],
-  "image_prompt": "Mini frozen cups of turkey, quinoa grains and green zucchini shreds on a cooling rack."
+  "image_prompt": "Mini frozen cups of turkey, quinoa grains and green zucchini shreds on a cooling rack.",
+  "image": {
+    "url": "content/images/recipes/frozen_turkey_quinoa_zucchini_cups.f4015a0c7160.webp",
+    "license": "ai_illustration",
+    "generator": "Google Flow",
+    "terms_url": "https://support.google.com/flow/answer/16353333",
+    "generated_on": "2026-12-25"
+  }
 }

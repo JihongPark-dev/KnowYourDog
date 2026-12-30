@@ -1,6 +1,8 @@
 {
   "id": "chicken_zucchini_rice_mash",
-  "status": "draft",
+  "status": "verified",
+  "reviewed_by": "JihongPark-dev (owner sign-off after automated safety checks D-019 and image review D-031)",
+  "reviewed_on": "2026-12-29",
   "title": "Chicken, zucchini & rice mash",
   "summary": "Chicken, soft zucchini and white rice mashed together into an easy, mild topper.",
   "kind": "topper",
@@ -81,5 +83,12 @@
       ]
     }
   ],
-  "image_prompt": "A soft mash of white rice, finely chopped chicken and green zucchini in a ceramic bowl."
+  "image_prompt": "A soft mash of white rice, finely chopped chicken and green zucchini in a ceramic bowl.",
+  "image": {
+    "url": "content/images/recipes/chicken_zucchini_rice_mash.113e6d890c12.webp",
+    "license": "ai_illustration",
+    "generator": "Google Flow",
+    "terms_url": "https://support.google.com/flow/answer/16353333",
+    "generated_on": "2026-12-25"
+  }
 }

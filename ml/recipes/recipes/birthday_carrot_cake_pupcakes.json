@@ -1,6 +1,8 @@
 {
   "id": "birthday_carrot_cake_pupcakes",
-  "status": "draft",
+  "status": "verified",
+  "reviewed_by": "JihongPark-dev (owner sign-off after automated safety checks D-019 and image review D-031)",
+  "reviewed_on": "2026-12-29",
   "title": "Carrot cake birthday pupcakes",
   "summary": "Mini oat cakes with grated carrot and apple, made for a dog's birthday or a gotcha day.",
   "kind": "treat",
@@ -87,5 +89,12 @@
       ]
     }
   ],
-  "image_prompt": "Mini oat cupcakes flecked with orange carrot on a small plate with a single unlit candle, festive soft light."
+  "image_prompt": "Mini oat cupcakes flecked with orange carrot on a small plate with a single unlit candle, festive soft light.",
+  "image": {
+    "url": "content/images/recipes/birthday_carrot_cake_pupcakes.3c0f0c36140a.webp",
+    "license": "ai_illustration",
+    "generator": "Google Flow",
+    "terms_url": "https://support.google.com/flow/answer/16353333",
+    "generated_on": "2026-12-25"
+  }
 }

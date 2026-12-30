@@ -1,6 +1,8 @@
 {
   "id": "turkey_taco_night_bowl",
-  "status": "draft",
+  "status": "verified",
+  "reviewed_by": "JihongPark-dev (owner sign-off after automated safety checks D-019 and image review D-031)",
+  "reviewed_on": "2026-12-29",
   "title": "Turkey taco-night bowl",
   "summary": "A spice-free taco bowl of rice, turkey, red pepper and lettuce with a cilantro leaf garnish, for an occasional meal swap.",
   "kind": "special_meal",
@@ -87,5 +89,12 @@
       ]
     }
   ],
-  "image_prompt": "A bowl of white rice with diced turkey, red pepper pieces, shredded lettuce and a couple of cilantro leaves."
+  "image_prompt": "A bowl of white rice with diced turkey, red pepper pieces, shredded lettuce and a couple of cilantro leaves.",
+  "image": {
+    "url": "content/images/recipes/turkey_taco_night_bowl.886b5bba4409.webp",
+    "license": "ai_illustration",
+    "generator": "Google Flow",
+    "terms_url": "https://support.google.com/flow/answer/16353333",
+    "generated_on": "2026-12-25"
+  }
 }

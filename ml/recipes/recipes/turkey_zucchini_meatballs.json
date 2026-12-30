@@ -1,6 +1,8 @@
 {
   "id": "turkey_zucchini_meatballs",
-  "status": "draft",
+  "status": "verified",
+  "reviewed_by": "JihongPark-dev (owner sign-off after automated safety checks D-019 and image review D-031)",
+  "reviewed_on": "2026-12-29",
   "title": "Turkey & zucchini mini meatballs",
   "summary": "Tender baked meatballs of minced turkey with grated zucchini.",
   "kind": "treat",
@@ -83,5 +85,12 @@
       ]
     }
   ],
-  "image_prompt": "Small pale golden meatballs flecked with green zucchini, arranged on a baking tray."
+  "image_prompt": "Small pale golden meatballs flecked with green zucchini, arranged on a baking tray.",
+  "image": {
+    "url": "content/images/recipes/turkey_zucchini_meatballs.e86e0f872e42.webp",
+    "license": "ai_illustration",
+    "generator": "Google Flow",
+    "terms_url": "https://support.google.com/flow/answer/16353333",
+    "generated_on": "2026-12-25"
+  }
 }

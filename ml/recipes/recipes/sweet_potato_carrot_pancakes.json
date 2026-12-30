@@ -1,6 +1,8 @@
 {
   "id": "sweet_potato_carrot_pancakes",
-  "status": "draft",
+  "status": "verified",
+  "reviewed_by": "JihongPark-dev (owner sign-off after automated safety checks D-019 and image review D-031)",
+  "reviewed_on": "2026-12-29",
   "title": "Sweet potato & carrot pancakes",
   "summary": "Little orange pancakes of mashed sweet potato and grated carrot, cooked without oil.",
   "kind": "treat",
@@ -73,5 +75,12 @@
       ]
     }
   ],
-  "image_prompt": "Small bright orange pancakes with carrot shreds, stacked three high on a wooden board."
+  "image_prompt": "Small bright orange pancakes with carrot shreds, stacked three high on a wooden board.",
+  "image": {
+    "url": "content/images/recipes/sweet_potato_carrot_pancakes.cd5e0e95f67f.webp",
+    "license": "ai_illustration",
+    "generator": "Google Flow",
+    "terms_url": "https://support.google.com/flow/answer/16353333",
+    "generated_on": "2026-12-25"
+  }
 }

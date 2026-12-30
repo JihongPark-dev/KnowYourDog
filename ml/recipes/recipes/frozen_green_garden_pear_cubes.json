@@ -1,6 +1,8 @@
 {
   "id": "frozen_green_garden_pear_cubes",
-  "status": "draft",
+  "status": "verified",
+  "reviewed_by": "JihongPark-dev (owner sign-off after automated safety checks D-019 and image review D-031)",
+  "reviewed_on": "2026-12-29",
   "title": "Frozen green garden & pear cubes",
   "summary": "A cool mix of lettuce, cucumber, celery and pear, blended and frozen into green cubes.",
   "kind": "treat",
@@ -82,5 +84,12 @@
       ]
     }
   ],
-  "image_prompt": "Pale green frozen cubes with a fine leafy texture, piled in a small white bowl."
+  "image_prompt": "Pale green frozen cubes with a fine leafy texture, piled in a small white bowl.",
+  "image": {
+    "url": "content/images/recipes/frozen_green_garden_pear_cubes.edd43678d5f1.webp",
+    "license": "ai_illustration",
+    "generator": "Google Flow",
+    "terms_url": "https://support.google.com/flow/answer/16353333",
+    "generated_on": "2026-12-25"
+  }
 }

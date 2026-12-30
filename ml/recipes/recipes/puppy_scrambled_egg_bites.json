@@ -1,6 +1,8 @@
 {
   "id": "puppy_scrambled_egg_bites",
-  "status": "draft",
+  "status": "verified",
+  "reviewed_by": "JihongPark-dev (owner sign-off after automated safety checks D-019 and image review D-031)",
+  "reviewed_on": "2026-12-29",
   "title": "Puppy scrambled egg bites",
   "summary": "Plain eggs scrambled without oil and broken into tiny soft pieces for little mouths.",
   "kind": "treat",
@@ -48,5 +50,12 @@
       ]
     }
   ],
-  "image_prompt": "Small soft pieces of plain yellow scrambled egg on a white saucer, soft morning light."
+  "image_prompt": "Small soft pieces of plain yellow scrambled egg on a white saucer, soft morning light.",
+  "image": {
+    "url": "content/images/recipes/puppy_scrambled_egg_bites.1e694d144beb.webp",
+    "license": "ai_illustration",
+    "generator": "Google Flow",
+    "terms_url": "https://support.google.com/flow/answer/16353333",
+    "generated_on": "2026-12-25"
+  }
 }

@@ -1,6 +1,8 @@
 {
   "id": "chicken_peach_quinoa_plate",
-  "status": "draft",
+  "status": "verified",
+  "reviewed_by": "JihongPark-dev (owner sign-off after automated safety checks D-019 and image review D-031)",
+  "reviewed_on": "2026-12-29",
   "title": "Chicken & peach quinoa plate",
   "summary": "Chicken on quinoa with lettuce and a few small fresh peach cubes, a late-summer plate for an occasional meal swap.",
   "kind": "special_meal",
@@ -81,5 +83,12 @@
       ]
     }
   ],
-  "image_prompt": "A plate of fluffy quinoa with diced chicken, small golden peach cubes and shredded lettuce."
+  "image_prompt": "A plate of fluffy quinoa with diced chicken, small golden peach cubes and shredded lettuce.",
+  "image": {
+    "url": "content/images/recipes/chicken_peach_quinoa_plate.1fc6758132ae.webp",
+    "license": "ai_illustration",
+    "generator": "Google Flow",
+    "terms_url": "https://support.google.com/flow/answer/16353333",
+    "generated_on": "2026-12-25"
+  }
 }

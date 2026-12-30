@@ -1,6 +1,8 @@
 {
   "id": "hawaiian_chicken_pineapple_rice",
-  "status": "draft",
+  "status": "verified",
+  "reviewed_by": "JihongPark-dev (owner sign-off after automated safety checks D-019 and image review D-031)",
+  "reviewed_on": "2026-12-29",
   "title": "Island-style chicken & pineapple rice",
   "summary": "Rice with chicken, red pepper and a few fresh pineapple bits, a sunny bowl to serve occasionally in place of part of a meal.",
   "kind": "special_meal",
@@ -82,5 +84,12 @@
       ]
     }
   ],
-  "image_prompt": "A bowl of white rice with diced chicken, small yellow pineapple pieces and red pepper bits, tropical summer feel."
+  "image_prompt": "A bowl of white rice with diced chicken, small yellow pineapple pieces and red pepper bits, tropical summer feel.",
+  "image": {
+    "url": "content/images/recipes/hawaiian_chicken_pineapple_rice.81635ddcf660.webp",
+    "license": "ai_illustration",
+    "generator": "Google Flow",
+    "terms_url": "https://support.google.com/flow/answer/16353333",
+    "generated_on": "2026-12-25"
+  }
 }
