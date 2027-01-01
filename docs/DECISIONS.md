@@ -731,3 +731,61 @@ The originals are 281 MB; the owner wants the app to stay small.
 - **Trusted list unchanged** (owner: "as you recommend"): the Kennel Club of India is not added; the six Indian breeds
   in the model (auto classes) show "more info coming soon" until a trusted source is found. American Pit Bull Terrier
   and Patterdale Terrier (UKC only; UKC can't be fetched automatically) stay drafts.
+
+
+## D-039: App theme: warm, chill, clean, readable, comfortable (2026-12-31)
+**Idea:** a calm home with a picture book on the table. The interface stays quiet and clean; the drawings bring the
+warmth. Chosen by the owner from three samples (A Picture book, B Sunny blocks, C Quiet home): A's and C's tones,
+B dropped. Samples: https://claude.ai/artifact/MEK2Zzt9od33ASwxkYskmf (private to the owner).
+- **Warm:** cream paper background, dark brown text instead of black, our own dog and food drawings.
+- **Chill:** no streaks, guilt or red badges; a missed task just stays unticked. Slow, small motion.
+- **Clean:** one main thing per screen, one large picture at most (small ones only in lists), few lines and boxes.
+  No ink outlines or dashed lines (from A).
+- **Readable:** large plain text, strong contrast.
+- **Comfortable:** big buttons, soft corners, the same layout on every screen, a dark theme in warm dark brown
+  (follows the phone's setting; choice in settings: Light, Dark, Match my phone; pictures framed and slightly dimmed).
+- **Colours:** cream background, white panels, honey (the "next up" card, chart bars), cocoa brown (buttons), leaf
+  green (done). Plum/berry was tried and dropped (owner: off against the cream; it is a cool colour on a yellow one).
+  Light: background #fbf3e3, panel #fffdf8, text #3d2b1f, muted #6d5a49, honey #f6d598, bar #d9983f, button #5a3a24,
+  active tab #97580f, green #3f6b3a, caution #7e5200, warning #b3201a on #fbdcd6.
+  Dark: background #2a1e17, panel #3a2b21, text #f7ecdc, muted #cdb9a4, card #5b4223, bar #d9a252, button #e9bd74,
+  green #a5cc92, caution #f0c066, warning #ffab9c on #5c241c.
+- **Safety is the exception to "chill":** "never feed" and poison warnings are clear and direct, in a strong red used
+  nowhere else, always with an icon and a word, not colour alone.
+- **Wording:** short, kind sentences, like a friend who knows dogs ("Dinner's next", not "3 incomplete tasks").
+- **Lettering:** hand-lettered greetings and screen titles (Grandstander); everything else plain (Figtree, Bricolage
+  Grotesque for card titles).
+
+**Consequences:** `constants/Colors.ts` and `components/ui.tsx` change to match when UI work starts.
+**Approved:** the owner OK'd the honey + cocoa colours on 2026-12-31; UI work itself comes later.
+Combined sample: https://claude.ai/artifact/XSgvaVntwcPJRyrgFatJzx (private to the owner).
+
+
+## D-040: Content categories are independent, each with its own UI (2026-12-31)
+**Owner:** recipes, food safety, dog behaviours, training tips, care / health and fun facts are separate categories;
+each gets its own UI (screen, modal, ...). The UI form itself is undecided.
+- **One job per category**, asked as the owner's question, so an item has exactly one home:
+  | Category | Question | Data |
+  |---|---|---|
+  | Food safety | Can my dog eat this? | `lib/data/foods.ts` (plants: `plants.json`, placement open) |
+  | Recipes | What can I make? | `recipes.json` |
+  | Dog behaviours | What is my dog telling me? | `dog_signals.json` |
+  | Training tips | How do I teach this? | `behavior_guide.json` → `training` |
+  | Care + health | What does my dog need? | `breed_care.json`, `breed_health.json` |
+  | Fun facts | Did you know? | `dog_facts.json`, breed `fun_facts` |
+- **Independent** = own data, own code folder, own screen, own search / filters; changing one doesn't touch another.
+  They share only the theme (D-039), common UI parts and the saved list. Items may link across categories, but are never
+  copied into another one.
+- **Already true in the data and code**, except that do & don'ts and training tips share one file and folder. They are
+  separate lists inside it; split them if they ever need separate updates.
+- **Placement (owner OK, 2026-12-31):** do & don'ts sit next to training tips as their own list (the body-language ones
+  linked from behaviour cards); toxic plants go with food safety ("Is this safe?"); seasonal safety shows on Today when
+  it's relevant.
+- **Open:** care + health as one category or two; navigation (suggested: few tabs + an Explore page, food safety one
+  tap away).
+
+## D-041: Dog behaviour cards are free (2026-12-31)
+**Owner:** the "What is my dog telling me?" cards are free for everyone.
+- `dog_signals: 'full'` in `lib/premium/plan.ts`. The warning and see-a-vet cards are safety info and stay free whatever
+  happens to the rest (`isSafetySignal`).
+- **Open (owner):** are we giving too much away for free overall? Talk about the free / premium split (D-029) before launch.

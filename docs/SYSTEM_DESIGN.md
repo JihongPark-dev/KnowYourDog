@@ -71,7 +71,12 @@ change gets the evidence checks and a reviewable diff.
   }
   ```
 - Uploads changed files, then the manifest last, so a reader never sees a manifest pointing at a missing file.
-- Recipe images: `images/recipes/<id>-<w>.webp` in a few sizes, immutable names, long cache headers.
+- Images (D-036): `content/images/<set>/<id>.<sha12>.webp`, one 640 px size (~30 KB), immutable names, long cache
+  headers. Sets: `recipes` (405, record in each recipe), `food` (104, `assets/data/food_images.json`), `quiz` (52,
+  `assets/data/quiz_images.json`). Made by `python -m kyd_ml.content_images build --set <set> --records` into
+  `ml/dist/content/images/`; the image `url` is relative to the content base URL.
+- Content base URL: `EXPO_PUBLIC_CONTENT_BASE_URL` (`lib/config.ts`), empty until the domain + hosting exist; while
+  empty the app shows no pictures (everything else works).
 
 **App side (`lib/content/`, pure logic built in P0; wiring to expo-file-system in P1):**
 - The app bundles a baseline of every dataset (today's `assets/data/*.json`), so first launch and offline work.

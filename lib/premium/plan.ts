@@ -24,6 +24,10 @@ export const FEATURES = {
   do_and_dont: 'full',
   health_watchlist_names: 'full',
 
+  // Dog behaviours (owner, 2026-12-31: free; may be revisited). If this ever changes, the 'warning' and 'see_vet'
+  // cards must stay free: they are safety info (see isSafetySignal in lib/signals/signals.ts).
+  dog_signals: 'full',
+
   // Core free tools.
   daily_checklist: 'full',
   calorie_estimate: 'full',

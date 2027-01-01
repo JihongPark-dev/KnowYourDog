@@ -19,6 +19,7 @@ donut chart of which breeds the dog resembles, with percentages and breed descri
 
 ## Non-negotiable product rules
 - **Inform, don't quiz.** The scan never asks the user "is this correct?". Results are presented as insight.
+- **Theme (D-039):** warm, chill, clean, readable, comfortable. Read D-039 before any UI work.
 - **Honest wording.** Photo results = *visual resemblance*, not genetic ancestry. Keep the disclaimer on the
   result screen; never claim DNA-level accuracy (consumer-protection risk in the US and EU).
 - **On-device first.** Inference runs on the phone (TFLite); no per-scan cloud cost. Data is stored locally first
@@ -65,6 +66,8 @@ lib/facts/               Daily dog fact picker (D-020); data = assets/data/dog_f
                         ml/dog_facts/ by `python -m kyd_ml.dog_facts build` (never hand-edit; see ml/dog_facts/README.md)
 lib/behavior/             Do & don't + training tips (D-021); data = assets/data/behavior_guide.json, generated from
                         ml/behavior_guide/ by `python -m kyd_ml.behavior_guide build` (never hand-edit; see its README)
+lib/signals/             "What is my dog telling me?" behaviour cards (D-040/D-041); data = assets/data/dog_signals.json, generated from
+                        ml/dog_signals/ by `python -m kyd_ml.dog_signals build` (never hand-edit; see ml/dog_signals/README.md)
 lib/plants/              Plant safety for dogs (D-023); data = assets/data/plants.json, generated from the ASPCA list by
                         `python -m kyd_ml.plants build` (never hand-edit; see ml/plants/README.md)
 lib/health/              Breed health watchlist + recommended tests (D-024); data = assets/data/breed_health.json, generated
